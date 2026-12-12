@@ -28,7 +28,7 @@ jobs:
       - name: Assemble the site (the data tree as it is)
         run: |
           mkdir _site
-          cp -r export.json laws index README.md CITATION.cff _site/
+          cp -r export.json laws index README.md CITATION.cff LICENSE _site/
       - name: Build Parquet tables (artifact only, never committed)
         run: |
           pip install duckdb==2.0.1
