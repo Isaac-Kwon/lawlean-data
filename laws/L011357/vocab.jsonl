@@ -1,45 +1,758 @@
-{"arity":1,"gloss":"TODO: 제1호의2 가명처리로 정의","kind":"prim","name":"가명정보","src":"L011357.A2.I1.S3"}
-{"arity":1,"def":"(∃ p. 생존자(p) ∧ 관한정보(i,p) ∧ (직접식별(i,p) ∨ 결합식별(i,p))) ∨ 가명정보(i)","kind":"def","name":"개인정보","params":["i"],"src":"L011357.A2.I1"}
-{"arity":1,"def":"∃ f. 개인정보파일(f) ∧ 업무목적운용(x,f) ∧ ∃ i. 개인정보(i) ∧ 처리(x,i)","kind":"def","name":"개인정보처리자","params":["x"],"src":"L011357.A2.I5"}
-{"arity":1,"kind":"prim","name":"개인정보파일","src":"L011357.A2.I4"}
-{"arity":2,"gloss":"다른 정보와 쉽게 결합하여 i 에서 p 를 알아볼 수 있음 (결합 용이성 = 불확정 개념)","kind":"ot","name":"결합식별","phrase":"다른 정보와 쉽게 결합하여 알아볼 수 있는","src":"L011357.A2.I1.S2"}
-{"arity":2,"kind":"prim","name":"계약이행필요","src":"L011357.A15.P1.I4"}
-{"arity":1,"kind":"prim","name":"공개","src":"L011357.A2.I2"}
-{"arity":1,"gloss":"가목 열거는 TODO","instrument":"대통령령","kind":"delegated","name":"공공기관","src":"L011357.A2.I6","what":"가목 기관 + 나목 대통령령으로 정하는 기관"}
-{"arity":2,"kind":"ot","name":"공공안전긴급","phrase":"공공의 안전과 안녕을 위하여 긴급히 필요","src":"L011357.A15.P1.I7"}
-{"arity":1,"gloss":"다른 법령의 정의어 (03g 후보)","kind":"ext","name":"공무원","see":"국가공무원법 제2조 · 지방공무원법 제2조","src":""}
-{"arity":2,"gloss":"정보 i 가 개인 p 에 관한 것","kind":"prim","name":"관한정보","src":"L011357.A2.I1"}
-{"arity":1,"gloss":"연계·연동·기록·보유·가공·편집·검색·출력·정정·복구 및 그 밖에 이와 유사한 행위 (예시 생략분 묶음)","kind":"prim","name":"그밖의처리행위","src":"L011357.A2.I2"}
-{"arity":2,"kind":"ot","name":"급박한이익","phrase":"명백히 … 급박한 … 이익을 위하여 필요","src":"L011357.A15.P1.I5"}
-{"arity":1,"gloss":"e 는 동의 (행위자 = 정보주체, 상대방 = 처리자, 대상 = 정보)","kind":"prim","name":"동의","src":"L011357.A15.P1.I1"}
-{"arity":1,"instrument":"대통령령","kind":"delegated","name":"매출산정곤란","src":"L011357.A64_2.P1","what":"매출액이 없거나 산정이 곤란한 경우"}
-{"arity":2,"gloss":"법률에 특별한 규정이 있거나 법령상 의무 준수에 불가피","kind":"prim","name":"법령상불가피","src":"L011357.A15.P1.I2"}
-{"arity":1,"kind":"prim","name":"보호위원회위원","src":"L011357.A7_2"}
-{"arity":1,"kind":"prim","name":"보호위원회직원","src":"L011357.A7_13"}
-{"arity":1,"kind":"prim","name":"생성","src":"L011357.A2.I2"}
-{"arity":1,"gloss":"p 는 살아 있는 개인","kind":"prim","name":"생존자","src":"L011357.A2.I1"}
-{"arity":2,"kind":"prim","name":"소관업무불가피","src":"L011357.A15.P1.I3"}
-{"arity":1,"gloss":"e 는 수집 행위","kind":"prim","name":"수집","src":"L011357.A2.I2"}
-{"arity":2,"gloss":"이용 e 가 정보 i 의 수집 목적 범위 안","kind":"prim","name":"수집목적범위","src":"L011357.A15.P1"}
-{"arity":2,"gloss":"x 가 i 에 대해 제29조 안전성 확보 조치를 다함","kind":"prim","name":"안전조치다함","src":"L011357.A64_2.P1.I9"}
-{"arity":1,"gloss":"e 는 알림(통지) 행위","kind":"prim","name":"알림","src":""}
-{"arity":2,"gloss":"x 가 업무를 목적으로 파일 f 를 운용","kind":"prim","name":"업무목적운용","src":"L011357.A2.I5"}
-{"arity":1,"gloss":"보호위원회·관계 중앙행정기관의 장의 권한을 위탁한 업무에 종사하는 관계 기관의 임직원","kind":"prim","name":"위탁업무종사임직원","src":"L011357.A69.P2"}
-{"arity":2,"gloss":"사건 k 는 정보 i 의 분실·도난·유출·위조·변조·훼손","kind":"prim","name":"유출등","src":"L011357.A23.P2"}
-{"arity":2,"kind":"prim","name":"유출시점경위","src":"L011357.A34.P1.I2"}
-{"arity":2,"gloss":"c 는 사건 k 로 유출등이 된 개인정보의 항목","kind":"prim","name":"유출항목","src":"L011357.A34.P1.I1"}
-{"arity":1,"kind":"prim","name":"이용","src":"L011357.A2.I2"}
-{"arity":1,"gloss":"a 는 알게 됨(인지) 사건 — 대상 = 알게 된 사건","kind":"prim","name":"인지","src":""}
-{"arity":1,"kind":"prim","name":"저장","src":"L011357.A2.I2"}
-{"arity":1,"gloss":"x 의 전체 매출액 (원)","kind":"measure","name":"전체매출액","src":"L011357.A64_2.P1"}
-{"arity":2,"kind":"ot","name":"정당한이익우선","phrase":"정당한 이익 … 명백하게 정보주체의 권리보다 우선","src":"L011357.A15.P1.I6"}
-{"arity":2,"def":"관한정보(i,y) ∧ (직접식별(i,y) ∨ 결합식별(i,y))","gloss":"y 는 정보 i 의 정보주체","kind":"def","name":"정보주체","params":["y","i"],"src":"L011357.A2.I3"}
-{"arity":1,"kind":"prim","name":"제공","src":"L011357.A2.I2"}
-{"arity":2,"gloss":"사건 a 부터 e 까지 지체 없음","kind":"timely","name":"지체없이","phrase":"지체 없이","src":"L011357.A34.P1"}
-{"arity":2,"gloss":"성명·주민등록번호·영상 등으로 i 에서 p 를 알아볼 수 있음","kind":"prim","name":"직접식별","src":"L011357.A2.I1.S1"}
-{"arity":2,"def":"∃ e. 처리행위(e) ∧ 행위자(e,x) ∧ 대상(e,i)","kind":"def","name":"처리","note":"'다른 사람을 통하여' 처리(수탁)는 아직 없음","params":["x","i"],"src":"L011357.A2.I2"}
-{"arity":1,"def":"수집(e) ∨ 생성(e) ∨ 저장(e) ∨ 이용(e) ∨ 제공(e) ∨ 공개(e) ∨ 파기(e) ∨ 그밖의처리행위(e)","kind":"def","name":"처리행위","params":["e"],"src":"L011357.A2.I2"}
-{"arity":2,"instrument":"대통령령","kind":"delegated","name":"추가통지사항","src":"L011357.A34.P1.I7","what":"그 밖에 정보주체의 보호를 위하여 대통령령으로 정하는 사항"}
-{"arity":1,"instrument":"대통령령","kind":"delegated","name":"통지갈음조치","src":"L011357.A34.P1","what":"통지를 갈음하는 조치"}
-{"arity":2,"kind":"ot","name":"통지불능사유","phrase":"정보주체의 연락처를 알 수 없는 경우 등 정당한 사유","src":"L011357.A34.P1"}
-{"arity":1,"kind":"prim","name":"파기","src":"L011357.A2.I2"}
+{"arity":2,"gloss":"사건 a 의 청구일로부터 2주일이 지남 (시점 e)","kind":"prim","name":"2주경과","src":"L011357.A39_6.P2"}
+{"arity":2,"gloss":"사건 e 는 정보 i 에 대한 서로 다른 개인정보처리자 간 가명정보 결합 행위","kind":"prim","name":"가명결합","src":"L011357.A28_3.P1"}
+{"arity":1,"gloss":"x 는 제28조의2 또는 제28조의3에 따라 가명정보를 처리하는 자","kind":"prim","name":"가명처리자","src":"L011357.A28_5.P1"}
+{"arity":1,"gloss":"제28조의2 또는 제28조의3에 따라 처리된 가명정보","kind":"ext","name":"가명처리정보","src":"L011357.A28_7"}
+{"arity":1,"gloss":"x 는 가명정보를 처리하는 개인정보처리자이다 (제28조의2·제28조의3 에 따른 처리 상황)","kind":"prim","name":"가명처리하다","src":"L011357.A28_4.P1"}
+{"arity":1,"gloss":"c 의 가액 (원)","kind":"prim","name":"가액","src":"L011357.A74_2"}
+{"arity":2,"gloss":"보호위원회 x 가 개인정보처리자가 가입 방법을 제공할 수 있도록 제반 조치를 마련·지원함","kind":"prim","name":"가입방법지원","src":"L011357.A24_2.P4"}
+{"arity":2,"gloss":"x 가 심의·의결일로부터 6개월 이내 특별한 사유 없이 인공지능기술 개발 처리를 시작함 (시각 a 기준)","kind":"prim","name":"개발처리시작","src":"L011357.A28_14.P1.I4"}
+{"arity":2,"gloss":"e 는 보호위원회 x 가 소관기관의 장에게 개선을 위해 필요한 사항을 권고하는 행위","kind":"prim","name":"개선권고","src":"L011357.A8_2.P2"}
+{"arity":2,"gloss":"개인정보 처리 실태 개선을 권고하는 사건 e 의 대상 c","kind":"prim","name":"개선권고사건","src":"L011357.A61.P2"}
+{"arity":1,"gloss":"x 는 개인정보 보호 및 정보주체 권리 보호를 위한 개선의견","kind":"prim","name":"개선의견","src":"L011357.A50_2"}
+{"arity":1,"gloss":"x 가 평가 결과 개선이 필요하다고 인정함","kind":"prim","name":"개선필요인정","src":"L011357.A30_2.P1"}
+{"arity":2,"gloss":"x 가 재적위원 과반수 출석으로 개의 (사건 e)","kind":"prim","name":"개의","src":"L011357.A40.P7"}
+{"arity":2,"gloss":"x 가 가명정보 처리 과정에서 정보 i 가 생성됨","kind":"prim","name":"개인알아볼정보생성","src":"L011357.A28_5.P2"}
+{"arity":1,"gloss":"x 가 정보주체 권리행사를 지원하기 위하여 개인정보를 관리·분석함","kind":"prim","name":"개인정보관리분석","src":"L011357.A35_3.P1.I3"}
+{"arity":1,"gloss":"x 는 개인정보관리 전문기관","kind":"prim","name":"개인정보관리전문기관","src":"L011357.A35_3.P1"}
+{"arity":2,"gloss":"행위 e 가 정보 i 를 변경하거나 말소함","kind":"prim","name":"개인정보변경말소","src":"L011357.A70.I1"}
+{"arity":1,"gloss":"c 는 개인정보 보호에 영향을 미치는 내용이 포함된 법령 또는 조례","kind":"prim","name":"개인정보보호관련영향","src":"L011357.A61.P1"}
+{"arity":1,"gloss":"c 는 개인정보 보호와 관련된 제도 및 법령의 개선","kind":"prim","name":"개인정보보호제도개선","src":"L011357.A9.P2.I2"}
+{"arity":1,"gloss":"x 는 개인정보 보호책임자","kind":"prim","name":"개인정보보호책임자","src":"L011357.A31"}
+{"arity":2,"kind":"ot","name":"개인정보보호필요","phrase":"개인정보 보호를 위하여 필요하다고 인정하면","src":"L011357.A61.P2"}
+{"arity":2,"gloss":"x 가 개인정보 i 를 제28조의12에 따라 이용하는 경우","kind":"prim","name":"개인정보이용특례","src":"L011357.A28_15"}
+{"arity":2,"gloss":"처리자 x 가 정보 i 를 처리함","kind":"prim","name":"개인정보처리","src":"L011357.A35.P1"}
+{"arity":2,"gloss":"x 가 개인정보의 처리 및 보호에 관한 업무 c 를 총괄함","kind":"prim","name":"개인정보처리업무총괄","src":"L011357.A31.P1"}
+{"arity":1,"gloss":"x 는 개인정보처리자의 사업주 또는 대표자","kind":"prim","name":"개인정보처리자의사업주또는대표자","src":"L011357.A30_3"}
+{"arity":2,"gloss":"보호위원회가 사건 e 로 개인정보 처리를 제한함 (제1항에 따른)","kind":"prim","name":"개인정보처리제한","src":"L011357.A28_14.P2"}
+{"arity":1,"def":"∃ y. 처리(x,y)","gloss":"x 는 개인정보처리자의 지휘·감독을 받아 개인정보를 처리하는 자","kind":"def","name":"개인정보취급자","params":["x"],"src":"L011357.A28.P1"}
+{"arity":1,"gloss":"c 는 개인정보 침해 방지를 위한 대책","kind":"prim","name":"개인정보침해방지대책","src":"L011357.A9.P2.I3"}
+{"arity":2,"gloss":"정보주체 x 가 자동화된 결정 d 를 거부함","kind":"prim","name":"거부","src":"L011357.A37_2.P3"}
+{"arity":2,"gloss":"처리자 x 가 전송 요구 e 를 거절","kind":"prim","name":"거절","src":"L011357.A35_2.P6"}
+{"arity":2,"gloss":"x 가 거짓이나 부정한 수단·방법으로 정보 i 를 취득하거나 처리에 관한 동의를 받음","kind":"prim","name":"거짓부정취득","src":"L011357.A59.I1"}
+{"arity":1,"gloss":"x 는 제7조의7 제1항 각 호의 결격 사유에 해당하는 사람","kind":"prim","name":"결격사유","src":"L011357.A7_7.P1"}
+{"arity":1,"gloss":"x 가 제7조의7 결격사유에 해당","kind":"ext","name":"결격사유해당","see":"L011357.A7_7","src":"L011357.A7_5.P1.I2"}
+{"arity":2,"gloss":"x 는 자동화된 결정 d 에 대해 설명 등을 요구할 수 있음","kind":"prim","name":"결정설명요구권","src":"L011357.A37_2.P2"}
+{"arity":2,"gloss":"기관 x 가 결합 e 를 수행함","kind":"prim","name":"결합수행","src":"L011357.A28_3.P1"}
+{"arity":2,"gloss":"x 는 재직 중 직 c 를 겸한다","kind":"prim","name":"겸직","src":"L011357.A7_6.P1"}
+{"arity":2,"gloss":"처리방침 내용과 계약 내용이 다름 (정보 p 와 계약 c 에 대해)","kind":"prim","name":"계약내용상이","src":"L011357.A30.P3"}
+{"arity":2,"gloss":"정보주체와의 계약 체결·이행을 위해 정보 i 의 처리위탁·보관이 필요함","kind":"prim","name":"계약이행이전필요","src":"L011357.A28_8.P1.I3"}
+{"arity":1,"gloss":"x 는 계좌정보","kind":"prim","name":"계좌정보","src":"L011357.A34_2.P1"}
+{"arity":2,"instrument":"고시","kind":"delegated","name":"고시처리불가피","src":"L011357.A24_2.P1.I3","what":"보호위원회가 고시로 정하는 주민등록번호 처리 불가피 경우 (제1호·제2호 준하는 경우)"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"고유식별정보","src":"L011357.A24.P1","what":"법령에 따라 개인을 고유하게 구별하기 위하여 부여된 식별정보의 범위"}
+{"arity":2,"gloss":"x 가 고유식별정보 i 의 유출등을 막기 위한 암호화 등 안전성 확보 조치를 함","kind":"prim","name":"고유식별정보안전조치","src":"L011357.A24.P3"}
+{"arity":2,"gloss":"x 가 고유식별정보 i 를 처리하는 행위에 대한 금지 맥락 술어","kind":"prim","name":"고유식별정보처리","src":"L011357.A24.P1"}
+{"arity":2,"gloss":"x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호","kind":"prim","name":"고의","src":"L001706.A750"}
+{"arity":2,"gloss":"기각판결 j 가 원고 x 의 고의로 인한 것임이 밝혀짐","kind":"prim","name":"고의기각","src":"L011357.A56.I2"}
+{"arity":1,"gloss":"e 는 아동에게 개인정보 처리 관련 사항을 고지하는 행위","kind":"prim","name":"고지","src":"L011357.A22_2.P3"}
+{"arity":1,"gloss":"c 는 개인정보 처리 관련 고충처리·권리구제·분쟁조정에 관한 사항","kind":"prim","name":"고충분쟁조정사항","src":"L011357.A7_8.I4"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"공개방법","src":"L011357.A30.P2","what":"처리방침을 정보주체가 쉽게 확인할 수 있는 공개 방법"}
+{"arity":1,"gloss":"x 는 공개된 장소","kind":"prim","name":"공개장소","src":"L011357.A25_2.P1"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"공고기간","src":"L011357.A49.P2","what":"절차 개시 공고를 하여야 하는 기간"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"공공기관대상기관","src":"L011357.A11_2.P1","what":"공공기관 외 평가 대상이 되는 기관"}
+{"arity":2,"gloss":"정보주체 x 가 공공기관 y 에 열람을 요구함","kind":"prim","name":"공공기관요구","src":"L011357.A35.P2"}
+{"arity":1,"gloss":"c 는 국가공무원 또는 지방공무원의 직이다","kind":"prim","name":"공무원직","src":"L011357.A7_6.P1.I2"}
+{"arity":2,"gloss":"보호위원회 x 가 소속 공무원 y 를 전문기관에 파견할 수 있다","kind":"prim","name":"공무원파견","src":"L011357.A62.P4"}
+{"arity":1,"kind":"ot","name":"공정기대곤란","phrase":"심의·의결의 공정을 기대하기 어려운 사정","src":"L011357.A7_11.P2"}
+{"arity":2,"gloss":"위원 y 에게 공정한 심의·의결을 기대하기 어려운 사정이 있다","kind":"ot","name":"공정심의어려움","phrase":"공정한 심의ㆍ의결을 기대하기 어려운 사정","src":"L011357.A42.P2"}
+{"arity":1,"gloss":"x 는 공중에 노출된 개인정보","kind":"prim","name":"공중노출정보","src":"L011357.A34_2.P2"}
+{"arity":2,"gloss":"e 는 사건 e 에서 행위자가 내용 c 를 공표하는 행위","kind":"prim","name":"공표","src":"L011357.A66.P1"}
+{"arity":2,"gloss":"x 가 y 에게 처분 사실의 공표를 명함","kind":"prim","name":"공표명령","src":"L011357.A66.P2"}
+{"arity":2,"gloss":"x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호","kind":"prim","name":"과실","src":"L001706.A750"}
+{"arity":1,"gloss":"x 는 제64조의2에 따라 과징금을 부과한 행위","kind":"prim","name":"과징금부과행위","src":"L011357.A76"}
+{"arity":2,"gloss":"x 가 y 에게 과태료를 부과함","kind":"prim","name":"과태료부과","src":"L011357.A75.P5"}
+{"arity":1,"gloss":"x 는 관계 기관","kind":"prim","name":"관계기관","src":"L011357.A61.P1"}
+{"arity":1,"gloss":"x 는 관계 중앙행정기관의 장","kind":"prim","name":"관계중앙행정기관장","src":"L011357.A61.P3"}
+{"arity":2,"gloss":"e 는 보호위원회가 관계 중앙행정기관의 장과 협의하는 행위","kind":"prim","name":"관계중앙행정기관협의","src":"L011357.A9.P1"}
+{"arity":2,"gloss":"x 가 사건 e 의 대상 개인정보처리자·관리전문기관 현황 등을 체계적으로 관리·감독하는 행위","kind":"prim","name":"관리감독","src":"L011357.A35_4.P1"}
+{"arity":2,"gloss":"c 는 보호위원회가 심의·의결한 사항(제28조의12)","kind":"prim","name":"관리감독대상","src":"L011357.A28_13.P1"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"관리사항","src":"L011357.A28_4.P3","what":"가명정보 처리 내용을 관리하기 위하여 기록할 사항 (제28조의4제3항)"}
+{"arity":2,"gloss":"x 가 정치활동 e 에 관여한다","kind":"prim","name":"관여","src":"L011357.A7_6.P3"}
+{"arity":2,"gloss":"불합리한 사회적 관행 개선 및 자율적 보호활동을 존중·촉진·지원하는 행위","kind":"prim","name":"관행개선촉진","src":"L011357.A5.P4"}
+{"arity":3,"gloss":"사건 e 로 x 가 국내대리인 y 에게 업무 충실 수행을 위한 교육과 업무현황 점검 등 관리·감독을 함","kind":"prim","name":"교육업무점검","src":"L011357.A31_2.P3"}
+{"arity":1,"gloss":"c 는 개인정보 보호 교육·홍보의 활성화","kind":"prim","name":"교육홍보활성화","src":"L011357.A9.P2.I5"}
+{"arity":1,"gloss":"x 는 개인정보 처리에 관한 동의 사항을 구분하여 받는 것","kind":"prim","name":"구분동의","src":"L011357.A22.P1"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"구조구급필요","src":"L011357.A25_2.P2","what":"인명의 구조·구급 등을 위하여 필요한 경우"}
+{"arity":1,"gloss":"x 는 국가 (대한민국)","kind":"prim","name":"국가","src":"L001444.A2"}
+{"arity":1,"gloss":"y 는 대통령령으로 정하는 국가기관 소속 공무원","kind":"prim","name":"국가기관소속공무원","src":"L011357.A40.P3"}
+{"arity":1,"gloss":"x 는 국가 안전·외교상 비밀 등 국가 중대 이익 사항을 기록한 파일","kind":"prim","name":"국가중대이익파일","src":"L011357.A32.P2.I1"}
+{"arity":1,"gloss":"x 는 국가·지방자치단체 또는 그들이 설립한 기관","kind":"prim","name":"국가지자체기관","src":"L011357.A56.I1"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"국내대리인대상","src":"L011357.A31_2.P1","what":"국내에 주소·영업소가 없는 개인정보처리자 중 매출액·개인정보 보유 규모 등 기준에 해당하는 자"}
+{"arity":2,"gloss":"x 가 국내대리인 y 를 지정함","kind":"prim","name":"국내대리인지정","src":"L011357.A31_2.P1"}
+{"arity":2,"gloss":"법인 y 는 개인정보처리자 x 에 대해 임원 구성·사업 운영 등에 지배적 영향력을 가진 국내 법인","kind":"prim","name":"국내법인지배","src":"L011357.A31_2.P2.I2"}
+{"arity":1,"gloss":"x 는 국내에 주소 또는 영업소를 가진 자","kind":"prim","name":"국내주소영업소","src":"L011357.A31_2.P2"}
+{"arity":1,"gloss":"x 는 국무회의","kind":"prim","name":"국무회의","src":"L001444.A88"}
+{"arity":1,"gloss":"국세기본법 제81조의13·지방세기본법 제86조 등 특례 규정 적용 대상 법률","kind":"prim","name":"국세지방세특례","src":"L011357.A35_2.P4.I1"}
+{"arity":2,"gloss":"사건 e 는 개인정보 i 의 국외 제공·처리위탁·보관(이전)","kind":"prim","name":"국외이전","src":"L011357.A28_8.P1"}
+{"arity":1,"gloss":"x 는 개인정보의 국외 이전을 제한하는 국가","kind":"prim","name":"국외이전제한국가","src":"L011357.A28_10"}
+{"arity":2,"gloss":"x 가 국외이전 관련 규정을 준수함","kind":"prim","name":"국외이전준수","src":"L011357.A28_8.P4"}
+{"arity":2,"gloss":"e 는 보호위원회가 상대방 y 에게 국외 이전 중지를 명하는 행위","kind":"prim","name":"국외이전중지명령","src":"L011357.A28_9.P1"}
+{"arity":1,"gloss":"x 는 개인정보 국외 이전으로 인한 정보주체 권리 침해를 막기 위한 시책","kind":"prim","name":"국외이전침해방지시책","src":"L011357.A14.P2"}
+{"arity":1,"gloss":"법률·조약·국제협정이 국외 이전에 관한 특별한 규정을 둠","kind":"prim","name":"국외특별규정","src":"L011357.A28_8.P1.I2"}
+{"arity":1,"gloss":"c 는 국제기구·외국 보호기구와의 교류·협력에 관한 사항","kind":"prim","name":"국제교류사항","src":"L011357.A7_8.I5"}
+{"arity":1,"gloss":"x 는 국제적 환경에서 개인정보 보호 수준을 향상시키는 시책","kind":"prim","name":"국제적보호수준향상시책","src":"L011357.A14.P1"}
+{"arity":1,"kind":"ot","name":"국제협정이행필요","phrase":"조약 또는 그 밖의 국제협정의 이행에 필요한 경우","src":"L011357.A28_10"}
+{"arity":1,"gloss":"x 는 국회","kind":"prim","name":"국회","src":"L001444.A40"}
+{"arity":1,"gloss":"x 는 국회·법원·헌법재판소·중앙선거관리위원회 중 하나","kind":"prim","name":"국회법원헌재선관위","src":"L011357.A12.P3"}
+{"arity":1,"gloss":"c 는 국회의원 또는 지방의회의원의 직이다","kind":"prim","name":"국회의원직","src":"L011357.A7_6.P1.I1"}
+{"arity":2,"gloss":"c 는 해당 기관의 장에게 하는 조치 이행 권고","kind":"prim","name":"권고","src":"L011357.A64.P3"}
+{"arity":2,"gloss":"개인정보처리자 x 가 권고 e 를 받음","kind":"prim","name":"권고받음","src":"L011357.A61.P2"}
+{"arity":2,"gloss":"x 는 권고를 받은 뒤 이행을 위해 성실히 노력함","kind":"prim","name":"권고이행노력","src":"L011357.A11_2.P4"}
+{"arity":2,"gloss":"x 가 정보주체의 권리 r 을 보장함","kind":"prim","name":"권리보장","src":"L011357.A3.P5"}
+{"arity":1,"kind":"ot","name":"권리부당침해우려없음","phrase":"정보주체의 권리를 부당하게 침해할 우려가 없고 합리적 범위 초과하지 않음","src":"L011357.A25_2.P1.I2"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"권리제한우려행위","src":"L011357.A35_3.P3.I2","what":"개인정보를 침해하거나 정보주체의 권리를 제한할 우려가 있는 행위"}
+{"arity":1,"gloss":"정보주체의 권리를 해할 가능성 및 그 위험 정도","kind":"ot","name":"권리침해위험","phrase":"정보주체의 권리를 해할 가능성 및 그 위험 정도","src":"L011357.A33.P3.I3"}
+{"arity":1,"gloss":"c 는 정보주체 권리침해에 대한 조사 및 처분에 관한 사항","kind":"prim","name":"권리침해조사처분사항","src":"L011357.A7_8.I3"}
+{"arity":2,"gloss":"c 는 보호위원회 또는 관계 중앙행정기관의 장의 권한 중 일부","kind":"prim","name":"권한일부","src":"L011357.A68.P1"}
+{"arity":1,"gloss":"위원 자리가 비어 있음","kind":"prim","name":"궐위","src":"L011357.A7_4.P2"}
+{"arity":1,"gloss":"c 는 그 밖에 개인정보 보호를 위하여 필요한 사항","kind":"ot","name":"그밖의보호필요사항","phrase":"그 밖에 개인정보 보호를 위하여 필요한 사항","src":"L011357.A9.P2.I7"}
+{"arity":2,"gloss":"불확정 개념: 급박한 이익을 위한 명백한 필요","kind":"ot","name":"급박이익명백필요","phrase":"정보주체 또는 제3자의 급박한 생명, 신체, 재산의 이익을 위하여 명백히 필요하다고 인정되는 경우","src":"L011357.A24_2.P1.I2"}
+{"arity":2,"gloss":"판결 j 는 원고 x 의 청구를 기각한 판결","kind":"prim","name":"기각판결","src":"L011357.A56"}
+{"arity":1,"gloss":"x 는 기간 (시점에서 시점까지)","kind":"prim","name":"기간","src":""}
+{"arity":2,"gloss":"e 는 연장 사유와 기간연장 사항을 신청인에게 알리는 행위","kind":"prim","name":"기간연장사유통지","src":"L011357.A44.P2"}
+{"arity":1,"gloss":"x 는 국가·지방자치단체 등의 기관","kind":"prim","name":"기관","src":""}
+{"arity":2,"gloss":"기관 b 가 자체 개인정보 보호지침 c 를 정함","kind":"prim","name":"기관자체보호지침","src":"L011357.A12.P3"}
+{"arity":2,"gloss":"e 는 주체 x 가 기본계획을 3년마다 수립하는 행위","kind":"prim","name":"기본계획수립","src":"L011357.A9.P1"}
+{"arity":2,"gloss":"e 는 해당 기관이 자기 기관의 개인정보 보호 기본계획을 수립·시행하는 행위","kind":"prim","name":"기본계획수립시행","src":"L011357.A9.P3"}
+{"arity":1,"gloss":"c 는 개인정보 보호 기술개발 지원·보급, 표준화, 전문인력 양성에 관한 사항","kind":"prim","name":"기술개발인력사항","src":"L011357.A7_8.I7"}
+{"arity":2,"gloss":"사건 e 는 피해 확산 방지·복구 기술을 지원함","kind":"prim","name":"기술지원","src":"L011357.A34.P4"}
+{"arity":2,"gloss":"e 는 보호위원회가 의결로 기피 신청 k 에 대해 한 결정","kind":"prim","name":"기피결정","src":"L011357.A7_11.P2"}
+{"arity":2,"gloss":"e 는 당사자 x 가 위원 y 에 대해 한 기피 신청","kind":"prim","name":"기피신청","src":"L011357.A7_11.P2"}
+{"arity":2,"gloss":"x 는 법률행위 y 의 기한 (장래 확실한 사실)","kind":"prim","name":"기한","src":"L001706.A152"}
+{"arity":2,"gloss":"정보 i 가 정보통신망을 통하여 공중에 노출된 상태에 있음","kind":"prim","name":"노출","src":"L011357.A34_2.P1"}
+{"arity":1,"gloss":"e 는 업무상 알게 된 개인정보를 누설하는 행위","kind":"prim","name":"누설","src":"L011357.A59.I2"}
+{"arity":2,"gloss":"단체 u 는 제51조 각 호의 요건을 갖춘 단체로서 사안 s 와 다른 단체","kind":"prim","name":"다른단체","src":"L011357.A51"}
+{"arity":2,"gloss":"법령이 정보 i 를 보존하도록 정한 경우","kind":"prim","name":"다른법령보존의무","src":"L011357.A21.P1"}
+{"arity":1,"gloss":"개인정보 i 가 다른 법령에서 수집 대상으로 명시되어 있음","kind":"prim","name":"다른법령수집명시","src":"L011357.A36.P1"}
+{"arity":1,"gloss":"x 는 다른 법률에 따라 손해배상책임 이행을 보장하는 보험·공제에 가입하거나 준비금을 적립한 개인정보처리자","kind":"prim","name":"다른법률보장보험공제","src":"L011357.A39_7.P2.I3"}
+{"arity":2,"gloss":"사건 e 로 개인정보의 처리 및 보호에 관한 다른 법률 c 가 제정 또는 개정됨","kind":"prim","name":"다른법률제정","src":"L011357.A6.P2"}
+{"arity":1,"gloss":"x 에 관하여 다른 법률에 특별한 규정이 있음","kind":"prim","name":"다른법률특별규정","src":"L011357.A6.P1"}
+{"arity":1,"gloss":"x 는 단체소송을 제기할 수 있는 단체(소비자단체 또는 비영리민간단체)","kind":"prim","name":"단체","src":"L011357.A51"}
+{"arity":1,"gloss":"e 는 법원에 권리침해 행위의 금지·중지를 구하는 소송(단체소송)","kind":"prim","name":"단체소송","src":"L011357.A51"}
+{"arity":1,"gloss":"x 는 단체소송의 소 (A51 정의어)","kind":"prim","name":"단체소송소","src":"L011357.A52.P1"}
+{"arity":1,"gloss":"단체소송의 원고 (제51조 정의어)","kind":"ext","name":"단체소송원고","see":"L011357.A51","src":""}
+{"arity":2,"gloss":"단체 u 가 사안 s 에 관하여 단체소송을 제기함","kind":"prim","name":"단체소송제기","src":"L011357.A51"}
+{"arity":1,"def":"단체(x) ∧ (소비자단체요건(x) ∨ 비영리민간단체요건(x))","gloss":"x 는 제51조 각 호 요건을 갖춘 단체","kind":"def","name":"단체소송제기가능","params":["x"],"src":"L011357.A51"}
+{"arity":1,"gloss":"x 는 제55조에 따라 법원이 결정으로 허가한 단체소송","kind":"prim","name":"단체소송허가","src":"L011357.A55"}
+{"arity":2,"gloss":"법원 x 가 사유 c 의 당부(當否)를 판단함","kind":"prim","name":"당부판단","src":"L011357.A39_3.P2"}
+{"arity":2,"gloss":"x 는 계약·소송 등 y 의 당사자","kind":"prim","name":"당사자","src":""}
+{"arity":1,"gloss":"「민사소송법」 제163조제1항의 신청을 한 당사자 모두가 동의함","kind":"prim","name":"당사자동의","src":"L011357.A39_6.P3"}
+{"arity":2,"gloss":"y 는 분쟁조정위원회 x 의 당연직위원","kind":"prim","name":"당연직위원","src":"L011357.A40.P3"}
+{"arity":2,"gloss":"x 가 그 직에서 당연 퇴직함 (사건 e: 위원이 결격 사유에 해당하게 된 때)","kind":"prim","name":"당연퇴직","src":"L011357.A7_7.P2"}
+{"arity":2,"gloss":"이용 e 가 당초 수집 목적과 합리적으로 관련됨","kind":"ot","name":"당초목적관련","phrase":"당초 수집 목적과 합리적으로 관련된 범위","src":"L011357.A15.P3"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대규모기준","src":"L011357.A20.P2","what":"처리 개인정보의 종류·규모, 종업원 수, 매출액 규모 등 기준"}
+{"arity":2,"gloss":"대리인 y 는 사건 c 에 관한 대리 업무(불만처리·피해구제, 유출 통지·신고, 자료 제출)를 맡음","kind":"prim","name":"대리업무범위","src":"L011357.A31_2.P1.I1"}
+{"arity":2,"gloss":"e 는 대리인 x 가 정보주체를 대신하여 열람등요구를 하는 행위","kind":"prim","name":"대리요구","src":"L011357.A38.P1"}
+{"arity":2,"gloss":"x 는 y (본인) 의 대리인","kind":"prim","name":"대리인","src":"L001706.A114"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령감독방법","src":"L011357.A26.P4","what":"처리 현황 점검 등 수탁자 감독 방법"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령고지방법","src":"L011357.A26.P3","what":"위탁 업무 내용·수탁자 고지 방법"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령공공기관단체","src":"L011357.A39_7.P2.I1","what":"조치 면제 대상 공공기관·비영리법인·단체의 범위"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령기준해당","src":"L011357.A39_7.P1","what":"매출액·개인정보 보유 규모 등에 따른 조치 의무 대상 기준"}
+{"arity":2,"instrument":"대통령령","kind":"delegated","name":"대통령령동의생략제공","src":"L011357.A17.P4","what":"당초 수집 목적과 합리적으로 관련된 범위에서 정보주체 동의 없이 제공할 수 있는 요건과 방법"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령방법","src":"L011357.A26.P2","what":"위탁 업무 내용·수탁자 공개 방법"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령사건","src":"L011357.A49.P1","what":"집단분쟁조정 대상이 되는 사건의 범위"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령사항","src":"L011357.A28_4.P1","what":"안전성 확보 조치의 구체적 방법 (제28조의4제1항)"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령전문기관지정방법","src":"L011357.A62.P2","what":"전문기관 지정의 방법과 기준"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령제3항요건","src":"L011357.A15.P3","what":"제3항 이용의 세부 요건과 방법"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"대통령령직","src":"L011357.A7_6.P1.I3","what":"제1항 제3호의 그 밖에 대통령령으로 정하는 직"}
+{"arity":2,"gloss":"x 가 보호위원회 y 를 대표한다","kind":"prim","name":"대표","src":"L011357.A7_3.P1"}
+{"arity":3,"gloss":"e 는 분쟁조정위원회 x 가 사건 k 의 당사자 y 를 공동 이익의 대표당사자로 의결 선임하는 행위","kind":"prim","name":"대표당사자선임","src":"L011357.A49.P4"}
+{"arity":2,"gloss":"x 는 법인 y 의 대표자","kind":"prim","name":"대표자","src":"L011357.A74.P1"}
+{"arity":3,"gloss":"x 가 y 의 직무를 대행한다 (z 는 사유)","kind":"prim","name":"대행","src":"L011357.A7_3.P2"}
+{"arity":2,"gloss":"x 가 보호책임자 y 의 독립적 업무 수행을 보장함","kind":"prim","name":"독립수행보장","src":"L011357.A31.P7"}
+{"arity":1,"gloss":"이전 국가·국제기구가 이 법과 실질적으로 동등한 보호 수준을 가짐","kind":"prim","name":"동등보호수준","src":"L011357.A28_8.P1.I5"}
+{"arity":2,"gloss":"촬영 e 가 제15조제1항 각 호 사유에 해당함","kind":"prim","name":"동의또는법정사유","src":"L011357.A25_2.P1.I1"}
+{"arity":2,"gloss":"e 는 정보주체 y 의 동의를 받아 정보 i 를 수집하는 행위","kind":"prim","name":"동의받은수집","src":"L011357.A16.P2"}
+{"arity":2,"gloss":"x 가 정보 i 에 대해 정보주체 y 의 동의를 받아야 함","kind":"prim","name":"동의받음","src":"L011357.A15.P2"}
+{"arity":2,"gloss":"동의 e 가 서면(전자문서 포함)으로 받는 것","kind":"prim","name":"동의방식서면","src":"L011357.A22.P2"}
+{"arity":2,"gloss":"c 는 정보주체의 동의를 받는 사항 (동의 사항)","kind":"prim","name":"동의사항","src":"L011357.A22.P1"}
+{"arity":1,"gloss":"x 는 처리에 관한 동의 여부·범위를 선택하고 결정할 권리","kind":"prim","name":"동의선택결정권","src":"L011357.A4.I2"}
+{"arity":2,"gloss":"정보주체 y 의 동의 없이 처리 행위 e 가 이루어짐","kind":"prim","name":"동의없음","src":"L011357.A28_2.P1"}
+{"arity":2,"gloss":"정보 i 는 정보주체 동의 없이 처리할 수 있는 개인정보","kind":"prim","name":"동의없이처리가능","src":"L011357.A22.P3"}
+{"arity":2,"gloss":"x 가 정보 i 에 대한 처리 동의를 철회함","kind":"prim","name":"동의철회","src":"L011357.A37.P1"}
+{"arity":2,"gloss":"정보주체가 정보 i 에 대해 동의를 철회한 상태","kind":"prim","name":"동의철회후","src":"L011357.A37.P3"}
+{"arity":2,"gloss":"e 는 법정대리인이 동의하였는지를 확인하는 행위","kind":"prim","name":"동의확인","src":"L011357.A22_2.P1"}
+{"arity":2,"gloss":"사안 s 와 사안 t 는 동일하다","kind":"prim","name":"동일사안","src":"L011357.A56"}
+{"arity":1,"gloss":"x 는 법률상 또는 사실상 동일한 침해를 입은 100명 이상의 정보주체로부터 단체소송 제기를 요청받음","kind":"prim","name":"동일침해정보주체요청","src":"L011357.A51.I2.S1"}
+{"arity":2,"gloss":"사건 e 는 주체 x 가 개인정보파일 f 의 사항을 보호위원회에 등록함","kind":"prim","name":"등록","src":"L011357.A32.P1"}
+{"arity":2,"gloss":"c 는 파일 f 의 등록 사항 중 하나","kind":"prim","name":"등록사항","src":"L011357.A32.P1.I1"}
+{"arity":1,"gloss":"x 는 소비자기본법 제29조에 따라 공정거래위원회에 등록한 소비자단체","kind":"prim","name":"등록소비자단체","src":"L001589.A29"}
+{"arity":1,"gloss":"x 가 소비자기본법 제29조에 따른 등록 후 3년이 경과","kind":"prim","name":"등록후삼년경과","src":"L011357.A51.I1.S3"}
+{"arity":2,"gloss":"사건 e 에서 행위자가 x 를 면직","kind":"prim","name":"면직","src":"L011357.A7_5.P1"}
+{"arity":1,"gloss":"x 에 대해 면책불허가 결정 또는 면책 취소가 확정됨","kind":"prim","name":"면책불허가취소확정","src":"L011357.A7_7.P2"}
+{"arity":1,"gloss":"x 는 명령 (재판장·수명법관 등의 재판)","kind":"prim","name":"명령","src":"L001700.A221"}
+{"arity":2,"gloss":"사건 a(명령 수령)부터 e(이의제기)까지 7일 이내","kind":"timely","name":"명령받은날부터7일이내","phrase":"명령을 받은 날부터 7일 이내에","src":"L011357.A28_9.P2"}
+{"arity":1,"gloss":"법인 y 의 명칭","kind":"prim","name":"명칭","src":"L011357.A31_2.P4.I1"}
+{"arity":1,"kind":"ot","name":"명확알기쉬움","phrase":"이해하기 쉬운 양식과 명확하고 알기 쉬운 언어","src":"L011357.A22_2.P3"}
+{"arity":2,"gloss":"정보주체 y 가 사항 c 를 명확히 인지할 수 있도록 함","kind":"prim","name":"명확인지","src":"L011357.A22.P1"}
+{"arity":2,"gloss":"사건 e 가 내용 c 를 보호위원회 고시 방법으로 명확히 표시","kind":"prim","name":"명확표시","src":"L011357.A22.P2"}
+{"arity":2,"gloss":"x 가 목적 p 를 명확하게 함","kind":"prim","name":"명확하다","src":"L011357.A3.P1"}
+{"arity":2,"gloss":"x 의 목적이 y 이다","kind":"prim","name":"목적","src":"L011357.A1"}
+{"arity":2,"kind":"ot","name":"목적달성불가","phrase":"명백히 불가능하다고 판단되는 경우 (중대한 사정 변경)","src":"L011357.A28_14.P1.I5"}
+{"arity":2,"kind":"ot","name":"목적범위적합","phrase":"목적에 필요한 범위에서 적합하게","src":"L011357.A3.P2"}
+{"arity":2,"gloss":"c 는 정보 i 를 제공받은 목적 밖의 용도","kind":"prim","name":"목적외용도","src":"L011357.A19"}
+{"arity":3,"gloss":"사건 e 로 x 가 비밀 c 를 직무상 목적 외의 용도로 이용함","kind":"prim","name":"목적외이용","src":"L011357.A60"}
+{"arity":2,"gloss":"x 가 정보 i 를 목적 외 용도로 활용함","kind":"prim","name":"목적외활용","src":"L011357.A3.P2"}
+{"arity":1,"gloss":"x 는 몰수 (부가형)","kind":"prim","name":"몰수","src":"L001692.A41"}
+{"arity":1,"gloss":"c 를 몰수할 수 있을 때","kind":"prim","name":"몰수가능","src":"L011357.A74_2"}
+{"arity":3,"gloss":"x 가 권한 없이 다른 사람 y 가 정보 i 를 이용하도록 제공함","kind":"prim","name":"무권한제공","src":"L011357.A59.I2"}
+{"arity":3,"gloss":"x 가 정당한 권한 없이 또는 허용된 권한을 초과하여 정보 i 를 이용·훼손·멸실·변경·위조·유출함","kind":"prim","name":"무권한침해","src":"L011357.A59.I3"}
+{"arity":1,"gloss":"x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)","kind":"prim","name":"문서","src":""}
+{"arity":1,"gloss":"위원회가 미리 정한 위원 x","kind":"prim","name":"미리정함","src":"L011357.A7_3.P2"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"민감","src":"L011357.A23.P1","what":"사상·신념 등 사생활을 현저히 침해할 우려가 있는 정보의 범위"}
+{"arity":1,"def":"개인정보(x) ∧ 민감(x)","gloss":"x 는 민감정보 (대통령령으로 정하는 정보)","kind":"def","name":"민감정보","params":["x"],"src":"L011357.A23.P1"}
+{"arity":2,"gloss":"사건 e 는 정보 i 에 대해 15조②·17조② 사항을 알리고 별도 동의를 받은 처리 허용","kind":"prim","name":"민감정보처리허용","src":"L011357.A23.P1.I1"}
+{"arity":2,"gloss":"전문기관의 장이 반출 사건 e 를 승인함","kind":"prim","name":"반출승인","src":"L011357.A28_3.P2"}
+{"arity":2,"gloss":"정보 i 를 가명정보 또는 제58조의2 해당 정보로 처리함","kind":"prim","name":"반출전처리","src":"L011357.A28_3.P2"}
+{"arity":2,"gloss":"x 가 회의 y 에서 발언한다","kind":"prim","name":"발언","src":"L011357.A7_3.P4"}
+{"arity":2,"gloss":"e 는 처리자 x 가 방법과 절차 c 를 정보주체가 알 수 있도록 공개하는 행위","kind":"prim","name":"방법절차공개","src":"L011357.A38.P4"}
+{"arity":2,"gloss":"e 는 처리자 x 가 열람등요구의 구체적 방법과 절차 c 를 마련하는 행위","kind":"prim","name":"방법절차마련","src":"L011357.A38.P4"}
+{"arity":1,"gloss":"e 는 폐해를 방지하는 행위","kind":"prim","name":"방지","src":"L011357.A5.P1"}
+{"arity":2,"gloss":"e 는 처리방침을 정보주체가 쉽게 확인할 수 있도록 공개하는 행위","kind":"prim","name":"방침공개","src":"L011357.A30.P2"}
+{"arity":2,"gloss":"e 는 처리방침을 수립하거나 변경하는 행위","kind":"prim","name":"방침수립변경","src":"L011357.A30.P2"}
+{"arity":1,"gloss":"해당 조문의 벌금형을 과함","kind":"prim","name":"벌금형과","src":"L011357.A74.P2"}
+{"arity":1,"gloss":"몰수·추징을 다른 벌칙에 부가하여 과함","kind":"prim","name":"벌칙부가","src":"L011357.A74_2"}
+{"arity":1,"gloss":"x 는 조세·관세 범칙행위 조사 사항을 기록한 파일","kind":"prim","name":"범칙조사파일","src":"L011357.A32.P2.I3"}
+{"arity":1,"gloss":"x 는 이 법","kind":"prim","name":"법","src":"L011357.A1"}
+{"arity":1,"gloss":"c 는 이 법 및 다른 법령에 따라 보호위원회 사무로 규정된 사항","kind":"prim","name":"법규정사무사항","src":"L011357.A7_8.I8"}
+{"arity":1,"gloss":"x 는 법령 (헌법·법률·명령·규칙·조례 …)","kind":"prim","name":"법령","src":""}
+{"arity":1,"gloss":"c 는 개인정보 보호 관련 법령의 개선에 관한 사항","kind":"prim","name":"법령개선사항","src":"L011357.A7_8.I1"}
+{"arity":2,"gloss":"법령 e 가 정보 i 의 주민등록번호 처리를 구체적으로 요구·허용함","kind":"prim","name":"법령주민등록처리요구","src":"L011357.A24_2.P1.I1"}
+{"arity":1,"gloss":"x 는 국회가 의결한 법률","kind":"prim","name":"법률","src":"L001444.A52"}
+{"arity":2,"gloss":"x 가 법률과 양심에 따라 직무 c 를 독립적으로 수행","kind":"prim","name":"법률양심독립수행","src":"L011357.A7_5.P2"}
+{"arity":1,"gloss":"x 는 법원 (사법권을 행사하는 기관 또는 재판부)","kind":"prim","name":"법원","src":"L001444.A101"}
+{"arity":1,"gloss":"x 는 법원사무관·법원주사·법원주사보·법원서기","kind":"prim","name":"법원사무관등","src":"L001700.A40"}
+{"arity":1,"gloss":"x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)","kind":"prim","name":"법인","src":"L001706.A31"}
+{"arity":2,"gloss":"e 는 아동의 법정대리인 x 가 아동 y 의 개인정보 열람등요구를 하는 행위","kind":"prim","name":"법정대리요구","src":"L011357.A38.P2"}
+{"arity":2,"gloss":"x 는 y 의 법정대리인 (친권자·후견인 등 법률이 정한 대리인)","kind":"prim","name":"법정대리인","src":"L001706.A5"}
+{"arity":2,"gloss":"e 는 아동 y 에 대한 법정대리인의 동의 행위","kind":"prim","name":"법정동의","src":"L011357.A22_2.P1"}
+{"arity":2,"gloss":"사건 k 가 제2항 각 호 사항의 변경임","kind":"prim","name":"변경","src":"L011357.A15.P2"}
+{"arity":1,"gloss":"x 는 변호사","kind":"prim","name":"변호사","src":"L001700.A87"}
+{"arity":2,"gloss":"정보주체 y 로부터 정보 i 에 대한 별도 동의를 받음","kind":"prim","name":"별도동의","src":"L011357.A19.I1"}
+{"arity":2,"gloss":"x 가 사항 y 를 보고한다","kind":"prim","name":"보고","src":"L011357.A7_3.P3"}
+{"arity":1,"gloss":"c 는 연차보고서에 포함되어야 하는 내용 항목","kind":"prim","name":"보고대상내용","src":"L011357.A67.P2"}
+{"arity":2,"gloss":"사건 e 는 보호위원회가 국회에 보고서를 제출하는 행위; 상대방=국회, 대상=보고서","kind":"prim","name":"보고서제출","src":"L011357.A67.P1"}
+{"arity":2,"gloss":"보고서 r 에 내용 c 가 포함됨","kind":"prim","name":"보고서포함","src":"L011357.A67.P2"}
+{"arity":3,"gloss":"e 는 분쟁조정위원회 x 가 개인정보처리자 y 에게 보상계획서를 제출하도록 권고하는 행위 (수락 사건 k)","kind":"prim","name":"보상계획서제출권고","src":"L011357.A49.P5"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"보유규모기준","src":"","what":"이사회 의결·신고 의무 대상 기준 (매출액, 개인정보 보유 규모)"}
+{"arity":1,"gloss":"e 는 개인정보의 보유기간이 경과한 상태(사건)","kind":"prim","name":"보유기간경과","src":"L011357.A21.P1"}
+{"arity":2,"gloss":"법원이 x 에 대해 민사집행법 제4편의 보전처분을 함 (행위 주체 x, 대상 y)","kind":"prim","name":"보전처분","src":"L009290"}
+{"arity":1,"gloss":"x 는 개인정보 보호의 날을 지정하는 주체","kind":"prim","name":"보호날지정","src":"L011357.A13_2.P1"}
+{"arity":2,"gloss":"c 는 개인정보의 보호 및 침해 방지를 위하여 필요한 조치","kind":"prim","name":"보호방지조치","src":"L011357.A64.P1.I3"}
+{"arity":2,"gloss":"이전받는 자나 국가·국제기구가 정보 i 를 적정하게 보호하지 아니하여 정보주체에게 피해 또는 현저한 우려가 있음","kind":"ot","name":"보호수준미달위험","phrase":"정보주체에게 피해가 발생하거나 발생할 우려가 현저한 경우","src":"L011357.A28_9.P1.I2"}
+{"arity":1,"gloss":"x 는 개인정보 보호수준 평가 대상 기관의 평가 대상이 됨","kind":"prim","name":"보호수준평가","src":"L011357.A11_2.P1"}
+{"arity":1,"gloss":"x 는 개인정보 보호위원회 (국무총리 소속, 독립 수행)","kind":"prim","name":"보호위원회","src":"L011357.A7.P1"}
+{"arity":2,"gloss":"e 는 보호위원회가 시책 s 를 마련하는 사건","kind":"prim","name":"보호위원회시책마련","src":"L011357.A13"}
+{"arity":1,"gloss":"x 는 보호위원회 위원장","kind":"prim","name":"보호위원회위원장","src":"L011357.A7_2"}
+{"arity":1,"gloss":"이전받는 자 x 가 제32조의2 개인정보 보호 인증 등 보호위원회 고시 인증을 받음","kind":"prim","name":"보호인증","src":"L011357.A28_8.P1.I4"}
+{"arity":2,"gloss":"사건 e 는 개인정보 보호의 날이 포함된 주간에 실시되는 보호 문화 확산 행사이고 행위자는 x","kind":"prim","name":"보호주간행사","src":"L011357.A13_2.P2"}
+{"arity":2,"gloss":"x 가 대상 c 에 해당하는 보호지침을 정함","kind":"prim","name":"보호지침수립","src":"L011357.A12.P1"}
+{"arity":2,"gloss":"기관 b 가 보호지침 c 를 시행함","kind":"prim","name":"보호지침시행","src":"L011357.A12.P3"}
+{"arity":2,"gloss":"x 가 보호책임자 지정·변경·해제 사항을 보호위원회에 신고함","kind":"prim","name":"보호책임자신고","src":"L011357.A31.P3.I2"}
+{"arity":2,"gloss":"x 가 제4항 각 호의 업무 c 를 수행함","kind":"prim","name":"보호책임자업무","src":"L011357.A31.P4"}
+{"arity":2,"gloss":"c 는 개인정보 처리 실태의 개선","kind":"prim","name":"보호처리실태개선","src":"L011357.A61.P2"}
+{"arity":2,"gloss":"파기 후 정보 i 가 복구 또는 재생될 수 있는 상태","kind":"prim","name":"복구재생가능","src":"L011357.A21.P2"}
+{"arity":2,"gloss":"사건 e 는 x 가 개인정보 i 를 복구·재생되지 아니하도록 조치한 행위","kind":"prim","name":"복구재생불가조치","src":"L011357.A36.P3"}
+{"arity":2,"gloss":"x 가 정보 i 를 이전 당시의 본래 목적으로 이용함","kind":"prim","name":"본래목적이용","src":"L011357.A27.P3"}
+{"arity":2,"gloss":"x 가 정보 i 를 이전 당시의 본래 목적으로 제3자에게 제공함","kind":"prim","name":"본래목적제공","src":"L011357.A27.P3"}
+{"arity":2,"gloss":"정보 i 가 정보주체 x 본인에 관한 개인정보","kind":"prim","name":"본인관련정보","src":"L011357.A35_2.P1.I1"}
+{"arity":1,"kind":"ot","name":"본인여부미확인","phrase":"정보주체의 본인 여부가 확인되지 아니하는 경우","src":"L011357.A35_2.P6"}
+{"arity":1,"gloss":"부득이한 사유 (불확정)","kind":"ot","name":"부득이사유","phrase":"부득이한 사유","src":"L011357.A7_3.P2"}
+{"arity":1,"kind":"ot","name":"부득이사정","phrase":"부득이한 사정","src":"L011357.A44.P1"}
+{"arity":1,"kind":"ot","name":"부득이한사정","phrase":"부득이한 사정이 있는 경우","src":"L011357.A49.P7"}
+{"arity":2,"gloss":"신고센터 x 가 제1·2호 업무에 딸린 업무를 수행한다","kind":"prim","name":"부수업무","src":"L011357.A62.P3.I3"}
+{"arity":1,"gloss":"x 는 보호위원회 부위원장","kind":"prim","name":"부위원장","src":"L011357.A7_3.P2"}
+{"arity":1,"kind":"ot","name":"부정목적신청","phrase":"부정한 목적으로 조정이 신청됨","src":"L011357.A48.P1"}
+{"arity":1,"gloss":"x 가 사정을 알면서 영리 또는 부정한 목적으로 개인정보를 제공받은 자","kind":"prim","name":"부정목적제공받은자","src":"L011357.A72.I2"}
+{"arity":2,"gloss":"x 가 거짓 또는 부정한 방법을 사용함 (사건 k)","kind":"prim","name":"부정방법","src":"L011357.A28_14.P1.I1"}
+{"arity":1,"gloss":"x 가 거짓이나 부정한 수단·방법으로 개인정보를 취득하거나 처리 동의를 받은 자","kind":"prim","name":"부정수단취득자","src":"L011357.A72.I2"}
+{"arity":2,"gloss":"x 가 거짓이나 부정한 방법으로 인증 e 를 받음","kind":"prim","name":"부정인증","src":"L011357.A32_2.P3.I1"}
+{"arity":2,"gloss":"x 가 거짓이나 부정한 수단·방법으로 정보 i 를 취득함","kind":"prim","name":"부정취득","src":"L011357.A70.I2"}
+{"arity":2,"gloss":"정보 i 를 다른 개인정보와 분리하여 저장·관리하는 조치","kind":"prim","name":"분리저장","src":"L011357.A21.P3"}
+{"arity":2,"gloss":"정보 i 가 수집 정보를 기초로 분석·가공하여 별도 생성된 정보","kind":"prim","name":"분석가공생성","src":"L011357.A35_2.P1.I2"}
+{"arity":1,"gloss":"x 는 분쟁조정의 당사자","kind":"prim","name":"분쟁당사자","src":"L011357.A45.P1"}
+{"arity":1,"gloss":"개인정보에 관한 분쟁의 조정","kind":"prim","name":"분쟁조정","src":"L011357.A40.P1"}
+{"arity":2,"gloss":"개인정보처리자 y 가 집단분쟁조정을 거부하거나 결과를 수락하지 아니함","kind":"prim","name":"분쟁조정거부","src":"L011357.A51"}
+{"arity":2,"gloss":"사무 s 는 분쟁 접수·사실 확인 등 분쟁조정 사무","kind":"prim","name":"분쟁조정사무","src":"L011357.A40.P8"}
+{"arity":1,"gloss":"k 는 개인정보와 관련한 분쟁의 조정 신청","kind":"prim","name":"분쟁조정신청","src":"L011357.A43.P1"}
+{"arity":2,"gloss":"e 는 분쟁조정위원회 x 가 신청 k 를 받은 사건(날짜 a 에 시작)","kind":"prim","name":"분쟁조정신청받음","src":"L011357.A44.P1"}
+{"arity":2,"gloss":"사건 a 는 분쟁조정위원회가 신청 e 를 받음","kind":"prim","name":"분쟁조정신청접수","src":"L011357.A46"}
+{"arity":1,"gloss":"x 는 개인정보 분쟁조정위원회","kind":"prim","name":"분쟁조정위원회","src":"L011357.A40.P1"}
+{"arity":1,"gloss":"x 는 제2항에 따른 분쟁조정 통지를 받은 개인정보처리자","kind":"prim","name":"분쟁조정통지받음","src":"L011357.A43.P3"}
+{"arity":2,"gloss":"x 가 보호책임자 y 에게 정당한 이유 없이 불이익을 주거나 받게 함","kind":"prim","name":"불이익금지","src":"L011357.A31.P7"}
+{"arity":1,"gloss":"i 가 처리 목적상 불필요하게 된 상태","kind":"prim","name":"불필요","src":"L011357.A21.P1"}
+{"arity":1,"gloss":"x 는 직무상 알게 된 비밀","kind":"prim","name":"비밀","src":"L011357.A60"}
+{"arity":2,"gloss":"사건 a 에 대하여 기간 내에 비밀유지명령 신청이 이루어짐","kind":"prim","name":"비밀유지명령신청","src":"L011357.A39_6.P2"}
+{"arity":1,"gloss":"x 는 비밀유지명령이 내려졌으나 모든 비밀유지명령이 취소되지 않은 소송","kind":"prim","name":"비밀유지명령취소소송","src":"L011357.A39_6.P1"}
+{"arity":1,"gloss":"x 는 다른 법령에 따라 비밀로 분류된 파일","kind":"prim","name":"비밀파일","src":"L011357.A32.P2.I5"}
+{"arity":1,"gloss":"x 는 비영리민간단체 지원법 제2조의 비영리민간단체","kind":"prim","name":"비영리민간단체","src":"L002031.A2"}
+{"arity":1,"def":"비영리민간단체(x) ∧ 동일침해정보주체요청(x) ∧ 정관개인정보보호명시활동(x) ∧ 상시구성원오천명이상(x) ∧ 중앙행정기관등록(x)","gloss":"제51조제2호 요건","kind":"def","name":"비영리민간단체요건","params":["x"],"src":"L011357.A51.I2"}
+{"arity":2,"gloss":"사건 e 는 전문기관이 정보주체로부터 업무 수행 비용 c 를 받음","kind":"prim","name":"비용수령","src":"L011357.A35_3.P7"}
+{"arity":1,"gloss":"x 는 소송·수사 사건","kind":"prim","name":"사건","src":"L001700.A2"}
+{"arity":1,"gloss":"x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)","kind":"prim","name":"사람","src":"L001706.A3"}
+{"arity":1,"gloss":"y 는 사람 또는 그 사람과 관련된 사물의 영상","kind":"prim","name":"사람영상","src":"L011357.A25_2.P1"}
+{"arity":1,"gloss":"x 는 보호위원회의 사무처","kind":"prim","name":"사무처","src":"L011357.A7_13"}
+{"arity":2,"gloss":"x 는 보호위원회, y 는 사무처를 두는 근거가 되는 사무 — 사무처를 둔다","kind":"prim","name":"사무처두기","src":"L011357.A7_13"}
+{"arity":2,"gloss":"정보 i 의 공개로 사생활 침해 위험이 있음","kind":"ot","name":"사생활침해위험","phrase":"사생활 침해의 위험성이 있다고 판단하는","src":"L011357.A23.P3"}
+{"arity":1,"gloss":"x 는 목욕실·화장실 등 사생활을 현저히 침해할 우려가 있는 장소","kind":"prim","name":"사생활침해장소","src":"L011357.A25_2.P2"}
+{"arity":2,"gloss":"x 가 정보 i 처리 시 사생활 침해를 최소화함","kind":"prim","name":"사생활침해최소화","src":"L011357.A3.P6"}
+{"arity":2,"gloss":"신고센터 x 가 사실을 조사·확인하고 관계자 의견을 청취한다","kind":"prim","name":"사실조사확인","src":"L011357.A62.P3.I2"}
+{"arity":1,"gloss":"x 는 단체소송의 대상이 된 사안","kind":"prim","name":"사안","src":"L011357.A56"}
+{"arity":1,"gloss":"x 는 개인정보처리자의 사업주 또는 대표자","kind":"prim","name":"사업주대표자","src":"L011357.A31.P2"}
+{"arity":2,"gloss":"x 는 법인 또는 개인 y 의 사용인이나 종업원","kind":"prim","name":"사용인","src":"L011357.A74.P1"}
+{"arity":2,"kind":"ot","name":"사유부합아님","phrase":"제39조의4제2항 각 호의 사유에 부합하지 아니하는 사실이나 사정","src":"L011357.A39_5.P1"}
+{"arity":2,"gloss":"사유 s 가 소멸함 (정보 i 에 관하여)","kind":"prim","name":"사유소멸","src":"L011357.A35.P3"}
+{"arity":3,"gloss":"x 가 정보주체 y 에게 조치 불이행 사유를 알림","kind":"prim","name":"사유통지","src":"L011357.A37.P4"}
+{"arity":2,"gloss":"x 는 사유 y(제1항 각 호)에 해당한다","kind":"prim","name":"사유해당","src":"L011357.A7_11.P1"}
+{"arity":1,"gloss":"제2항 각 호의 사항 s 가 변경됨","kind":"prim","name":"사항변경","src":"L011357.A28_8.P3"}
+{"arity":1,"gloss":"e 는 인증 실효성 유지를 위한 사후관리 행위","kind":"prim","name":"사후관리","src":"L011357.A32_2.P4"}
+{"arity":2,"gloss":"x 가 사후관리 e 를 거부 또는 방해함","kind":"prim","name":"사후관리거부방해","src":"L011357.A32_2.P3.I2"}
+{"arity":2,"gloss":"보호위원회 x 가 연 1회 이상 사후관리 e 를 실시","kind":"prim","name":"사후관리실시","src":"L011357.A32_2.P4"}
+{"arity":2,"gloss":"사건 e 는 x 가 개인정보 i 를 삭제한 행위","kind":"prim","name":"삭제사건","src":"L011357.A36.P3"}
+{"arity":2,"gloss":"사건 e 는 정보 i 를 삭제하거나 차단하는 행위","kind":"prim","name":"삭제차단","src":"L011357.A34_2.P2"}
+{"arity":2,"gloss":"y 가 위반 방지를 위해 업무에 관하여 상당한 주의와 감독을 게을리하지 않음","kind":"ot","name":"상당한주의감독","phrase":"상당한 주의와 감독을 게을리하지 아니한 경우","src":"L011357.A74.P1"}
+{"arity":1,"gloss":"x 의 상시 구성원수가 5천명 이상","kind":"prim","name":"상시구성원오천명이상","src":"L011357.A51.I2.S3"}
+{"arity":2,"gloss":"x 가 국가 y 의 수준에 상응하는 제한을 함","kind":"prim","name":"상응제한","src":"L011357.A28_10"}
+{"arity":2,"gloss":"판결 j 가 확정된 후 사안 s 와 관련하여 새로운 증거 v 가 나타남","kind":"prim","name":"새증거출현","src":"L011357.A56.I1"}
+{"arity":1,"gloss":"x 는 선거관리위원회","kind":"prim","name":"선거관리위원회","src":"L001444.A114"}
+{"arity":2,"gloss":"x 가 형 c 를 선고받음","kind":"prim","name":"선고받음","src":"L011357.A41"}
+{"arity":2,"gloss":"정보주체 y 가 사항 c 를 선택적으로 동의할 수 있음","kind":"prim","name":"선택동의","src":"L011357.A22.P5"}
+{"arity":2,"gloss":"y 가 최소한 정보 외 수집에 동의하지 않음","kind":"prim","name":"선택동의거부","src":"L011357.A16.P3"}
+{"arity":2,"gloss":"c 는 필요한 최소한 정보 외 수집에 동의하지 않을 수 있다는 사실","kind":"prim","name":"선택사실","src":"L011357.A16.P2"}
+{"arity":2,"gloss":"법인 y 는 개인정보처리자 x 가 설립한 국내 법인","kind":"prim","name":"설립국내법인","src":"L011357.A31_2.P2.I1"}
+{"arity":1,"gloss":"개체 y 의 성명 (법인의 경우 명칭 및 대표자 성명)","kind":"prim","name":"성명","src":"L011357.A31_2.P4.I1"}
+{"arity":1,"gloss":"x 가 성실하게 노력함","kind":"prim","name":"성실노력","src":"L011357.A11_2.P4"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"세부동의방법","src":"L011357.A22.P7","what":"정보주체의 동의를 받는 세부적인 방법 (수집매체 고려)"}
+{"arity":1,"gloss":"x 는 소 (원고가 법원에 심판을 구하는 신청)","kind":"prim","name":"소","src":"L001700.A248"}
+{"arity":2,"gloss":"y 는 기관 x 의 소관 공공기관","kind":"prim","name":"소관공공기관","src":"L011357.A64.P2"}
+{"arity":2,"gloss":"사건 e: 관계 중앙행정기관의 장 x 가 소관 법률에 따라 권고함","kind":"prim","name":"소관법률권고","src":"L011357.A61.P3"}
+{"arity":2,"gloss":"x 가 소관 분야의 보호지침 c 를 정함 (표준지침에 따름)","kind":"prim","name":"소관보호지침수립","src":"L011357.A12.P2"}
+{"arity":2,"gloss":"x 는 기관 b 의 소관 사무 항목 c 를 가짐","kind":"prim","name":"소관사무","src":"L011357.A7_8"}
+{"arity":2,"gloss":"사건 e 는 주체 x 의 소관 업무 수행과 관련된 것","kind":"prim","name":"소관업무","src":"L011357.A50_2"}
+{"arity":2,"gloss":"사건 e 로 사유 s 를 소명함","kind":"prim","name":"소명","src":"L011357.A45.P2"}
+{"arity":2,"gloss":"d 는 소제기단체가 제51조 요건을 갖추었음을 소명하는 자료","kind":"prim","name":"소명자료","src":"L011357.A54.P2.I1"}
+{"arity":1,"def":"등록소비자단체(x) ∧ 정관상정보주체권익증진(x) ∧ 정회원천명이상(x) ∧ 등록후삼년경과(x)","gloss":"제51조제1호 요건","kind":"def","name":"소비자단체요건","params":["x"],"src":"L011357.A51.I1"}
+{"arity":2,"gloss":"x 가 소상공인 y 에게 개인정보 처리를 위탁함","kind":"prim","name":"소상공인위탁자","src":"L011357.A39_7.P2.I2"}
+{"arity":2,"gloss":"y 는 기관 x 의 소속 기관","kind":"prim","name":"소속기관","src":"L011357.A64.P2"}
+{"arity":1,"gloss":"x 는 소송 (소송절차)","kind":"prim","name":"소송","src":""}
+{"arity":3,"gloss":"x 가 사건 e 로 y 를 소송대리인으로 선임한다 (x=원고, y=변호사)","kind":"prim","name":"소송대리인선임","src":"L011357.A53"}
+{"arity":1,"gloss":"x 는 소송허가신청서 (제54조 각 호 사항을 기재한 서면)","kind":"prim","name":"소송허가신청서","src":"L011357.A54.P1"}
+{"arity":2,"gloss":"e 는 단체 x 가 소장과 함께 소송허가신청서를 법원에 제출하는 사건","kind":"prim","name":"소송허가신청서제출","src":"L011357.A54.P1"}
+{"arity":1,"gloss":"x 는 3명의 위원으로 구성된 소위원회","kind":"prim","name":"소위원회구성","src":"L011357.A7_12.P2"}
+{"arity":2,"gloss":"회의 e 는 구성위원 전원 출석과 출석위원 전원 찬성으로 의결됨 (x 는 소위원회)","kind":"prim","name":"소위원회의결","src":"L011357.A7_12.P4"}
+{"arity":1,"gloss":"e 는 소위원회의 회의","kind":"prim","name":"소위원회회의","src":"L011357.A7_12.P4"}
+{"arity":2,"gloss":"e 는 단체 x 가 소장을 제출하는 사건","kind":"prim","name":"소장제출","src":"L011357.A54.P1"}
+{"arity":2,"gloss":"e 는 정보주체 y 가 법원에 소를 제기하는 행위 (사건 k)","kind":"prim","name":"소제기","src":"L011357.A49.P6"}
+{"arity":2,"gloss":"x 는 제51조 각 호의 어느 하나에 해당하는 요건을 갖춘 단체","kind":"prim","name":"소제기단체요건충족","src":"L011357.A54.P2.I1"}
+{"arity":2,"gloss":"x 가 손해배상책임 이행을 위하여 보험·공제 가입 또는 준비금 적립 등 조치 c 를 함","kind":"prim","name":"손해배상조치","src":"L011357.A39_7.P1"}
+{"arity":1,"gloss":"x 는 이 법을 위반한 행위로 인한 손해배상청구소송","kind":"prim","name":"손해배상청구소송","src":"L011357.A39_3.P1"}
+{"arity":2,"gloss":"사건 e 로 손해액 금액을 인정함","kind":"ot","name":"손해액인정","phrase":"상당한 손해액","src":"L011357.A39_2.P2"}
+{"arity":1,"gloss":"x 는 송달","kind":"prim","name":"송달","src":"L001700.A174"}
+{"arity":1,"gloss":"x 는 범죄 수사·형 집행 등 사항을 기록한 파일","kind":"prim","name":"수사형집행파일","src":"L011357.A32.P2.I2"}
+{"arity":3,"gloss":"e 는 처리자 x 가 요구자 y 에게 수수료 c 를 청구하는 행위","kind":"prim","name":"수수료청구","src":"L011357.A38.P3"}
+{"arity":2,"gloss":"x 가 정보 i 를 수집할 수 있음 (허용)","kind":"prim","name":"수집가능","src":"L011357.A15.P1"}
+{"arity":2,"gloss":"목적 c 는 정보 i 를 수집하는 목적","kind":"prim","name":"수집목적","src":"L011357.A16.P1"}
+{"arity":2,"gloss":"방법절차 c 가 해당 개인정보의 수집 방법·절차보다 어렵지 아니함","kind":"prim","name":"수집보다어렵지않음","src":"L011357.A38.P4"}
+{"arity":2,"gloss":"c 는 정보 i 의 수집 출처 사항","kind":"prim","name":"수집출처","src":"L011357.A20.P1.I1"}
+{"arity":3,"gloss":"x 가 위탁 업무 내용과 수탁자 b 를 정보주체가 쉽게 확인하도록 공개함","kind":"prim","name":"수탁공개","src":"L011357.A26.P2"}
+{"arity":2,"gloss":"위탁 업무 내용이나 수탁자가 변경됨","kind":"prim","name":"수탁변경","src":"L011357.A26.P3"}
+{"arity":3,"gloss":"x 가 위탁 업무 내용과 수탁자를 정보주체에게 알림","kind":"prim","name":"수탁사항고지","src":"L011357.A26.P3"}
+{"arity":2,"gloss":"b 는 x 로부터 개인정보 처리 업무를 위탁받은 자(재위탁 포함)","kind":"prim","name":"수탁자","src":"L011357.A26.P2"}
+{"arity":2,"gloss":"x 가 수탁자 b 의 안전한 처리를 감독함","kind":"prim","name":"수탁자감독","src":"L011357.A26.P4"}
+{"arity":2,"gloss":"x 가 수탁자 b 를 교육함","kind":"prim","name":"수탁자교육","src":"L011357.A26.P4"}
+{"arity":2,"gloss":"c 는 제1항 각 호에 해당하는 시정조치","kind":"prim","name":"시정조치","src":"L011357.A64.P1"}
+{"arity":2,"gloss":"행위자 x 가 대상 목적을 위한 시책을 강구함","kind":"prim","name":"시책강구","src":"L011357.A5.P1"}
+{"arity":2,"gloss":"행위자 x 가 대상 목적을 위한 필요한 시책을 마련함","kind":"prim","name":"시책마련","src":"L011357.A5.P2"}
+{"arity":2,"gloss":"x 가 사건 e 로 시행계획을 작성한다","kind":"prim","name":"시행계획작성","src":"L011357.A10.P1"}
+{"arity":2,"gloss":"x 가 사건 e 로 시행계획을 보호위원회에 제출한다","kind":"prim","name":"시행계획제출","src":"L011357.A10.P1"}
+{"arity":2,"gloss":"x 가 사항 y 를 보호위원회에 신고함","kind":"prim","name":"신고","src":"L011357.A31.P3.I2"}
+{"arity":2,"gloss":"x 가 사건 e 로 사실 k 를 보호위원회에 신고할 수 있다","kind":"prim","name":"신고가능","src":"L011357.A62.P1"}
+{"arity":2,"gloss":"전문기관 x 가 신고센터 c 를 설치·운영한다","kind":"prim","name":"신고센터설치운영","src":"L011357.A62.P2"}
+{"arity":2,"gloss":"신고센터 x 가 개인정보 처리 관련 신고를 접수·상담한다","kind":"prim","name":"신고접수상담","src":"L011357.A62.P3.I1"}
+{"arity":2,"gloss":"x 가 정보주체의 신뢰를 얻기 위해 노력함","kind":"prim","name":"신뢰노력","src":"L011357.A3.P8"}
+{"arity":2,"def":"형(c) ∧ (자격정지(c) ∨ 자격정지이상(c)) ∧ 선고받음(x,c) ∨ 심신장애(x) ∧ ¬직무수행가능(x)","gloss":"면직·해촉 배제 예외 조건","kind":"def","name":"신분보장배제","params":["x","c"],"src":"L011357.A41"}
+{"arity":1,"gloss":"x 는 신용카드정보","kind":"prim","name":"신용카드정보","src":"L011357.A34_2.P1"}
+{"arity":1,"gloss":"x 는 법원에 대한 신청","kind":"prim","name":"신청","src":"L001700.A161"}
+{"arity":2,"gloss":"사건 e 는 신청 k 의 내용을 상대방 y 에게 알리는 행위","kind":"prim","name":"신청내용알림","src":"L011357.A43.P2"}
+{"arity":2,"gloss":"분쟁조정위원회 x 가 당사자 일방으로부터 신청 k 를 받음","kind":"prim","name":"신청받음","src":"L011357.A43.P2"}
+{"arity":2,"gloss":"c 는 소송허가신청서에 기재되어야 하는 사항 (제1호~제3호)","kind":"prim","name":"신청서기재사항","src":"L011357.A54.P1"}
+{"arity":3,"gloss":"법원 x 가 신청인 y 의 자료 기재에 대한 주장 c 를 진실한 것으로 인정함","kind":"prim","name":"신청인주장인정","src":"L011357.A39_3.P4"}
+{"arity":1,"gloss":"x 는 비밀유지명령을 신청한 자 또는 그 명령을 받은 자","kind":"prim","name":"신청자","src":"L011357.A39_5.P1"}
+{"arity":2,"gloss":"신청에 대한 재판이 확정됨","kind":"prim","name":"신청재판확정","src":"L011357.A39_6.P2"}
+{"arity":2,"gloss":"x 가 조치 c 를 실효성 있게 함","kind":"prim","name":"실효성확보","src":"L011357.A30_3"}
+{"arity":2,"gloss":"e 는 신청 k 를 심사하는 행위","kind":"prim","name":"심사","src":"L011357.A44.P1"}
+{"arity":1,"gloss":"x 는 장기간 심신장애로 직무를 수행할 수 없게 된 사람","kind":"prim","name":"심신장애","src":"L011357.A7_5.P1.I1"}
+{"arity":1,"gloss":"보호위원회가 심의·의결 사항을 인터넷 홈페이지 등에 공개함","kind":"prim","name":"심의결과공개","src":"L011357.A28_12.P6"}
+{"arity":1,"gloss":"공개 대상: 심의·의결을 요청한 자와 그 주요 내용","kind":"prim","name":"심의요청자와주요내용","src":"L011357.A28_12.P6.I1"}
+{"arity":2,"gloss":"보호위원회가 사건 e 로 요건 충족 여부를 심의·의결함","kind":"prim","name":"심의의결","src":"L011357.A28_12.P2"}
+{"arity":2,"gloss":"정보 i 의 이용이 제1항 각 호 요건을 모두 갖추었음","kind":"prim","name":"심의의결요건충족","src":"L011357.A28_12.P1"}
+{"arity":2,"gloss":"소위원회 x 가 심의·의결한 사항 c 는 보호위원회가 심의·의결한 것으로 본다","kind":"prim","name":"심의의결효력","src":"L011357.A7_12.P3"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"심의절차간소화","src":"L011357.A28_12.P4","what":"종전 심의·의결 기술·서비스와 실질적으로 동일·유사한 경우 및 보호위원회 고시 방법"}
+{"arity":2,"gloss":"보호위원회가 이용에 조건 c 를 붙임","kind":"prim","name":"심의조건부여","src":"L011357.A28_12.P2"}
+{"arity":1,"gloss":"x 는 만 14세 미만 아동","kind":"prim","name":"아동","src":"L011357.A22_2.P1"}
+{"arity":2,"gloss":"만 14세 미만 아동의 개인정보 보호에 필요한 시책","kind":"prim","name":"아동보호시책","src":"L011357.A5.P3"}
+{"arity":2,"gloss":"x 가 정보 i 를 위험 정도를 고려하여 안전하게 관리함","kind":"prim","name":"안전관리","src":"L011357.A3.P4"}
+{"arity":2,"gloss":"x 가 정보 i 에 대해 안전성 확보에 필요한 기술적·관리적·물리적 조치를 하는 것 (대통령령 위임 기준)","kind":"prim","name":"안전성확보조치","src":"L011357.A29"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"안전조치기준","src":"L011357.A29","what":"내부 관리계획 수립, 접속기록 보관 등 안전성 확보 조치의 구체적 기준"}
+{"arity":2,"gloss":"c 는 동의 받을 때 정보주체에게 알려야 할 사항 중 하나","kind":"prim","name":"알림사항","src":"L011357.A17.P2"}
+{"arity":1,"kind":"ot","name":"알아보기쉬움","phrase":"알아보기 쉽게","src":"L011357.A22.P2"}
+{"arity":2,"gloss":"다른 정보를 사용하여 개인 p 를 정보 i 로 알아볼 수 있음","kind":"prim","name":"알아볼수있음","src":"L011357.A58_2"}
+{"arity":2,"gloss":"x 가 주민등록번호 i 를 유출등이 되지 않도록 암호화 조치를 통해 안전하게 보관함","kind":"prim","name":"암호화보관","src":"L011357.A24_2.P2"}
+{"arity":2,"gloss":"행위 e 는 법인 또는 개인 y 의 업무에 관하여 한 것","kind":"prim","name":"업무관련","src":"L011357.A74.P1"}
+{"arity":1,"gloss":"x 는 업무를 목적으로 이동형 영상정보처리기기를 운영하려는 자","kind":"prim","name":"업무목적운영자","src":"L011357.A25_2.P1"}
+{"arity":2,"gloss":"x 가 업무상 정보 i 를 알게 됨","kind":"prim","name":"업무상알게됨","src":"L011357.A59.I2"}
+{"arity":2,"gloss":"사건 k 가 공공기관 업무 수행의 중단·마비 등 심각한 지장을 초래함","kind":"prim","name":"업무중단마비","src":"L011357.A70.I1"}
+{"arity":2,"gloss":"사건 e 는 보호위원회 또는 관계 중앙행정기관의 장이 전문기관에 업무 수행 지원을 함","kind":"prim","name":"업무지원","src":"L011357.A35_3.P6"}
+{"arity":1,"gloss":"수집 정보에 정보주체에게 알릴 수 있는 개인정보가 포함되지 아니함","kind":"prim","name":"연락가능정보부재","src":"L011357.A20.P2"}
+{"arity":1,"gloss":"y 가 임기 만료 후 1차에 한하여 다시 위원이 됨","kind":"prim","name":"연임","src":"L011357.A40.P5"}
+{"arity":1,"gloss":"위원의 임기는 한 차례 연임할 수 있다","kind":"prim","name":"연임가능","src":"L011357.A7_4.P1"}
+{"arity":2,"gloss":"c 는 기간연장의 사유와 기간연장 관련 사항","kind":"prim","name":"연장사유","src":"L011357.A44.P2"}
+{"arity":1,"gloss":"매년 작성되는 개인정보 보호시책의 수립 및 시행에 관한 보고서","kind":"prim","name":"연차보고서","src":"L011357.A67.P1"}
+{"arity":2,"gloss":"e 는 정보주체 x 가 개인정보 i 를 열람하는 사건","kind":"prim","name":"열람","src":"L011357.A35.P3"}
+{"arity":2,"gloss":"사건 e 는 보호위원회가 등록 현황을 누구든지 열람할 수 있도록 공개함","kind":"prim","name":"열람공개","src":"L011357.A32.P4"}
+{"arity":2,"gloss":"법원 x 가 자료 c 를 다른 사람이 보게 하지 않음","kind":"prim","name":"열람금지","src":"L011357.A39_3.P2"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"열람기간내","src":"L011357.A35.P3","what":"열람을 허용하여야 하는 기간"}
+{"arity":1,"gloss":"x 에 대해 「민사소송법」 제163조제1항에 따라 신청인을 당사자로 제한하는 결정이 있었음","kind":"prim","name":"열람등신청인제한","src":"L001700.A163.P1"}
+{"arity":2,"gloss":"e 는 정보주체 x 가 열람·전송·정정삭제·처리정지·거부설명 등을 요구하는 행위","kind":"prim","name":"열람등요구","src":"L011357.A38.P1"}
+{"arity":2,"gloss":"e 는 사건 y 의 소송기록에 대해 비밀 기재부분의 열람 등을 청구하는 행위","kind":"prim","name":"열람등청구","src":"L011357.A39_6.P1"}
+{"arity":3,"gloss":"법원 x 가 자료 c 에 대해 열람 범위 또는 열람할 사람 y 를 지정함","kind":"prim","name":"열람범위지정","src":"L011357.A39_3.P3"}
+{"arity":2,"gloss":"정보 i 에 대해 해당 기간 내 열람할 수 없는 정당한 사유 s 가 있음","kind":"prim","name":"열람연기사유","src":"L011357.A35.P3"}
+{"arity":2,"gloss":"e 는 정보주체 x 가 개인정보처리자 y 에게 자신의 개인정보 열람을 요구하는 사건","kind":"prim","name":"열람요구","src":"L011357.A35.P1"}
+{"arity":2,"gloss":"x 는 개인정보 i 의 열람(사본 발급 포함) 및 전송을 요구할 권리","kind":"prim","name":"열람전송요구권","src":"L011357.A4.I3"}
+{"arity":2,"gloss":"사유 s 가 열람 제한·거절 사유에 해당함 (정보 i)","kind":"prim","name":"열람제한거절사유","src":"L011357.A35.P4"}
+{"arity":1,"gloss":"x 가 영리 또는 부정한 목적을 가짐","kind":"prim","name":"영리부정목적","src":"L011357.A70.I2"}
+{"arity":2,"gloss":"사건 e 는 직무와 관련된 영리업무에 종사하는 행위","kind":"prim","name":"영리업무","src":"L011357.A7_6.P1"}
+{"arity":1,"gloss":"x 가 고정형 영상정보처리기기를 설치 목적과 다른 목적으로 임의 조작하거나 다른 곳을 비추거나 녹음기능을 사용함","kind":"prim","name":"영상정보처리기기설치목적외조작","src":"L011357.A72.I1"}
+{"arity":1,"gloss":"c 는 영업비밀 (부정경쟁방지법 제2조제2호)","kind":"ext","name":"영업비밀","see":"L000308.A2.I2","src":"L011357.A39_3.P3"}
+{"arity":2,"gloss":"영업비밀 c 가 손해 증명 또는 손해액 산정에 반드시 필요함","kind":"ot","name":"영업비밀반드시필요","phrase":"반드시 필요한 경우","src":"L011357.A39_3.P3"}
+{"arity":1,"gloss":"x 는 영업의 양도·합병 등으로 개인정보를 이전받는 자","kind":"prim","name":"영업양수자등","src":"L011357.A27.P1.I2"}
+{"arity":2,"gloss":"사건 e 로 영업의 전부 또는 일부 양도·합병 등에 따라 정보 i 가 다른 사람에게 이전됨","kind":"prim","name":"영업이전","src":"L011357.A27.P1"}
+{"arity":1,"gloss":"c 는 영향평가 결과 (위험요인 분석과 개선 사항 도출 결과)","kind":"prim","name":"영향평가결과","src":"L011357.A33.P1"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"영향평가고려사항","src":"L011357.A33.P3.I4","what":"영향평가 시 고려할 그 밖의 사항"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"영향평가기준방법절차","src":"L011357.A33.P9","what":"영향평가의 기준·방법·절차 등"}
+{"arity":2,"gloss":"사건 e 는 공공기관 외 개인정보처리자가 영향평가를 하기 위해 적극 노력함","kind":"prim","name":"영향평가노력","src":"L011357.A33.P11"}
+{"arity":1,"gloss":"x 는 대통령령 기준에 해당하는 개인정보파일의 운용으로 정보주체 개인정보 침해가 우려되는 경우 (대통령령 위임 기준)","kind":"ot","name":"영향평가대상","phrase":"대통령령으로 정하는 기준에 해당하는 개인정보파일의 운용으로 인하여 정보주체의 개인정보 침해가 우려되는 경우","src":"L011357.A33.P1"}
+{"arity":2,"gloss":"사건 e 는 개인정보파일 f 에 대한 영향평가를 실시함","kind":"prim","name":"영향평가실시","src":"L011357.A33.P1"}
+{"arity":2,"gloss":"평가기관 y 가 고의 또는 중대한 과실로 영향평가업무를 부실하게 수행하여 업무를 적정하게 수행할 수 없다고 인정됨","kind":"ot","name":"영향평가업무부실","phrase":"고의 또는 중대한 과실로 영향평가업무를 부실하게 수행하여 그 업무를 적정하게 수행할 수 없다고 인정되는 경우","src":"L011357.A33.P7.I4"}
+{"arity":2,"gloss":"사건 e 는 공공기관의 장이 영향평가를 평가기관에 의뢰함","kind":"prim","name":"영향평가의뢰","src":"L011357.A33.P2"}
+{"arity":1,"gloss":"보호위원회가 마련하는 영향평가 활성화 조치 (전문가 육성·기준 개발 보급 등)","kind":"prim","name":"영향평가전문가육성","src":"L011357.A33.P6"}
+{"arity":1,"gloss":"x 는 외국사업자이고 제1항을 적용하는 경우","kind":"prim","name":"외국사업자적용","src":"L011357.A52.P2"}
+{"arity":1,"gloss":"정보 i 가 제15조①1호·제23조①1호·제24조①1호 동의로 처리됨","kind":"prim","name":"요건동의처리","src":"L011357.A35_2.P1.I1.S1"}
+{"arity":2,"gloss":"x 가 제28조의12제1항 각 호의 요건을 충족함 (개체 y 에 대해)","kind":"prim","name":"요건충족","src":"L011357.A28_14.P1.I2"}
+{"arity":2,"gloss":"x 가 y 를 요구한다","kind":"prim","name":"요구","src":"L011357.A7_3.P3"}
+{"arity":1,"gloss":"x 는 제2항제2호 요구를 받은 관계 기관 등","kind":"prim","name":"요구받은관계기관","src":"L011357.A7_9.P3"}
+{"arity":2,"gloss":"x 가 정보주체의 정정·삭제 요구를 받음","kind":"prim","name":"요구접수","src":"L011357.A36.P2"}
+{"arity":3,"gloss":"사건 e 로 주체 y 가 기관 x 에게 요청함","kind":"prim","name":"요청","src":"L011357.A34_2.P2"}
+{"arity":2,"gloss":"e 는 보호위원회 x 가 제1항에 따른 요청을 받는 사건","kind":"prim","name":"요청받음","src":"L011357.A8_2.P2"}
+{"arity":2,"gloss":"x 가 개인정보파일 f 를 운용함","kind":"prim","name":"운용","src":"L011357.A32.P1"}
+{"arity":2,"gloss":"x 를 소송 y 에서 원용하는 것이 허용됨","kind":"prim","name":"원용가능","src":"L011357.A45_2"}
+{"arity":2,"gloss":"법령 또는 조례를 개인정보 보호 원칙에 맞게 적용하는 행위","kind":"prim","name":"원칙적용","src":"L011357.A5.P5"}
+{"arity":2,"gloss":"x 가 위반 사실 i 를 알고 개선조치를 함","kind":"prim","name":"위반인지개선조치","src":"L011357.A31.P6"}
+{"arity":2,"gloss":"c 가 위반행위 k 와 관련됨","kind":"prim","name":"위반행위관련","src":"L011357.A74_2"}
+{"arity":2,"gloss":"계약 k 는 이 법을 위반하는 사항을 내용으로 함","kind":"prim","name":"위법국외계약","src":"L011357.A28_8.P5"}
+{"arity":1,"gloss":"x 는 이 법을 위반한 자","kind":"prim","name":"위법행위","src":"L011357.A64.P1"}
+{"arity":2,"gloss":"y 는 분쟁조정위원회 x 의 위원","kind":"prim","name":"위원","src":"L011357.A40.P2"}
+{"arity":2,"gloss":"y 는 분쟁조정위원회 x 의 위원장","kind":"prim","name":"위원장","src":"L011357.A40.P2"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"위임대상기관","src":"","what":"특별시장, 광역시장, 도지사, 특별자치도지사 또는 대통령령으로 정하는 전문기관 중 위임·위탁 대상 기관"}
+{"arity":3,"gloss":"행위 e 는 주체 x 가 객체 c 를 기관 y 에 위임 또는 위탁하는 행위","kind":"prim","name":"위임위탁","src":"L011357.A68.P1"}
+{"arity":1,"gloss":"x 는 보호위원회 또는 관계 중앙행정기관의 장의 권한을 위임·위탁받은 기관","kind":"prim","name":"위임처리기관","src":"L011357.A68.P1"}
+{"arity":3,"gloss":"주체 x 가 대상 y 를 위촉 (사건 e 아님, 직접 관계)","kind":"prim","name":"위촉","src":"L011357.A40.P3"}
+{"arity":2,"gloss":"y 는 분쟁조정위원회 x 의 위촉위원","kind":"prim","name":"위촉위원","src":"L011357.A40.P2"}
+{"arity":2,"gloss":"d 는 x 의 위탁에 관한 문서 (필수 기재 사항 포함)","kind":"prim","name":"위탁문서","src":"L011357.A26.P1"}
+{"arity":2,"gloss":"수탁자 b 가 위탁받은 업무 범위를 초과함","kind":"prim","name":"위탁범위초과","src":"L011357.A26.P5"}
+{"arity":2,"gloss":"문서 d 에 위탁 관련 필수 사항이 포함됨","kind":"prim","name":"위탁사항포함","src":"L011357.A26.P1"}
+{"arity":2,"gloss":"x 가 개인정보 i 의 처리 업무를 제3자에게 위탁함","kind":"prim","name":"위탁처리","src":"L011357.A26.P1"}
+{"arity":2,"gloss":"개인정보처리자 x 가 정보 i 에 대해 위험요인 분석·개선 도출 평가를 수행함","kind":"prim","name":"위험요인평가","src":"L011357.A28_12.P3"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"위험요인평가대상","src":"L011357.A28_12.P3","what":"민감정보·고유식별정보 처리 여부, 정보주체 권리 영향, 위험 정도 등에 따른 평가 대상 기준"}
+{"arity":1,"gloss":"공개 대상: 위험요인평가 결과를 요약한 내용","kind":"prim","name":"위험요인평가요약","src":"L011357.A28_12.P6.I2"}
+{"arity":2,"gloss":"사건 e 는 유출등 가능성이 있는 모든 정보주체에게 피해 최소화 정보를 알리는 행위","kind":"prim","name":"유출가능성통지","src":"L011357.A34.P2"}
+{"arity":2,"gloss":"조치 e 의 목적: 정보 i 가 유출등이 되지 않도록 하는 것","kind":"prim","name":"유출방지","src":"L011357.A29"}
+{"arity":2,"gloss":"사건 e 는 x 가 분쟁조정에 응하는 행위","kind":"prim","name":"응함","src":"L011357.A43.P3"}
+{"arity":1,"gloss":"c 는 개인정보 보호에 관한 의견","kind":"prim","name":"의견","src":"L011357.A61.P4"}
+{"arity":3,"gloss":"사건 e: 주체 x 가 객체 c 에 대해 상대 y 에게 의견을 제시함","kind":"prim","name":"의견제시","src":"L011357.A61.P1"}
+{"arity":1,"gloss":"x 는 조정절차에서 한 의견과 진술","kind":"prim","name":"의견진술","src":"L011357.A45_2"}
+{"arity":2,"gloss":"사건 e 로 y 의 의견을 들음","kind":"prim","name":"의견청취","src":"L011357.A45.P5"}
+{"arity":2,"gloss":"x 가 출석위원 과반수 찬성으로 의결 (사건 e)","kind":"prim","name":"의결","src":"L011357.A40.P7"}
+{"arity":2,"gloss":"x 의 의사에 반하는 면직·해촉 사건 e","kind":"prim","name":"의사에반함","src":"L011357.A7_5.P1"}
+{"arity":1,"gloss":"x 는 의안","kind":"prim","name":"의안","src":"L011357.A7_3.P4"}
+{"arity":2,"gloss":"개인정보처리자가 제1항에 따라 사건 e 로 정보 i 의 이전 사실을 이미 알림","kind":"prim","name":"이미알림","src":"L011357.A27.P2"}
+{"arity":2,"gloss":"사건 e 의 처리 및 보호가 이 법에서 정하는 바에 따름","kind":"prim","name":"이법따름","src":"L011357.A6.P1"}
+{"arity":1,"gloss":"법률 c 가 이 법의 목적과 원칙에 맞음","kind":"prim","name":"이법목적원칙부합","src":"L011357.A6.P2"}
+{"arity":2,"gloss":"x 의 지정·변경·해제에 이사회 의결이 필요함","kind":"prim","name":"이사회의결필요","src":"L011357.A31.P3.I1"}
+{"arity":2,"gloss":"x 가 정보 i 를 수집 목적 범위 안에서 이용할 수 있음 (허용)","kind":"prim","name":"이용가능","src":"L011357.A15.P1"}
+{"arity":2,"gloss":"e 는 명령 c 에 대해 보호위원회에 이의를 제기하는 행위","kind":"prim","name":"이의제기","src":"L011357.A28_9.P2"}
+{"arity":2,"gloss":"e 는 처리자 x 가 거절 등 조치에 대한 불복 이의제기 절차 c 를 마련·안내하는 행위","kind":"prim","name":"이의제기절차마련","src":"L011357.A38.P5"}
+{"arity":2,"gloss":"x 가 i 의 국외 이전에 관하여 제28조의8제1항·제4항·제5항을 위반함","kind":"prim","name":"이전규정위반","src":"L011357.A28_9.P1.I1"}
+{"arity":1,"gloss":"x 는 제28조의8제1항 단서에 따라 개인정보를 이전받은 자","kind":"prim","name":"이전받은자","src":"L011357.A28_11"}
+{"arity":2,"gloss":"사건 e 로 x 가 정보 i 를 이전받음","kind":"prim","name":"이전받음","src":"L011357.A27.P2"}
+{"arity":1,"gloss":"c 는 개인정보를 이전하려는 사실","kind":"prim","name":"이전사실","src":"L011357.A27.P1.I1"}
+{"arity":2,"gloss":"항목 c 가 제2항 각 호의 고지 사항에 속함","kind":"prim","name":"이전사항","src":"L011357.A28_8.P2"}
+{"arity":1,"gloss":"c 는 영업양수자등의 성명·주소·전화번호 등 연락처 사항","kind":"prim","name":"이전연락처항목","src":"L011357.A27.P1.I2"}
+{"arity":2,"gloss":"x 는 채무 y 의 이행 행위","kind":"prim","name":"이행","src":"L001706.A390"}
+{"arity":2,"gloss":"x 가 권고 e 를 이행하기 위하여 성실하게 노력함","kind":"prim","name":"이행노력","src":"L011357.A61.P2"}
+{"arity":1,"gloss":"e 는 권고 내용의 이행 여부 점검","kind":"prim","name":"이행점검","src":"L011357.A7_9.P5"}
+{"arity":2,"gloss":"정보 i 를 익명 또는 가명으로 처리할 수 있도록 함","kind":"prim","name":"익명가명처리","src":"L011357.A3.P7"}
+{"arity":2,"gloss":"목적 달성이 익명처리로 가능함","kind":"prim","name":"익명처리가능","src":"L011357.A3.P7"}
+{"arity":2,"gloss":"개인정보처리자 x 가 인적 개입에 의한 재처리·설명 등 필요한 조치 c 를 함","kind":"prim","name":"인적개입재처리","src":"L011357.A37_2.P3"}
+{"arity":2,"gloss":"x 가 개인정보 처리 및 보호 조치 e 를 이 법 부합 여부에 관해 인증할 수 있는 상태(권한 근거)","kind":"prim","name":"인증가능","src":"L011357.A32_2.P1"}
+{"arity":2,"gloss":"인증 e 를 받은 x 가 인증기준(제8항)에 미달하게 됨","kind":"prim","name":"인증기준미달","src":"L011357.A32_2.P3.I3"}
+{"arity":2,"gloss":"c 는 개인정보처리자 x 의 처리·보호 조치로서 인증 대상","kind":"prim","name":"인증대상","src":"L011357.A32_2.P1"}
+{"arity":1,"gloss":"x 가 보호위원회 인증을 받음","kind":"prim","name":"인증받음","src":"L011357.A32_2.P1"}
+{"arity":2,"gloss":"사건 e 로 부여된 인증이 시점 a 에 아직 유효 (기간 3년)","kind":"prim","name":"인증유효","src":"L011357.A32_2.P2"}
+{"arity":2,"gloss":"보호위원회 x 가 인증 e 를 취소할 수 있음","kind":"prim","name":"인증취소가능","src":"L011357.A32_2.P3"}
+{"arity":2,"gloss":"인증을 받은 자 x 가 인증 내용을 표시하거나 홍보할 수 있음 (방법 대통령령)","kind":"prim","name":"인증표시홍보","src":"L011357.A32_2.P6"}
+{"arity":1,"gloss":"x 는 일회적으로 운영되어 지속 관리 필요성이 낮은 파일","kind":"prim","name":"일회적파일","src":"L011357.A32.P2.I4"}
+{"arity":1,"gloss":"후임 위원의 임기가 새로 시작됨","kind":"prim","name":"임기개시","src":"L011357.A7_4.P2"}
+{"arity":2,"gloss":"e 는 위원을 임명 또는 위촉하는 행위","kind":"prim","name":"임명또는위촉","src":"L011357.A7_4.P2"}
+{"arity":2,"gloss":"x 는 동의 없이 처리 가능하다는 사실의 입증책임을 부담","kind":"prim","name":"입증책임","src":"L011357.A22.P3"}
+{"arity":1,"gloss":"x 는 자격정지","kind":"prim","name":"자격정지","src":"L001692.A41"}
+{"arity":2,"gloss":"x 는 완전 자동화된 처리에 따른 결정 i 를 거부하거나 설명을 요구할 권리","kind":"prim","name":"자동결정거부권","src":"L011357.A4.I6"}
+{"arity":3,"gloss":"개인정보처리자 x 가 자동화된 결정의 기준·절차·처리 방식을 정보주체 y 가 쉽게 확인할 수 있도록 공개하는 행위 c","kind":"prim","name":"자동화결정공개","src":"L011357.A37_2.P4"}
+{"arity":3,"gloss":"개인정보처리자 x 가 정보주체 y 의 거부·설명 요구에 따라 자동화된 결정 d 를 적용하지 아니함","kind":"prim","name":"자동화결정미적용","src":"L011357.A37_2.P3"}
+{"arity":2,"gloss":"개인정보처리자 x 가 자동화된 결정 d 를 함","kind":"prim","name":"자동화결정시행","src":"L011357.A37_2.P2"}
+{"arity":2,"gloss":"결정 d 는 정보 i 를 완전 자동화된 시스템으로 처리하여 이루어진 결정 (행정기본법 자동적 처분 제외)","kind":"prim","name":"자동화된결정","src":"L011357.A37_2.P1"}
+{"arity":1,"gloss":"c 는 손해의 증명 또는 손해액 산정에 필요한 자료","kind":"prim","name":"자료","src":"L011357.A39_3.P1"}
+{"arity":1,"gloss":"e 는 자료제출 또는 사실조회 요구","kind":"prim","name":"자료요구","src":"L011357.A7_9.P2.I2"}
+{"arity":2,"gloss":"사건 e 로 분쟁당사자 y 에게 자료를 요청함","kind":"prim","name":"자료요청","src":"L011357.A45.P1"}
+{"arity":2,"gloss":"법원 x 가 자료 c 의 제시를 명하는 사건","kind":"prim","name":"자료제시명령","src":"L011357.A39_3.P2"}
+{"arity":2,"gloss":"x 가 보호위원회에 관계 자료 y 를 제출함","kind":"prim","name":"자료제출","src":"L011357.A63.P1"}
+{"arity":2,"gloss":"사건 e 는 장이 보호수준 평가에 필요한 자료를 제출하는 행위","kind":"prim","name":"자료제출요구","src":"L011357.A11_2.P2"}
+{"arity":1,"gloss":"제출을 따르지 않을 특별한 사정","kind":"ot","name":"자료제출특별사정","phrase":"특별한 사정","src":"L011357.A28_13.P2"}
+{"arity":2,"gloss":"e 는 신청서에 자료 d 를 첨부하는 사건","kind":"prim","name":"자료첨부","src":"L011357.A54.P2"}
+{"arity":2,"gloss":"정보 i 는 주체 x 자신의 개인정보","kind":"prim","name":"자신정보","src":"L011357.A35.P1"}
+{"arity":1,"gloss":"c 는 개인정보 보호 자율규제의 활성화","kind":"prim","name":"자율규제활성화","src":"L011357.A9.P2.I4"}
+{"arity":1,"gloss":"c 는 개인정보처리자의 자율적 개인정보 보호활동","kind":"prim","name":"자율보호활동","src":"L011357.A13"}
+{"arity":1,"gloss":"지정된 평가기관이 스스로 지정취소를 원하거나 폐업함","kind":"prim","name":"자진지정취소폐업","src":"L011357.A33.P7.I2"}
+{"arity":1,"gloss":"x 는 처리방침의 작성지침","kind":"prim","name":"작성지침","src":"L011357.A30.P4"}
+{"arity":1,"gloss":"x 는 공공기관의 장","kind":"prim","name":"장","src":"L011357.A11_2.P2"}
+{"arity":2,"gloss":"정보 c 는 특정 개인을 알아보기 위하여 사용될 수 있는 정보","kind":"prim","name":"재식별가능정보","src":"L011357.A28_2.P2"}
+{"arity":3,"gloss":"수탁자 b 가 위탁받은 처리 업무를 제3자 c 에게 다시 위탁함","kind":"prim","name":"재위탁","src":"L011357.A26.P6"}
+{"arity":2,"gloss":"y 는 기관·직 x 에 재직하고 있거나 재직하였던 사람","kind":"prim","name":"재직","src":"L011357.A40.P3.I1"}
+{"arity":1,"gloss":"x 는 재판 (판결·결정·명령)","kind":"prim","name":"재판","src":""}
+{"arity":1,"gloss":"조정내용 c 가 재판상 화해와 동일한 효력을 가짐","kind":"prim","name":"재판상화해효력","src":"L011357.A47.P5"}
+{"arity":2,"gloss":"e 는 정보주체 y 에게 재화 또는 서비스 제공을 거부하는 행위","kind":"prim","name":"재화서비스거부","src":"L011357.A16.P3"}
+{"arity":2,"gloss":"x 가 재화·서비스 홍보 또는 판매 권유 업무를 위탁함","kind":"prim","name":"재화서비스홍보위탁","src":"L011357.A26.P3"}
+{"arity":3,"gloss":"x 가 y 에게 재화·서비스 제공을 거부한 사건 e 의 이유 c","kind":"prim","name":"재화제공거부","src":"L011357.A22.P5"}
+{"arity":2,"gloss":"x 가 개인정보 i 를 적법하게 수집함","kind":"prim","name":"적법하다","src":"L011357.A3.P1"}
+{"arity":2,"gloss":"법이 사건 e 또는 정보 i 에 적용됨","kind":"prim","name":"적용","src":"L011357.A58_2"}
+{"arity":2,"gloss":"조항 q 가 해당 범위에서 적용되지 아니함","kind":"prim","name":"적용제외조항","src":"L011357.A28_15"}
+{"arity":2,"kind":"ot","name":"적절관리감독","phrase":"적절한 관리·감독","src":"L011357.A28.P1"}
+{"arity":1,"gloss":"보호위원회 또는 관계 중앙행정기관의 장이 지정한 결합 전문기관","kind":"prim","name":"전문기관","src":"L011357.A28_3.P1"}
+{"arity":3,"instrument":"대통령령","kind":"delegated","name":"전문기관업무위임","src":"L011357.A32_2.P5","what":"전문기관 y 로 하여금 인증·인증취소·사후관리·심사원 관리 업무를 수행하게 함"}
+{"arity":1,"gloss":"x 는 대통령령으로 지정한 전문기관","kind":"prim","name":"전문기관지정","src":"L011357.A34_2.P2"}
+{"arity":1,"gloss":"c 는 개인정보 보호를 위한 전문인력의 양성","kind":"prim","name":"전문인력양성","src":"L011357.A9.P2.I6"}
+{"arity":2,"gloss":"사건 y 는 법원 x 의 전속관할에 속한다","kind":"prim","name":"전속관할","src":"L011357.A52.P1"}
+{"arity":2,"gloss":"e 는 정보 i 를 처리 가능한 형태로 전송하는 행위","kind":"prim","name":"전송","src":"L011357.A35_2.P3"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"전송기준해당","src":"L011357.A35_2.P1","what":"개인정보처리 능력 등을 고려한 개인정보처리자 기준"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"전송기준해당2","src":"L011357.A35_2.P2","what":"매출액·보유규모·처리능력·산업특성 등을 고려한 개인정보처리자 기준"}
+{"arity":2,"gloss":"처리자 x 가 전송 요구 e 를 받음","kind":"prim","name":"전송받음","src":"L011357.A35_2.P3"}
+{"arity":1,"gloss":"x 가 정보주체 권리행사를 지원하기 위한 개인정보 전송시스템을 구축·표준화함","kind":"prim","name":"전송시스템구축표준화","src":"L011357.A35_3.P1.I2"}
+{"arity":2,"gloss":"x 가 전송 시스템 s 를 상호 연계하거나 통합하는 행위","kind":"prim","name":"전송시스템연계통합","src":"L011357.A35_4.P3"}
+{"arity":2,"gloss":"e 는 정보주체 x 가 정보 i 를 자신에게 전송할 것을 요구하는 행위","kind":"prim","name":"전송요구","src":"L011357.A35_2.P1"}
+{"arity":1,"gloss":"x 가 정보주체에게 개인정보 전송 요구를 강요하거나 부당하게 유도함","kind":"prim","name":"전송요구강요유도","src":"L011357.A35_3.P3.I1"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"전송요구거절사유","src":"L011357.A35_2.P6","what":"전송 요구 거절·중단이 허용되는 경우"}
+{"arity":1,"gloss":"x 가 제35조의2 개인정보 전송 요구권 행사를 지원함","kind":"prim","name":"전송요구권행사지원","src":"L011357.A35_3.P1.I1"}
+{"arity":2,"gloss":"정보 i 가 전송 요구 대상 요건(본인 관련, 비가공, 정보처리장치 처리)을 모두 충족","kind":"prim","name":"전송요구대상","src":"L011357.A35_2.P1.I1"}
+{"arity":2,"gloss":"처리자 x 가 전송을 중단함","kind":"prim","name":"전송중단","src":"L011357.A35_2.P6"}
+{"arity":1,"gloss":"y 의 전자우편 주소","kind":"prim","name":"전자우편주소","src":"L011357.A31_2.P4.I2"}
+{"arity":1,"gloss":"y 의 전화번호","kind":"prim","name":"전화번호","src":"L011357.A31_2.P4.I2"}
+{"arity":2,"gloss":"e 는 분쟁조정위원회 x 가 절차 개시를 공고하는 행위","kind":"prim","name":"절차개시공고","src":"L011357.A49.P2"}
+{"arity":2,"gloss":"e 는 분쟁조정위원회 x 가 정보주체 y 를 집단분쟁조정 절차에서 제외하는 행위","kind":"prim","name":"절차제외","src":"L011357.A49.P6"}
+{"arity":1,"gloss":"x 는 정관에 개인정보 보호를 목적으로 명시한 후 최근 3년 이상 이를 위한 활동실적이 있음","kind":"prim","name":"정관개인정보보호명시활동","src":"L011357.A51.I2.S2"}
+{"arity":1,"gloss":"x 는 정관에 따라 상시적으로 정보주체의 권익증진을 주된 목적으로 하는 단체","kind":"prim","name":"정관상정보주체권익증진","src":"L011357.A51.I1.S1"}
+{"arity":2,"kind":"timely","name":"정기교육","phrase":"정기적으로 필요한 교육","src":"L011357.A28.P2"}
+{"arity":1,"gloss":"e 는 정기국회 개회 전까지의 시점에 있는 사건","kind":"prim","name":"정기국회개회전","src":"L011357.A67.P1"}
+{"arity":2,"gloss":"x 가 개인정보 i 를 정당하게 수집함","kind":"prim","name":"정당하다","src":"L011357.A3.P1"}
+{"arity":1,"kind":"ot","name":"정당한사유","phrase":"정당한 사유","src":"L011357.A45.P1"}
+{"arity":1,"gloss":"e 는 제4조 정보주체의 권리를 보호하는 행위","kind":"prim","name":"정보주체권리보호","src":"L011357.A5.P2"}
+{"arity":1,"gloss":"x 는 완전 자동화된 처리로 이루어진 결정이 자신의 권리·의무에 중대한 영향을 미칠 때 그 결정을 거부할 수 있는 권리를 가짐","kind":"prim","name":"정보주체자동결정거부권","src":"L011357.A37_2.P1"}
+{"arity":1,"gloss":"정보 i 가 컴퓨터 등 정보처리장치로 처리됨","kind":"prim","name":"정보처리장치처리","src":"L011357.A35_2.P1.I3"}
+{"arity":1,"gloss":"x 는 정부 (대통령을 수반으로 하는 행정부)","kind":"prim","name":"정부","src":"L001444.A66"}
+{"arity":1,"gloss":"x 는 정부위원","kind":"prim","name":"정부위원","src":"L001720.A10"}
+{"arity":2,"gloss":"사건 e 는 x 가 개인정보 i 에 대해 정정·삭제 등 필요한 조치를 한 행위","kind":"prim","name":"정정삭제조치","src":"L011357.A36.P2"}
+{"arity":2,"gloss":"x 가 사건 e 로 개인정보 i 의 정정 또는 삭제를 요구","kind":"prim","name":"정정요구","src":"L011357.A36.P1"}
+{"arity":2,"gloss":"c 는 제37조의 처리정지 요구 또는 동의 철회 권리가 있다는 사실","kind":"prim","name":"정지철회권리","src":"L011357.A20.P1.I3"}
+{"arity":1,"gloss":"c 는 개인정보 보호 관련 정책·제도·계획의 수립·집행에 관한 사항","kind":"prim","name":"정책계획사항","src":"L011357.A7_8.I2"}
+{"arity":2,"gloss":"e 는 소관 법령의 제정·개정을 통해 개인정보 처리를 수반하는 정책·제도를 도입·변경하는 행위 (행위자 = x)","kind":"prim","name":"정책제도도입변경","src":"L011357.A8_2.P1"}
+{"arity":2,"gloss":"사건 e 는 정치활동에 관여하는 행위","kind":"prim","name":"정치활동","src":"L011357.A7_6.P3"}
+{"arity":2,"gloss":"정보 i 의 정확성·완전성·최신성이 보장됨","kind":"prim","name":"정확완전최신","src":"L011357.A3.P3"}
+{"arity":1,"gloss":"x 의 정회원수가 1천명 이상","kind":"prim","name":"정회원천명이상","src":"L011357.A51.I1.S2"}
+{"arity":1,"gloss":"결정 d 가 제15조제1항제1호·제2호·제4호(동의, 법령상 의무, 계약 이행)에 따라 이루어짐","kind":"prim","name":"제15조예외사유","src":"L011357.A37_2.P1"}
+{"arity":1,"gloss":"촬영 b 가 제1항 각 호 중 하나에 해당함","kind":"prim","name":"제1항각호해당","src":"L011357.A25_2.P3"}
+{"arity":1,"gloss":"정보주체의 요구가 제36조 제1항 단서에 해당함","kind":"prim","name":"제1항단서해당","src":"L011357.A36.P4"}
+{"arity":2,"gloss":"c 는 제1항 각 호의 사항 중 하나","kind":"prim","name":"제1항사항","src":"L011357.A7_9.P2"}
+{"arity":2,"gloss":"사건 e 는 정보 i 를 제3국으로 이전하는 행위","kind":"prim","name":"제3국이전","src":"L011357.A28_11"}
+{"arity":1,"gloss":"제28조의8 및 제28조의9 의 준용 대상이 되는 이전 행위","kind":"prim","name":"제3국이전준용","src":"L011357.A28_11"}
+{"arity":1,"gloss":"x 는 개인정보처리자 아닌 제3자","kind":"prim","name":"제3자","src":"L011357.A17.P1"}
+{"arity":2,"gloss":"사건 e 가 정보 i 를 제3자에게 제공함","kind":"prim","name":"제3자제공","src":"L011357.A70.I2"}
+{"arity":1,"gloss":"영향평가 고려 사항 중 개인정보의 제3자 제공 여부","kind":"prim","name":"제3자제공여부","src":"L011357.A33.P3.I2"}
+{"arity":2,"gloss":"x 가 정보 i 를 동의 없이 이용할 수 있음 (제3항 요건 충족 시)","kind":"prim","name":"제3항이용가능","src":"L011357.A15.P3"}
+{"arity":1,"gloss":"x 가 제70조부터 제73조까지의 어느 하나에 해당하는 죄를 지음","kind":"prim","name":"제70조73조죄","src":"L011357.A74_2"}
+{"arity":2,"gloss":"x 는 개인정보처리자로부터 정보 i 를 제공받은 자","kind":"prim","name":"제공받은자","src":"L011357.A19"}
+{"arity":1,"gloss":"x 는 개인정보 처리에 관한 정보를 제공받을 권리","kind":"prim","name":"제공받을권리","src":"L011357.A4.I1"}
+{"arity":1,"gloss":"x 는 중앙행정기관·지방자치단체·국회·법원·헌법재판소·중앙선거관리위원회 중 하나","kind":"prim","name":"제외기관","src":"L011357.A64.P1"}
+{"arity":1,"gloss":"x 는 제1항 적용이 제외되는 개인정보파일","kind":"prim","name":"제외파일","src":"L011357.A32.P2"}
+{"arity":2,"gloss":"x 는 사건 k 의 심의·의결에서 제척된다","kind":"prim","name":"제척된다","src":"L011357.A42.P1"}
+{"arity":1,"gloss":"x 는 위원으로서 해당 사안의 심의·의결에서 제척된다","kind":"prim","name":"제척됨","src":"L011357.A7_11.P1"}
+{"arity":2,"gloss":"위원 x 에 대해 사건 k 에 관한 제척 사유가 있다","kind":"prim","name":"제척사유","src":"L011357.A42.P1.I1"}
+{"arity":2,"gloss":"x 가 자료 c 의 제출을 거부할 정당한 이유가 있음","kind":"ot","name":"제출거부정당사유","phrase":"제출을 거부할 정당한 이유","src":"L011357.A39_3.P1"}
+{"arity":2,"gloss":"제출명령을 받은 자 x 가 자료 c 의 제출 거부 정당 사유를 주장함","kind":"prim","name":"제출거부정당사유주장","src":"L011357.A39_3.P2"}
+{"arity":3,"gloss":"법원 x 가 상대방 당사자 y 에게 자료 c 의 제출을 명하는 사건 e","kind":"prim","name":"제출명령","src":"L011357.A39_3.P1"}
+{"arity":2,"gloss":"x 가 정당한 이유 없이 제출명령 e 에 따르지 아니함","kind":"prim","name":"제출명령불이행","src":"L011357.A39_3.P4"}
+{"arity":2,"gloss":"x 가 보호위원회가 부여한 조건을 충족함 (조건 c 에 대해)","kind":"prim","name":"조건충족","src":"L011357.A28_14.P1.I3"}
+{"arity":2,"gloss":"사건 e 는 x 가 개인정보 i 를 조사한 행위","kind":"prim","name":"조사","src":"L011357.A36.P2"}
+{"arity":1,"gloss":"c 는 개인정보 보호 법령·정책 등의 조사·연구, 교육, 홍보에 관한 사항","kind":"prim","name":"조사연구교육홍보사항","src":"L011357.A7_8.I6"}
+{"arity":2,"gloss":"사건 e 로 장소 l 에서 자료를 조사하거나 열람함","kind":"prim","name":"조사열람","src":"L011357.A45.P2"}
+{"arity":2,"gloss":"y 는 분쟁조정위원회 x 의 조정부","kind":"prim","name":"조정부","src":"L011357.A40.P6"}
+{"arity":1,"kind":"ot","name":"조정부적합","phrase":"분쟁의 성질상 조정이 적합하지 아니함","src":"L011357.A48.P1"}
+{"arity":1,"gloss":"c 는 분쟁조정위원회에 신청된 조정사건","kind":"prim","name":"조정사건","src":"L011357.A48.P1"}
+{"arity":2,"gloss":"사건 e 로 분쟁조정위원회 x 가 조정서 d 를 작성함","kind":"prim","name":"조정서작성","src":"L011357.A47.P4"}
+{"arity":3,"gloss":"사건 e 로 x 가 조정서 정본을 y 에게 송달함","kind":"prim","name":"조정서정본송달","src":"L011357.A47.P4"}
+{"arity":2,"gloss":"당사자 x 가 조정내용 c 를 수락함","kind":"prim","name":"조정수락","src":"L011357.A47.P4"}
+{"arity":2,"gloss":"e 는 조정안 d 를 작성하는 행위","kind":"prim","name":"조정안작성","src":"L011357.A44.P1"}
+{"arity":3,"gloss":"사건 e 로 x 가 조정안 d 를 당사자 y 에게 제시함","kind":"prim","name":"조정안제시","src":"L011357.A47.P2"}
+{"arity":2,"gloss":"사건 e 는 분쟁조정위원회가 당사자에게 조정 전 합의를 권고함","kind":"prim","name":"조정전합의권고","src":"L011357.A46"}
+{"arity":1,"gloss":"x 는 개인정보 분쟁조정 절차","kind":"prim","name":"조정절차","src":"L011357.A45_2"}
+{"arity":2,"gloss":"사건 e 가 보호위원회에 조치 결과를 알리는 행위","kind":"prim","name":"조치결과알림","src":"L011357.A28_14.P2"}
+{"arity":2,"gloss":"사건 e 는 권고에 따른 조치 결과를 보호위원회에 알리는 행위","kind":"prim","name":"조치결과통지","src":"L011357.A11_2.P4"}
+{"arity":2,"gloss":"x 가 영리업무 e 에 종사한다","kind":"prim","name":"종사","src":"L011357.A7_6.P1"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"종업원매출기준","src":"","what":"보호책임자 지정 면제 대상 기준 (종업원 수, 매출액)"}
+{"arity":2,"gloss":"x 는 사람 y 의 주소 (생활의 근거되는 곳)","kind":"prim","name":"주소","src":"L001706.A18"}
+{"arity":2,"gloss":"신청인 x 가 자료 c 의 기재에 관하여 구체적으로 주장하기 현저히 곤란함","kind":"ot","name":"주장구체곤란","phrase":"구체적으로 주장하기에 현저히 곤란한 사정","src":"L011357.A39_3.P5"}
+{"arity":2,"gloss":"x 가 회의 y 를 주재한다","kind":"prim","name":"주재","src":"L011357.A7_3.P1"}
+{"arity":2,"gloss":"e 는 작성지침의 준수를 권장하는 행위","kind":"prim","name":"준수권장","src":"L011357.A30.P4"}
+{"arity":1,"gloss":"x 는 분쟁조정위원회 운영·분쟁조정 절차에서 이 법에 규정되지 않은 사항","kind":"prim","name":"준용사항","src":"L011357.A50.P2"}
+{"arity":2,"gloss":"x 가 개인정보 보호 관련 법령을 위반하고 그 사유가 중대함","kind":"prim","name":"중대법령위반","src":"L011357.A32_2.P3.I4"}
+{"arity":2,"gloss":"결정 d 가 정보주체 x 의 권리 또는 의무에 중대한 영향을 미침","kind":"ot","name":"중대한영향","phrase":"중대한 영향","src":"L011357.A37_2.P1"}
+{"arity":1,"gloss":"x 는 정부조직법 제2조에 따른 중앙행정기관","kind":"ext","name":"중앙행정기관","see":"L001720.A2","src":""}
+{"arity":1,"gloss":"x 는 중앙행정기관·지방자치단체·국회·법원·헌법재판소·중앙선거관리위원회 중 하나","kind":"prim","name":"중앙행정기관등","src":"L011357.A61.P4"}
+{"arity":1,"gloss":"x 가 중앙행정기관에 등록되어 있음","kind":"prim","name":"중앙행정기관등록","src":"L011357.A51.I2.S4"}
+{"arity":1,"gloss":"x 는 중앙행정기관의 장","kind":"prim","name":"중앙행정기관장","src":"L011357.A12.P2"}
+{"arity":2,"gloss":"x 가 관계 중앙행정기관의 장 및 해당 관리전문기관과 사전 협의하는 행위","kind":"prim","name":"중앙행정기관장협의","src":"L011357.A35_4.P3"}
+{"arity":1,"gloss":"사건 e 는 조정 처리의 중지 행위","kind":"prim","name":"중지","src":"L011357.A48.P2"}
+{"arity":2,"gloss":"재판 r 에 대해 즉시항고를 할 수 있음","kind":"prim","name":"즉시항고가능","src":"L011357.A39_5.P3"}
+{"arity":2,"gloss":"사건 e 는 x 가 정보주체 y 에게 정정·삭제 요구사항 확인용 증거자료 제출을 요구한 행위","kind":"prim","name":"증거자료제출요구","src":"L011357.A36.P5"}
+{"arity":3,"gloss":"법원 x 가 신청인 y 의 자료 기재로 증명하려는 사실 s 에 관한 주장을 진실한 것으로 인정함","kind":"prim","name":"증명사실주장인정","src":"L011357.A39_3.P5"}
+{"arity":2,"gloss":"사건 e 로 권한 증표를 관계인 y 에게 내보임","kind":"prim","name":"증표제시","src":"L011357.A45.P3"}
+{"arity":3,"gloss":"사건 e: 주체 x 가 상대 y 에 대해 지도·점검을 함","kind":"prim","name":"지도점검","src":"L011357.A61.P4"}
+{"arity":1,"gloss":"x 는 지방법원 본원 합의부","kind":"prim","name":"지방법원본원합의부","src":"L011357.A52.P1"}
+{"arity":1,"gloss":"x 는 지방자치단체","kind":"prim","name":"지방자치단체","src":"L001444.A117"}
+{"arity":2,"gloss":"사건 e 는 보호위원회 또는 관계 중앙행정기관의 장이 자 y 를 개인정보관리 전문기관으로 지정함","kind":"prim","name":"지정","src":"L011357.A35_3.P1"}
+{"arity":1,"gloss":"거짓이나 그 밖의 부정한 방법으로 지정을 받음","kind":"prim","name":"지정부정취득","src":"L011357.A33.P7.I1"}
+{"arity":1,"gloss":"x 가 지정요건을 갖추지 못하게 됨","kind":"prim","name":"지정요건미비","src":"L011357.A35_3.P4.I2"}
+{"arity":1,"gloss":"평가기관이 제2항 지정요건을 충족하지 못하게 됨","kind":"prim","name":"지정요건불충족","src":"L011357.A33.P7.I3"}
+{"arity":2,"gloss":"사건 e 는 보호위원회 또는 관계 중앙행정기관의 장이 전문기관 y 의 지정을 취소함","kind":"prim","name":"지정취소","src":"L011357.A35_3.P4"}
+{"arity":1,"gloss":"x 가 거짓이나 부정한 방법으로 지정을 받음","kind":"prim","name":"지정취소사유","src":"L011357.A35_3.P4.I1"}
+{"arity":1,"gloss":"c 는 직(職)이다","kind":"prim","name":"직","src":"L011357.A7_6.P1.I1"}
+{"arity":2,"gloss":"사건 e 는 x 의 직무와 관련된다","kind":"prim","name":"직무관련","src":"L011357.A7_6.P1"}
+{"arity":1,"gloss":"x 가 직무상 알게 된 비밀을 누설하거나 직무상 목적 외에 이용한 자","kind":"prim","name":"직무비밀누설이용자","src":"L011357.A72.I3"}
+{"arity":1,"gloss":"x 가 이 법 또는 다른 법률에 따른 직무상 의무를 위반","kind":"prim","name":"직무상의무위반","src":"L011357.A7_5.P1.I3"}
+{"arity":1,"gloss":"x 가 직무를 수행할 수 있음","kind":"prim","name":"직무수행가능","src":"L011357.A41"}
+{"arity":1,"kind":"ot","name":"직무수행불능","phrase":"직무를 수행할 수 없게 된 경우","src":"L011357.A7_5.P1.I1"}
+{"arity":2,"gloss":"x 가 업무 e 에 종사하거나 종사하였다","kind":"prim","name":"직무종사","src":"L011357.A60"}
+{"arity":2,"gloss":"x 가 의견 y 를 진술한다","kind":"prim","name":"진술","src":"L011357.A7_3.P3"}
+{"arity":2,"gloss":"e 는 분쟁조정위원회 x 가 의결로 집단분쟁조정 절차를 개시하는 행위","kind":"prim","name":"집단분쟁조정개시","src":"L011357.A49.P2"}
+{"arity":2,"gloss":"사건 k 의 집단분쟁조정 기간은 기간 a 이내이다 (공고 종료일 다음날부터 60일)","kind":"prim","name":"집단분쟁조정기간","src":"L011357.A49.P7"}
+{"arity":2,"gloss":"e 는 주체 x 가 사건 k 를 분쟁조정위원회에 집단분쟁조정으로 의뢰 또는 신청하는 행위","kind":"prim","name":"집단분쟁조정의뢰신청","src":"L011357.A49.P1"}
+{"arity":1,"gloss":"x 가 주민등록번호 i 를 처리할 수 있음 (제1항 본문 금지의 술어)","kind":"prim","name":"처리가능","src":"L011357.A24_2.P1"}
+{"arity":1,"gloss":"영향평가 고려 사항 중 처리하는 개인정보의 수","kind":"prim","name":"처리개인정보수","src":"L011357.A33.P3.I1"}
+{"arity":2,"gloss":"c 는 위임 또는 위탁받은 업무의 처리 결과","kind":"prim","name":"처리결과","src":"L011357.A68.P2"}
+{"arity":2,"gloss":"c 는 정보 i 처리의 법적 근거","kind":"prim","name":"처리근거","src":"L011357.A22.P3"}
+{"arity":2,"gloss":"x 는 처리목적 등을 고려하여 정보 i 에 대한 처리 기간 c 를 별도로 정할 수 있다","kind":"prim","name":"처리기간설정","src":"L011357.A28_4.P2"}
+{"arity":2,"gloss":"e 는 분쟁조정위원회 x 가 의결로 집단분쟁조정 처리기간을 연장하는 행위","kind":"prim","name":"처리기간연장","src":"L011357.A49.P7"}
+{"arity":2,"gloss":"기록 r 은 가명정보 i 의 처리 목적·제3자 제공 시 제공받는 자·처리 기간 등 처리 내용을 관리하기 위한 기록이다","kind":"prim","name":"처리내용기록","src":"L011357.A28_4.P3"}
+{"arity":2,"gloss":"c 는 정보 i 의 처리 목적 사항","kind":"prim","name":"처리목적","src":"L011357.A20.P1.I2"}
+{"arity":1,"gloss":"e 는 개인정보의 처리 목적이 달성된 상태","kind":"prim","name":"처리목적달성","src":"L011357.A21.P1"}
+{"arity":1,"gloss":"x 는 개인정보 처리방침","kind":"prim","name":"처리방침","src":"L011357.A30.P1"}
+{"arity":2,"gloss":"사항 s 를 제30조 처리방침에 공개함","kind":"prim","name":"처리방침공개","src":"L011357.A28_8.P1.I3.S1"}
+{"arity":2,"gloss":"개인정보처리자가 이용 목적·유형을 제30조 처리방침에 포함함","kind":"prim","name":"처리방침포함","src":"L011357.A28_12.P5"}
+{"arity":2,"gloss":"c 는 처리방침 p 에 포함되어야 하는 사항 (제1호~제8호)","kind":"prim","name":"처리방침포함사항","src":"L011357.A30.P1"}
+{"arity":1,"gloss":"x 가 공공기관 개인정보 처리업무를 방해할 목적을 가짐","kind":"prim","name":"처리업무방해목적","src":"L011357.A70.I1"}
+{"arity":2,"gloss":"사건 c 에 대한 처리절차가 진행 중","kind":"prim","name":"처리절차진행","src":"L011357.A48.P2"}
+{"arity":1,"gloss":"i 는 개인정보 처리에 관한 정보","kind":"prim","name":"처리정보","src":"L011357.A4.I1"}
+{"arity":2,"gloss":"c 는 정보 i 의 개인정보 처리의 일시적 정지","kind":"prim","name":"처리정지","src":"L011357.A64.P1.I2"}
+{"arity":2,"kind":"ot","name":"처리정지사유","phrase":"법률 특별규정·법령상 의무·생명신체 우려·재산이익 침해 우려·소관업무·계약이행 곤란 등 거절 사유","src":"L011357.A37.P2"}
+{"arity":2,"gloss":"x 가 정보 i 의 처리정지를 요구함","kind":"prim","name":"처리정지요구","src":"L011357.A37.P1"}
+{"arity":2,"gloss":"정보 i 가 정보주체의 처리정지 요구에 따라 처리가 정지된 상태","kind":"prim","name":"처리정지요구에의한정지","src":"L011357.A37.P5"}
+{"arity":2,"gloss":"x 는 개인정보 i 의 처리 정지, 정정·삭제 및 파기를 요구할 권리","kind":"prim","name":"처리정지파기요구권","src":"L011357.A4.I4"}
+{"arity":2,"gloss":"x 가 처리정지된 정보 i 를 파기 등 조치함","kind":"prim","name":"처리정지후파기","src":"L011357.A37.P5"}
+{"arity":2,"gloss":"사건 e 로 개인정보 처리 전부가 제한됨 (e 의 대상 i)","kind":"prim","name":"처리제한","src":"L011357.A28_14.P1"}
+{"arity":1,"gloss":"c 는 시정조치·과징금·고발·과태료 등 처분의 내용 및 결과","kind":"prim","name":"처분결과","src":"L011357.A66.P1"}
+{"arity":2,"gloss":"정보주체 x 가 전송 요구 e 를 철회","kind":"prim","name":"철회","src":"L011357.A35_2.P5"}
+{"arity":1,"gloss":"c 는 정보주체가 이전을 원하지 않을 때 취할 수 있는 방법과 절차","kind":"prim","name":"철회방법절차","src":"L011357.A27.P1.I3"}
+{"arity":1,"gloss":"x 는 청구 (청구취지·청구원인으로 특정)","kind":"prim","name":"청구","src":"L001700.A249"}
+{"arity":1,"gloss":"법원사무관등이 청구 직후 그 청구 사실을 알릴 수 있는 상태에 있음 (시간 불확정 보조)","kind":"prim","name":"청구직후통지가능","src":"L011357.A39_6.P1"}
+{"arity":2,"gloss":"사건 e 는 행정절차법에 따른 청문을 실시함","kind":"prim","name":"청문실시","src":"L011357.A33.P8"}
+{"arity":2,"gloss":"x 가 소관 사무 y 를 총괄한다","kind":"prim","name":"총괄","src":"L011357.A7_3.P1"}
+{"arity":1,"gloss":"c 는 개인정보 보호에 필요한 전문 인력과 충분한 예산의 지원 등 총괄적인 관리 조치","kind":"prim","name":"총괄관리조치","src":"L011357.A30_3"}
+{"arity":3,"gloss":"x 가 대상 y 의 영상을 장치 i 로 촬영함","kind":"prim","name":"촬영","src":"L011357.A25_2.P1"}
+{"arity":2,"gloss":"정보주체 y 가 촬영 거부 의사를 밝히지 아니함","kind":"prim","name":"촬영거부의사미표명","src":"L011357.A25_2.P1.I2"}
+{"arity":2,"gloss":"촬영 사실을 명확히 표시하여 정보주체가 알 수 있게 함","kind":"prim","name":"촬영사실명확표시","src":"L011357.A25_2.P1.I2"}
+{"arity":2,"gloss":"촬영 사실을 정보주체에게 알림","kind":"prim","name":"촬영사실알림","src":"L011357.A25_2.P3"}
+{"arity":1,"kind":"ot","name":"최소범위","phrase":"최소한","src":"L011357.A28.P1"}
+{"arity":2,"gloss":"정보 i 가 목적에 필요한 최소한의 개인정보임","kind":"prim","name":"최소수집","src":"L011357.A3.P1"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"최소정보","src":"L011357.A22_2.P2","what":"법정대리인 동의를 받기 위하여 필요한 최소한의 정보"}
+{"arity":2,"gloss":"e 는 목적 c 에 필요한 최소한의 개인정보만을 수집하는 행위","kind":"prim","name":"최소한수집","src":"L011357.A16.P1"}
+{"arity":1,"gloss":"x 는 개인정보의 안전한 처리 및 정보주체 권리 보호에 대한 최종적인 책임자","kind":"prim","name":"최종책임자","src":"L011357.A30_3"}
+{"arity":3,"gloss":"e 는 신청인 y 가 사건 k 에 당사자로 추가 포함되기를 신청하는 행위 (신청 대상 x 는 분쟁조정위원회)","kind":"prim","name":"추가당사자신청","src":"L011357.A49.P3"}
+{"arity":2,"gloss":"x 는 정보 i 를 원래 상태로 복원하기 위한 추가 정보를 별도로 분리하여 보관·관리한다","kind":"prim","name":"추가정보보관","src":"L011357.A28_4.P1"}
+{"arity":1,"gloss":"x 는 몰수할 수 없을 때의 추징","kind":"prim","name":"추징","src":"L001692.A48"}
+{"arity":2,"gloss":"x 가 장소 y 에 출석한다","kind":"prim","name":"출석","src":"L011357.A7_3.P3"}
+{"arity":2,"gloss":"사건 e 로 분쟁당사자나 참고인 y 를 위원회에 출석하도록 함","kind":"prim","name":"출석요구","src":"L011357.A45.P5"}
+{"arity":2,"gloss":"e 는 경비 c 를 출연하는 행위","kind":"prim","name":"출연","src":"L011357.A68.P3"}
+{"arity":2,"gloss":"x 가 위반행위 k 와 관련하여 취득한 금품·이익 c","kind":"prim","name":"취득금품","src":"L011357.A74_2"}
+{"arity":2,"gloss":"e 는 x 가 법원 k 에 제출한 비밀유지명령 취소신청","kind":"prim","name":"취소신청","src":"L011357.A39_5.P1"}
+{"arity":2,"gloss":"x 가 정보 i 에 관한 권리 또는 이익을 침해받았다","kind":"prim","name":"침해받음","src":"L011357.A62.P1"}
+{"arity":2,"gloss":"e 는 중앙행정기관의 장 x 가 보호위원회에 개인정보 침해요인 평가를 요청하는 행위 (대상 = 평가)","kind":"prim","name":"침해요인평가요청","src":"L011357.A8_2.P1"}
+{"arity":2,"gloss":"c 는 정보 i 에 대한 개인정보 침해행위","kind":"prim","name":"침해행위","src":"L011357.A64.P1.I1"}
+{"arity":2,"gloss":"전송 요구 e 로 타인 권리나 정당한 이익을 침해","kind":"prim","name":"타인권리침해","src":"L011357.A35_2.P7"}
+{"arity":1,"gloss":"사실 s 를 다른 증거로 증명하기 어려움","kind":"ot","name":"타증거증명기대곤란","phrase":"다른 증거로 증명하는 것을 기대하기도 어려운 경우","src":"L011357.A39_3.P5"}
+{"arity":2,"gloss":"e 는 통계작성·과학적 연구·공익적 기록보존 등을 위한 가명정보 처리 행위","kind":"prim","name":"통계작성목적가명처리","src":"L011357.A28_2.P1"}
+{"arity":2,"gloss":"파일 f 의 정보를 자 y 에게 통상적 또는 반복적으로 제공함","kind":"prim","name":"통상반복제공","src":"L011357.A32.P1.I6"}
+{"arity":2,"gloss":"e 는 정보주체에게 사항을 알리는 통지 행위","kind":"prim","name":"통지","src":"L011357.A34.P1"}
+{"arity":1,"gloss":"정보주체 연락처를 알 수 없는 등 정당한 사유가 있음","kind":"ot","name":"통지갈음가능","phrase":"정당한 사유","src":"L011357.A34.P1"}
+{"arity":1,"gloss":"x 는 이 법에 따른 이용ㆍ제공 내역 통지 대상이 되는 개인정보처리자","kind":"prim","name":"통지대상","src":"L011357.A20_2.P1"}
+{"arity":2,"gloss":"통지로 인하여 사건 e 가 타인에게 해를 줄 우려","kind":"ot","name":"통지해침우려","phrase":"다른 사람의 생명·신체를 해할 우려 또는 재산·이익을 부당하게 침해할 우려","src":"L011357.A20.P4.I2"}
+{"arity":1,"gloss":"x 는 다른 법률에 특별한 규정","kind":"prim","name":"특별규정","src":"L011357.A60"}
+{"arity":1,"kind":"ot","name":"특별사유","phrase":"특별한 사유","src":"L011357.A43.P3"}
+{"arity":1,"gloss":"권고를 받은 기관에 특별한 사유가 없음","kind":"prim","name":"특별사유없음","src":"L011357.A64.P3"}
+{"arity":1,"gloss":"정정·삭제에 관하여 다른 법령에 특별한 절차가 규정되어 있음","kind":"prim","name":"특별절차규정","src":"L011357.A36.P2"}
+{"arity":1,"kind":"ot","name":"특별한사정","phrase":"특별한 사정이 없으면","src":"L011357.A7_9.P3"}
+{"arity":2,"gloss":"x 가 정보 i 로 특정 개인을 알아보려는 목적을 가짐","kind":"prim","name":"특정개인식별목적","src":"L011357.A28_5.P1"}
+{"arity":1,"kind":"ot","name":"파견필요","phrase":"효율적으로 하기 위하여 필요하면","src":"L011357.A62.P4"}
+{"arity":2,"gloss":"x 가 개인정보 i 를 파기하는 조치","kind":"prim","name":"파기조치","src":"L011357.A21.P1"}
+{"arity":2,"gloss":"가명정보 i 를 파기한 날 d","kind":"prim","name":"파기한날","src":"L011357.A28_4.P3"}
+{"arity":1,"gloss":"x 는 파산선고를 받은 사람으로서 신청기한 내 면책신청을 하지 아니한 사람","kind":"prim","name":"파산선고면책신청해태","src":"L011357.A7_7.P2"}
+{"arity":2,"gloss":"정보 i 가 제32조제2항 각 호의 개인정보파일에 포함됨","kind":"ext","name":"파일제외대상","see":"L011357.A32.P2","src":"L011357.A20.P4.I1"}
+{"arity":2,"gloss":"e 는 보호위원회가 개인정보 처리방침의 사항을 평가하는 행위","kind":"prim","name":"평가","src":"L011357.A30_2.P1"}
+{"arity":2,"gloss":"사건 e 는 평가 결과를 인터넷 홈페이지 등으로 공개하는 행위","kind":"prim","name":"평가결과공개","src":"L011357.A11_2.P3"}
+{"arity":2,"gloss":"사건 e 는 보호위원회가 자 y 를 평가기관으로 지정함","kind":"prim","name":"평가기관지정","src":"L011357.A33.P2"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"평가기관지정요건","src":"L011357.A33.P2","what":"평가기관으로 지정받기 위한 인력·설비 및 그 밖에 필요한 요건"}
+{"arity":2,"gloss":"사건 e 는 보호위원회가 평가기관 y 의 지정을 취소함","kind":"prim","name":"평가기관지정취소","src":"L011357.A33.P7"}
+{"arity":2,"gloss":"평가기관 y 에 대해 지정취소 사유가 되는 대통령령 정의 사유","kind":"ot","name":"평가기관지정취소사유","phrase":"그 밖에 대통령령으로 정하는 사유","src":"L011357.A33.P7.I5"}
+{"arity":1,"gloss":"개인정보의 목적 외 수집, 오용·남용 및 무분별한 감시·추적 등에 따른 폐해","kind":"prim","name":"폐해","src":"L011357.A5.P1"}
+{"arity":2,"gloss":"사건 e 는 우수기관 및 그 소속 직원에 대한 포상 행위","kind":"prim","name":"포상","src":"L011357.A11_2.P4"}
+{"arity":1,"gloss":"c 는 개인정보 보호 표준지침","kind":"prim","name":"표준지침","src":"L011357.A12.P1"}
+{"arity":2,"gloss":"x 가 플랫폼 p 를 구축·운영하는 행위","kind":"prim","name":"플랫폼구축운영","src":"L011357.A35_4.P2"}
+{"arity":2,"gloss":"x 는 소송 y 의 피고","kind":"prim","name":"피고","src":"L001700.A248"}
+{"arity":2,"gloss":"x 가 정보 i 유출등 후 피해 최소화 대책을 마련·조치함","kind":"prim","name":"피해최소화대책","src":"L011357.A34.P3"}
+{"arity":2,"gloss":"c 는 해당 전문기관의 업무 수행을 위하여 필요한 경비","kind":"prim","name":"필요경비","src":"L011357.A68.P3"}
+{"arity":1,"gloss":"s 는 각 호에 열거된 필요한 시책 (호 목록의 항목)","kind":"prim","name":"필요시책","src":"L011357.A13"}
+{"arity":2,"kind":"ot","name":"필요인정","phrase":"필요하다고 인정하면","src":"L011357.A61.P1"}
+{"arity":1,"kind":"ot","name":"합리적고려","phrase":"시간ㆍ비용ㆍ기술 등을 합리적으로 고려할 때","src":"L011357.A58_2"}
+{"arity":2,"kind":"ot","name":"합리적범위","phrase":"기술적으로 허용되는 합리적인 범위","src":"L011357.A35_2.P3"}
+{"arity":2,"gloss":"y 는 x 조정에 대한 준재심(민사소송법 제461조)","kind":"prim","name":"해당조정준재심","src":"L011357.A45_2"}
+{"arity":2,"gloss":"사건 e 에서 행위자가 x 를 해촉","kind":"prim","name":"해촉","src":"L011357.A7_5.P1"}
+{"arity":2,"gloss":"결정 r 은 단체소송을 허가하거나 불허가하는 법원의 결정","kind":"prim","name":"허가불허가결정","src":"L011357.A55.P2"}
+{"arity":1,"gloss":"x 는 제55조제1항 각 호의 요건을 모두 갖춘 단체소송 사건","kind":"prim","name":"허가요건충족","src":"L011357.A55.P1"}
+{"arity":1,"gloss":"x 는 헌법재판소","kind":"prim","name":"헌법재판소","src":"L001444.A111"}
+{"arity":2,"gloss":"x 가 처리 현황·체계를 조사하거나 관계자로부터 보고받음","kind":"prim","name":"현황조사보고","src":"L011357.A31.P5"}
+{"arity":2,"gloss":"x 가 보호책임자 협의회 c 를 구성·운영함","kind":"prim","name":"협의회구성","src":"L011357.A31.P8"}
+{"arity":1,"gloss":"보호위원회가 협의회 활동을 지원함","kind":"prim","name":"협의회지원","src":"L011357.A31.P9"}
+{"arity":2,"gloss":"사건 e 로 관계 기관 y 에 자료·의견 제출 등 협조를 요청함","kind":"prim","name":"협조요청","src":"L011357.A45.P4"}
+{"arity":1,"gloss":"x 는 형 (형법 제41조의 형의 종류)","kind":"prim","name":"형","src":"L001692.A41"}
+{"arity":1,"gloss":"x 는 제7조의7 제2항 각 호 죄를 범하여 금고 이상 형의 선고유예를 받은 사람","kind":"prim","name":"형선고유예형죄","src":"L011357.A7_7.P2"}
+{"arity":1,"gloss":"재판 r 이 확정됨","kind":"prim","name":"확정","src":"L011357.A39_5.P4"}
+{"arity":2,"gloss":"x 가 정보주체가 주민등록번호 없이 홈페이지 회원 가입할 수 있는 방법을 제공함","kind":"prim","name":"회원가입방법제공","src":"L011357.A24_2.P3"}
+{"arity":2,"gloss":"x 는 사건 y 의 회피","kind":"prim","name":"회피","src":"L001700.A49"}
+{"arity":2,"gloss":"위원 x 는 사안 y 에 대하여 회피할 수 있다","kind":"prim","name":"회피가능","src":"L011357.A7_11.P3"}
+{"arity":1,"instrument":"대통령령","kind":"delegated","name":"효과적권리지원","src":"L011357.A35_3.P1.I4","what":"그 밖에 정보주체의 권리행사를 효과적으로 지원하기 위한 업무"}
