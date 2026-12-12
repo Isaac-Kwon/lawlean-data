@@ -5,7 +5,9 @@ Lean 4. GitHub Pages serves this repository as it is; the web viewer reads the f
 
 The current content is a **pilot**: a few statutes (개인정보 보호법, 소음ㆍ진동관리법 and the six base codes:
 헌법, 민법, 형법, 상법, 민사소송법, 형사소송법). `index/laws.tsv` lists exactly what is present. It holds the
-rule-based results (units, references, defined terms); there are no symbolic (sym) or Lean results yet.
+rule-based results (units, references, defined terms). Symbolic (sym) and Lean results exist for one statute only,
+개인정보 보호법, and cover a few of its articles: they are the hand-written worked example of the lawlean repository
+(`sym/examples/`, `model` is `manual` in `sym.jsonl`), not model output.
 
 ## Layout
 
