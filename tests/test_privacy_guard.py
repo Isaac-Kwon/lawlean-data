@@ -29,6 +29,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # Files that state authorship on purpose: an email there is not a finding.
 AUTHORSHIP_FILES = {"LICENSE", "NOTICE", "AUTHORS", "CITATION.cff", "package.json", "pyproject.toml", ".mailmap",
                     "package-lock.json"}  # lock files quote third-party package notices
+AUTHORSHIP_DIRS = ("third_party/licenses/",)  # verbatim upstream license texts (THIRD_PARTY_NOTICES.md)
 ALLOWED_EMAIL_DOMAINS = ("example.com", "example.org", "example.net", ".example", ".invalid", ".test")
 ALLOWED_EMAILS = {"noreply@anthropic.com", "git@github.com"}
 # Single-label URL hosts that are placeholders, not machines.
@@ -85,7 +86,7 @@ def scan_line(line: str, filename: str, deny: re.Pattern | None) -> list[str]:
             kinds.append("denylisted name")
     if any(not m.group().startswith(ALLOWED_IP_PREFIXES) for m in IP.finditer(line)):
         kinds.append("IP address")
-    if Path(filename).name not in AUTHORSHIP_FILES:
+    if Path(filename).name not in AUTHORSHIP_FILES and not filename.startswith(AUTHORSHIP_DIRS):
         for m in EMAIL.finditer(line):
             address = m.group().lower()
             if address not in ALLOWED_EMAILS and not address.endswith(ALLOWED_EMAIL_DOMAINS):
@@ -152,6 +153,8 @@ class PrivacyGuard(unittest.TestCase):
         for line in allowed:
             self.assertEqual(scan_line(line, "a.md", deny), [], line)
         self.assertEqual(scan_line("Apache Sp" "ark", "a.md", deny_pattern(["sp" "ark"])), [])
+        self.assertEqual(scan_line("Copyright (c) A. Author <a" "@author.org>", "third_party/licenses/x.txt", None), [])
+        self.assertTrue(scan_line("Copyright (c) A. Author <a" "@author.org>", "docs/x.md", None))
         self.assertTrue(scan_line('{"ho' + 'st": "mybox"}', "m.json", None))
 
 

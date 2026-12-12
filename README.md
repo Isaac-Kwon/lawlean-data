@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://lawlean.isaack.dev/brand/lawlean-logo-horizontal-dark.svg">
+    <img src="https://lawlean.isaack.dev/brand/lawlean-logo-horizontal.svg" alt="Lawlean" width="300">
+  </picture>
+</p>
+
 # lawlean-data
 
 Analysis data of [Lawlean](https://github.com/Isaac-Kwon/lawlean), a project that formalizes Korean statutes in
