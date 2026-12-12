@@ -3,7 +3,9 @@
 
     python scripts/build_parquet.py <tree>
 
-Run by the Pages workflow on the artifact directory; the output is never committed."""
+Run by the Pages workflow on the artifact directory; the output is never committed. The export carries no statute
+text, so units.label_ko, units.title, units.text and edges.surface are NULL here (the daemon's catalog has them);
+the columns stay so that the same SQL runs on both."""
 from __future__ import annotations
 
 import json
@@ -31,6 +33,9 @@ TABLES = {
 
 def law_of(uid: str | None) -> str | None:
     return uid.partition(".")[0] if uid else None
+
+
+KINDS = {"A": "article", "P": "paragraph", "I": "item", "S": "subitem"}
 
 
 def jsonl(tree: Path, rels: list[str]):
@@ -61,26 +66,24 @@ def rows(tree: Path, export: dict):
     indexes = export["indexes"]
     metas = [json.loads((tree / "laws" / r["law_uid"] / "meta.json").read_text(encoding="utf-8"))
              for r in tsv(tree, indexes["laws"])]
-    present = {m["law_uid"] for m in metas}
     for m in metas:
         law = m["law_uid"]
         yield "laws", m
         for u in jsonl(tree, m["files"]["units"]):
             parts = u["uid"].split(".")
-            yield "units", dict(u, law_uid=law, article=".".join(parts[:2]))
-        # edges leaving a present law, plus those arriving from laws that are not in this tree
-        outgoing = jsonl(tree, m["files"]["refs_out"])
-        incoming = (e for e in jsonl(tree, m["files"]["refs_in"]) if law_of(e["src"]) not in present)
-        for source in (outgoing, incoming):
-            for e in source:
-                yield "edges", dict(e, src_law=law_of(e["src"]), dst_law=e.get("dst_law") or law_of(e.get("dst")))
+            yield "units", dict(u, law_uid=law, article=".".join(parts[:2]), parent=".".join(parts[:-1]),
+                                kind=KINDS[parts[-1][0]], deleted=u.get("deleted", False))
+        for e in jsonl(tree, m["files"]["refs_out"]):
+            yield "edges", dict(e, src_law=law_of(e["src"]), dst_law=e.get("dst_law") or law_of(e.get("dst")))
         for r in jsonl(tree, m["files"]["sym"]):
             for n in r["norms"]:
                 yield "sym_norms", dict(n, article=r["article"], law_uid=law, norm_id=n["id"], run_id=r["run_id"])
     for r in tsv(tree, indexes["terms"]):
-        yield "terms", r
-    for r in tsv(tree, indexes["term_uses"]):
-        yield "term_uses", r
+        yield "terms", dict(r, term_id=f"{r['law_uid']}#{r['term']}")
+    for rel in indexes["term_uses"]:
+        law = rel.rpartition("/")[2].partition(".")[0]  # index/term_uses/<law_uid>[.001].tsv
+        for r in tsv(tree, [rel]):
+            yield "term_uses", dict(r, term_id=f"{law}#{r['term']}")
     for r in tsv(tree, indexes["symbols"]):
         yield "sym_symbols", dict(r, grp=r["group"])
 

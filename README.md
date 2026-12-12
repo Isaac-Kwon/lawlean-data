@@ -5,7 +5,9 @@ Lean 4. GitHub Pages serves this repository as it is; the web viewer reads the f
 
 The current content is a **pilot**: a few statutes (개인정보 보호법, 소음ㆍ진동관리법 and the six base codes:
 헌법, 민법, 형법, 상법, 민사소송법, 형사소송법). `index/laws.tsv` lists exactly what is present. It holds the
-rule-based results (units, references, defined terms). Symbolic (sym) and Lean results exist for one statute only,
+rule-based results (unit ids, references, defined terms). It holds **analysis only, not the statute texts**: each
+unit is an id (law, article, paragraph, item) with a hash of its text, and the text is read from the public corpus
+forks at the tag in `export.json` (`Isaac-Kwon/legalize-kr`, `lawlean-pin-YYYYMMDD`). Symbolic (sym) and Lean results exist for one statute only,
 개인정보 보호법, and cover a few of its articles: they are the hand-written worked example of the lawlean repository
 (`sym/examples/`, `model` is `manual` in `sym.jsonl`), not model output.
 
@@ -13,12 +15,12 @@ rule-based results (units, references, defined terms). Symbolic (sym) and Lean r
 
 ```
 export.json            schema, corpus pins, source runs, list of index files, counts
-laws/<law_uid>/        meta.json, units.jsonl, refs_out.jsonl, refs_in.jsonl
+laws/<law_uid>/        meta.json, units.jsonl, refs_out.jsonl
                        (with sym results: sym.jsonl, vocab.jsonl, lean/)
 index/                 laws.tsv, terms.tsv, term_uses/, symbols.tsv, symbol_uses/, edges_summary.tsv
 ```
 
-The format is `lawlean.export/v1`, specified in
+The format is `lawlean.export/v2`, specified in
 [docs/contracts/export.md](https://github.com/Isaac-Kwon/lawlean/blob/main/docs/contracts/export.md).
 
 - Read file names from `export.json` (`indexes`) and each `meta.json` (`files`). A file over 5,000,000 bytes is
@@ -26,6 +28,9 @@ The format is `lawlean.export/v1`, specified in
   header). An empty list means there is nothing of that kind.
 - UTF-8, LF. JSON keys are sorted; JSONL has one record per line in a stable order.
 - Unit ids look like `L011357.A15.P1.I2` (statute, article, paragraph, item).
+- To show a unit's text, find it by those numbers in the statute's Markdown file and check the dates and the hash
+  (export.md §5). Citations of a statute are found in the `refs_out.jsonl` of the laws listed for it in
+  `index/edges_summary.tsv`.
 - Parquet tables for SQL (`parquet/tables.json` lists them) exist only on the published site; they are not in git.
 
 Try it locally:
@@ -37,8 +42,8 @@ python -m http.server 8000
 
 ## Source, license and caveats
 
-- Statute texts come from [legalize-kr](https://github.com/legalize-kr/legalize-kr) at the commit recorded in
-  `export.json`. The statutes are works of the Korean government that are not protected by copyright
+- The analysis was made from [legalize-kr](https://github.com/legalize-kr/legalize-kr) at the commit recorded in
+  `export.json` (provenance); the texts are not part of this repository. The statutes are works of the Korean government that are not protected by copyright
   (Copyright Act, art. 7). legalize-kr publishes its repository structure and metadata under the MIT license.
 - The analysis results and other material added by this project are licensed under
   [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) (see [LICENSE](LICENSE)): credit the
