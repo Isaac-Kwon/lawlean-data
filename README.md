@@ -5,17 +5,18 @@ Lean 4. GitHub Pages serves this repository as it is; the web viewer reads the f
 
 The current content is a **pilot**: a few statutes (개인정보 보호법, 소음ㆍ진동관리법 and the six base codes:
 헌법, 민법, 형법, 상법, 민사소송법, 형사소송법). `index/laws.tsv` lists exactly what is present. It holds the
-rule-based results (unit ids, references, defined terms). It holds **analysis only, not the statute texts**: each
+rule-based results (unit ids, references, defined terms, clause positions, legal notes, review candidates). It holds **analysis only, not the statute texts**: each
 unit is an id (law, article, paragraph, item) with a hash of its text, and the text is read from the public corpus
-forks at the tag in `export.json` (`Isaac-Kwon/legalize-kr`, `lawlean-pin-YYYYMMDD`). Symbolic (sym) and Lean results exist for one statute only,
-개인정보 보호법, and cover a few of its articles: they are the hand-written worked example of the lawlean repository
-(`sym/examples/`, `model` is `manual` in `sym.jsonl`), not model output.
+forks at the tag in `export.json` (`Isaac-Kwon/legalize-kr`, `lawlean-pin-YYYYMMDD`). Symbolic (sym) results are answers of language models for the pilot statutes, limited to articles whose text matches
+the pinned corpus (`meta.counts` of each law gives how many were planned, accepted, failed or left out). The Lean files
+are generated from them and have not been compiled; items that cite a missing norm are not in the Lean.
 
 ## Layout
 
 ```
 export.json            schema, corpus pins, source runs, list of index files, counts
 laws/<law_uid>/        meta.json, units.jsonl, refs_out.jsonl
+                       clauses.jsonl, notes.jsonl, findings.jsonl (where there is anything to list)
                        (with sym results: sym.jsonl, vocab.jsonl, lean/)
 index/                 laws.tsv, terms.tsv, term_uses/, symbols.tsv, symbol_uses/, edges_summary.tsv
 ```
