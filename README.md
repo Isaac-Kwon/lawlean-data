@@ -8,7 +8,9 @@
 # lawlean-data
 
 Analysis data of [Lawlean](https://github.com/Isaac-Kwon/lawlean), a project that formalizes Korean statutes in
-Lean 4. GitHub Pages serves this repository as it is; the web viewer reads the files one by one.
+Lean 4. GitHub Actions publishes the data as a GitHub Pages site of small gzip files, which the web viewer reads one by
+one, and as download formats (Parquet, DuckDB, JSONL, CSV) in the releases. How to upload data and what is
+published: [docs/DATA.md](docs/DATA.md).
 
 The current content is a **pilot**: a few statutes (개인정보 보호법, 소음ㆍ진동관리법 and the six base codes:
 헌법, 민법, 형법, 상법, 민사소송법, 형사소송법). `index/laws.tsv` lists exactly what is present. It holds the
@@ -39,7 +41,8 @@ The format is `lawlean.export/v2`, specified in
 - To show a unit's text, find it by those numbers in the statute's Markdown file and check the dates and the hash
   (export.md §5). Citations of a statute are found in the `refs_out.jsonl` of the laws listed for it in
   `index/edges_summary.tsv`.
-- Parquet tables for SQL (`parquet/tables.json` lists them) exist only on the published site; they are not in git.
+- The site also has query tables (`parquet/`) for the viewer; the other download formats are release assets. None of
+  these are in git.
 
 Try it locally:
 

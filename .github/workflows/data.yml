@@ -1,0 +1,65 @@
+name: data
+
+# Converts the data to download formats (Parquet, DuckDB, JSONL, CSV) and, on main, publishes them as the assets
+# of a GitHub Release named after the content of the data (docs/DATA.md).
+on:
+  push:
+    branches: [main, "lane/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: data-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  convert:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m unittest discover -s tests -v
+      - name: Validate the data and convert it
+        run: python scripts/lawdata.py downloads --plain --out "$RUNNER_TEMP/downloads"
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with:
+          name: downloads
+          path: ${{ runner.temp }}/downloads
+          compression-level: 0
+          retention-days: 3
+
+  release:
+    if: github.ref == 'refs/heads/main'
+    needs: convert
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: downloads
+          path: assets
+      - name: Create the release, unless this data already has one
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          digest=$(jq -r '.data_digest[0:12]' assets/manifest.json)
+          tag="dataset-$digest"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "Release $tag exists; the data did not change." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          when=$(jq -r '.data_time[0:10]' assets/manifest.json)
+          gh release create "$tag" assets/* --target "$GITHUB_SHA" --title "Dataset $when ($digest)" \
+            --notes-file assets/NOTICE.txt
