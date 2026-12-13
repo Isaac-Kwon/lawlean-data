@@ -96,7 +96,9 @@ LICENSE, README.md, CITATION.cff   plain
 `scripts/export_analyses.py` of lawlean and checked by its `check_export`, not by `scripts/lawdata.py validate`. The
 site build stores every file under `analyses/` as `<path>.gz`, manifest included. `analyses/manifest.json` lists each
 file with its sizes and sha256, the input runs, the budgets and the holds (families and columns that are not
-published). The tree carries no statute text. Reader bundles are one file per law, loaded on demand.
+published). The tree carries no statute text. Each input run in the manifest lists the code commit it ran with and the graph run it read;
+`superseded_inputs` names the inputs whose graph run has since been superseded (their tables wait for a rerun on the newer graph run).
+Judge results of held outputs are published as totals only. Reader bundles are one file per law, loaded on demand.
 
 ### Size
 
