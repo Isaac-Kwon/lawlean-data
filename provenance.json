@@ -1,0 +1,385 @@
+{
+ "activities": {
+  "analysis:03_analyses": {
+   "code_commit": null,
+   "method": "rule",
+   "name": "scripts/03_analyses.py",
+   "run_id": "20261209-000000-legacy-d066"
+  },
+  "analysis:03c_open_texture": {
+   "code_commit": null,
+   "method": "rule",
+   "name": "scripts/03c_open_texture.py",
+   "run_id": "20261209-000000-legacy-d066"
+  },
+  "analysis:03d_legal_checks": {
+   "code_commit": null,
+   "method": "rule",
+   "name": "scripts/03d_legal_checks.py",
+   "run_id": "20261209-000000-legacy-d066"
+  },
+  "analysis:03e_temporal": {
+   "code_commit": null,
+   "method": "rule",
+   "name": "scripts/03e_temporal.py",
+   "run_id": "20261209-000000-legacy-d066"
+  },
+  "analysis:03g_implicit_terms": {
+   "code_commit": null,
+   "method": "rule",
+   "name": "scripts/03g_implicit_terms.py",
+   "run_id": "20261209-000000-legacy-d066"
+  },
+  "analysis:06_conflicts": {
+   "code_commit": null,
+   "method": "rule",
+   "name": "scripts/06_conflicts.py",
+   "run_id": "20261209-000000-legacy-d066"
+  },
+  "api_network": {
+   "code_commit": "fcf8b70be238e0649b43e442404af8490f5ac2d1",
+   "method": "api",
+   "name": "law.go.kr open API citation network (lawgo network)",
+   "run_id": "20261212-220125-lawgo-network-2e99"
+  },
+  "api_refs": {
+   "code_commit": "b1564518ed981a4831fed006e8ccf0f449db97b1",
+   "method": "api",
+   "name": "law.go.kr open API, compared by lawlean.verify",
+   "run_id": "20261212-221818-verify-refs-471e"
+  },
+  "base_vocab": {
+   "code_commit": "2c6d939",
+   "commits": [
+    "2c6d939"
+   ],
+   "file": "vocab/base_terms.resolved.jsonl",
+   "method": "model",
+   "model": [
+    "Claude Opus 5.5"
+   ],
+   "model_source": "git co-author trailer",
+   "name": "shared base word list (vocab/base_terms.txt)",
+   "run_id": null
+  },
+  "citations": {
+   "code_commit": "f0a58403fd9693c921a741474afa323b9287fbd6",
+   "method": "rule",
+   "name": "citation coverage check (lawlean.quality.q2cite)",
+   "run_id": "20261212-174329-q2_citations-1cde"
+  },
+  "clauses": {
+   "code_commit": "79968e2b2371f58364e046604e950a7199d45a75",
+   "method": "rule",
+   "name": "lawlean.nlp clause split (scripts/q1_clauses.py)",
+   "run_id": "20261212-185055-q1-clauses-a937"
+  },
+  "corpus": {
+   "code_commit": "430ea6e88c58155121b8e0ea48b900a0a425aac3",
+   "method": "source",
+   "name": "legalize-kr",
+   "repo": "Isaac-Kwon/legalize-kr",
+   "run_id": null,
+   "tag": "lawlean-pin-20261209"
+  },
+  "export": {
+   "code_commit": "084931a62edd2ae1e6233247e740b1e8cc6887b4",
+   "method": "rule",
+   "name": "lawlean.export",
+   "run_id": null
+  },
+  "gate": {
+   "code_commit": "0ab218f703563efce21d9c05c18dc065e0e1272a",
+   "method": "rule",
+   "name": "mechanical coverage gate (lawlean-ml)",
+   "run_id": "20261212-192909-ml_gate-23d1"
+  },
+  "graph": {
+   "code_commit": "6b6405a26fc21f24b7823b0f31854e928a6ef9af",
+   "method": "rule",
+   "name": "lawlean.graph.refs (scripts/02_build_graph.py)",
+   "run_id": "20261212-220727-graph-2e1a"
+  },
+  "grounding": {
+   "code_commit": "fd157141b9ee96862a1507e8dbd29a3ea72a88b5",
+   "method": "rule",
+   "name": "term grounding check (lawlean.quality.q2ground)",
+   "run_id": "20261212-175751-q2_grounding-1af1"
+  },
+  "hand_lexicon": {
+   "code_commit": "81ccc1d",
+   "commits": [
+    "81ccc1d"
+   ],
+   "file": "sym/examples/L011357.sym.json",
+   "method": "model",
+   "model": [
+    "Claude Opus 5.5"
+   ],
+   "model_source": "git co-author trailer",
+   "name": "example sym document written in the repository",
+   "run_id": null
+  },
+  "lean": {
+   "code_commit": "084931a62edd2ae1e6233247e740b1e8cc6887b4",
+   "method": "rule",
+   "name": "lawlean.leangen.emit (autofix)",
+   "run_id": null
+  },
+  "lean_compile": {
+   "code_commit": null,
+   "method": "rule",
+   "name": "lake build of the sym run's Lean",
+   "run_id": "20261212-192957-sym_lean_compile-e03c",
+   "scope": "group file of the sym run, not the exported file"
+  },
+  "parse": {
+   "code_commit": "6b6405a26fc21f24b7823b0f31854e928a6ef9af",
+   "method": "rule",
+   "name": "lawlean.corpus.parse (scripts/01_enumerate.py)",
+   "run_id": "20261212-220727-graph-2e1a"
+  },
+  "rules": {
+   "code_commit": "f493f4e31b28eca3e1d31918594b12198ae4c0d5",
+   "method": "rule",
+   "name": "lawlean.extract (scripts/extract_rules.py)",
+   "run_id": "20261212-231702-extract_rules-5d10"
+  },
+  "slots": {
+   "code_commit": "084931a62edd2ae1e6233247e740b1e8cc6887b4",
+   "method": "rule",
+   "name": "lawlean.corpus.slots (clause slots)",
+   "run_id": null
+  },
+  "sym_check": {
+   "code_commit": "6ef1ae1915eb4e45b8965ec91c3d58d2785de01c",
+   "method": "rule",
+   "name": "validator and recheck (scripts/sym_trial.py, lawlean.llmops.recheck; autofix parser)",
+   "run_id": "20261212-172223-batch-recover-45d7"
+  },
+  "sym_model": {
+   "code_commit": null,
+   "method": "model",
+   "model": [
+    "claude-haiku-5-5"
+   ],
+   "name": "symbolic IR request (scripts/13_sym_run.py, Anthropic Message Batches)",
+   "params": {
+    "effort": null,
+    "max_tokens": null,
+    "temperature": null,
+    "thinking": null
+   },
+   "prompt_files": [
+    "prompts/system_base.md",
+    "prompts/task_sym.md"
+   ],
+   "prompt_hash": null,
+   "run_id": "20261212-172223-batch-recover-45d7"
+  },
+  "sym_recovery": {
+   "code_commit": "6ef1ae1915eb4e45b8965ec91c3d58d2785de01c",
+   "method": "rule",
+   "name": "lawlean.llmops.recover (answers re-assigned to articles)",
+   "run_id": "20261212-172223-batch-recover-45d7"
+  }
+ },
+ "chains": {
+  "analysis:broken_ref": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03_analyses",
+   "export"
+  ],
+  "analysis:candidate_definition": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03g_implicit_terms",
+   "export"
+  ],
+  "analysis:cc_decision": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03d_legal_checks",
+   "export"
+  ],
+  "analysis:conflict": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:06_conflicts",
+   "export"
+  ],
+  "analysis:deeming": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03d_legal_checks",
+   "export"
+  ],
+  "analysis:delegation_gap": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03_analyses",
+   "export"
+  ],
+  "analysis:drift": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03e_temporal",
+   "export"
+  ],
+  "analysis:mutatis": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03d_legal_checks",
+   "export"
+  ],
+  "analysis:open_texture": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03c_open_texture",
+   "export"
+  ],
+  "analysis:period": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03d_legal_checks",
+   "export"
+  ],
+  "analysis:presumption": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03d_legal_checks",
+   "export"
+  ],
+  "analysis:sanction": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03_analyses",
+   "export"
+  ],
+  "analysis:term_conflict": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03d_legal_checks",
+   "export"
+  ],
+  "analysis:transitional": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03d_legal_checks",
+   "export"
+  ],
+  "analysis:ultra_vires": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03d_legal_checks",
+   "export"
+  ],
+  "analysis:unanchored_subordinate": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03_analyses",
+   "export"
+  ],
+  "analysis:unsanctioned_duty": [
+   "corpus",
+   "parse",
+   "graph",
+   "analysis:03_analyses",
+   "export"
+  ],
+  "clause": [
+   "corpus",
+   "parse",
+   "clauses",
+   "export"
+  ],
+  "delegation": [
+   "corpus",
+   "parse",
+   "graph",
+   "api_refs",
+   "rules",
+   "export"
+  ],
+  "lean": [
+   "corpus",
+   "parse",
+   "slots",
+   "sym_model",
+   "sym_recovery",
+   "sym_check",
+   "gate",
+   "grounding",
+   "citations",
+   "rules",
+   "lean",
+   "lean_compile",
+   "export"
+  ],
+  "ref": [
+   "corpus",
+   "parse",
+   "graph",
+   "api_refs",
+   "api_network",
+   "export"
+  ],
+  "rule": [
+   "corpus",
+   "parse",
+   "graph",
+   "rules",
+   "export"
+  ],
+  "sym": [
+   "corpus",
+   "parse",
+   "slots",
+   "sym_model",
+   "sym_recovery",
+   "sym_check",
+   "gate",
+   "grounding",
+   "citations",
+   "rules",
+   "export"
+  ],
+  "term": [
+   "corpus",
+   "parse",
+   "graph",
+   "export"
+  ],
+  "unit": [
+   "corpus",
+   "parse",
+   "export"
+  ],
+  "vocab:base_vocab": [
+   "base_vocab",
+   "export"
+  ],
+  "vocab:hand_lexicon": [
+   "hand_lexicon",
+   "export"
+  ]
+ },
+ "schema": "lawlean.provenance/v1"
+}
