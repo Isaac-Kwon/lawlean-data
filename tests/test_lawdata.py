@@ -148,5 +148,16 @@ class LawData(unittest.TestCase):
         self.assertIn("new_field", db.execute(f"SELECT extra FROM '{path('laws.parquet')}'").fetchone()[0])
 
 
+class AnalysesTest(unittest.TestCase):
+    def test_analyses_are_packed_file_by_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root, out = Path(tmp) / "r", Path(tmp) / "o"
+            self.assertEqual(build_site.pack_analyses(root, out), 0)
+            write(root, "analyses/manifest.json", "{}\n")
+            write(root, "analyses/pa/style/counts.json", '{"a":1}\n')
+            self.assertEqual(build_site.pack_analyses(root, out), 2)
+            self.assertEqual(gzip.decompress((out / "analyses/pa/style/counts.json.gz").read_bytes()), b'{"a":1}\n')
+
+
 if __name__ == "__main__":
     unittest.main()
