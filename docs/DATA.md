@@ -90,6 +90,16 @@ LICENSE, README.md, CITATION.cff   plain
   (export.md §7: laws, units, edges, terms, term_uses, sym_norms, sym_symbols; public columns only). The fuller
   tables and the other formats are release assets. A query downloads each table it names, in one file.
 
+### Analyses (`analyses/`)
+
+`analyses/` (law map, parsing-only analyses, reader bundles; contract: export.md §9 in the lawlean repo) is written by
+`scripts/export_analyses.py` of lawlean and checked by its `check_export`, not by `scripts/lawdata.py validate`. The
+site build stores every file under `analyses/` as `<path>.gz`, manifest included. `analyses/manifest.json` lists each
+file with its sizes and sha256, the input runs, the budgets and the holds (families and columns that are not
+published). The tree carries no statute text. Each input run in the manifest lists the code commit it ran with and the graph run it read;
+`superseded_inputs` names the inputs whose graph run has since been superseded (graph run `20261213-124225-graph-g74a`, superseded by `20261213-181706-graph-c2d4`) (their tables wait for a rerun on the newer graph run).
+Judge results of held outputs are published as totals only. Reader bundles are one file per law, loaded on demand.
+
 ### Size
 
 GitHub Pages sites may be no larger than 1 GB. The build fails, and drops nothing, if the site would be larger.

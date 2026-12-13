@@ -1,0 +1,4068 @@
+{
+ "budgets": {
+  "family_gz_bytes": {
+   "map": 8000000,
+   "pa": 60000000,
+   "re_bundles": 150000000,
+   "re_impact": 150000000,
+   "re_obligations": 30000000
+  },
+  "family_raw_bytes": {
+   "map": 15000000,
+   "pa": 65000000,
+   "re_bundles": 105000000,
+   "re_impact": 70000000,
+   "re_obligations": 20000000
+  },
+  "gz_exceptions": {
+   "map/lawmap.light.json": 3000000,
+   "map/lawmap.samples.json": 3000000
+  },
+  "per_file_gz_bytes": 1500000,
+  "per_file_raw_bytes": 5000000,
+  "raw_exceptions": {
+   "map/lawmap.light.json": 8000000,
+   "map/lawmap.samples.json": 8000000
+  },
+  "total_gz_bytes": 400000000,
+  "total_raw_bytes": 250000000
+ },
+ "by_family": {
+  "abbrev": {
+   "bytes": 1446322,
+   "files": 6,
+   "gz_bytes": 248160
+  },
+  "bodies": {
+   "bytes": 1247351,
+   "files": 8,
+   "gz_bytes": 174074
+  },
+  "boilerplate": {
+   "bytes": 701546,
+   "files": 8,
+   "gz_bytes": 133024
+  },
+  "complexity": {
+   "bytes": 16176405,
+   "files": 10,
+   "gz_bytes": 3488250
+  },
+  "delegation_scope": {
+   "bytes": 17934723,
+   "files": 9,
+   "gz_bytes": 1911739
+  },
+  "map": {
+   "bytes": 13834664,
+   "files": 5,
+   "gz_bytes": 2059222
+  },
+  "network": {
+   "bytes": 1532227,
+   "files": 7,
+   "gz_bytes": 314359
+  },
+  "penalty": {
+   "bytes": 132761,
+   "files": 4,
+   "gz_bytes": 28411
+  },
+  "procedure_periods": {
+   "bytes": 2618515,
+   "files": 7,
+   "gz_bytes": 292441
+  },
+  "re_bundles": {
+   "bytes": 102957567,
+   "files": 107,
+   "gz_bytes": 8754858
+  },
+  "re_impact": {
+   "bytes": 62136065,
+   "files": 66,
+   "gz_bytes": 6565658
+  },
+  "re_obligations": {
+   "bytes": 16492862,
+   "files": 18,
+   "gz_bytes": 1140979
+  },
+  "style": {
+   "bytes": 876419,
+   "files": 7,
+   "gz_bytes": 160677
+  }
+ },
+ "codes": {
+  "ids": "'~' = the record's own uid, '^' = its law uid",
+  "why": {
+   "a1": "no actor of the table in the unit or its parents",
+   "a2": "relative clause, not a table actor",
+   "a3": "inherited from the parent unit",
+   "d1": "term filled in from a delegation (delegation_fill)",
+   "m1": "no target article found by the rule",
+   "m2": "a range 제N조부터 제M조까지 gave only its end points",
+   "m3": "several 준용 clauses in one sentence; the rule may have kept only some targets",
+   "s1": "scope guessed by rule"
+  }
+ },
+ "corpus_pins": [
+  {
+   "commit": "430ea6e88c58155121b8e0ea48b900a0a425aac3",
+   "name": "legalize-kr"
+  }
+ ],
+ "exporter": {
+  "commit": "085623633d1ba9a644e543e5913ff21cfa21c1c2",
+  "dirty": false
+ },
+ "families": {
+  "abbrev": {
+   "columns": {
+    "by_ministry.tsv": [
+     "ministry",
+     "used_before_defined",
+     "before_definition_article",
+     "full_after_defined",
+     "abbr_never_used",
+     "term_never_used"
+    ],
+    "items.tsv": [
+     "kind",
+     "law_uid",
+     "uid",
+     "article",
+     "term",
+     "full_form",
+     "scope",
+     "force",
+     "n_hits",
+     "evidence_uid",
+     "label"
+    ],
+    "law_metrics.abbrev.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "force",
+     "used_before_defined",
+     "before_definition_article",
+     "full_after_defined",
+     "abbr_never_used",
+     "term_never_used",
+     "total"
+    ],
+    "samples.tsv": [
+     "group",
+     "law",
+     "uid",
+     "article",
+     "term",
+     "full_form",
+     "force",
+     "evidence_uid",
+     "verdict",
+     "reason"
+    ]
+   },
+   "files": [
+    "by_ministry.tsv",
+    "items.tsv",
+    "law_metrics.abbrev.tsv",
+    "samples.tsv"
+   ],
+   "group_labels": {
+    "before_definition_article": "informational"
+   },
+   "kind": "review_candidates",
+   "label": "Defined-term and abbreviation consistency review candidates. before_definition_article rows are informational: citing an article by its number before the definition is normal drafting, not a defect. The other groups are review candidates.",
+   "precision": {
+    "independent": {
+     "correct": 8,
+     "date": "2026-12-13",
+     "items": [
+      {
+       "reason": "earlier use in same article, ordinary drafting",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "earlier use cites 제10조 by number",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "earlier use in same article",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "earlier use of the short form 사무처장 in the same law, before-definition",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "full 자격시험 used again after the abbreviation 시험",
+       "uid": "full_after_defined",
+       "verdict": "correct"
+      },
+      {
+       "reason": "full 운전면허시험관 used after 시험관",
+       "uid": "full_after_defined",
+       "verdict": "correct"
+      },
+      {
+       "reason": "earlier use lies outside the stated scope (이 조 및 제264조의3) of the definition",
+       "uid": "used_before_defined",
+       "verdict": "wrong"
+      },
+      {
+       "reason": "cites 제9조 by number",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "full name used again after the abbreviation",
+       "uid": "full_after_defined",
+       "verdict": "correct"
+      },
+      {
+       "reason": "term used in 제3조 before definition in 제8조",
+       "uid": "used_before_defined",
+       "verdict": "correct"
+      },
+      {
+       "reason": "cites 제30조 by number",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "cites within the same article",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "abbreviation never used again",
+       "uid": "abbr_never_used",
+       "verdict": "correct"
+      },
+      {
+       "reason": "full list used again after 시ㆍ도 declared",
+       "uid": "full_after_defined",
+       "verdict": "correct"
+      },
+      {
+       "reason": "cites 법 제57조의2제4항 by number",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "abbreviation never used again",
+       "uid": "abbr_never_used",
+       "verdict": "correct"
+      },
+      {
+       "reason": "earlier full name is the name-protection clause the run excludes",
+       "uid": "full_after_defined",
+       "verdict": "wrong"
+      },
+      {
+       "reason": "cites 제55조 by number",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      },
+      {
+       "reason": "abbreviation 주민등 never used again",
+       "uid": "abbr_never_used",
+       "verdict": "correct"
+      },
+      {
+       "reason": "cites 제42조 by number",
+       "uid": "before_definition_article",
+       "verdict": "partly"
+      }
+     ],
+     "judged_by": "independent",
+     "judged_file": "items.tsv",
+     "judged_run": "20261213-180553-survey_abbrev-0bf9",
+     "partly": 10,
+     "round": 1,
+     "sample_n": 20,
+     "seed": 20261215,
+     "selection": "sorted by kind|uid|term, Random(20261215).sample 20; pool 6126",
+     "wrong": 2
+    },
+    "lane": {
+     "by_group": {
+      "abbr_never_used": {
+       "correct": 29,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 1
+      },
+      "before_definition_article": {
+       "correct": 0,
+       "partly": 9,
+       "sample_n": 10,
+       "wrong": 1
+      },
+      "full_after_defined": {
+       "correct": 5,
+       "partly": 6,
+       "sample_n": 12,
+       "wrong": 1
+      },
+      "term_never_used": {
+       "correct": 28,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 2
+      },
+      "used_before_defined": {
+       "correct": 3,
+       "partly": 4,
+       "sample_n": 10,
+       "wrong": 3
+      }
+     },
+     "correct": 65,
+     "date": "2026-12-13",
+     "judged_by": "lane PA, hand judgement against the statute text (Claude Sonnet 5.5)",
+     "partly": 19,
+     "sample_n": 92,
+     "wrong": 8
+    },
+    "note": "lane = self-judged by the stage's lane; independent = judge with a seeded sample that excludes the lane's items"
+   },
+   "precision_label": {
+    "independent": "independent seeded sample, round 1 (2026-12-13): 8 of 20 correct, 10 partly, 2 wrong; judged on items.tsv",
+    "lane": "self-judged by the stage's lane (2026-12-13): 65 of 92 correct, 19 partly, 8 wrong",
+    "text": "self-judged by the stage's lane (2026-12-13): 65 of 92 correct, 19 partly, 8 wrong; independent seeded sample, round 1 (2026-12-13): 8 of 20 correct, 10 partly, 2 wrong; judged on items.tsv"
+   },
+   "run_id": "20261213-180553-survey_abbrev-0bf9",
+   "stage": "survey_abbrev"
+  },
+  "bodies": {
+   "columns": {
+    "bodies.tsv": [
+     "body_id",
+     "body",
+     "creator_law_uid",
+     "creator_law",
+     "kind",
+     "creator_uid",
+     "article",
+     "how",
+     "sub_body",
+     "generic",
+     "ministry",
+     "force",
+     "creator_promulgated"
+    ],
+    "body_edges.tsv": [
+     "body_id",
+     "body",
+     "creator_law",
+     "creator_uid",
+     "src_uid",
+     "src_article",
+     "src_law",
+     "edge",
+     "ambiguous",
+     "force",
+     "generic"
+    ],
+    "duplicate_names.tsv": [
+     "body",
+     "n_creators",
+     "laws",
+     "articles"
+    ],
+    "law_metrics.bodies.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "force",
+     "bodies_created",
+     "refs_out",
+     "refs_in_other_laws"
+    ],
+    "near_duplicate_names.tsv": [
+     "a",
+     "b",
+     "why",
+     "a_laws",
+     "b_laws",
+     "a_uid",
+     "b_uid"
+    ],
+    "samples.tsv": [
+     "group",
+     "body",
+     "creator_law_uid",
+     "creator_law",
+     "creator_uid",
+     "how",
+     "generic",
+     "a",
+     "b",
+     "why",
+     "a_laws",
+     "b_laws",
+     "src_uid",
+     "src_law",
+     "verdict",
+     "reason"
+    ]
+   },
+   "files": [
+    "bodies.tsv",
+    "body_edges.tsv",
+    "duplicate_names.tsv",
+    "law_metrics.bodies.tsv",
+    "near_duplicate_names.tsv",
+    "samples.tsv"
+   ],
+   "group_labels": {},
+   "kind": "registry",
+   "label": "Registry of bodies named by 설치/둔다 patterns; the lane's own sample judged 17 of 30 registry rows correct (generic names are the main miss). The stale/creator_newer flag is not exported.",
+   "precision": {
+    "independent": {
+     "correct": 18,
+     "date": "2026-12-13",
+     "items": [
+      {
+       "reason": "registry: sub-body, generic",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry correct",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry: generic 자문기구",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry: generic 사무기구",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry correct",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry correct",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry correct",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry: sub-body",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry: sub-body",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "registry correct",
+       "uid": "registry",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge: generic in own decree, correct",
+       "uid": "refers",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge correct",
+       "uid": "refers",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge: generic, ambiguous flag set, own decree",
+       "uid": "refers",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge: generic in own decree",
+       "uid": "refers",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge correct",
+       "uid": "refers",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge correct",
+       "uid": "refers",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge correct",
+       "uid": "refers",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge correct",
+       "uid": "refers",
+       "verdict": "correct"
+      },
+      {
+       "reason": "edge: name shared by several laws, ambiguous flag set",
+       "uid": "refers",
+       "verdict": "partly"
+      },
+      {
+       "reason": "matches the body name inside the law title 「선거관리위원회 공무원 규칙」",
+       "uid": "refers",
+       "verdict": "wrong"
+      }
+     ],
+     "judged_by": "independent",
+     "judged_file": "bodies.tsv (10 registry) + body_edges.tsv refers (10)",
+     "judged_run": "20261213-180616-survey_bodies-dd79",
+     "partly": 1,
+     "round": 1,
+     "sample_n": 20,
+     "seed": 20261215,
+     "selection": "sorted by body_id(|src_uid), Random(20261215).sample 10 each; pools 1537/4384",
+     "wrong": 1
+    },
+    "lane": {
+     "by_group": {
+      "near_duplicate": {
+       "correct": 1,
+       "partly": 0,
+       "sample_n": 3,
+       "wrong": 2
+      },
+      "registry": {
+       "correct": 17,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 13
+      }
+     },
+     "correct": 18,
+     "date": "2026-12-13",
+     "judged_by": "lane PA, hand judgement against the statute text (Claude Sonnet 5.5)",
+     "partly": 0,
+     "sample_n": 33,
+     "wrong": 15
+    },
+    "note": "lane = self-judged by the stage's lane; independent = judge with a seeded sample that excludes the lane's items"
+   },
+   "precision_label": {
+    "independent": "independent seeded sample, round 1 (2026-12-13): 18 of 20 correct, 1 partly, 1 wrong; judged on bodies.tsv (10 registry) + body_edges.tsv refers (10)",
+    "lane": "self-judged by the stage's lane (2026-12-13): 18 of 33 correct, 15 wrong",
+    "text": "self-judged by the stage's lane (2026-12-13): 18 of 33 correct, 15 wrong; independent seeded sample, round 1 (2026-12-13): 18 of 20 correct, 1 partly, 1 wrong; judged on bodies.tsv (10 registry) + body_edges.tsv refers (10)"
+   },
+   "run_id": "20261213-180616-survey_bodies-dd79",
+   "stage": "survey_bodies"
+  },
+  "boilerplate": {
+   "columns": {
+    "clusters.tsv": [
+     "cluster",
+     "n_forms",
+     "n_units",
+     "n_laws",
+     "majority_laws",
+     "majority_share",
+     "slots",
+     "fill_in_only_units"
+    ],
+    "deviants.tsv": [
+     "cluster",
+     "uid",
+     "law",
+     "title",
+     "ministry",
+     "force",
+     "similarity",
+     "form_laws",
+     "numeric_change",
+     "diff"
+    ],
+    "law_metrics.boilerplate.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "force",
+     "deviant_units",
+     "yangbeol_articles",
+     "yangbeol_without_exemption"
+    ],
+    "samples.tsv": [
+     "group",
+     "cluster",
+     "law",
+     "title",
+     "force",
+     "similarity",
+     "numeric_change",
+     "diff",
+     "verdict",
+     "reason"
+    ],
+    "yangbeol.tsv": [
+     "article",
+     "law",
+     "ministry",
+     "force",
+     "exemption",
+     "exemption_form"
+    ],
+    "yangbeol_deviants.tsv": [
+     "article",
+     "law",
+     "ministry",
+     "force"
+    ]
+   },
+   "files": [
+    "clusters.tsv",
+    "deviants.tsv",
+    "law_metrics.boilerplate.tsv",
+    "samples.tsv",
+    "yangbeol.tsv",
+    "yangbeol_deviants.tsv"
+   ],
+   "group_labels": {},
+   "kind": "review_candidates",
+   "label": "Deviants from a cluster's majority form are review candidates; many are fill-in names. Statute text is not exported, only the difference.",
+   "precision": {
+    "independent": {
+     "correct": 11,
+     "date": "2026-12-13",
+     "items": [
+      {
+       "reason": "organ slots filled; 요청받은/요구받은 and addressee wording differ",
+       "uid": "L010005.A42_3.P8",
+       "verdict": "partly"
+      },
+      {
+       "reason": "징역 vs 금고 and 2년 vs 1년, real divergence",
+       "uid": "L002033.A18.I3",
+       "verdict": "correct"
+      },
+      {
+       "reason": "omitted 제1항에 따른",
+       "uid": "L011825.A15.P3",
+       "verdict": "correct"
+      },
+      {
+       "reason": "경우 vs 때 variant",
+       "uid": "L007513.A14_2.P1.I2",
+       "verdict": "correct"
+      },
+      {
+       "reason": "organ name and 회의는 only",
+       "uid": "L012250.A13.P3",
+       "verdict": "partly"
+      },
+      {
+       "reason": "appointment 제청으로 대통령이 omitted, substantive",
+       "uid": "L012394.A7.P4",
+       "verdict": "correct"
+      },
+      {
+       "reason": "citation form and organ names differ",
+       "uid": "L014285.A15",
+       "verdict": "partly"
+      },
+      {
+       "reason": "organ slot only",
+       "uid": "L009692.A19",
+       "verdict": "partly"
+      },
+      {
+       "reason": "organ name and 회의는 only",
+       "uid": "L012556.A4.P2",
+       "verdict": "partly"
+      },
+      {
+       "reason": "numeric 90 vs 70 days",
+       "uid": "L014273.A9.P2",
+       "verdict": "correct"
+      },
+      {
+       "reason": "organ slot only",
+       "uid": "L002366.A8.P5",
+       "verdict": "partly"
+      },
+      {
+       "reason": "added organ list, 회의에 omitted",
+       "uid": "L005666.A14",
+       "verdict": "partly"
+      },
+      {
+       "reason": "규정된 vs 의 variant",
+       "uid": "L001519.A50.P1.I3",
+       "verdict": "correct"
+      },
+      {
+       "reason": "사람 vs 자 and object noun differ",
+       "uid": "L012805.A8.P4",
+       "verdict": "correct"
+      },
+      {
+       "reason": "참여할 수 없다 vs 참여하지 못한다",
+       "uid": "L007133.A36.P9",
+       "verdict": "correct"
+      },
+      {
+       "reason": "여부나 vs 여부 또는",
+       "uid": "L001805.A41_2.P7",
+       "verdict": "correct"
+      },
+      {
+       "reason": "target group 군인 vs 공무원 is a fill-in",
+       "uid": "L012591.A12.P4",
+       "verdict": "partly"
+      },
+      {
+       "reason": "numeric 3 vs 5 years",
+       "uid": "L008688.A16",
+       "verdict": "correct"
+      },
+      {
+       "reason": "diff is mainly an organisation name (고엽제전우회/재향군인회)",
+       "uid": "L000906.A18",
+       "verdict": "wrong"
+      },
+      {
+       "reason": "사본 added",
+       "uid": "L006354.A3.I6",
+       "verdict": "correct"
+      }
+     ],
+     "judged_by": "independent",
+     "judged_file": "deviants.tsv",
+     "judged_run": "20261213-180634-survey_boilerplate-5ac5",
+     "partly": 8,
+     "round": 1,
+     "sample_n": 20,
+     "seed": 20261215,
+     "selection": "sorted by uid, Random(20261215).sample 20; pool 2941",
+     "wrong": 1
+    },
+    "lane": {
+     "by_group": {
+      "deviant": {
+       "correct": 5,
+       "partly": 5,
+       "sample_n": 10,
+       "wrong": 0
+      },
+      "yangbeol_deviant": {
+       "correct": 1,
+       "partly": 0,
+       "sample_n": 1,
+       "wrong": 0
+      }
+     },
+     "correct": 6,
+     "date": "2026-12-13",
+     "judged_by": "lane PA (sonnet)",
+     "partly": 5,
+     "sample_n": 11,
+     "wrong": 0
+    },
+    "note": "lane = self-judged by the stage's lane; independent = judge with a seeded sample that excludes the lane's items"
+   },
+   "precision_label": {
+    "independent": "independent seeded sample, round 1 (2026-12-13): 11 of 20 correct, 8 partly, 1 wrong; judged on deviants.tsv",
+    "lane": "self-judged by the stage's lane (2026-12-13): 6 of 11 correct, 5 partly",
+    "text": "self-judged by the stage's lane (2026-12-13): 6 of 11 correct, 5 partly; independent seeded sample, round 1 (2026-12-13): 11 of 20 correct, 8 partly, 1 wrong; judged on deviants.tsv"
+   },
+   "run_id": "20261213-180634-survey_boilerplate-5ac5",
+   "stage": "survey_boilerplate"
+  },
+  "complexity": {
+   "columns": {
+    "article_metrics.complexity.tsv": [
+     "uid",
+     "law_uid",
+     "force",
+     "deleted",
+     "branch",
+     "n_units",
+     "n_chars",
+     "n_sentences",
+     "max_sentence_len",
+     "mean_sentence_len",
+     "max_depth",
+     "dampi",
+     "igyeongu",
+     "danseo",
+     "paren_depth",
+     "quotes",
+     "quote_per_sentence",
+     "score"
+    ],
+    "by_ministry.tsv": [
+     "key",
+     "force",
+     "n_laws",
+     "n_articles",
+     "n_live",
+     "deleted_shell_share",
+     "branch_share",
+     "max_sentence_len_mean",
+     "max_sentence_len_p90",
+     "mean_sentence_len_mean",
+     "mean_sentence_len_p90",
+     "max_depth_mean",
+     "max_depth_p90",
+     "dampi_mean",
+     "dampi_p90",
+     "igyeongu_mean",
+     "igyeongu_p90",
+     "danseo_mean",
+     "danseo_p90",
+     "paren_depth_mean",
+     "paren_depth_p90",
+     "quote_per_sentence_mean",
+     "quote_per_sentence_p90"
+    ],
+    "law_metrics.complexity.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "force",
+     "promulgated",
+     "n_articles",
+     "n_live",
+     "branch_density",
+     "deleted_shell_share",
+     "max_sentence_len_p90",
+     "max_sentence_len_mean",
+     "mean_sentence_len_mean",
+     "max_depth_mean",
+     "dampi_mean",
+     "igyeongu_mean",
+     "danseo_mean",
+     "paren_depth_mean",
+     "quote_per_sentence_mean"
+    ],
+    "top_articles.tsv": [
+     "rank",
+     "law",
+     "ministry",
+     "uid",
+     "law_uid",
+     "force",
+     "deleted",
+     "branch",
+     "n_units",
+     "n_chars",
+     "n_sentences",
+     "max_sentence_len",
+     "mean_sentence_len",
+     "max_depth",
+     "dampi",
+     "igyeongu",
+     "danseo",
+     "paren_depth",
+     "quotes",
+     "quote_per_sentence",
+     "score"
+    ],
+    "trend_by_year.tsv": [
+     "key",
+     "force",
+     "n_laws",
+     "n_articles",
+     "n_live",
+     "deleted_shell_share",
+     "branch_share",
+     "max_sentence_len_mean",
+     "max_sentence_len_p90",
+     "mean_sentence_len_mean",
+     "mean_sentence_len_p90",
+     "max_depth_mean",
+     "max_depth_p90",
+     "dampi_mean",
+     "dampi_p90",
+     "igyeongu_mean",
+     "igyeongu_p90",
+     "danseo_mean",
+     "danseo_p90",
+     "paren_depth_mean",
+     "paren_depth_p90",
+     "quote_per_sentence_mean",
+     "quote_per_sentence_p90"
+    ]
+   },
+   "files": [
+    "article_metrics.complexity.tsv",
+    "by_ministry.tsv",
+    "law_metrics.complexity.tsv",
+    "top_articles.tsv",
+    "trend_by_year.tsv"
+   ],
+   "group_labels": {},
+   "kind": "descriptive_metrics",
+   "label": "Complexity metrics computed by rule; descriptive, not findings.",
+   "precision": {
+    "independent": null,
+    "lane": null,
+    "note": "not a detection: descriptive metrics; no precision sample was drawn"
+   },
+   "precision_label": {
+    "independent": null,
+    "lane": null,
+    "text": "not a detection: descriptive metrics; no precision sample was drawn"
+   },
+   "run_id": "20261213-142626-survey_complexity-f588",
+   "stage": "survey_complexity"
+  },
+  "delegation_scope": {
+   "columns": {
+    "by_ministry.tsv": [
+     "ministry",
+     "force",
+     "stated",
+     "partial",
+     "blanket",
+     "procedure",
+     "unclassified",
+     "candidate"
+    ],
+    "delegations.scope.tsv": [
+     "uid",
+     "article",
+     "law_uid",
+     "force",
+     "instrument",
+     "instrument_group",
+     "class",
+     "rule",
+     "subtype",
+     "what",
+     "penal",
+     "duty",
+     "candidate"
+    ],
+    "law_metrics.delegation_scope.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "force",
+     "n_delegations",
+     "n_stated",
+     "n_partial",
+     "n_blanket",
+     "n_procedure",
+     "n_unclassified",
+     "blanket_share",
+     "candidates"
+    ],
+    "samples.tsv": [
+     "group",
+     "law",
+     "uid",
+     "article",
+     "class",
+     "rule",
+     "what",
+     "force",
+     "instrument",
+     "verdict",
+     "reason"
+    ]
+   },
+   "files": [
+    "by_ministry.tsv",
+    "delegations.scope.tsv",
+    "law_metrics.delegation_scope.tsv",
+    "samples.tsv"
+   ],
+   "group_labels": {},
+   "kind": "review_candidates",
+   "label": "Classes follow the delegation wording; blanket clauses are review candidates for the delegation-specificity requirement, not errors.",
+   "precision": {
+    "independent": {
+     "correct": 17,
+     "date": "2026-12-13",
+     "items": [
+      {
+       "reason": "stated: 서식",
+       "uid": "L002847.A53.P2",
+       "verdict": "correct"
+      },
+      {
+       "reason": "stated: 요건",
+       "uid": "L004920.A22_10.P1",
+       "verdict": "correct"
+      },
+      {
+       "reason": "unclassified: decree restates the parent delegation",
+       "uid": "L002942.A106.P1",
+       "verdict": "correct"
+      },
+      {
+       "reason": "stated: 범위",
+       "uid": "L010444.A44.P3",
+       "verdict": "correct"
+      },
+      {
+       "reason": "partial: topic plus remainder",
+       "uid": "L009766.A48_5.P4",
+       "verdict": "correct"
+      },
+      {
+       "reason": "procedure: 증표 to be shown",
+       "uid": "L011186.A55.P7",
+       "verdict": "correct"
+      },
+      {
+       "reason": "procedure",
+       "uid": "L014568.A5",
+       "verdict": "correct"
+      },
+      {
+       "reason": "procedure, but 시설과 요건 delegated is arguably stated",
+       "uid": "L009683.A35.P1",
+       "verdict": "partly"
+      },
+      {
+       "reason": "procedure",
+       "uid": "L011209.A9.P1",
+       "verdict": "correct"
+      },
+      {
+       "reason": "partial: 그 밖에 사유 (named topic)",
+       "uid": "L001556.A116_5.P3.I4",
+       "verdict": "correct"
+      },
+      {
+       "reason": "real object is 검토기준 (stated), 자연경관 mislabelled; 조례 delegation mixed in",
+       "uid": "L000169.A28.P3",
+       "verdict": "partly"
+      },
+      {
+       "reason": "unclassified: restates parent",
+       "uid": "L004678.A3_2",
+       "verdict": "correct"
+      },
+      {
+       "reason": "stated: 기준",
+       "uid": "L001771.A25.P3",
+       "verdict": "correct"
+      },
+      {
+       "reason": "unclassified: restates parent",
+       "uid": "L003814.A33.P2",
+       "verdict": "correct"
+      },
+      {
+       "reason": "stated: 금액",
+       "uid": "L014591.A3.P3",
+       "verdict": "correct"
+      },
+      {
+       "reason": "unclassified, but 자격증 반납 is a named matter (stated)",
+       "uid": "L011187.A35_3.P5",
+       "verdict": "partly"
+      },
+      {
+       "reason": "partial: 경우 category",
+       "uid": "L001538.A78.P5",
+       "verdict": "correct"
+      },
+      {
+       "reason": "procedure",
+       "uid": "L000454.A12_3.P2",
+       "verdict": "correct"
+      },
+      {
+       "reason": "partial: 사람 category",
+       "uid": "L000106.A9.P1.I1",
+       "verdict": "correct"
+      },
+      {
+       "reason": "procedure",
+       "uid": "L000592.A7.P1",
+       "verdict": "correct"
+      }
+     ],
+     "judged_by": "independent",
+     "judged_file": "delegations.scope.tsv",
+     "judged_run": "20261213-155647-survey_delegation_scope-93fa",
+     "partly": 3,
+     "round": 1,
+     "sample_n": 20,
+     "seed": 20261213,
+     "selection": "sorted by uid|instrument|sentence, Random(20261213).sample 20 over all classes; n_pool=106625",
+     "wrong": 0
+    },
+    "lane": {
+     "by_group": {
+      "blanket": {
+       "correct": 28,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 2
+      },
+      "candidate": {
+       "correct": 17,
+       "partly": 0,
+       "sample_n": 25,
+       "wrong": 8
+      },
+      "partial": {
+       "correct": 27,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 3
+      },
+      "procedure": {
+       "correct": 30,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "stated": {
+       "correct": 29,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 1
+      },
+      "unclassified": {
+       "correct": 30,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 0
+      }
+     },
+     "correct": 161,
+     "date": "2026-12-13",
+     "judged_by": "lane PA, hand judgement against the statute text (Claude Sonnet 5.5)",
+     "partly": 0,
+     "sample_n": 175,
+     "wrong": 14
+    },
+    "note": "lane = self-judged by the stage's lane; independent = judge with a seeded sample that excludes the lane's items"
+   },
+   "precision_label": {
+    "independent": "independent seeded sample, round 1 (2026-12-13): 17 of 20 correct, 3 partly; judged on delegations.scope.tsv",
+    "lane": "self-judged by the stage's lane (2026-12-13): 161 of 175 correct, 14 wrong",
+    "text": "self-judged by the stage's lane (2026-12-13): 161 of 175 correct, 14 wrong; independent seeded sample, round 1 (2026-12-13): 17 of 20 correct, 3 partly; judged on delegations.scope.tsv"
+   },
+   "run_id": "20261213-155647-survey_delegation_scope-93fa",
+   "stage": "survey_delegation_scope"
+  },
+  "network": {
+   "columns": {
+    "communities.tsv": [
+     "community",
+     "size",
+     "domain",
+     "domain_laws",
+     "in_force",
+     "not_yet",
+     "top_laws"
+    ],
+    "community_mismatch.tsv": [
+     "uid",
+     "article",
+     "title",
+     "ministry",
+     "domain",
+     "force",
+     "community",
+     "community_size",
+     "community_domain",
+     "community_share",
+     "own_domain_in_community"
+    ],
+    "law_metrics.network.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "domain",
+     "force",
+     "in_degree",
+     "out_degree",
+     "pagerank",
+     "kcore",
+     "betweenness",
+     "community",
+     "community_size",
+     "community_domain",
+     "community_share",
+     "burden_laws",
+     "burden_articles",
+     "burden_depth",
+     "burden_d1",
+     "burden_d2",
+     "burden_d3",
+     "burden_weighted",
+     "own_domain_in_community",
+     "mismatch"
+    ],
+    "top_articles.tsv": [
+     "metric",
+     "rank",
+     "uid",
+     "law",
+     "law_uid",
+     "force",
+     "value",
+     "citing_laws",
+     "deleted",
+     "example_citers"
+    ],
+    "top_laws.tsv": [
+     "metric",
+     "rank",
+     "uid",
+     "article",
+     "title",
+     "value",
+     "ministry",
+     "domain",
+     "force"
+    ]
+   },
+   "files": [
+    "communities.tsv",
+    "community_mismatch.tsv",
+    "law_metrics.network.tsv",
+    "top_articles.tsv",
+    "top_laws.tsv"
+   ],
+   "group_labels": {},
+   "kind": "descriptive_metrics",
+   "label": "Network metrics of the reference graph; descriptive, not findings. Community domain mismatches are review candidates.",
+   "precision": {
+    "independent": null,
+    "lane": null,
+    "note": "not a detection: descriptive metrics; no precision sample was drawn"
+   },
+   "precision_label": {
+    "independent": null,
+    "lane": null,
+    "text": "not a detection: descriptive metrics; no precision sample was drawn"
+   },
+   "run_id": "20261213-142704-survey_network-bdf2",
+   "stage": "survey_network"
+  },
+  "penalty": {
+   "columns": {
+    "fine_caps.tsv": [
+     "bin",
+     "in_force",
+     "not_yet_in_force"
+    ],
+    "law_metrics.penalty.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "force",
+     "sanction_records",
+     "max_prison_months",
+     "max_fine_won",
+     "max_gwataeryo_won"
+    ]
+   },
+   "files": [
+    "fine_caps.tsv",
+    "law_metrics.penalty.tsv"
+   ],
+   "group_labels": {},
+   "kind": "review_candidates",
+   "label": "Penalty maxima per law (prison months, fine, 과태료) as read from the sanction records; unusual values are review candidates, not errors. The outlier and ratio outputs are not exported until the owner confirms the ratio.",
+   "precision": {
+    "independent": {
+     "correct": 16,
+     "date": "2026-12-13",
+     "held_outputs": true,
+     "judged_by": "independent",
+     "judged_run": "20261213-175636-survey_penalty-5b96",
+     "note": "outputs held pending review",
+     "partly": 2,
+     "round": 2,
+     "sample_n": 20,
+     "wrong": 2
+    },
+    "lane": null,
+    "lane_note": "none for the published tables: the stage's own sample covered only held outputs (outputs held pending review)",
+    "note": "lane = self-judged by the stage's lane; independent = judge with a seeded sample that excludes the lane's items"
+   },
+   "precision_label": {
+    "independent": "independent sample of held outputs, round 2 (2026-12-13): 16 of 20 correct, 2 partly, 2 wrong; outputs held pending review, so it does not describe the published tables",
+    "lane": "none for the published tables: the stage's own sample covered only held outputs (outputs held pending review)",
+    "text": "none for the published tables: the stage's own sample covered only held outputs (outputs held pending review); independent sample of held outputs, round 2 (2026-12-13): 16 of 20 correct, 2 partly, 2 wrong; outputs held pending review, so it does not describe the published tables"
+   },
+   "run_id": "20261213-175636-survey_penalty-5b96",
+   "stage": "survey_penalty"
+  },
+  "procedure_periods": {
+   "columns": {
+    "distribution.tsv": [
+     "procedure",
+     "n",
+     "laws",
+     "n_in_force",
+     "n_not_yet",
+     "min",
+     "p50",
+     "mode",
+     "mode_share",
+     "p90",
+     "max",
+     "lower_fence",
+     "upper_fence",
+     "open_texture",
+     "top_values"
+    ],
+    "law_metrics.procedure_periods.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "force",
+     "n_periods",
+     "n_assigned",
+     "n_outliers",
+     "outlier_share"
+    ],
+    "outliers.tsv": [
+     "uid",
+     "article",
+     "law_uid",
+     "force",
+     "procedure",
+     "noun",
+     "found_in",
+     "role",
+     "amount",
+     "unit",
+     "days",
+     "outlier",
+     "side",
+     "surface"
+    ],
+    "periods.items.tsv": [
+     "uid",
+     "article",
+     "law_uid",
+     "force",
+     "procedure",
+     "noun",
+     "found_in",
+     "role",
+     "amount",
+     "unit",
+     "days",
+     "outlier",
+     "side",
+     "surface"
+    ],
+    "samples.tsv": [
+     "group",
+     "law",
+     "uid",
+     "article",
+     "force",
+     "procedure",
+     "noun",
+     "found_in",
+     "days",
+     "surface",
+     "verdict",
+     "reason"
+    ]
+   },
+   "files": [
+    "distribution.tsv",
+    "law_metrics.procedure_periods.tsv",
+    "outliers.tsv",
+    "periods.items.tsv",
+    "samples.tsv"
+   ],
+   "group_labels": {},
+   "kind": "review_candidates",
+   "label": "Periods grouped by the procedure they are bound to; outliers are review candidates, not errors.",
+   "precision": {
+    "independent": {
+     "correct": 18,
+     "date": "2026-12-13",
+     "items": [
+      {
+       "reason": "outlier: 90 days for submitting confirmation, bound to the clause",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "outlier: 6 months to apply, bound",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "outlier: 5 days to submit settlement, bound",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "outlier: 3 months to submit priority documents",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "outlier: 3 months after year end, 결산서 제출",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "outlier: 90 days to submit application",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "outlier: 3 months to submit plan draft",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "outlier: 3 days is for issuing 확인서 after receiving 신고, act is 교부",
+       "uid": "outlier",
+       "verdict": "partly"
+      },
+      {
+       "reason": "outlier: 6 months to submit plan",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "outlier: 3 months to submit result",
+       "uid": "outlier",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 10 days to notify",
+       "uid": "assigned",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 14 days to notify",
+       "uid": "assigned",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 20 days to notify acceptance",
+       "uid": "assigned",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 15 days to vote",
+       "uid": "assigned",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 10 days to submit",
+       "uid": "assigned",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 30 days 변경신고",
+       "uid": "assigned",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 2 years to submit plan application (long, in years)",
+       "uid": "assigned",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 20 days to comply with a request; act is compliance, not requesting",
+       "uid": "assigned",
+       "verdict": "partly"
+      },
+      {
+       "reason": "assigned: 30 days 신고",
+       "uid": "assigned",
+       "verdict": "correct"
+      },
+      {
+       "reason": "assigned: 30 days to submit proof",
+       "uid": "assigned",
+       "verdict": "correct"
+      }
+     ],
+     "judged_by": "independent",
+     "judged_file": "outliers.tsv (10) + periods.items.tsv role=deadline with procedure (10)",
+     "judged_run": "20261213-175645-survey_procedure_periods-f4af",
+     "partly": 2,
+     "round": 2,
+     "sample_n": 20,
+     "seed": 20261214,
+     "selection": "sorted by uid|surface, Random(20261214).sample 10 each; pools 571/10467",
+     "wrong": 0
+    },
+    "lane": {
+     "by_group": {
+      "assigned": {
+       "correct": 8,
+       "partly": 0,
+       "sample_n": 10,
+       "wrong": 2
+      },
+      "outlier": {
+       "correct": 9,
+       "partly": 0,
+       "sample_n": 10,
+       "wrong": 1
+      },
+      "unassigned": {
+       "correct": 9,
+       "partly": 0,
+       "sample_n": 10,
+       "wrong": 1
+      }
+     },
+     "correct": 26,
+     "date": "2026-12-13",
+     "judged_by": "lane PA, hand judgement against the statute text (Claude Sonnet 5.5)",
+     "partly": 0,
+     "sample_n": 30,
+     "wrong": 4
+    },
+    "note": "lane = self-judged by the stage's lane; independent = judge with a seeded sample that excludes the lane's items"
+   },
+   "precision_label": {
+    "independent": "independent seeded sample, round 2 (2026-12-13): 18 of 20 correct, 2 partly; judged on outliers.tsv (10) + periods.items.tsv role=deadline with procedure (10)",
+    "lane": "self-judged by the stage's lane (2026-12-13): 26 of 30 correct, 4 wrong",
+    "text": "self-judged by the stage's lane (2026-12-13): 26 of 30 correct, 4 wrong; independent seeded sample, round 2 (2026-12-13): 18 of 20 correct, 2 partly; judged on outliers.tsv (10) + periods.items.tsv role=deadline with procedure (10)"
+   },
+   "run_id": "20261213-175645-survey_procedure_periods-f4af",
+   "stage": "survey_procedure_periods"
+  },
+  "style": {
+   "columns": {
+    "by_ministry.tsv": [
+     "ministry",
+     "force",
+     "S01",
+     "S02",
+     "S03",
+     "S04",
+     "S05",
+     "S06",
+     "S07",
+     "S08",
+     "S09",
+     "S10",
+     "S11",
+     "S12",
+     "S13"
+    ],
+    "by_promulgation_year.tsv": [
+     "year",
+     "force",
+     "laws",
+     "S01",
+     "S02",
+     "S03",
+     "S04",
+     "S05",
+     "S06",
+     "S07",
+     "S08",
+     "S09",
+     "S10",
+     "S11",
+     "S12",
+     "S13"
+    ],
+    "law_metrics.style.tsv": [
+     "law_uid",
+     "title",
+     "kind",
+     "ministry",
+     "force",
+     "promulgated",
+     "n_S01",
+     "n_S02",
+     "n_S03",
+     "n_S04",
+     "n_S05",
+     "n_S06",
+     "n_S07",
+     "n_S08",
+     "n_S09",
+     "n_S10",
+     "n_S11",
+     "n_S12",
+     "n_S13",
+     "rules_hit",
+     "total"
+    ],
+    "rule_counts.tsv": [
+     "id",
+     "label",
+     "kind",
+     "basis",
+     "occurrences",
+     "occurrences_in_force",
+     "occurrences_not_yet",
+     "laws",
+     "laws_in_force",
+     "laws_not_yet",
+     "share_of_in_force_laws",
+     "suggestion",
+     "source"
+    ],
+    "samples.tsv": [
+     "group",
+     "law",
+     "uid",
+     "force",
+     "verdict",
+     "reason"
+    ]
+   },
+   "files": [
+    "by_ministry.tsv",
+    "by_promulgation_year.tsv",
+    "law_metrics.style.tsv",
+    "rule_counts.tsv",
+    "samples.tsv"
+   ],
+   "group_labels": {},
+   "kind": "review_candidates",
+   "label": "Rules S01-S07 and S09-S13 are drafting practice (unverified): the exact guidance clause was not checked. Hits are review candidates, not errors.",
+   "precision": {
+    "independent": {
+     "correct": 17,
+     "date": "2026-12-13",
+     "items": [
+      {
+       "reason": "plain 에 있어서 hit",
+       "uid": "S02",
+       "verdict": "correct"
+      },
+      {
+       "reason": "당해 for 해당",
+       "uid": "S01",
+       "verdict": "correct"
+      },
+      {
+       "reason": "에 의하여 here means \"by/through\" (means), benign per rule note",
+       "uid": "S09",
+       "verdict": "partly"
+      },
+      {
+       "reason": "하여야 counted as trend, as defined",
+       "uid": "S10",
+       "verdict": "correct"
+      },
+      {
+       "reason": "동호 for 같은 호",
+       "uid": "S04",
+       "verdict": "correct"
+      },
+      {
+       "reason": "Hanja gloss (光波測距機) remains",
+       "uid": "S11",
+       "verdict": "correct"
+      },
+      {
+       "reason": "기타 for 그 밖의",
+       "uid": "S03",
+       "verdict": "correct"
+      },
+      {
+       "reason": "내지 range between article citations",
+       "uid": "S07",
+       "verdict": "correct"
+      },
+      {
+       "reason": "소정의 근로일 is a labour-law term of art next to excluded 소정근로시간",
+       "uid": "S05",
+       "verdict": "partly"
+      },
+      {
+       "reason": "에 있어서 hit",
+       "uid": "S02",
+       "verdict": "correct"
+      },
+      {
+       "reason": "당해 for 해당",
+       "uid": "S01",
+       "verdict": "correct"
+      },
+      {
+       "reason": "계약에 의해 = by contract (means), benign",
+       "uid": "S09",
+       "verdict": "partly"
+      },
+      {
+       "reason": "하여야 counted as trend",
+       "uid": "S10",
+       "verdict": "correct"
+      },
+      {
+       "reason": "동법 for 같은 법",
+       "uid": "S04",
+       "verdict": "correct"
+      },
+      {
+       "reason": "Hanja gloss 下落 remains",
+       "uid": "S11",
+       "verdict": "correct"
+      },
+      {
+       "reason": "기타 for 그 밖의",
+       "uid": "S03",
+       "verdict": "correct"
+      },
+      {
+       "reason": "내지 range",
+       "uid": "S07",
+       "verdict": "correct"
+      },
+      {
+       "reason": "소정의 과태금, archaic",
+       "uid": "S05",
+       "verdict": "correct"
+      },
+      {
+       "reason": "에 있어서 hit",
+       "uid": "S02",
+       "verdict": "correct"
+      },
+      {
+       "reason": "당해 for 해당",
+       "uid": "S01",
+       "verdict": "correct"
+      }
+     ],
+     "judged_by": "independent",
+     "judged_file": "samples-equivalent rescan of units.jsonl with vocab/style_rules.tsv (match rules S01-S11; occurrence pool, lane-judged keys excluded)",
+     "judged_run": "20261213-155424-survey_style-041c",
+     "partly": 3,
+     "round": 1,
+     "sample_n": 20,
+     "seed": 20261213,
+     "selection": "stratified: rule order shuffled seed 20261213, round-robin one random occurrence per rule (20 draws over 9 match rules)",
+     "wrong": 0
+    },
+    "lane": {
+     "by_group": {
+      "S01": {
+       "correct": 30,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "S02": {
+       "correct": 30,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "S03": {
+       "correct": 30,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "S04": {
+       "correct": 29,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 1
+      },
+      "S05": {
+       "correct": 29,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 1
+      },
+      "S06": {
+       "correct": 11,
+       "partly": 0,
+       "sample_n": 12,
+       "wrong": 1
+      },
+      "S07": {
+       "correct": 30,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "S09": {
+       "correct": 14,
+       "partly": 16,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "S10": {
+       "correct": 30,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "S11": {
+       "correct": 29,
+       "partly": 1,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "S12": {
+       "correct": 30,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 0
+      },
+      "S13": {
+       "correct": 29,
+       "partly": 0,
+       "sample_n": 30,
+       "wrong": 1
+      }
+     },
+     "correct": 321,
+     "date": "2026-12-13",
+     "judged_by": "lane PA (sonnet)",
+     "partly": 17,
+     "sample_n": 342,
+     "wrong": 4
+    },
+    "note": "lane = self-judged by the stage's lane; independent = judge with a seeded sample that excludes the lane's items"
+   },
+   "precision_label": {
+    "independent": "independent seeded sample, round 1 (2026-12-13): 17 of 20 correct, 3 partly; judged on samples-equivalent rescan of units.jsonl with vocab/style_rules.tsv (match rules S01-S11; occurrence pool, lane-judged keys excluded)",
+    "lane": "self-judged by the stage's lane (2026-12-13): 321 of 342 correct, 17 partly, 4 wrong",
+    "text": "self-judged by the stage's lane (2026-12-13): 321 of 342 correct, 17 partly, 4 wrong; independent seeded sample, round 1 (2026-12-13): 17 of 20 correct, 3 partly; judged on samples-equivalent rescan of units.jsonl with vocab/style_rules.tsv (match rules S01-S11; occurrence pool, lane-judged keys excluded)"
+   },
+   "run_id": "20261213-155424-survey_style-041c",
+   "stage": "survey_style"
+  }
+ },
+ "files": [
+  {
+   "bytes": 779,
+   "family": "map",
+   "gz_bytes": 485,
+   "path": "map/delegation_levels.by_domain.tsv",
+   "rows": 16,
+   "sha256": "cd5168a913a890432ec88c1d296f30d4088792768b47806b66ba183ba7408c8d"
+  },
+  {
+   "bytes": 102805,
+   "family": "map",
+   "gz_bytes": 25293,
+   "path": "map/delegation_levels.by_law.tsv",
+   "rows": 4010,
+   "sha256": "c5e2570765b377c3b23887c5f112dc716fea50c5ec9f273f793c53ada6b4d877"
+  },
+  {
+   "bytes": 5348897,
+   "family": "map",
+   "gz_bytes": 673472,
+   "nodes": 5793,
+   "path": "map/lawmap.light.json",
+   "rows": 83615,
+   "sha256": "6eb3b140b95abcc44e648c3690870a93a1d523655f769101788ab579bccc6b25"
+  },
+  {
+   "bytes": 1631240,
+   "family": "map",
+   "gz_bytes": 152130,
+   "path": "map/lawmap.lineage.json",
+   "rows": 5793,
+   "sha256": "d1251075b0ac0b79c986aaee336cf1daaf4db521742470e6eb6af5a98f70ffbf"
+  },
+  {
+   "bytes": 6750943,
+   "family": "map",
+   "gz_bytes": 1207842,
+   "path": "map/lawmap.samples.json",
+   "rows": 83615,
+   "sha256": "a4a4c8c2e6e2931f0d436696235f52b27bd2fb0d1ba497ad6fcf433362121489"
+  },
+  {
+   "bytes": 2113,
+   "family": "abbrev",
+   "gz_bytes": 1184,
+   "path": "pa/abbrev/by_ministry.tsv",
+   "sha256": "3ab274f0340cc7b31b08f6fd735f609e72e778f9f417593f4fc7dcacceca1a98"
+  },
+  {
+   "bytes": 3293,
+   "family": "abbrev",
+   "gz_bytes": 1002,
+   "path": "pa/abbrev/counts.json",
+   "sha256": "7ee568da8a4f70449c35c2b8dd3d039d4b16bdf75c238da8348ebd4b34dd51de"
+  },
+  {
+   "bytes": 789374,
+   "family": "abbrev",
+   "gz_bytes": 141023,
+   "path": "pa/abbrev/items.tsv",
+   "sha256": "fd69163b6c5611d79fcb527912ff5bdf161337556100f2023d87439a5810115c"
+  },
+  {
+   "bytes": 623971,
+   "family": "abbrev",
+   "gz_bytes": 97515,
+   "path": "pa/abbrev/law_metrics.abbrev.tsv",
+   "sha256": "2fffea0a316b5a25ff0481b74fe42ec869c320c90b961df934e26047cea7c1f6"
+  },
+  {
+   "bytes": 26522,
+   "family": "abbrev",
+   "gz_bytes": 7042,
+   "path": "pa/abbrev/samples.tsv",
+   "sha256": "6f7071edb8f23d23f63337e9b95dfeeed9fb57626bb8de7d9b5b466ed41b74a5"
+  },
+  {
+   "bytes": 1049,
+   "family": "abbrev",
+   "gz_bytes": 394,
+   "path": "pa/abbrev/stats.json",
+   "sha256": "376b7b57b701017e6761acb338504191a174fe099f5df520255aad8a0131cdf9"
+  },
+  {
+   "bytes": 265797,
+   "family": "bodies",
+   "gz_bytes": 55005,
+   "path": "pa/bodies/bodies.tsv",
+   "sha256": "92ccc376f0d389f2f0de4af0f24c59bfe2a5f5382536e4d89460dbf924ab0070"
+  },
+  {
+   "bytes": 769614,
+   "family": "bodies",
+   "gz_bytes": 79003,
+   "path": "pa/bodies/body_edges.tsv",
+   "sha256": "4fe0021cd1b7006b15ed0099ea57eff652525f50615904116b940c98555b3f45"
+  },
+  {
+   "bytes": 2664,
+   "family": "bodies",
+   "gz_bytes": 848,
+   "path": "pa/bodies/counts.json",
+   "sha256": "1311bfbf417f6b685e2b62fa3114fe84303da431ebaa9bb0ba3ad18c64859ffc"
+  },
+  {
+   "bytes": 12980,
+   "family": "bodies",
+   "gz_bytes": 3913,
+   "path": "pa/bodies/duplicate_names.tsv",
+   "sha256": "54c8c3d08dabf72d31ee8c4aa73fb8a06e336fd19171344674e01529fc6d26b0"
+  },
+  {
+   "bytes": 188289,
+   "family": "bodies",
+   "gz_bytes": 32894,
+   "path": "pa/bodies/law_metrics.bodies.tsv",
+   "sha256": "7aae36eac0557c6726bf3cdee85663bed512b31b67cef16da2bf3f2e4e427499"
+  },
+  {
+   "bytes": 575,
+   "family": "bodies",
+   "gz_bytes": 310,
+   "path": "pa/bodies/near_duplicate_names.tsv",
+   "sha256": "97b622068c96cb71e460254f2512c333c7f275b8954795b70813e11ac9a3f542"
+  },
+  {
+   "bytes": 6852,
+   "family": "bodies",
+   "gz_bytes": 1753,
+   "path": "pa/bodies/samples.tsv",
+   "sha256": "4715de07a18decf9aac853c346a9ef7985ed13c02a40adedc54607e86dca2d0c"
+  },
+  {
+   "bytes": 580,
+   "family": "bodies",
+   "gz_bytes": 348,
+   "path": "pa/bodies/stats.json",
+   "sha256": "5a8f688cb009e00a53cb171f6463d5811bb79b50ec3ff458c3bc67bdafeff6cf"
+  },
+  {
+   "bytes": 19279,
+   "family": "boilerplate",
+   "gz_bytes": 4924,
+   "path": "pa/boilerplate/clusters.tsv",
+   "sha256": "2f9e2effbacdbd56f864cc62b3464a13f3e4ba35e837551edc7e1c4b03bbdc6c"
+  },
+  {
+   "bytes": 2652,
+   "family": "boilerplate",
+   "gz_bytes": 1170,
+   "path": "pa/boilerplate/counts.json",
+   "sha256": "730258b3961f29a05ddb3615c8ea2d6e394a3961ad1718b58e3e1518c0b751e5"
+  },
+  {
+   "bytes": 457984,
+   "family": "boilerplate",
+   "gz_bytes": 87684,
+   "path": "pa/boilerplate/deviants.tsv",
+   "sha256": "254cb79902f2732323c23b0ffbf760e1412e080bcf7c0c0a764112cdd0e1da96"
+  },
+  {
+   "bytes": 179120,
+   "family": "boilerplate",
+   "gz_bytes": 30805,
+   "path": "pa/boilerplate/law_metrics.boilerplate.tsv",
+   "sha256": "bbe8ec6b7be876d8d8a2af5627c69dd471928ea9ceae4d1d7f4059107e135667"
+  },
+  {
+   "bytes": 4266,
+   "family": "boilerplate",
+   "gz_bytes": 1898,
+   "path": "pa/boilerplate/samples.tsv",
+   "sha256": "42ac293931adea262baa57d8ff71e799cb81bcbcb04c02aaebc3b2f1469bb7eb"
+  },
+  {
+   "bytes": 957,
+   "family": "boilerplate",
+   "gz_bytes": 542,
+   "path": "pa/boilerplate/stats.json",
+   "sha256": "d7c7c81acde058f1bf2ea844c3c653dfab7b45538613b504720de34a2590a8e2"
+  },
+  {
+   "bytes": 37231,
+   "family": "boilerplate",
+   "gz_bytes": 5934,
+   "path": "pa/boilerplate/yangbeol.tsv",
+   "sha256": "4fe35213e4677a94fff12e9c1874383c5e5233b30443c9662edf00208cb99ceb"
+  },
+  {
+   "bytes": 57,
+   "family": "boilerplate",
+   "gz_bytes": 67,
+   "path": "pa/boilerplate/yangbeol_deviants.tsv",
+   "sha256": "11eebbfa050d84c5057dd6d07d9eddcf0708383d21850d1d04d6f2a7e31e3194"
+  },
+  {
+   "bytes": 4999966,
+   "family": "complexity",
+   "gz_bytes": 1028027,
+   "path": "pa/complexity/article_metrics.complexity.001.tsv",
+   "sha256": "7480502a2780110d2c9c9f87adadfac891c6f0495ee91c7d240154cfd47bcc0e"
+  },
+  {
+   "bytes": 4999976,
+   "family": "complexity",
+   "gz_bytes": 1048616,
+   "path": "pa/complexity/article_metrics.complexity.002.tsv",
+   "sha256": "20687b9adf857e25d23eb9aace0cba1bcdaa5b32787fc868aba15a041f4fa26c"
+  },
+  {
+   "bytes": 4999930,
+   "family": "complexity",
+   "gz_bytes": 1100286,
+   "path": "pa/complexity/article_metrics.complexity.003.tsv",
+   "sha256": "8f44b7bb43acf2243408d189c91bbff0cc6d2d0eb0b0e2f0892cf192c4730e58"
+  },
+  {
+   "bytes": 153678,
+   "family": "complexity",
+   "gz_bytes": 32641,
+   "path": "pa/complexity/article_metrics.complexity.004.tsv",
+   "sha256": "170240e5f35f2442542c3bdab7e34e229799d88b3b08bfb55d4513511718248c"
+  },
+  {
+   "bytes": 16725,
+   "family": "complexity",
+   "gz_bytes": 6699,
+   "path": "pa/complexity/by_ministry.tsv",
+   "sha256": "4ec3ceeb31bd8f89efc334240a58d84bbe9b02fe5a45d3d83ab6df83df8f789f"
+  },
+  {
+   "bytes": 200,
+   "family": "complexity",
+   "gz_bytes": 163,
+   "path": "pa/complexity/counts.json",
+   "sha256": "83a95614b9967a93f6e345a129fb2a2a04236ee75f8a65809bf430aa5dba79be"
+  },
+  {
+   "bytes": 993746,
+   "family": "complexity",
+   "gz_bytes": 267306,
+   "path": "pa/complexity/law_metrics.complexity.tsv",
+   "sha256": "2388979d9e94ee5987847dd7a97878f10813249eb7ad1c0ebf777b441d3e4ca8"
+  },
+  {
+   "bytes": 2678,
+   "family": "complexity",
+   "gz_bytes": 855,
+   "path": "pa/complexity/stats.json",
+   "sha256": "0ea36df9c78dade4641c216ac6f40b7c6c68b6879f169bfa89594027ac25dd63"
+  },
+  {
+   "bytes": 2866,
+   "family": "complexity",
+   "gz_bytes": 1286,
+   "path": "pa/complexity/top_articles.tsv",
+   "sha256": "5959dd4520004a7f73aafcdc5ebc4af1a256551da4ff12c05c10d2fdfc7961b4"
+  },
+  {
+   "bytes": 6640,
+   "family": "complexity",
+   "gz_bytes": 2371,
+   "path": "pa/complexity/trend_by_year.tsv",
+   "sha256": "1bc18c5ae151420f55ba1861f403c7bea8c698dbfcd546a2a136ef17b6efec87"
+  },
+  {
+   "bytes": 5349,
+   "family": "delegation_scope",
+   "gz_bytes": 1986,
+   "path": "pa/delegation_scope/by_ministry.tsv",
+   "sha256": "cda0f0362d8e62b7fe0f1467c708823e81619393fad80d342350ee0aedaff327"
+  },
+  {
+   "bytes": 2886,
+   "family": "delegation_scope",
+   "gz_bytes": 1113,
+   "path": "pa/delegation_scope/counts.json",
+   "sha256": "1b9b0325de9bfc773959abe10a3cd9bdb39c5f6eb39d33343293a17464a99785"
+  },
+  {
+   "bytes": 4999882,
+   "family": "delegation_scope",
+   "gz_bytes": 494917,
+   "path": "pa/delegation_scope/delegations.scope.001.tsv",
+   "sha256": "18f14a1f0d5150b86265c634866689682dae724f8e78dcba8b7d306df7060191"
+  },
+  {
+   "bytes": 4999998,
+   "family": "delegation_scope",
+   "gz_bytes": 533364,
+   "path": "pa/delegation_scope/delegations.scope.002.tsv",
+   "sha256": "d879485e7bbf940b2237aaff3bc01e99a960406d8d03a26e7b163f825261599a"
+  },
+  {
+   "bytes": 4999822,
+   "family": "delegation_scope",
+   "gz_bytes": 530621,
+   "path": "pa/delegation_scope/delegations.scope.003.tsv",
+   "sha256": "42c28568d0a0ea95f112be9d67893c1ab75b55f6b9602d55b6abb2c8e74ef65a"
+  },
+  {
+   "bytes": 2434867,
+   "family": "delegation_scope",
+   "gz_bytes": 262314,
+   "path": "pa/delegation_scope/delegations.scope.004.tsv",
+   "sha256": "990419335ea243223c40f3e27b0698fe4cc05e81f3a1866d4cb3a5b1275d6c11"
+  },
+  {
+   "bytes": 445501,
+   "family": "delegation_scope",
+   "gz_bytes": 79625,
+   "path": "pa/delegation_scope/law_metrics.delegation_scope.tsv",
+   "sha256": "4ccf32fc74a78d50ef78bfdb1aea95577549b2f2897bf587ad4d1586dd51ef8a"
+  },
+  {
+   "bytes": 45041,
+   "family": "delegation_scope",
+   "gz_bytes": 7148,
+   "path": "pa/delegation_scope/samples.tsv",
+   "sha256": "7c8575c61f7815ff412b7775f775bfbdcc0dc994e2be7a7719fce4a08d750078"
+  },
+  {
+   "bytes": 1377,
+   "family": "delegation_scope",
+   "gz_bytes": 651,
+   "path": "pa/delegation_scope/stats.json",
+   "sha256": "be85554de6cab3cb07a98185d56a27ba8f5aff09e5684254b0a53f2dc2224cf9"
+  },
+  {
+   "bytes": 20351,
+   "family": "network",
+   "gz_bytes": 6204,
+   "path": "pa/network/communities.tsv",
+   "sha256": "e23c2b4ec819e99b163c1c69f1e235c4dc2ddd054a2ab591d2bb2e026af22ea3"
+  },
+  {
+   "bytes": 317203,
+   "family": "network",
+   "gz_bytes": 41701,
+   "path": "pa/network/community_mismatch.tsv",
+   "sha256": "fe34e475a6509e24a982913971426bcd827d5848444ed66171da4bf90a266da3"
+  },
+  {
+   "bytes": 239,
+   "family": "network",
+   "gz_bytes": 182,
+   "path": "pa/network/counts.json",
+   "sha256": "fcd3640731e64c66cdba05cda0e13b0ee3aed90ac75f47c9e302976dc794fba4"
+  },
+  {
+   "bytes": 1149808,
+   "family": "network",
+   "gz_bytes": 256591,
+   "path": "pa/network/law_metrics.network.tsv",
+   "sha256": "285047e398362b316cc2651451bfce66159a67aee0297057a3ff4ea28a165613"
+  },
+  {
+   "bytes": 3406,
+   "family": "network",
+   "gz_bytes": 1338,
+   "path": "pa/network/stats.json",
+   "sha256": "bb66a372aed7ecd98f40c8a2fec96418435bb383d1d37e3554f06b2cc97c19f9"
+  },
+  {
+   "bytes": 11753,
+   "family": "network",
+   "gz_bytes": 2479,
+   "path": "pa/network/top_articles.tsv",
+   "sha256": "3277335be5c17cc25d9e5bc8b0a508df108011985bb8f9a308d91af66e0d0e27"
+  },
+  {
+   "bytes": 29467,
+   "family": "network",
+   "gz_bytes": 5864,
+   "path": "pa/network/top_laws.tsv",
+   "sha256": "7a1702c7d5b2c2ea8055c21b356f55aa8b60959b024817ca222f4950fe1c3412"
+  },
+  {
+   "bytes": 1137,
+   "family": "penalty",
+   "gz_bytes": 570,
+   "path": "pa/penalty/counts.json",
+   "sha256": "4c4fe61658695d6c8bff999ca7a7e230e3cc0e376bb06f6622f2acfa78fe41f2"
+  },
+  {
+   "bytes": 185,
+   "family": "penalty",
+   "gz_bytes": 120,
+   "path": "pa/penalty/fine_caps.tsv",
+   "sha256": "b39d1ec69aa1ac93358ec2b66e75d4a65f87b3e65ed0f93aaa69977279fd573e"
+  },
+  {
+   "bytes": 130580,
+   "family": "penalty",
+   "gz_bytes": 27300,
+   "path": "pa/penalty/law_metrics.penalty.tsv",
+   "sha256": "e09c05c1b460a3def5e2019d81e12dff902a929c7bcd72a6410544938da1974a"
+  },
+  {
+   "bytes": 859,
+   "family": "penalty",
+   "gz_bytes": 421,
+   "path": "pa/penalty/stats.json",
+   "sha256": "e15b8f069979f152d94007d48f6cd2ccd10567b7d03668efd25b9f5f1231ac2b"
+  },
+  {
+   "bytes": 3402,
+   "family": "procedure_periods",
+   "gz_bytes": 1100,
+   "path": "pa/procedure_periods/counts.json",
+   "sha256": "b7cab2eba9a79538a58a40ad49c19e1395c1bff08ad45952dd4dd0212caf1832"
+  },
+  {
+   "bytes": 3306,
+   "family": "procedure_periods",
+   "gz_bytes": 1617,
+   "path": "pa/procedure_periods/distribution.tsv",
+   "sha256": "4954471a5a26b6ac1ef60b1c636fefbda409daa03be99a7bbb92bec3ee8b9542"
+  },
+  {
+   "bytes": 348331,
+   "family": "procedure_periods",
+   "gz_bytes": 60038,
+   "path": "pa/procedure_periods/law_metrics.procedure_periods.tsv",
+   "sha256": "160b65904fa0e3e61c5f15f9a045dbf6f18f9cb1062a9120c70bed19055e52b4"
+  },
+  {
+   "bytes": 64461,
+   "family": "procedure_periods",
+   "gz_bytes": 6694,
+   "path": "pa/procedure_periods/outliers.tsv",
+   "sha256": "4091780e6f49c88a181ebe1ff0fd861862250e293b12b6cef7ff17c2b58b1a96"
+  },
+  {
+   "bytes": 2184166,
+   "family": "procedure_periods",
+   "gz_bytes": 219093,
+   "path": "pa/procedure_periods/periods.items.tsv",
+   "sha256": "01b1441172678e8417941f4129702f35e0b886fb0b016d3ac6639a23bdd33984"
+  },
+  {
+   "bytes": 13965,
+   "family": "procedure_periods",
+   "gz_bytes": 3409,
+   "path": "pa/procedure_periods/samples.tsv",
+   "sha256": "2c4cbab80edd58fb3fc814a1759f5447bc8d3bffbc1ded2f68d00ec14f4a9709"
+  },
+  {
+   "bytes": 884,
+   "family": "procedure_periods",
+   "gz_bytes": 490,
+   "path": "pa/procedure_periods/stats.json",
+   "sha256": "d2ef2c3ae1315dbf885d3e32a5bcafc0a779a726187fcb2e8084dcb2c6fe20f6"
+  },
+  {
+   "bytes": 6774,
+   "family": "style",
+   "gz_bytes": 2547,
+   "path": "pa/style/by_ministry.tsv",
+   "sha256": "5a5fd01de310a453529258d47c68130f71c84045ecd795894ae2d894c433e353"
+  },
+  {
+   "bytes": 2725,
+   "family": "style",
+   "gz_bytes": 777,
+   "path": "pa/style/by_promulgation_year.tsv",
+   "sha256": "7f85e0d63f41c559c69de8733e34a1d9c764262f178c2f59674db5cb07c91e15"
+  },
+  {
+   "bytes": 3000,
+   "family": "style",
+   "gz_bytes": 1007,
+   "path": "pa/style/counts.json",
+   "sha256": "25dfe710e3adc1d3ed716ee850077ac2384818d8b2fd3d98c87774a74d303e93"
+  },
+  {
+   "bytes": 802179,
+   "family": "style",
+   "gz_bytes": 147477,
+   "path": "pa/style/law_metrics.style.tsv",
+   "sha256": "880a63170287cfe1eb4408f4428b8e2e55ecc5341212121badc1b1d5487cb7db"
+  },
+  {
+   "bytes": 2704,
+   "family": "style",
+   "gz_bytes": 908,
+   "path": "pa/style/rule_counts.tsv",
+   "sha256": "b32ed581d1787bc3be8b9403198a7230456a044639f87c419719150c7efcbec0"
+  },
+  {
+   "bytes": 57916,
+   "family": "style",
+   "gz_bytes": 7537,
+   "path": "pa/style/samples.tsv",
+   "sha256": "6ef6540a686f9813a58e491b620bfbb9e5ab1a58db08590c47b29135cd7a9711"
+  },
+  {
+   "bytes": 1121,
+   "family": "style",
+   "gz_bytes": 424,
+   "path": "pa/style/stats.json",
+   "sha256": "499306aa773b3263749943040433f33843b327384f1952d46fba98125475ce8e"
+  },
+  {
+   "bytes": 955298,
+   "family": "re_bundles",
+   "gz_bytes": 77887,
+   "path": "re/bundles/001.jsonl",
+   "sha256": "c5262115b781df6aa22f9622533d87b2c870e02abe770e884c842572557c8d2e"
+  },
+  {
+   "bytes": 848426,
+   "family": "re_bundles",
+   "gz_bytes": 67640,
+   "path": "re/bundles/002.jsonl",
+   "sha256": "3fee3b8f58582e08408eeb914596baf5e89adb3b00de5847190ca800548726c2"
+  },
+  {
+   "bytes": 986628,
+   "family": "re_bundles",
+   "gz_bytes": 80733,
+   "path": "re/bundles/003.jsonl",
+   "sha256": "87389a449c421462186752ee9511981d0fe59c2bb7dc719ba94cee14abca196f"
+  },
+  {
+   "bytes": 986369,
+   "family": "re_bundles",
+   "gz_bytes": 80032,
+   "path": "re/bundles/004.jsonl",
+   "sha256": "e4435ead2d71df58b3ac292fb123f7d1b0df32cece4e595f783e1f758e2ec4b1"
+  },
+  {
+   "bytes": 990140,
+   "family": "re_bundles",
+   "gz_bytes": 81391,
+   "path": "re/bundles/005.jsonl",
+   "sha256": "3b49dcf0154ea0b32b6ab0c61c0b6218103bb8aebb25b55d269fd721d3d7da86"
+  },
+  {
+   "bytes": 995892,
+   "family": "re_bundles",
+   "gz_bytes": 79917,
+   "path": "re/bundles/006.jsonl",
+   "sha256": "8373a66e69cd85a9b8629eb5911443c7224fd62a452703cb2d3079c667204f9d"
+  },
+  {
+   "bytes": 969515,
+   "family": "re_bundles",
+   "gz_bytes": 78764,
+   "path": "re/bundles/007.jsonl",
+   "sha256": "49cc4acc93d227169138df007933620c21f2ce0a73816f4315f4576b07c706b2"
+  },
+  {
+   "bytes": 985411,
+   "family": "re_bundles",
+   "gz_bytes": 79938,
+   "path": "re/bundles/008.jsonl",
+   "sha256": "b41092565f9a910648a70b4048d471211a2937b1bffae1c88419c65b18ac1599"
+  },
+  {
+   "bytes": 988810,
+   "family": "re_bundles",
+   "gz_bytes": 80587,
+   "path": "re/bundles/009.jsonl",
+   "sha256": "a01b6c1840c79300ab85ed3a5283ee5ebd12d810f9d3f5cf70489783cacf35c4"
+  },
+  {
+   "bytes": 994234,
+   "family": "re_bundles",
+   "gz_bytes": 77667,
+   "path": "re/bundles/010.jsonl",
+   "sha256": "5cc21fe4addbe4d1092d46648080d79264ceba272572bd9fae00b0dcad42cde4"
+  },
+  {
+   "bytes": 973144,
+   "family": "re_bundles",
+   "gz_bytes": 73404,
+   "path": "re/bundles/011.jsonl",
+   "sha256": "4744c786085ce704005e8a07ebacfb38cbd3ca405a2157bc7398d60f9defc349"
+  },
+  {
+   "bytes": 943627,
+   "family": "re_bundles",
+   "gz_bytes": 73854,
+   "path": "re/bundles/012.jsonl",
+   "sha256": "717a48cfa2f2508c75dc6d9ad847a38834f47e2e21f1ad169b608556f8f4d908"
+  },
+  {
+   "bytes": 885953,
+   "family": "re_bundles",
+   "gz_bytes": 69845,
+   "path": "re/bundles/013.jsonl",
+   "sha256": "ee8783f80aadd224799d70d94d7f7e18cda5a69c6a21336994883637b5cbc1ca"
+  },
+  {
+   "bytes": 781336,
+   "family": "re_bundles",
+   "gz_bytes": 61446,
+   "path": "re/bundles/014.jsonl",
+   "sha256": "d787d668c357355596fcf619b26a8ae44578bc6fcbd2121ec79534c9a7f3ba36"
+  },
+  {
+   "bytes": 866031,
+   "family": "re_bundles",
+   "gz_bytes": 70630,
+   "path": "re/bundles/015.jsonl",
+   "sha256": "43bdb1e8bc930375119448d5699ef67fe75e5d0371af031189dd51309a988396"
+  },
+  {
+   "bytes": 973508,
+   "family": "re_bundles",
+   "gz_bytes": 78211,
+   "path": "re/bundles/016.jsonl",
+   "sha256": "3017f4ebb6a599bd7172a0322e03a75287eeecbbdc850541a4a5e33e8f57a29a"
+  },
+  {
+   "bytes": 946947,
+   "family": "re_bundles",
+   "gz_bytes": 75804,
+   "path": "re/bundles/017.jsonl",
+   "sha256": "02415dda3b6a477a7e040665f2e12036890fcc9d43ff0df3294265027fc35a51"
+  },
+  {
+   "bytes": 986427,
+   "family": "re_bundles",
+   "gz_bytes": 78695,
+   "path": "re/bundles/018.jsonl",
+   "sha256": "53a2dae46291885efe9dce7af4ee58f3d09bc9cf372cd9cf2a9f5a2b22d79171"
+  },
+  {
+   "bytes": 992872,
+   "family": "re_bundles",
+   "gz_bytes": 74216,
+   "path": "re/bundles/019.jsonl",
+   "sha256": "58146fc8b3dfdad1392b7eeb47f34e0e8a7ab861f86df2b604ebe8d8505dc406"
+  },
+  {
+   "bytes": 979784,
+   "family": "re_bundles",
+   "gz_bytes": 78698,
+   "path": "re/bundles/020.jsonl",
+   "sha256": "49c6758c5119d2ff1ddec3754cff568762eae6d900c5a67a0fcc66b9da1e8f68"
+  },
+  {
+   "bytes": 939508,
+   "family": "re_bundles",
+   "gz_bytes": 75750,
+   "path": "re/bundles/021.jsonl",
+   "sha256": "88ff0c9c79b048f8da81de700e4f0bc3bc22bc7f03a21f91acf8e539f5880e75"
+  },
+  {
+   "bytes": 939305,
+   "family": "re_bundles",
+   "gz_bytes": 75367,
+   "path": "re/bundles/022.jsonl",
+   "sha256": "ba1096021843acd3ad5ebf8b5ea5d83993e0e83a523ff3f9b5e701c55e5afcde"
+  },
+  {
+   "bytes": 985654,
+   "family": "re_bundles",
+   "gz_bytes": 77377,
+   "path": "re/bundles/023.jsonl",
+   "sha256": "10507975faf5eddc8e8af5d5c29458f811d99352d2c417d90bd117526b8aa6d8"
+  },
+  {
+   "bytes": 995392,
+   "family": "re_bundles",
+   "gz_bytes": 81026,
+   "path": "re/bundles/024.jsonl",
+   "sha256": "af66f530076d2304cd6e5b7620fa551b356f3e284fe28ea1f1bb41d244ed8235"
+  },
+  {
+   "bytes": 959619,
+   "family": "re_bundles",
+   "gz_bytes": 76964,
+   "path": "re/bundles/025.jsonl",
+   "sha256": "03b47bd47c5ef34d56546e0b1e3c20d566fb79688826ee6218a4ee09801ddfaa"
+  },
+  {
+   "bytes": 910891,
+   "family": "re_bundles",
+   "gz_bytes": 70082,
+   "path": "re/bundles/026.jsonl",
+   "sha256": "d1b2e6b51acf43bfc3c03241e69760b5d2e76d15726679b04b9273df558aef89"
+  },
+  {
+   "bytes": 880168,
+   "family": "re_bundles",
+   "gz_bytes": 67082,
+   "path": "re/bundles/027.jsonl",
+   "sha256": "a8d956a1377f745f878ce7c799c1cb1346f1de0cf8bdef0ce4b5aa98425f132d"
+  },
+  {
+   "bytes": 997680,
+   "family": "re_bundles",
+   "gz_bytes": 80435,
+   "path": "re/bundles/028.jsonl",
+   "sha256": "1018486d921e756abfa4d05f62cf5df6ad5d761eaf1639d9cf61f33142e6ffac"
+  },
+  {
+   "bytes": 984817,
+   "family": "re_bundles",
+   "gz_bytes": 79201,
+   "path": "re/bundles/029.jsonl",
+   "sha256": "59833ab313ae7b7c2f321f7dddff79b72c343518ec00136a1e56475da30ae379"
+  },
+  {
+   "bytes": 997276,
+   "family": "re_bundles",
+   "gz_bytes": 85357,
+   "path": "re/bundles/030.jsonl",
+   "sha256": "7748a0ea5907909a006e918048a8f90e88343c8095dc48adee7410a659956db7"
+  },
+  {
+   "bytes": 989198,
+   "family": "re_bundles",
+   "gz_bytes": 82076,
+   "path": "re/bundles/031.jsonl",
+   "sha256": "b44be07ce51ca8fcee33bf567f5d7179f4dc95ba95a1be85f31ec46a712ed66a"
+  },
+  {
+   "bytes": 997259,
+   "family": "re_bundles",
+   "gz_bytes": 85618,
+   "path": "re/bundles/032.jsonl",
+   "sha256": "7bc5162ad3de131c8f9ea006895fb1729c22f78d74e81775a5ea755796856235"
+  },
+  {
+   "bytes": 978260,
+   "family": "re_bundles",
+   "gz_bytes": 84953,
+   "path": "re/bundles/033.jsonl",
+   "sha256": "f4c867af4e97cbd27b41d9790d0ce01cc4ee18ec38b0b3ec92fba47244fdf5b4"
+  },
+  {
+   "bytes": 992128,
+   "family": "re_bundles",
+   "gz_bytes": 83234,
+   "path": "re/bundles/034.jsonl",
+   "sha256": "d6fa0270ccbb2437a48a155cb26fb0eca6ec54805431ddd680aae7faf97ab8d9"
+  },
+  {
+   "bytes": 864467,
+   "family": "re_bundles",
+   "gz_bytes": 76161,
+   "path": "re/bundles/035.jsonl",
+   "sha256": "f367dd989af706cf15673e0acd8acaced7e2ae88759944b6d41a29eaa8b14254"
+  },
+  {
+   "bytes": 971888,
+   "family": "re_bundles",
+   "gz_bytes": 80333,
+   "path": "re/bundles/036.jsonl",
+   "sha256": "2be61f77a37ae69f5922f1e9ae79e39977e3ec66b81dc344a5edf9f2c1fe8a95"
+  },
+  {
+   "bytes": 778579,
+   "family": "re_bundles",
+   "gz_bytes": 68133,
+   "path": "re/bundles/037.jsonl",
+   "sha256": "bfe9f26a0557bc86f43a6301fa167cb938c630ec6f448f96eeb410eaa86cfed5"
+  },
+  {
+   "bytes": 972696,
+   "family": "re_bundles",
+   "gz_bytes": 84701,
+   "path": "re/bundles/038.jsonl",
+   "sha256": "4136ce7c3167f4223ee0519e8e9058f0d221b6d523f7ea39c9e6f8edadc0c524"
+  },
+  {
+   "bytes": 975144,
+   "family": "re_bundles",
+   "gz_bytes": 82197,
+   "path": "re/bundles/039.jsonl",
+   "sha256": "6b85eff25d42eeec1f042158854da4eb24c61a5b0760ecc00337ed51e0b74e88"
+  },
+  {
+   "bytes": 990149,
+   "family": "re_bundles",
+   "gz_bytes": 86393,
+   "path": "re/bundles/040.jsonl",
+   "sha256": "620051a99d52d9f9df7a7cf9138d34d04b54e74cd821bfc9005d07081f81b3c0"
+  },
+  {
+   "bytes": 825250,
+   "family": "re_bundles",
+   "gz_bytes": 70691,
+   "path": "re/bundles/041.jsonl",
+   "sha256": "267d739033b7b6ade3aa686d14b927202de6f16931390b84d0bf239db438195e"
+  },
+  {
+   "bytes": 974561,
+   "family": "re_bundles",
+   "gz_bytes": 85269,
+   "path": "re/bundles/042.jsonl",
+   "sha256": "f509fcfc0403bbe4646b1e88c61ca73fcb1f9ef2f6beae35f429a646f873af0b"
+  },
+  {
+   "bytes": 936271,
+   "family": "re_bundles",
+   "gz_bytes": 79626,
+   "path": "re/bundles/043.jsonl",
+   "sha256": "99ef657f2a19240df0ee80f2d52663a78c009fefbedb62c95bb8ce40cfe6a10b"
+  },
+  {
+   "bytes": 999719,
+   "family": "re_bundles",
+   "gz_bytes": 83105,
+   "path": "re/bundles/044.jsonl",
+   "sha256": "7a196609a029b01312233aca48d4892fb11ccf5ef87840524ca69f5187ab634c"
+  },
+  {
+   "bytes": 985897,
+   "family": "re_bundles",
+   "gz_bytes": 82474,
+   "path": "re/bundles/045.jsonl",
+   "sha256": "f9c17964449ef05116b1123f9f8ca159991eec270131211a6359e9879469eac4"
+  },
+  {
+   "bytes": 995837,
+   "family": "re_bundles",
+   "gz_bytes": 75411,
+   "path": "re/bundles/046.jsonl",
+   "sha256": "3c006f156d77264ac98e655d8a844862e1a94ad33f687507d783e3166d6ad84d"
+  },
+  {
+   "bytes": 997710,
+   "family": "re_bundles",
+   "gz_bytes": 82948,
+   "path": "re/bundles/047.jsonl",
+   "sha256": "20675ed6e54570c43d99d60bc24c17669d72fcb24626e9b4fa43513abd6c01e0"
+  },
+  {
+   "bytes": 955298,
+   "family": "re_bundles",
+   "gz_bytes": 79443,
+   "path": "re/bundles/048.jsonl",
+   "sha256": "c69fde43d58f74ded9dcabaa34dd11bbcd575ad881114019f42730c1f596c0ab"
+  },
+  {
+   "bytes": 983011,
+   "family": "re_bundles",
+   "gz_bytes": 84295,
+   "path": "re/bundles/049.jsonl",
+   "sha256": "9f0b445142954091ae57c9a5d646fea613944ffad979bc82f0281c266599cb70"
+  },
+  {
+   "bytes": 950976,
+   "family": "re_bundles",
+   "gz_bytes": 78655,
+   "path": "re/bundles/050.jsonl",
+   "sha256": "afafaf37c9b66713087b72112fc96380b6901cec25a126a734147260a6fa4967"
+  },
+  {
+   "bytes": 988160,
+   "family": "re_bundles",
+   "gz_bytes": 79774,
+   "path": "re/bundles/051.jsonl",
+   "sha256": "2f797554980cfdde51e525911016df318e5792ccd6be4330a11cabd06ce30a32"
+  },
+  {
+   "bytes": 974862,
+   "family": "re_bundles",
+   "gz_bytes": 80401,
+   "path": "re/bundles/052.jsonl",
+   "sha256": "9c7030ecfc8b36dffa263548d0f69375436feb7fbf93b246b7deb8091f106ef8"
+  },
+  {
+   "bytes": 924874,
+   "family": "re_bundles",
+   "gz_bytes": 76135,
+   "path": "re/bundles/053.jsonl",
+   "sha256": "d408d96e2b9946312bfa06fdd6885cb72529e2f19fe0b25d9e2135326b5a02a4"
+  },
+  {
+   "bytes": 998776,
+   "family": "re_bundles",
+   "gz_bytes": 81645,
+   "path": "re/bundles/054.jsonl",
+   "sha256": "14687ba8ca4b718da3fc5ccbc83dde3afea26f06d1c0ea178d402c916baafe23"
+  },
+  {
+   "bytes": 957564,
+   "family": "re_bundles",
+   "gz_bytes": 80950,
+   "path": "re/bundles/055.jsonl",
+   "sha256": "69291136f65be4ced0f7cc79b635675387600ba842f4e5a4c883bdda1631055b"
+  },
+  {
+   "bytes": 957404,
+   "family": "re_bundles",
+   "gz_bytes": 78166,
+   "path": "re/bundles/056.jsonl",
+   "sha256": "27729a2c986bb61e43de5578c19a342aefd54c6282371ce8e7d3fbf065da72fc"
+  },
+  {
+   "bytes": 988461,
+   "family": "re_bundles",
+   "gz_bytes": 80850,
+   "path": "re/bundles/057.jsonl",
+   "sha256": "4167db65e763b3f17d13c16a802b54e5a37b09b192c4887194d42ac22ac1ce25"
+  },
+  {
+   "bytes": 997971,
+   "family": "re_bundles",
+   "gz_bytes": 78058,
+   "path": "re/bundles/058.jsonl",
+   "sha256": "7b014950eccd5065fa875297a4fae5b454c977118a3096d60ec1df68ab19de1e"
+  },
+  {
+   "bytes": 997307,
+   "family": "re_bundles",
+   "gz_bytes": 84070,
+   "path": "re/bundles/059.jsonl",
+   "sha256": "de7f70ba1ef85c1bc61d2224ffb8760c8c08a7c31cc8954cc191de4c6718cbca"
+  },
+  {
+   "bytes": 990676,
+   "family": "re_bundles",
+   "gz_bytes": 78766,
+   "path": "re/bundles/060.jsonl",
+   "sha256": "76580d966d01c965e093c62cb349f8b08b39924bb7f067cc705a9e5eadb825c6"
+  },
+  {
+   "bytes": 970229,
+   "family": "re_bundles",
+   "gz_bytes": 80573,
+   "path": "re/bundles/061.jsonl",
+   "sha256": "c6f1a354d87a22a9d5fe09f5d29738e22bace7660406446505469061701bce50"
+  },
+  {
+   "bytes": 992111,
+   "family": "re_bundles",
+   "gz_bytes": 81086,
+   "path": "re/bundles/062.jsonl",
+   "sha256": "74b1f091c444eb171b2c25530c1810ebb80ccead2208b900f0657b2b60aadb07"
+  },
+  {
+   "bytes": 978915,
+   "family": "re_bundles",
+   "gz_bytes": 79461,
+   "path": "re/bundles/063.jsonl",
+   "sha256": "e5feaa6097031e9ad27191fbcee2fe6f68d870fd9c3a09d1ef6127a5c155373e"
+  },
+  {
+   "bytes": 996813,
+   "family": "re_bundles",
+   "gz_bytes": 85163,
+   "path": "re/bundles/064.jsonl",
+   "sha256": "20c06fd738875d9738856e00fa550c4f6c04128836b02d0a665f33a810bf22e9"
+  },
+  {
+   "bytes": 991778,
+   "family": "re_bundles",
+   "gz_bytes": 82211,
+   "path": "re/bundles/065.jsonl",
+   "sha256": "ca84f36df7d0f750d40f36a5e7773bcfd04ae7d0f9af5c6412bd782f693b76b5"
+  },
+  {
+   "bytes": 788181,
+   "family": "re_bundles",
+   "gz_bytes": 65962,
+   "path": "re/bundles/066.jsonl",
+   "sha256": "34a9ea03278fbeb10591145103ade3e0eb8182b97098a06a4679c0d50241011a"
+  },
+  {
+   "bytes": 943995,
+   "family": "re_bundles",
+   "gz_bytes": 80845,
+   "path": "re/bundles/067.jsonl",
+   "sha256": "1d1c4b1330ccc100ae4be79567a5d69853cadecfd8fba145ab011e71631ebefe"
+  },
+  {
+   "bytes": 987844,
+   "family": "re_bundles",
+   "gz_bytes": 84369,
+   "path": "re/bundles/068.jsonl",
+   "sha256": "665d22d19a5d1687b97d012d5e399ac0980cf8478f0a82e507f9eae628134df9"
+  },
+  {
+   "bytes": 948821,
+   "family": "re_bundles",
+   "gz_bytes": 81579,
+   "path": "re/bundles/069.jsonl",
+   "sha256": "79334098349b96adaa9ccc31a5369388fe1ac2876ce742ee1c75c380753998b1"
+  },
+  {
+   "bytes": 976094,
+   "family": "re_bundles",
+   "gz_bytes": 79254,
+   "path": "re/bundles/070.jsonl",
+   "sha256": "a6294d3b7e86e1d5ca7b93fdc5ab092371f3beb3deb0aa088243aa45a21f4b21"
+  },
+  {
+   "bytes": 997560,
+   "family": "re_bundles",
+   "gz_bytes": 78616,
+   "path": "re/bundles/071.jsonl",
+   "sha256": "2bc38d31ab7f46c681eebb7b09b0a06bc410d99ca7402371a160345dc2294245"
+  },
+  {
+   "bytes": 996461,
+   "family": "re_bundles",
+   "gz_bytes": 84411,
+   "path": "re/bundles/072.jsonl",
+   "sha256": "5ac148147447356ea24de68167af6298377e499a3472bb363f433b14e7711c6a"
+  },
+  {
+   "bytes": 999982,
+   "family": "re_bundles",
+   "gz_bytes": 85680,
+   "path": "re/bundles/073.jsonl",
+   "sha256": "35013564e038d8b73de8601f2436184169ceef01698d1f120c41195844708de3"
+  },
+  {
+   "bytes": 980499,
+   "family": "re_bundles",
+   "gz_bytes": 73525,
+   "path": "re/bundles/074.jsonl",
+   "sha256": "3dae7203410b68a1ae432b317409d0a0415b346981d360caeef3d6ac28d53031"
+  },
+  {
+   "bytes": 951056,
+   "family": "re_bundles",
+   "gz_bytes": 80289,
+   "path": "re/bundles/075.jsonl",
+   "sha256": "9305a28ffda04703c5bb997ea7277f03e14c35a277e804555e2ff03e5ba6382c"
+  },
+  {
+   "bytes": 999748,
+   "family": "re_bundles",
+   "gz_bytes": 85372,
+   "path": "re/bundles/076.jsonl",
+   "sha256": "f46c60b745fe7001a08231f5f7e82aa0b3b6c34593305d04f7ab524007933708"
+  },
+  {
+   "bytes": 858886,
+   "family": "re_bundles",
+   "gz_bytes": 71615,
+   "path": "re/bundles/077.jsonl",
+   "sha256": "230b6401c310236d9079685538f329fed703465932a3bd63430b8ff578010ee1"
+  },
+  {
+   "bytes": 946100,
+   "family": "re_bundles",
+   "gz_bytes": 77868,
+   "path": "re/bundles/078.jsonl",
+   "sha256": "0f2fb248d01be4b7fa9602b3b9c1ab0f82c830be6c987768273625dde7e69144"
+  },
+  {
+   "bytes": 997063,
+   "family": "re_bundles",
+   "gz_bytes": 83462,
+   "path": "re/bundles/079.jsonl",
+   "sha256": "bee3d82d1f3037e086896c29f44886c084a3cf93361214e74960f1411af8f884"
+  },
+  {
+   "bytes": 986582,
+   "family": "re_bundles",
+   "gz_bytes": 80424,
+   "path": "re/bundles/080.jsonl",
+   "sha256": "4190168cd5b5a0c495564b885f9c787e4d9c86b336d900841efc336f6cfbfc4f"
+  },
+  {
+   "bytes": 997878,
+   "family": "re_bundles",
+   "gz_bytes": 79502,
+   "path": "re/bundles/081.jsonl",
+   "sha256": "f9b5141323260f9187a0ea8377a298d9039a2f0076f802312e2629b935a3604e"
+  },
+  {
+   "bytes": 994535,
+   "family": "re_bundles",
+   "gz_bytes": 84357,
+   "path": "re/bundles/082.jsonl",
+   "sha256": "c4bf86e847921466636ed79e0b989a29a4517491f4d676966aaec5dd8f8ca81c"
+  },
+  {
+   "bytes": 901442,
+   "family": "re_bundles",
+   "gz_bytes": 75639,
+   "path": "re/bundles/083.jsonl",
+   "sha256": "f4666b074c5a2ead1807a5bf748394febfdd5e040c19fbec22decf4e9b750205"
+  },
+  {
+   "bytes": 979853,
+   "family": "re_bundles",
+   "gz_bytes": 78988,
+   "path": "re/bundles/084.jsonl",
+   "sha256": "9e623580c193375e5b137071bca779b7de8d76ccfcb2fcd41a7f74faa289776d"
+  },
+  {
+   "bytes": 941525,
+   "family": "re_bundles",
+   "gz_bytes": 79135,
+   "path": "re/bundles/085.jsonl",
+   "sha256": "117ebd4eadf0d3d8461dba07c16362a54c6c71e55d04c5dff21cadd122d3d43a"
+  },
+  {
+   "bytes": 982698,
+   "family": "re_bundles",
+   "gz_bytes": 82877,
+   "path": "re/bundles/086.jsonl",
+   "sha256": "1b659a81edf9a80106be0217fa6f990fd29f4bff87cfe068c63db21a1e88a7de"
+  },
+  {
+   "bytes": 983559,
+   "family": "re_bundles",
+   "gz_bytes": 81780,
+   "path": "re/bundles/087.jsonl",
+   "sha256": "ce487e0e8c411900cfed5303e46eb4dc62226749b88744511b16431b7684470f"
+  },
+  {
+   "bytes": 980634,
+   "family": "re_bundles",
+   "gz_bytes": 84020,
+   "path": "re/bundles/088.jsonl",
+   "sha256": "ca1eca979435f9056c6be82d29489f48788409c26c71c1468c3a760025fd4fc9"
+  },
+  {
+   "bytes": 732090,
+   "family": "re_bundles",
+   "gz_bytes": 59919,
+   "path": "re/bundles/089.jsonl",
+   "sha256": "e24b6238f498527baca291f11ea7ee0faffc404414deda52124a160933af81a3"
+  },
+  {
+   "bytes": 993410,
+   "family": "re_bundles",
+   "gz_bytes": 79325,
+   "path": "re/bundles/090.jsonl",
+   "sha256": "a7ffa82ad3b62f48b67209daa2f2c42e162db02b60e8b228c5f5718f1cff0df2"
+  },
+  {
+   "bytes": 977874,
+   "family": "re_bundles",
+   "gz_bytes": 80208,
+   "path": "re/bundles/091.jsonl",
+   "sha256": "de69f7c42536d67e7db27961eec419802ceb9eec977eb2a0b7b5932534572dc7"
+  },
+  {
+   "bytes": 989824,
+   "family": "re_bundles",
+   "gz_bytes": 81579,
+   "path": "re/bundles/092.jsonl",
+   "sha256": "54dbaf95fb232bc28015817df2b075cd0d76a458dd24766e34e602970a205d80"
+  },
+  {
+   "bytes": 965862,
+   "family": "re_bundles",
+   "gz_bytes": 80560,
+   "path": "re/bundles/093.jsonl",
+   "sha256": "5293fd70877972b52009e1ff675860b692d9cfad034e79a47da12a24e09a696e"
+  },
+  {
+   "bytes": 967020,
+   "family": "re_bundles",
+   "gz_bytes": 80364,
+   "path": "re/bundles/094.jsonl",
+   "sha256": "f9e91726bf2c50be9ea90ee49814d51fd5355f90d91570f96a7d44236a70b2e4"
+  },
+  {
+   "bytes": 996332,
+   "family": "re_bundles",
+   "gz_bytes": 80661,
+   "path": "re/bundles/095.jsonl",
+   "sha256": "5e0bc8d7e300765ac1f2421f8fc83d1829e5e7f31f586f5ec106b8a08d2f5257"
+  },
+  {
+   "bytes": 978118,
+   "family": "re_bundles",
+   "gz_bytes": 81218,
+   "path": "re/bundles/096.jsonl",
+   "sha256": "8531a201bc7e00081d75b0509d4fa8278ed5794de9f99b7a928fbd78dbaf7298"
+  },
+  {
+   "bytes": 999866,
+   "family": "re_bundles",
+   "gz_bytes": 79515,
+   "path": "re/bundles/097.jsonl",
+   "sha256": "ca95fe0ebf9df1118fbc88fbdbdc8e03d2c749451584268e8688788043ad689d"
+  },
+  {
+   "bytes": 997178,
+   "family": "re_bundles",
+   "gz_bytes": 83988,
+   "path": "re/bundles/098.jsonl",
+   "sha256": "cb0a082bb7b1b2f5b02826e611e48684d585f16333075df774d578fd45781e26"
+  },
+  {
+   "bytes": 987357,
+   "family": "re_bundles",
+   "gz_bytes": 82910,
+   "path": "re/bundles/099.jsonl",
+   "sha256": "99e8a58c3528a09150e873e30d33da338d8398e22b82d25f6db733b4c2c75d8b"
+  },
+  {
+   "bytes": 943366,
+   "family": "re_bundles",
+   "gz_bytes": 74715,
+   "path": "re/bundles/100.jsonl",
+   "sha256": "208e9c26541ebb0e66a21643d2226973ac66fbee956217dd2d54889be489665a"
+  },
+  {
+   "bytes": 987657,
+   "family": "re_bundles",
+   "gz_bytes": 81407,
+   "path": "re/bundles/101.jsonl",
+   "sha256": "02002b1f5e65499b6a144928c33b2f2f080dd30a42dec775211a795977635638"
+  },
+  {
+   "bytes": 989834,
+   "family": "re_bundles",
+   "gz_bytes": 82444,
+   "path": "re/bundles/102.jsonl",
+   "sha256": "12d47de4b523395e8b693937b95446ddb4249ba1a782e04585c09c0f8ca93ee1"
+  },
+  {
+   "bytes": 998567,
+   "family": "re_bundles",
+   "gz_bytes": 82356,
+   "path": "re/bundles/103.jsonl",
+   "sha256": "c2cb6577d3fc346c1fcdc733b706c38fe98dfe099e1906d0cf4d376216014e59"
+  },
+  {
+   "bytes": 998996,
+   "family": "re_bundles",
+   "gz_bytes": 80906,
+   "path": "re/bundles/104.jsonl",
+   "sha256": "13cc3b91f5943294c4a23031c45f69bbb16243ad755d8b00ee659d7a6f0ebde6"
+  },
+  {
+   "bytes": 549611,
+   "family": "re_bundles",
+   "gz_bytes": 43980,
+   "path": "re/bundles/105.jsonl",
+   "sha256": "28e8d050a5b95c437bc7a207746e768e971754f5d333c9588a32e9ef314426a0"
+  },
+  {
+   "bytes": 166038,
+   "family": "re_bundles",
+   "gz_bytes": 13253,
+   "path": "re/bundles/index.tsv",
+   "rows": 5725,
+   "sha256": "ac9c55625cee37a17d7d9af2f72fd80f9876ecb67c0f65cfcf032b464604d0ad"
+  },
+  {
+   "bytes": 991070,
+   "family": "re_impact",
+   "gz_bytes": 107657,
+   "path": "re/impact/001.jsonl",
+   "sha256": "239477e09559e6dc1508bc68b264fdcdad131ebc2bc70e0678a1a97cfd84a3e6"
+  },
+  {
+   "bytes": 992325,
+   "family": "re_impact",
+   "gz_bytes": 110763,
+   "path": "re/impact/002.jsonl",
+   "sha256": "14f7ce4e1b460da1c17f14848535bee0eea71901e350dc0af3e7577582b1a6fc"
+  },
+  {
+   "bytes": 937550,
+   "family": "re_impact",
+   "gz_bytes": 101735,
+   "path": "re/impact/003.jsonl",
+   "sha256": "d8dd234df3f6495dfdce233cf15933a6b804cb9848f132210dbf2085e0674152"
+  },
+  {
+   "bytes": 936502,
+   "family": "re_impact",
+   "gz_bytes": 106206,
+   "path": "re/impact/004.jsonl",
+   "sha256": "4d01be6b0be7bef62903a50ecad20c2e468ed0e33d8aae4f1d123e1b75cf285e"
+  },
+  {
+   "bytes": 999922,
+   "family": "re_impact",
+   "gz_bytes": 110853,
+   "path": "re/impact/005.jsonl",
+   "sha256": "c3b13141eb5a06b9c7a37020b4829005f68a82b50b185ceec490934d257af2cf"
+  },
+  {
+   "bytes": 997775,
+   "family": "re_impact",
+   "gz_bytes": 107023,
+   "path": "re/impact/006.jsonl",
+   "sha256": "0ed8ac6557604f4d80f1734bef42ce56d350fbe93d02be79b8f1c25d14bc03ed"
+  },
+  {
+   "bytes": 917773,
+   "family": "re_impact",
+   "gz_bytes": 97570,
+   "path": "re/impact/007.jsonl",
+   "sha256": "811ee83d4cd4035eeeac2fd2155c958fd596b5816af15549658956dffe4ee333"
+  },
+  {
+   "bytes": 998629,
+   "family": "re_impact",
+   "gz_bytes": 100465,
+   "path": "re/impact/008.jsonl",
+   "sha256": "5d5e3fd86d62233d2eb909c2261965aa96e786e8c562665b812a9efb7fb75f4a"
+  },
+  {
+   "bytes": 946484,
+   "family": "re_impact",
+   "gz_bytes": 104250,
+   "path": "re/impact/009.jsonl",
+   "sha256": "8df4ecdb13b8ff71f0bef894e905208dbe0aaabf1e63c8b2e0c4c526834ffb06"
+  },
+  {
+   "bytes": 958829,
+   "family": "re_impact",
+   "gz_bytes": 102396,
+   "path": "re/impact/010.jsonl",
+   "sha256": "886a1fcc496527fbb7154364657668924f05b7de7777e36200921c76a470c7f1"
+  },
+  {
+   "bytes": 856799,
+   "family": "re_impact",
+   "gz_bytes": 92000,
+   "path": "re/impact/011.jsonl",
+   "sha256": "783a1bee193e5181f0d9bdf5aead0ab9d2e63d451ba8d1112c01d728c796d256"
+  },
+  {
+   "bytes": 982260,
+   "family": "re_impact",
+   "gz_bytes": 102537,
+   "path": "re/impact/012.jsonl",
+   "sha256": "f5809b8714c67c1a08e27602888c8c627d929639a78a525d4e0fc782fb81fbd6"
+  },
+  {
+   "bytes": 996767,
+   "family": "re_impact",
+   "gz_bytes": 102572,
+   "path": "re/impact/013.jsonl",
+   "sha256": "f547297f230f2d3e5c83cd22f269a5ea917f4ae313698d3460e437c4ef2e5c82"
+  },
+  {
+   "bytes": 966598,
+   "family": "re_impact",
+   "gz_bytes": 109241,
+   "path": "re/impact/014.jsonl",
+   "sha256": "5e39517cd13ce9a3d9ba64f3e2fc62bb28ca7e036e75b7769d876f81a5cbdf2d"
+  },
+  {
+   "bytes": 980652,
+   "family": "re_impact",
+   "gz_bytes": 105020,
+   "path": "re/impact/015.jsonl",
+   "sha256": "6eb79032be19198d164df2d3d9f24440fdf01ac5878f71c36562693fbf5c0973"
+  },
+  {
+   "bytes": 954214,
+   "family": "re_impact",
+   "gz_bytes": 106449,
+   "path": "re/impact/016.jsonl",
+   "sha256": "c9602ebde2ee607eeeb6e02df4846a0df411cb922b5994c4e97b72282c4f4983"
+  },
+  {
+   "bytes": 943538,
+   "family": "re_impact",
+   "gz_bytes": 107271,
+   "path": "re/impact/017.jsonl",
+   "sha256": "31128d6ac82581b0cad01099a5bd8f193bc250ab1bef11aae994576abb01cbb2"
+  },
+  {
+   "bytes": 985368,
+   "family": "re_impact",
+   "gz_bytes": 106556,
+   "path": "re/impact/018.jsonl",
+   "sha256": "95c82f3a5506adf000c61076eff3d7bdef22525dfa8df389ef1451058332ba9e"
+  },
+  {
+   "bytes": 989579,
+   "family": "re_impact",
+   "gz_bytes": 112286,
+   "path": "re/impact/019.jsonl",
+   "sha256": "1c8964070babe1aa4a7d7499f272054c21e3a424f0c90d4190a7a769f7ce5249"
+  },
+  {
+   "bytes": 994697,
+   "family": "re_impact",
+   "gz_bytes": 103799,
+   "path": "re/impact/020.jsonl",
+   "sha256": "02d9bca3f663448a8506edaf63ed5ab38231c7ec64d96a0976095919278830dd"
+  },
+  {
+   "bytes": 998911,
+   "family": "re_impact",
+   "gz_bytes": 101899,
+   "path": "re/impact/021.jsonl",
+   "sha256": "077a888145bbce772fe9214bc358d1d809bf302d3c89714ab42f4c48e7b9cbad"
+  },
+  {
+   "bytes": 979311,
+   "family": "re_impact",
+   "gz_bytes": 95573,
+   "path": "re/impact/022.jsonl",
+   "sha256": "eb7e8d38f032c52ed36d0d692b257479aa1205c5fc09def10d6204e75992f13a"
+  },
+  {
+   "bytes": 968350,
+   "family": "re_impact",
+   "gz_bytes": 95164,
+   "path": "re/impact/023.jsonl",
+   "sha256": "0dbc7b436b165a99ac2956ede85c4548ddfbb8d4e87882c0aea0c40b360d8a52"
+  },
+  {
+   "bytes": 999579,
+   "family": "re_impact",
+   "gz_bytes": 93748,
+   "path": "re/impact/024.jsonl",
+   "sha256": "1e2b712ea757508b153ffd223403e606dc57d14466bd14ccb3dfe2a8624e3d73"
+  },
+  {
+   "bytes": 999666,
+   "family": "re_impact",
+   "gz_bytes": 96550,
+   "path": "re/impact/025.jsonl",
+   "sha256": "8ee8a1b9fef84030a75c364353677280dcf29531bbb459c80fb7239977f61544"
+  },
+  {
+   "bytes": 992006,
+   "family": "re_impact",
+   "gz_bytes": 87594,
+   "path": "re/impact/026.jsonl",
+   "sha256": "9f86a28c77d14d103a7a43e2dcb3ec478f210ade248f493e9850655f63d55a11"
+  },
+  {
+   "bytes": 983954,
+   "family": "re_impact",
+   "gz_bytes": 100796,
+   "path": "re/impact/027.jsonl",
+   "sha256": "236fbe203e900a9177dc96088241170889e39e5b17b2f77ffedf4d221fce4612"
+  },
+  {
+   "bytes": 983003,
+   "family": "re_impact",
+   "gz_bytes": 104969,
+   "path": "re/impact/028.jsonl",
+   "sha256": "a95fc2a8ae1f4fb326b7f4aed680fd783be89dafa7bf797b5d1d1cadc71735f7"
+  },
+  {
+   "bytes": 991448,
+   "family": "re_impact",
+   "gz_bytes": 101065,
+   "path": "re/impact/029.jsonl",
+   "sha256": "ae730560f17e0e8fda75e891885fed7abf7cdc7455773baab0031cf3a0234225"
+  },
+  {
+   "bytes": 978636,
+   "family": "re_impact",
+   "gz_bytes": 103874,
+   "path": "re/impact/030.jsonl",
+   "sha256": "08e7c662cc83ad8182c69b8bd4720c7f4460aa3f3ac9313cd77f343c3d970507"
+  },
+  {
+   "bytes": 899285,
+   "family": "re_impact",
+   "gz_bytes": 92637,
+   "path": "re/impact/031.jsonl",
+   "sha256": "88bc793388d4aafcc969c15d253fb8f8ec6ed87a47edd7fdecdb89c3f7b46ca2"
+  },
+  {
+   "bytes": 974252,
+   "family": "re_impact",
+   "gz_bytes": 103039,
+   "path": "re/impact/032.jsonl",
+   "sha256": "998e87696f4470872491fc00955308ee66df36e56534d29f34dae823b38dce58"
+  },
+  {
+   "bytes": 982948,
+   "family": "re_impact",
+   "gz_bytes": 101509,
+   "path": "re/impact/033.jsonl",
+   "sha256": "b922dd1d1f9959d87b7640f6dd2ad1f7c91f31a5e3aad434bcb806cc0bb52c70"
+  },
+  {
+   "bytes": 790569,
+   "family": "re_impact",
+   "gz_bytes": 83450,
+   "path": "re/impact/034.jsonl",
+   "sha256": "3a727f2fd41cf1620eed05be4e41389cda916abc7a83b7ea407a1778174b8c7a"
+  },
+  {
+   "bytes": 993806,
+   "family": "re_impact",
+   "gz_bytes": 102072,
+   "path": "re/impact/035.jsonl",
+   "sha256": "df9bc9cdf3e27f905267042de133256c6094848d3b6b0bc5d6ddf1312a19798c"
+  },
+  {
+   "bytes": 966571,
+   "family": "re_impact",
+   "gz_bytes": 93489,
+   "path": "re/impact/036.jsonl",
+   "sha256": "12231f7f1cedb674e1ac1d4bdb03ef4def5e8b4b7854f228d8ee9d7a4cfde578"
+  },
+  {
+   "bytes": 991643,
+   "family": "re_impact",
+   "gz_bytes": 99823,
+   "path": "re/impact/037.jsonl",
+   "sha256": "aa1297455136e4a635a223d64f9b7238436a622dabcde0c7002e7ef9f3bfd4cf"
+  },
+  {
+   "bytes": 994200,
+   "family": "re_impact",
+   "gz_bytes": 105365,
+   "path": "re/impact/038.jsonl",
+   "sha256": "bac67951cd3e28e2fbb3b27b34f719f57df7398c806688d6c36c6bc0c8b7b9e2"
+  },
+  {
+   "bytes": 992106,
+   "family": "re_impact",
+   "gz_bytes": 97639,
+   "path": "re/impact/039.jsonl",
+   "sha256": "b864653af96fd7a91e20125b432754370262af43ae7906498d5d4ec0f40d9555"
+  },
+  {
+   "bytes": 997582,
+   "family": "re_impact",
+   "gz_bytes": 99879,
+   "path": "re/impact/040.jsonl",
+   "sha256": "3188162bbdfa02e57a006b521df4fcb150db789baf223a14fa644adcc5bc179a"
+  },
+  {
+   "bytes": 966547,
+   "family": "re_impact",
+   "gz_bytes": 103235,
+   "path": "re/impact/041.jsonl",
+   "sha256": "56189b16afa39df8433172c85820335977b6ee19e3bb85b2e52af2fc5681c39d"
+  },
+  {
+   "bytes": 999062,
+   "family": "re_impact",
+   "gz_bytes": 99125,
+   "path": "re/impact/042.jsonl",
+   "sha256": "a7404e579f04a42a69a6692c465d29ae55ca69aaf9d1ef7e3bc1e6df202c1aee"
+  },
+  {
+   "bytes": 982269,
+   "family": "re_impact",
+   "gz_bytes": 102093,
+   "path": "re/impact/043.jsonl",
+   "sha256": "15eddaca389c05d6c41edbd251d487dfc70e97f40244b80a6f18af118d68b60c"
+  },
+  {
+   "bytes": 995555,
+   "family": "re_impact",
+   "gz_bytes": 98508,
+   "path": "re/impact/044.jsonl",
+   "sha256": "c390bf7eb802dc5a96892f47afcf36aef4a3624f3ddea7edbe19ac5c0da7643d"
+  },
+  {
+   "bytes": 998872,
+   "family": "re_impact",
+   "gz_bytes": 99243,
+   "path": "re/impact/045.jsonl",
+   "sha256": "03cb35022bf36c4bece7403722a0a520a568a221aede7d74dae34fd17d7860d3"
+  },
+  {
+   "bytes": 999313,
+   "family": "re_impact",
+   "gz_bytes": 97356,
+   "path": "re/impact/046.jsonl",
+   "sha256": "38aa03c1e3dd687ed323e48e7af8dd05861500565d1b564baedd4ea668e21268"
+  },
+  {
+   "bytes": 438408,
+   "family": "re_impact",
+   "gz_bytes": 41520,
+   "path": "re/impact/047.jsonl",
+   "sha256": "946b660d5265256f70abc5e2f0b9a079d797349f3e9f6a90c9ffa91c9781e144"
+  },
+  {
+   "bytes": 141665,
+   "family": "re_impact",
+   "gz_bytes": 12460,
+   "path": "re/impact/index.tsv",
+   "rows": 5059,
+   "sha256": "72296386991b0bbd2ae7570bf66c0ea0c2910372b0906d6f0671d813abda6ad0"
+  },
+  {
+   "bytes": 983666,
+   "family": "re_impact",
+   "gz_bytes": 111624,
+   "path": "re/impact_units/001.jsonl",
+   "sha256": "c3f7ba6e77c72a02da92524f1f567210934de83057cdf36f54294e3249dae5b6"
+  },
+  {
+   "bytes": 997733,
+   "family": "re_impact",
+   "gz_bytes": 113726,
+   "path": "re/impact_units/002.jsonl",
+   "sha256": "ff7a6be343701ad64ce65158a579f1284e3de451bf203539e5b63423ae54acf8"
+  },
+  {
+   "bytes": 994745,
+   "family": "re_impact",
+   "gz_bytes": 108916,
+   "path": "re/impact_units/003.jsonl",
+   "sha256": "f5dbf8d2608c60308feb3bbd10a766780f7605f705447bae30a8093e41b30568"
+  },
+  {
+   "bytes": 986014,
+   "family": "re_impact",
+   "gz_bytes": 106215,
+   "path": "re/impact_units/004.jsonl",
+   "sha256": "2fcbf8944d102e057cc0152078133a168d2770a9b99c212dc7cf32db6295dde8"
+  },
+  {
+   "bytes": 989370,
+   "family": "re_impact",
+   "gz_bytes": 109229,
+   "path": "re/impact_units/005.jsonl",
+   "sha256": "4f72b2c3fbc8bd12c4ed2b78b33c652669b54b195ab57bdfffae9648148f6416"
+  },
+  {
+   "bytes": 992740,
+   "family": "re_impact",
+   "gz_bytes": 107773,
+   "path": "re/impact_units/006.jsonl",
+   "sha256": "bb0c6c44355aeaebb19a37cdb91e8b8e088bc3c5bdd85693a47fc54675587ce0"
+  },
+  {
+   "bytes": 998050,
+   "family": "re_impact",
+   "gz_bytes": 112368,
+   "path": "re/impact_units/007.jsonl",
+   "sha256": "698ae659fc863bf4a35f4f7e374db60051c29728832d0dbe79991732a2e35aa4"
+  },
+  {
+   "bytes": 999823,
+   "family": "re_impact",
+   "gz_bytes": 114917,
+   "path": "re/impact_units/008.jsonl",
+   "sha256": "fe8f06c830cbe73b434dd154a038abf9f5547be30e2dbcec1feb0f35a597c5aa"
+  },
+  {
+   "bytes": 998055,
+   "family": "re_impact",
+   "gz_bytes": 111935,
+   "path": "re/impact_units/009.jsonl",
+   "sha256": "1067bad92b256d749ccea057fd0ce428ded8b74c917332fefadc929956bbeeb9"
+  },
+  {
+   "bytes": 996855,
+   "family": "re_impact",
+   "gz_bytes": 110068,
+   "path": "re/impact_units/010.jsonl",
+   "sha256": "42cb52d5f03e06ec409d9721b1f4fb4508772480d928fd5e103e55128dac185a"
+  },
+  {
+   "bytes": 999929,
+   "family": "re_impact",
+   "gz_bytes": 110657,
+   "path": "re/impact_units/011.jsonl",
+   "sha256": "9c1c7913b062ae02bd1187536e203faa41dcedb534900d588c02cdfcd8440ee5"
+  },
+  {
+   "bytes": 999015,
+   "family": "re_impact",
+   "gz_bytes": 112564,
+   "path": "re/impact_units/012.jsonl",
+   "sha256": "9aaab5e8de11bbe8802d8bc1d72416c16a6d0469a6a59c921738bb3e9888078c"
+  },
+  {
+   "bytes": 997490,
+   "family": "re_impact",
+   "gz_bytes": 109866,
+   "path": "re/impact_units/013.jsonl",
+   "sha256": "92ceb445454bffa494df6917977a593dfc8fce37c4df00db2feb7172d909a369"
+  },
+  {
+   "bytes": 994654,
+   "family": "re_impact",
+   "gz_bytes": 107032,
+   "path": "re/impact_units/014.jsonl",
+   "sha256": "826380121828b46e0e5f54ad5770355301bbecea388d16596a31e9f3fd6f1ff9"
+  },
+  {
+   "bytes": 999578,
+   "family": "re_impact",
+   "gz_bytes": 108931,
+   "path": "re/impact_units/015.jsonl",
+   "sha256": "a1ebfe69859059c0998135ed55c4adf66c19889e6c93b9df30bee595c24e39b5"
+  },
+  {
+   "bytes": 999538,
+   "family": "re_impact",
+   "gz_bytes": 108136,
+   "path": "re/impact_units/016.jsonl",
+   "sha256": "ff1ed6cce257011777ab7590c9096557192ee6ed8255597699ae590b3aa39428"
+  },
+  {
+   "bytes": 754423,
+   "family": "re_impact",
+   "gz_bytes": 80305,
+   "path": "re/impact_units/017.jsonl",
+   "sha256": "0805a905d23432e5dd1bc7ffd18429985d6d5f3a13697b8e7ac8170da7eef643"
+  },
+  {
+   "bytes": 147539,
+   "family": "re_impact",
+   "gz_bytes": 11073,
+   "path": "re/impact_units/index.tsv",
+   "rows": 4339,
+   "sha256": "5bb2babebbbdace11550f66adc7fccc435a045150cfff4822dc4a94a207b7ce1"
+  },
+  {
+   "bytes": 996815,
+   "family": "re_obligations",
+   "gz_bytes": 65407,
+   "path": "re/obligations/001.jsonl",
+   "sha256": "edc14698fd1b555af5634656bbfc9a7cdd29740b2a2b92a688ff9b7afd146827"
+  },
+  {
+   "bytes": 991676,
+   "family": "re_obligations",
+   "gz_bytes": 63937,
+   "path": "re/obligations/002.jsonl",
+   "sha256": "ddfa8e71c3d929fb8f504b3e9a594a85987fa27efc10c8fd8bf2ebc47c2ed43c"
+  },
+  {
+   "bytes": 996510,
+   "family": "re_obligations",
+   "gz_bytes": 62642,
+   "path": "re/obligations/003.jsonl",
+   "sha256": "8a80b01a9d9ae0384a3b848b082b7f006d8a9998a92001ec5bf5437f606f2614"
+  },
+  {
+   "bytes": 996337,
+   "family": "re_obligations",
+   "gz_bytes": 68109,
+   "path": "re/obligations/004.jsonl",
+   "sha256": "9506fb8db7363401a51a824f220aa1f92ce039bd756acd5d3104a83336132bd0"
+  },
+  {
+   "bytes": 918414,
+   "family": "re_obligations",
+   "gz_bytes": 61890,
+   "path": "re/obligations/005.jsonl",
+   "sha256": "8e9a9b571c7ef025f14fe4e5cb6c6d657b0dd08d7a0e071424044f5928f55dcd"
+  },
+  {
+   "bytes": 997192,
+   "family": "re_obligations",
+   "gz_bytes": 65922,
+   "path": "re/obligations/006.jsonl",
+   "sha256": "7e47a7a42373f23706e69b19895990989802419c0dae4befa753b4a3e500fb64"
+  },
+  {
+   "bytes": 969017,
+   "family": "re_obligations",
+   "gz_bytes": 66824,
+   "path": "re/obligations/007.jsonl",
+   "sha256": "25b0b52dad87ad885844fab87a8563e9391d20f0adb4bdee734995c9d982a9c9"
+  },
+  {
+   "bytes": 999714,
+   "family": "re_obligations",
+   "gz_bytes": 65541,
+   "path": "re/obligations/008.jsonl",
+   "sha256": "a9b6329561a8d19aa2623b06774f36947304b168bafd168b0450d8fd6fe10dba"
+  },
+  {
+   "bytes": 998191,
+   "family": "re_obligations",
+   "gz_bytes": 68547,
+   "path": "re/obligations/009.jsonl",
+   "sha256": "f2ae1665d024e9667c6abb5198b181a859bc6d0f761b9e2288104e6ca5a896f1"
+  },
+  {
+   "bytes": 994314,
+   "family": "re_obligations",
+   "gz_bytes": 71959,
+   "path": "re/obligations/010.jsonl",
+   "sha256": "0c5e2a4299bb4ed46ecadefddcff425efe0e67d49681d8d99b180c96b41097ff"
+  },
+  {
+   "bytes": 996659,
+   "family": "re_obligations",
+   "gz_bytes": 69863,
+   "path": "re/obligations/011.jsonl",
+   "sha256": "106e26d6c169b2d7745710a47149cc8e666a8e8b5372b6fea91f56ba42f69d38"
+  },
+  {
+   "bytes": 999723,
+   "family": "re_obligations",
+   "gz_bytes": 72070,
+   "path": "re/obligations/012.jsonl",
+   "sha256": "4567de985c091af6195f8faf098271cd3d8160d5c5fa2c36f81dab9a8810641f"
+  },
+  {
+   "bytes": 999252,
+   "family": "re_obligations",
+   "gz_bytes": 70813,
+   "path": "re/obligations/013.jsonl",
+   "sha256": "7f1de021ee1be57c12e1427bc65d731b86b27a621fc5502f3310ae70c784412e"
+  },
+  {
+   "bytes": 999786,
+   "family": "re_obligations",
+   "gz_bytes": 73609,
+   "path": "re/obligations/014.jsonl",
+   "sha256": "371451f78b49d63cc57e314ff8a0d57a5adedfe594e89a4545c3b2cb7407b24d"
+  },
+  {
+   "bytes": 992882,
+   "family": "re_obligations",
+   "gz_bytes": 69974,
+   "path": "re/obligations/015.jsonl",
+   "sha256": "555d163f269257e5a3a59ad3d8cce5d1f52385b2f725d9f4d4bcc20b7268333d"
+  },
+  {
+   "bytes": 998392,
+   "family": "re_obligations",
+   "gz_bytes": 74542,
+   "path": "re/obligations/016.jsonl",
+   "sha256": "4b6269cb7f837a509043fb6a9282af8029578c4538db488d44e36cf31263a2ff"
+  },
+  {
+   "bytes": 495614,
+   "family": "re_obligations",
+   "gz_bytes": 37585,
+   "path": "re/obligations/017.jsonl",
+   "sha256": "e483535a9151500b5217897624545a49292035cda7384f7117f42223abafac0e"
+  },
+  {
+   "bytes": 152374,
+   "family": "re_obligations",
+   "gz_bytes": 11745,
+   "path": "re/obligations/index.tsv",
+   "rows": 4617,
+   "sha256": "5c9b6a27f78884c34b1121f34e49eed38d368ca1d2d36a3bf742e52fa5f8c916"
+  },
+  {
+   "bytes": 2176710,
+   "family": "re_bundles",
+   "gz_bytes": 474956,
+   "path": "re/titles.tsv",
+   "rows": 33172,
+   "sha256": "c9587d2055ebefe1b4d412e96374274937dddc41a04ff725d8f338d46003d20c"
+  }
+ ],
+ "holds": [
+  {
+   "family": "penalty",
+   "files": [
+    "*.provisional.tsv",
+    "ratio*",
+    "scatter*"
+   ],
+   "reason": "PA5 penalty-ratio outputs (outliers, ratio_outside, scatter, types and samples, all named *.provisional.tsv) are not published until the owner confirms the ratio; the maxima per law and the fine caps are exported"
+  },
+  {
+   "columns": [
+    "creator_newer",
+    "refs_out_creator_newer",
+    "stale"
+   ],
+   "family": "bodies",
+   "reason": "the stale/creator_newer flag was a weak signal (independent judge round 1: 1 of 20 correct) and is not part of the registry run any more; a column or key of that name is never published"
+  }
+ ],
+ "inputs": [
+  {
+   "code_commit": "77388adb5b0c914a90eb4ed80c22b88edeecfc55",
+   "code_dirty": null,
+   "files": {
+    "edges_lawgo_admrule.jsonl": "24e1023af400b824d74513eccd26ac6575b1496a1c6472122c8608f58623fff5",
+    "edges_lawgo_ordinance.jsonl": "22d1ba072fee99c2b873dd025e680342711f68c5fcf89c5e51b0d850550fe0b4"
+   },
+   "manifest_sha256": "8c11a8f06952a165b7d086ee6d5bb442b8d4663fd86c607aae677021434f791d",
+   "run_id": "20261213-181706-graph-c2d4",
+   "stage": "graph"
+  },
+  {
+   "code_commit": "78818323eb19c005d5bf29e7d909a2d6e1f596e4",
+   "code_dirty": false,
+   "files": {
+    "lawmap.json": "3e9a000364ead81d307716b886d899b041fc756309a8d85c9634b6dfd23e409f"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "10b686c3a0a733b086c05e00e1614d3be7c1c53ec40fe25f445a57526af2d277",
+   "run_id": "20261213-133001-lawmap-2f18",
+   "stage": "lawmap"
+  },
+  {
+   "code_commit": "1e271f0d8f5ee442f81ada9d127bb6c2836d8f0e",
+   "code_dirty": false,
+   "files": {
+    "bundles/": "fa867c2a297093c12144f937ea02bfdd1910880e75eb43706ec65e3a5975d825"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "56846e1f11018fc963bb9cb0b9789be32470ff99c3231ff12daa4f8240c14962",
+   "run_id": "20261213-135317-reader_bundle-df1a",
+   "stage": "reader_bundle"
+  },
+  {
+   "code_commit": "893f7954fe1a3352b00c1034f9d7259e4545f232",
+   "code_dirty": false,
+   "files": {
+    "impact_articles.jsonl": "8b2d4dd2f4a710e112afc86c5075198f80719ea77bf6daac9b47fe9be0c882e3",
+    "impact_units.jsonl": "d9db306740c2a653ab3a5bc60bd5e5059ee76849aa62fc7e08a9763acd4d0749"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "ebf5ba040a8c116201e3209b8d28647e8861a4c9161a692a546ac90b7b95a497",
+   "run_id": "20261213-134345-reader_impact-51b2",
+   "stage": "reader_impact"
+  },
+  {
+   "code_commit": "7e5e9b7f08755f219973b52820ba7042f9a4d689",
+   "code_dirty": false,
+   "files": {
+    "obligations/": "70b67172bd864fe27f670bed5da5f67b61a1498350b3de5bdc31c8d36fc1c9ee"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "7398cdef4c8acc29d8ac319320b94f3c744398d6fac9f0bb833471fcaf7e4010",
+   "run_id": "20261213-143401-reader_obligations-d7e6",
+   "stage": "reader_obligations"
+  },
+  {
+   "code_commit": "487fedf845060c55c0b863256cba3597786082b6",
+   "code_dirty": false,
+   "files": {
+    "by_ministry.tsv": "3ab274f0340cc7b31b08f6fd735f609e72e778f9f417593f4fc7dcacceca1a98",
+    "counts.json": "a9a353f428e29f9931cd4a04f66e6539c941945dcf9d8bf524ff139ac6621d92",
+    "items.tsv": "f870b68bb36ecf05cd222fa3180d29bd39b5c02ca2a65d5f75f36db5619e07b7",
+    "law_metrics.abbrev.tsv": "5152c129dfaadd2a3b20b6819048886a4d7448da18b3d808027c5856757388a7",
+    "samples.tsv": "0a9ef6578527ce4e9b0c4bdcb9ca81015686c94040f02c4833c9371229b4058e",
+    "stats.json": "030bb218263ea405b5171282e2098ff04d7662041fd81c58cbcef3ca1b5799d3"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "dbe8b21d1b1b1beb5c52e07262889424827901583351d75a210c8a607767714f",
+   "run_id": "20261213-180553-survey_abbrev-0bf9",
+   "stage": "survey_abbrev"
+  },
+  {
+   "code_commit": "487fedf845060c55c0b863256cba3597786082b6",
+   "code_dirty": false,
+   "files": {
+    "bodies.tsv": "f7197117be6c05949bdcaf62922a27c3ff537e7f1354c0149e9c2c4656c0e87f",
+    "body_edges.tsv": "4fe0021cd1b7006b15ed0099ea57eff652525f50615904116b940c98555b3f45",
+    "counts.json": "de07731012b32c4e9f716075d8e6022b4f07807578daa257c279230111bbe024",
+    "duplicate_names.tsv": "54c8c3d08dabf72d31ee8c4aa73fb8a06e336fd19171344674e01529fc6d26b0",
+    "law_metrics.bodies.tsv": "219152b0e44af1ca8c043541cb977f8872c6008964ca675b6c0877601c713ca6",
+    "near_duplicate_names.tsv": "97b622068c96cb71e460254f2512c333c7f275b8954795b70813e11ac9a3f542",
+    "samples.tsv": "b6a7f5583a9ab86ae2e056074c2001ee3d0f813a5e807ba3a0e77f6fe3c799cd",
+    "stats.json": "273cea8341bb3a30469e9ca92dffe2b7863c8abb56c869ff1fa6ef15eaf2df76"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "c3f82d995a3f6b6b94cacf625b9734b10d32e6936b2394e491eee8b73a3f2f5c",
+   "run_id": "20261213-180616-survey_bodies-dd79",
+   "stage": "survey_bodies"
+  },
+  {
+   "code_commit": "487fedf845060c55c0b863256cba3597786082b6",
+   "code_dirty": false,
+   "files": {
+    "clusters.tsv": "7061ef9db9b627fc84b45d15817dca6e0e726579de7a6f9cee80b7d4765dcaf3",
+    "counts.json": "2d00fafc4ea4e2ffec12241d0fab68be2cbdd01c591f534b054aaba977164bc6",
+    "deviants.tsv": "d28dbaf91aea66228597ef729d91b15be0832f6184d85be988839bcbf68529ae",
+    "law_metrics.boilerplate.tsv": "b7930a6b374907599e8eac77bcefa3887414c3a463e3fbb00b6bb30afeadbe99",
+    "samples.tsv": "b7e90256995e7b46709b8b875cde94a10b75631d052a079c321ec53fd70e0846",
+    "stats.json": "e6daaaadabf728a34c9eaa792c5263a13a903d6048eca3ba0d1b20b1415829df",
+    "yangbeol.tsv": "f1883412860796f2feb0b3ab19ec59ca6ca39440053c94904827ec6ba8250e13",
+    "yangbeol_deviants.tsv": "5f65dd659e882ae40f36aec75aa818b867ba78e755a024174cc4d14d9e68d524"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "d8917ce4c1c495fa1edb77870bd2b34381e0375820a6d326617a0daf472b5e29",
+   "run_id": "20261213-180634-survey_boilerplate-5ac5",
+   "stage": "survey_boilerplate"
+  },
+  {
+   "code_commit": "c8cd5ce4a3d59e2bb97a65460b8b39d1a78f5fc7",
+   "code_dirty": false,
+   "files": {
+    "article_metrics.complexity.tsv": "a3acaf5723bff57fb1c82d75b23799ab1d958238ed99386b080ce40f86bd5f88",
+    "by_ministry.tsv": "4ec3ceeb31bd8f89efc334240a58d84bbe9b02fe5a45d3d83ab6df83df8f789f",
+    "counts.json": "ff950aa417e7f7ed43f095ebaf6013816d05356878fd56976f7676284fb916ee",
+    "law_metrics.complexity.tsv": "90fea50cc3b8895435f0f291d87d5106ef5ca9c5f04af7e80045d0577f1d216a",
+    "stats.json": "86d176077379a13391d0afa9cf28fdf2d4b4b93654fd5ac40b1a58ce6bd61909",
+    "top_articles.tsv": "888b3a66829b93186bc34d48aa12e7b126664a869bf440a6fecf543f9c442846",
+    "trend_by_year.tsv": "1bc18c5ae151420f55ba1861f403c7bea8c698dbfcd546a2a136ef17b6efec87"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "8d1ec2f69bb13a03c470f5f3de4b569272b84afde897897aa0a2f7da5a381513",
+   "run_id": "20261213-142626-survey_complexity-f588",
+   "stage": "survey_complexity"
+  },
+  {
+   "code_commit": "97f1069deb53f00012afb5bce9209d73877c29c1",
+   "code_dirty": false,
+   "files": {
+    "by_ministry.tsv": "cda0f0362d8e62b7fe0f1467c708823e81619393fad80d342350ee0aedaff327",
+    "counts.json": "0123b68f52ea858c3b592657505e86b7f5c7d2cd3fa4b0f787d143791bfe8f07",
+    "delegations.scope.tsv": "9caf74e7f32b8111cab7bb866c9bf4e649819d3f887ee6842bf0cebef6d5f2cd",
+    "law_metrics.delegation_scope.tsv": "097cc343e4bd8cf6b204838075e1d28613d25cc0d424dddcad0ec768d4ec85ce",
+    "samples.tsv": "e27e9365345ffed38aa868b5c21fb6f7df378a42ba45a678992946ff1517ba85",
+    "stats.json": "98cc1dcafdc991430d6a9210f76102901b9dfc766360cc5d09cdfb8638924086"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "12b965085cd9a719d8f09150db190c42a851355e4a28b9049109a3aa5b501c7b",
+   "run_id": "20261213-155647-survey_delegation_scope-93fa",
+   "stage": "survey_delegation_scope"
+  },
+  {
+   "code_commit": "c8cd5ce4a3d59e2bb97a65460b8b39d1a78f5fc7",
+   "code_dirty": false,
+   "files": {
+    "communities.tsv": "e23c2b4ec819e99b163c1c69f1e235c4dc2ddd054a2ab591d2bb2e026af22ea3",
+    "community_mismatch.tsv": "fe34e475a6509e24a982913971426bcd827d5848444ed66171da4bf90a266da3",
+    "counts.json": "70db61af7c5029ffcf3869e1d1017ffc2b7f4d1131c788861807adc31e3664d4",
+    "law_metrics.network.tsv": "abff7750b0ca3a8c7cea256aa98f114cfe682be8062e163956799179ab6de3e6",
+    "stats.json": "e13fa9e9eb63dea9f47241af6d91fbf3f473ddb2eedc2a1d67031ae5d2a6c74e",
+    "top_articles.tsv": "4a12f51cba5cbe5bfdad241a649e5ea167c819ea2cc558e8f04df144d4a6fa56",
+    "top_laws.tsv": "7a1702c7d5b2c2ea8055c21b356f55aa8b60959b024817ca222f4950fe1c3412"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "45bd8c161fbebae23d11e51340a6e6a850c2cc5f099236dcd65457761d5b1b84",
+   "run_id": "20261213-142704-survey_network-bdf2",
+   "stage": "survey_network"
+  },
+  {
+   "code_commit": "81f924c6518bc5dad93f822ea20f11312b0d5469",
+   "code_dirty": false,
+   "files": {
+    "counts.json": "a4fa3609a838b8fcf7d976dd3f5445eaa802c31e8237cd5ad0f225a06912681b",
+    "fine_caps.tsv": "b39d1ec69aa1ac93358ec2b66e75d4a65f87b3e65ed0f93aaa69977279fd573e",
+    "law_metrics.penalty.tsv": "dc3b0e22df40a7aa67269ca84c0a16bb89272918d3e1d70332165b3fef1b6a04",
+    "stats.json": "ec7bc9d244007b6fe22e44b732bf89079fee30af7bad707bd1920a3b0ad7a6f7"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "fb9c871377b4dee9730224d5fb095b6f336379e497ae45fcfffa27133c656405",
+   "run_id": "20261213-175636-survey_penalty-5b96",
+   "stage": "survey_penalty"
+  },
+  {
+   "code_commit": "81f924c6518bc5dad93f822ea20f11312b0d5469",
+   "code_dirty": false,
+   "files": {
+    "counts.json": "29d7517ebdbd8e73dab4e7dd6a987c73dce867bb4e335a09bd43d892a2e98184",
+    "distribution.tsv": "4954471a5a26b6ac1ef60b1c636fefbda409daa03be99a7bbb92bec3ee8b9542",
+    "law_metrics.procedure_periods.tsv": "be207a50753ff12f908e92948764b83aeef833a736dddf90057fbb5dfbf04ce9",
+    "outliers.tsv": "943bbfca9192161d3ae732b21fdf219b084a0c86e09b801cdfbae1b35a495390",
+    "periods.items.tsv": "70e5ca7ca4a9db9eecc51633cfc46285eef4382e5fb408ab89598e439208caa9",
+    "samples.tsv": "dd43985eb7d17d7b4684785f55d1ef51f6a35c62b52453da3795ff42ca6158a3",
+    "stats.json": "bae8829ba3649ff93f9194934548be106991d9605287197913d287a109897e12"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "0d2e036fe12a37bd09d32191054631b610c8d2effa09dfe094f776980e20f657",
+   "run_id": "20261213-175645-survey_procedure_periods-f4af",
+   "stage": "survey_procedure_periods"
+  },
+  {
+   "code_commit": "97f1069deb53f00012afb5bce9209d73877c29c1",
+   "code_dirty": false,
+   "files": {
+    "by_ministry.tsv": "5a5fd01de310a453529258d47c68130f71c84045ecd795894ae2d894c433e353",
+    "by_promulgation_year.tsv": "7f85e0d63f41c559c69de8733e34a1d9c764262f178c2f59674db5cb07c91e15",
+    "counts.json": "70ff7211a9701e599dc97798917f927e24e7201deb517c00a400a0e1fa94dd37",
+    "law_metrics.style.tsv": "d8d44a17299aa4f86a6dc46154123edaa378e1068cbd3c97b54a61f06da45edf",
+    "rule_counts.tsv": "b32ed581d1787bc3be8b9403198a7230456a044639f87c419719150c7efcbec0",
+    "samples.tsv": "385f3721d37814f0465e481facb8082c4241d8cf417c2cf5f3943f017eecd857",
+    "stats.json": "5728475bba18763eeee2436a982a15946de9fc3a05072902559699d2e631c240"
+   },
+   "graph_run": "20261213-124225-graph-g74a",
+   "graph_superseded_by": "20261213-181706-graph-c2d4",
+   "manifest_sha256": "3459bcc3ed29533b72c15c64543c8f3d7a9264d9cbe034657c42d585c0e2cd34",
+   "run_id": "20261213-155424-survey_style-041c",
+   "stage": "survey_style"
+  }
+ ],
+ "judge_inputs": [
+  {
+   "file": "r1/delegation_scope.json",
+   "sha256": "60c8458d58a4ad57d7b6d62e8799613077f1eddc2338bfd16838bbaa4b1fdc64"
+  },
+  {
+   "file": "r1/style.json",
+   "sha256": "e9c94ff436be10456b69e2438af72e1fd507b5882f91b29c2becdd600c685a4c"
+  },
+  {
+   "file": "r2/penalty.json",
+   "sha256": "c833ec8548392ee909b28dc5c07065d06ae8be4a519199ac2b9a396ef2ff600e"
+  },
+  {
+   "file": "r2/procedure_periods.json",
+   "sha256": "9997527c129534e1274746dfac7b51ee9b9289f8574f7b67fde49a3573e4cc46"
+  },
+  {
+   "file": "r3/abbrev.json",
+   "sha256": "a6ed4435dc84f62766c7070971b74508a0367090f19d7f4e69a3481640528f12"
+  },
+  {
+   "file": "r3/bodies.json",
+   "sha256": "4547e9940be4aab1f313a2285207b74076030d8a3c7aaebc9521d9b2a5e46e84"
+  },
+  {
+   "file": "r3/boilerplate.json",
+   "sha256": "da36ec5fa1192eba4585b856285d565271e1aa839763de20e75e605a05694759"
+  }
+ ],
+ "labels": {
+  "findings": "review candidates, not errors",
+  "precision": "lane = self-judged by the stage's lane; independent = judged by an independent seeded sample",
+  "statute_text": "not exported; read from the pinned corpus"
+ },
+ "schema": "lawlean.analyses/v1",
+ "superseded_inputs": {
+  "note": "these inputs read a graph run that has since been superseded; they are not rerun yet",
+  "runs": [
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-133001-lawmap-2f18",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-135317-reader_bundle-df1a",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-134345-reader_impact-51b2",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-143401-reader_obligations-d7e6",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-180553-survey_abbrev-0bf9",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-180616-survey_bodies-dd79",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-180634-survey_boilerplate-5ac5",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-142626-survey_complexity-f588",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-155647-survey_delegation_scope-93fa",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-142704-survey_network-bdf2",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-175636-survey_penalty-5b96",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-175645-survey_procedure_periods-f4af",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   },
+   {
+    "graph_run": "20261213-124225-graph-g74a",
+    "run_id": "20261213-155424-survey_style-041c",
+    "superseded_by": "20261213-181706-graph-c2d4"
+   }
+  ]
+ },
+ "total": {
+  "bytes": 238087427,
+  "files": 262,
+  "gz_bytes": 25271852
+ }
+}

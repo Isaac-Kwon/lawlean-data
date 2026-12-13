@@ -203,6 +203,7 @@ def build(repo: Path, root: Path, out: Path, export: dict, version: dict, ui, ta
     site_export = dict(export, encoding="gzip", indexes=indexes)
     if (root / "provenance.json").is_file():
         put(out, "provenance.json", pack((root / "provenance.json").read_bytes()))
+    pack_analyses(root, out)
     (out / "export.json").write_bytes(dump(site_export))
     (out / "version.json").write_bytes((json.dumps(version) + "\n").encode())
     for name in PLAIN:
@@ -213,11 +214,31 @@ def build(repo: Path, root: Path, out: Path, export: dict, version: dict, ui, ta
         build_downloads.web_tables(root, Path(tmp), out, export, ui)
 
     report = measure(root, out, indexes, target)
+    report["analyses_bytes"] = sum(p.stat().st_size for p in (out / "analyses").rglob("*") if p.is_file()) \
+        if (out / "analyses").is_dir() else 0
+    manifest = root / "analyses" / "manifest.json"
+    if manifest.is_file():
+        budget = tree.read_json(manifest)["budgets"]["total_gz_bytes"]
+        report["analyses_budget_bytes"] = budget
+        if report["analyses_bytes"] > budget:
+            raise tree.Invalid([f"analyses/ is {report['analyses_bytes']} bytes in the site, over its budget {budget}"])
     report["limit_bytes"] = limit
     if report["total_bytes"] > limit:
         raise tree.Invalid([f"the site is {report['total_bytes']} bytes, over the {limit} byte limit of GitHub "
                             "Pages; nothing is dropped automatically (docs/DATA.md, Size)"])
     return report
+
+
+def pack_analyses(root: Path, out: Path) -> int:
+    """analyses/ (map, parsing-only analyses, reader bundles) is stored gzip-compressed file by file, same names
+    plus .gz; analyses/manifest.json lists the files with their sizes (docs/DATA.md, Analyses)."""
+    base = root / "analyses"
+    if not (base / "manifest.json").is_file():
+        return 0
+    files = sorted(p for p in base.rglob("*") if p.is_file())
+    for p in files:
+        put(out, p.relative_to(root).as_posix(), pack(p.read_bytes()))
+    return len(files)
 
 
 def subset(root: Path, laws: list[str], moved: dict) -> dict:
