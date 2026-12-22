@@ -12,22 +12,26 @@ Lean 4. GitHub Actions publishes the data as a GitHub Pages site of small gzip f
 one, and as download formats (Parquet, DuckDB, JSONL, CSV) in the releases. How to upload data and what is
 published: [docs/DATA.md](docs/DATA.md).
 
-The current content is a **pilot**: a few statutes (개인정보 보호법, 소음ㆍ진동관리법 and the six base codes:
-헌법, 민법, 형법, 상법, 민사소송법, 형사소송법). `index/laws.tsv` lists exactly what is present. It holds the
-rule-based results (unit ids, references, defined terms, clause positions, legal notes, review candidates). It holds **analysis only, not the statute texts**: each
-unit is an id (law, article, paragraph, item) with a hash of its text, and the text is read from the public corpus
-forks at the tag in `export.json` (`Isaac-Kwon/legalize-kr`, `lawlean-pin-YYYYMMDD`). Symbolic (sym) results are answers of language models for the pilot statutes, limited to articles whose text matches
-the pinned corpus (`meta.counts` of each law gives how many were planned, accepted, failed or left out). The Lean files
-are generated from them and have not been compiled; items that cite a missing norm are not in the Lean.
+The data covers all **5,793** statutes of the pinned corpus (`index/laws.tsv`; laws, presidential decrees, supreme
+court rules and ministerial rules). Every statute has the rule-based results (unit ids, references, defined terms,
+clause positions, legal notes, review candidates). **1,743** statutes also have symbolic (sym) results, which are
+answers of language models limited to articles whose text matches the pinned corpus (`meta.counts` of each law gives
+how many were planned, accepted, failed or left out); the Lean files generated from them (1,735 statutes) are in
+[lawlean-lean](https://github.com/Isaac-Kwon/lawlean-lean), have not been compiled by the export, and omit items that
+cite a missing norm. The repository holds **analysis only, not the statute texts**: each unit is an id (law, article,
+paragraph, item) with a hash of its text, and the text is read from the public corpus forks at the tag in
+`export.json` (`Isaac-Kwon/legalize-kr`, `lawlean-pin-YYYYMMDD`).
 
 ## Layout
 
 ```
 export.json            schema, corpus pins, source runs, list of index files, counts
-laws/<law_uid>/        meta.json, units.jsonl, refs_out.jsonl
+provenance.json        activities and chains: which program or model produced which data
+laws/<law_uid>/        meta.json, units.jsonl, refs_out.jsonl, lineage.jsonl, rules.jsonl
                        clauses.jsonl, notes.jsonl, findings.jsonl (where there is anything to list)
-                       (with sym results: sym.jsonl, vocab.jsonl, lean/)
-index/                 laws.tsv, terms.tsv, term_uses/, symbols.tsv, symbol_uses/, edges_summary.tsv
+                       (with sym results: sym.jsonl, vocab.jsonl; the Lean files are in lawlean-lean)
+index/                 laws.tsv, terms*.tsv, term_uses/, symbols*.tsv, symbol_uses/, edges_summary.tsv
+analyses/              law map, parsing-only analyses, reader bundles, with manifest.json (docs/DATA.md)
 ```
 
 The format is `lawlean.export/v2`, specified in

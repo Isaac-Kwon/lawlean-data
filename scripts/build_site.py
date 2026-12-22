@@ -204,6 +204,7 @@ def build(repo: Path, root: Path, out: Path, export: dict, version: dict, ui, ta
     if (root / "provenance.json").is_file():
         put(out, "provenance.json", pack((root / "provenance.json").read_bytes()))
     pack_analyses(root, out)
+    pack_interp(root, out)
     (out / "export.json").write_bytes(dump(site_export))
     (out / "version.json").write_bytes((json.dumps(version) + "\n").encode())
     for name in PLAIN:
@@ -214,6 +215,8 @@ def build(repo: Path, root: Path, out: Path, export: dict, version: dict, ui, ta
         build_downloads.web_tables(root, Path(tmp), out, export, ui)
 
     report = measure(root, out, indexes, target)
+    report["interp_bytes"] = sum(p.stat().st_size for p in (out / "interp").rglob("*") if p.is_file()) \
+        if (out / "interp").is_dir() else 0
     report["analyses_bytes"] = sum(p.stat().st_size for p in (out / "analyses").rglob("*") if p.is_file()) \
         if (out / "analyses").is_dir() else 0
     manifest = root / "analyses" / "manifest.json"
@@ -234,6 +237,19 @@ def pack_analyses(root: Path, out: Path) -> int:
     plus .gz; analyses/manifest.json lists the files with their sizes (docs/DATA.md, Analyses)."""
     base = root / "analyses"
     if not (base / "manifest.json").is_file():
+        return 0
+    files = sorted(p for p in base.rglob("*") if p.is_file())
+    for p in files:
+        put(out, p.relative_to(root).as_posix(), pack(p.read_bytes()))
+    return len(files)
+
+
+def pack_interp(root: Path, out: Path) -> int:
+    """interp/ (interpretation outputs: stage indexes per law and track, content-addressed blobs; interp/README.md) is
+    stored gzip-compressed file by file, same names plus .gz. Not validated like laws/ and index/; the exporter's
+    own checks apply (docs/DATA.md, Interpretation outputs). The Pages size limit still applies to the whole site."""
+    base = root / "interp"
+    if not (base / "index.json").is_file():
         return 0
     files = sorted(p for p in base.rglob("*") if p.is_file())
     for p in files:

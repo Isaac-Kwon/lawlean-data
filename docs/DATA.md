@@ -100,6 +100,17 @@ published). The tree carries no statute text. Each input run in the manifest lis
 `superseded_inputs` names the inputs whose graph run has since been superseded (graph run `20261213-124225-graph-g74a`, superseded by `20261213-181706-graph-c2d4`) (their tables wait for a rerun on the newer graph run).
 Judge results of held outputs are published as totals only. Reader bundles are one file per law, loaded on demand.
 
+### Interpretation outputs (`interp/`)
+
+`interp/`, when present, holds the interpretation outputs per law, in four producer tracks (`harness`, `batch`, `haiku`, `free`) and a
+separate `studies/` section, as content-addressed blobs plus a stage index per law and track. Layout and how to read a
+stage index: `interp/README.md`. It is written by the exporter (`python scripts/interp_export.py write` in the lawlean
+repository, layout contract `docs/interp-export.md` there), never by hand, and is not checked by
+`scripts/lawdata.py validate`. The site build stores every file under `interp/` as `<path>.gz` once `interp/index.json`
+exists. Lean files of the blob store follow the same split as the rest of the data and are kept in lawlean-lean under
+the same `interp/` paths. Run manifests and files that carry local paths or host names are not published: the exporter
+must remove them first.
+
 ### Size
 
 GitHub Pages sites may be no larger than 1 GB. The build fails, and drops nothing, if the site would be larger.

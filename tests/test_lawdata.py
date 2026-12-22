@@ -149,6 +149,16 @@ class LawData(unittest.TestCase):
 
 
 class AnalysesTest(unittest.TestCase):
+    def test_interp_is_packed_file_by_file(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root, out = Path(tmp) / "root", Path(tmp) / "out"
+            out.mkdir()
+            self.assertEqual(build_site.pack_interp(root, out), 0)
+            write(root, "interp/index.json", "{}\n")
+            write(root, "interp/blobs/free/ab/abcdef", "x\n")
+            self.assertEqual(build_site.pack_interp(root, out), 2)
+            self.assertEqual(gzip.decompress((out / "interp/blobs/free/ab/abcdef.gz").read_bytes()), b"x\n")
+
     def test_analyses_are_packed_file_by_file(self):
         with tempfile.TemporaryDirectory() as tmp:
             root, out = Path(tmp) / "r", Path(tmp) / "o"
