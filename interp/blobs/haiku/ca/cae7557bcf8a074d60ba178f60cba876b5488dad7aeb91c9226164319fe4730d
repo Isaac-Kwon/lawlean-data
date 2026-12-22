@@ -1,0 +1,1431 @@
+{
+ "law": "L000832",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "연합회",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000832.A12.P1",
+   "gloss": "x 는 한국문화원연합회 (이 법에 따라 설립된 연합회)",
+   "params": [
+    "x"
+   ],
+   "def": "법인(x) ∧ 설립(x)"
+  },
+  {
+   "name": "지방문화원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000832.A2",
+   "gloss": "x 는 이 법에 따라 설립된 지방문화원 법인",
+   "see": "L000832.A2"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A12.P1",
+   "gloss": "사건 e 로 x 가 연합회를 설립한다"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A12.P1",
+   "gloss": "사건 e 는 장관이 x 에 대한 인가"
+  },
+  {
+   "name": "사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A12.P3",
+   "gloss": "사건 e 로 연합회 x 가 사업 y 를 수행한다"
+  },
+  {
+   "name": "지회설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A12.P4",
+   "gloss": "사건 e 로 연합회 x 가 시ㆍ도에 지회 y 를 설치한다"
+  },
+  {
+   "name": "시도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A4.P8",
+   "gloss": "x 는 시ㆍ도"
+  },
+  {
+   "name": "연합회정관사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000832.A12.P5",
+   "instrument": "대통령령",
+   "what": "연합회의 설립과 운영 등에 필요한 사항"
+  },
+  {
+   "name": "준용정치관여금지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A12.P6",
+   "gloss": "x 는 제11조 정치관여 등의 금지가 연합회에 준용되는 대상"
+  },
+  {
+   "name": "시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A6.P1",
+   "gloss": "x 는 시설이다"
+  },
+  {
+   "name": "목적사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A6.P1",
+   "gloss": "x 는 지방문화원의 목적사업이다"
+  },
+  {
+   "name": "갖춤",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A6.P1",
+   "gloss": "x 가 시설 y 를 갖춘다"
+  },
+  {
+   "name": "시설조례위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000832.A6.P1",
+   "instrument": "조례",
+   "what": "목적사업 수행에 필요한 시설의 종류와 기준"
+  },
+  {
+   "name": "지장없는범위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000832.A6.P2",
+   "phrase": "지장이 없는 범위에서"
+  },
+  {
+   "name": "지역주민공동이익",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000832.A6.P2",
+   "phrase": "지역주민의 공동이익 증진을 위하여"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A6.P2",
+   "gloss": "x 가 시설 y 를 이용하도록 제공한다"
+  },
+  {
+   "name": "일부시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A6.P2",
+   "gloss": "x 는 제1항의 시설 중 일부이다"
+  },
+  {
+   "name": "지역문화사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A2",
+   "gloss": "x 는 지역문화의 진흥을 위한 사업"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A8.P1",
+   "gloss": "x 가 사업 c 를 수행한다"
+  },
+  {
+   "name": "공동수행가능",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000832.A8.P2",
+   "gloss": "x 가 y 와 사업 c 를 공동으로 수행할 수 있다"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000832.A8.P2",
+   "phrase": "필요한 경우",
+   "gloss": "x 가 사업 c 를 원활히 수행하기 위하여 필요한 경우 (불확정)"
+  },
+  {
+   "name": "목적선언",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A1",
+   "gloss": "x 는 이 법의 목적으로 선언된 사항이다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3.P1",
+   "gloss": "행위자 x 가 개인 y(지방문화원)를 지원한다"
+  },
+  {
+   "name": "육성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3.P1",
+   "gloss": "행위자 x 가 개체 y(지방문화원)를 육성한다"
+  },
+  {
+   "name": "시책수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3.P2",
+   "gloss": "행위자 x 가 지방문화원 육성·지원을 위한 시책 c 를 수립한다"
+  },
+  {
+   "name": "시책추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3.P2",
+   "gloss": "행위자 x 가 지방문화원 육성·지원을 위한 시책 c 를 추진한다"
+  },
+  {
+   "name": "설립근거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832",
+   "gloss": "c 는 이 법에 따라 설립됨"
+  },
+  {
+   "name": "명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832",
+   "gloss": "단체·법인의 이름"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832",
+   "gloss": "e 는 개체 y 의 명칭을 사용하는 행위"
+  },
+  {
+   "name": "유사명칭",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000832",
+   "phrase": "이와 유사한 명칭",
+   "gloss": "c 는 지방문화원 명칭과 유사한 명칭"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "설립인가신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A5",
+   "gloss": "x 는 지방문화원 설립인가의 신청내용(제4조제1항)"
+  },
+  {
+   "name": "기준충족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A5",
+   "gloss": "x 는 제5조 각 호의 기준에 맞는다"
+  },
+  {
+   "name": "재원능력",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000832.A5.I1",
+   "phrase": "회비 등으로 조성하는 재원의 수입으로 지역문화사업을 수행할 능력이 있다고 인정되는 경우"
+  },
+  {
+   "name": "시설구비",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000832.A5.I2",
+   "phrase": "제6조제1항에 따른 시설을 갖추었거나 갖출 능력이 있다고 인정되는 경우"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A3_2.P1",
+   "gloss": "x 는 시ㆍ도지사"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A7.P1",
+   "gloss": "x 는 지방문화원의 원장이다"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A7.P1",
+   "gloss": "x 는 지방문화원의 임원이다"
+  },
+  {
+   "name": "임원두기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A7.P1",
+   "gloss": "기관 b 는 지방문화원 x 에 임원을 둔다"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A7.P2",
+   "gloss": "x 는 지방문화원 y 를 대표한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A7.P2",
+   "gloss": "x 는 지방문화원 y 의 업무를 총괄한다"
+  },
+  {
+   "name": "사무국설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A7.P3",
+   "gloss": "x 는 지방문화원 y 의 사무국을 설치한다"
+  },
+  {
+   "name": "직원두기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A7.P3",
+   "gloss": "x 는 지방문화원 y 에 직원을 둔다"
+  },
+  {
+   "name": "지역문화사업자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A8_2",
+   "gloss": "c 는 사업 s 의 자료이다"
+  },
+  {
+   "name": "데이터베이스",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A8_2",
+   "gloss": "d 는 자료 c 에 관한 데이터베이스이다"
+  },
+  {
+   "name": "구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A8_2",
+   "gloss": "사건 e 로 x 가 데이터베이스 d 를 구축한다"
+  },
+  {
+   "name": "유지관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A8_2",
+   "gloss": "사건 e 로 x 가 데이터베이스 d 를 유지ㆍ관리한다"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "국회의원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A41",
+   "gloss": "x 는 국회의원"
+  },
+  {
+   "name": "지방의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A118",
+   "gloss": "x 는 지방의회"
+  },
+  {
+   "name": "정치종교활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A11.P1",
+   "gloss": "x 는 정치나 종교활동"
+  },
+  {
+   "name": "관여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A11.P1",
+   "gloss": "x 가 활동 a 에 관여한다"
+  },
+  {
+   "name": "지방문화원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A11.P2",
+   "gloss": "x 는 지방문화원의 원장"
+  },
+  {
+   "name": "겸직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A11.P2",
+   "gloss": "x 가 직위 y 를 겸한다"
+  },
+  {
+   "name": "국회의원또는지방의회의원또는정당간부",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "y"
+   ],
+   "def": "국회의원(y) ∨ 지방의회의원(y) ∨ 정당간부(y)",
+   "src": "L000832.A11.P2",
+   "gloss": "y 는 국회의원, 지방의회의원 또는 정당의 간부"
+  },
+  {
+   "name": "정당간부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A11.P2",
+   "gloss": "x 는 정당의 간부"
+  },
+  {
+   "name": "사단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 사단법인"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A14",
+   "gloss": "x 는 규정 y 를 준용 대상으로 삼는다 (민법 사단법인 규정)"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "출연자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A16",
+   "gloss": "x 는 금전이나 재산을 출연하거나 기부하는 개인·법인·단체"
+  },
+  {
+   "name": "출연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A16",
+   "gloss": "사건 e 로 개체 c 를 지방문화원 또는 연합회에 출연(出捐)함"
+  },
+  {
+   "name": "기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A16",
+   "gloss": "사건 e 로 개체 c 를 지방문화원 또는 연합회에 기부함"
+  },
+  {
+   "name": "지원목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A16",
+   "gloss": "c 의 출연 목적이 지방문화원 및 연합회의 설립·시설·운영 및 사업에 관한 지원임 (사건 e)"
+  },
+  {
+   "name": "재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A16",
+   "gloss": "x 는 금전 그 밖의 재산"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A17.P1",
+   "gloss": "c 는 지방문화원 x 가 주체 y 에게 한 사업 수행에 필요한 협조 요청"
+  },
+  {
+   "name": "직무지장",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000832.A17.P1",
+   "phrase": "그 직무에 지장이 없으면"
+  },
+  {
+   "name": "문화시설단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A17.P2",
+   "gloss": "x 는 도서관ㆍ박물관ㆍ미술관 등 다른 문화시설 또는 단체"
+  },
+  {
+   "name": "필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000832.A17.P2",
+   "phrase": "필요하면"
+  },
+  {
+   "name": "지역문화발전",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000832.A17.P3",
+   "phrase": "지역문화를 균형있게 발전시키기 위하여"
+  },
+  {
+   "name": "문화체육관광부장관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000832.A3_2.P1",
+   "see": "L000832.A3_2.P1",
+   "gloss": "x 는 문화체육관광부장관"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A17.P3",
+   "gloss": "주체 x 가 지방문화원 y 를 지정함"
+  },
+  {
+   "name": "지원육성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A17.P3",
+   "gloss": "주체 x 가 지방문화원 y 를 따로 지원ㆍ육성함"
+  },
+  {
+   "name": "공공단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A17.P1",
+   "gloss": "x 는 공공단체"
+  },
+  {
+   "name": "조례제정권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A19",
+   "gloss": "x 가 조례를 제정할 수 있는 권한 범위 안의 사항"
+  },
+  {
+   "name": "지원육성사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A19",
+   "gloss": "c 는 지방문화원을 지원ㆍ육성하기 위하여 필요한 사항"
+  },
+  {
+   "name": "조례정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000832.A19",
+   "instrument": "조례",
+   "what": "지방문화원 지원ㆍ육성에 필요한 사항",
+   "gloss": "c 를 조례로 정하는 것"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "기본계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3_2.P1",
+   "gloss": "사건 e 로 x 가 지방문화원 지원·육성에 관한 기본계획을 5년마다 수립한다"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A3_2.P1",
+   "gloss": "x 는 지방문화원의 지원·육성에 관한 기본계획"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A3_2.P1",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "기본계획포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3_2.P2",
+   "gloss": "c 는 기본계획 x 에 포함되는 사항이다"
+  },
+  {
+   "name": "기본목표정책방향",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A3_2.P2.I1",
+   "gloss": "c 는 지방문화원 육성·발전을 위한 기본목표와 정책방향"
+  },
+  {
+   "name": "인력프로그램시설재원확충",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A3_2.P2.I2",
+   "gloss": "c 는 지방문화원 활동에 필요한 전문인력·프로그램·시설·재원 확충 등에 관한 사항"
+  },
+  {
+   "name": "기관협력사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A3_2.P2.I3",
+   "gloss": "c 는 지방문화원과 지역 내 문화예술 기관·단체 간의 협력에 관한 사항"
+  },
+  {
+   "name": "진흥활성화사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A3_2.P2.I4",
+   "gloss": "c 는 지방문화원의 진흥 및 활성화에 필요한 사항"
+  },
+  {
+   "name": "자료제출요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3_2.P3",
+   "gloss": "사건 e 는 기본계획 수립을 위하여 관련 자료 제출을 요청하는 행위"
+  },
+  {
+   "name": "특별한사정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000832.A3_2.P3",
+   "phrase": "특별한 사정이 없으면",
+   "gloss": "자료 제출 요청에 따르지 않아도 되는 특별한 사정"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000832.A3_2.P4",
+   "gloss": "c 는 지역별 시행계획"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3_2.P4",
+   "gloss": "사건 e 는 시장·군수·구청장과의 협의"
+  },
+  {
+   "name": "시행계획제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A3_2.P4",
+   "gloss": "사건 e 는 시행계획 c 의 문화체육관광부장관에게의 제출"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000832.A3_2.P5",
+   "instrument": "대통령령",
+   "what": "기본계획 수립 및 시행계획 수립·시행에 필요한 사항"
+  },
+  {
+   "name": "경비보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A15",
+   "gloss": "x 가 y 에게 활동·운영에 필요한 경비를 보조한다"
+  },
+  {
+   "name": "재산시설대여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000832.A15",
+   "gloss": "x 가 y 에게 재산과 시설을 무상으로 대여한다"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "예산의 범위에서",
+   "gloss": "예산 범위 안에서 한다는 한정 (불확정)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설립(e) ∧ 행위자(e,x) ∧ 인가(e,x)",
+   "tgt": "연합회",
+   "tgt_class": "body",
+   "obj": "연합회",
+   "obj_class": "body",
+   "alt": null,
+   "note": "문화체육관광부장관 인가 요건",
+   "id": "A12.N1",
+   "src": "L000832.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "연합회(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "연합회",
+   "tgt_class": "body",
+   "obj": "연합회",
+   "obj_class": "body",
+   "id": "A12.N2",
+   "src": "L000832.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "j",
+    "e"
+   ],
+   "subject": "연합회(x)",
+   "cond": "목적달성(x)",
+   "act": "∃ e. 사업수행(e) ∧ 행위자(e,x) ∧ 대상(e,j)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "연합회",
+   "obj_class": "body",
+   "note": "각 호 사업 목록은 조문 원문 참조",
+   "id": "A12.N3",
+   "src": "L000832.A12.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s",
+    "e"
+   ],
+   "subject": "연합회(x)",
+   "cond": "업무협조(x) ∧ 효율수행(x)",
+   "act": "∃ e. 지회설치(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 시도(s)",
+   "tgt": "지회",
+   "tgt_class": "body",
+   "obj": "연합회",
+   "obj_class": "body",
+   "id": "A12.N4",
+   "src": "L000832.A12.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "목적사업(y) ∧ 시설(y)",
+   "act": "∃ z. 시설조례위임(z) ∧ 갖춤(x,z)",
+   "tgt": "필요한 시설",
+   "tgt_class": "record",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "시ㆍ도 조례로 정하는 시설을 갖추는 의무; 내용은 위임됨",
+   "id": "A6.N1",
+   "src": "L000832.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "갖춤(x,y) ∧ 일부시설(z) ∧ 시설(z) ∧ 지장없는범위(x,z) ∧ 지역주민공동이익(z)",
+   "act": "∃ e. 제공(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 내용(e,z)",
+   "tgt": "일부 시설",
+   "tgt_class": "record",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "제1항 시설(y) 중 일부(z)를 지역주민이 이용하도록 제공하는 의무; 제공 상대방은 지역주민으로 암묵적",
+   "id": "A6.N2",
+   "src": "L000832.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "⊤",
+   "act": "∃ c0. 지역문화사업(c0) ∧ 수행(x,c0)",
+   "tgt": "지역문화사업",
+   "tgt_class": "act",
+   "obj": "지역문화사업",
+   "obj_class": "act",
+   "note": "각 호 목록 전체를 수행 의무로 옮김; 호별 세부는 생략",
+   "id": "A8.N1",
+   "src": "L000832.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "지방문화원(x) ∧ 지방문화원(y) ∧ ¬(x = y)",
+   "cond": "필요한경우(x,c)",
+   "act": "공동수행가능(x,y,c)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "지역문화사업",
+   "obj_class": "act",
+   "note": "대상 사업은 제1항 지역문화사업",
+   "id": "A8.N2",
+   "src": "L000832.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적선언(x)",
+   "tgt": "지방문화원 설립운영 지원에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "목적 조항으로 규범적 효력은 없고 해석 지침만 제공한다",
+   "id": "A1.N1",
+   "src": "L000832.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "지방문화원(y)",
+   "act": "지원(x,y) ∧ 육성(x,y)",
+   "tgt": "지방문화원",
+   "tgt_class": "body",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "id": "A3.N1",
+   "src": "L000832.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "시책(c) ∧ 목적(c,지방문화원육성지원)",
+   "act": "시책수립(x,c) ∧ 시책추진(x,c)",
+   "tgt": "시책",
+   "tgt_class": "record",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "필요한 시책 — 필요성은 open_texture 로 처리",
+   "id": "A3.N2",
+   "src": "L000832.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "지역문화사업(y) ∧ 제8조사업(y)",
+   "act": "수행(x,y)",
+   "tgt": "지역문화사업",
+   "tgt_class": "act",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "성실히 — open_texture 후보",
+   "id": "A3.N3",
+   "src": "L000832.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "법인(x) ∧ ¬ 지방문화원(x)",
+   "cond": "명칭(c) ∧ 명칭사용(e,c) ∧ 행위자(e,x)",
+   "act": "¬ (지방문화원(c) ∨ 유사명칭(c,지방문화원))",
+   "tgt": "명칭",
+   "tgt_class": "record",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "주체는 이 법에 따른 지방문화원이 아닌 자 전반으로 해석; 명칭 사용 행위 자체를 금지",
+   "id": "A4_2.N1",
+   "src": "L000832.A4_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "설립인가신청(s) ∧ 기준충족(s)",
+   "act": "∃ e. 인가(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "설립인가 신청내용",
+   "tgt_class": "proceeding",
+   "obj": "지방문화원 설립인가",
+   "obj_class": "proceeding",
+   "exempt": "¬ 기준충족(s)",
+   "note": "'다음 각 호의 기준에 맞는 경우에만'은 허용의 필요조건으로, 각 호는 기준충족 의 내용을 구성한다. 기준충족의 세부는 재원능력(s) ∧ 시설구비(s) 로 풀이될 수 있으나 원문 표현 그대로 유지하고 open texture 로 둔다.",
+   "id": "A5.N1",
+   "src": "L000832.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "⊤",
+   "act": "임원두기(x,y)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "원장 1명 포함 이사 5~30명, 감사 2명을 둔다는 구성 규정",
+   "id": "A7.N1",
+   "src": "L000832.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "지방문화원(y) ∧ 원장(x)",
+   "act": "대표(x,y)",
+   "tgt": "지방문화원",
+   "tgt_class": "body",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L000832.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "지방문화원(y) ∧ 원장(x)",
+   "act": "총괄(x,y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "id": "A7.N3",
+   "src": "L000832.A7.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "지방문화원(x)",
+   "act": "사무국설치(x,y) ∨ 직원두기(x,y)",
+   "tgt": "사무국",
+   "tgt_class": "body",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "업무 처리를 위하여 설치하고 필요한 직원을 둘 수 있다 (허용)",
+   "id": "A7.N4",
+   "src": "L000832.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "s",
+    "c"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "지역문화사업(s) ∧ 지역문화사업자료(c,s)",
+   "act": "∃ e d. 구축(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 데이터베이스(d,c)",
+   "tgt": "데이터베이스",
+   "tgt_class": "record",
+   "obj": "지역문화사업 자료",
+   "obj_class": "record",
+   "note": "병렬 1/2: 구축 부분, declaration 으로 분류되었으나 구축 의무로도 읽힘; 주체 x 결속은 암묵적",
+   "id": "A8_2.N1",
+   "src": "L000832.A8_2"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "데이터베이스(d,c)",
+   "act": "∃ e. 유지관리(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "데이터베이스",
+   "tgt_class": "record",
+   "obj": "지역문화사업 자료",
+   "obj_class": "record",
+   "note": "병렬 2/2: 유지ㆍ관리 의무; 관리(manage)는 유지와 같은 사건으로 묶음",
+   "id": "A8_2.N2",
+   "src": "L000832.A8_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "활동(a) ∧ 정치종교활동(a)",
+   "act": "¬ ∃ e. 관여(x,a) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "정치나 종교활동",
+   "tgt_class": "act",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "id": "A11.N1",
+   "src": "L000832.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방문화원장(x)",
+   "cond": "국회의원또는지방의회의원또는정당간부(y)",
+   "act": "¬ 겸직(x,y)",
+   "tgt": "간부",
+   "tgt_class": "body",
+   "obj": "지방문화원장",
+   "obj_class": "body",
+   "id": "A11.N2",
+   "src": "L000832.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "출연자(x)",
+   "cond": "지원목적(e,c)",
+   "act": "∃ e c. 출연(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 재산(c) ∧ 상대방(e,y) ∧ 지방문화원(y) ∨ 연합회(y)",
+   "tgt": "금전이나 그 밖의 재산",
+   "tgt_class": "money",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "분해 힌트 두 절(출연·기부) 중 기부는 같은 허용의 선택적 방식으로 보아 act 에 선언적 선택(∨)을 두지 않고 별도 기호 기부 를 두었음; 주체(개인·법인·단체) 가 각자인지 한 명인지 원문상 any_of 로 해석 — 각자 해석(개인, 법인, 단체 각각 가능)으로 기록",
+   "id": "A16.N1",
+   "src": "L000832.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 공공단체(x)",
+   "cond": "지방문화원(y) ∧ ∃ e. 협조요청(e,y) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 직무지장(x,e)",
+   "act": "따름(x,e)",
+   "tgt": "협조 요청",
+   "tgt_class": "proceeding",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "직무지장 조건은 예외로 볼 수도 있으나 원문 '그 직무에 지장이 없으면'을 조건으로 둠; 따름의 내용(무엇을 따르는지)은 원문에 명시되지 않음",
+   "id": "A17.N1",
+   "src": "L000832.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "지방문화원(x)",
+   "cond": "목적사업(y,x) ∧ 필요(x,y) ∧ 문화시설단체(z)",
+   "act": "협력(x,z)",
+   "tgt": "다른 문화시설 및 단체",
+   "tgt_class": "body",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "목적사업 수행을 위한 협력 허용",
+   "id": "A17.N2",
+   "src": "L000832.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "문화체육관광부장관(x) ∨ 시도지사(x)",
+   "cond": "지역문화발전(x,y)",
+   "act": "지정(x,y) ∧ 지원육성(x,y)",
+   "tgt": "특정 지방문화원",
+   "tgt_class": "body",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "note": "'지정하여 따로 지원ㆍ육성'을 하나의 행위로 묶음; 주체는 문화체육관광부장관 또는 시ㆍ도지사 중 각자인지 택일인지 원문상 불명확",
+   "id": "A17.N3",
+   "src": "L000832.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "지방문화원(x) ∨ 지원육성사항(c,x)",
+   "act": "조례정함(c,x)",
+   "tgt": "지원ㆍ육성 필요 사항",
+   "tgt_class": "rule",
+   "obj": "지방문화원",
+   "obj_class": "record",
+   "note": "원문 주체는 지방자치단체이며 지방문화원은 지원ㆍ육성 대상. cond 는 대상 관계를 단순화한 것이므로 검토 필요",
+   "id": "A19.N1",
+   "src": "L000832.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "지방문화원(i) ∧ 지원육성(x,i)",
+   "act": "∃ e c. 기본계획수립(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 기본계획(c) ∧ 대상(e,i)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "지방문화원",
+   "obj_class": "personal_data",
+   "note": "5년마다의 주기는 원문 기한으로 act 에 포함하지 않고 note 로 남김",
+   "id": "A3_2.N1",
+   "src": "L000832.A3_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "기본목표정책방향(c)",
+   "act": "기본계획포함사항(c,x)",
+   "tgt": "기본목표와 정책방향",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3_2.N2",
+   "src": "L000832.A3_2.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "인력프로그램시설재원확충(c)",
+   "act": "기본계획포함사항(c,x)",
+   "tgt": "확충 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3_2.N3",
+   "src": "L000832.A3_2.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "기관협력사항(c)",
+   "act": "기본계획포함사항(c,x)",
+   "tgt": "협력 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3_2.N4",
+   "src": "L000832.A3_2.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "진흥활성화사항(c)",
+   "act": "기본계획포함사항(c,x)",
+   "tgt": "진흥 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3_2.N5",
+   "src": "L000832.A3_2.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ e0. 기본계획수립(e0) ∧ 행위자(e0,x) ∧ (관계중앙행정기관장(y) ∨ 지방자치단체장(y))",
+   "act": "∃ e. 자료제출요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "관련 자료 제출",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3_2.N6",
+   "src": "L000832.A3_2.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계중앙행정기관장(y) ∨ 지방자치단체장(y)",
+   "cond": "∃ e0. 자료제출요청(e0) ∧ 상대방(e0,y) ∧ e = e0",
+   "act": "⊤",
+   "exempt": "∃ b. 특별한사정(b)",
+   "tgt": "요청에 따름",
+   "tgt_class": "act",
+   "obj": "자료 제출 요청",
+   "obj_class": "proceeding",
+   "id": "A3_2.N7",
+   "src": "L000832.A3_2.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x)",
+   "tgt": "시장·군수·구청장과의 협의",
+   "tgt_class": "proceeding",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "id": "A3_2.N8",
+   "src": "L000832.A3_2.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "시행계획(c)",
+   "act": "∃ e. 시행계획제출(e) ∧ 행위자(e,x) ∧ 상대방(e,문화체육관광부장관) ∧ 내용(e,c)",
+   "tgt": "시행계획 제출",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "id": "A3_2.N9",
+   "src": "L000832.A3_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "∃ b. 예산범위(b) ∧ (지방문화원(y) ∨ 연합회(y)) ∧ 필요(y)",
+   "act": "경비보조(x,y)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "보조 방법은 대통령령위임에 따름",
+   "id": "A15.N1",
+   "src": "L000832.A15"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "(지방문화원(y) ∨ 연합회(y)) ∧ 필요(y)",
+   "act": "재산시설대여(x,y) ∧ 무상(y)",
+   "tgt": "재산과 시설",
+   "tgt_class": "record",
+   "obj": "지방문화원",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "id": "A15.N2",
+   "src": "L000832.A15"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

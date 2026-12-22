@@ -1,0 +1,1261 @@
+{
+ "law": "L015113",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "국제문화행사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L015113.A2.I1",
+   "gloss": "국가 간 문화교류 증진을 목적으로 외국 정부·기관·단체 또는 외국인이 참여하는 공연·전시·축제·박람회 등 문화행사",
+   "params": [
+    "x"
+   ],
+   "def": "행사(x)"
+  },
+  {
+   "name": "행사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A2.I1",
+   "gloss": "x 는 문화행사 개체"
+  },
+  {
+   "name": "조직위원회",
+   "arity": 1,
+   "kind": "def",
+   "src": "L015113.A7.P1",
+   "gloss": "국제문화행사별로 인가를 받아 설립된 조직위원회",
+   "params": [
+    "x"
+   ],
+   "def": "위원회(x) ∧ 설립근거(x)"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A7.P1",
+   "gloss": "x 는 위원회 조직"
+  },
+  {
+   "name": "설립근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A7.P1",
+   "gloss": "x 는 문화체육관광부장관 인가에 따라 설립된 조직"
+  },
+  {
+   "name": "문화체육관광부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A7.P1",
+   "gloss": "x 는 문화체육관광부장관"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A7.P1",
+   "gloss": "사건 e 로 장관 b 가 위원회 설립을 인가함"
+  },
+  {
+   "name": "사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A7.P1",
+   "gloss": "조직위원회 x 가 사업 i 를 수행함"
+  },
+  {
+   "name": "준비사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A7.P1.I4",
+   "gloss": "x 는 국제문화행사의 원활한 준비 및 운영을 위한 필요 사항"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "조직위원회의 구성·운영 등에 필요한 사항",
+   "src": "L015113.A7.P2"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A7.P1",
+   "gloss": "사건 e 로 x 가 조직위원회 c 를 설립함"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "기부금품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A8.P1",
+   "gloss": "x 는 자발적으로 기탁되는 기부금품"
+  },
+  {
+   "name": "접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A8.P1",
+   "gloss": "사건 e 에서 행위자 x 가 개체 i 를 접수한다"
+  },
+  {
+   "name": "사업목적부합",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "사업목적에 부합하는 범위",
+   "src": "L015113.A8.P1",
+   "gloss": "기부금품 i 가 사업목적에 부합하는 범위 안에 있다"
+  },
+  {
+   "name": "접수절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기부금품 접수 절차 등 필요한 사항",
+   "src": "L015113.A8.P2"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "수익사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A13.P1",
+   "gloss": "x 는 조직위원회가 할 수 있는 수익사업"
+  },
+  {
+   "name": "휘장사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A13.P1.I1",
+   "gloss": "x 는 휘장사업"
+  },
+  {
+   "name": "기념품판매사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A13.P1.I2",
+   "gloss": "x 는 기념주화 등 기념품의 판매사업"
+  },
+  {
+   "name": "그밖의수익사업",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L015113.A13.P1.I3",
+   "instrument": "대통령령",
+   "what": "수익사업의 종류를 정하는 사항"
+  },
+  {
+   "name": "수익자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A13.P2",
+   "gloss": "x 는 수익사업으로 조성되는 자금"
+  },
+  {
+   "name": "교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A13.P2",
+   "gloss": "사건 e 는 자금 x 를 기관·법인·단체에 교부하는 행위"
+  },
+  {
+   "name": "지원단구성가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A16.P1",
+   "gloss": "x 가 사건 e 에서 국제문화행사 지원단을 구성·운영할 수 있다"
+  },
+  {
+   "name": "국제문화행사지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A16.P1",
+   "gloss": "x 는 국제문화행사를 효율적·체계적으로 지원하는 목적의 활동"
+  },
+  {
+   "name": "지원단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A16.P1",
+   "gloss": "x 는 국제문화행사 지원단"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "국내개최",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A1",
+   "gloss": "e 는 국내에서 개최되는 행사 x"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A1",
+   "gloss": "e 는 행사 x 의 원활한 개최를 지원하는 행위"
+  },
+  {
+   "name": "위상제고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A1",
+   "gloss": "e 는 국가의 위상을 제고하는 결과"
+  },
+  {
+   "name": "문화역량발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A1",
+   "gloss": "e 는 국민의 문화 역량 발전"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "특별규정있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A4",
+   "gloss": "x 는 다른 법률에 국제문화행사 지원에 관한 특별한 규정이 있는 경우이다"
+  },
+  {
+   "name": "이법정하는바",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A4",
+   "gloss": "x 는 이 법에서 정하는 바에 따르는 사안이다"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "국제문화행사개최지원정책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A5.P1",
+   "gloss": "x 는 국제문화행사 개최 지원에 관한 정책"
+  },
+  {
+   "name": "총괄조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A5.P1",
+   "gloss": "사건 e 에서 행위자가 정책 c 를 총괄·조정함"
+  },
+  {
+   "name": "정책총괄조정필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A5.P2",
+   "gloss": "x 는 제1항 정책의 총괄·조정을 위하여 필요한 경우"
+  },
+  {
+   "name": "협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A5.P2",
+   "gloss": "사건 e 에서 행위자가 상대방에게 협조를 요청함"
+  },
+  {
+   "name": "협조요청대상기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A5.P2",
+   "gloss": "y 는 관계 중앙행정기관의 장 또는 지방자치단체의 장 등"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L015113.A5.P2",
+   "phrase": "특별한 사유"
+  },
+  {
+   "name": "협조따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A5.P2",
+   "gloss": "사건 e 에서 행위자가 협조 요청에 따름"
+  },
+  {
+   "name": "국제문화행사개최",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A10",
+   "gloss": "e 는 국제문화행사의 성공적인 개최"
+  },
+  {
+   "name": "민간활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A10",
+   "gloss": "e 는 국민의 참여 및 문화의식 등을 고취하기 위한 민간단체 및 지역주민의 활동"
+  },
+  {
+   "name": "필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A10",
+   "gloss": "y 가 활동 e 에 필요함"
+  },
+  {
+   "name": "성공적",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L015113.A10",
+   "phrase": "성공적인"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L015113.A11.P1",
+   "phrase": "필요하다고 인정하는 경우"
+  },
+  {
+   "name": "용도지장",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L015113.A11.P1",
+   "phrase": "그 용도에 지장을 주지 아니하는 범위"
+  },
+  {
+   "name": "무상대부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L015113.A11.P1",
+   "gloss": "x 가 재산 y 를 무상으로 대부·사용·수익하게 한다 (상대방 z)"
+  },
+  {
+   "name": "무상양여",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L015113.A11.P1",
+   "gloss": "x 가 물품 y 를 무상으로 양여하거나 사용하게 한다 (상대방 z)"
+  },
+  {
+   "name": "계약정함",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L015113.A11.P2",
+   "gloss": "관리청 x 와 조직위원회 y 가 계약으로 내용·조건·절차 z 를 정한다"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A11.P1",
+   "gloss": "x 는 국유재산"
+  },
+  {
+   "name": "물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A11.P1",
+   "gloss": "x 는 사무용품 등 물품"
+  },
+  {
+   "name": "관리청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A11.P2",
+   "gloss": "x 는 해당 재산 또는 물품의 관리청"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지 및 그 정착물"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "채권매입의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A12",
+   "gloss": "x 는 관계 법령에 따라 매입하여야 할 각종 채권 등의 매입의무"
+  },
+  {
+   "name": "취득등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A12",
+   "gloss": "x 가 e 로 동산 또는 부동산의 취득 등을 함"
+  },
+  {
+   "name": "국가기관예준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A12",
+   "gloss": "면제 판단을 국가기관의 예에 준하여 함"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "휘장사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A14",
+   "gloss": "e 는 개체 x 가 휘장·마스코트 등으로 국제문화행사를 상징하여 상품 등에 표시하거나 광고·영리 목적으로 사용하는 행위"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A14",
+   "gloss": "e 는 조직위원회 y 가 개체 x 의 사용을 승인하는 사건"
+  },
+  {
+   "name": "등록권리자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L015113.A14",
+   "see": "L001870 L001871",
+   "gloss": "「상표법」 및 「디자인보호법」에 따라 등록된 권리자"
+  },
+  {
+   "name": "휘장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A14",
+   "gloss": "x 는 조직위원회가 지정한 휘장·마스코트 또는 이와 비슷한 것"
+  },
+  {
+   "name": "기념주화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A15.P1",
+   "gloss": "x 는 기념주화이다"
+  },
+  {
+   "name": "발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A15.P1",
+   "gloss": "e 는 개체 y 의 발행 행위이다"
+  },
+  {
+   "name": "요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A15.P1",
+   "gloss": "e 는 한국은행에 발행을 요청하는 사건이다"
+  },
+  {
+   "name": "인수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A15.P2",
+   "gloss": "e 는 기념주화를 인수하는 사건이다"
+  },
+  {
+   "name": "독점적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A15.P2",
+   "gloss": "e 는 독점적으로 이루어진 사건이다"
+  },
+  {
+   "name": "한국은행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A15.P1",
+   "gloss": "x 는 한국은행이다"
+  },
+  {
+   "name": "비용충당목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A15.P1",
+   "gloss": "e 는 개체 y 의 비용을 충당하기 위한 사건이다"
+  },
+  {
+   "name": "제1항발행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A15.P2",
+   "gloss": "x 는 제15조 제1항에 따라 발행된 기념주화이다"
+  },
+  {
+   "name": "조직위원회가아닌자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A18",
+   "gloss": "x 는 해당 국제문화행사의 조직위원회가 아닌 자이다"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A18",
+   "gloss": "x 가 명칭 n 을 사용하는 행위를 한다 (사건 e 의 행위자가 x, 내용이 n)"
+  },
+  {
+   "name": "유사조직위원회명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A18",
+   "gloss": "n 은 해당 국제문화행사별 조직위원회 또는 이와 비슷한 명칭이다"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "위임된권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A17.P1",
+   "gloss": "x 는 이 법에 따라 문화체육관광부장관이 지방자치단체의 장에게 위임할 수 있는 권한의 일부"
+  },
+  {
+   "name": "위임받은사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A17.P2",
+   "gloss": "사무 k 는 지방자치단체의 장 x 가 제1항에 따라 위임받은 사무"
+  },
+  {
+   "name": "대통령령사무",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L015113.A17.P2",
+   "instrument": "대통령령",
+   "what": "위임받은 사무 중 문화체육관광부장관과 사전 협의를 요하는 사무의 범위"
+  },
+  {
+   "name": "사전협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A17.P2",
+   "gloss": "사건 e 에서 x 와 y 가 사무 k 의 처리 전에 협의함"
+  },
+  {
+   "name": "처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A17.P2",
+   "gloss": "x 가 사무 k 를 처리함"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "개최",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A6.P1",
+   "gloss": "x 는 국제문화행사의 개최"
+  },
+  {
+   "name": "행사장시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A6.P1.I1",
+   "gloss": "x 는 공연장·전시장 등 행사장 시설 또는 공간"
+  },
+  {
+   "name": "기반시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A6.P1.I2",
+   "gloss": "x 는 교통·통신·전력·용수·환경 등 기반시설"
+  },
+  {
+   "name": "행사장인근도시경관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A6.P1.I3",
+   "gloss": "x 는 국제문화행사의 행사장 인근 도시경관"
+  },
+  {
+   "name": "서비스",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A6.P1.I5",
+   "gloss": "x 는 치안·소방·재난안전·의료 등 서비스"
+  },
+  {
+   "name": "출입국절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A6.P1.I6",
+   "gloss": "x 는 외국인 참가자의 출입국 절차"
+  },
+  {
+   "name": "필요지원",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L015113.A6.P1.I7",
+   "phrase": "필요한",
+   "gloss": "x 는 국제문화행사의 개최를 위하여 필요한 지원"
+  },
+  {
+   "name": "지원방법절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L015113.A6.P2",
+   "instrument": "대통령령",
+   "what": "국제문화행사의 지원 방법·절차 등에 필요한 사항"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "시책수립시행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A3.P1",
+   "gloss": "x 는 국제문화행사의 성공적 개최를 위한 시책을 수립·시행하는 것"
+  },
+  {
+   "name": "방안강구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A3.P1",
+   "gloss": "x 는 시책을 지원하는 방안을 강구하는 것"
+  },
+  {
+   "name": "성공적개최",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L015113.A3.P1",
+   "phrase": "성공적 개최"
+  },
+  {
+   "name": "민간협력강화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A3.P2",
+   "gloss": "x 는 민간과의 협력을 강화하는 것"
+  },
+  {
+   "name": "상호협력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L015113.A3.P2",
+   "gloss": "x 는 국제문화행사 개최 지원을 위해 상호 협력하는 것"
+  },
+  {
+   "name": "영리목적사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A19.P1.I1",
+   "gloss": "사건 e 에서 행위자 x 가 국제문화행사를 상징하는 것을 상품 등에 표시하거나 광고, 그 밖에 영리를 목적으로 사용함"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L015113.A19.P1",
+   "gloss": "사건 e 에서 x 가 대상 y 에게 과태료를 부과함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "국제문화행사(c)",
+   "act": "∃ e. 인가(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 설립(e,c)",
+   "tgt": "조직위원회",
+   "tgt_class": "body",
+   "obj": "조직위원회",
+   "obj_class": "body",
+   "note": "법 문언상 권한 배분(power)에 가까우나 허용(permission)으로 분류; 인가 주체는 장관",
+   "id": "A7.N1",
+   "src": "L015113.A7.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "조직위원회(x)",
+   "cond": "기부금품(i) ∧ 사업목적부합(x,i)",
+   "act": "∃ e. 접수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "기부금품",
+   "tgt_class": "money",
+   "obj": "기부금품",
+   "obj_class": "money",
+   "note": "자발적 기탁 조건은 기부금품 정의에 포함",
+   "id": "A8.N1",
+   "src": "L015113.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "조직위원회(x)",
+   "cond": "수익사업(b)",
+   "act": "수익사업(b) ∧ (휘장사업(b) ∨ 기념품판매사업(b) ∨ 그밖의수익사업(b))",
+   "tgt": "수익사업",
+   "tgt_class": "act",
+   "obj": "수익사업",
+   "obj_class": "act",
+   "note": "대통령령에 의해 정해지는 방식으로만 가능 (위임)",
+   "id": "A13.N1",
+   "src": "L015113.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "f",
+    "e"
+   ],
+   "subject": "조직위원회(x)",
+   "cond": "수익자금(f) ∧ 행위자(e,x) ∧ 대상(e,f)",
+   "act": "∃ e c. 교부(e) ∧ 행위자(e,x) ∧ 대상(e,f) ∧ 내용(e,c)",
+   "tgt": "수익자금 일부",
+   "tgt_class": "money",
+   "obj": "수익자금",
+   "obj_class": "money",
+   "note": "교부 상대방은 국제문화행사와 관련된 기관·법인·단체, 방식은 대통령령 위임",
+   "id": "A13.N2",
+   "src": "L015113.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "국제문화행사지원(e)",
+   "act": "∃ g. 지원단(g) ∧ 행위자(e,x) ∧ 대상(e,g) ∧ 지원단구성가능(e,x)",
+   "tgt": "국제문화행사 지원단",
+   "tgt_class": "body",
+   "obj": "국제문화행사",
+   "obj_class": "act",
+   "note": "효율적·체계적 지원 목적이 조건으로 쓰였으나 행위 주체는 문화체육관광부장관으로 고정",
+   "id": "A16.N1",
+   "src": "L015113.A16.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 지원(e,x) ∧ 행위자(e,x) ∧ 국제문화행사(x) ∧ 국내개최(e,x) ∧ 위상제고(e) ∧ 문화역량발전(e)",
+   "tgt": "국제문화행사의 원활한 개최",
+   "tgt_class": "proceeding",
+   "obj": "국제문화행사",
+   "obj_class": "act",
+   "note": "목적 선언; 이 법의 목적을 규정한 조문으로 규범 의무 없음",
+   "id": "A1.N1",
+   "src": "L015113.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "국제문화행사지원(x)",
+   "act": "¬ 특별규정있음(x) → 이법정하는바(x)",
+   "tgt": "국제문화행사 지원",
+   "tgt_class": "act",
+   "obj": "국제문화행사 지원",
+   "obj_class": "act",
+   "note": "다른 법률에 특별 규정이 있는 경우 이 법의 적용을 배제하는 예외 관계를 선언한 조문. 적용 범위 선언이므로 declaration 으로 표시",
+   "id": "A4.N1",
+   "src": "L015113.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 총괄조정(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 국제문화행사개최지원정책(c)",
+   "tgt": "정책",
+   "tgt_class": "record",
+   "obj": "국제문화행사",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L015113.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "정책총괄조정필요(x) ∧ 협조요청대상기관장(y)",
+   "act": "∃ e. 협조요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "협조",
+   "obj_class": "act",
+   "id": "A5.N2",
+   "src": "L015113.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e0"
+   ],
+   "subject": "협조요청대상기관장(y)",
+   "cond": "∃ e0. 협조요청(e0) ∧ 상대방(e0,y) ∧ ¬특별사유(e0)",
+   "act": "∃ e. 협조따름(e) ∧ 행위자(e,y)",
+   "tgt": "협조 요청",
+   "tgt_class": "act",
+   "obj": "협조",
+   "obj_class": "act",
+   "exempt": "특별사유(e0)",
+   "id": "A5.N3",
+   "src": "L015113.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x) ∨ 조직위원회(x)",
+   "cond": "∃ f. 국제문화행사개최(f) ∧ 목적(e,f) ∧ 민간활동(e) ∧ 필요(e,f)",
+   "act": "∃ e2. 지원(e2) ∧ 행위자(e2,x) ∧ 대상(e2,e)",
+   "tgt": "민간단체 및 지역주민의 활동",
+   "tgt_class": "act",
+   "obj": "국제문화행사",
+   "obj_class": "act",
+   "note": "주체 조직위원회 는 L015113.A7.P1 정의; 목적 술어는 원문 '위하여' 를 옮긴 것",
+   "id": "A10.N1",
+   "src": "L015113.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "국가(x)",
+   "cond": "조직위원회(z) ∧ 필요인정(x,z) ∧ 국유재산(y)",
+   "act": "∃ e. 무상대부(e,x,y) ∧ 지원(e,z)",
+   "tgt": "국유재산",
+   "tgt_class": "record",
+   "obj": "국유재산",
+   "obj_class": "record",
+   "alt": "⊥",
+   "note": "둘째 절 사무용품 양여·사용 허용은 같은 조문 내 별도 선택지이므로 이 norm 의 alt 로 보지 않음",
+   "id": "A11.N1",
+   "src": "L015113.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "z",
+    "w"
+   ],
+   "subject": "관리청(x)",
+   "cond": "무상대부(e,x,z) ∨ 무상양여(e,x,z)",
+   "act": "계약정함(w,x,z)",
+   "tgt": "계약 내용·조건·절차",
+   "tgt_class": "rule",
+   "obj": "국유재산",
+   "obj_class": "record",
+   "note": "제1항에 따른 무상 처분에 대한 규정 기준은 관리청과 조직위원회의 계약",
+   "id": "A11.N2",
+   "src": "L015113.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "m"
+   ],
+   "subject": "조직위원회(x)",
+   "cond": "조직위원회(x) ∧ ∃ f. 취득등(e,x) ∧ 행위자(f,x) ∧ 대상(f,e) ∧ 채권매입의무(m) ∧ 관계법령(m)",
+   "act": "면제(m) ∧ 국가기관예준용(m)",
+   "tgt": "채권 등의 매입의무",
+   "tgt_class": "right",
+   "obj": "채권 등의 매입의무",
+   "obj_class": "right",
+   "note": "면제 주체는 조문에 명시되지 않음; 운영·활동을 위한 동산·부동산 취득 등이 조건",
+   "id": "A12.N1",
+   "src": "L015113.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "∃ z. 휘장사용(z,x) → ⊤",
+   "cond": "휘장(k) ∧ 국제문화행사(x) ∧ 휘장사용(e,x)",
+   "act": "∃ y. 조직위원회(y) ∧ 승인(e,y) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "휘장 사용 승인",
+   "tgt_class": "right",
+   "obj": "국제문화행사 휘장",
+   "obj_class": "act",
+   "exempt": "등록권리자(x)",
+   "note": "subject 는 자리표시; 실제 수범자는 휘장을 사용하려는 자 x",
+   "id": "A14.N1",
+   "src": "L015113.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "조직위원회(x)",
+   "cond": "국제문화행사(c) ∧ 비용충당목적(e,c) ∧ 발행(e,c)",
+   "act": "∃ e2 b. 요청(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,b) ∧ 한국은행(b) ∧ 내용(e2,e)",
+   "tgt": "기념주화의 발행",
+   "tgt_class": "act",
+   "obj": "기념주화",
+   "obj_class": "money",
+   "id": "A15.N1",
+   "src": "L015113.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "조직위원회(x)",
+   "cond": "기념주화(m) ∧ 제1항발행(m)",
+   "act": "∃ e. 인수(e) ∧ 행위자(e,x) ∧ 대상(e,m) ∧ 독점적(e)",
+   "tgt": "기념주화",
+   "tgt_class": "money",
+   "obj": "기념주화",
+   "obj_class": "money",
+   "note": "제1항 참조는 L015113.A15.P1 로 해소, 규칙 목록 그대로 사용",
+   "id": "A15.N2",
+   "src": "L015113.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "n",
+    "e"
+   ],
+   "subject": "조직위원회가아닌자(x)",
+   "cond": "유사조직위원회명칭(n)",
+   "act": "∃ e. 명칭사용(e) ∧ 행위자(e,x) ∧ 내용(e,n)",
+   "tgt": "명칭",
+   "tgt_class": "record",
+   "obj": "조직위원회",
+   "obj_class": "body",
+   "note": "'비슷한 명칭' 판단은 open_texture 로 남김",
+   "id": "A18.N1",
+   "src": "L015113.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "위임된권한(k)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 지방자치단체장(y)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "대통령령으로 정하는 바에 따름",
+   "id": "A17.N1",
+   "src": "L015113.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "k",
+    "x"
+   ],
+   "subject": "지방자치단체장(y)",
+   "cond": "위임받은사무(y,k) ∧ 대통령령사무(k) ∧ 처리(y,k)",
+   "act": "∃ e. 사전협의(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,k)",
+   "tgt": "사무 처리 전 협의",
+   "tgt_class": "proceeding",
+   "obj": "사무",
+   "obj_class": "act",
+   "id": "A17.N2",
+   "src": "L015113.A17.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "h",
+    "e",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "국제문화행사(h) ∧ 개최(h)",
+   "act": "∃ e. 지원(e,y) ∧ 행위자(e,x) ∧ 대상(e,h) ∧ (행사장시설(y) ∨ 기반시설(y) ∨ 행사장인근도시경관(y) ∨ 관련시설(y) ∨ 서비스(y) ∨ 출입국절차(y) ∨ 필요지원(y))",
+   "tgt": "국제문화행사 지원",
+   "tgt_class": "act",
+   "obj": "국제문화행사",
+   "obj_class": "proceeding",
+   "note": "열거 호(1~7호)를 act 의 선택지로 묶음; 1~6호와 7호의 '필요지원' 은 ot 로 표시",
+   "id": "A6.N1",
+   "src": "L015113.A6.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "기관(x) ∧ 국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "시책수립시행(x) ∧ 방안강구(x)",
+   "tgt": "국제문화행사 시책 및 지원 방안",
+   "tgt_class": "measure",
+   "obj": "국제문화행사",
+   "obj_class": "act",
+   "note": "성공적 개최 목적 조건은 불확정 개념 성공적개최로 act 에 포함",
+   "id": "A3.N1",
+   "src": "L015113.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "상호협력(x)",
+   "tgt": "개최 지원",
+   "tgt_class": "act",
+   "obj": "국제문화행사",
+   "obj_class": "act",
+   "note": "병렬 1/2 — 선언적 목적 규정으로 분류",
+   "id": "A3.N2",
+   "src": "L015113.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "민간협력강화(x)",
+   "tgt": "민간과의 협력",
+   "tgt_class": "act",
+   "obj": "국제문화행사",
+   "obj_class": "act",
+   "note": "병렬 2/2",
+   "id": "A3.N3",
+   "src": "L015113.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ f. 과태료(f) ∧ 대상(f,y)",
+   "act": "∃ e. 과태료부과(e,x,y) ∧ 행위자(e,x)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "부과·징수 절차는 대통령령 위임",
+   "id": "A19.N3",
+   "src": "L015113.A19.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A19.P1",
+   "src": "L015113.A19.P1",
+   "sort": "과태료",
+   "imposer": "문화체육관광부장관",
+   "mandatory": true,
+   "subject": "∃ b. 자(b) ∧ 행위자(e,b)",
+   "trigger": "∃ e. 영리목적사용(e,x) ∨ 명칭사용(e,x,n)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

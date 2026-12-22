@@ -1,0 +1,817 @@
+{
+ "law": "L013069",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "지급신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A5.P1",
+   "gloss": "x 는 보상금 지급신청"
+  },
+  {
+   "name": "지급여부결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A5.P1",
+   "gloss": "c 는 사건 e 에서 결정된 보상금 지급여부와 지급금액"
+  },
+  {
+   "name": "보상금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A5.P1",
+   "gloss": "x 는 보상금"
+  },
+  {
+   "name": "신청인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A5.P1",
+   "gloss": "x 는 지급신청을 한 사람"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A5.P1",
+   "gloss": "사건 e 에서 c 를 서면으로 통보"
+  },
+  {
+   "name": "국방부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A5.P1",
+   "gloss": "x 는 국방부장관"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L013069.A5.P1",
+   "phrase": "지급신청을 받은 날부터 60일 이내에",
+   "gloss": "사건 a 로부터 사건 e 까지 60일 이내"
+  },
+  {
+   "name": "서면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A5.P1",
+   "gloss": "e 는 서면으로 한 사건"
+  },
+  {
+   "name": "절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013069.A5.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 결정 및 통보 절차에 필요한 사항"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "보상금지급업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A11",
+   "gloss": "x 는 제7조에 따른 보상금 지급업무"
+  },
+  {
+   "name": "보상금환수업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A11",
+   "gloss": "x 는 제9조에 따른 보상금 환수업무"
+  },
+  {
+   "name": "위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L013069.A11",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 의 업무를 상대 z 에게 위탁한다"
+  },
+  {
+   "name": "국가보훈부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A11",
+   "gloss": "x 는 국가보훈부장관"
+  },
+  {
+   "name": "위탁방법",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "업무 위탁의 바에 따른 방법(위탁 절차·조건)",
+   "src": "L013069.A11"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "상속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A997",
+   "gloss": "x 는 상속 (사망으로 개시)"
+  },
+  {
+   "name": "상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A1000",
+   "gloss": "x 는 상속 y 의 상속인"
+  },
+  {
+   "name": "제2연평해전",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "e"
+   ],
+   "def": "∃ p. 해상전투(e) ∧ 발생지(e,p) ∧ 북방한계선남쪽(p)",
+   "src": "L013069",
+   "gloss": "e 는 2002년 6월 29일 서해 연평도 인근 북방한계선 남쪽에서 발생한 해상 전투"
+  },
+  {
+   "name": "해상전투",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069",
+   "gloss": "x 는 해상에서 벌어진 전투"
+  },
+  {
+   "name": "발생지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069",
+   "gloss": "사건 e 가 발생한 장소 p"
+  },
+  {
+   "name": "북방한계선남쪽",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069",
+   "gloss": "x 는 서해 연평도 인근 북방한계선 남쪽 해역"
+  },
+  {
+   "name": "제2연평해전전사자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "군인(x) ∧ ∃ e. 제2연평해전(e) ∧ 사망(x,e)",
+   "src": "L013069",
+   "gloss": "x 는 제2연평해전에서 사망한 군인"
+  },
+  {
+   "name": "군인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069",
+   "gloss": "x 는 군인"
+  },
+  {
+   "name": "유족",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "y",
+    "x"
+   ],
+   "def": "제2연평해전전사자(x) ∧ 재산상속인(y,x)",
+   "src": "L013069",
+   "gloss": "y 는 제2연평해전 전사자 x 의 민법상 재산상속인"
+  },
+  {
+   "name": "재산상속인",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L001706 상속인",
+   "src": "L013069",
+   "gloss": "y 는 x 의 민법상 재산상속인"
+  },
+  {
+   "name": "전사군인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069",
+   "gloss": "c 는 제2연평해전에서 전사한 군인"
+  },
+  {
+   "name": "보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069",
+   "gloss": "c 는 유족에게 제공되는 보상"
+  },
+  {
+   "name": "생활안정복리향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069",
+   "gloss": "목적으로 규정된 유족 생활안정과 복리향상"
+  },
+  {
+   "name": "보상금지급신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A4",
+   "gloss": "사건 e 로 개체 i 에 대해 보상금 지급을 신청한다"
+  },
+  {
+   "name": "보상금수급대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A3",
+   "gloss": "x 가 개체 y 에 대해 제3조 보상금을 지급받을 자격이 있다"
+  },
+  {
+   "name": "증빙서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A4",
+   "gloss": "x 는 지급신청에 첨부되는 관계 증빙서류"
+  },
+  {
+   "name": "첨부방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L013069.A4",
+   "instrument": "대통령령",
+   "what": "관계 증빙서류 첨부의 방법과 절차"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "양도가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A8.P1",
+   "gloss": "x 는 양도 또는 압류 또는 담보제공의 대상이 되는 보상금 청구권이다"
+  },
+  {
+   "name": "보상금청구권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A8.P1",
+   "gloss": "x 는 보상금을 지급받을 권리이다"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A8.P1",
+   "gloss": "사건 e 는 개체 x 를 양도하는 행위이다"
+  },
+  {
+   "name": "압류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A8.P1",
+   "gloss": "사건 e 는 개체 x 를 압류하는 행위이다"
+  },
+  {
+   "name": "담보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A8.P1",
+   "gloss": "사건 e 는 개체 x 를 담보로 제공하는 행위이다"
+  },
+  {
+   "name": "국세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A8.P2",
+   "gloss": "x 는 국세이다"
+  },
+  {
+   "name": "지방세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A8.P2",
+   "gloss": "x 는 지방세이다"
+  },
+  {
+   "name": "부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A8.P2",
+   "gloss": "사건 e 는 개체 x 에 세금을 부과하는 행위이다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "보상금수령자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A9",
+   "gloss": "x 는 개체 i 에 대해 보상금을 받을 사람"
+  },
+  {
+   "name": "부정수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A9.I1",
+   "gloss": "x 가 거짓이나 그 밖의 부정한 방법으로 보상금 i 를 지급받음"
+  },
+  {
+   "name": "기준이탈지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A9.I2",
+   "gloss": "보상금 i 가 이 법에서 정한 보상기준에서 벗어나 잘못 지급됨 (x 는 수령자)"
+  },
+  {
+   "name": "보상기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A9.I2",
+   "gloss": "x 는 이 법에서 정한 보상기준"
+  },
+  {
+   "name": "환수가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A9",
+   "gloss": "x 가 보상금 i 를 환수할 수 있는 상태 (허용 근거)"
+  },
+  {
+   "name": "일부환수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A9",
+   "gloss": "국가가 보상금 i 의 일부(또는 전부)를 환수하는 행위의 대상"
+  },
+  {
+   "name": "시행일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A10",
+   "gloss": "a 는 이 법의 시행일"
+  },
+  {
+   "name": "시행일이후",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L013069.A10",
+   "phrase": "이 법 시행일부터 5년 이내에",
+   "gloss": "사건 e 가 시행일부터 5년 이내에 있음"
+  },
+  {
+   "name": "비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A7",
+   "gloss": "x 는 보상금 지급에 필요한 비용"
+  },
+  {
+   "name": "지급금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A5",
+   "gloss": "x 는 보상금 지급금액"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A7",
+   "gloss": "사건 e 에서 행위자가 보상금을 지급함"
+  },
+  {
+   "name": "이의신청결과통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A6",
+   "gloss": "x 는 제6조 이의신청에 대한 결과 통보"
+  },
+  {
+   "name": "기산시점통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A7",
+   "gloss": "사건 a 는 제7조 제2항의 기산이 되는 통보 사건(제5조 통보 또는 제6조 이의신청결과 통보)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "재해보상금지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A3.P1.I1",
+   "gloss": "x 는 군인 재해보상법 제39조에 따라 국가가 이미 지급한 재해보상금"
+  },
+  {
+   "name": "동종급여지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A3.P1.I2",
+   "gloss": "x 는 국가가 다른 법령에 따라 보상금과 같은 종류로 지급한 급여 (국가유공자 예우법상 보상금 제외)"
+  },
+  {
+   "name": "현재가치환산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A3.P1",
+   "gloss": "c 는 금액 m 을 이 법 시행일 기준 현재가치로 환산한 금액"
+  },
+  {
+   "name": "기준소득월액평균",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A3.P1",
+   "gloss": "x 는 제2연평해전 당시 공무원 전체의 기준소득월액 평균액"
+  },
+  {
+   "name": "보상산정지급사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "현재가치 환산방법 등 보상금의 산정 및 지급에 필요한 사항",
+   "src": "L013069.A3.P2"
+  },
+  {
+   "name": "이의신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A6.P1",
+   "gloss": "x 는 보상금에 대한 이의신청"
+  },
+  {
+   "name": "이의신청가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A6.P1",
+   "gloss": "x 는 결정에 이의가 있어 이의신청을 할 수 있는 유족"
+  },
+  {
+   "name": "심사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A6.P2",
+   "gloss": "사건 e 에서 개체 i 의 보상금 지급여부 및 지급금액을 다시 심사함"
+  },
+  {
+   "name": "이의신청있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013069.A6.P2",
+   "gloss": "x 에 대해 제1항에 따른 이의신청이 있음"
+  },
+  {
+   "name": "이의신청일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A6.P2",
+   "gloss": "사건 a 는 이의신청이 있은 날"
+  },
+  {
+   "name": "통보받은날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A6.P1",
+   "gloss": "사건 a 는 제5조 결정을 통보받은 날"
+  },
+  {
+   "name": "기한내(30일)",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013069.A6.P1",
+   "gloss": "사건 a 로부터 사건 e 까지 30일 이내"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "지급신청(i) ∧ 신청인(y) ∧ 수령(a,x,i) ∧ 보상금(c)",
+   "act": "∃ e c. 지급여부결정(e,c) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 기한내(a,e) ∧ ∃ f. 통보(f,c) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 서면(f)",
+   "tgt": "보상금 지급여부와 지급금액",
+   "tgt_class": "measure",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "결정과 통보를 한 조문 안에서 묶음. 수령 사건 a 는 암묵적 결속",
+   "id": "A5.N1",
+   "src": "L013069.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "보상금지급업무(y) ∨ 보상금환수업무(y)",
+   "act": "∃ e z. 위탁(e,x,y,z) ∧ 국가보훈부장관(z) ∧ 위탁방법(e,x)",
+   "tgt": "보상금 지급·환수 업무",
+   "tgt_class": "proceeding",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "위탁방법은 대통령령에 위임됨; 위탁 가능 여부는 권한 배분(may)",
+   "id": "A11.N1",
+   "src": "L013069.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 목적(e) ∧ 대상(e,생활안정복리향상) ∧ 수단(e,보상)",
+   "tgt": "생활안정과 복리향상",
+   "tgt_class": "act",
+   "obj": "보상",
+   "obj_class": "money",
+   "note": "이 법 제1조는 목적 선언이므로 규범적 의무 없이 취지만 규정함",
+   "id": "A1.N1",
+   "src": "L013069.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "제2연평해전전사자의유족(x)",
+   "cond": "보상금수급대상(x,i)",
+   "act": "∃ e c. 보상금지급신청(e) ∧ 행위자(e,x) ∧ 상대방(e,국방부장관) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 서면(c) ∧ ∃ s. 증빙서류(s) ∧ 첨부(e,s) ∧ 첨부방법(e,s)",
+   "tgt": "보상금 지급 신청",
+   "tgt_class": "proceeding",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "'대통령령으로 정하는 바에 따라' 는 첨부방법 위임으로 분리; 서면 제출은 내용 조건으로 처리",
+   "id": "A4.N1",
+   "src": "L013069.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보상금청구권(x)",
+   "cond": "보상금청구권(x)",
+   "act": "¬ ∃ e. (양도(e,x) ∨ 압류(e,x) ∨ 담보제공(e,x))",
+   "tgt": "보상금을 지급받을 권리",
+   "tgt_class": "right",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A8.N1",
+   "src": "L013069.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보상금(x)",
+   "cond": "보상금(x)",
+   "act": "¬ ∃ e. (부과(e,x) ∧ (국세(x) ∨ 지방세(x)))",
+   "tgt": "국세 및 지방세",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "보상금에 대하여 국세·지방세를 부과하지 않는다는 면제 규정",
+   "id": "A8.N2",
+   "src": "L013069.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x)",
+   "cond": "보상금(i) ∧ 보상금수령자(x,i) ∧ (부정수령(x,i) ∨ 기준이탈지급(x,i))",
+   "act": "∃ e. 환수가능(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "보상금의 전부 또는 일부",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "환수 허용 근거; 전부·일부 선택은 재량이므로 act 에서 일부를 단일 사건으로 표현",
+   "id": "A9.N1",
+   "src": "L013069.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "신청자격자(x)",
+   "cond": "보상금신청권리(x)",
+   "act": "∃ e. 보상금지급신청(e,x) ∧ 시행일이후(e,a)",
+   "tgt": "보상금 지급 신청",
+   "tgt_class": "proceeding",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "신청자격자, 보상금신청권리는 원문에 없는 암묵적 결속이며 수범자 범위는 원문상 미정",
+   "id": "A10.N1",
+   "src": "L013069.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "비용(c)",
+   "act": "∃ e. 부담(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "보상금 지급 비용",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "이 법에 따른 보상금 지급에 필요한 비용",
+   "id": "A7.N1",
+   "src": "L013069.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "∃ a. 기산시점통보(a,x) ∧ 지급금액(i)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 기한내(a,e)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "alt": "∃ b. 이의신청결과통보(b) ∧ 기산시점통보(b,x)",
+   "note": "제5조 통보 또는 제6조 이의신청 결과 통보 중 늦은 날부터 60일 이내 지급",
+   "id": "A7.N2",
+   "src": "L013069.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "국가(x)",
+   "cond": "제2연평해전전사자(i) ∧ 유족(k,i)",
+   "act": "∃ e c. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,k) ∧ 내용(e,c) ∧ 보상금(c)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "지급액 산식(기준소득월액 평균액의 10분의 577 환산액 − 공제액)은 N2 에서 다룸",
+   "id": "A3.N1",
+   "src": "L013069.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ m. 기준소득월액평균(m) ∧ 현재가치환산(c,m)",
+   "act": "∀ d. (재해보상금지급(d) ∨ 동종급여지급(d)) → ∃ f. 현재가치환산(f,d) ∧ 공제(c,f)",
+   "tgt": "지급액",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "산식 자체를 기계적으로 완전히 적기 어려움; 공제 항목 두 개만 명시. 술어 '공제' 는 아래 본문 기준으로 암묵 선언 필요",
+   "id": "A3.N2",
+   "src": "L013069.A3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "유족(x)",
+   "cond": "결정(i) ∧ 이의있음(x,i) ∧ 통보받은날(a,x)",
+   "act": "∃ e. 이의신청(e) ∧ 행위자(e,x) ∧ 상대방(e,국방부장관) ∧ 대상(e,i) ∧ 기한내(a,e)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "제5조 결정(i) 에 대한 이의; 기간 30일은 통보받은 날부터",
+   "id": "A6.N1",
+   "src": "L013069.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e0"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "이의신청있음(x,i)",
+   "act": "∃ e c. 통보(e,c) ∧ 행위자(e,x) ∧ 상대방(e,신청인) ∧ 내용(e,c) ∧ 서면(e) ∧ 지급여부및금액(c)",
+   "tgt": "심사 결과 서면 통보",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "이의신청이 있는 날부터 30일 이내; 재심사 절차 포함",
+   "id": "A6.N2",
+   "src": "L013069.A6.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

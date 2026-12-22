@@ -1,0 +1,2126 @@
+{
+ "law": "L011139",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 공판"
+  },
+  {
+   "name": "형사사법업무",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011139.A2.I1",
+   "gloss": "x 는 수사·공소·공판·재판의 집행 등 형사사건 처리와 관련된 업무",
+   "params": [
+    "x"
+   ],
+   "def": "업무(x) ∧ 형사사건처리관련(x)"
+  },
+  {
+   "name": "형사사법업무처리기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011139.A2.I2",
+   "gloss": "x 는 형사사법업무를 처리하는 기관(법원, 법무부, 공소청, 중대범죄수사청, 경찰청 등 및 대통령령으로 정하는 기관)",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x) ∧ 형사사법업무처리(x)"
+  },
+  {
+   "name": "형사사법업무처리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I2",
+   "gloss": "x 가 형사사법업무를 처리함"
+  },
+  {
+   "name": "형사사법정보",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011139.A2.I3",
+   "gloss": "x 는 형사사법업무 처리기관이 형사사법정보시스템을 이용해 작성·취득·관리하는 전자적 자료",
+   "params": [
+    "x"
+   ],
+   "def": "자료(x) ∧ 전자적처리(x)"
+  },
+  {
+   "name": "형사사법정보시스템",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011139.A2.I4",
+   "gloss": "x 는 형사사법정보를 작성·취득·저장·송수신하는 데 쓰는 전자적 관리체계",
+   "params": [
+    "x"
+   ],
+   "def": "전자적관리체계(x)"
+  },
+  {
+   "name": "형사사법정보공통시스템",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011139.A2.I5",
+   "gloss": "x 는 둘 이상의 형사사법업무 처리기관이 공동으로 사용하는 형사사법정보시스템",
+   "params": [
+    "x"
+   ],
+   "def": "형사사법정보시스템(x) ∧ 공동사용(x)"
+  },
+  {
+   "name": "형사사법포털",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011139.A2.I6",
+   "gloss": "x 는 국민이 형사사법정보에 접근하도록 공통시스템에 구축된 서비스 포털",
+   "params": [
+    "x"
+   ],
+   "def": "서비스포털(x) ∧ 공통시스템구축(x)"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I1",
+   "gloss": "x 는 업무"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I3",
+   "gloss": "x 는 자료"
+  },
+  {
+   "name": "전자적처리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I3",
+   "gloss": "x 가 전자적 방식으로 처리됨"
+  },
+  {
+   "name": "형사사건처리관련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I1",
+   "gloss": "x 가 형사사건 처리와 관련됨"
+  },
+  {
+   "name": "전자적관리체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I4",
+   "gloss": "x 가 하드웨어·소프트웨어·데이터베이스·네트워크 등을 결합해 구축된 전자적 관리체계"
+  },
+  {
+   "name": "공동사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I5",
+   "gloss": "x 를 둘 이상의 형사사법업무 처리기관이 공동으로 사용함"
+  },
+  {
+   "name": "서비스포털",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I6",
+   "gloss": "x 는 서비스 포털"
+  },
+  {
+   "name": "공통시스템구축",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I6",
+   "gloss": "x 가 형사사법정보공통시스템에 구축됨"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011139.A2.I2",
+   "instrument": "대통령령",
+   "what": "형사사법업무 처리기관의 범위",
+   "gloss": "x 를 대통령령으로 정하는 기관으로 지정함"
+  },
+  {
+   "name": "말하다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I1",
+   "gloss": "x 는 그 뜻을 말한다(정의 선언)"
+  },
+  {
+   "name": "공동활용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A6.P1",
+   "gloss": "c 는 사건(또는 개체) e 를 통하여 형사사법정보가 공동 활용되는 상태/행위"
+  },
+  {
+   "name": "유통",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A6.P1",
+   "gloss": "c 가 시스템을 통해 신속히 유통되는 상태"
+  },
+  {
+   "name": "노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A6.P1",
+   "gloss": "x 가 사건 e 를 위해 노력함"
+  },
+  {
+   "name": "신속처리",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "신속하고 정확하게 처리",
+   "src": "L011139.A6.P2",
+   "gloss": "형사사법업무 처리가 신속하고 정확한 상태"
+  },
+  {
+   "name": "필요성",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요하면",
+   "src": "L011139.A6.P2",
+   "gloss": "제공이 필요하다고 인정되는 상황"
+  },
+  {
+   "name": "제공",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011139.A6.P2",
+   "gloss": "x 가 사건 e 로 정보 c 를 기관 y 에게 시스템을 통해 제공함"
+  },
+  {
+   "name": "협의회정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A6.P2",
+   "gloss": "제9조 형사사법정보체계 협의회가 정한 형사사법정보 c"
+  },
+  {
+   "name": "업무외목적",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "형사사법업무 처리 외의 목적",
+   "src": "L011139.A6.P3",
+   "gloss": "사건 e 의 목적이 형사사법업무 처리 외의 것"
+  },
+  {
+   "name": "수집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A6.P3",
+   "gloss": "x 가 사건 e 로 정보 c 를 수집함"
+  },
+  {
+   "name": "저장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A6.P3",
+   "gloss": "x 가 사건 e 로 정보 c 를 저장함"
+  },
+  {
+   "name": "이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A6.P3",
+   "gloss": "x 가 사건 e 로 정보 c 를 이용함"
+  },
+  {
+   "name": "시스템",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "시스템(x)",
+   "src": "L011139.A2.I5",
+   "gloss": "정의어 시스템"
+  },
+  {
+   "name": "협의회",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011139.A9",
+   "gloss": "형사사법정보체계 협의회"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "영장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 법관이 발부한 영장"
+  },
+  {
+   "name": "대법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 대법원"
+  },
+  {
+   "name": "대법원규칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A108",
+   "gloss": "x 는 대법원규칙"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "조서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A152",
+   "gloss": "x 는 기일 y 의 조서"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "공소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A254",
+   "gloss": "x 는 공소 y 의 공소장"
+  },
+  {
+   "name": "보관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A5.P1",
+   "gloss": "c 는 개체 y 를 시스템을 이용하여 보관하는 행위"
+  },
+  {
+   "name": "형사사법문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A5.P1",
+   "gloss": "x 는 판결문·공소장·영장·조서 등 형사사법업무와 관련된 문서"
+  },
+  {
+   "name": "예외적곤란",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011139.A5.P1",
+   "phrase": "업무의 성격상 시스템을 이용하는 것이 곤란한 경우",
+   "gloss": "업무의 성격상 시스템 이용이 곤란한 경우"
+  },
+  {
+   "name": "유통표준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A5.P2",
+   "gloss": "x 는 시스템에서 정하는 형사사법정보의 유통표준"
+  },
+  {
+   "name": "따르다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A5.P2",
+   "gloss": "c 는 개체 y 에 따르는 행위"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A5.P2",
+   "gloss": "c 는 개체 y 를 작성하는 행위"
+  },
+  {
+   "name": "활용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A5.P2",
+   "gloss": "c 는 개체 y 를 활용하는 행위"
+  },
+  {
+   "name": "생성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A5.P3",
+   "gloss": "c 는 개체 y 를 생성하는 행위"
+  },
+  {
+   "name": "정확성유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A5.P3",
+   "gloss": "c 는 개체 y 의 정확성을 유지하는 행위"
+  },
+  {
+   "name": "대통령령예외",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011139.A5.P1",
+   "instrument": "대통령령",
+   "what": "법무부 등 기관 업무의 시스템 미이용 예외"
+  },
+  {
+   "name": "대법원규칙예외",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011139.A5.P1",
+   "instrument": "대법원규칙",
+   "what": "법원 업무의 시스템 미이용 예외"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A9",
+   "gloss": "사건 e 로 개체 x 를 구성한다(설립)"
+  },
+  {
+   "name": "협의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A9",
+   "gloss": "c 는 협의회가 협의·조정하는 사항"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "운영관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A8.P1",
+   "gloss": "x 가 시스템 s 의 운영·관리를 한다"
+  },
+  {
+   "name": "형사사법처리기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011139.A2.I2",
+   "see": "L011139.A2.I2",
+   "gloss": "x 는 형사사법업무 처리기관(이 법의 정의어)"
+  },
+  {
+   "name": "운영기구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A8.P1",
+   "gloss": "x 는 법무부에 두는 공통시스템 운영기구"
+  },
+  {
+   "name": "공통시스템",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011139.A2.I6",
+   "see": "L011139.A2.I6",
+   "gloss": "x 는 형사사법정보공통시스템(이 법의 정의어)"
+  },
+  {
+   "name": "연계지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A8.P1",
+   "gloss": "공통시스템 c 가 시스템 s 를 연계·지원한다"
+  },
+  {
+   "name": "법무부",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011139.A8.P1",
+   "see": "L011139.A8.P1",
+   "gloss": "x 는 법무부"
+  },
+  {
+   "name": "운영기구구성",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011139.A8.P2",
+   "instrument": "대통령령",
+   "what": "운영기구의 조직과 운영 등에 필요한 사항"
+  },
+  {
+   "name": "위탁필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011139.A8.P3",
+   "phrase": "필요하다고 인정하면",
+   "gloss": "x 가 업무 w 의 위탁이 필요하다고 인정한다"
+  },
+  {
+   "name": "유지보수지원업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A8.P3",
+   "gloss": "w 는 시스템의 유지·보수 등 지원업무"
+  },
+  {
+   "name": "위탁수탁자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A8.P3",
+   "gloss": "x 는 다른 국가기관 또는 정보화를 지원하는 법인"
+  },
+  {
+   "name": "국가기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011139.A8.P3",
+   "see": "기관",
+   "gloss": "x 는 국가기관"
+  },
+  {
+   "name": "정보화지원법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A8.P3",
+   "gloss": "x 는 정보화를 지원하는 법인"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "실무협의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A13.P1",
+   "gloss": "x 는 형사사법정보체계 실무협의회"
+  },
+  {
+   "name": "위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A13.P3",
+   "gloss": "x 는 협의회의 위원"
+  },
+  {
+   "name": "의안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A13.P2",
+   "gloss": "x 는 협의회 회의에 부칠 의안"
+  },
+  {
+   "name": "위임사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A13.P2",
+   "gloss": "c 는 협의회로부터 실무협의회가 위임받은 사항"
+  },
+  {
+   "name": "검토조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A13.P2",
+   "gloss": "사건 e 에서 실무협의회 x 가 의안 y 를 미리 검토·조정함"
+  },
+  {
+   "name": "처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A13.P2",
+   "gloss": "사건 e 에서 실무협의회 x 가 사항 y 를 처리함"
+  },
+  {
+   "name": "지명",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011139.A13.P3",
+   "gloss": "위원 y 가 사람 z 를 실무협의회 구성원으로 지명함"
+  },
+  {
+   "name": "운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A13.P4",
+   "gloss": "x 는 실무협의회 운영 등에 필요한 사항"
+  },
+  {
+   "name": "제정위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "실무협의회의 운영 등에 필요한 사항"
+  },
+  {
+   "name": "변호사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A87",
+   "gloss": "x 는 변호사"
+  },
+  {
+   "name": "정기회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A11.P1",
+   "gloss": "x 는 협의회의 정기회의"
+  },
+  {
+   "name": "반기1회개최",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A11.P1",
+   "gloss": "x 는 반기에 1회 개최되는 회의"
+  },
+  {
+   "name": "임시협의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A11.P2",
+   "gloss": "x 는 임시협의회 개최 대상 회의"
+  },
+  {
+   "name": "위원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A11.P2",
+   "gloss": "x 는 협의회 위원장"
+  },
+  {
+   "name": "협의사항있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A11.P2",
+   "gloss": "위원 x 에게 회의 k 에서 협의할 사항 a 가 있음"
+  },
+  {
+   "name": "전원합의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A11.P3",
+   "gloss": "협의와 조정 a 가 위원 전원의 합의로 이루어짐"
+  },
+  {
+   "name": "대한변호사협회소관관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A11.P4",
+   "gloss": "협의 사항 c 가 대한변호사협회 소관 사무와 관련됨"
+  },
+  {
+   "name": "대한변호사협회의견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A11.P4",
+   "gloss": "x 는 대한변호사협회의 의견"
+  },
+  {
+   "name": "운영필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011139.A11.P5",
+   "instrument": "대통령령",
+   "what": "협의회의 운영 등에 필요한 사항"
+  },
+  {
+   "name": "전자화노력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A3.P1",
+   "gloss": "x 는 형사사법절차의 전자화에 필요한 제도 개선과 시스템 개발을 위하여 노력한다"
+  },
+  {
+   "name": "유통표준준수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A3.P2",
+   "gloss": "x 는 형사사법절차 전자화를 위하여 시스템의 유통표준을 준수한다"
+  },
+  {
+   "name": "시스템안정운영협력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A3.P2",
+   "gloss": "x 는 시스템이 안정적으로 운영될 수 있도록 협력한다"
+  },
+  {
+   "name": "중대범죄수사청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I2",
+   "gloss": "x 는 중대범죄수사청"
+  },
+  {
+   "name": "경찰청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I2",
+   "gloss": "x 는 경찰청"
+  },
+  {
+   "name": "해양경찰청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I2",
+   "gloss": "x 는 해양경찰청"
+  },
+  {
+   "name": "고위공직자범죄수사처",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I2",
+   "gloss": "x 는 고위공직자범죄수사처"
+  },
+  {
+   "name": "국방부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A2.I2",
+   "gloss": "x 는 국방부 및 그 소속 기관"
+  },
+  {
+   "name": "대통령령기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011139.A2.I2",
+   "instrument": "대통령령",
+   "what": "형사사법업무를 처리하는 기관으로 정하는 기관"
+  },
+  {
+   "name": "제도개선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A3.P1",
+   "gloss": "형사사법절차 전자화에 필요한 제도 개선"
+  },
+  {
+   "name": "시스템개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A3.P1",
+   "gloss": "전자화를 반영할 수 있는 시스템 개발"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "부문계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A4",
+   "gloss": "c 는 형사사법업무 처리기관 x 가 수립하는 국가정보화 부문계획 (국가정보화 기본법 제6조제4항)"
+  },
+  {
+   "name": "포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A4",
+   "gloss": "항목 c 는 부문계획 p 에 포함되어야 하는 사항"
+  },
+  {
+   "name": "형사사법업무전자화추진기본방향",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A4.I1",
+   "gloss": "c 는 형사사법업무 전자화 추진의 기본방향"
+  },
+  {
+   "name": "형사사법업무전자화추진조직체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A4.I2",
+   "gloss": "c 는 형사사법업무 전자화 추진조직 및 체계에 관한 사항"
+  },
+  {
+   "name": "전자화대상문서선정개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A4.I3",
+   "gloss": "c 는 전자화 대상 문서 등의 선정ㆍ개발 등에 관한 사항"
+  },
+  {
+   "name": "공동활용형사사법정보범위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A4.I4",
+   "gloss": "c 는 공동 활용되는 형사사법정보의 범위에 관한 사항"
+  },
+  {
+   "name": "관련법령제도정비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A4.I5",
+   "gloss": "c 는 형사사법업무 전자화에 따르는 관련 법령 및 제도의 정비에 관한 사항"
+  },
+  {
+   "name": "기본권보장사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A4.I6",
+   "gloss": "c 는 전자화된 형사사법절차에서의 정보공개, 정보보호 대책 등 기본권 보장에 관한 사항"
+  },
+  {
+   "name": "기타필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A4.I7",
+   "gloss": "c 는 형사사법업무의 전자화 촉진을 위하여 필요한 그 밖의 사항"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "구성원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A10.P1",
+   "gloss": "y 는 협의회 x 의 위원 (법무부차관, 법원행정처 차장, 공소청 차장검사, 중대범죄수사청 차장, 경찰청 차장, 해양경찰청 차장, 고위공직자범죄수사처 차장, 국방부차관)"
+  },
+  {
+   "name": "호선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A10.P2",
+   "gloss": "위원장 y 는 협의회 x 의 위원 중에서 호선으로 정해진다"
+  },
+  {
+   "name": "안전성조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A14.P1",
+   "gloss": "x 는 형사사법정보의 분실·도난·유출·변조·훼손을 막는 안전성 확보 조치"
+  },
+  {
+   "name": "형사사법업무종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A14.P2",
+   "gloss": "x 는 형사사법업무에 종사하거나 종사하였던 사람"
+  },
+  {
+   "name": "지원업무수탁자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A14.P2",
+   "gloss": "x 는 제8조제3항에 따라 시스템의 지원업무를 위탁받아 그 업무에 종사하거나 종사하였던 사람"
+  },
+  {
+   "name": "권한있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A14.P2",
+   "gloss": "x 가 사건 e 를 할 권한을 가짐"
+  },
+  {
+   "name": "열람복사전송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A14.P2",
+   "gloss": "e 는 형사사법정보를 열람·복사 또는 전송하는 사건"
+  },
+  {
+   "name": "관리타인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A14.P2",
+   "gloss": "i 는 다른 기관 또는 다른 사람이 관리하는 정보"
+  },
+  {
+   "name": "직무알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A14.P3",
+   "gloss": "x 가 직무상 정보 i 를 알게 됨"
+  },
+  {
+   "name": "누설처리제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A14.P3",
+   "gloss": "e 는 정보를 누설하거나 권한 없이 처리하거나 타인이 이용하도록 제공하는 사건"
+  },
+  {
+   "name": "부당목적사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A14.P3",
+   "gloss": "e 는 부당한 목적으로 정보를 사용하는 사건"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "위탁업무종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A16",
+   "gloss": "x 는 제8조제3항에 따라 위탁받은 업무 i 에 종사하는 법인의 직원이다"
+  },
+  {
+   "name": "벌칙적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A16",
+   "gloss": "x 에 대해 형법 제129조부터 제132조까지의 벌칙을 적용하는 경우"
+  },
+  {
+   "name": "정확성유지사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011139.A17",
+   "instrument": "대통령령",
+   "what": "형사사법정보의 정확성 유지 등 이 법 시행에 필요한 사항 중 법무부·공소청·중대범죄수사청·경찰청·해양경찰청·고위공직자범죄수사처·국방부 관련 사항"
+  },
+  {
+   "name": "법원정확성유지사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011139.A17",
+   "instrument": "대법원규칙",
+   "what": "형사사법정보의 정확성 유지 등 이 법 시행에 필요한 사항 중 법원 관련 사항"
+  },
+  {
+   "name": "협의조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A12.P1",
+   "gloss": "사건 e 에서 행위자 x 가 사항 c 를 협의·조정한다"
+  },
+  {
+   "name": "협의사항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P1.I1",
+   "gloss": "x 는 협의회가 협의·조정하는 사항 목록의 한 항목"
+  },
+  {
+   "name": "전자화개선사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P1.I1",
+   "gloss": "x 는 형사사법업무의 전자화를 통한 형사사법절차의 개선에 관한 사항"
+  },
+  {
+   "name": "유통표준사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P1.I2",
+   "gloss": "x 는 형사사법정보의 유통표준 및 그 변경에 관한 사항"
+  },
+  {
+   "name": "공동활용사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P1.I3",
+   "gloss": "x 는 시스템을 통한 처리기관 간 형사사법정보의 공동 활용 및 그 변경에 관한 사항"
+  },
+  {
+   "name": "포털사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P1.I4",
+   "gloss": "x 는 공통시스템을 통한 형사사법정보의 공개 등 형사사법포털의 내용 및 운영에 관한 사항"
+  },
+  {
+   "name": "공통시스템사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P1.I5",
+   "gloss": "x 는 공통시스템의 대상, 범위, 변경, 운영 및 관리에 관한 사항"
+  },
+  {
+   "name": "보호사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P1.I6",
+   "gloss": "x 는 처리기관 간 공동 활용되는 형사사법정보의 보호에 관한 사항"
+  },
+  {
+   "name": "유통표준영향시스템사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P1.I7",
+   "gloss": "x 는 형사사법정보의 유통표준에 영향을 미치는 시스템의 변경, 개발 및 개선에 관한 사항"
+  },
+  {
+   "name": "운영독립존중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A12.P2",
+   "gloss": "y 는 협의회 운영에서 처리기관 x 의 시스템 운영상 독립성을 존중한다"
+  },
+  {
+   "name": "협의회운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A12.P2",
+   "gloss": "x 는 협의회의 운영"
+  },
+  {
+   "name": "법관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법관"
+  },
+  {
+   "name": "형사사법관련서비스",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A7",
+   "gloss": "x 는 형사사법 관련 서비스"
+  },
+  {
+   "name": "수단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A7",
+   "gloss": "사건 e 가 수단 p 를 통하여 이루어짐"
+  },
+  {
+   "name": "접근",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A7",
+   "gloss": "사건 e 로 개체 x 에 쉽고 신속하게 접근하게 함"
+  },
+  {
+   "name": "촉진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A1",
+   "gloss": "x 는 형사사법절차의 전자화를 촉진하는 행위"
+  },
+  {
+   "name": "신속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A1",
+   "gloss": "x 는 형사사법절차를 신속하게 하는 상태"
+  },
+  {
+   "name": "실현",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A1",
+   "gloss": "x 는 신속하고 공정하며 투명한 형사사법절차를 실현하는 행위"
+  },
+  {
+   "name": "개선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A1",
+   "gloss": "x 는 형사사법 분야의 대국민 서비스를 개선하는 행위"
+  },
+  {
+   "name": "이바지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A1",
+   "gloss": "x 는 국민의 권익 신장에 이바지하는 행위"
+  },
+  {
+   "name": "위작",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A15.P1",
+   "gloss": "x 가 사건 e 로 형사사법정보 i 를 위작한다"
+  },
+  {
+   "name": "변작",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A15.P1",
+   "gloss": "x 가 사건 e 로 형사사법정보 i 를 변작한다"
+  },
+  {
+   "name": "말소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A15.P1",
+   "gloss": "x 가 사건 e 로 형사사법정보 i 를 말소한다"
+  },
+  {
+   "name": "업무방해목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A15.P1",
+   "gloss": "사건 e 의 목적이 형사사법업무 처리기관의 업무를 방해하는 것이다"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A15.P2",
+   "gloss": "x 가 사건 e 로 직무상 알게 된 형사사법정보 i 를 누설한다"
+  },
+  {
+   "name": "권한없는처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A15.P2",
+   "gloss": "x 가 사건 e 로 권한 없이 형사사법정보 i 를 처리한다"
+  },
+  {
+   "name": "부당목적제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A15.P2",
+   "gloss": "x 가 사건 e 로 형사사법정보 i 를 타인이 이용하도록 제공하는 등 부당한 목적으로 사용한다"
+  },
+  {
+   "name": "권한없는열람복사전송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011139.A15.P3",
+   "gloss": "x 가 사건 e 로 권한 없이 다른 기관 또는 타인이 관리하는 형사사법정보 i 를 열람·복사·전송한다"
+  },
+  {
+   "name": "형사사법업무종사자이력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011139.A14.P3",
+   "gloss": "x 는 형사사법업무에 종사하거나 종사하였던 사람 또는 위탁받아 지원업무에 종사하거나 종사하였던 사람이다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 형사사법업무(y) ↔ 업무(y)",
+   "tgt": "형사사법업무",
+   "tgt_class": "act",
+   "obj": "형사사법업무",
+   "obj_class": "act",
+   "note": "정의 규정",
+   "id": "A2.N1",
+   "src": "L011139.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 형사사법업무처리기관(y) ↔ 기관(y) ∧ 형사사법업무처리(y)",
+   "tgt": "형사사법업무 처리기관",
+   "tgt_class": "body",
+   "obj": "형사사법업무 처리기관",
+   "obj_class": "body",
+   "note": "정의 규정; 대통령령 위임 포함",
+   "id": "A2.N2",
+   "src": "L011139.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 형사사법정보(y) ↔ 자료(y) ∧ 전자적처리(y)",
+   "tgt": "형사사법정보",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "정의 규정",
+   "id": "A2.N3",
+   "src": "L011139.A2.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 형사사법정보시스템(y) ↔ 전자적관리체계(y)",
+   "tgt": "형사사법정보시스템",
+   "tgt_class": "act",
+   "obj": "형사사법정보시스템",
+   "obj_class": "act",
+   "note": "정의 규정",
+   "id": "A2.N4",
+   "src": "L011139.A2.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 형사사법정보공통시스템(y) ↔ 형사사법정보시스템(y) ∧ 공동사용(y)",
+   "tgt": "형사사법정보공통시스템",
+   "tgt_class": "act",
+   "obj": "형사사법정보공통시스템",
+   "obj_class": "act",
+   "note": "정의 규정",
+   "id": "A2.N5",
+   "src": "L011139.A2.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 형사사법포털(y) ↔ 서비스포털(y) ∧ 공통시스템구축(y)",
+   "tgt": "형사사법포털",
+   "tgt_class": "act",
+   "obj": "형사사법포털",
+   "obj_class": "act",
+   "note": "정의 규정",
+   "id": "A2.N6",
+   "src": "L011139.A2.I6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "형사사법정보(c) ∧ 시스템(e)",
+   "act": "∃ e2. 노력(e2,x) ∧ 대상(e2,e) ∧ 공동활용(e,c) ∧ 유통(e,c)",
+   "tgt": "형사사법정보의 공동 활용과 신속한 유통",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "노력 의무: 결과 달성이 아니라 노력 의무",
+   "id": "A6.N1",
+   "src": "L011139.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "형사사법업무처리기관(y) ∧ 협의회정함(c) ∧ 형사사법정보(c) ∧ 필요성(x,c) ∧ 신속처리(x,c) ∧ 시스템(e)",
+   "act": "∃ e2. 제공(e2,x,c) ∧ 상대방(e2,y) ∧ 대상(e2,e)",
+   "tgt": "형사사법정보",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "제9조 협의회 정함을 전제; 필요성·신속정확 처리는 불확정 개념",
+   "id": "A6.N2",
+   "src": "L011139.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "형사사법정보(c) ∧ 업무외목적(e,c)",
+   "act": "¬ (∃ e2. 수집(e2,x,c) ∨ 저장(e2,x,c) ∨ 이용(e2,x,c))",
+   "tgt": "형사사법정보",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "업무 외 목적 수집·저장·이용 금지",
+   "id": "A6.N3",
+   "src": "L011139.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "형사사법문서(y) ∧ 관련(y,x)",
+   "act": "∃ e. 저장(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c) ∧ 시스템(c) ∧ 보관(e,y)",
+   "tgt": "형사사법 문서",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "exempt": "예외적곤란(x) ∧ (대통령령예외(x) ∨ 대법원규칙예외(x))",
+   "note": "저장·보관 두 행위를 한 조문에 담음; 예외는 단서 전체",
+   "id": "A5.N1",
+   "src": "L011139.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "s"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "∃ d0. 형사사법문서(d0) ∧ 작성(d,d0) ∧ 행위자(d,x) ∧ 활용가능(d)",
+   "act": "∃ e. 따르다(e,s) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 유통표준(s) ∧ 시스템정의(s)",
+   "tgt": "유통표준",
+   "tgt_class": "rule",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "제1항의 문서 작성·활용 시 유통표준 준수",
+   "id": "A5.N2",
+   "src": "L011139.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e0"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "형사사법정보(i) ∧ ∃ e0. (생성(e0,i) ∨ 유통(e0,i)) ∧ 행위자(e0,x)",
+   "act": "∃ e. 정확성유지(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "형사사법정보의 정확성",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "생성·유통 시점에 정확성 유지 의무",
+   "id": "A5.N3",
+   "src": "L011139.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ g. 협의회(g) ∧ 구성(e,g) ∧ 협의사항(c,g) ∧ 행위자(e,x)",
+   "tgt": "형사사법정보체계 협의회",
+   "tgt_class": "body",
+   "obj": "형사사법정보체계 협의회",
+   "obj_class": "body",
+   "note": "협의 사항: 시스템 유통표준 변경·개발·개선, 전자화를 통한 형사사법절차 개선 등. 주체는 원문에 명시되지 않음.",
+   "id": "A9.N1",
+   "src": "L011139.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "형사사법처리기관(x)",
+   "cond": "시스템(s) ∧ 이용(x,s)",
+   "act": "운영관리(x,s)",
+   "tgt": "시스템의 운영·관리",
+   "tgt_class": "record",
+   "obj": "시스템",
+   "obj_class": "act",
+   "exempt": "∃ c. 공통시스템(c) ∧ 연계지원(c,s)",
+   "note": "단서: 형사사법포털 및 공통시스템 연계·지원 시스템은 법무부 운영기구가 운영·관리",
+   "id": "A8.N1",
+   "src": "L011139.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "w",
+    "y"
+   ],
+   "subject": "형사사법처리기관(x)",
+   "cond": "시스템(s) ∧ 위탁필요인정(x,w) ∧ 유지보수지원업무(w)",
+   "act": "∃ y. (위탁수탁자(y) ∨ 정보화지원법인(y)) ∧ 위탁(x,w,y)",
+   "tgt": "지원업무의 일부",
+   "tgt_class": "act",
+   "obj": "유지보수지원업무",
+   "obj_class": "act",
+   "note": "위탁 주체는 각 형사사법업무 처리기관; 위탁 수탁자는 다른 국가기관 또는 정보화지원 법인",
+   "id": "A8.N3",
+   "src": "L011139.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "협의회(x)",
+   "cond": "⊤",
+   "act": "∃ s. 실무협의회(s) ∧ 설치(x,s)",
+   "tgt": "실무협의회",
+   "tgt_class": "body",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A13.N1",
+   "src": "L011139.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "실무협의회(x)",
+   "cond": "⊤",
+   "act": "∀ d. 의안(d) → 검토조정(x,d)",
+   "tgt": "의안",
+   "tgt_class": "record",
+   "obj": "실무협의회",
+   "obj_class": "body",
+   "id": "A13.N2",
+   "src": "L011139.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "실무협의회(x)",
+   "cond": "위임사항(c,x)",
+   "act": "처리(x,c)",
+   "tgt": "위임 사항",
+   "tgt_class": "act",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A13.N3",
+   "src": "L011139.A13.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "실무협의회(x)",
+   "cond": "⊤",
+   "act": "∀ p. 위원(p) → ∃ z. 지명(p,z,x)",
+   "tgt": "구성원",
+   "tgt_class": "body",
+   "obj": "실무협의회",
+   "obj_class": "body",
+   "id": "A13.N4",
+   "src": "L011139.A13.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "협의회(x)",
+   "cond": "⊤",
+   "act": "∀ m. 정기회의(m) → 반기1회개최(m)",
+   "tgt": "정기회의",
+   "tgt_class": "proceeding",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A11.N1",
+   "src": "L011139.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "k",
+    "a"
+   ],
+   "subject": "위원(y)",
+   "cond": "협의사항있음(y,k,a)",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,k)",
+   "tgt": "임시협의회 개최 요구",
+   "tgt_class": "proceeding",
+   "obj": "임시협의회",
+   "obj_class": "proceeding",
+   "note": "상대 위원장(x)은 위원장 개체로 두며 위원장(x) 결속은 암묵적",
+   "id": "A11.N2",
+   "src": "L011139.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "a"
+   ],
+   "subject": "협의회(a)",
+   "cond": "⊤",
+   "act": "전원합의(a)",
+   "tgt": "협의와 조정",
+   "tgt_class": "proceeding",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A11.N3",
+   "src": "L011139.A11.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협의회(x)",
+   "cond": "∃ c. 협의사항(c) ∧ 대한변호사협회소관관련(c,x)",
+   "act": "∃ e. 청취(e) ∧ 행위자(e,x) ∧ 상대방(e,대한변호사협회의견) ∧ 대상(e,대한변호사협회의견)",
+   "tgt": "대한변호사협회 의견",
+   "tgt_class": "record",
+   "obj": "협의회",
+   "obj_class": "body",
+   "note": "조건의 협의사항(c)은 제12조제1항 각 호 사항을 가리킴",
+   "id": "A11.N4",
+   "src": "L011139.A11.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "⊤",
+   "act": "전자화노력(x)",
+   "tgt": "제도 개선과 시스템 개발",
+   "tgt_class": "act",
+   "obj": "형사사법절차 전자화",
+   "obj_class": "act",
+   "note": "노력의무로 목적 달성 의무의 정도는 원문 불확정",
+   "id": "A3.N1",
+   "src": "L011139.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "⊤",
+   "act": "유통표준준수(x) ∧ 시스템안정운영협력(x)",
+   "tgt": "유통표준·시스템 운영",
+   "tgt_class": "act",
+   "obj": "형사사법절차 전자화",
+   "obj_class": "act",
+   "note": "준수와 협력을 하나의 의무로 묶음",
+   "id": "A3.N2",
+   "src": "L011139.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "부문계획(p,x) ∧ 포함사항(c,p)",
+   "act": "형사사법업무전자화추진기본방향(c)",
+   "tgt": "부문계획",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "포함 의무의 주체와 대상을 N1~N7 공통 조건으로 두었음",
+   "id": "A4.N1",
+   "src": "L011139.A4.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "부문계획(p,x) ∧ 포함사항(c,p)",
+   "act": "형사사법업무전자화추진조직체계(c)",
+   "tgt": "부문계획",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "id": "A4.N2",
+   "src": "L011139.A4.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "부문계획(p,x) ∧ 포함사항(c,p)",
+   "act": "전자화대상문서선정개발(c)",
+   "tgt": "부문계획",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "id": "A4.N3",
+   "src": "L011139.A4.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "부문계획(p,x) ∧ 포함사항(c,p)",
+   "act": "공동활용형사사법정보범위(c)",
+   "tgt": "부문계획",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "id": "A4.N4",
+   "src": "L011139.A4.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "부문계획(p,x) ∧ 포함사항(c,p)",
+   "act": "관련법령제도정비(c)",
+   "tgt": "부문계획",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "id": "A4.N5",
+   "src": "L011139.A4.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "부문계획(p,x) ∧ 포함사항(c,p)",
+   "act": "기본권보장사항(c)",
+   "tgt": "부문계획",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "id": "A4.N6",
+   "src": "L011139.A4.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "부문계획(p,x) ∧ 포함사항(c,p)",
+   "act": "기타필요사항(c)",
+   "tgt": "부문계획",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "id": "A4.N7",
+   "src": "L011139.A4.I7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "협의회(x)",
+   "cond": "⊤",
+   "act": "∀ y. 구성원(x,y) ↔ (법무부차관(y) ∨ 법원행정처차장(y) ∨ 공소청차장검사(y) ∨ 중대범죄수사청차장(y) ∨ 경찰청차장(y) ∨ 해양경찰청차장(y) ∨ 고위공직자범죄수사처차장(y) ∨ 국방부차관(y))",
+   "tgt": "협의회 구성",
+   "tgt_class": "body",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A10.N1",
+   "src": "L011139.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "협의회(x)",
+   "cond": "구성원(x,y)",
+   "act": "위원장(y,x) ∧ 호선(x,y)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A10.N2",
+   "src": "L011139.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "형사사법업무처리기관(x)",
+   "cond": "형사사법정보(i) ∧ 처리(x,i)",
+   "act": "안전성조치(x)",
+   "tgt": "형사사법정보",
+   "tgt_class": "personal_data",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "분실·도난·유출·변조·훼손 방지 목적",
+   "id": "A14.N1",
+   "src": "L011139.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "형사사법업무종사자(x) ∨ 지원업무수탁자(x)",
+   "cond": "형사사법정보(i) ∧ 관리타인(i) ∧ 권한있음(x,e) ∧ 열람복사전송(e)",
+   "act": "⊥",
+   "tgt": "형사사법정보",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "권한 없이 타 기관·타인 관리 정보를 열람·복사·전송하는 행위 금지",
+   "id": "A14.N2",
+   "src": "L011139.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "형사사법업무종사자(x) ∨ 지원업무수탁자(x)",
+   "cond": "직무알게됨(x,i) ∧ 누설처리제공(e)",
+   "act": "⊥",
+   "tgt": "형사사법정보",
+   "tgt_class": "record",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "직무상 알게 된 정보의 누설·권한없는 처리·타인 이용 제공 및 부당목적 사용 금지",
+   "id": "A14.N3",
+   "src": "L011139.A14.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협의회(x)",
+   "cond": "협의사항목(c) ∧ 전자화개선사항(c)",
+   "act": "∃ e. 협의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "형사사법업무의 전자화를 통한 형사사법절차의 개선에 관한 사항",
+   "tgt_class": "proceeding",
+   "obj": "협의회",
+   "obj_class": "body",
+   "note": "열거 호의 하나로 본문 술어 협의조정을 공유",
+   "id": "A12.N1",
+   "src": "L011139.A12.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협의회(x)",
+   "cond": "협의사항목(c) ∧ 유통표준사항(c)",
+   "act": "∃ e. 협의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "형사사법정보의 유통표준 및 그 변경",
+   "tgt_class": "record",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A12.N2",
+   "src": "L011139.A12.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협의회(x)",
+   "cond": "협의사항목(c) ∧ 공동활용사항(c)",
+   "act": "∃ e. 협의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "형사사법정보의 공동 활용 및 그 변경",
+   "tgt_class": "record",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A12.N3",
+   "src": "L011139.A12.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협의회(x)",
+   "cond": "협의사항목(c) ∧ 포털사항(c)",
+   "act": "∃ e. 협의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "형사사법포털의 내용 및 운영",
+   "tgt_class": "record",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A12.N4",
+   "src": "L011139.A12.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협의회(x)",
+   "cond": "협의사항목(c) ∧ 공통시스템사항(c)",
+   "act": "∃ e. 협의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "공통시스템의 대상, 범위, 변경, 운영 및 관리",
+   "tgt_class": "record",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A12.N5",
+   "src": "L011139.A12.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협의회(x)",
+   "cond": "협의사항목(c) ∧ 보호사항(c)",
+   "act": "∃ e. 협의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "공동 활용되는 형사사법정보의 보호",
+   "tgt_class": "personal_data",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A12.N6",
+   "src": "L011139.A12.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협의회(x)",
+   "cond": "협의사항목(c) ∧ 유통표준영향시스템사항(c)",
+   "act": "∃ e. 협의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "유통표준에 영향을 미치는 시스템의 변경, 개발 및 개선",
+   "tgt_class": "record",
+   "obj": "협의회",
+   "obj_class": "body",
+   "id": "A12.N7",
+   "src": "L011139.A12.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "협의회(x)",
+   "cond": "협의회운영(x) ∧ 기관(y)",
+   "act": "운영독립존중(y,x)",
+   "tgt": "각 형사사법업무 처리기관의 시스템 운영상 독립성",
+   "tgt_class": "body",
+   "obj": "형사사법업무 처리기관",
+   "obj_class": "body",
+   "note": "존중 주체는 협의회 운영에 관여하는 자 전체로 원문이 특정하지 않음; 기관(y) 은 처리기관 범위를 대략 표시",
+   "id": "A12.N8",
+   "src": "L011139.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "∃ b. 형사사법업무처리기관(b) ∧ 형사사법업무처리기관(b)",
+   "cond": "형사사법정보(s)",
+   "act": "∃ e p v. 제공(e) ∧ 행위자(e,x) ∧ 대상(e,v) ∧ 형사사법포털(p) ∧ 형사사법관련서비스(v) ∧ 수단(e,p) ∧ 접근(e,s)",
+   "tgt": "형사사법 관련 서비스",
+   "tgt_class": "act",
+   "obj": "형사사법정보",
+   "obj_class": "record",
+   "note": "종합적 제공은 declarative 목적 선언으로 표시; subject 는 형사사법업무처리기관 변수 b 로 정리 (행위자 x 와 결속은 암묵적)",
+   "id": "A7.N1",
+   "src": "L011139.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ b. 촉진(b) ∧ 행위자(b,x) ∧ 대상(b,x) ∧ ∃ c. 실현(c) ∧ 행위자(c,x) ∧ 대상(c,x) ∧ ∃ d. 개선(d) ∧ 행위자(d,x) ∧ 대상(d,x) ∧ ∃ f. 이바지(f) ∧ 행위자(f,x) ∧ 대상(f,x)",
+   "tgt": "형사사법절차 전자화",
+   "tgt_class": "act",
+   "obj": "형사사법절차 전자화",
+   "obj_class": "act",
+   "note": "목적 선언 조항으로 수범자 없음; 네 술어를 같은 주체 x 에 대한 연언으로 묶음",
+   "id": "A1.N1",
+   "src": "L011139.A1"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A15.P1",
+   "src": "L011139.A15.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A15.N1](x,i,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 0
+    }
+   ]
+  },
+  {
+   "id": "A15.P2",
+   "src": "L011139.A15.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A14.N3](x,i,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 0
+    }
+   ]
+  },
+  {
+   "id": "A15.P3",
+   "src": "L011139.A15.P3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A14.N2](x,i,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 0
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A16",
+   "src": "L011139.A16",
+   "as": "공무원",
+   "who": "∀ x. 위탁업무종사(x,i) ∧ 벌칙적용(x) → 공무원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

@@ -1,0 +1,865 @@
+{
+ "law": "L009672",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "동학농민혁명참여자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "농민중심혁명참여자(x) ∧ 봉기1차(x) ∧ 항일무장투쟁(x)",
+   "src": "L009672.A2.I1",
+   "gloss": "x 는 동학농민혁명 참여자이다"
+  },
+  {
+   "name": "농민중심혁명참여자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A2.I1",
+   "gloss": "x 는 농민 중심의 혁명 참여자이다"
+  },
+  {
+   "name": "봉기1차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A2.I1",
+   "gloss": "x 는 1894년 3월 봉건체제 개혁을 위해 1차로 봉기하였다"
+  },
+  {
+   "name": "봉기2차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A2.I1",
+   "gloss": "x 는 1894년 9월 국권 수호를 위해 2차로 봉기하였다"
+  },
+  {
+   "name": "항일무장투쟁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A2.I1",
+   "gloss": "x 는 항일무장투쟁을 전개하였다"
+  },
+  {
+   "name": "유족",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "y",
+    "x"
+   ],
+   "def": "∃ p. 동학농민혁명참여자(p) ∧ 자녀손자녀(y,p)",
+   "src": "L009672.A2.I2",
+   "gloss": "y 는 참여자 x 의 자녀·손자녀·증손자녀·고손자녀이다"
+  },
+  {
+   "name": "자녀손자녀",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A2.I2",
+   "gloss": "y 는 x 의 자녀·손자녀·증손자녀·고손자녀이다"
+  },
+  {
+   "name": "위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A3.P1",
+   "gloss": "x 는 위원회의 위원이다"
+  },
+  {
+   "name": "심신장애",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A4.I1",
+   "gloss": "x 는 심신장애로 직무를 수행할 수 없게 되었다"
+  },
+  {
+   "name": "직무비위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A4.I2",
+   "gloss": "x 는 직무와 관련된 비위사실이 있다"
+  },
+  {
+   "name": "직위유지부적합",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009672.A4.I3",
+   "phrase": "직의 유지가 적합하지 아니하다고 인정되는 경우"
+  },
+  {
+   "name": "자진곤란의사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A4.I4",
+   "gloss": "x 는 스스로 직무 수행이 곤란하다는 의사를 밝혔다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A7",
+   "gloss": "x 는 이 법의 관계 기관"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A7",
+   "gloss": "x 는 동학농민혁명과 관련된 자료"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A7",
+   "gloss": "c 는 요청의 내용"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009672.A7",
+   "phrase": "특별한 사유"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "공무원아닌위원",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "위원회위원(x) ∧ ¬ 공무원(x)",
+   "src": "L009672.A11",
+   "gloss": "위원회의 위원 중 공무원이 아닌 자"
+  },
+  {
+   "name": "위탁업무종사임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A11",
+   "gloss": "x 는 문화체육관광부장관이 제10조에 따라 위탁한 업무에 종사하는 기념재단의 임직원"
+  },
+  {
+   "name": "의제공무원",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "공무원아닌위원(x) ∨ 위탁업무종사임직원(x)",
+   "src": "L009672.A11",
+   "gloss": "형법 적용에서 공무원으로 보는 자"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "유족인정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A5.P1",
+   "gloss": "x 는 유족으로 인정받으려는 사람"
+  },
+  {
+   "name": "관계서류",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009672.A5.P1",
+   "instrument": "대통령령",
+   "what": "유족 등록 신청 시 첨부할 관계 서류"
+  },
+  {
+   "name": "첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A5.P1",
+   "gloss": "x 가 서류 d 를 첨부함"
+  },
+  {
+   "name": "등록신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A5.P1",
+   "gloss": "사건 e 는 x 가 위원회에 유족 등록을 신청한 행위"
+  },
+  {
+   "name": "유족등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A5.P1",
+   "gloss": "c 는 유족 등록 내용"
+  },
+  {
+   "name": "등록신청접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A5.P2",
+   "gloss": "a 는 위원회가 등록 신청 c 를 받은 사건"
+  },
+  {
+   "name": "심의의결기한",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L009672.A5.P2",
+   "phrase": "등록 신청을 받은 연도의 다음 연도 12월 말까지",
+   "gloss": "사건 e 가 접수 a 의 다음 연도 12월 말까지 이루어짐"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A5.P2",
+   "gloss": "사건 e 는 위원회가 등록 신청 c 를 심의한 행위"
+  },
+  {
+   "name": "의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A5.P2",
+   "gloss": "사건 e 는 위원회가 등록 신청 c 를 의결한 행위"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "기념재단설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A9.P1",
+   "gloss": "사건 e 에서 행위자 x 가 기념재단 b 를 설립한다"
+  },
+  {
+   "name": "기념재단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A9.P1",
+   "gloss": "x 는 동학농민혁명 기념재단"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A9.P1",
+   "gloss": "사건 e 에서 주체 x 가 대상 y 에 인가를 한다"
+  },
+  {
+   "name": "법인성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A9.P2",
+   "gloss": "x 는 법인으로 성립한다"
+  },
+  {
+   "name": "임원두기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A9.P3",
+   "gloss": "재단 x 는 정관에 따라 임원 y 를 둔다"
+  },
+  {
+   "name": "직원두기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A9.P3",
+   "gloss": "재단 x 는 필요한 직원 y 를 둔다"
+  },
+  {
+   "name": "재단사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A9.P4",
+   "gloss": "재단 x 가 하는 제4항 각 호의 사업 y"
+  },
+  {
+   "name": "양여",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009672.A9.P5",
+   "gloss": "사건 e 에서 x 가 y 에게 z 를 무상 양여한다"
+  },
+  {
+   "name": "기념공원조성필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009672.A9.P5",
+   "phrase": "필요한 경우",
+   "gloss": "동학농민혁명 기념공원 조성을 위하여 필요한 경우"
+  },
+  {
+   "name": "양여대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A9.P5",
+   "gloss": "x 는 양여되는 국유재산 또는 공유재산(토지)"
+  },
+  {
+   "name": "용도폐지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A9.P5",
+   "gloss": "x 의 용도가 폐지된 상태"
+  },
+  {
+   "name": "양여계약",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009672.A9.P6",
+   "instrument": "계약",
+   "what": "양여의 내용·조건·절차를 관리청과 재단의 계약으로 정함"
+  },
+  {
+   "name": "경비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A9.P7",
+   "gloss": "행정주체 x 가 재단 y 에 경비를 지원한다"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009672.A9.P7",
+   "phrase": "예산의 범위에서",
+   "gloss": "예산의 범위 안에서"
+  },
+  {
+   "name": "재단법인규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A9.P8",
+   "gloss": "x 는 민법 중 재단법인에 관한 규정"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A1",
+   "gloss": "x 는 이 법이 달성하려는 목적"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "검증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A364",
+   "gloss": "x 는 검증"
+  },
+  {
+   "name": "유족등록신청인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A6",
+   "gloss": "x 는 유족 등록신청인"
+  },
+  {
+   "name": "참고인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A6",
+   "gloss": "x 는 참고인"
+  },
+  {
+   "name": "소관사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A6",
+   "gloss": "사항 c 는 위원회 x 의 소관 사항"
+  },
+  {
+   "name": "심의의결필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009672.A6",
+   "phrase": "필요한 경우에는",
+   "gloss": "위원회 x 가 사항 c 를 심의ㆍ의결하기 위하여 필요한 경우 (불확정 개념)"
+  },
+  {
+   "name": "진술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A6",
+   "gloss": "e 는 진술 행위"
+  },
+  {
+   "name": "검증행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A6",
+   "gloss": "e 는 검증 행위"
+  },
+  {
+   "name": "사실조사행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A6",
+   "gloss": "e 는 사실조사 행위"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "기념사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009672.A8",
+   "gloss": "e 는 사업 k 를 추진하는 사건 (애국애족정신 계승을 위한 사업)"
+  },
+  {
+   "name": "기념시설건립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A8.I1",
+   "gloss": "k 는 동학농민혁명 기념관·기념탑·기념공원 및 그 밖의 기념시설의 건립 사업"
+  },
+  {
+   "name": "학술연구교류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A8.I2",
+   "gloss": "k 는 동학농민혁명 관련 학술연구 및 교류 사업"
+  },
+  {
+   "name": "유적지정비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A8.I3",
+   "gloss": "k 는 동학농민혁명 유적지의 정비 사업"
+  },
+  {
+   "name": "명예회복사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009672.A8.I4",
+   "gloss": "k 는 동학농민혁명 참여자와 그 유족을 위한 명예회복 사업"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 동학농민혁명참여자(x) ↔ 농민중심혁명참여자(x) ∧ 봉기1차(x) ∧ 봉기2차(x) ∧ 항일무장투쟁(x)",
+   "tgt": "동학농민혁명 참여자",
+   "tgt_class": "right",
+   "obj": "동학농민혁명 참여자",
+   "obj_class": "rule",
+   "note": "병렬 1/2 — 정의문 앞부분 (1차 봉기 요건)",
+   "id": "A2.N1",
+   "src": "L009672.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 동학농민혁명참여자(x) ↔ 농민중심혁명참여자(x) ∧ 봉기2차(x) ∧ 항일무장투쟁(x)",
+   "tgt": "동학농민혁명 참여자",
+   "tgt_class": "right",
+   "obj": "동학농민혁명 참여자",
+   "obj_class": "rule",
+   "note": "병렬 2/2 — 정의문 뒷부분 (2차 봉기·항일무장투쟁 요건)",
+   "id": "A2.N2",
+   "src": "L009672.A2.I1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "장관(x)",
+   "cond": "위원회위원(y) ∧ (심신장애(y) ∨ 직무비위(y) ∨ 직위유지부적합(y) ∨ 자진곤란의사(y))",
+   "act": "∃ e. 해촉(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "위원회위원",
+   "obj_class": "body",
+   "note": "해임 또는 해촉 중 택일 가능; 해임을 해촉으로 대체하는 것은 원문에 명시되지 않음",
+   "id": "A4.N1",
+   "src": "L009672.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "위원회(x)",
+   "cond": "자료(y)",
+   "act": "∃ e c. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 관계기관(z) ∧ 대상(e,y) ∧ 내용(e,c)",
+   "tgt": "관계 기관에 자료의 열람ㆍ제공 등",
+   "tgt_class": "proceeding",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "z 는 관계 기관 중 하나; 수집 목적은 조건 자료(y) 에 흡수",
+   "id": "A7.N1",
+   "src": "L009672.A7"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "x",
+    "e"
+   ],
+   "subject": "관계기관(z)",
+   "cond": "위원회(x) ∧ ∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,z)",
+   "act": "¬특별한사유(e) → ∃ f. 따름(f) ∧ 행위자(f,z) ∧ 상대방(f,x)",
+   "tgt": "위원회의 요청",
+   "tgt_class": "proceeding",
+   "obj": "자료",
+   "obj_class": "record",
+   "exempt": "특별한사유(e)",
+   "note": "따르다 는 사건 술어로 처리; 따름 은 vocab 미선언이므로 추가 필요",
+   "id": "A7.N2",
+   "src": "L009672.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e",
+    "c"
+   ],
+   "subject": "유족인정(x)",
+   "cond": "관계서류(d) ∧ 첨부(x,d)",
+   "act": "∃ e c. 등록신청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 유족등록(c)",
+   "tgt": "유족 등록 신청",
+   "tgt_class": "proceeding",
+   "obj": "유족 등록",
+   "obj_class": "proceeding",
+   "note": "첨부 서류 d 는 대통령령 위임 사항",
+   "id": "A5.N1",
+   "src": "L009672.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "a",
+    "e",
+    "c"
+   ],
+   "subject": "위원회(a)",
+   "cond": "등록신청접수(a,c)",
+   "act": "∃ e. 심의(e) ∧ 행위자(e,a) ∧ 대상(e,c) ∧ 심의의결기한(e,a) ∧ 의결(e) ∧ 행위자(e,a) ∧ 대상(e,c)",
+   "tgt": "등록 신청",
+   "tgt_class": "proceeding",
+   "obj": "유족 등록 신청",
+   "obj_class": "proceeding",
+   "note": "심의와 의결을 함께 기한 내에 요구; 실제로는 두 사건을 각각 쓸 수 있음",
+   "id": "A5.N2",
+   "src": "L009672.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "행정주체(x)",
+   "cond": "인가(e,x)",
+   "act": "∃ b. 기념재단설립(e,x) ∧ 대상(e,b) ∧ 기념재단(b)",
+   "tgt": "기념재단",
+   "tgt_class": "body",
+   "obj": "기념재단",
+   "obj_class": "body",
+   "note": "인가 전제: 문화체육관광부 인가 필요",
+   "id": "A9.N1",
+   "src": "L009672.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "기념재단(x)",
+   "cond": "기념재단(x)",
+   "act": "법인성(x)",
+   "tgt": "법인",
+   "tgt_class": "body",
+   "obj": "기념재단",
+   "obj_class": "body",
+   "id": "A9.N2",
+   "src": "L009672.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기념재단(x)",
+   "cond": "기념재단(x)",
+   "act": "임원두기(x,y) ∨ 직원두기(x,y)",
+   "tgt": "임원 및 직원",
+   "tgt_class": "body",
+   "obj": "기념재단",
+   "obj_class": "body",
+   "note": "구체 사항은 정관으로 정함",
+   "id": "A9.N3",
+   "src": "L009672.A9.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기념재단(x)",
+   "cond": "⊤",
+   "act": "재단사업(x,y)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "기념재단",
+   "obj_class": "body",
+   "note": "각 호 사업 목록 선언적",
+   "id": "A9.N4",
+   "src": "L009672.A9.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "행정주체(x)",
+   "cond": "기념공원조성필요(x) ∧ 양여대상(z)",
+   "act": "∃ e. 양여(e,x,y,z) ∧ 기념재단(y)",
+   "tgt": "국유재산 또는 공유재산",
+   "tgt_class": "measure",
+   "obj": "국유재산·공유재산",
+   "obj_class": "measure",
+   "exempt": "⊥",
+   "note": "국유재산법·공유재산 관리법 규정에도 불구하고",
+   "id": "A9.N5",
+   "src": "L009672.A9.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정주체(x)",
+   "cond": "예산범위(x) ∧ ∃ z. 재단사업(y,z) ∧ 기념재단(y)",
+   "act": "경비지원(x,y)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "기념재단",
+   "obj_class": "body",
+   "id": "A9.N8",
+   "src": "L009672.A9.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b)",
+   "cond": "⊤",
+   "act": "목적(x)",
+   "tgt": "명예 회복",
+   "tgt_class": "right",
+   "obj": "동학농민혁명 참여자와 그 유족의 명예",
+   "obj_class": "right",
+   "note": "목적 선언 조문이므로 규범적 의무 없음; 하위 절(개혁, 기리다, 북돋우다)은 목적 내용을 나열한 것으로 보고 별도 규범으로 옮기지 않음",
+   "id": "A1.N1",
+   "src": "L009672.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "소관사항(c,x) ∧ 심의의결필요(x,c)",
+   "act": "∃ e. 진술(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y) ∧ 내용(e,c)",
+   "tgt": "진술",
+   "tgt_class": "act",
+   "obj": "유족 등록신청인 또는 참고인",
+   "obj_class": "person",
+   "alt": "∃ e. 검증행위(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "note": "진술 청취 허용. 검증·사실조사는 alt 로 분리 기술, 목록에는 사실조사행위 포함",
+   "id": "A6.N1",
+   "src": "L009672.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 기념사업(e) ∧ 행위자(e,x) ∧ 내용(e,k) ∧ (기념시설건립(k) ∨ 학술연구교류(k) ∨ 유적지정비(k) ∨ 명예회복사업(k))",
+   "tgt": "기념사업",
+   "tgt_class": "act",
+   "obj": "동학농민혁명 참여자",
+   "obj_class": "person",
+   "note": "각 호 사업 중 하나 이상 추진으로 해석; 목적(애국애족정신 계승)은 조건으로 두지 않음",
+   "id": "A8.N1",
+   "src": "L009672.A8"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A11",
+   "src": "L009672.A11",
+   "as": "공무원",
+   "who": "의제공무원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A127",
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L009672.A9.P5",
+   "src": "L009672",
+   "as": "용도폐지된 것",
+   "who": "양여대상(z)",
+   "scope": {
+    "uids": [
+     "L009672.A9.P5"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

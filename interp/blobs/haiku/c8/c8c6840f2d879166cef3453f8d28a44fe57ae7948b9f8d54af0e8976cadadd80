@@ -1,0 +1,2814 @@
+{
+ "law": "L010110",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "재단사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A7",
+   "gloss": "x 는 재단이 행하는 사업"
+  },
+  {
+   "name": "사업목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A7",
+   "gloss": "e 는 사업 x 가 목적으로 하는 보건의료수준 향상·국제협력 증진"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "재단",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010110.A3",
+   "gloss": "x 는 한국국제보건의료재단(이하 재단)이다",
+   "params": [
+    "x"
+   ],
+   "def": "한국국제보건의료재단(x)"
+  },
+  {
+   "name": "한국국제보건의료재단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A3",
+   "gloss": "x 는 한국국제보건의료재단이라는 기관"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "출연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A17.P1",
+   "gloss": "x 가 y 에 예산 범위 안에서 출연함"
+  },
+  {
+   "name": "재단설립운영경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A17.P1",
+   "gloss": "c 는 재단의 설립·운영에 소요되는 경비"
+  },
+  {
+   "name": "출연금교부사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A17.P2",
+   "gloss": "c 는 출연금의 교부·사용 등"
+  },
+  {
+   "name": "출연금교부사용사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "출연금의 교부·사용 등에 관하여 필요한 사항",
+   "src": "L010110.A17.P2"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "기탁금품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110",
+   "gloss": "x 는 자발적으로 기탁되는 금품"
+  },
+  {
+   "name": "사업목적부합",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "사업목적에 부합하는 범위",
+   "src": "L010110",
+   "gloss": "x 는 재단 사업목적에 부합하는 금품 또는 범위"
+  },
+  {
+   "name": "접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110",
+   "gloss": "x 가 금품 i 를 접수함"
+  },
+  {
+   "name": "기부금품접수절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기부금품의 접수절차 등 필요한 사항",
+   "src": "L010110"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A19",
+   "gloss": "c 는 사건 k 에 대해 보건복지부장관이 내린 승인"
+  },
+  {
+   "name": "차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A19",
+   "gloss": "e 는 사건 c 에 대한 자금 차입 행위"
+  },
+  {
+   "name": "자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A19",
+   "gloss": "x 는 사업을 위하여 필요한 자금"
+  },
+  {
+   "name": "필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한",
+   "gloss": "자금 i 가 사업 b 를 위하여 필요하다는 불확정 판단"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "재단설립필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010110.A20.P1",
+   "phrase": "재단의 설립과 운영을 위하여 필요한 때"
+  },
+  {
+   "name": "재단운영필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010110.A20.P2",
+   "phrase": "재단의 운영을 위하여 필요한 경우"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001598.A2.I1",
+   "gloss": "국유재산법 정의어"
+  },
+  {
+   "name": "물품",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001595.A2.P1",
+   "gloss": "물품관리법 정의어"
+  },
+  {
+   "name": "무상대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A20.P1",
+   "gloss": "c 를 대상으로 한 무상 대부 행위 e"
+  },
+  {
+   "name": "무상사용수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A20.P1",
+   "gloss": "c 를 재단이 무상으로 사용·수익하게 하는 행위"
+  },
+  {
+   "name": "무상양여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A20.P2",
+   "gloss": "c 를 재단에 무상으로 양여하는 행위"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "예산안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A54",
+   "gloss": "x 는 예산안"
+  },
+  {
+   "name": "사업계획예산안작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A22.P1",
+   "gloss": "x 가 사업연도 사업계획과 예산안 y 를 작성함"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A22.P1",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "승인된사업계획예산안",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A22.P1",
+   "gloss": "사건 e 로 보건복지부장관이 사업계획·예산안 c 를 승인함"
+  },
+  {
+   "name": "사업계획예산안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A22.P1",
+   "gloss": "x 는 사업계획 또는 예산안"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A22.P1",
+   "gloss": "사건 e 로 x 가 사업계획·예산안 y 를 변경함"
+  },
+  {
+   "name": "중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A22.P2",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "사전협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A22.P2",
+   "gloss": "사건 e 로 x 가 y 와 미리 협의함"
+  },
+  {
+   "name": "승인또는변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A22.P2",
+   "gloss": "사건 e 로 x 가 사업계획·예산안 y 를 승인하거나 변경함"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사업계획·예산안 작성 방법"
+  },
+  {
+   "name": "변경의사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A22.P1",
+   "gloss": "x 가 사업계획·예산안 y 를 변경하고자 함"
+  },
+  {
+   "name": "사업연도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A23",
+   "gloss": "s 는 재단의 사업연도 k"
+  },
+  {
+   "name": "결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A23",
+   "gloss": "d 는 세입세출결산서"
+  },
+  {
+   "name": "사업성과보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A23",
+   "gloss": "d 는 사업성과보고서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A23",
+   "gloss": "사건 e 로 재단 x 가 문서 d 를 작성함"
+  },
+  {
+   "name": "연도말후2월말일",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010110.A23",
+   "phrase": "다음 사업연도 2월 말일까지",
+   "gloss": "사건 e 가 사업연도 k 의 다음 사업연도 2월 말일 이전에 있음"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "피성년후견인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A10",
+   "gloss": "x 는 성년후견개시의 심판을 받은 사람"
+  },
+  {
+   "name": "피한정후견인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A13",
+   "gloss": "x 는 한정후견개시의 심판을 받은 사람"
+  },
+  {
+   "name": "후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피후견인 y 의 후견인"
+  },
+  {
+   "name": "성년후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피성년후견인 y 의 성년후견인"
+  },
+  {
+   "name": "한정후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A959_2",
+   "gloss": "x 는 피한정후견인 y 의 한정후견인"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "집행유예",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A62",
+   "gloss": "x 는 형의 집행유예"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A9",
+   "gloss": "x 는 재단의 임원 자격을 가진 자"
+  },
+  {
+   "name": "재단임원결격",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010110.A9",
+   "params": [
+    "x"
+   ],
+   "def": "피성년후견인(x) ∨ 피한정후견인(x) ∨ 파산자(x) ∨ 실형결격(x) ∨ 집행유예중(x) ∨ 자격상실정지(x)",
+   "gloss": "x 는 재단 임원이 될 수 없는 결격자"
+  },
+  {
+   "name": "파산자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A9.I2",
+   "gloss": "x 는 파산선고를 받고 복권되지 아니한 자"
+  },
+  {
+   "name": "실형결격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A9.I3",
+   "gloss": "x 는 금고 이상 실형 선고를 받고 집행 종료 또는 면제 후 3년이 경과되지 아니한 자"
+  },
+  {
+   "name": "집행유예중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A9.I4",
+   "gloss": "x 는 금고 이상 형의 집행유예 선고를 받고 그 유예기간 중에 있는 자"
+  },
+  {
+   "name": "자격상실정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A9.I5",
+   "gloss": "x 는 법원 판결 또는 다른 법률에 의해 자격이 상실 또는 정지된 자"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "불법행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 고의·과실로 인한 위법행위로 타인에게 손해를 가한 행위"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "퇴임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A25.P1",
+   "gloss": "x 가 임원직에서 당연히 물러남"
+  },
+  {
+   "name": "결격사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A9",
+   "gloss": "x 가 y 에 해당하는 임원 결격사유"
+  },
+  {
+   "name": "해임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A25.P2",
+   "gloss": "x 가 y 를 해임함"
+  },
+  {
+   "name": "이사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A25.P2",
+   "gloss": "x 는 재단의 이사장"
+  },
+  {
+   "name": "건의",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010110.A25.P3",
+   "gloss": "사건 e 에서 x 가 y 의 해임을 z 에게 건의"
+  },
+  {
+   "name": "허위보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A25.P2.I2",
+   "gloss": "사건 e 에서 x 가 y 에 관한 허위 보고"
+  },
+  {
+   "name": "허위자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A25.P2.I2",
+   "gloss": "x 가 허위 자료 y 를 제출"
+  },
+  {
+   "name": "재단명예훼손",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A25.P2.I3",
+   "gloss": "x 의 행위로 재단 명예가 훼손됨 (고의 또는 중과실)"
+  },
+  {
+   "name": "재산상손해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A25.P2.I3",
+   "gloss": "x 의 행위로 재단에 재산상 손해"
+  },
+  {
+   "name": "불법행위발견",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010110.A25.P2.I1",
+   "phrase": "현저한 불법행위 또는 회계부정 등이 발견된 때"
+  },
+  {
+   "name": "명령불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A25.P2.I4",
+   "gloss": "x 가 장관의 명령 y 를 이행하지 않음"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010110.A25.P2.I4",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "당연직이사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A25.P4",
+   "gloss": "x 는 제8조제4항의 당연직 이사"
+  },
+  {
+   "name": "제2항해당",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010110.A25.P3",
+   "params": [
+    "x"
+   ],
+   "def": "∃ i. 이사장(x) ∧ (불법행위발견(i) ∨ 허위보고(x,i) ∨ 재단명예훼손(x,i) ∨ 명령불이행(x,i))"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A4.P1",
+   "gloss": "x 는 성립한 재단"
+  },
+  {
+   "name": "주된사무소소재지등기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A4.P1",
+   "gloss": "x 는 재단 y 가 주된 사무소 소재지에서 한 설립등기"
+  },
+  {
+   "name": "설립등기사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A4.P2",
+   "gloss": "x 는 y 에 대한 설립등기사항"
+  },
+  {
+   "name": "설립등기외등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A4.P3",
+   "gloss": "x 는 설립등기 외의 등기"
+  },
+  {
+   "name": "민법재단법인등기규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001706.A43",
+   "src": "L010110.A4.P3",
+   "gloss": "x 는 민법 중 재단법인의 등기에 관한 규정"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "사무소소재지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A5.P1",
+   "gloss": "x 는 재단의 주된 사무소의 소재지"
+  },
+  {
+   "name": "지부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A5.P2",
+   "gloss": "x 는 재단의 지부 (국내ㆍ외)"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A5.P2",
+   "gloss": "사건 e 는 재단이 지부를 설치하는 행위"
+  },
+  {
+   "name": "정관으로정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "정관",
+   "what": "재단 주된 사무소 소재지",
+   "src": "L010110.A5.P1",
+   "gloss": "정관이 정하는 사항"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "정관기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A6.P1",
+   "gloss": "x 가 정관에 사항 y 를 기재함"
+  },
+  {
+   "name": "정관변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A6.P2",
+   "gloss": "x 가 정관을 변경하고자 함 (사건 e)"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A6.P2",
+   "gloss": "사건 e 에 대해 보건복지부장관 인가를 받음"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A10.P1",
+   "gloss": "x 가 재단 y 를 대표한다"
+  },
+  {
+   "name": "통할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A10.P1",
+   "gloss": "x 가 재단 업무 y 를 통할한다"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A10.P1",
+   "gloss": "x 가 소속 직원 y 를 지휘·감독한다"
+  },
+  {
+   "name": "재단회계감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A10.P2",
+   "gloss": "x 가 재단의 회계·업무집행·재산상황 y 를 감사한다"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A10.P2",
+   "gloss": "사건 e: 행위자가 결과 c 를 상대방에게 보고한다"
+  },
+  {
+   "name": "재단이사회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A10.P2",
+   "gloss": "x 는 재단의 이사회"
+  },
+  {
+   "name": "재단직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A11",
+   "gloss": "x 는 재단의 직원"
+  },
+  {
+   "name": "영리업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A11",
+   "gloss": "y 는 직무 외 영리를 목적으로 하는 업무"
+  },
+  {
+   "name": "종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A11",
+   "gloss": "x 가 업무 y 에 종사함"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A11",
+   "gloss": "이사장이 x 에게 직무 겸직을 허가함"
+  },
+  {
+   "name": "겸직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A11",
+   "gloss": "x 가 직무 y 를 겸함"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A11",
+   "gloss": "y 는 재단 직원의 직무"
+  },
+  {
+   "name": "임면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A13",
+   "gloss": "x 가 y 를 임면(임명 또는 면직)한다. 원문은 정관이 정하는 바에 따라 이사장이 직원을 임면한다는 선언이다"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A13",
+   "gloss": "x 는 재단의 직원이다"
+  },
+  {
+   "name": "재단업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A14",
+   "gloss": "x 는 재단의 업무이다"
+  },
+  {
+   "name": "사무총장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A14",
+   "gloss": "x 는 재단의 사무총장이다"
+  },
+  {
+   "name": "기구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A14",
+   "gloss": "x 는 재단에 필요한 기구이다"
+  },
+  {
+   "name": "재단처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A14",
+   "gloss": "재단 x 가 업무 y 를 처리한다"
+  },
+  {
+   "name": "재단설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A14",
+   "gloss": "재단 x 가 개체 y 를 둔다"
+  },
+  {
+   "name": "파견인력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A15_2",
+   "gloss": "x 는 재단이 개발도상국가 등에 파견한 직원"
+  },
+  {
+   "name": "개발도상국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A15_2",
+   "gloss": "x 는 개발도상국가 등 외국"
+  },
+  {
+   "name": "파견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A15_2",
+   "gloss": "사건 e: 재단이 직원 x 를 외국에 파견함"
+  },
+  {
+   "name": "사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A15_2",
+   "gloss": "사건 e: 직원 x 가 제7조제1호·제2호 사업 b 를 수행함"
+  },
+  {
+   "name": "안전원활수행",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "안전하고 원활하게 수행할 수 있도록",
+   "src": "L010110.A15_2",
+   "gloss": "사업 b 가 안전하고 원활하게 수행될 수 있는 상태"
+  },
+  {
+   "name": "행정적지원",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한 행정적 지원",
+   "src": "L010110.A15_2",
+   "gloss": "개체 b 에 필요한 행정적 지원이 있음"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A15_2",
+   "gloss": "x 는 관계 행정기관의 장"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A15_2",
+   "gloss": "사건 e: 주체가 상대 기관과 사안 b 에 관하여 협의함"
+  },
+  {
+   "name": "재원운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A16",
+   "gloss": "x 가 재원 c 로 운영한다"
+  },
+  {
+   "name": "출연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A16",
+   "gloss": "c 는 정부의 출연금"
+  },
+  {
+   "name": "보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A16",
+   "gloss": "c 는 정부의 보조금"
+  },
+  {
+   "name": "기부금품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A18",
+   "gloss": "c 는 제18조에 따른 기부금품"
+  },
+  {
+   "name": "차입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A19",
+   "gloss": "c 는 제19조에 따른 차입금"
+  },
+  {
+   "name": "수입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A16",
+   "gloss": "c 는 그 밖의 수입금"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A21",
+   "gloss": "x 는 정부의 회계연도"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A21",
+   "gloss": "x 는 y 에 따른다"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A26",
+   "gloss": "사람 x 가 직무 과정에서 정보 i 를 알게 된 상태"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A26",
+   "gloss": "x 가 직무상 알게 된 비밀인 정보 i"
+  },
+  {
+   "name": "재단임직원",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010110.A3",
+   "gloss": "재단의 임원·직원 또는 그 직에 있었던 자"
+  },
+  {
+   "name": "누설",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010110.A26",
+   "gloss": "행위 e 로 x 가 정보 i 를 제3자 y 에게 알림"
+  },
+  {
+   "name": "재단아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A27",
+   "gloss": "이 법에 따른 재단이 아닌 자"
+  },
+  {
+   "name": "명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A27",
+   "gloss": "한국국제보건의료재단 또는 이와 유사한 명칭"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A27",
+   "gloss": "사건 e 에서 명칭 c 를 사용한다"
+  },
+  {
+   "name": "준용규정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A28",
+   "gloss": "c 는 재단에 대해 민법 재단법인 규정 중 이 법에 없는 것으로서 준용되는 규정"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "재단임원직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A29",
+   "gloss": "x 는 한국국제보건의료재단의 임원 또는 직원이다"
+  },
+  {
+   "name": "형법적용대상공무원의제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A29",
+   "gloss": "x 는 형법 제129조 내지 제132조의 적용에서 공무원으로 본다"
+  },
+  {
+   "name": "위반자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A30",
+   "gloss": "x 는 제26조의 규정을 위반한 자"
+  },
+  {
+   "name": "제26조위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A30",
+   "gloss": "x 가 사건 i 에서 제26조의 비밀엄수 의무를 위반함"
+  },
+  {
+   "name": "재외동포",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010110.A2.I1",
+   "params": [
+    "x"
+   ],
+   "def": "재외동포정의(x)",
+   "gloss": "x 는 재외동포"
+  },
+  {
+   "name": "재외동포정의",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001999.A2",
+   "see": "재외동포의 출입국과 법적 지위에 관한 법률 제2조",
+   "gloss": "외부 정의를 빌려 쓴 재외동포 개념"
+  },
+  {
+   "name": "외국인근로자등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010110.A2.I2",
+   "params": [
+    "x"
+   ],
+   "def": "국적없음(x) ∧ 국내사업장근로(x)",
+   "gloss": "x 는 외국인근로자등"
+  },
+  {
+   "name": "국적없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A2.I2",
+   "gloss": "x 는 대한민국 국적을 가지지 아니함"
+  },
+  {
+   "name": "국내사업장근로",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A2.I2",
+   "gloss": "x 는 국내 사업장에서 근로를 제공하고 있음"
+  },
+  {
+   "name": "그밖의자",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010110.A2.I2",
+   "instrument": "대통령령",
+   "what": "외국인근로자등에 해당하는 그 밖의 자의 범위",
+   "gloss": "대통령령이 정하는 그 밖의 자"
+  },
+  {
+   "name": "인도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A188",
+   "gloss": "x 는 물건의 인도 (동산 물권양도의 효력요건)"
+  },
+  {
+   "name": "재단설립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A1",
+   "gloss": "x 는 한국국제보건의료재단을 설립하는 행위"
+  },
+  {
+   "name": "보건의료지원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A1",
+   "gloss": "x 는 보건의료지원사업"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A1",
+   "gloss": "x 가 사업 y 를 수행함"
+  },
+  {
+   "name": "외국",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A1",
+   "gloss": "x 는 외국 (개발도상국가를 비롯한)"
+  },
+  {
+   "name": "북한",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010110.A1",
+   "params": [
+    "x"
+   ],
+   "def": "군사분계선이북지역(x)",
+   "gloss": "이 법에서 북한이라 함"
+  },
+  {
+   "name": "군사분계선이북지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A1",
+   "gloss": "x 는 군사분계선 이북지역"
+  },
+  {
+   "name": "국제협력증진",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "국제협력 증진",
+   "src": "L010110.A1",
+   "gloss": "목적 개념 (불확정 개념)"
+  },
+  {
+   "name": "인도주의실현",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "인도주의의 실현",
+   "src": "L010110.A1",
+   "gloss": "목적 개념 (불확정 개념)"
+  },
+  {
+   "name": "기여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A1",
+   "gloss": "사건 e 가 목적 c 에 기여함"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "지도감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A24.P1",
+   "gloss": "사건 e 에서 x 가 y(재단)를 지도·감독함"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하는 경우",
+   "src": "L010110.A24.P2"
+  },
+  {
+   "name": "보고대상사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A24.P3",
+   "gloss": "y 는 재단의 업무·회계·재산에 관한 필요 사항"
+  },
+  {
+   "name": "자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A24.P3",
+   "gloss": "사건 e 에서 x 가 재단에게 자료 제출을 명함"
+  },
+  {
+   "name": "장부서류물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A24.P4",
+   "gloss": "x 는 재단의 장부·서류 그 밖의 물건"
+  },
+  {
+   "name": "소속공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A24.P4",
+   "gloss": "y 는 x 에 소속된 공무원"
+  },
+  {
+   "name": "검사실시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010110.A24.P4",
+   "gloss": "사건 e 에서 공무원 y 가 물건 z 를 검사함"
+  },
+  {
+   "name": "권한증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A24.P4",
+   "gloss": "y 는 공무원 x 의 권한을 표시하는 증표"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A24.P4",
+   "gloss": "x 는 관계인"
+  },
+  {
+   "name": "위반인정",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "위반된다고 인정하는 때",
+   "src": "L010110.A24.P5"
+  },
+  {
+   "name": "시정조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A24.P5",
+   "gloss": "사건 e 에서 x 가 재단에게 시정 등 필요한 조치를 명함"
+  },
+  {
+   "name": "법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110",
+   "gloss": "x 는 이 법(한국국제보건의료재단법)의 규정"
+  },
+  {
+   "name": "정관규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A24.P5",
+   "gloss": "x 는 재단의 정관"
+  },
+  {
+   "name": "중요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A12.P1",
+   "gloss": "x 는 재단 업무에 관한 중요사항"
+  },
+  {
+   "name": "심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A12.P1",
+   "gloss": "사건 e 로 이사회 x 가 사항 y 를 심의·의결함"
+  },
+  {
+   "name": "이사회설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A12.P1",
+   "gloss": "재단이 이사회를 둠"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A12.P2",
+   "gloss": "x 는 y 로 구성됨 (이사회는 이사장 및 이사로 구성)"
+  },
+  {
+   "name": "소집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A12.P3",
+   "gloss": "사건 e 로 x 가 이사회 y 를 소집함"
+  },
+  {
+   "name": "의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A12.P3",
+   "gloss": "x 가 y 의 의장이 됨"
+  },
+  {
+   "name": "재적이사삼분의일이상요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A12.P4",
+   "gloss": "재적이사 3분의 1 이상이 회의목적을 명시하여 소집을 요구한 상태 (x 는 이사회 y 소집 요구)"
+  },
+  {
+   "name": "출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A12.P5",
+   "gloss": "사건 e 로 x 가 이사회 y 에 출석함"
+  },
+  {
+   "name": "의견진술",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A12.P5",
+   "gloss": "사건 e 로 x 가 사항 y 에 관해 의견을 진술함"
+  },
+  {
+   "name": "재적이사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A12.P4",
+   "gloss": "x 는 재적이사 (재단 이사회의 정원 전체 이사)"
+  },
+  {
+   "name": "회의목적명시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A12.P4",
+   "gloss": "사건 e 로 요구자 x 가 회의목적 y 를 명시함"
+  },
+  {
+   "name": "재단임원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010110.A8",
+   "gloss": "x 는 재단의 임원(이사장·이사·감사)이다",
+   "params": [
+    "x"
+   ],
+   "def": "이사장(x) ∨ 이사(x) ∨ 감사(x)"
+  },
+  {
+   "name": "1차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A8",
+   "gloss": "x 는 1차 임기(연임 전 첫 임기)이다"
+  },
+  {
+   "name": "설립목적달성필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010110.A15.P1",
+   "phrase": "그 설립목적을 달성하기 위하여 특히 필요한 때",
+   "gloss": "x 는 재단의 설립목적 달성을 위하여 특히 필요한 때"
+  },
+  {
+   "name": "파견요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A15.P1",
+   "gloss": "e 는 재단이 국가기관에 공무원 파견을 요청하는 사건"
+  },
+  {
+   "name": "파견요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A15.P2",
+   "gloss": "e 는 기관의 장 x 가 파견요청을 받은 사건"
+  },
+  {
+   "name": "공무원파견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A15.P2",
+   "gloss": "e 는 기관의 장 x 가 소속 공무원 y 를 재단에 파견하는 사건"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010110.A31.P1",
+   "gloss": "x 는 과태료 제재"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010110.A31.P2",
+   "gloss": "사건 e 로 주체 x 가 대상 y 에 과태료를 부과·징수함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "∀ y. 재단사업(y) → 사업목적(y,x)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "목적 달성을 위한 사업 선언이며 목록 각 호가 세부 사업을 구체화함",
+   "id": "A7.N1",
+   "src": "L010110.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "한국국제보건의료재단(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "법인격",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "법인으로 한다 — 법인격 부여 선언, 행위 아닌 지위 창설",
+   "id": "A3.N1",
+   "src": "L010110.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "재단설립운영경비(c)",
+   "act": "∃ e. 출연(e) ∧ 행위자(e,x) ∧ 상대방(e,재단) ∧ 내용(e,c)",
+   "tgt": "재단의 설립·운영 경비",
+   "tgt_class": "money",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "예산의 범위 안에서; 재단 상대방은 본문상 명시 안 됨 — 재단 개체 기호 필요",
+   "id": "A17.N1",
+   "src": "L010110.A17.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "재단(x)",
+   "cond": "기탁금품(i) ∧ 사업목적부합(i)",
+   "act": "접수(x,i)",
+   "tgt": "기부금품",
+   "tgt_class": "money",
+   "obj": "기부금품",
+   "obj_class": "money",
+   "note": "자발적 기탁 요건은 기탁금품 술어에 포함",
+   "id": "A18.N1",
+   "src": "L010110.A18.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "b",
+    "e",
+    "c",
+    "k"
+   ],
+   "subject": "재단(x)",
+   "cond": "승인(k,x) ∧ 재단사업(b) ∧ 자금(i) ∧ 필요(i,b)",
+   "act": "∃ e c. 차입(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "자금 차입",
+   "obj_class": "act",
+   "exempt": "⊥",
+   "note": "차입 상대방(국제기구·외국정부·외국인)은 괄호 안 예시이므로 상대방 제한으로 두지 않음",
+   "id": "A19.N1",
+   "src": "L010110.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "정부(x)",
+   "cond": "재단설립필요(a) ∧ 행위자(a,x) ∧ 국유재산(c) ∨ 물품(c)",
+   "act": "∃ e. 무상대부(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,재단) ∨ 무상사용수익(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,재단)",
+   "tgt": "국유재산과 물품",
+   "tgt_class": "measure",
+   "obj": "국유재산",
+   "obj_class": "act",
+   "exempt": "⊥",
+   "note": "「국유재산법」·「물품관리법」 규정 배제(overrides)",
+   "id": "A20.N1",
+   "src": "L010110.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "국가(x)",
+   "cond": "재단운영필요(a) ∧ 행위자(a,x) ∧ 물품(c)",
+   "act": "∃ e. 무상양여(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,재단)",
+   "tgt": "물품",
+   "tgt_class": "measure",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "「물품관리법」 규정 배제(overrides)",
+   "id": "A20.N2",
+   "src": "L010110.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ y. 사업계획예산안(p) ∧ 사업계획예산안작성(x,p) ∧ 대통령령정함(p)",
+   "act": "∃ e. 승인된사업계획예산안(e,p) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "사업계획과 예산안",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "보건복지부장관의 승인을 얻는 것으로 해석; 승인 주체 기술은 행위자 역할로 표현",
+   "id": "A22.N1",
+   "src": "L010110.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "재단(x)",
+   "cond": "변경의사(x,p)",
+   "act": "⊤",
+   "tgt": "변경",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "N1 과 같은 절차를 따른다는 준용 선언",
+   "id": "A22.N2",
+   "src": "L010110.A22.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "g",
+    "k",
+    "p"
+   ],
+   "subject": "보건복지부장관(g)",
+   "cond": "승인또는변경(g,p) ∧ 사업계획예산안(p)",
+   "act": "∃ e z. 사전협의(e,g) ∧ 상대방(e,z) ∧ 중앙행정기관장(z) ∧ 대상(e,p)",
+   "tgt": "관계 중앙행정기관의 장과 협의",
+   "tgt_class": "proceeding",
+   "obj": "사업계획과 예산안",
+   "obj_class": "record",
+   "note": "제1항의 승인·변경을 가리키는 참조를 변수 g, p 로 묶음",
+   "id": "A22.N3",
+   "src": "L010110.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "k"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ s. 사업연도(k,s) ∧ 결산서(d) ∨ 사업성과보고서(d)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,d) ∧ 보건복지부장관(y) ∧ 연도말후2월말일(e,k)",
+   "tgt": "세입세출결산서 및 사업성과보고서",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "제출 술어가 어휘에 없어 act 에 원시 사건으로 표현. 제출 술어 추가 필요",
+   "id": "A23.N1",
+   "src": "L010110.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단임원결격(x)",
+   "cond": "⊤",
+   "act": "¬ 임원(x)",
+   "tgt": "재단의 임원",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "결격사유 나열 선언; 실질은 vocab 정의로 표현",
+   "id": "A9.N1",
+   "src": "L010110.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "임원(x)",
+   "cond": "∃ i. 결격사유(x,i)",
+   "act": "퇴임(x)",
+   "tgt": "임원직",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "당연 퇴임: 자동 효과 — constitutive 가 더 정확할 수 있음",
+   "id": "A25.N1",
+   "src": "L010110.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "대통령(x)",
+   "cond": "이사장(y) ∧ 제2항해당(y)",
+   "act": "해임(x,y)",
+   "tgt": "이사장",
+   "tgt_class": "body",
+   "obj": "이사장",
+   "obj_class": "body",
+   "id": "A25.N2",
+   "src": "L010110.A25.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "이사장(y) ∧ 제2항해당(y)",
+   "act": "∃ e. 건의(e,x,y,z) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "이사장 해임 건의",
+   "tgt_class": "proceeding",
+   "obj": "이사장",
+   "obj_class": "body",
+   "note": "z 는 대통령 (상대방 역할 인자)",
+   "id": "A25.N3",
+   "src": "L010110.A25.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "임원(y) ∧ ¬이사장(y) ∧ ¬당연직이사(y) ∧ 제2항해당(y)",
+   "act": "해임(x,y)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "id": "A25.N4",
+   "src": "L010110.A25.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "주된사무소소재지등기(e,x)",
+   "act": "성립(x)",
+   "tgt": "재단",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A4.N1",
+   "src": "L010110.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "rule",
+   "vars": [
+    "x"
+   ],
+   "subject": "설립등기외등기(x)",
+   "cond": "⊤",
+   "act": "민법재단법인등기규정(x)",
+   "tgt": "민법 규정",
+   "tgt_class": "rule",
+   "obj": "등기",
+   "obj_class": "record",
+   "note": "준용: 등기 대상에 맞게 필요한 읽기 변경",
+   "id": "A4.N2",
+   "src": "L010110.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "사무소소재지(x)",
+   "tgt": "주된 사무소 소재지",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "정관으로 정하는 위임 사항 (정관정함)",
+   "id": "A5.N1",
+   "src": "L010110.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "필요(x) ∧ 지부(i)",
+   "act": "∃ b. 보건복지부장관(b) ∧ 승인(e,b) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지부",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "alt": "⊥",
+   "note": "보건복지부장관 승인이 전제 조건",
+   "id": "A5.N2",
+   "src": "L010110.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 목적(y)",
+   "tgt": "목적",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "재단의 정관에는 다음 각 호의 사항 기재",
+   "id": "A6.N1",
+   "src": "L010110.A6.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 명칭(y)",
+   "tgt": "명칭",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N2",
+   "src": "L010110.A6.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 주된사무소및지부(y)",
+   "tgt": "주된 사무소 및 지부에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N3",
+   "src": "L010110.A6.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 사업(y)",
+   "tgt": "사업에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L010110.A6.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 재산회계(y)",
+   "tgt": "재산 및 회계에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N5",
+   "src": "L010110.A6.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 임원직원(y)",
+   "tgt": "임원 및 직원에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N6",
+   "src": "L010110.A6.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 이사회(y)",
+   "tgt": "이사회에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N7",
+   "src": "L010110.A6.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 정관변경사항(y)",
+   "tgt": "정관의 변경에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N8",
+   "src": "L010110.A6.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 내부규정(y)",
+   "tgt": "내부규정의 제정 및 개폐에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N9",
+   "src": "L010110.A6.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x)",
+   "act": "정관기재(x,y) ∧ 사항(y) ∧ 공고(y)",
+   "tgt": "공고에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N10",
+   "src": "L010110.A6.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "정관변경(e,x)",
+   "act": "∃ b. 보건복지부장관(b) ∧ 인가(e,b)",
+   "tgt": "보건복지부장관의 인가",
+   "tgt_class": "measure",
+   "obj": "정관 변경",
+   "obj_class": "record",
+   "note": "정관을 변경하고자 할 때 인가 필요",
+   "id": "A6.N11",
+   "src": "L010110.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x) ∧ 재단(y)",
+   "cond": "⊤",
+   "act": "대표(x,y)",
+   "tgt": "재단",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A10.N1",
+   "src": "L010110.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x) ∧ 재단(y)",
+   "cond": "⊤",
+   "act": "통할(x,y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A10.N2",
+   "src": "L010110.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x) ∧ 직원(y)",
+   "cond": "⊤",
+   "act": "지휘감독(x,y)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A10.N3",
+   "src": "L010110.A10.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "감사(x) ∧ 재단(y)",
+   "cond": "⊤",
+   "act": "재단회계감사(x,y)",
+   "tgt": "재산상황",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A10.N4",
+   "src": "L010110.A10.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "감사(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 보고(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 상대방(e,재단이사회) ∧ 상대방(e,보건복지부장관)",
+   "tgt": "결과",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A10.N5",
+   "src": "L010110.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단직원(x)",
+   "cond": "영리업무(y)",
+   "act": "종사(x,y)",
+   "tgt": "영리를 목적으로 하는 업무",
+   "tgt_class": "act",
+   "obj": "재단의 직원",
+   "obj_class": "body",
+   "note": "직무 외 조건은 cond 에 흡수됨",
+   "id": "A11.N1",
+   "src": "L010110.A11"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단직원(x) ∧ 직무(y)",
+   "cond": "¬ 허가(z,x)",
+   "act": "겸직(x,y)",
+   "tgt": "다른 직무",
+   "tgt_class": "act",
+   "obj": "재단의 직원",
+   "obj_class": "body",
+   "note": "허가 주체 이사장은 z 로 두고 허가 존재 부정으로 기술",
+   "id": "A11.N2",
+   "src": "L010110.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "직원(y) ∧ 정관(정관,재단) ∧ 정관이정하는바에따름(x,y)",
+   "act": "임면(x,y)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "정관이 정하는 바에 따라라는 제한을 정관이정하는바에따름 술어로 옮겼다. 정관 기호는 어휘 목록의 기본 어휘 정관(2)을 쓰려면 정관(정관,재단) 대신 어휘에 맞춰 조정이 필요할 수 있다.",
+   "id": "A13.N1",
+   "src": "L010110.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단업무(y) ∧ 재단처리(x,y)",
+   "act": "∃ z. 사무총장(z) ∧ 재단설치(x,z) ∧ ∃ w. 직원(w) ∧ 재단설치(x,w) ∧ ∃ v. 기구(v) ∧ 재단설치(x,v)",
+   "tgt": "사무총장 1인과 직원 및 기구",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "재단의 업무 처리를 목적으로 하는 설치 규정이며, 사무총장은 1인으로 명시됨",
+   "id": "A14.N1",
+   "src": "L010110.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "b"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "재단(y) ∧ ∃ e1 b1. 파견(e1) ∧ 행위자(e1,y) ∧ 상대방(e1,z) ∧ 대상(e1,b1) ∧ 파견인력(z) ∧ 개발도상국가(z) ∧ 사업수행(b1,z)",
+   "act": "∃ e2 z. 관계행정기관장(z) ∧ 협의(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,z) ∧ 대상(e2,b) ∧ 행정적지원(b,z)",
+   "tgt": "행정적 지원",
+   "tgt_class": "measure",
+   "obj": "파견인력의 사업수행",
+   "obj_class": "act",
+   "note": "재단·직원 관계와 협의 대상 사업의 결속은 암묵적. 제7조제1호·제2호 사업은 사업수행 술어로 대체",
+   "id": "A15_2.N1",
+   "src": "L010110.A15_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "재원운영(x,c) ∧ (출연금(c) ∨ 보조금(c) ∨ 기부금품(c) ∨ 차입금(c) ∨ 수입금(c))",
+   "tgt": "운영재원",
+   "tgt_class": "money",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "재단은 열거된 재원으로 운영한다는 선언; 원문 '그 밖의 수입금'의 범위는 미정",
+   "id": "A16.N1",
+   "src": "L010110.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "∃ p q. 사업연도(p) ∧ 대상(e,p) ∧ 따름(p,q) ∧ 회계연도(q) ∧ 정부(q)",
+   "tgt": "사업연도",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A21.N1",
+   "src": "L010110.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "y"
+   ],
+   "subject": "재단임직원(x)",
+   "cond": "비밀(i) ∧ 직무상알게됨(x,i)",
+   "act": "∃ e y. 누설(e,x,i) ∧ 상대방(e,y) ∧ 내용(e,i)",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "note": "누설의 상대 y 는 비밀을 알아서는 안 되는 자로 한정되지 않음(원문 그대로)",
+   "id": "A26.N1",
+   "src": "L010110.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "재단아님(x)",
+   "cond": "명칭(c) ∧ 명칭사용(e,c) ∧ 행위자(e,x)",
+   "act": "⊥",
+   "tgt": "명칭",
+   "tgt_class": "act",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "명칭 사용 자체가 금지 행위; act 를 ⊥ 로 두고 cond 가 위반 사건을 기술",
+   "id": "A27.N1",
+   "src": "L010110.A27"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "¬ 이법규정(x)",
+   "act": "∀ c. 준용규정(c,x) → 재단법인(x)",
+   "tgt": "민법 재단법인 규정",
+   "tgt_class": "rule",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "민법 중 재단법인에 관한 규정을 준용한다. 구체적 적용 방식은 원문에 없음",
+   "id": "A28.N1",
+   "src": "L010110.A28"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "재외동포(x) ↔ 재외동포정의(x)",
+   "tgt": "재외동포",
+   "tgt_class": "rule",
+   "obj": "재외동포",
+   "obj_class": "rule",
+   "note": "재외동포의 정의를 외부 법령에 위임",
+   "id": "A2.N1",
+   "src": "L010110.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "외국인근로자등(x) ↔ (국적없음(x) ∧ 국내사업장근로(x)) ∨ 그밖의자(x)",
+   "tgt": "외국인근로자등",
+   "tgt_class": "person",
+   "obj": "외국인근로자등",
+   "obj_class": "personal_data",
+   "id": "A2.N2",
+   "src": "L010110.A2.I2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b)",
+   "cond": "⊤",
+   "act": "∃ f. 재단설립(f) ∧ 대상(f,x)",
+   "tgt": "한국국제보건의료재단",
+   "tgt_class": "body",
+   "obj": "한국국제보건의료재단",
+   "obj_class": "body",
+   "note": "목적 선언 부분은 declaration 이나 슬롯 단일성상 constitutive 로 둠",
+   "id": "A1.N1",
+   "src": "L010110.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "재단(y)",
+   "act": "∃ e. 지도감독(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "재단",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A24.N1",
+   "src": "L010110.A24.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "z"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "∃ e. 사업수행(e,b) ∧ 필요인정(x,e)",
+   "act": "∃ e2. 중앙행정기관장(z) ∧ 협의(e2,z) ∧ 행위자(e2,x)",
+   "tgt": "관계 중앙행정기관의 장",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "제7조 사업수행에 대한 지도·감독과 관련된 경우로 한정; 미리 협의",
+   "id": "A24.N2",
+   "src": "L010110.A24.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "d"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "재단(y) ∧ 보고대상사항(d,y)",
+   "act": "∃ e. 자료제출(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,d)",
+   "tgt": "업무·회계·재산 사항 및 자료",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A24.N3",
+   "src": "L010110.A24.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "w"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "재단(y) ∧ 장부서류물건(z) ∧ 소속공무원(w) ∧ 소속(w,x)",
+   "act": "∃ e. 검사실시(e,w,z) ∧ 행위자(e,x)",
+   "tgt": "장부·서류 그 밖의 물건",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A24.N4",
+   "src": "L010110.A24.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "w",
+    "z",
+    "y",
+    "c"
+   ],
+   "subject": "소속공무원(w)",
+   "cond": "∃ e. 검사실시(e,w,z) ∧ 권한증표(c,w)",
+   "act": "∃ e. 행위자(e,w) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "검사를 하는 경우에 한정",
+   "id": "A24.N5",
+   "src": "L010110.A24.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "위반인정(x,y) ∧ (정관규정(y) ∨ 법(y))",
+   "act": "∃ e. 시정조치(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "시정 등 필요한 조치",
+   "tgt_class": "measure",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A24.N6",
+   "src": "L010110.A24.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "∃ e. 이사회설치(e) ∧ 행위자(e,x) ∧ 대상(e,중요사항)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "심의·의결 대상 중요사항에 관한 기관 설치",
+   "id": "A12.N1",
+   "src": "L010110.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "구성(x,이사장) ∧ 구성(x,이사)",
+   "tgt": "이사장 및 이사",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A12.N2",
+   "src": "L010110.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "이사회(y)",
+   "act": "∃ e. 소집(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ ∃ f. 의장(f) ∧ 행위자(f,x) ∧ 대상(f,y)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A12.N3",
+   "src": "L010110.A12.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "이사장(x)",
+   "cond": "재적이사삼분의일이상요구(y,z) ∧ 회의목적명시(y,z)",
+   "act": "∃ e. 소집(e) ∧ 행위자(e,x) ∧ 대상(e,z)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A12.N4",
+   "src": "L010110.A12.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "감사(x)",
+   "cond": "이사회(y)",
+   "act": "∃ e. 출석(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ ∃ f. 의견진술(f) ∧ 행위자(f,x)",
+   "tgt": "의견",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A12.N5",
+   "src": "L010110.A12.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "∃ n. 이사장(n) ∧ 재단임원(n) ∧ 대상(e,n)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "재단임원",
+   "obj_class": "body",
+   "note": "이사장 1인을 포함한 15인 이내 이사와 감사 1인을 둔다",
+   "id": "A8.N1",
+   "src": "L010110.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단임원(x)",
+   "cond": "이사장(x) ∨ 사무총장(x)",
+   "act": "비상근(x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "재단임원",
+   "obj_class": "body",
+   "note": "이사장 및 사무총장을 겸임하는 이사를 제외한 임원은 비상근",
+   "id": "A8.N2",
+   "src": "L010110.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(y)",
+   "cond": "제청(y,x)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,대통령) ∧ 대상(e,x) ∧ 내용(e,이사장)",
+   "tgt": "이사장",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A8.N3",
+   "src": "L010110.A8.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단이사(x)",
+   "cond": "¬당연직이사(x) ∧ 추천(y,x)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,보건복지부장관) ∧ 대상(e,x)",
+   "tgt": "이사",
+   "tgt_class": "body",
+   "obj": "재단임원",
+   "obj_class": "body",
+   "exempt": "당연직이사(x)",
+   "note": "대통령령이 정하는 5인 이내 당연직 이사는 제외",
+   "id": "A8.N4",
+   "src": "L010110.A8.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "재단이사(y) ∧ 동의(이사회,x)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,사무총장)",
+   "tgt": "사무총장",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "id": "A8.N5",
+   "src": "L010110.A8.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 내용(e,감사)",
+   "tgt": "감사",
+   "tgt_class": "body",
+   "obj": "재단임원",
+   "obj_class": "body",
+   "id": "A8.N6",
+   "src": "L010110.A8.P6"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단임원(x)",
+   "cond": "이사장(x) ∨ 재단이사(x)",
+   "act": "기간(x,3년)",
+   "tgt": "임기",
+   "tgt_class": "record",
+   "obj": "재단임원",
+   "obj_class": "body",
+   "note": "병렬 1/2: 이사장 및 이사의 임기는 3년",
+   "id": "A8.N7",
+   "src": "L010110.A8.P7"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단임원(x)",
+   "cond": "이사장(x) ∨ 재단이사(x)",
+   "act": "∃ e. 연임(e) ∧ 행위자(e,x)",
+   "tgt": "연임",
+   "tgt_class": "act",
+   "obj": "재단임원",
+   "obj_class": "body",
+   "note": "병렬 2/2: 이사장 및 이사는 연임할 수 있다",
+   "id": "A8.N8",
+   "src": "L010110.A8.P7"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "감사(x)",
+   "cond": "∃ b. 1차(b) ∧ 기간(x,3년)",
+   "act": "∃ e. 연임(e) ∧ 행위자(e,x)",
+   "tgt": "연임",
+   "tgt_class": "act",
+   "obj": "재단임원",
+   "obj_class": "body",
+   "note": "감사 임기 3년, 1차에 한하여 연임 가능",
+   "id": "A8.N9",
+   "src": "L010110.A8.P8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "설립목적달성필요(x) ∧ ∃ b. 보건복지부장관(b)",
+   "act": "∃ e. 파견요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,y)",
+   "tgt": "공무원의 파견",
+   "tgt_class": "proceeding",
+   "obj": "공무원",
+   "obj_class": "body",
+   "note": "보건복지부장관을 거치는 절차는 조건 설명으로만 두고 act 에 반영하지 않음",
+   "id": "A15.N1",
+   "src": "L010110.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "∃ b. 기관의장(b) ∧ 기관의장(x) ∧ 파견요청받음(x,e)",
+   "cond": "∃ e0. 파견요청받음(x,e0)",
+   "act": "∃ e. 공무원파견(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y)",
+   "tgt": "소속 공무원",
+   "tgt_class": "body",
+   "obj": "공무원",
+   "obj_class": "body",
+   "note": "x 는 제1항에 따라 파견요청을 받은 기관의 장",
+   "id": "A15.N2",
+   "src": "L010110.A15.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A30.N1",
+   "src": "L010110.A30",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "위반자(x)",
+   "trigger": "@breach[L010110.A26.N1](x,i,k,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  },
+  {
+   "id": "A31.P1",
+   "src": "L010110.A31.P1",
+   "sort": "과태료",
+   "imposer": "보건복지부장관",
+   "mandatory": true,
+   "subject": "위반자(x)",
+   "trigger": "@breach[A27.N1](x,i,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A29",
+   "src": "L010110.A29",
+   "as": "공무원",
+   "who": "재단임원직원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

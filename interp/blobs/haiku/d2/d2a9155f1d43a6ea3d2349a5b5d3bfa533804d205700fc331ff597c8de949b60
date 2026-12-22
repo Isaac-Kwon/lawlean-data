@@ -1,0 +1,2605 @@
+{
+ "law": "L000317",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "신고제조자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000317.A6_2.P1",
+   "gloss": "x 는 제5조의2에 따른 신고를 한 자",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 신고(e) ∧ 행위자(e,x)"
+  },
+  {
+   "name": "보안관리계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A6_2.P1",
+   "gloss": "d 는 사건 e 의 대상이 되는 생물작용제등 보안관리계획 문서"
+  },
+  {
+   "name": "보호구역설정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A6_2.P1",
+   "gloss": "p 는 생물작용제등 보안 유지를 위한 보호구역 설정 등의 내용을 포함하는 보안관리계획 d 의 한 부분"
+  },
+  {
+   "name": "보안관리계획실행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A6_2.P1",
+   "gloss": "x 가 보안관리계획 d 를 실행하는 것을 권고 대상자가 수행해야 함을 뜻하는 행위 내용"
+  },
+  {
+   "name": "보안관리계획내용",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000317.A6_2.P2",
+   "instrument": "산업통상부령",
+   "what": "보안관리계획의 내용, 작성 요령과 그 밖에 필요한 사항",
+   "gloss": "산업통상부령이 정할 보안관리계획의 내용과 작성 요령"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "생물작용제등",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000317.A5_2.P1",
+   "gloss": "x 는 화학무기ㆍ생물무기의 금지 등에 관한 법률의 생물작용제등"
+  },
+  {
+   "name": "보유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A13_2.P1",
+   "gloss": "x 가 개체 y 를 보유한다"
+  },
+  {
+   "name": "보유량신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A13_2.P1",
+   "gloss": "e 는 사건 k 에 관한 보유량과 보유 경위 등의 신고다"
+  },
+  {
+   "name": "산업통상부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A13_2.P1",
+   "gloss": "x 는 산업통상부장관"
+  },
+  {
+   "name": "신고내용절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000317.A13_2.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 신고의 내용과 절차 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "상속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A997",
+   "gloss": "x 는 상속 (사망으로 개시)"
+  },
+  {
+   "name": "상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A1000",
+   "gloss": "x 는 상속 y 의 상속인"
+  },
+  {
+   "name": "합병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A174",
+   "gloss": "x 는 회사의 합병"
+  },
+  {
+   "name": "신고제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A7.P1",
+   "gloss": "사건 e 로 자 x 가 사실을 산업통상부장관에게 신고함"
+  },
+  {
+   "name": "지위승계자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A7.P1",
+   "gloss": "x 는 허가제조자 또는 신고제조자의 지위를 승계하려는 자로서 사건 e 의 사유 k 에 해당함"
+  },
+  {
+   "name": "승계사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A7.P1.I1",
+   "gloss": "k 는 사건 e 의 원인이 되는 상속·양도·합병 사유 중 하나"
+  },
+  {
+   "name": "신고기한내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A7.P1",
+   "gloss": "사건 e 가 사유 발생일 k 부터 30일 이내에 이루어짐"
+  },
+  {
+   "name": "신고수리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A7.P2",
+   "gloss": "사건 e 로 산업통상부장관이 신고 a 를 수리함"
+  },
+  {
+   "name": "결격사유해당",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000317.A6 결격사유",
+   "src": "L000317.A7.P2",
+   "gloss": "x 는 제6조 각 호의 결격사유에 해당함"
+  },
+  {
+   "name": "지위승계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A7.P3",
+   "gloss": "사건 e 로 x 가 사유 k 일자부로 종전 허가·신고제조자의 지위를 승계함"
+  },
+  {
+   "name": "신고수리됨",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A7.P3",
+   "gloss": "신고 a 가 수리되었음"
+  },
+  {
+   "name": "승계상대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A7.P3",
+   "gloss": "x 는 상속인·양수인 또는 합병 후 존속·설립 법인"
+  },
+  {
+   "name": "산업통상부령정함",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "산업통상부령",
+   "what": "신고의 방법·절차",
+   "src": "L000317.A7.P1"
+  },
+  {
+   "name": "폐지신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A9.P1",
+   "gloss": "x 가 사건 e 로 1종화학물질 또는 생물작용제등의 제조를 폐지하겠다고 미리 신고한다"
+  },
+  {
+   "name": "허가제조자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000317.A5.P4",
+   "see": "L000317.A5.P4",
+   "gloss": "제5조제1항에 따른 1종화학물질 제조허가를 받은 자"
+  },
+  {
+   "name": "제조폐지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A9.P1",
+   "gloss": "x 가 대상 i(1종화학물질 또는 생물작용제등)의 제조를 폐지하려 한다"
+  },
+  {
+   "name": "제조허가효력상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A9.P2",
+   "gloss": "사건 e 로 제5조제1항 제조허가가 효력을 잃는다 (x 는 허가 보유자)"
+  },
+  {
+   "name": "제조신고효력상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A9.P2",
+   "gloss": "사건 e 로 제5조의2제1항 제조신고가 효력을 잃는다 (x 는 신고 보유자)"
+  },
+  {
+   "name": "1종화학물질",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A2",
+   "gloss": "개체 i 가 1종화학물질이다"
+  },
+  {
+   "name": "보안관리계획작성제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A6_3.P1",
+   "gloss": "x 가 사건 e 로 보안관리계획을 작성·제출하는 행위"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A6_3.P1",
+   "gloss": "x 가 사건 e 로 필요한 지원을 하는 행위"
+  },
+  {
+   "name": "권고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A6_2.P1",
+   "gloss": "사건 e 가 제6조의2제1항에 따른 권고"
+  },
+  {
+   "name": "지원대상기준절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000317.A6_3.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 지원의 대상·기준·절차와 그 밖에 필요한 사항"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "정기검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A18_2.P1",
+   "gloss": "x 는 정기적으로 실시하는 검사"
+  },
+  {
+   "name": "수시검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A18_2.P1",
+   "gloss": "x 는 수시로 실시하는 검사"
+  },
+  {
+   "name": "신고의무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A18_2.P1.I2",
+   "gloss": "x 는 제13조의2에 따라 신고할 의무가 있는 자"
+  },
+  {
+   "name": "제조시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A18_2.P1.I1",
+   "gloss": "x 는 생물작용제등의 제조시설"
+  },
+  {
+   "name": "제조현황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A18_2.P1.I1",
+   "gloss": "x 는 생물작용제등의 제조 현황"
+  },
+  {
+   "name": "보유관리현황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A18_2.P1.I2",
+   "gloss": "x 는 생물작용제등의 보유 및 관리 현황"
+  },
+  {
+   "name": "계획대로실행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A18_2.P3.I1",
+   "gloss": "x 는 보안관리계획을 그 계획대로 실행하는 자"
+  },
+  {
+   "name": "정기검사실적우수",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "최근 2년 동안의 정기검사 및 수시검사의 실적이 우수한",
+   "gloss": "x 는 최근 2년 동안 정기검사·수시검사 실적이 우수한 자"
+  },
+  {
+   "name": "대통령령정함자",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "정기검사 면제 대상자",
+   "gloss": "x 는 대통령령으로 정하는 자"
+  },
+  {
+   "name": "정기검사기간",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "2년의 범위에서 정기검사 주기",
+   "gloss": "x 는 대통령령으로 정하는 정기검사 기간"
+  },
+  {
+   "name": "검사기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "정기검사·수시검사의 대상·기준과 그 밖에 검사에 필요한 사항",
+   "gloss": "x 는 검사 대상·기준 및 필요 사항"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "국립연구시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A19",
+   "gloss": "x 는 화학무기·생물무기로부터 국민의 생명과 신체를 보호할 목적으로 설치한 국립 연구시설(정부출연연구기관 포함)"
+  },
+  {
+   "name": "지정기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000317.A19",
+   "instrument": "대통령령",
+   "what": "제19조의 적용을 받는 국립 연구시설로 정하는 기관"
+  },
+  {
+   "name": "일정량이하",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000317.A19",
+   "instrument": "대통령령",
+   "what": "허가 없이 1종화학물질을 제조할 수 있는 일정량"
+  },
+  {
+   "name": "제조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A2.I10",
+   "gloss": "행위자 x 가 물질 i 를 제조하는 사건"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A5.P1",
+   "gloss": "e 는 제5조제1항에 따른 허가 사건"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A5_2.P1",
+   "gloss": "e 는 제5조의2에 따른 제조신고 사건"
+  },
+  {
+   "name": "제조목적보호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A19",
+   "gloss": "x 가 i 를 제조하는 목적이 화학·생물무기로부터 국민의 생명과 신체를 보호하는 것"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "대응물질",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A19_2.P1",
+   "gloss": "c 는 특정화학물질 또는 생물작용제등의 피해를 최소화할 수 있는 대응 화학물질·생물물질"
+  },
+  {
+   "name": "필요지원",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000317.A19_2.P1",
+   "phrase": "필요한 지원",
+   "gloss": "x 가 대응물질 연구·개발·보급을 위해 지원하는 것이 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "연구개발보급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A19_2.P1",
+   "gloss": "사건 e 가 대응물질의 연구·개발 및 보급 활동임"
+  },
+  {
+   "name": "지원대상기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000317.A19_2.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 지원의 대상·기준과 그 밖에 필요한 사항"
+  },
+  {
+   "name": "국제의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A1",
+   "gloss": "x 는 화학무기·생물무기 금지에 관해 국제적으로 부담하는 의무"
+  },
+  {
+   "name": "협약시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A1",
+   "gloss": "사건 e 는 협약 c 의 시행 행위"
+  },
+  {
+   "name": "제조금지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A1",
+   "gloss": "대상 y 의 제조를 금지하는 규정 (화학무기·생물무기)"
+  },
+  {
+   "name": "규제목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A1",
+   "gloss": "사건 e 는 대상 y 의 제조·수출입 규제라는 목적 행위"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A4",
+   "gloss": "x 가 y 를 대표한다"
+  },
+  {
+   "name": "협력교섭업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A4",
+   "gloss": "x 가 국제기구·협약당사국과 협력 및 교섭하는 업무를 담당한다"
+  },
+  {
+   "name": "외교부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A4",
+   "gloss": "x 는 외교부장관"
+  },
+  {
+   "name": "화학무기금지협약이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A4",
+   "gloss": "사건 e 가 화학무기금지협약 또는 생물무기금지협약의 이행과 관련된다"
+  },
+  {
+   "name": "생물무기금지협약",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000317.A4",
+   "gloss": "세균무기(생물무기) 및 독소무기의 개발ㆍ생산 및 비축의 금지와 그 폐기에 관한 협약",
+   "see": "L000317.A4"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "권한행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P1",
+   "gloss": "x 가 사건 e 에서 권한을 행사한다"
+  },
+  {
+   "name": "책임부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P1",
+   "gloss": "x 가 대상 y 에 대하여 책임을 진다"
+  },
+  {
+   "name": "보호조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P2",
+   "gloss": "x 가 정보 y 를 보호하기 위한 조치를 취한다"
+  },
+  {
+   "name": "사찰대상외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A17.P2",
+   "gloss": "개체 i 가 화학무기금지협약상 국제사찰 대상이 아니다"
+  },
+  {
+   "name": "질문통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P3",
+   "gloss": "사건 k 의 질문 내용 c 가 사찰 목적과 함께 통보되었다"
+  },
+  {
+   "name": "목적무관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P3",
+   "gloss": "질문 c 가 통보된 사찰 목적과 관련이 없다"
+  },
+  {
+   "name": "재서면질문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P3",
+   "gloss": "사찰단장이 같은 내용의 질문 c 를 서면으로 다시 제시한다"
+  },
+  {
+   "name": "해명자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P3",
+   "gloss": "자료 y 는 답변 거부를 뒷받침하는 해명 자료이다"
+  },
+  {
+   "name": "사찰거부방해기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P4",
+   "gloss": "x 가 사건 k 에서 국제사찰을 거부ㆍ방해ㆍ기피한다"
+  },
+  {
+   "name": "사찰협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P4",
+   "gloss": "x 가 사건 k 에서 사찰이 원활히 이루어지도록 협조한다"
+  },
+  {
+   "name": "답변",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P3",
+   "gloss": "사건 e 는 사찰관 질문에 대한 답변이다"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A17.P3",
+   "gloss": "x 가 자료 y 를 제출한다"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A20",
+   "gloss": "x 는 이 법 시행 등과 관련해 알게 된 비밀"
+  },
+  {
+   "name": "비밀을알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A20",
+   "gloss": "x 가 사건 k 로 비밀 i 를 알게 됨"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A20",
+   "gloss": "x 가 사건 e 로 대상 i 를 목적 외에 사용함"
+  },
+  {
+   "name": "다른목적",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000317.A20",
+   "phrase": "다른 목적",
+   "gloss": "이 법 시행·의무 이행 목적이 아닌 목적"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "청문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A22",
+   "gloss": "x 가 사건 e 를 위해 청문을 실시하는 행위"
+  },
+  {
+   "name": "허가취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8",
+   "gloss": "x 가 y 의 허가를 취소하는 처분"
+  },
+  {
+   "name": "폐쇄명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8_2",
+   "gloss": "x 가 y 의 제조시설 폐쇄를 명하는 처분"
+  },
+  {
+   "name": "청문사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000317.A22",
+   "phrase": "처분 사건의 대상",
+   "gloss": "사건 e 가 제8조·제8조의2 처분의 대상인지 여부"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "미수범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A25",
+   "gloss": "x 는 실행에 착수하여 결과가 발생하지 아니한 범죄"
+  },
+  {
+   "name": "대표자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A29",
+   "gloss": "x 는 법인의 대표자"
+  },
+  {
+   "name": "사용인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A29",
+   "gloss": "x 는 법인 또는 개인의 사용인"
+  },
+  {
+   "name": "종업원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A29",
+   "gloss": "x 는 법인 또는 개인의 종업원"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A29",
+   "gloss": "행위 e 가 사람 x 의 법인 또는 개인의 업무에 관하여 이루어진 행위"
+  },
+  {
+   "name": "위반행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A29",
+   "gloss": "e 는 제25조제1항(미수범 포함) 또는 제26조부터 제28조까지의 어느 하나에 해당하는 위반행위"
+  },
+  {
+   "name": "행위자처벌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A29",
+   "gloss": "위반행위 e 의 행위자를 벌함"
+  },
+  {
+   "name": "방지주의감독",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000317.A29",
+   "phrase": "위반행위를 방지하기 위하여 해당 업무에 관하여 상당한 주의와 감독을 게을리하지 아니한 경우",
+   "gloss": "법인 또는 개인 x 가 위반행위 e 를 방지하기 위해 상당한 주의와 감독을 다한 상태"
+  },
+  {
+   "name": "생물작용제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A2.I8",
+   "gloss": "x 는 생물작용제로 대통령령으로 정하는 미생물 또는 바이러스"
+  },
+  {
+   "name": "독소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A2.I9",
+   "gloss": "x 는 독소로 대통령령으로 정하는 생물체 유래 물질"
+  },
+  {
+   "name": "제조목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A5_2.P1",
+   "gloss": "c 는 물질 i 제조의 목적"
+  },
+  {
+   "name": "제조량",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A5_2.P1",
+   "gloss": "c 는 물질 i 의 제조량 등"
+  },
+  {
+   "name": "적합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A5_2.P2",
+   "gloss": "x 는 이 법에 적합함"
+  },
+  {
+   "name": "변경신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A5_2.P1",
+   "gloss": "e 는 신고 사항을 변경하는 신고 사건"
+  },
+  {
+   "name": "신고사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A5_2.P1",
+   "gloss": "c 는 사건 e 의 신고 내용"
+  },
+  {
+   "name": "신고내용검토",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000317.A5_2.P2",
+   "phrase": "그 내용을 검토",
+   "gloss": "사건 e 로 신고 내용 k 를 검토"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A23.P1",
+   "gloss": "x 는 산업통상부장관 및 주무관청의 권한"
+  },
+  {
+   "name": "일부위임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A23.P1",
+   "gloss": "사건 e: 권한 y 의 일부를 특별시장·광역시장·도지사·특별자치도지사 z 에게 위임"
+  },
+  {
+   "name": "특별시장광역시장도지사특별자치도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A23.P1",
+   "gloss": "x 는 특별시장·광역시장·도지사 또는 특별자치도지사"
+  },
+  {
+   "name": "위탁가능업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A23.P2",
+   "gloss": "x 는 제6조의3·제13조·제13조의2에 따른 위탁 대상 업무"
+  },
+  {
+   "name": "전문법인단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A23.P2",
+   "gloss": "x 는 화학무기·생물무기에 전문성을 갖춘 화학산업 또는 생물산업 관련 법인이나 단체"
+  },
+  {
+   "name": "위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000317.A23.P2",
+   "gloss": "사건 e: 업무 y 를 단체 z 에 위탁"
+  },
+  {
+   "name": "경비지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000317.A23.P3",
+   "gloss": "사건 e: 위탁받은 단체 z 에 업무 y 와 관련된 필요 경비를 전부 또는 일부 지원"
+  },
+  {
+   "name": "위탁받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A23.P3",
+   "gloss": "단체 z 가 업무 y 를 위탁받았다"
+  },
+  {
+   "name": "필요경비",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L000317.A23.P3",
+   "gloss": "필요한 경비 (원)"
+  },
+  {
+   "name": "필요범위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A23.P3",
+   "gloss": "x 는 지원이 필요한 범위 안에 있다"
+  },
+  {
+   "name": "보고명령",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000317.A23.P4",
+   "gloss": "사건 e: 권한 위임받은 지방자치단체장 또는 업무 위탁받은 법인·단체 z 에게 필요한 보고를 하도록 명령"
+  },
+  {
+   "name": "권한위임받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A23.P4",
+   "gloss": "지방자치단체장 z 가 권한 y 를 위임받았다"
+  },
+  {
+   "name": "필요보고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A23.P4",
+   "gloss": "x 는 필요한 보고"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "권한 일부 위임의 방법·범위 (제1항), 업무 위탁의 방법 (제2항)",
+   "src": "L000317.A23.P1"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "제조허가취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8.P1",
+   "gloss": "산업통상부장관이 사건 e 로 허가제조자 y 의 제5조제1항 제조허가를 취소하는 처분"
+  },
+  {
+   "name": "제조정지명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8.P1",
+   "gloss": "사건 e 는 산업통상부장관이 허가제조자 y 에게 제조행위의 전부 또는 일부 정지를 명하는 처분"
+  },
+  {
+   "name": "제조정지기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8.P1",
+   "gloss": "기간 e 는 제조정지명령에서 정한 3개월 이내의 정지 기간"
+  },
+  {
+   "name": "취소사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8.P1",
+   "gloss": "사유 k 는 허가제조자 y 에 대해 허가취소 또는 제조정지명령을 할 수 있는 제1호부터 제19호까지의 사유 중 하나"
+  },
+  {
+   "name": "필수취소사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8.P1",
+   "gloss": "사유 k 는 허가제조자 y 에 대해 허가를 반드시 취소해야 하는 제1호·제4호·제18호·제19호 사유 중 하나"
+  },
+  {
+   "name": "상속개시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8.P2",
+   "gloss": "사건 a 로 허가제조자 y 의 상속이 개시됨"
+  },
+  {
+   "name": "법인임원결격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8.P2.I2",
+   "gloss": "사건 a 로 법인 y 가 제6조제6호에 해당하게 됨"
+  },
+  {
+   "name": "제1항적용배제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8.P2",
+   "gloss": "사건 a 로부터 3개월 동안 제8조제1항이 적용되지 않는 상태"
+  },
+  {
+   "name": "사찰실시계획통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A15.P1",
+   "gloss": "c 는 외교부장관이 국제기구 y 로부터 통보받은 사찰실시계획"
+  },
+  {
+   "name": "사찰통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A15.P1",
+   "gloss": "사건 e 로 사찰실시계획에 관한 사실을 주무관청에 알림"
+  },
+  {
+   "name": "사찰사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A15.P1",
+   "gloss": "c 는 사찰실시계획에 관한 사실"
+  },
+  {
+   "name": "사찰조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A15.P2",
+   "gloss": "사건 e 로 사찰 실시에 필요한 조치를 함"
+  },
+  {
+   "name": "협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A15.P3",
+   "gloss": "사건 e 로 관계 행정기관의 장 또는 지방자치단체의 장에게 협조를 요청함"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A15.P3",
+   "gloss": "x 는 관계 행정기관의 장"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A15.P3",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000317.A15.P3",
+   "phrase": "특별한 사유"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A15.P3",
+   "gloss": "사건 e 로 x 가 협조요청에 따른다"
+  },
+  {
+   "name": "즉시",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000317.A15.P1",
+   "phrase": "즉시"
+  },
+  {
+   "name": "주무관청",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000317.A14.P2",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x)"
+  },
+  {
+   "name": "국제기구",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000317.A2.I13",
+   "params": [
+    "x"
+   ],
+   "def": "국제기구(x)"
+  },
+  {
+   "name": "폐기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A10.P1",
+   "gloss": "x 가 i 를 폐기한다"
+  },
+  {
+   "name": "수출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A11.P1",
+   "gloss": "x 가 i 를 수출한다"
+  },
+  {
+   "name": "수입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A12.P1",
+   "gloss": "x 가 i 를 수입한다"
+  },
+  {
+   "name": "행정감독조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A18.P2",
+   "gloss": "i 는 행정감독상 필요한 조치이다"
+  },
+  {
+   "name": "거부방해기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A18.P2",
+   "gloss": "x 가 조치 i 를 거부·방해하거나 기피한다"
+  },
+  {
+   "name": "신고하지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A5_2.P1",
+   "gloss": "x 가 i 에 대해 신고하지 않았다"
+  },
+  {
+   "name": "폐기하지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A10.P1",
+   "gloss": "x 가 i 를 기한 내 폐기하지 않았다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "수입허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A12.P1",
+   "gloss": "x 가 개체 i 에 대해 산업통상부장관의 수입허가를 받는다"
+  },
+  {
+   "name": "수입허가요건",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000317.A12.P1",
+   "instrument": "대통령령",
+   "what": "수입 목적과 수입국 등에 관한 요건"
+  },
+  {
+   "name": "허가변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A12.P1",
+   "gloss": "x 가 허가받은 사항을 변경하려 한다"
+  },
+  {
+   "name": "수입신고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000317.A12.P2",
+   "gloss": "사건 e 로 x 가 물질 i 의 인수를 산업통상부장관에게 미리 신고한다"
+  },
+  {
+   "name": "인수신고방법절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000317.A12.P2",
+   "instrument": "대통령령",
+   "what": "인수 신고의 방법과 절차"
+  },
+  {
+   "name": "인수예외",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000317.A12.P2",
+   "instrument": "대통령령",
+   "what": "수입 목적과 수입량 등을 고려한 40일 전 신고 면제 경우"
+  },
+  {
+   "name": "인수40일전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A12.P2",
+   "gloss": "사건 e 가 인수 40일 전까지 이루어진다"
+  },
+  {
+   "name": "제1종화학물질",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000317.A2.I5"
+  },
+  {
+   "name": "2종화학물질",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000317.A2"
+  },
+  {
+   "name": "화학무기금지협약당사국",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000317.A2.I1.S1"
+  },
+  {
+   "name": "출처국가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A12.P5",
+   "gloss": "물질 i 의 수입 출처가 국가 c 이다"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A12.P3",
+   "gloss": "x 는 외교부장관·국방부장관·관계 중앙행정기관의 장"
+  },
+  {
+   "name": "허가간주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A12.P6",
+   "gloss": "x 의 생물작용제등 i 는 제1항 허가를 받은 것으로 본다"
+  },
+  {
+   "name": "허가통보",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000317.A12.P7",
+   "gloss": "사건 e 에서 y 가 허가 내용을 산업통상부장관에게 통보한다"
+  },
+  {
+   "name": "폐기사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A10.P1",
+   "gloss": "사건 k 가 i 에 대해 제1항 각 호의 폐기 사유에 해당한다"
+  },
+  {
+   "name": "폐기사유발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A10.P2",
+   "gloss": "사건 k 로 x 에게 폐기 사유가 발생한다"
+  },
+  {
+   "name": "제조수량초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A10.P1.I3",
+   "gloss": "x 가 i 를 허가받은 제조수량을 초과하여 제조하였다"
+  },
+  {
+   "name": "허가취소처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8",
+   "gloss": "x 가 사건 k 로 제조허가 취소처분을 받았다"
+  },
+  {
+   "name": "제조폐지신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A9.P1",
+   "gloss": "x 가 사건 k 로 제조폐지 신고를 하였다"
+  },
+  {
+   "name": "폐기대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A10.P1",
+   "gloss": "i 는 폐기 대상이다"
+  },
+  {
+   "name": "양도",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000317.A10.P2",
+   "gloss": "x 가 사건 e 로 i 를 y 에게 양도한다"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A10.P2",
+   "gloss": "사건 e 로 산업통상부장관의 승인을 받았다"
+  },
+  {
+   "name": "폐기방법명령",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000317.A10.P5",
+   "gloss": "사건 e 로 x 가 y 에게 폐기방법 c 를 명한다"
+  },
+  {
+   "name": "폐기방법협의",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000317.A10.P5",
+   "gloss": "사건 e 로 x 와 y 가 폐기방법에 관해 협의한다"
+  },
+  {
+   "name": "환경위해우려없음",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "국민의 건강과 환경에 해를 끼칠 우려가 없는",
+   "src": "L000317.A10.P5"
+  },
+  {
+   "name": "적절한폐기방법",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "적절한 폐기방법",
+   "src": "L000317.A10.P5"
+  },
+  {
+   "name": "3개월이내",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "3개월 이내에",
+   "src": "L000317.A10.P1"
+  },
+  {
+   "name": "폐기의무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A10.P2",
+   "gloss": "x 는 폐기의무자 (제1항에 따라 폐기하여야 하는 자)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "권한행사필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000317.A18.P3",
+   "phrase": "권한을 행사하는 데에 필요한 경우",
+   "gloss": "x 는 제1항 권한 행사에 필요한 경우"
+  },
+  {
+   "name": "위반사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A8_2.P1",
+   "gloss": "x 가 제8조의2제1항 각 호 중 하나에 해당하는 사유가 있음"
+  },
+  {
+   "name": "제조폐쇄명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000317.A8_2.P1",
+   "gloss": "사건 e 로 산업통상부장관이 신고제조자 y 에게 제조시설의 폐쇄를 명함"
+  },
+  {
+   "name": "정지기간3개월이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A8_2.P1",
+   "gloss": "제조정지기간이 3개월 이내의 기간임"
+  },
+  {
+   "name": "제조정지명령상습",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000317.A8_2.P1.I17",
+   "gloss": "x 가 최근 1년간 2회의 제조정지명령을 받음"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "신고제조자(y) ∧ 생물작용제등(i) ∧ 보안관리계획(d,y)",
+   "act": "∃ e c. 권고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 보안관리계획실행(c,d)",
+   "tgt": "보안관리계획",
+   "tgt_class": "record",
+   "obj": "신고제조자",
+   "obj_class": "body",
+   "alt": "⊥",
+   "note": "작성ㆍ제출 권고와 실행 권고를 하나의 권고 사건으로 묶음; 상대방 y 는 제5조의2에 따른 신고를 한 자",
+   "id": "A6_2.N1",
+   "src": "L000317.A6_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "생물작용제등(i) ∧ 보유(x,i)",
+   "cond": "생물작용제등(i) ∧ 보유(x,i)",
+   "act": "∃ b. 산업통상부장관(b) ∧ 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,i)",
+   "tgt": "보유량과 보유 경위",
+   "tgt_class": "record",
+   "obj": "생물작용제등",
+   "obj_class": "personal_data",
+   "note": "'등' 의 범위는 원문에서 특정되지 않음",
+   "id": "A13_2.N1",
+   "src": "L000317.A13_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "지위승계자(x,k)",
+   "cond": "승계사유(k,e) ∧ 신고기한내(e,k)",
+   "act": "∃ e. 신고제출(e) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 내용(e,k)",
+   "tgt": "승계 사실",
+   "tgt_class": "record",
+   "obj": "허가제조자·신고제조자 지위",
+   "obj_class": "right",
+   "note": "방법은 산업통상부령으로 위임(산업통상부령정함)",
+   "id": "A7.N1",
+   "src": "L000317.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "a",
+    "e"
+   ],
+   "subject": "산업통상부장관(y)",
+   "cond": "∃ x. 신고제출(a) ∧ 행위자(a,x) ∧ 상대방(a,y) ∧ 내용(a,e)",
+   "act": "∃ b. 신고수리(b) ∧ 행위자(b,y) ∧ 대상(b,a) ∧ 적합(e) ∧ ¬결격사유해당(x)",
+   "tgt": "신고",
+   "tgt_class": "proceeding",
+   "obj": "지위승계 신고",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2: 검토 후 법 적합이면 수리",
+   "id": "A7.N2",
+   "src": "L000317.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "y",
+    "a",
+    "x"
+   ],
+   "subject": "산업통상부장관(y)",
+   "cond": "신고제출(a) ∧ 행위자(a,x) ∧ 결격사유해당(x)",
+   "act": "∃ b. 신고수리(b) ∧ 행위자(b,y) ∧ 대상(b,a)",
+   "tgt": "신고",
+   "tgt_class": "proceeding",
+   "obj": "지위승계 신고",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2: 결격사유 해당 시 수리 금지",
+   "id": "A7.N3",
+   "src": "L000317.A7.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "승계상대(x)",
+   "cond": "신고수리됨(e) ∧ 승계사유(k,e)",
+   "act": "∃ e2. 지위승계(e2) ∧ 행위자(e2,x) ∧ 내용(e2,k)",
+   "tgt": "지위",
+   "tgt_class": "right",
+   "obj": "허가제조자·신고제조자 지위",
+   "obj_class": "right",
+   "note": "승계 효력 발생 선언(상속일·양도일·합병일 소급 기준)",
+   "id": "A7.N4",
+   "src": "L000317.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "허가제조자(x) ∨ 신고제조자(x)",
+   "cond": "(1종화학물질(i) ∨ 생물작용제등(i)) ∧ 제조폐지(x,i)",
+   "act": "∃ e c. 폐지신고(e) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 내용(e,c) ∧ 대상(c,i) ∧ 사전(e,a)",
+   "tgt": "제조 폐지 신고",
+   "tgt_class": "record",
+   "obj": "1종화학물질 또는 생물작용제등",
+   "obj_class": "act",
+   "note": "산업통상부장관은 상대방 역할의 기관; 사전(e,a)은 '미리' 불확정 시간 관계를 나타냄",
+   "id": "A9.N1",
+   "src": "L000317.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "x",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "∃ f. 폐지신고(f) ∧ 행위자(f,x) ∧ 대상(f,i)",
+   "act": "(제조허가효력상실(e,x) ∨ 제조신고효력상실(e,x))",
+   "tgt": "제조허가 또는 제조신고의 효력",
+   "tgt_class": "measure",
+   "obj": "제조허가 및 제조신고",
+   "obj_class": "act",
+   "note": "효력 상실은 신고 접수로 자동 발생하는 효과이므로 kind 는 constitutive 가 적절하나 슬롯 지정에 따라 declaration 으로 표시",
+   "id": "A9.N2",
+   "src": "L000317.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "신고제조자(e) ∧ 권고(e) ∧ 보안관리계획작성제출(e)",
+   "act": "∃ e2. 지원(e2) ∧ 행위자(e2,x) ∧ 대상(e2,e)",
+   "tgt": "지원",
+   "tgt_class": "act",
+   "obj": "보안관리계획",
+   "obj_class": "record",
+   "note": "신고제조자가 권고에 따라 보안관리계획을 작성·제출하고 이를 실행하려는 경우 전제",
+   "id": "A6_3.N1",
+   "src": "L000317.A6_3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "신고제조자(i) ∨ 신고의무자(i) ∨ 생물작용제등(i)",
+   "act": "∃ e. 검사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,제조시설) ∧ 내용(e,제조현황) ∧ 내용(e,보유관리현황)",
+   "tgt": "제조시설·제조현황·보유관리현황",
+   "tgt_class": "record",
+   "obj": "신고제조자의 생물작용제등",
+   "obj_class": "personal_data",
+   "note": "정기·수시 검사 실시 권한",
+   "id": "A18_2.N1",
+   "src": "L000317.A18_2.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "신고의무자(i)",
+   "act": "∃ e. 검사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,보유관리현황)",
+   "tgt": "보유 및 관리 현황",
+   "tgt_class": "record",
+   "obj": "신고의무자의 생물작용제등",
+   "obj_class": "personal_data",
+   "note": "제13조의2 신고의무자 대상 검사",
+   "id": "A18_2.N2",
+   "src": "L000317.A18_2.P1.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "신고제조자(y) ∧ (보안관리계획(y) ∧ 계획대로실행(y) ∨ 정기검사실적우수(y)) ∨ 대통령령정함자(y)",
+   "act": "면제(y)",
+   "tgt": "정기검사 전부 또는 일부",
+   "tgt_class": "measure",
+   "obj": "정기검사",
+   "obj_class": "measure",
+   "note": "제1항·제2항에도 불구하고 면제 가능",
+   "id": "A18_2.N4",
+   "src": "L000317.A18_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "국립연구시설(x) ∧ 지정기관(x) ∧ 제조목적보호(x,i)",
+   "cond": "1종화학물질(i) ∧ 일정량이하(x,i)",
+   "act": "∃ e. 제조(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ¬ 허가(e)",
+   "tgt": "1종화학물질",
+   "tgt_class": "act",
+   "obj": "1종화학물질",
+   "obj_class": "act",
+   "exempt": "⊥",
+   "alt": "⊥",
+   "note": "허가 없이 제조하는 것이 허용되는 특례; 신고 면제의 생물작용제등 부분은 별도 규범으로 두지 않음",
+   "id": "A19.N1",
+   "src": "L000317.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "대응물질(c) ∧ 필요지원(x,c)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 연구개발보급(e,c)",
+   "tgt": "대응 화학물질·생물물질의 연구·개발 및 보급",
+   "tgt_class": "act",
+   "obj": "대응 화학물질ㆍ생물물질",
+   "obj_class": "act",
+   "note": "화학무기·생물무기 제조에 이용되는 특정화학물질·생물작용제등의 피해 최소화 목적 조건",
+   "id": "A19_2.N1",
+   "src": "L000317.A19_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "국제의무(x)",
+   "act": "∃ e c. 협약시행(e,c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "협약 시행",
+   "tgt_class": "rule",
+   "obj": "국제의무",
+   "obj_class": "act",
+   "note": "목적 조문으로 규범력 없는 선언. 협약 두 건은 미해소 참조",
+   "id": "A1.N1",
+   "src": "L000317.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "화학무기금지협약이행(e,x)",
+   "act": "대표(x,정부) ∧ 협력교섭업무(x,국제기구) ∧ 협력교섭업무(x,협약당사국)",
+   "tgt": "국제기구와 다른 협약당사국과의 협력 및 교섭 업무",
+   "tgt_class": "proceeding",
+   "obj": "정부",
+   "obj_class": "body",
+   "note": "‘다른 협약당사국’의 범위는 원문상 확정되지 않음; 생물무기금지협약 이행 관련성은 cond에 포함하지 않고 화학무기금지협약 기준으로 단순화",
+   "id": "A4.N1",
+   "src": "L000317.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "주무관청(x)",
+   "cond": "⊤",
+   "act": "∃ k. 국제사찰(k) ∧ 권한행사(x,k) ∧ 책임부담(x,k)",
+   "tgt": "국제사찰 권한과 책임",
+   "tgt_class": "right",
+   "obj": "국제사찰",
+   "obj_class": "proceeding",
+   "note": "전 기간 동안 피사찰 당사국 대표로서의 권한 행사 및 책임 부담을 선언",
+   "id": "A17.N1",
+   "src": "L000317.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사찰대상자(x)",
+   "cond": "사찰대상외(i) ∧ 보호대상정보(i)",
+   "act": "∃ e. 보호조치(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "보호 대상 정보",
+   "tgt_class": "record",
+   "obj": "국제사찰 대상외 시설·설비·정보",
+   "obj_class": "record",
+   "note": "시작 전이나 진행 중 조치 가능, 보호 필요성 판단은 원문 불확정",
+   "id": "A17.N2",
+   "src": "L000317.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "사찰대상자(x)",
+   "cond": "사찰관질문(c) ∧ 질문통보(k,c) ∧ 목적무관(c,k)",
+   "act": "∃ e. 답변거부(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "exempt": "재서면질문(c) ∧ ∃ y. 해명자료(y,c) ∧ 제출(x,y)",
+   "tgt": "질문에 대한 답변",
+   "tgt_class": "record",
+   "obj": "국제사찰 과정 질문",
+   "obj_class": "proceeding",
+   "note": "단서: 사찰단장 재서면 질문 시 해명 자료 제출이 있어야 거부 가능",
+   "id": "A17.N3",
+   "src": "L000317.A17.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "사찰대상자(x)",
+   "cond": "국제사찰(k)",
+   "act": "¬ ∃ e. 사찰거부방해기피(e,x,k)",
+   "tgt": "국제사찰",
+   "tgt_class": "proceeding",
+   "obj": "국제사찰",
+   "obj_class": "proceeding",
+   "note": "거부·방해·기피 금지 (병렬 1/2)",
+   "id": "A17.N4",
+   "src": "L000317.A17.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "사찰대상자(x)",
+   "cond": "국제사찰(k)",
+   "act": "∃ e. 사찰협조(e,x,k)",
+   "tgt": "사찰 원활 진행",
+   "tgt_class": "proceeding",
+   "obj": "국제사찰",
+   "obj_class": "proceeding",
+   "note": "협조 의무 (병렬 2/2)",
+   "id": "A17.N5",
+   "src": "L000317.A17.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "비밀을알게됨(x,i)",
+   "cond": "비밀(i)",
+   "act": "∃ e. 사용(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 다른목적(e)",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "alt": "⊥",
+   "note": "'사용하거나 누설' 중 사용 부분만 기술; 누설은 별도 규범으로 분리 필요",
+   "id": "A20.N1",
+   "src": "L000317.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "∃ y. 허가취소(x,y) ∨ 폐쇄명령(x,y)",
+   "act": "∃ e0. 청문(e0) ∧ 행위자(e0,x) ∧ 대상(e0,e)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "허가취소·제조시설 폐쇄",
+   "obj_class": "measure",
+   "note": "허가취소는 제8조, 폐쇄명령은 제8조의2 에 따른 처분에 한정. 청문 실시 주체·절차는 행정절차법 참조 가능하나 원문에 없음",
+   "id": "A22.N1",
+   "src": "L000317.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "x",
+    "y"
+   ],
+   "subject": "법인(x) ∨ 개인(x)",
+   "cond": "위반행위(e) ∧ 행위자(e,y) ∧ 업무관련(y,x)",
+   "act": "행위자처벌(e) ∧ 벌금형부과(x,e)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "법인 또는 개인",
+   "obj_class": "body",
+   "exempt": "방지주의감독(x,e)",
+   "note": "양벌규정: 행위자 처벌 외에 법인 또는 개인에게 해당 조문의 벌금형을 과한다. 단서로 상당한 주의·감독 시 면제",
+   "id": "A29.N1",
+   "src": "L000317.A29"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "생물작용제등(i) ∧ 제조(x,i)",
+   "cond": "생물작용제등(i) ∧ 제조(x,i)",
+   "act": "∃ e c. 신고(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 제조목적(c,i) ∧ 제조량(c,i)",
+   "tgt": "제조 목적과 제조량 등",
+   "tgt_class": "record",
+   "obj": "생물작용제등",
+   "obj_class": "personal_data",
+   "note": "미리 신고하여야 한다는 시간 조건은 원문상 '미리'이며 별도 시간 술어 없이 표기",
+   "id": "A5_2.N1",
+   "src": "L000317.A5_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "생물작용제등(i) ∧ 제조(x,i)",
+   "cond": "신고(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ e2 c. 변경신고(e2) ∧ 행위자(e2,x) ∧ 대상(e2,i) ∧ 내용(e2,c) ∧ 신고사항(c,e)",
+   "tgt": "신고한 사항",
+   "tgt_class": "record",
+   "obj": "생물작용제등",
+   "obj_class": "personal_data",
+   "note": "변경 신고도 신고 의무와 같은 취급임을 선언하는 문장",
+   "id": "A5_2.N2",
+   "src": "L000317.A5_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "k"
+   ],
+   "subject": "산업통상부장관(y)",
+   "cond": "(신고(e) ∨ 변경신고(e)) ∧ 대상(e,k)",
+   "act": "∃ e2. 신고내용검토(e2,k) ∧ 행위자(e2,y) ∧ (적합(k) → ∃ e3. 신고수리(e3,k) ∧ 행위자(e3,y))",
+   "tgt": "신고 내용",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "'이 법에 적합하면 수리하여야 한다' 는 조건부 의무. 검토 행위는 ot 불확정 기술",
+   "id": "A5_2.N3",
+   "src": "L000317.A5_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "산업통상부장관(x) ∨ 주무관청(x)",
+   "cond": "권한(y) ∧ 대통령령위임(y)",
+   "act": "∃ e. 일부위임(e,y,z) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 특별시장광역시장도지사특별자치도지사(z)",
+   "tgt": "권한 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "id": "A23.N1",
+   "src": "L000317.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "위탁가능업무(y) ∧ 대통령령위임(y)",
+   "act": "∃ e. 위탁(e,y,z) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 전문법인단체(z)",
+   "tgt": "업무",
+   "tgt_class": "proceeding",
+   "obj": "업무",
+   "obj_class": "act",
+   "id": "A23.N2",
+   "src": "L000317.A23.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "위탁받음(z,y) ∧ 필요범위(y)",
+   "act": "∃ e. 경비지원(e,y,z) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,y)",
+   "tgt": "필요 경비",
+   "tgt_class": "money",
+   "obj": "필요 경비",
+   "obj_class": "money",
+   "id": "A23.N3",
+   "src": "L000317.A23.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "산업통상부장관(x) ∨ 주무관청(x)",
+   "cond": "(권한위임받음(z,y) ∨ 위탁받음(z,y)) ∧ 필요보고(y)",
+   "act": "∃ e. 보고명령(e,y,z) ∧ 행위자(e,x) ∧ 상대방(e,z)",
+   "tgt": "필요한 보고",
+   "tgt_class": "record",
+   "obj": "필요한 보고",
+   "obj_class": "record",
+   "id": "A23.N4",
+   "src": "L000317.A23.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "허가제조자(y) ∧ 취소사유(k,y) ∧ ¬ 제1항적용배제(k,y)",
+   "act": "∃ e. 제조허가취소(e,y) ∨ 제조정지명령(e,y)",
+   "tgt": "제조허가",
+   "tgt_class": "measure",
+   "obj": "제조허가",
+   "obj_class": "measure",
+   "exempt": "제1항적용배제(k,y)",
+   "alt": "∃ e. 제조정지명령(e,y) ∧ 제조정지기간(e,y)",
+   "note": "필수취소사유에 해당하면 허가취소는 의무(제1호·제4호·제18호·제19호 단서); 상속·법인 결격 상태에서는 3개월간 적용 배제",
+   "id": "A8.N1",
+   "src": "L000317.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "허가제조자(y) ∧ (상속개시(a,y) ∨ 법인임원결격(a,y))",
+   "act": "제1항적용배제(a,y)",
+   "tgt": "제1항 적용",
+   "tgt_class": "rule",
+   "obj": "제조허가취소",
+   "obj_class": "measure",
+   "note": "상속인 결격(제1호)과 법인 임원 결격(제2호)에 대해 3개월 동안 제1항 미적용",
+   "id": "A8.N2",
+   "src": "L000317.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "∃ y. 국제기구(y) ∧ 사찰실시계획통보(e,y) ∧ 통보받음(e,x)",
+   "act": "∃ e2 b. 주무관청(b) ∧ 사찰통보(e2,x) ∧ 상대방(e2,b) ∧ 내용(e2,c) ∧ 사찰사실(c) ∧ 즉시(e,e2)",
+   "tgt": "사실",
+   "tgt_class": "record",
+   "obj": "사찰실시계획",
+   "obj_class": "record",
+   "note": "즉시 는 timely 로 처리",
+   "id": "A15.N1",
+   "src": "L000317.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "주무관청(x)",
+   "cond": "∃ e0. 통보받음(e0,x) ∧ 사찰통보(e0,i)",
+   "act": "∃ e2. 사찰조치(e2,x) ∧ 즉시(e0,e2)",
+   "tgt": "조치",
+   "tgt_class": "measure",
+   "obj": "사찰",
+   "obj_class": "act",
+   "note": "조건은 제1항 통보 사건을 가리킴",
+   "id": "A15.N2",
+   "src": "L000317.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "주무관청(x)",
+   "cond": "∃ e0. 사찰조치(e0,x)",
+   "act": "∃ e2 y. (관계행정기관장(y) ∨ 지방자치단체장(y)) ∧ 협조요청(e2,x) ∧ 상대방(e2,y)",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "협조요청",
+   "obj_class": "act",
+   "note": "필요한 경우 는 불확정 조건이라 cond 에 넣지 않음",
+   "id": "A15.N3",
+   "src": "L000317.A15.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계행정기관장(y) ∨ 지방자치단체장(y)",
+   "cond": "∃ e0 x. 협조요청(e0,x) ∧ 상대방(e0,y) ∧ ¬ 특별사유(e0)",
+   "act": "∃ e2. 따름(e2,y) ∧ 대상(e2,e0)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "협조요청",
+   "obj_class": "act",
+   "exempt": "특별사유(e0)",
+   "note": "특별사유 는 사건 e0 에 대한 불확정 술어로 재정의",
+   "id": "A15.N4",
+   "src": "L000317.A15.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "∃ b. 1종화학물질(b) ∧ 수입하려는자(x,b)",
+   "cond": "수입허가요건(x)",
+   "act": "∃ e. 수입허가(e,x) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "산업통상부장관의 허가",
+   "tgt_class": "measure",
+   "obj": "수입허가",
+   "obj_class": "measure",
+   "note": "수입 목적·수입국 요건은 대통령령",
+   "id": "A12.N1",
+   "src": "L000317.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "∃ b. 수입허가를받은자(x,b)",
+   "cond": "허가변경(x)",
+   "act": "⊤",
+   "tgt": "변경허가",
+   "tgt_class": "measure",
+   "obj": "수입허가",
+   "obj_class": "measure",
+   "note": "N1 을 변경 상황에 적용하는 확인 규정",
+   "id": "A12.N2",
+   "src": "L000317.A12.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "∃ b. 수입허가를받은자(x,b)",
+   "cond": "수입허가(x,i) ∧ ¬ 인수예외(i)",
+   "act": "∃ e. 수입신고(e,x,i) ∧ 상대방(e,산업통상부장관) ∧ 인수40일전(e,a)",
+   "tgt": "인수 사실",
+   "tgt_class": "record",
+   "obj": "생물작용제등",
+   "obj_class": "act",
+   "alt": "인수예외(i)",
+   "note": "제6항 허가간주 대상 포함; 방식은 대통령령",
+   "id": "A12.N3",
+   "src": "L000317.A12.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "∃ b. 1종화학물질(b) ∧ 인수하려는자(x,b)",
+   "cond": "제1종화학물질(i)",
+   "act": "∃ e. 수입신고(e,x,i) ∧ 상대방(e,산업통상부장관) ∧ 인수40일전(e,a)",
+   "tgt": "인수 사실",
+   "tgt_class": "record",
+   "obj": "1종화학물질",
+   "obj_class": "act",
+   "exempt": "인수예외(i)",
+   "note": "인수예외는 대통령령으로 정함",
+   "id": "A12.N4",
+   "src": "L000317.A12.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "수입신고(e,x,i)",
+   "act": "∀ b. 관계기관(b) → ∃ f. 통보(f,x,b) ∧ 내용(f,e) ∧ 지체없음(f,e)",
+   "tgt": "신고 사실",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "record",
+   "note": "관계기관은 외교부장관·국방부장관·관계 중앙행정기관의 장",
+   "id": "A12.N5",
+   "src": "L000317.A12.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "∃ b. 2종화학물질(b) ∧ 수입하려는자(x,b)",
+   "cond": "2종화학물질(i) ∧ 수입(x,i) ∧ 출처국가(i,c) ∧ ¬ 화학무기금지협약당사국(c)",
+   "act": "⊥",
+   "tgt": "수입 행위",
+   "tgt_class": "act",
+   "obj": "2종화학물질",
+   "obj_class": "act",
+   "note": "금지 대상 국가는 산업통상부장관 고시",
+   "id": "A12.N7",
+   "src": "L000317.A12.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "∃ b. 농림축산식품부장관또는질병관리청장(x,b)",
+   "cond": "허가통보(e,x,y)",
+   "act": "∃ f. 통보(f,x,산업통상부장관) ∧ 내용(f,e) ∧ 지체없음(f,e)",
+   "tgt": "허가 내용",
+   "tgt_class": "record",
+   "obj": "허가",
+   "obj_class": "measure",
+   "note": "지체없이 — 시간 불확정",
+   "id": "A12.N9",
+   "src": "L000317.A12.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "허가제조자(x) ∨ 신고제조자(x)",
+   "cond": "(보유(x,i) ∧ (1종화학물질(i) ∨ 생물작용제등(i))) ∧ 폐기사유(k,i) ∧ 행위자(k,x)",
+   "act": "∃ e. 폐기(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 3개월이내(k,e)",
+   "tgt": "보유하고 있는 1종화학물질 또는 생물작용제등",
+   "tgt_class": "record",
+   "obj": "1종화학물질",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "note": "단서: 제3호(제조수량초과)에 해당할 때 폐기 대상은 허가 제조수량 초과분의 1종화학물질로 한정. 주체 허가/신고 구분은 선택적(any_of)으로 처리",
+   "id": "A10.N1",
+   "src": "L000317.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "k",
+    "e"
+   ],
+   "subject": "폐기의무자(x)",
+   "cond": "폐기의무자(x) ∧ 1종화학물질(i) ∧ 보유(x,i) ∧ 폐기사유발생(k,x) ∧ 3개월이내(k,e)",
+   "act": "승인(e,x) ∧ 양도(e,x,i,y)",
+   "tgt": "이미 제조한 1종화학물질",
+   "tgt_class": "record",
+   "obj": "1종화학물질",
+   "obj_class": "record",
+   "note": "산업통상부장관의 승인을 받아 다른 허가제조자에게 양도 가능 (병렬 1/2)",
+   "id": "A10.N2",
+   "src": "L000317.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "k",
+    "e"
+   ],
+   "subject": "폐기의무자(x)",
+   "cond": "폐기의무자(x) ∧ 생물작용제등(i) ∧ 보유(x,i) ∧ 폐기사유발생(k,x) ∧ 3개월이내(k,e)",
+   "act": "신고(e,x) ∧ 양도(e,x,i,y) ∧ 신고제조자(y)",
+   "tgt": "이미 제조한 생물작용제등",
+   "tgt_class": "record",
+   "obj": "생물작용제등",
+   "obj_class": "record",
+   "note": "산업통상부장관에게 신고한 후 다른 신고제조자에게 양도 가능 (병렬 2/2)",
+   "id": "A10.N3",
+   "src": "L000317.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "폐기의무자(x)",
+   "cond": "폐기의무자(x) ∧ 폐기대상(i)",
+   "act": "∃ e. 신고(e,x) ∧ 상대방(e,산업통상부장관) ∧ 대상(e,i)",
+   "tgt": "폐기하여야 할 1종화학물질 또는 생물작용제등의 종류와 수량",
+   "tgt_class": "record",
+   "obj": "1종화학물질",
+   "obj_class": "record",
+   "id": "A10.N4",
+   "src": "L000317.A10.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "∃ e0. 신고(e0,y) ∧ 상대방(e0,x) ∧ 행위자(e0,y)",
+   "act": "신고수리(e,x) ∧ (적합(e) → 신고수리(e,x))",
+   "tgt": "신고",
+   "tgt_class": "proceeding",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "제2항 또는 제3항에 따른 신고를 받은 경우 내용 검토 후 이 법에 적합하면 수리",
+   "id": "A10.N5",
+   "src": "L000317.A10.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "∃ e0. 신고(e0,y) ∧ 상대방(e0,x) ∧ 행위자(e0,y)",
+   "act": "∃ e. 폐기방법명령(e,x,y) ∧ 대상(e,c) ∧ 환경위해우려없음(c) ∧ 적절한폐기방법(c)",
+   "tgt": "적절한 폐기방법",
+   "tgt_class": "measure",
+   "obj": "폐기의무자",
+   "obj_class": "person",
+   "id": "A10.N6",
+   "src": "L000317.A10.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "폐기방법명령(e,x,y) ∧ 1종화학물질(i) ∧ 대상(e,i)",
+   "act": "∃ e1. 폐기방법협의(e1,x,기후에너지환경부장관) ∧ 대상(e1,i)",
+   "tgt": "1종화학물질 폐기방법",
+   "tgt_class": "record",
+   "obj": "1종화학물질",
+   "obj_class": "record",
+   "note": "미리 기후에너지환경부장관과 협의 (병렬 1/2)",
+   "id": "A10.N7",
+   "src": "L000317.A10.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "폐기방법명령(e,x,y) ∧ 생물작용제등(i) ∧ 대상(e,i)",
+   "act": "∃ e1. (폐기방법협의(e1,x,질병관리청장) ∨ 폐기방법협의(e1,x,농림축산식품부장관)) ∧ 대상(e1,i)",
+   "tgt": "생물작용제등 폐기방법",
+   "tgt_class": "record",
+   "obj": "생물작용제등",
+   "obj_class": "record",
+   "note": "미리 질병관리청장 또는 농림축산식품부장관과 협의 (병렬 2/2)",
+   "id": "A10.N8",
+   "src": "L000317.A10.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "주무관청(x)",
+   "cond": "필요인정(x) ∧ 공무원(x)",
+   "act": "제1항조치(e)",
+   "tgt": "조치",
+   "tgt_class": "measure",
+   "obj": "사찰대상시설",
+   "obj_class": "record",
+   "note": "규칙판정 delegation 이나 조치 자체는 허용 규범; 조치 내용은 대통령령 위임",
+   "id": "A18.N1",
+   "src": "L000317.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "사찰대상자(y)",
+   "cond": "제1항조치(e)",
+   "act": "조치거부방해기피(y,e)",
+   "tgt": "제1항 조치",
+   "tgt_class": "measure",
+   "obj": "사찰대상자",
+   "obj_class": "person",
+   "note": "거부·방해·기피 금지",
+   "id": "A18.N2",
+   "src": "L000317.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "주무관청(x)",
+   "cond": "권한행사필요(x)",
+   "act": "∃ y. 관계기관장(y) ∧ 협조요청(e,y)",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "관계 행정기관장",
+   "obj_class": "body",
+   "note": "권한행사 필요는 제1항 권한 행사에 필요한 경우",
+   "id": "A18.N3",
+   "src": "L000317.A18.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계기관장(y)",
+   "cond": "협조요청(e,y)",
+   "act": "따름(y,e)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "관계 행정기관장",
+   "obj_class": "body",
+   "exempt": "특별사유(y)",
+   "note": "특별한 사유가 없는 한 요청에 따름",
+   "id": "A18.N4",
+   "src": "L000317.A18.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "권한행사공무원(x)",
+   "cond": "권한증표(c) ∧ 지님(x,c)",
+   "act": "증표제시(e,x,c,y)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "사찰대상자",
+   "obj_class": "personal_data",
+   "note": "사찰대상자에게 증표를 보여 주어야 함",
+   "id": "A18.N5",
+   "src": "L000317.A18.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "신고제조자(y) ∧ 위반사유(y)",
+   "act": "∃ c. (제조정지명령(e,y) ∨ 제조폐쇄명령(e,y)) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ (정지기간3개월이내(c) ∨ ⊤)",
+   "tgt": "제조행위 정지 또는 제조시설 폐쇄",
+   "tgt_class": "measure",
+   "obj": "생물작용제등 제조",
+   "obj_class": "act",
+   "exempt": "⊥",
+   "alt": "⊥",
+   "note": "제1호·제3호·제16호·제17호 해당 시 제조폐쇄명령을 하여야 하는 의무는 별도 규범으로 두어야 하나 본 슬롯은 명령 권한만 기술. 위반사유(y)의 세부 호는 vocab 에 개별 선언하지 않음",
+   "id": "A8_2.N1",
+   "src": "L000317.A8_2.P1"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A27.I1",
+   "src": "L000317.A27.I1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 자(b) ∧ x = b",
+   "trigger": "∃ i. 생물작용제등(i) ∧ 제조(x,i) ∧ 신고하지않음(x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 50000000
+    }
+   ]
+  },
+  {
+   "id": "A27.I2",
+   "src": "L000317.A27.I2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 자(b) ∧ x = b",
+   "trigger": "∃ i. 폐기하지않음(x,i) ∧ (1종화학물질(i) ∨ 생물작용제등(i))",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 50000000
+    }
+   ]
+  },
+  {
+   "id": "A27.I3",
+   "src": "L000317.A27.I3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 자(b) ∧ x = b",
+   "trigger": "∃ i. (특정화학물질(i) ∨ 생물작용제등(i)) ∧ (수출(x,i) ∨ 수입(x,i))",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 50000000
+    }
+   ]
+  },
+  {
+   "id": "A27.I4",
+   "src": "L000317.A27.I4",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 자(b) ∧ x = b",
+   "trigger": "∃ i. 행정감독조치(i) ∧ 거부방해기피(x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 50000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A12.P6",
+   "src": "L000317",
+   "as": "허가를 받은 것",
+   "who": "생물작용제등(x)",
+   "scope": {
+    "uids": [
+     "L000317.A12.P6.I1",
+     "L000317.A12.P6.I2",
+     "L000317.A12.P6.I3"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

@@ -1,0 +1,2831 @@
+{
+ "law": "L009627",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "사용자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용 y 의 사용자"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "인터넷주소",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A2.I1",
+   "gloss": "x 는 인터넷주소: 인터넷에서 특정 정보시스템을 식별하여 접근하게 하는 숫자·문자·부호 또는 그 조합으로 된 정보체계로 가목 또는 나목에 해당하는 것 (다목은 대통령령)",
+   "params": [
+    "x"
+   ],
+   "def": "인터넷주소외형(x) ∧ (인터넷프로토콜주소(x) ∨ 도메인이름(x) ∨ 대통령령인터넷주소(x))"
+  },
+  {
+   "name": "인터넷주소외형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I1",
+   "gloss": "x 는 인터넷에서 통신규약에 따라 정보시스템을 식별·접근하게 하는 숫자·문자·부호 또는 그 조합의 정보체계"
+  },
+  {
+   "name": "인터넷프로토콜주소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I1.S1",
+   "gloss": "x 는 인터넷에서 컴퓨터 및 정보통신설비가 인식하도록 만들어진 인터넷 프로토콜(protocol) 주소"
+  },
+  {
+   "name": "도메인이름",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I1.S2",
+   "gloss": "x 는 인터넷 프로토콜 주소를 사람이 기억하기 쉽도록 만들어진 도메인(domain)이름"
+  },
+  {
+   "name": "대통령령인터넷주소",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009627.A2.I1.S3",
+   "instrument": "대통령령",
+   "what": "인터넷주소 중 가목·나목 외에 대통령령으로 정하는 것"
+  },
+  {
+   "name": "인터넷주소자원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A2.I2",
+   "gloss": "x 는 인터넷주소 및 그 사용에 필요한 정보·설비·기술 등의 자원",
+   "params": [
+    "x"
+   ],
+   "def": "인터넷주소(x) ∨ 인터넷주소사용필요자원(x)"
+  },
+  {
+   "name": "인터넷주소사용필요자원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I2",
+   "gloss": "x 는 인터넷주소의 사용에 필요한 정보·설비·기술 등의 자원"
+  },
+  {
+   "name": "인터넷주소관리기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A2.I3",
+   "gloss": "x 는 인터넷주소 할당·등록 업무를 수행하는 인터넷진흥원 또는 그로부터 인터넷주소 관리업무를 위탁받은 법인·단체",
+   "params": [
+    "x"
+   ],
+   "def": "인터넷진흥원(x) ∨ (법인(x) ∨ 단체(x)) ∧ ∃ y. 인터넷진흥원(y) ∧ 위탁(y,x)"
+  },
+  {
+   "name": "인터넷진흥원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009627.A2.I3",
+   "see": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제52조 (L000030.A52)",
+   "gloss": "x 는 한국인터넷진흥원"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A2.I3",
+   "gloss": "y 가 x 에게 인터넷주소 관리업무를 위탁함"
+  },
+  {
+   "name": "단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I3",
+   "gloss": "x 는 단체"
+  },
+  {
+   "name": "인터넷주소사용자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A2.I4",
+   "gloss": "x 는 정보시스템 식별을 위해 인터넷 프로토콜 주소를 할당받거나 도메인이름등을 등록한 자",
+   "params": [
+    "x"
+   ],
+   "def": "∃ y. 인터넷주소관리기관등(y) ∧ 할당받음(x,y) ∨ ∃ y. 인터넷주소관리기관등(y) ∧ 등록함(x,y)"
+  },
+  {
+   "name": "인터넷주소관리기관등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A2.I4",
+   "gloss": "x 는 인터넷주소관리기관, 인터넷주소관리대행자 또는 최상위도메인등록업체",
+   "params": [
+    "x"
+   ],
+   "def": "인터넷주소관리기관(x) ∨ 인터넷주소관리대행자(x) ∨ 최상위도메인등록업체(x)"
+  },
+  {
+   "name": "할당받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A2.I4",
+   "gloss": "x 가 y 로부터 인터넷 프로토콜 주소를 할당받음"
+  },
+  {
+   "name": "등록함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A2.I4",
+   "gloss": "x 가 y 에 도메인이름등을 등록함"
+  },
+  {
+   "name": "개인정보",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009627.A2.I5",
+   "see": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제2조제1항제6호",
+   "gloss": "x 는 개인정보 (해당 법 정의를 따름)"
+  },
+  {
+   "name": "인터넷주소관리대행자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A2.I6",
+   "gloss": "x 는 인터넷주소 할당·등록 업무의 일부를 대행하기 위해 제14조제1항에 따라 인터넷주소관리기관이 선정한 자",
+   "params": [
+    "x"
+   ],
+   "def": "∃ y. 인터넷주소관리기관(y) ∧ 선정(y,x)"
+  },
+  {
+   "name": "선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A2.I6",
+   "gloss": "y 가 x 를 인터넷주소관리대행자로 선정함 (제14조제1항 근거)"
+  },
+  {
+   "name": "최상위도메인등록업체",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A2.I7",
+   "gloss": "x 는 일반최상위도메인 또는 국가코드최상위도메인(대한민국 국가코드 최상위도메인 제외)의 등록업무를 대행하는 업체",
+   "params": [
+    "x"
+   ],
+   "def": "업체(x) ∧ 등록업무대행(x)"
+  },
+  {
+   "name": "업체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I7",
+   "gloss": "x 는 업체"
+  },
+  {
+   "name": "등록업무대행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I7",
+   "gloss": "x 가 일반최상위도메인 또는 국가코드최상위도메인(대한민국 제외)의 등록업무를 대행함"
+  },
+  {
+   "name": "분쟁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P1",
+   "gloss": "x 는 인터넷주소의 등록과 사용에 관한 분쟁"
+  },
+  {
+   "name": "분쟁조정위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P1",
+   "gloss": "x 는 인터넷주소분쟁조정위원회"
+  },
+  {
+   "name": "분쟁조정설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P1",
+   "gloss": "x 를 분쟁 조정을 위하여 둠"
+  },
+  {
+   "name": "구성원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A16.P2",
+   "gloss": "y 는 x 의 위원"
+  },
+  {
+   "name": "위원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P2",
+   "gloss": "x 는 위원장"
+  },
+  {
+   "name": "위원임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A16.P3",
+   "gloss": "임명 또는 위촉의 행위 e 가 y 를 위원으로 함"
+  },
+  {
+   "name": "장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P3",
+   "gloss": "x 는 과학기술정보통신부장관"
+  },
+  {
+   "name": "사무국",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P6",
+   "gloss": "x 는 인터넷진흥원에 둔 사무국"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A16.P4",
+   "gloss": "y 의 임기는 x 년"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A16.P7",
+   "gloss": "x 가 명칭 y 를 사용함"
+  },
+  {
+   "name": "분쟁조정위원회명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P7",
+   "gloss": "x 는 인터넷주소분쟁조정위원회 또는 이와 유사한 명칭"
+  },
+  {
+   "name": "위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P3",
+   "gloss": "x 는 분쟁조정위원회의 위원"
+  },
+  {
+   "name": "분쟁조정위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P3",
+   "gloss": "x 는 분쟁조정위원회의 위원 (위원장 포함)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A5.P1",
+   "gloss": "x 는 인터넷주소자원의 개발과 이용촉진 및 관리에 관한 기본계획",
+   "params": [
+    "x"
+   ],
+   "def": "기본계획(x)"
+  },
+  {
+   "name": "수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A5.P1",
+   "gloss": "x 가 기본계획 y 를 수립하고 시행한다"
+  },
+  {
+   "name": "포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A5.P2",
+   "gloss": "y 는 기본계획 x 에 포함되어야 하는 사항"
+  },
+  {
+   "name": "인터넷주소정책위원회심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A5.P3",
+   "gloss": "기본계획 y 는 인터넷주소정책위원회의 심의ㆍ의결을 거쳐야 한다"
+  },
+  {
+   "name": "수립시행필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009627.A5.P4",
+   "instrument": "대통령령",
+   "what": "기본계획의 수립과 시행 등에 필요한 사항",
+   "gloss": "기본계획의 수립과 시행 등에 필요한 사항은 대통령령으로 정한다"
+  },
+  {
+   "name": "과학기술정보통신부장관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009627.A5.P1",
+   "see": "L009627.A5.P1",
+   "gloss": "과학기술정보통신부장관(행정기관 장)"
+  },
+  {
+   "name": "주소정책위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A6.P1",
+   "gloss": "x 는 인터넷주소정책위원회(주소정책위원회)"
+  },
+  {
+   "name": "심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A6.P2",
+   "gloss": "사건 e 로 주체 x 가 사항 c 를 심의·의결한다"
+  },
+  {
+   "name": "사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A6.P2",
+   "gloss": "x 는 심의·의결 대상 사항"
+  },
+  {
+   "name": "위촉지명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A6.P4",
+   "gloss": "사건 e 로 장관이 y 를 위원으로 위촉 또는 지명한다"
+  },
+  {
+   "name": "학식경험자",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "인터넷주소자원에 관한 학식과 경험이 풍부한",
+   "src": "L009627.A6.P4"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "주소정책위원회의 구성 및 운영 등에 관한 사항",
+   "src": "L009627.A6.P5"
+  },
+  {
+   "name": "인터넷주소사용정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I2",
+   "gloss": "x 는 인터넷주소의 사용에 필요한 정보ㆍ설비ㆍ기술 등의 자원"
+  },
+  {
+   "name": "시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A7.P1",
+   "gloss": "x 는 인터넷주소자원의 개발과 표준화를 위한 시책"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A7.P1",
+   "gloss": "행위자 x 가 시책 y 를 수립하는 사건"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A7.P1",
+   "gloss": "행위자 x 가 시책 y 를 시행하는 사건"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A7.P2",
+   "gloss": "행위자 x 가 민간부문 연구개발ㆍ표준화사업 y 에 재정적ㆍ행정적ㆍ기술적 지원을 제공하는 사건"
+  },
+  {
+   "name": "민간연구개발표준화사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A7.P2",
+   "gloss": "x 는 민간부문에서 추진하는 인터넷주소자원의 연구개발과 표준화사업"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009627.A7.P1",
+   "phrase": "필요한",
+   "gloss": "시책 수립ㆍ시행에 필요하다고 인정되는 상태"
+  },
+  {
+   "name": "재정적행정적기술적",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009627.A7.P2",
+   "phrase": "재정적ㆍ행정적ㆍ기술적",
+   "gloss": "지원의 형태 (재정적ㆍ행정적ㆍ기술적 중 하나 이상)"
+  },
+  {
+   "name": "시행령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009627.A7.P3",
+   "instrument": "대통령령",
+   "what": "인터넷주소자원 연구개발 및 표준화 시책의 수립ㆍ시행 및 지원에 필요한 사항"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "인터넷",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A8",
+   "gloss": "x 는 인터넷"
+  },
+  {
+   "name": "상호협력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A8.P1",
+   "gloss": "x 는 상호협력"
+  },
+  {
+   "name": "국제기구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A8.P1",
+   "gloss": "x 는 국제기구"
+  },
+  {
+   "name": "확충목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A8.P1",
+   "gloss": "시책 c 가 인터넷주소자원 i 를 확충하기 위한 것"
+  },
+  {
+   "name": "민간국제협력활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A8.P2",
+   "gloss": "x 는 인터넷주소자원에 관한 민간부문의 국제협력활동"
+  },
+  {
+   "name": "민간활동지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A8.P2",
+   "gloss": "사건 e: 행위자가 민간국제협력활동 c 를 지원함"
+  },
+  {
+   "name": "지원필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A8.P3",
+   "gloss": "x 는 제2항에 따른 민간 국제협력활동 지원에 필요한 사항"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "민간부문 국제협력활동 지원에 필요한 사항",
+   "src": "L009627.A8.P3"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A9",
+   "gloss": "c 는 개체 x 가 인터넷주소관리기관 업무를 위탁할 수 있는 사유 행위"
+  },
+  {
+   "name": "인터넷주소관리업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A2.I3",
+   "gloss": "x 는 인터넷주소의 할당ㆍ등록 등과 관련된 업무"
+  },
+  {
+   "name": "인터넷주소별구분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A9",
+   "gloss": "c 는 업무 x 를 인터넷주소별로 구분한 것"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A9",
+   "gloss": "e 는 과학기술정보통신부장관이 c 를 승인하는 행위"
+  },
+  {
+   "name": "법인또는단체",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "인터넷주소 관리업무를 위탁받을 수 있는 법인 및 단체의 범위"
+  },
+  {
+   "name": "한국인터넷정보센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A9_2.P1",
+   "gloss": "x 는 인터넷진흥원에 두어진 한국인터넷정보센터"
+  },
+  {
+   "name": "둠",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A9_2.P1",
+   "gloss": "e 는 기관 x 가 한국인터넷정보센터를 두는 설치 행위"
+  },
+  {
+   "name": "업무등사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009627.A9_2.P2",
+   "instrument": "대통령령",
+   "what": "한국인터넷정보센터의 업무 등에 필요한 사항"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A10.P1",
+   "gloss": "x 가 i 를 사용한다"
+  },
+  {
+   "name": "할당",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009627.A10.P1",
+   "gloss": "관리기관 b 가 x 에게 주소 i 를 할당한다"
+  },
+  {
+   "name": "할당신청기준방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009627.A10.P2",
+   "instrument": "대통령령",
+   "what": "인터넷 프로토콜 주소의 할당신청·할당기준 및 방법 등"
+  },
+  {
+   "name": "인터넷주소관리준칙",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009627.A13.P1",
+   "params": [
+    "x"
+   ],
+   "def": "문서(x) ∧ 작성(x) ∧ 포함사항(x)",
+   "gloss": "x 는 인터넷주소관리에 관한 준칙"
+  },
+  {
+   "name": "준칙성실준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A13.P2",
+   "gloss": "사건 e 가 준칙을 성실히 따름"
+  },
+  {
+   "name": "준칙변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A13.P1",
+   "gloss": "x 는 승인받은 준칙 사항을 변경하는 행위"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "조정신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P1",
+   "gloss": "x 가 사건 e 로 분쟁조정위원회에 조정을 신청한 것"
+  },
+  {
+   "name": "답변서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P2",
+   "gloss": "사건 e 로 피신청인 x 가 답변서등을 제출"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P2",
+   "gloss": "사건 e 로 사실을 통지"
+  },
+  {
+   "name": "제출기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P2",
+   "gloss": "x 는 사건 k 의 답변서등 제출기한"
+  },
+  {
+   "name": "제출기한내미제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P3",
+   "gloss": "피신청인 x 가 사건 k 의 제출기한까지 답변서등을 내지 않음"
+  },
+  {
+   "name": "심리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P3",
+   "gloss": "사건 k 를 심리"
+  },
+  {
+   "name": "조정부구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P4",
+   "gloss": "사건 k 를 위해 조정부를 구성"
+  },
+  {
+   "name": "조정안작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P4",
+   "gloss": "사건 k 의 조정안을 작성"
+  },
+  {
+   "name": "기간연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P5",
+   "gloss": "사건 k 의 기간을 연장한 사실"
+  },
+  {
+   "name": "부득이사정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부득이한 사정",
+   "src": "L009627.A18.P4",
+   "gloss": "부득이한 사정이 있는 경우"
+  },
+  {
+   "name": "불가피사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "불가피한 사유",
+   "src": "L009627.A18.P2",
+   "gloss": "불가피한 사유가 있는 경우"
+  },
+  {
+   "name": "연장요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P2",
+   "gloss": "피신청인 x 가 사건 k 의 제출 연기를 요청"
+  },
+  {
+   "name": "한차례연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P2",
+   "gloss": "사건 k 의 제출기한을 한 차례에 한정하여 연장"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P5",
+   "gloss": "사건 e 로 사실을 당사자에게 통보"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L009627.A18.P5",
+   "gloss": "사건 a 에서 e 까지 지체 없이"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18.P4",
+   "gloss": "사건 a 로부터 기간 내에 행위 e"
+  },
+  {
+   "name": "답변서등",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "답변서등(x)",
+   "src": "L009627.A18.P2",
+   "gloss": "답변서 및 관련 자료"
+  },
+  {
+   "name": "분쟁조정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16.P1",
+   "gloss": "x 는 분쟁조정위원회가 다루는 분쟁의 조정"
+  },
+  {
+   "name": "조정비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A22",
+   "gloss": "x 는 분쟁 조정에 드는 비용"
+  },
+  {
+   "name": "조정비용부담방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009627.A22",
+   "instrument": "대통령령",
+   "what": "조정비용을 부담하게 하는 방법과 범위"
+  },
+  {
+   "name": "촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A1",
+   "gloss": "사건 e 가 인터넷주소자원 개발·이용을 촉진함"
+  },
+  {
+   "name": "증진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A1",
+   "gloss": "사건 e 가 인터넷 이용자 편익을 증진함"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A1",
+   "gloss": "사건 e 가 국가사회 정보화 이바지를 목적으로 함"
+  },
+  {
+   "name": "공정사용",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009627.A3.P1",
+   "phrase": "공정하고 적절하게",
+   "gloss": "인터넷주소가 공정하고 적절하게 사용되는 상태"
+  },
+  {
+   "name": "투명",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009627.A3.P2",
+   "phrase": "투명하고",
+   "gloss": "인터넷주소자원 관련 정책이 투명하게 수립ㆍ시행되는 상태"
+  },
+  {
+   "name": "민주적수립",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009627.A3.P2",
+   "phrase": "민주적으로",
+   "gloss": "정책이 민주적으로 수립ㆍ시행되는 상태"
+  },
+  {
+   "name": "적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A4",
+   "gloss": "법 x 가 개체 y 에 적용된다"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "부정목적",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009627.A12.P1",
+   "gloss": "x 는 부정한 목적을 가진 등록·보유·사용을 한다",
+   "phrase": "부정한 목적"
+  },
+  {
+   "name": "정당권원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A12.P1",
+   "gloss": "x 는 정당한 권원이 있는 자이다"
+  },
+  {
+   "name": "도메인등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A12.P1",
+   "gloss": "x 가 도메인이름등 i 를 등록·보유 또는 사용한다"
+  },
+  {
+   "name": "등록방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A12.P1",
+   "gloss": "x 가 정당한 권원자 y 의 도메인이름등 등록을 방해한다"
+  },
+  {
+   "name": "부당이득",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009627.A12.P1",
+   "gloss": "x 가 정당한 권원자로부터 부당한 이득을 얻는다",
+   "phrase": "부당한 이득"
+  },
+  {
+   "name": "위반등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A12.P2",
+   "gloss": "x 가 제1항을 위반하여 도메인이름등 i 를 등록·보유 또는 사용했다"
+  },
+  {
+   "name": "등록말소청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A12.P2",
+   "gloss": "x 가 법원에 도메인이름등 i 의 등록말소 또는 등록이전을 청구한다"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "친족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 친족 (배우자·혈족·인척)"
+  },
+  {
+   "name": "제척",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A41",
+   "gloss": "x (법관) 는 사건 y 에서 제척된다"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "회피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A49",
+   "gloss": "x 는 사건 y 의 회피"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "감정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A333",
+   "gloss": "x 는 감정"
+  },
+  {
+   "name": "제척사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A17.P1",
+   "gloss": "x 는 제척사유에 해당하는 위원"
+  },
+  {
+   "name": "사건당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A17.P1.I1",
+   "gloss": "x 는 사건 y 의 당사자"
+  },
+  {
+   "name": "사건친족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A17.P1.I2",
+   "gloss": "x 는 사건 y 의 당사자와 친족이거나 친족이었던 자"
+  },
+  {
+   "name": "사건증언감정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A17.P1.I3",
+   "gloss": "x 는 사건 y 에 관하여 증언이나 감정을 한 자"
+  },
+  {
+   "name": "사건관여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A17.P1.I4",
+   "gloss": "x 는 사건 y 에 관하여 당사자의 대리인 또는 임직원으로서 관여하거나 관여하였던 자"
+  },
+  {
+   "name": "기피사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A17.P2",
+   "gloss": "x 는 공정한 심의ㆍ의결을 기대하기 어려운 사정이 있는 당사자"
+  },
+  {
+   "name": "기피신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A17.P2",
+   "gloss": "사건 e 는 위원 y 에 대한 기피신청"
+  },
+  {
+   "name": "기피결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A17.P2",
+   "gloss": "사건 e 는 위원 y 에 대한 기피의 결정"
+  },
+  {
+   "name": "기피타당",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009627.A17.P2",
+   "phrase": "기피신청이 타당하다고 인정",
+   "gloss": "분쟁조정위원회 x 가 기피신청 y 이 타당하다고 인정"
+  },
+  {
+   "name": "회피사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A17.P3",
+   "gloss": "x 는 제1항이나 제2항의 사유에 해당하는 위원"
+  },
+  {
+   "name": "사건회피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A17.P3",
+   "gloss": "사건 e 는 위원 y 의 스스로의 회피"
+  },
+  {
+   "name": "자료요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A19.P1",
+   "gloss": "x 가 사건 e 에서 필요한 자료의 제공을 상대방에게 요청한다"
+  },
+  {
+   "name": "분쟁조정목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A19.P1",
+   "gloss": "e 가 분쟁조정을 위하여 행해지는 것"
+  },
+  {
+   "name": "정당사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009627.A19.P1",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "출석요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A19.P2",
+   "gloss": "x 가 사건 e 에서 y 에게 위원회 출석을 요구한다"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A19.P2",
+   "gloss": "x 가 사건 e 에서 y 의 의견을 듣는다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009627.A19.P2",
+   "phrase": "필요하다고 인정하면"
+  },
+  {
+   "name": "분쟁당사자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A19.P1",
+   "gloss": "x 는 분쟁당사자 또는 인터넷주소관리기관등"
+  },
+  {
+   "name": "참고인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A19.P2",
+   "gloss": "x 는 분쟁에 관하여 참고할 사람"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "조정거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A21.P1",
+   "gloss": "x 가 사건 e 의 조정을 거부할 수 있다"
+  },
+  {
+   "name": "분쟁적합",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009627.A21.P1",
+   "phrase": "분쟁의 성질상 적합하지 아니하다고 인정"
+  },
+  {
+   "name": "거부사유통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A21.P1",
+   "gloss": "x 가 신청인에게 조정 거부 사유를 통보한 사건 e"
+  },
+  {
+   "name": "조정중지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A21.P2",
+   "gloss": "x 가 사건 a 의 조정을 중지한다"
+  },
+  {
+   "name": "소제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A21.P2",
+   "gloss": "당사자 y 가 사건 a 에 대해 소송을 제기한다"
+  },
+  {
+   "name": "처리진행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A21.P2",
+   "gloss": "사건 a 의 처리절차가 진행 중이다"
+  },
+  {
+   "name": "조정사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A21.P2",
+   "gloss": "a 는 신청된 조정사건이다"
+  },
+  {
+   "name": "신청인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A21.P1",
+   "gloss": "y 는 사건 a 의 신청인이다"
+  },
+  {
+   "name": "분쟁조정절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009627.A24",
+   "instrument": "대통령령",
+   "what": "분쟁조정위원회의 조직·운영 및 분쟁 조정의 방법·절차와 조정업무의 처리 등에 필요한 사항"
+  },
+  {
+   "name": "장외사항",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009627.A24",
+   "phrase": "이 장에서 정한 것 외에"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "분쟁조정위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A16",
+   "gloss": "x 는 분쟁조정위원회의 위원"
+  },
+  {
+   "name": "인터넷주소업무종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A26",
+   "gloss": "x 는 인터넷주소관리기관의 업무에 종사하는 사람"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "혼동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A507",
+   "gloss": "x 는 채권과 채무의 혼동"
+  },
+  {
+   "name": "영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A5",
+   "gloss": "x 는 상인 y 의 영업"
+  },
+  {
+   "name": "국내등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A18_2.P1.I1",
+   "gloss": "x 는 국내에 등록된 인터넷주소"
+  },
+  {
+   "name": "표장권리침해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18_2.P1.I1",
+   "gloss": "x 의 사용이 y 로 보호되는 표장에 대한 권리를 침해함"
+  },
+  {
+   "name": "국내인식",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A18_2.P1.I2",
+   "gloss": "x 는 국내에 널리 인식된 상품 또는 영업"
+  },
+  {
+   "name": "혼동야기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18_2.P1.I2",
+   "gloss": "x 의 사용이 y 와 혼동을 일으킴"
+  },
+  {
+   "name": "국내저명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A18_2.P1.I3",
+   "gloss": "x 는 국내에서 저명한 성명·명칭·표장·상호"
+  },
+  {
+   "name": "식별력명성손상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18_2.P1.I3",
+   "gloss": "x 의 사용이 y 의 식별력이나 명성을 손상함"
+  },
+  {
+   "name": "방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18_2.P2",
+   "gloss": "x 의 등록·보유·사용이 y 의 등록 또는 사용을 방해함"
+  },
+  {
+   "name": "부당이득목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18_2.P2",
+   "gloss": "x 의 행위가 부당한 이득을 얻으려는 목적으로 행하여짐 (y 는 판매·대여 상대)"
+  },
+  {
+   "name": "동일명칭",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18_2.P3",
+   "gloss": "x 의 인터넷주소가 y 의 성명·명칭·표장·상호와 동일함"
+  },
+  {
+   "name": "정당이익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A18_2.P3",
+   "gloss": "x 가 y 의 등록이나 사용에 정당한 권리나 이익을 가짐"
+  },
+  {
+   "name": "분쟁조정업무종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A23",
+   "gloss": "x 는 분쟁조정위원회의 분쟁조정업무에 종사하는 사람 또는 종사하였던 사람"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A23",
+   "gloss": "비밀 i 를 x 가 직무상 알게 되었다"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A23",
+   "gloss": "x 는 비밀 (직무상 알게 된 비밀)"
+  },
+  {
+   "name": "타인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A23",
+   "gloss": "y 는 타인 (직무와 무관한 다른 사람)"
+  },
+  {
+   "name": "누설",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009627.A23",
+   "gloss": "사건 e 에서 행위자 x 가 비밀 i 를 타인 y 에게 알림"
+  },
+  {
+   "name": "목적외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A23",
+   "gloss": "행위자 x 가 비밀 i 를 직무상 목적 외의 용도로 사용함"
+  },
+  {
+   "name": "다른법률특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A23",
+   "gloss": "b 는 다른 법률에 특별한 규정 (예외 근거)"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "강요죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A324",
+   "gloss": "x 는 강요죄"
+  },
+  {
+   "name": "공정투명절차",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A14.P2",
+   "gloss": "사건 e 가 선정 c 에 관하여 공정하고 투명한 절차를 따름"
+  },
+  {
+   "name": "부당한조건",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부당한 조건",
+   "src": "L009627.A14.P2",
+   "gloss": "c 는 부당한 조건 (불확정 개념)"
+  },
+  {
+   "name": "조건강요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009627.A14.P2",
+   "gloss": "사건 e 로 행위자가 상대방에게 조건 c 를 강요함 (행정상 조건 부과 맥락)"
+  },
+  {
+   "name": "선정절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009627.A14.P2",
+   "gloss": "e 는 제1항에 따른 인터넷주소관리대행자 선정 사건"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 인터넷주소(x) ↔ 인터넷주소(x)",
+   "tgt": "인터넷주소",
+   "tgt_class": "act",
+   "obj": "인터넷주소",
+   "obj_class": "act",
+   "note": "정의 슬롯: 정의 본체는 vocab 의 def 로 표현됨",
+   "id": "A2.N1",
+   "src": "L009627.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 인터넷주소자원(x) ↔ 인터넷주소자원(x)",
+   "tgt": "인터넷주소자원",
+   "tgt_class": "act",
+   "obj": "인터넷주소자원",
+   "obj_class": "act",
+   "note": "정의 슬롯",
+   "id": "A2.N2",
+   "src": "L009627.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 인터넷주소관리기관(x) ↔ 인터넷주소관리기관(x)",
+   "tgt": "인터넷주소관리기관",
+   "tgt_class": "act",
+   "obj": "인터넷주소관리기관",
+   "obj_class": "body",
+   "note": "정의 슬롯",
+   "id": "A2.N3",
+   "src": "L009627.A2.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 인터넷주소사용자(x) ↔ 인터넷주소사용자(x)",
+   "tgt": "인터넷주소의 사용자",
+   "tgt_class": "act",
+   "obj": "인터넷주소의 사용자",
+   "obj_class": "act",
+   "note": "정의 슬롯",
+   "id": "A2.N4",
+   "src": "L009627.A2.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 개인정보(x) ↔ 개인정보(x)",
+   "tgt": "개인정보",
+   "tgt_class": "personal_data",
+   "obj": "개인정보",
+   "obj_class": "personal_data",
+   "note": "정의 슬롯 (외부 정의 인용)",
+   "id": "A2.N5",
+   "src": "L009627.A2.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 인터넷주소관리대행자(x) ↔ 인터넷주소관리대행자(x)",
+   "tgt": "인터넷주소관리대행자",
+   "tgt_class": "body",
+   "obj": "인터넷주소관리대행자",
+   "obj_class": "body",
+   "note": "정의 슬롯",
+   "id": "A2.N6",
+   "src": "L009627.A2.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 최상위도메인등록업체(x) ↔ 최상위도메인등록업체(x)",
+   "tgt": "최상위도메인등록업체",
+   "tgt_class": "body",
+   "obj": "최상위도메인등록업체",
+   "obj_class": "body",
+   "note": "정의 슬롯",
+   "id": "A2.N7",
+   "src": "L009627.A2.I7"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "분쟁(x)",
+   "act": "∃ c. 분쟁조정위원회(c) ∧ 분쟁조정설치(c)",
+   "tgt": "분쟁조정위원회",
+   "tgt_class": "body",
+   "obj": "분쟁조정위원회",
+   "obj_class": "body",
+   "id": "A16.N1",
+   "src": "L009627.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "분쟁조정위원회(c)",
+   "cond": "⊤",
+   "act": "∀ y. 구성원(c,y) → 위원(y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "분쟁조정위원회",
+   "obj_class": "body",
+   "id": "A16.N2",
+   "src": "L009627.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "장관(e)",
+   "cond": "위원(y)",
+   "act": "∃ e. 위원임명(e,y) ∧ 행위자(e,y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "분쟁조정위원회",
+   "obj_class": "body",
+   "id": "A16.N3",
+   "src": "L009627.A16.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "위원(y)",
+   "act": "∃ t. 임기(t,y)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "분쟁조정위원회",
+   "obj_class": "body",
+   "id": "A16.N4",
+   "src": "L009627.A16.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "장관(e)",
+   "cond": "위원(y) ∧ 위원장(y)",
+   "act": "∃ e. 위원임명(e,y)",
+   "tgt": "위원장",
+   "tgt_class": "person",
+   "obj": "분쟁조정위원회",
+   "obj_class": "body",
+   "id": "A16.N5",
+   "src": "L009627.A16.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "분쟁조정위원회(c)",
+   "act": "∃ s. 사무국(s)",
+   "tgt": "사무국",
+   "tgt_class": "body",
+   "obj": "인터넷진흥원",
+   "obj_class": "body",
+   "id": "A16.N6",
+   "src": "L009627.A16.P6"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "¬ 분쟁조정위원회위원(x)",
+   "cond": "⊤",
+   "act": "¬ 명칭사용(x,분쟁조정위원회명칭)",
+   "tgt": "명칭",
+   "tgt_class": "act",
+   "obj": "분쟁조정위원회",
+   "obj_class": "body",
+   "id": "A16.N7",
+   "src": "L009627.A16.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수립시행(x,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A5.N1",
+   "src": "L009627.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "⊤",
+   "act": "포함사항(x,y)",
+   "tgt": "기본목표",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "각 호 항목은 포함사항(x,·)의 한 원소로, 호별로 제시된 내용만 포함",
+   "id": "A5.N2",
+   "src": "L009627.A5.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "⊤",
+   "act": "포함사항(x,y)",
+   "tgt": "현황과 수급",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "호 항목 N2 와 같은 구조",
+   "id": "A5.N3",
+   "src": "L009627.A5.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "⊤",
+   "act": "포함사항(x,y)",
+   "tgt": "개발과 표준화",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "호 항목",
+   "id": "A5.N4",
+   "src": "L009627.A5.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "⊤",
+   "act": "포함사항(x,y)",
+   "tgt": "사용자 보호와 분쟁해결",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "호 항목",
+   "id": "A5.N5",
+   "src": "L009627.A5.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "⊤",
+   "act": "포함사항(x,y)",
+   "tgt": "국가 지방자치단체 민간 협력",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "호 항목",
+   "id": "A5.N6",
+   "src": "L009627.A5.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "⊤",
+   "act": "포함사항(x,y)",
+   "tgt": "국제협력",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "호 항목",
+   "id": "A5.N7",
+   "src": "L009627.A5.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "⊤",
+   "act": "포함사항(x,y)",
+   "tgt": "재원의 조달과 운용",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "호 항목",
+   "id": "A5.N8",
+   "src": "L009627.A5.P2.I7"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기본계획(x)",
+   "cond": "⊤",
+   "act": "포함사항(x,y)",
+   "tgt": "그 밖의 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "호 항목",
+   "id": "A5.N9",
+   "src": "L009627.A5.P2.I8"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "∃ g. 기본계획(g) ∧ 수립시행(x,g)",
+   "act": "∃ e. 인터넷주소정책위원회심의의결(e,y) ∧ 행위자(e,x)",
+   "tgt": "심의ㆍ의결",
+   "tgt_class": "proceeding",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A5.N10",
+   "src": "L009627.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "과학기술정보통신부(x)",
+   "cond": "⊤",
+   "act": "∃ c. 주소정책위원회(c) ∧ 소속(c,x)",
+   "tgt": "주소정책위원회",
+   "tgt_class": "body",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "note": "두다 = 설치(constitutive)",
+   "id": "A6.N1",
+   "src": "L009627.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 심의의결(e,c) ∧ 행위자(e,x) ∧ 사항(c)",
+   "tgt": "기본계획의 수립·시행",
+   "tgt_class": "record",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "id": "A6.N2",
+   "src": "L009627.A6.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 심의의결(e,c) ∧ 행위자(e,x) ∧ 승인업무위탁(c)",
+   "tgt": "업무위탁 승인",
+   "tgt_class": "proceeding",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "id": "A6.N3",
+   "src": "L009627.A6.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 심의의결(e,c) ∧ 행위자(e,x) ∧ 승인준칙(c)",
+   "tgt": "인터넷주소관리준칙 승인",
+   "tgt_class": "record",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "id": "A6.N4",
+   "src": "L009627.A6.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 심의의결(e,c) ∧ 행위자(e,x) ∧ 분쟁해결정책(c)",
+   "tgt": "분쟁 해결 주요 정책",
+   "tgt_class": "proceeding",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "id": "A6.N5",
+   "src": "L009627.A6.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 심의의결(e,c) ∧ 행위자(e,x) ∧ 국제협력정책(c)",
+   "tgt": "주요 국제협력",
+   "tgt_class": "act",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "id": "A6.N6",
+   "src": "L009627.A6.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 심의의결(e,c) ∧ 행위자(e,x) ∧ 개발표준화(c)",
+   "tgt": "개발 및 표준화",
+   "tgt_class": "act",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "id": "A6.N7",
+   "src": "L009627.A6.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "∃ y. 위원장(x,y)",
+   "act": "∃ e c. 심의의결(e,c) ∧ 행위자(e,x) ∧ 회의부치사항(c)",
+   "tgt": "회의 부치는 정책사항",
+   "tgt_class": "act",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "note": "위원장이 회의에 부친 사항에 한함",
+   "id": "A6.N8",
+   "src": "L009627.A6.P2.I7"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "위원 구성",
+   "tgt_class": "body",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "note": "20명 이내 위원 구성 (병렬 1/2)",
+   "id": "A6.N9",
+   "src": "L009627.A6.P3"
+  },
+  {
+   "slot": "N10",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "주소정책위원회(x)",
+   "cond": "위원(x,y)",
+   "act": "위원장(x,y)",
+   "tgt": "위원장",
+   "tgt_class": "person",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "note": "위원 중에서 호선 (병렬 2/2)",
+   "id": "A6.N10",
+   "src": "L009627.A6.P3"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "학식경험자(y)",
+   "act": "∃ e. 위촉지명(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "주소정책위원회",
+   "obj_class": "body",
+   "note": "각 호 중 고루 포함되어야 함",
+   "id": "A6.N11",
+   "src": "L009627.A6.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "인터넷주소자원(y) ∧ 필요(y)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "시책",
+   "tgt_class": "record",
+   "obj": "인터넷주소자원",
+   "obj_class": "act",
+   "note": "개발과 표준화를 위한 시책으로 한정; 수립과 시행 모두 의무",
+   "id": "A7.N1",
+   "src": "L009627.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "민간연구개발표준화사업(y)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 재정적행정적기술적(e)",
+   "tgt": "민간 연구개발ㆍ표준화사업",
+   "tgt_class": "act",
+   "obj": "인터넷주소자원",
+   "obj_class": "act",
+   "id": "A7.N2",
+   "src": "L009627.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "i",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "인터넷주소자원(i) ∧ 확충목적(c,i)",
+   "act": "∃ e. 수립시행(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 시책(c) ∧ 상호협력(c) ∧ ∃ g. 국제기구(g) ∧ 상대방(e,g)",
+   "tgt": "상호협력 시책",
+   "tgt_class": "act",
+   "obj": "인터넷주소자원",
+   "obj_class": "record",
+   "note": "인터넷 안정적 운영 목적구는 조건으로 흡수; 수립·시행 두 행위를 한 슬롯에 묶음",
+   "id": "A8.N1",
+   "src": "L009627.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "a",
+    "i"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "민간국제협력활동(a) ∧ 인터넷주소자원(i) ∧ 관계(a,i)",
+   "act": "∃ e. 민간활동지원(e) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "민간 국제협력활동",
+   "tgt_class": "act",
+   "obj": "인터넷주소자원",
+   "obj_class": "record",
+   "id": "A8.N2",
+   "src": "L009627.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "u",
+    "e"
+   ],
+   "subject": "인터넷진흥원(x)",
+   "cond": "인터넷주소관리업무(u) ∧ 행위자(e,x) ∧ 대상(e,u) ∧ 인터넷주소별구분(u,u)",
+   "act": "∃ f. 승인(f,u) ∧ 행위자(f,x)",
+   "tgt": "인터넷주소관리업무",
+   "tgt_class": "act",
+   "obj": "인터넷주소관리업무",
+   "obj_class": "act",
+   "alt": "⊥",
+   "id": "A9.N1",
+   "src": "L009627.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "인터넷진흥원(x)",
+   "cond": "인터넷주소자원개발이용촉진(e)",
+   "act": "∃ c. 한국인터넷정보센터(c) ∧ 둠(e,x) ∧ 대상(e,c)",
+   "tgt": "한국인터넷정보센터",
+   "tgt_class": "body",
+   "obj": "한국인터넷정보센터",
+   "obj_class": "body",
+   "note": "법적 설치 효과; 목적 구절은 조건으로 둠",
+   "id": "A9_2.N1",
+   "src": "L009627.A9_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "b"
+   ],
+   "subject": "인터넷프로토콜주소(i) ∧ 사용(x,i)",
+   "cond": "인터넷주소관리기관(b)",
+   "act": "할당받음(x,i) ∧ ∃ e. 할당(e) ∧ 행위자(e,b) ∧ 상대방(e,x) ∧ 대상(e,i)",
+   "tgt": "인터넷 프로토콜 주소",
+   "tgt_class": "act",
+   "obj": "인터넷 프로토콜 주소",
+   "obj_class": "act",
+   "note": "사용하려는 자이므로 사용은 의도된 사용으로 읽음",
+   "id": "A10.N1",
+   "src": "L009627.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "인터넷주소관리기관(x)",
+   "cond": "인터넷주소관리준칙(c)",
+   "act": "∃ e. 작성(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ ∃ s. 승인(s) ∧ 행위자(s,x) ∧ 대상(s,c)",
+   "tgt": "인터넷주소관리준칙",
+   "tgt_class": "record",
+   "obj": "인터넷주소관리준칙",
+   "obj_class": "record",
+   "note": "작성 후 승인 필요",
+   "id": "A13.N1",
+   "src": "L009627.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "인터넷주소관리기관(x)",
+   "cond": "∃ e. 준칙변경(e) ∧ 행위자(e,x)",
+   "act": "∃ s. 승인(s) ∧ 행위자(s,x) ∧ 대상(s,변경사항)",
+   "tgt": "승인받은 사항 변경",
+   "tgt_class": "record",
+   "obj": "인터넷주소관리준칙",
+   "obj_class": "record",
+   "id": "A13.N2",
+   "src": "L009627.A13.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "인터넷주소관리기관(x)",
+   "cond": "인터넷주소관리준칙(c)",
+   "act": "∃ e. 준칙성실준수(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "인터넷주소관리준칙",
+   "tgt_class": "record",
+   "obj": "인터넷주소관리준칙",
+   "obj_class": "record",
+   "id": "A13.N3",
+   "src": "L009627.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "분쟁(k) ∧ 조정신청자(x)",
+   "cond": "분쟁(k) ∧ 관련(x,k)",
+   "act": "∃ e. 조정신청(e) ∧ 행위자(e,x) ∧ 상대방(e,분쟁조정위원회) ∧ 대상(e,k)",
+   "tgt": "조정 신청",
+   "tgt_class": "proceeding",
+   "obj": "분쟁조정위원회",
+   "obj_class": "body",
+   "note": "분쟁 관련 주체 x 는 인터넷주소 등록·보유·사용 분쟁의 당사자",
+   "id": "A18.N1",
+   "src": "L009627.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "조정신청(a) ∧ 대상(a,k)",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,피신청인) ∧ 내용(e,사실) ∧ 대상(e,k)",
+   "tgt": "사실",
+   "tgt_class": "record",
+   "obj": "조정신청",
+   "obj_class": "proceeding",
+   "note": "피신청인은 인터넷주소의 등록인",
+   "id": "A18.N2",
+   "src": "L009627.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "피신청인(x)",
+   "cond": "통지(e) ∧ 상대방(e,x) ∧ 대상(e,k)",
+   "act": "∃ f. 답변서제출(f) ∧ 행위자(f,x) ∧ 상대방(f,분쟁조정위원회) ∧ 대상(f,k) ∧ 지체없이(e,f)",
+   "exempt": "∃ g. 연장요청(g) ∧ 행위자(g,x) ∧ 대상(g,k) ∧ 불가피사유(x)",
+   "tgt": "답변서등",
+   "tgt_class": "record",
+   "obj": "조정신청",
+   "obj_class": "proceeding",
+   "note": "14일 이내 기한은 open texture 가 아닌 명시 기한; 단서의 연장은 한 차례에 한정",
+   "id": "A18.N3",
+   "src": "L009627.A18.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "피신청인(p) ∧ 제출기한내미제출(p,k)",
+   "act": "∃ e. 심리(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,피신청인)",
+   "tgt": "심리",
+   "tgt_class": "proceeding",
+   "obj": "조정신청",
+   "obj_class": "proceeding",
+   "id": "A18.N4",
+   "src": "L009627.A18.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "조정신청(a) ∧ 대상(a,k)",
+   "act": "∃ e. 조정부구성(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "조정부",
+   "tgt_class": "body",
+   "obj": "조정신청",
+   "obj_class": "proceeding",
+   "id": "A18.N5",
+   "src": "L009627.A18.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "조정부구성(e) ∧ 대상(e,k)",
+   "act": "∃ f. 심리(f) ∧ 행위자(f,x) ∧ 대상(f,k) ∧ 기한내(e,f)",
+   "exempt": "부득이사정(x)",
+   "tgt": "사건",
+   "tgt_class": "proceeding",
+   "obj": "조정신청",
+   "obj_class": "proceeding",
+   "note": "기한은 조정부 구성 후 14일, 부득이 사정 시 연장 가능",
+   "id": "A18.N6",
+   "src": "L009627.A18.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "기간연장(a,k) ∧ 대상(a,k)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,당사자) ∧ 대상(e,k) ∧ 내용(e,기간연장)",
+   "tgt": "기간 연장 사실",
+   "tgt_class": "record",
+   "obj": "조정신청",
+   "obj_class": "proceeding",
+   "id": "A18.N7",
+   "src": "L009627.A18.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "조정신청(e,y) ∧ 행위자(e,y) ∧ 분쟁조정(e)",
+   "act": "∃ c. 조정비용(c) ∧ 대상(e,c) ∧ 조정비용부담방식(c)",
+   "tgt": "조정비용",
+   "tgt_class": "money",
+   "obj": "조정비용",
+   "obj_class": "money",
+   "note": "부담 방법과 범위는 대통령령으로 위임되어 본 규범에서 확정하지 않음",
+   "id": "A22.N1",
+   "src": "L009627.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x)",
+   "cond": "인터넷주소자원(i)",
+   "act": "∃ e. 촉진(e,x) ∧ 대상(e,i) ∧ 공정사용(e,i)",
+   "tgt": "인터넷주소자원의 개발과 이용",
+   "tgt_class": "act",
+   "obj": "인터넷주소자원",
+   "obj_class": "act",
+   "note": "노력의무(법적 구속력 약함); 공정사용 상태를 사건 단위로 표현",
+   "id": "A3.N1",
+   "src": "L009627.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "인터넷주소자원(p)",
+   "act": "투명(p) ∧ 민주적수립(p,x)",
+   "tgt": "인터넷주소자원 관련 정책",
+   "tgt_class": "record",
+   "obj": "인터넷주소자원",
+   "obj_class": "act",
+   "note": "노력의무; 정책이 투명하고 민주적으로 수립·시행되는 상태를 노력 대상으로 함",
+   "id": "A3.N2",
+   "src": "L009627.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ y. 인터넷주소자원(y) ∧ 적용(x,y)",
+   "tgt": "인터넷주소자원",
+   "tgt_class": "record",
+   "obj": "인터넷주소자원",
+   "obj_class": "record",
+   "note": "선언 규범: 법의 적용범위 선언. 적용 대상은 대한민국 할당 IP 주소와 대한민국 등록·보유·사용 도메인이름등",
+   "id": "A4.N1",
+   "src": "L009627.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "도메인등록(x,i)",
+   "act": "¬ (∃ y. 정당권원(y) ∧ 등록방해(x,y)) ∧ ¬ (부정목적(x) ∧ 도메인등록(x,i))",
+   "tgt": "도메인이름등",
+   "tgt_class": "record",
+   "obj": "도메인이름등",
+   "obj_class": "record",
+   "note": "등록방해 및 부정목적 등록·보유·사용을 금지; 부정목적·부당이득은 open_texture",
+   "id": "A12.N1",
+   "src": "L009627.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "정당권원(x)",
+   "cond": "∃ y. 위반등록(y,i)",
+   "act": "∃ e. 등록말소청구(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 상대방(e,법원)",
+   "tgt": "등록말소 또는 등록이전",
+   "tgt_class": "proceeding",
+   "obj": "도메인이름등",
+   "obj_class": "record",
+   "note": "제1항 위반자에 대해 법원에 등록말소 또는 등록이전을 청구할 수 있음",
+   "id": "A12.N2",
+   "src": "L009627.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "위원(x)",
+   "cond": "제척사유(x) ∧ 사건(k)",
+   "act": "제척(x,k)",
+   "tgt": "사건 심의ㆍ의결",
+   "tgt_class": "proceeding",
+   "obj": "분쟁조정청구사건",
+   "obj_class": "proceeding",
+   "note": "제척은 자동 효과",
+   "id": "A17.N1",
+   "src": "L009627.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "당사자(x)",
+   "cond": "기피사유(y) ∧ 위원(y)",
+   "act": "∃ e. 기피신청(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "기피신청",
+   "tgt_class": "proceeding",
+   "obj": "위원",
+   "obj_class": "body",
+   "id": "A17.N2",
+   "src": "L009627.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "c",
+    "e",
+    "y"
+   ],
+   "subject": "분쟁조정위원회(c)",
+   "cond": "기피신청(e,y) ∧ 기피타당(c,e)",
+   "act": "∃ f. 기피결정(f,y) ∧ 행위자(f,c) ∧ 대상(f,y)",
+   "tgt": "기피 결정",
+   "tgt_class": "measure",
+   "obj": "위원",
+   "obj_class": "body",
+   "id": "A17.N3",
+   "src": "L009627.A17.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "위원(x)",
+   "cond": "(제척사유(x) ∨ 기피사유(x)) ∧ 사건(k)",
+   "act": "사건회피(k,x)",
+   "tgt": "사건 심의ㆍ의결",
+   "tgt_class": "proceeding",
+   "obj": "분쟁조정청구사건",
+   "obj_class": "proceeding",
+   "id": "A17.N4",
+   "src": "L009627.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "분쟁조정목적(e) ∧ 행위자(e,x)",
+   "act": "∃ c. 자료요청(e,c) ∧ 상대방(e,y) ∧ 분쟁당사자등(y) ∧ 내용(e,c)",
+   "tgt": "자료 제공",
+   "tgt_class": "record",
+   "obj": "분쟁조정",
+   "obj_class": "proceeding",
+   "note": "요청 상대 y 는 분쟁당사자 또는 인터넷주소관리기관등",
+   "id": "A19.N1",
+   "src": "L009627.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "분쟁당사자등(x)",
+   "cond": "∃ r. 자료요청(r,y) ∧ 상대방(r,x) ∧ ¬ 정당사유(e)",
+   "act": "∃ e2. 따름(e2) ∧ 행위자(e2,x) ∧ 대상(e2,r)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "분쟁조정",
+   "obj_class": "proceeding",
+   "exempt": "정당사유(e)",
+   "id": "A19.N2",
+   "src": "L009627.A19.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "필요인정(e) ∧ 행위자(e,x)",
+   "act": "∃ c. 출석요구(e,c) ∧ 상대방(e,y) ∧ (당사자(y) ∨ 참고인(y)) ∧ ∃ f. 의견청취(f,y) ∧ 행위자(f,x)",
+   "tgt": "출석 및 의견",
+   "tgt_class": "act",
+   "obj": "분쟁조정",
+   "obj_class": "proceeding",
+   "id": "A19.N3",
+   "src": "L009627.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "조정사건(a) ∧ (분쟁적합(a) ∨ 부정목적(a))",
+   "act": "조정거부(x,a)",
+   "tgt": "조정",
+   "tgt_class": "proceeding",
+   "obj": "분쟁",
+   "obj_class": "proceeding",
+   "id": "A21.N1",
+   "src": "L009627.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "조정사건(a) ∧ 조정거부(x,a)",
+   "act": "∀ y. 신청인(y,a) → ∃ e c. 거부사유통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "조정 거부 사유",
+   "tgt_class": "record",
+   "obj": "분쟁",
+   "obj_class": "proceeding",
+   "id": "A21.N2",
+   "src": "L009627.A21.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "y",
+    "e",
+    "k"
+   ],
+   "subject": "분쟁조정위원회(x)",
+   "cond": "조정사건(a) ∧ 처리진행(a) ∧ ∃ y. 당사자(y,a) ∧ 소제기(y,a)",
+   "act": "조정중지(x,a) ∧ ∀ z. (당사자(z,a) ∧ z ≠ y) → ∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,a)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "분쟁",
+   "obj_class": "proceeding",
+   "note": "'한쪽 당사자가 소송을 제기' 의 사실을 다른 당사자에게 통보; 통보 사건은 소제기 사실 포함",
+   "id": "A21.N3",
+   "src": "L009627.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "d",
+    "i"
+   ],
+   "subject": "조정부(x)",
+   "cond": "인터넷주소(d) ∧ 등록(피신청인,d) ∧ 사용(피신청인,d) ∧ (∃ i. 표장권리침해(d,i) ∨ 혼동야기(d,i) ∨ 식별력명성손상(d,i))",
+   "act": "∃ e. 조정결정(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 상대방(e,신청인)",
+   "tgt": "인터넷주소",
+   "tgt_class": "record",
+   "obj": "인터넷주소분쟁조정위원회",
+   "obj_class": "body",
+   "note": "조정결정 내용(이전 또는 말소)은 e 의 선택; 세 호의 구체 술어는 vocab 참조",
+   "id": "A18_2.N1",
+   "src": "L009627.A18_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "조정부(x)",
+   "cond": "인터넷주소(d) ∧ ((∃ y. 방해(d,y)) ∨ (∃ g. 부당이득목적(d,g)))",
+   "act": "∃ e2. 조정결정(e2) ∧ 행위자(e2,x) ∧ 대상(e2,d) ∧ 상대방(e2,신청인)",
+   "tgt": "인터넷주소",
+   "tgt_class": "record",
+   "obj": "인터넷주소분쟁조정위원회",
+   "obj_class": "body",
+   "note": "제1항과 같은 결정 — N1 의 act 를 참조. 원문의 '…자에게 판매ㆍ대여하려는 등' 은 부당이득목적 술어로 묶음",
+   "id": "A18_2.N2",
+   "src": "L009627.A18_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "조정부(x)",
+   "cond": "인터넷주소(d) ∧ (정당권원(피신청인,명칭) ∨ 동일명칭(d,명칭) ∨ 정당이익(피신청인,d))",
+   "act": "∃ e. 기각(e) ∧ 행위자(e,x) ∧ 대상(e,신청) ∧ 내용(e,신청)",
+   "tgt": "신청",
+   "tgt_class": "proceeding",
+   "obj": "인터넷주소분쟁조정위원회",
+   "obj_class": "body",
+   "exempt": "(∃ i. 표장권리침해(d,i) ∨ 혼동야기(d,i) ∨ 식별력명성손상(d,i)) ∨ (∃ y. 방해(d,y)) ∨ (∃ g. 부당이득목적(d,g))",
+   "note": "'제1항 및 제2항에도 불구하고' 는 N1·N2 에 대한 특칙: 기각은 N1·N2 의 근거가 되는 사정이 없을 때 가능하다고 읽음 (exempt 로 표시). 원문 '동일한다' 는 '동일하거나' 의 오기로 보고 동일명칭으로 옮김",
+   "id": "A18_2.N3",
+   "src": "L009627.A18_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "분쟁조정업무종사자(x)",
+   "cond": "비밀(i) ∧ 직무상알게됨(x,i)",
+   "act": "¬ ((∃ y. 타인(y) ∧ 누설(e,x,i,y)) ∨ 목적외사용(x,i))",
+   "exempt": "∃ b. 다른법률특별규정(b)",
+   "tgt": "직무상 알게 된 비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "note": "‘또는’ 으로 연결된 두 행위(누설, 목적 외 사용)를 하나의 금지 규범의 선언지로 묶음. 단서는 조문 전체에 걸린다.",
+   "id": "A23.N1",
+   "src": "L009627.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "d"
+   ],
+   "subject": "인터넷주소관리기관(x)",
+   "cond": "인터넷주소할당등록업무(d) ∧ 일부(d)",
+   "act": "∃ e. 선정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 인터넷주소관리대행자(y) ∧ 목적(e,d)",
+   "tgt": "인터넷주소관리대행자",
+   "tgt_class": "body",
+   "obj": "인터넷주소관리업무",
+   "obj_class": "proceeding",
+   "note": "'일부 대행'의 목적 개체 d 는 암묵적 결속",
+   "id": "A14.N1",
+   "src": "L009627.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e0"
+   ],
+   "subject": "인터넷주소관리기관(x)",
+   "cond": "∃ y. 인터넷주소관리대행자(y) ∧ 선정절차(e0) ∧ 행위자(e0,x) ∧ 대상(e0,y)",
+   "act": "∃ e. 공정투명절차(e) ∧ 행위자(e,x) ∧ 대상(e,e0)",
+   "tgt": "선정 절차",
+   "tgt_class": "proceeding",
+   "obj": "인터넷주소관리대행자",
+   "obj_class": "body",
+   "id": "A14.N2",
+   "src": "L009627.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e0",
+    "y",
+    "c"
+   ],
+   "subject": "인터넷주소관리기관(x)",
+   "cond": "∃ e0. 선정절차(e0) ∧ 행위자(e0,x) ∧ 대상(e0,y) ∧ 인터넷주소관리대행자(y)",
+   "act": "∃ e. 조건강요(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 부당한조건(c)",
+   "tgt": "부당한 조건",
+   "tgt_class": "act",
+   "obj": "인터넷주소관리대행자",
+   "obj_class": "body",
+   "note": "형법 강요죄 정의와 다른 행정상 조건 부과 맥락; 암묵정의 채택은 보류",
+   "id": "A14.N3",
+   "src": "L009627.A14.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A26",
+   "src": "L009627.A26",
+   "as": "공무원",
+   "who": "∀ x. (분쟁조정위원(x) ∨ 인터넷주소업무종사자(x)) → 공무원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}
