@@ -1,0 +1,786 @@
+{
+ "law": "L000925",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "해면구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925",
+   "gloss": "x 는 군사상 방어가 필요하여 지정된 해면구역이다"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A1",
+   "gloss": "사건 e 에서 x 가 대상 y 를 지정한다"
+  },
+  {
+   "name": "통제",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000925.A1",
+   "gloss": "사건 e 에서 x 가 구역 k 에서의 항행·어로 등 행위 b 를 통제한다"
+  },
+  {
+   "name": "해상작전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A1",
+   "gloss": "x 는 해상작전이다"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "방어해면구역출입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A4",
+   "gloss": "e 는 선박 i 가 방어해면구역에 출입하는 사건이다"
+  },
+  {
+   "name": "방어해면구역항행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A4",
+   "gloss": "e 는 선박 i 가 방어해면구역에서 항행하는 사건이다"
+  },
+  {
+   "name": "방어해면구역",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000925.A4",
+   "params": [
+    "x"
+   ],
+   "def": "∃ z. 방어해면구역지정(z,x)",
+   "gloss": "x 는 제2조 및 제3조에 따라 지정된 방어해면구역이다"
+  },
+  {
+   "name": "방어해면구역지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A2",
+   "gloss": "z 는 해면 x 를 방어해면구역으로 지정한 행위이다"
+  },
+  {
+   "name": "관할통제권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A4",
+   "gloss": "x 는 해군작전사령관 또는 함대사령관으로서 관할통제권자이다"
+  },
+  {
+   "name": "허가",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000925.A4",
+   "gloss": "e 는 관할통제권자 x 가 선박 i 에게 허가하는 사건이다"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "방어해면구역선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A5",
+   "gloss": "x 는 방어해면구역에 있는 선박이다"
+  },
+  {
+   "name": "군사작전필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000925.A5",
+   "phrase": "군사작전상 필요하여",
+   "gloss": "x 가 군사작전상 필요하다고 판단하여 y 를 내린다"
+  },
+  {
+   "name": "명령하다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000925.A5",
+   "gloss": "x 가 사건 e 로 y 에게 명령을 내린다"
+  },
+  {
+   "name": "명령사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A5",
+   "gloss": "c 는 명령 e 가 다루는 사항 (각 호 중 하나)"
+  },
+  {
+   "name": "신호통신사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A5",
+   "gloss": "c 는 기적·기류·발광·등화·무선통신 등 선박 신호·통신에 관한 사항이다 (제1호)"
+  },
+  {
+   "name": "항행사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A5",
+   "gloss": "c 는 출발·정지·정박·항로변경 등 선박 항행에 관한 사항이다 (제2호)"
+  },
+  {
+   "name": "따르다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000925.A5",
+   "gloss": "x 가 사건 e 에서 명령 c 를 따른다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "원상회복",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A548",
+   "gloss": "x 는 해제로 인한 원상회복"
+  },
+  {
+   "name": "퇴거명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A7.P1",
+   "gloss": "x 가 사람/선박 y 에게 방어해면구역에서 퇴거하도록 명령한다"
+  },
+  {
+   "name": "강제퇴거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A7.P1",
+   "gloss": "x 가 y 를 강제로 방어해면구역에서 퇴거시킨다"
+  },
+  {
+   "name": "원상회복조치명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A7.P1",
+   "gloss": "x 가 y 에게 시설물 철거 등 원상회복에 필요한 조치를 명한다"
+  },
+  {
+   "name": "허가받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A4",
+   "gloss": "y 가 사건/행위 k 에 대해 관할통제권자 x 의 허가를 받았다"
+  },
+  {
+   "name": "방어해면구역출입항행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A7.P1.I1",
+   "gloss": "선박 y 가 방어해면구역을 출입 또는 항행했다 (사건 k)"
+  },
+  {
+   "name": "명령불복",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A7.P1.I2",
+   "gloss": "선박 y 가 제5조 명령을 따르지 않았다"
+  },
+  {
+   "name": "제한금지행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A7.P1.I3",
+   "gloss": "자 y 가 제6조제1항에 따라 제한·금지된 행위 k 를 했다"
+  },
+  {
+   "name": "외국군함비상업정부선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A7.P1.I1",
+   "gloss": "x 는 외국의 군함 또는 비상업용 정부선박이다 (제1호 괄호 제외 대상)"
+  },
+  {
+   "name": "행정상강제절차",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A7.P2",
+   "gloss": "사건 e 가 행정기본법 제32조 또는 제33조에 따른 행정상 강제 절차이다"
+  },
+  {
+   "name": "긴급생략",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "국가안전보장·국방을 위하여 긴급한 경우",
+   "src": "L000925.A7.P2",
+   "gloss": "국가안전보장·국방을 위한 긴급한 경우 (불확정 개념)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "위반행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A10",
+   "gloss": "x 는 제8조 또는 제9조의 위반행위"
+  },
+  {
+   "name": "양벌대상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A10",
+   "gloss": "x 는 법인의 대표자, 법인 또는 개인의 대리인·사용인·그 밖의 종업원"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A10",
+   "gloss": "행위 e 가 개체 y 의 업무에 관하여 이루어짐"
+  },
+  {
+   "name": "행위자벌함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A10",
+   "gloss": "x 는 위반행위를 한 행위자로서 벌을 받음"
+  },
+  {
+   "name": "상당한주의감독",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000925.A10",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "gloss": "x 가 위반행위 방지를 위해 해당 업무에 관하여 상당한 주의와 감독을 게을리하지 않음"
+  },
+  {
+   "name": "외국군함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A11",
+   "gloss": "x 는 외국의 군함 또는 비상업용 정부선박"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A11",
+   "gloss": "x 가 법 i 를 위반한다"
+  },
+  {
+   "name": "시정요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A11",
+   "gloss": "사건 e 는 x 에게 시정을 요구하는 행위"
+  },
+  {
+   "name": "퇴거요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000925.A11",
+   "gloss": "사건 e 는 x 에게 구역 z 에서의 퇴거를 요구하는 행위"
+  },
+  {
+   "name": "방어해면법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925",
+   "gloss": "i 는 방어해면법"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "국무회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A88",
+   "gloss": "x 는 국무회의"
+  },
+  {
+   "name": "임시지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A3.P1",
+   "gloss": "사건 e 에서 x 가 해면 i 를 긴급 사유로 임시 지정한다"
+  },
+  {
+   "name": "긴급사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000925.A3.P1",
+   "phrase": "대비정규전ㆍ해상전투ㆍ대상륙방어전 등을 위한 군사작전상 긴급한 사유"
+  },
+  {
+   "name": "지정여유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000925.A3.P1",
+   "phrase": "제2조제1항에 따른 방어해면구역 지정을 기다릴 여유가 없을"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A3.P1",
+   "gloss": "사건 e 로 지정 사실 k 를 고시한다"
+  },
+  {
+   "name": "승인신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A3.P2",
+   "gloss": "사건 e 에서 x 가 국방부장관을 거쳐 대통령에게 승인을 신청한다"
+  },
+  {
+   "name": "경유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A3.P2",
+   "gloss": "사건 e 가 개체 m 을 거친다"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A3.P3",
+   "gloss": "사건 j 에서 대통령이 지정 i 에 대해 승인을 한다"
+  },
+  {
+   "name": "승인불성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A3.P4",
+   "gloss": "x 에 대해 대통령의 승인이 이루어지지 않았다"
+  },
+  {
+   "name": "효력상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000925.A3.P4",
+   "gloss": "x 는 효력을 상실한 방어해면구역 지정이다"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "선장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A745",
+   "gloss": "x 는 선박 y 의 선장"
+  },
+  {
+   "name": "허가받지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A8.P1",
+   "gloss": "x 가 사건 k 에 대해 관할통제권자의 허가를 받지 아니했다"
+  },
+  {
+   "name": "출입항행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A8.P1",
+   "gloss": "선박 y 가 방어해면구역을 출입하거나 항행한 사건 k"
+  },
+  {
+   "name": "범죄행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000925.A8.P2",
+   "gloss": "x 가 과실로 제1항의 죄를 범했다 (행위 k)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "행위(e) ∧ 행위자(e,x)",
+   "cond": "해면구역(y)",
+   "act": "지정(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "해면구역",
+   "tgt_class": "record",
+   "obj": "해면구역",
+   "obj_class": "measure",
+   "note": "이 법의 목적 조항; 지정 행위 자체는 다른 조문에서 규율",
+   "id": "A1.N1",
+   "src": "L000925.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "선박(i) ∧ 방어해면구역출입(e,i) ∧ 방어해면구역(e)",
+   "cond": "선박(i) ∧ 방어해면구역출입(e,i)",
+   "act": "∃ a. 관할통제권자(a) ∧ 허가(a,i) ∧ 행위자(e,a) ∧ 대상(e,i)",
+   "tgt": "허가",
+   "tgt_class": "measure",
+   "obj": "방어해면구역 출입",
+   "obj_class": "act",
+   "note": "선박이 방어해면구역을 출입하거나 항행하려는 경우 관할통제권자의 허가를 받아야 함; N1 은 출입 측면만 기술",
+   "id": "A4.N1",
+   "src": "L000925.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "방어해면구역선박(x)",
+   "cond": "∃ y. 관할통제권자(y) ∧ 군사작전필요(y,c) ∧ 명령하다(e,y,x) ∧ 명령사항(c,e)",
+   "act": "따르다(e,x,c) ∧ (신호통신사항(c) ∨ 항행사항(c))",
+   "tgt": "명령",
+   "tgt_class": "act",
+   "obj": "선박",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L000925.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "관할통제권자(x)",
+   "cond": "방어해면구역출입항행(k,y) ∨ 명령불복(k,y) ∨ 제한금지행위(k,y)",
+   "act": "퇴거명령(x,y) ∨ 강제퇴거(x,y) ∨ 원상회복조치명령(x,y)",
+   "tgt": "퇴거 또는 원상회복 조치",
+   "tgt_class": "measure",
+   "obj": "퇴거 조치",
+   "obj_class": "measure",
+   "note": "제1항 1호 허가 없는 출입·항행 선박은 외국 군함·비상업 정부선박 제외 (괄호 단서는 exempt 로 처리 가능)",
+   "exempt": "외국군함비상업정부선(y)",
+   "id": "A7.N1",
+   "src": "L000925.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "관할통제권자(x)",
+   "cond": "∃ k. 행정상강제절차(e,k)",
+   "act": "행정상강제절차(e,e)",
+   "tgt": "행정상 강제 절차",
+   "tgt_class": "proceeding",
+   "obj": "행정상 강제",
+   "obj_class": "proceeding",
+   "exempt": "긴급생략(e)",
+   "note": "단서는 긴급 시 절차 생략 허용 (exempt 로 표기)",
+   "id": "A7.N2",
+   "src": "L000925.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "양벌대상자(x)",
+   "cond": "위반행위(e) ∧ 행위자(e,b) ∧ 업무관련(e,x)",
+   "act": "행위자벌함(b) ∧ 벌금형부과(x)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "벌금형",
+   "obj_class": "money",
+   "exempt": "상당한주의감독(x)",
+   "note": "법인 또는 개인에게 해당 조문의 벌금형을 과한다는 선언; 단서는 면제로 처리",
+   "id": "A10.N1",
+   "src": "L000925.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "i",
+    "e"
+   ],
+   "subject": "관할통제권자(x)",
+   "cond": "외국군함(y) ∧ 위반(y,i) ∧ 방어해면법(i)",
+   "act": "∃ e. (시정요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)) ∨ (∃ z. 방어해면구역(z) ∧ 퇴거요구(e,y,z) ∧ 행위자(e,x) ∧ 상대방(e,y))",
+   "tgt": "시정 또는 퇴거",
+   "tgt_class": "measure",
+   "obj": "외국군함",
+   "obj_class": "act",
+   "note": "목적어 셋째 항 y 는 외국의 군함 및 비상업용 정부선박",
+   "id": "A11.N1",
+   "src": "L000925.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "합동참모의장(x) ∨ 해군작전사령관(x) ∨ 함대사령관(x)",
+   "cond": "긴급사유(k) ∧ 지정여유없음(k) ∧ 방어해면구역(i)",
+   "act": "∃ e. 임시지정(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ f. 고시(f) ∧ 행위자(f,x) ∧ 대상(f,i)",
+   "tgt": "방어해면구역 지정",
+   "tgt_class": "measure",
+   "obj": "방어해면구역",
+   "obj_class": "measure",
+   "note": "주체 선택적(any_of): 각자 또는 한 명인지 원문상 불명확; 고시 권한도 같은 주체에 허용된 것으로 읽음",
+   "id": "A3.N1",
+   "src": "L000925.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "임시지정(a,i) ∧ 행위자(a,x)",
+   "cond": "임시지정(a,i) ∧ 행위자(a,x)",
+   "act": "∃ e. 승인신청(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 지체없이(a,e) ∧ ∃ m. 국방부장관(m) ∧ 경유(e,m) ∧ ∃ p. 대통령(p) ∧ 상대방(e,p)",
+   "tgt": "대통령의 승인",
+   "tgt_class": "proceeding",
+   "obj": "방어해면구역",
+   "obj_class": "measure",
+   "note": "제1항에 따라 임시로 지정한 자 x 와 그 지정 사건 a 로 결속",
+   "id": "A3.N2",
+   "src": "L000925.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "j",
+    "i"
+   ],
+   "subject": "대통령(x)",
+   "cond": "승인신청(j,i)",
+   "act": "∃ d. 국무회의심의(d) ∧ 대상(d,j) ∧ 행위자(d,x)",
+   "tgt": "승인 절차의 국무회의 심의",
+   "tgt_class": "proceeding",
+   "obj": "대통령 승인",
+   "obj_class": "proceeding",
+   "note": "제2항에 따른 승인을 하려면 국무회의 심의를 거쳐야 함",
+   "id": "A3.N3",
+   "src": "L000925.A3.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "i",
+    "j"
+   ],
+   "subject": "방어해면구역(i)",
+   "cond": "승인신청(j,i) ∧ 승인불성립(j)",
+   "act": "효력상실(i)",
+   "tgt": "방어해면구역 지정 효력",
+   "tgt_class": "measure",
+   "obj": "방어해면구역",
+   "obj_class": "measure",
+   "note": "효력 상실은 자동 효과(constitutive)에 가까우나 원문 표현을 따라 declaration 으로 둠; subject 는 지정 대상 구역으로 채움",
+   "id": "A3.N4",
+   "src": "L000925.A3.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "효력상실(i)",
+   "act": "∃ e. 고시(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ a. 효력상실(a) ∧ 지체없이(a,e)",
+   "tgt": "효력 상실 사실",
+   "tgt_class": "record",
+   "obj": "방어해면구역",
+   "obj_class": "measure",
+   "note": "병렬 2/2; 제4항 두 번째 절 — 제2항의 경우 전제는 N4 의 승인불성립 조건으로 이미 반영됨",
+   "id": "A3.N5",
+   "src": "L000925.A3.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "선장(x,i)",
+   "cond": "선박(i) ∧ 방어해면구역출입항행(k,i)",
+   "act": "¬ ∃ e. 허가(e) ∧ 허가받음(k,i)",
+   "tgt": "방어해면구역 출입 또는 항행",
+   "tgt_class": "act",
+   "obj": "선박",
+   "obj_class": "act",
+   "note": "sanction 조문이므로 본 규범은 구성요건 표현. 처벌은 sanctions 에 기술",
+   "id": "A8.N1",
+   "src": "L000925.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "자(x)",
+   "cond": "과실(x,k) ∧ 범죄행위(x,k)",
+   "act": "⊤",
+   "tgt": "과실 범죄",
+   "tgt_class": "act",
+   "obj": "과실",
+   "obj_class": "act",
+   "note": "sanction 조문이므로 구성요건 표현",
+   "id": "A8.N2",
+   "src": "L000925.A8.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A8.P1",
+   "src": "L000925",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "선장(x,i)",
+   "trigger": "@breach[A8.N1](x,i,k)",
+   "cap": [
+    {
+     "when": "징역(x) ∧ 기한(x,3년)",
+     "won": 0
+    },
+    {
+     "when": "벌금(x) ∧ 수량(x,3000만원)",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A8.P2",
+   "src": "L000925",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "@breach[A8.N2](x,k)",
+   "cap": [
+    {
+     "when": "벌금(x) ∧ 수량(x,300만원)",
+     "won": 3000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

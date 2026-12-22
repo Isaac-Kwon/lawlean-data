@@ -1,0 +1,2837 @@
+{
+ "law": "L009643",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "미성년자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "매매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A563",
+   "gloss": "x 는 매매계약"
+  },
+  {
+   "name": "피해자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A24",
+   "gloss": "x 는 범죄·불법행위 y 의 피해자"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "성매매",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 행위자(e,x) ∧ 수수(e) ∧ 불특정(e)",
+   "src": "L009643.A2.P1.I1",
+   "gloss": "x 는 불특정인을 상대로 재산상 이익을 수수하거나 수수하기로 약속하고 성교 등 행위를 하거나 그 상대방이 되는 행위"
+  },
+  {
+   "name": "수수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I1",
+   "gloss": "e 는 금품이나 재산상 이익을 받거나 받기로 약속하는 행위"
+  },
+  {
+   "name": "불특정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I1",
+   "gloss": "e 의 상대방이 특정되지 않은 것"
+  },
+  {
+   "name": "성교행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I1.S1",
+   "gloss": "e 는 성교행위"
+  },
+  {
+   "name": "유사성교행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I1.S2",
+   "gloss": "e 는 구강, 항문 등 신체 일부 또는 도구를 이용한 유사 성교행위"
+  },
+  {
+   "name": "성매매알선등행위",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 행위자(e,x) ∧ (알선(e) ∨ 장소제공(e) ∨ 자금제공(e))",
+   "src": "L009643.A2.P1.I2",
+   "gloss": "x 는 성매매 알선 등 행위를 하는 것"
+  },
+  {
+   "name": "알선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I2.S1",
+   "gloss": "e 는 성매매를 알선, 권유, 유인 또는 강요하는 행위"
+  },
+  {
+   "name": "장소제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I2.S2",
+   "gloss": "e 는 성매매의 장소를 제공하는 행위"
+  },
+  {
+   "name": "자금제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I2.S3",
+   "gloss": "e 는 성매매에 제공되는 사실을 알면서 자금, 토지 또는 건물을 제공하는 행위"
+  },
+  {
+   "name": "성매매목적인신매매",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 행위자(e,x) ∧ (성매매목적인계(e) ∨ 선불금인계(e) ∨ 전매인수(e) ∨ 모집이동은닉(e))",
+   "src": "L009643.A2.P1.I3",
+   "gloss": "x 는 성매매 목적의 인신매매 행위를 하는 것"
+  },
+  {
+   "name": "성매매목적인계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I3.S1",
+   "gloss": "e 는 위계·위력 등으로 대상자를 지배·관리하며 성을 팔게 하거나 촬영 대상으로 삼을 목적으로 제3자에게 인계하는 행위"
+  },
+  {
+   "name": "선불금인계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I3.S2",
+   "gloss": "e 는 미성년자 등에게 선불금 등을 제공하고 대상자를 지배·관리하며 제3자에게 인계하는 행위"
+  },
+  {
+   "name": "전매인수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I3.S3",
+   "gloss": "e 는 인신매매가 행해지는 것을 알면서 그 목적이나 전매를 위하여 대상자를 인계받는 행위"
+  },
+  {
+   "name": "모집이동은닉",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P1.I3.S4",
+   "gloss": "e 는 인신매매 목적 행위를 위하여 대상자를 모집·이동·은닉하는 행위"
+  },
+  {
+   "name": "성매매피해자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "강요당한피해(x) ∨ 마약중독성매매(x) ∨ 능력미약알선유인(x) ∨ 인신매매피해(x)",
+   "src": "L009643.A2.P1.I4",
+   "gloss": "x 는 성매매피해자"
+  },
+  {
+   "name": "대통령령중대장애",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "중대한 장애의 범위",
+   "src": "L009643.A2.P1.I3.S2"
+  },
+  {
+   "name": "지배관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A2.P2",
+   "gloss": "x 가 대상자 y 를 지배·관리하는 상태"
+  },
+  {
+   "name": "선불금이탈제지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P2.I1",
+   "gloss": "e 는 대상자의 의사에 반하여 이탈을 제지하는 행위"
+  },
+  {
+   "name": "여권보관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A2.P2.I2",
+   "gloss": "e 는 성을 파는 행위를 하게 할 목적으로 여권 등을 채무이행 확보 명목으로 받는 행위"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "성을팔행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A4.I4",
+   "gloss": "x 는 성을 파는 행위"
+  },
+  {
+   "name": "성매매행하여짐",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A4.I4",
+   "gloss": "x 는 성매매가 행하여지는 사실 (사건)"
+  },
+  {
+   "name": "고용모집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A4.I4",
+   "gloss": "e 는 사람 y 를 고용·모집하는 행위"
+  },
+  {
+   "name": "직업소개알선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A4.I4",
+   "gloss": "e 는 사람에게 직업을 소개·알선하는 행위"
+  },
+  {
+   "name": "광고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A4.I5",
+   "gloss": "e 는 업소에 대한 광고 행위"
+  },
+  {
+   "name": "업소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A4.I5",
+   "gloss": "x 는 업소"
+  },
+  {
+   "name": "인신매매",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009643.A4.I3",
+   "see": "형법 L001692.A289",
+   "gloss": "형법상 인신매매 (정의 후보)"
+  },
+  {
+   "name": "사실인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A4.I4",
+   "gloss": "x 가 사건 a 를 알고 있음"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 수사기관 (검사·사법경찰관리)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A28.P1",
+   "gloss": "e 는 사람 x 가 범죄 i 를 수사기관에 신고하는 사건"
+  },
+  {
+   "name": "신고범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A28.P1",
+   "gloss": "i 는 제18조제2항제3호·같은 조 제3항제4호·같은 조 제4항·제22조의 범죄 또는 성매매 목적의 인신매매의 범죄"
+  },
+  {
+   "name": "보상금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A28.P1",
+   "gloss": "e 는 보상금을 지급하는 사건 (상대방 y 에게)"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보상금의 지급 기준 및 범위"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "친족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 친족 (배우자·혈족·인척)"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "성매매알선등위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A18",
+   "gloss": "x 는 성매매알선 등 행위의 처벌에 관한 법률 제18조 제1항 각 호의 행위(폭행·협박·위계·위력 등으로 성을 파는 행위를 하게 하거나 촬영하는 행위)를 한 사람"
+  },
+  {
+   "name": "성을파는행위하게함",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009643.A18.P1.I1",
+   "gloss": "x 가 y 로 하여금 행위 c 를 하게 한다"
+  },
+  {
+   "name": "위계위력수단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A18.P1.I2",
+   "gloss": "e 는 위계 또는 위력 수단으로 행한 사건이다"
+  },
+  {
+   "name": "보호감독관계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A18.P1.I3",
+   "gloss": "x 가 y 를 친족·고용·그 밖의 관계로 보호·감독하는 관계에 있다"
+  },
+  {
+   "name": "음란영상촬영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A18.P1.I4",
+   "gloss": "x 가 음란한 내용을 표현하는 영상물을 촬영한 사건 e 를 행한다"
+  },
+  {
+   "name": "대가수수요구약속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A18.P2.I1",
+   "gloss": "x 가 제1항 죄의 대가를 받거나 요구·약속한다"
+  },
+  {
+   "name": "능력결여자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A18.P2.I2",
+   "gloss": "y 는 미성년자 또는 사물을 변별하거나 의사를 결정할 능력이 없거나 미약한 사람, 또는 대통령령으로 정하는 중대한 장애가 있는 사람이다"
+  },
+  {
+   "name": "단체구성원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009643.A18.P2.I3",
+   "see": "L001135.A4",
+   "gloss": "x 는 폭력행위 등 처벌에 관한 법률 제4조의 단체 또는 집단의 구성원이다"
+  },
+  {
+   "name": "감금다중위력강요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A18.P3.I1",
+   "gloss": "x 가 감금 또는 단체·다중의 위력 방법으로 성매매를 강요한 사건 e 를 행한다"
+  },
+  {
+   "name": "낙태불임강요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A18.P3.I2",
+   "gloss": "x 가 성을 파는 행위를 할 사람을 고용·관리하는 것을 이용해 위계 또는 위력으로 낙태 또는 불임시술을 받게 한다"
+  },
+  {
+   "name": "마약사용성매매강요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A18.P4.I1",
+   "gloss": "x 가 업무·고용 등 관계로 보호·감독받는 사람에게 마약등을 사용하여 성을 파는 행위를 하게 한다"
+  },
+  {
+   "name": "미수범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A25",
+   "gloss": "x 는 실행에 착수하여 결과가 발생하지 아니한 범죄"
+  },
+  {
+   "name": "제18조죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A23",
+   "gloss": "x 는 제18조에 규정된 죄"
+  },
+  {
+   "name": "제19조죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A23",
+   "gloss": "x 는 제19조에 규정된 죄"
+  },
+  {
+   "name": "제20조죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A23",
+   "gloss": "x 는 제20조에 규정된 죄"
+  },
+  {
+   "name": "처벌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A23",
+   "gloss": "x 를 처벌 대상으로 한다"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "성매매를한사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A12.P1",
+   "gloss": "x 는 성매매를 한 사람"
+  },
+  {
+   "name": "보호사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A12.P1",
+   "gloss": "x 는 이 법에 따른 보호사건"
+  },
+  {
+   "name": "보호처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A12.P1",
+   "gloss": "x 는 이 법에 따른 보호처분"
+  },
+  {
+   "name": "송치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A12.P1",
+   "gloss": "사건 e 는 사건 c 를 관할법원에 송치하는 행위"
+  },
+  {
+   "name": "적절인정",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "적절하다고 인정할 때",
+   "src": "L009643.A12.P1"
+  },
+  {
+   "name": "특별한사정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사정",
+   "src": "L009643.A12.P1"
+  },
+  {
+   "name": "심리결과",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "심리 결과",
+   "src": "L009643.A12.P2"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "법정대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 y 의 법정대리인 (친권자·후견인 등 법률이 정한 대리인)"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "재산상이익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A347",
+   "gloss": "x 는 재산상의 이익"
+  },
+  {
+   "name": "사법경찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관"
+  },
+  {
+   "name": "고소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A223",
+   "gloss": "x 는 고소 (피해자 등의 범죄사실 신고와 소추 요구)"
+  },
+  {
+   "name": "고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A234",
+   "gloss": "x 는 고발"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소의 제기"
+  },
+  {
+   "name": "성매매알선등행위자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A10.P1.I1",
+   "gloss": "x 는 성매매알선 등 행위를 한 사람"
+  },
+  {
+   "name": "고용모집소개알선자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A10.P1.I2",
+   "gloss": "x 는 성을 파는 행위를 할 사람을 고용·모집하거나 그 직업을 소개·알선한 사람"
+  },
+  {
+   "name": "성매매목적인신매매자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A10.P1.I3",
+   "gloss": "x 는 성매매 목적의 인신매매를 한 사람"
+  },
+  {
+   "name": "불법원인관련채무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A10.P2",
+   "gloss": "y 는 x 의 제1항 불법원인과 관련된 것으로 의심되는 채무"
+  },
+  {
+   "name": "재산상이익수단이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A10.P2",
+   "gloss": "y 가 성매매의 유인·강요 수단이나 업소 이탈방지 수단으로 이용되었는지 여부"
+  },
+  {
+   "name": "고지받을자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A10.P3",
+   "gloss": "y 는 x 가 고지해야 할 본인 또는 법정대리인 등"
+  },
+  {
+   "name": "제1항채권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A10.P1",
+   "gloss": "c 는 x 가 가지는 제1항의 채권"
+  },
+  {
+   "name": "지원시설이용가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A10.P3",
+   "gloss": "지원시설 등을 이용할 수 있음"
+  },
+  {
+   "name": "사실관계확인면담조사",
+   "arity": 2,
+   "kind": "def",
+   "src": "L009643.A8.P2",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "∃ e. 행위자(e,x) ∧ 대상(e,y) ∧ 사실관계확인(e)"
+  },
+  {
+   "name": "사실관계확인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A8.P2",
+   "gloss": "e 는 사실관계 확인 행위"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009643.A10.P2",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "공소제기결정전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A10.P2",
+   "gloss": "x 는 검사가 공소제기 여부를 결정하기 전인 사건"
+  },
+  {
+   "name": "범죄단체구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A22",
+   "gloss": "x 가 단체·집단 i 를 구성하거나 가입한 상태 (목적 범죄는 제18조·제19조)"
+  },
+  {
+   "name": "목적범죄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A22",
+   "gloss": "단체 i 가 목적으로 하는 제18조·제19조 범죄 k"
+  },
+  {
+   "name": "범죄단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A22",
+   "gloss": "x 는 제18조·제19조 범죄를 목적으로 하는 단체 또는 집단"
+  },
+  {
+   "name": "폭처법4조준용",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001135.A4",
+   "gloss": "「폭력행위 등 처벌에 관한 법률」 제4조 (단체 등의 구성·활동) 의 예에 따른 처벌"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A303",
+   "gloss": "x 는 사건 y 의 증인"
+  },
+  {
+   "name": "증인신문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A303",
+   "gloss": "x 는 증인신문"
+  },
+  {
+   "name": "재판장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A135",
+   "gloss": "x 는 재판부 y 의 재판장"
+  },
+  {
+   "name": "심리공개",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A9.P1",
+   "gloss": "x 는 심리를 공개하는 행위"
+  },
+  {
+   "name": "신변보호필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하면",
+   "src": "L009643.A9.P1",
+   "gloss": "신고자등의 사생활·신변 보호를 위하여 필요함"
+  },
+  {
+   "name": "신고자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A9.P1",
+   "gloss": "x 는 신고자등"
+  },
+  {
+   "name": "비공개신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A9.P2",
+   "gloss": "x 가 사건 y 의 증인신문에 대해 비공개를 신청함"
+  },
+  {
+   "name": "신청허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A9.P3",
+   "gloss": "재판장 x 가 신청 y 를 허가하는 결정"
+  },
+  {
+   "name": "신문방식결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A9.P3",
+   "gloss": "재판장 x 가 신문의 방식·장소를 정하는 결정"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "구류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 구류"
+  },
+  {
+   "name": "과료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 과료"
+  },
+  {
+   "name": "성매매수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A21.P1",
+   "gloss": "x 가 성매매를 한 사실"
+  },
+  {
+   "name": "제7조3항위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A21.P2",
+   "gloss": "x 가 제7조제3항을 위반한 사실"
+  },
+  {
+   "name": "징역1년이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A21.P1",
+   "gloss": "x 에게 1년 이하의 징역을 과하는 것"
+  },
+  {
+   "name": "벌금300만이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A21.P1",
+   "gloss": "x 에게 300만원 이하의 벌금을 과하는 것"
+  },
+  {
+   "name": "구류또는과료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A21.P1",
+   "gloss": "x 에게 구류 또는 과료를 과하는 것"
+  },
+  {
+   "name": "벌금500만이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A21.P2",
+   "gloss": "x 에게 500만원 이하의 벌금을 과하는 것"
+  },
+  {
+   "name": "근절",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A1",
+   "gloss": "사건 e 로 대상 c(성매매·성매매알선 등 행위·성매매 목적 인신매매)가 근절되도록 함"
+  },
+  {
+   "name": "보호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A1",
+   "gloss": "사건 e 로 성매매피해자의 인권이 보호되도록 함"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A1",
+   "gloss": "법의 목적 선언: 사건 e 의 목적이 c 임"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "예방",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A3.P1",
+   "gloss": "x 가 사건 e 로 대상 i 를 예방한다 (대상은 성매매·성매매알선 등 행위·성매매 목적의 인신매매)"
+  },
+  {
+   "name": "교육홍보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A3.P1",
+   "gloss": "x 가 사건 e 로 교육 및 홍보 등을 실시한다"
+  },
+  {
+   "name": "법제도대책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A3.P1",
+   "gloss": "x 가 사건 e 로 법적·제도적 대책을 마련한다"
+  },
+  {
+   "name": "재원조달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A3.P1",
+   "gloss": "x 가 사건 e 로 필요한 재원(財源)을 조달한다"
+  },
+  {
+   "name": "국제협력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A3.P2",
+   "gloss": "x 가 사건 e 로 국제협력을 증진한다"
+  },
+  {
+   "name": "형사공조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A3.P2",
+   "gloss": "x 가 사건 e 로 형사사법의 공조를 강화한다"
+  },
+  {
+   "name": "인신매매방지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A3.P2",
+   "gloss": "x 가 대상 i 를 방지하기 위한 노력을 한다 (대상은 성매매 목적의 인신매매)"
+  },
+  {
+   "name": "재원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A3.P1",
+   "gloss": "x 는 필요한 재원(財源)"
+  },
+  {
+   "name": "국가지자체책무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A3.P1",
+   "gloss": "x 는 국가 또는 지방자치단체"
+  },
+  {
+   "name": "특별규정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A5",
+   "gloss": "법 a 가 사항 s 에 관하여 특별한 규정을 둔다"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A5",
+   "gloss": "사항 s 는 법 a 가 정하는 바를 따른다"
+  },
+  {
+   "name": "이법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A5",
+   "gloss": "x 는 성매매알선 등 행위의 처벌에 관한 법률"
+  },
+  {
+   "name": "아동청소년성보호법",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009643.A5",
+   "see": "L002044",
+   "gloss": "x 는 아동ㆍ청소년의 성보호에 관한 법률"
+  },
+  {
+   "name": "대중문화예술산업발전법",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009643.A5",
+   "see": "L011999",
+   "gloss": "x 는 대중문화예술산업발전법"
+  },
+  {
+   "name": "단독판사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 단독판사"
+  },
+  {
+   "name": "관할법원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A13.P1",
+   "gloss": "x 는 사건 y 를 관할하는 가정법원 또는 지방법원"
+  },
+  {
+   "name": "가정법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A13.P1",
+   "gloss": "x 는 가정법원"
+  },
+  {
+   "name": "지방법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A13.P1",
+   "gloss": "x 는 지방법원(지원 포함)"
+  },
+  {
+   "name": "성매매장소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A13.P1",
+   "gloss": "장소 x 에서 성매매 y 가 이루어졌다"
+  },
+  {
+   "name": "거주또는현재지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A13.P1",
+   "gloss": "사람 x 의 거주지 또는 현재지가 장소 y 이다"
+  },
+  {
+   "name": "가정법원미설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A13.P1",
+   "gloss": "지역 x 에 가정법원이 설치되어 있지 아니하다"
+  },
+  {
+   "name": "단독판사심리결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A13.P2",
+   "gloss": "판사 x 가 보호사건 y 의 심리와 결정을 한다"
+  },
+  {
+   "name": "보호관찰",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A59_2",
+   "gloss": "x 는 보호관찰"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "출입금지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P1.I1",
+   "gloss": "x 는 성매매가 이루어질 우려가 있는 장소나 지역에의 출입금지 처분을 받는 사람"
+  },
+  {
+   "name": "보호관찰처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P1.I2",
+   "gloss": "x 는 보호관찰 처분"
+  },
+  {
+   "name": "사회봉사수강명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P1.I3",
+   "gloss": "x 는 사회봉사·수강명령 처분"
+  },
+  {
+   "name": "상담위탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P1.I4",
+   "gloss": "x 는 성매매피해상담소에의 상담위탁 처분"
+  },
+  {
+   "name": "치료위탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P1.I5",
+   "gloss": "x 는 전담의료기관에의 치료위탁 처분"
+  },
+  {
+   "name": "수탁기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P3",
+   "gloss": "x 는 보호처분을 위탁받아 행하는 지원시설·성매매피해상담소·의료기관"
+  },
+  {
+   "name": "수탁동의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P3",
+   "gloss": "x 는 국가가 운영하지 아니하는 수탁기관의 수탁에 대한 동의"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P4",
+   "gloss": "x 는 교육·상담·치료·보호관찰에 필요한 자료"
+  },
+  {
+   "name": "병과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P2",
+   "gloss": "x 는 제1항 각 호의 처분을 병과하는 것"
+  },
+  {
+   "name": "판사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P1",
+   "gloss": "x 는 판사"
+  },
+  {
+   "name": "출입금지_우려장소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A14.P1.I1",
+   "gloss": "장소 p 에서 성매매가 이루어질 우려가 있다고 인정됨"
+  },
+  {
+   "name": "통지받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P3",
+   "gloss": "x 는 보호처분 결정의 통지를 받는 자"
+  },
+  {
+   "name": "동의받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P3",
+   "gloss": "x 는 수탁에 대한 동의를 받은 수탁기관의 장"
+  },
+  {
+   "name": "보호관찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P3",
+   "gloss": "x 는 보호관찰관"
+  },
+  {
+   "name": "위탁된_지원시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P3",
+   "gloss": "x 는 보호처분을 위탁받은 지원시설·상담소·의료기관의 장"
+  },
+  {
+   "name": "보호관찰법준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P5",
+   "gloss": "x 는 보호관찰·사회봉사·수강명령에 관해 이 법에서 정하지 않은 사항"
+  },
+  {
+   "name": "국가운영아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A14.P3",
+   "gloss": "x 는 국가가 운영하지 아니하는 수탁기관"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A16.P1",
+   "gloss": "사건 e 로 보호처분의 종류와 기간을 바꿈"
+  },
+  {
+   "name": "청구자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A16.P1",
+   "gloss": "x 는 사건 e 를 청구한 검사·보호관찰관·수탁기관의 장"
+  },
+  {
+   "name": "처분기간합산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A16.P2",
+   "gloss": "c 는 종전 처분기간을 합산한 기간"
+  },
+  {
+   "name": "초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A16.P2",
+   "gloss": "기간 c 가 한도를 넘음"
+  },
+  {
+   "name": "병과가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A24",
+   "gloss": "x 는 징역과 벌금을 병과할 수 있는 죄 (제18조제1항·제19조·제20조·제23조, 단 제18조제2항~제4항 미수범 제외)"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "자수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A52",
+   "gloss": "x 는 자수"
+  },
+  {
+   "name": "죄범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A26",
+   "gloss": "x 는 이 법에 규정된 죄"
+  },
+  {
+   "name": "감경가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A26",
+   "gloss": "x 는 형의 감경이 가능한 형"
+  },
+  {
+   "name": "감경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A26",
+   "gloss": "형 x 를 감경함"
+  },
+  {
+   "name": "면제가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A26",
+   "gloss": "x 는 형의 면제가 가능한 형"
+  },
+  {
+   "name": "피의자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A200",
+   "gloss": "x 는 사건 y 의 피의자"
+  },
+  {
+   "name": "변호인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A30",
+   "gloss": "x 는 피의자·피고인 y 의 변호인"
+  },
+  {
+   "name": "피의자또는참고인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A6.P2",
+   "gloss": "x 는 사건 y 수사에서 피의자 또는 참고인"
+  },
+  {
+   "name": "수사과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A6.P2",
+   "gloss": "사건 k 가 수사 과정에 있음 (송치 후 공소제기 여부 결정 전까지 포함)"
+  },
+  {
+   "name": "상당한이유판단",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009643.A6.P2",
+   "phrase": "성매매피해자에 해당한다고 볼 만한 상당한 이유"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A6.P2",
+   "gloss": "사건 e 로 x 가 y 에게 피해자 관련 사실을 알림"
+  },
+  {
+   "name": "보호조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A6.P2",
+   "gloss": "c 는 신변보호·수사비공개·친족·지원시설 인계 등 보호에 필요한 조치"
+  },
+  {
+   "name": "부득이사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009643.A6.P2",
+   "phrase": "피의자 또는 참고인의 사생활 보호 등 부득이한 사유"
+  },
+  {
+   "name": "조사신문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A6.P3",
+   "gloss": "사건 e 로 수사기관·법원이 x 를 조사하거나 증인으로 신문"
+  },
+  {
+   "name": "준용규정",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009643.A6.P3",
+   "instrument": "법률",
+   "what": "특정범죄 신고자 등 보호법 제7조부터 제13조까지의 준용"
+  },
+  {
+   "name": "보복우려",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009643.A6.P3",
+   "phrase": "보복을 당할 우려"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "추징",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A48",
+   "gloss": "x 는 몰수할 수 없을 때의 추징"
+  },
+  {
+   "name": "성매매알선범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A25",
+   "gloss": "x 는 제18조부터 제20조까지에 규정된 죄"
+  },
+  {
+   "name": "범죄로얻음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A25",
+   "gloss": "재산 i 는 사람 x 가 범죄로 인하여 얻은 금품 또는 재산"
+  },
+  {
+   "name": "몰수불능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009643.A25",
+   "phrase": "몰수할 수 없는 경우",
+   "gloss": "재산 i 는 몰수할 수 없는 경우에 해당 (사람 x 기준)"
+  },
+  {
+   "name": "가액",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L009643.A25",
+   "gloss": "재산 i 의 가액(원)"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "대법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 대법원"
+  },
+  {
+   "name": "대법원규칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A108",
+   "gloss": "x 는 대법원규칙"
+  },
+  {
+   "name": "준용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A17.P1",
+   "gloss": "x 는 「가정폭력범죄의 처벌 등에 관한 특례법」 제13조부터 제17조까지 등 준용 대상 조문"
+  },
+  {
+   "name": "이법미규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A17.P1",
+   "gloss": "x 는 이 법에서 정하지 아니한 사항"
+  },
+  {
+   "name": "성질상적용불가",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009643.A17.P1",
+   "phrase": "성질상 성매매 사건에 적용할 수 없는",
+   "gloss": "x 는 성질상 성매매 사건에 적용할 수 없는 규정 (임시조치, 피해자·법정대리인의 권리 조항 등)"
+  },
+  {
+   "name": "조사심리사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A17.P2",
+   "gloss": "x 는 보호사건의 조사와 심리에 필요한 사항"
+  },
+  {
+   "name": "대법원규칙정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009643.A17.P2",
+   "instrument": "대법원규칙",
+   "what": "보호사건의 조사와 심리에 필요한 사항"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "강제퇴거명령집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A11.P1",
+   "gloss": "x 는 출입국관리법 제46조에 따른 강제퇴거명령의 집행"
+  },
+  {
+   "name": "보호집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A11.P1",
+   "gloss": "x 는 출입국관리법 제51조에 따른 보호의 집행"
+  },
+  {
+   "name": "외국인여성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A11.P1",
+   "gloss": "x 는 외국인여성"
+  },
+  {
+   "name": "범죄신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A11.P1",
+   "gloss": "x 가 이 법에 규정된 범죄를 신고한 사건 e"
+  },
+  {
+   "name": "불송치결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A11.P1.I1",
+   "gloss": "사건 k 에 대해 사법경찰관이 불송치결정을 한 사건 e"
+  },
+  {
+   "name": "출입국관리조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A11.P1",
+   "gloss": "x 가 지방출입국·외국인관서에 외국인여성의 인적사항과 주거를 통보하는 등 출입국 관리에 필요한 조치 c"
+  },
+  {
+   "name": "집행유예요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009643.A11.P2",
+   "gloss": "검사 x 가 기관 y 에게 기간 c 동안 집행을 유예하거나 보호를 일시해제할 것을 요청하는 사건 e"
+  },
+  {
+   "name": "지원시설이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A11.P3",
+   "gloss": "외국인여성 y 가 유예·일시해제 기간에 지원시설 등을 이용하게 하는 사건 e"
+  },
+  {
+   "name": "배상신청고지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A11.P4",
+   "gloss": "검사 및 수사기관이 외국인여성에게 배상신청이 가능함을 고지하는 사건 e"
+  },
+  {
+   "name": "배상명령확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A11.P5",
+   "gloss": "x 의 배상명령이 확정됨"
+  },
+  {
+   "name": "지원시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009679.A10",
+   "gloss": "x 는 성매매피해자 지원시설 (가정폭력·성매매피해자 등 지원시설)"
+  },
+  {
+   "name": "성매매피해상담소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009679.A10",
+   "gloss": "x 는 성매매피해상담소"
+  },
+  {
+   "name": "성매매피해사실인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A7.P1",
+   "gloss": "x 가 사건 a 의 성매매 피해사실을 업무 관련하여 알게 됨"
+  },
+  {
+   "name": "종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A7.P1",
+   "gloss": "x 는 지원시설 또는 성매매피해상담소의 종사자"
+  },
+  {
+   "name": "장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A7.P1",
+   "gloss": "x 는 지원시설 또는 성매매피해상담소의 장"
+  },
+  {
+   "name": "인적사항게재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A7.P3",
+   "gloss": "사건 e 로 신고자등의 인적사항·신원정보가 인터넷·출판물에 게재됨"
+  },
+  {
+   "name": "방송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A7.P3",
+   "gloss": "사건 e 로 신고자등의 신원정보가 방송매체를 통해 방송됨"
+  },
+  {
+   "name": "다른법률규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A7.P3",
+   "gloss": "x 에 대해 다른 법률에 규정이 있다"
+  },
+  {
+   "name": "불이익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009643.A7.P2",
+   "gloss": "사건 e 로 사람 y 에게 신고를 이유로 불이익이 주어짐"
+  },
+  {
+   "name": "보호처분기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A15",
+   "gloss": "x 는 제14조제1항제1호·제2호·제4호에 따른 보호처분의 기간이다"
+  },
+  {
+   "name": "사회봉사수강기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A15",
+   "gloss": "x 는 제14조제1항제3호에 따른 사회봉사·수강명령의 기간이다"
+  },
+  {
+   "name": "초과가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A15",
+   "gloss": "x 는 한도를 초과할 수 있는 기간이다 (부정 사용)"
+  },
+  {
+   "name": "광고행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A20.P1.I1",
+   "gloss": "e 는 직업 소개·알선 목적의 광고 행위"
+  },
+  {
+   "name": "광고물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A20.P2",
+   "gloss": "x 는 광고물"
+  },
+  {
+   "name": "광고게재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A20.P2",
+   "gloss": "e 는 광고를 게재하는 행위"
+  },
+  {
+   "name": "출판물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A20.P3",
+   "gloss": "x 는 광고가 게재된 출판물"
+  },
+  {
+   "name": "배포",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A20.P3",
+   "gloss": "e 는 광고물 또는 출판물을 배포하는 행위"
+  },
+  {
+   "name": "제작공급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009643.A20.P2",
+   "gloss": "e 는 광고물을 제작·공급하는 행위"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "행위(x)",
+   "cond": "⊤",
+   "act": "∃ z. 성매매(z) ∧ 행위자(e,x) ∧ 대상(e,z)",
+   "tgt": "성매매 행위",
+   "tgt_class": "act",
+   "obj": "성매매",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "슬롯 N1 은 나열 1~5호의 선언적 규범 묶음 — 각 호는 아래 sym 식으로 같은 규범의 선택지(∨)로 본다",
+   "id": "A4.N1",
+   "src": "L009643.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "수사기관(x)",
+   "cond": "신고(e,y,i) ∧ 신고범죄(i) ∧ 행위자(e,y) ∧ 대상(e,i)",
+   "act": "∃ e c. 보상금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "신고 상대는 수사기관이나 원문 주체는 보상금 지급 권한의 행사자 (수사기관); 지급 주체 명시는 원문에 없음",
+   "id": "A28.N1",
+   "src": "L009643.A28.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "조문 벌칙 규정",
+   "tgt_class": "rule",
+   "obj": "성매매알선등위반",
+   "obj_class": "rule",
+   "note": "sanction 슬롯 — 제재는 sanctions 로 표현",
+   "id": "A18.N1",
+   "src": "L009643.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "조문 벌칙 규정",
+   "tgt_class": "rule",
+   "obj": "성매매알선등위반",
+   "obj_class": "rule",
+   "note": "sanction 슬롯 — 제재는 sanctions 로 표현",
+   "id": "A18.N2",
+   "src": "L009643.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "조문 벌칙 규정",
+   "tgt_class": "rule",
+   "obj": "성매매알선등위반",
+   "obj_class": "rule",
+   "note": "sanction 슬롯 — 제재는 sanctions 로 표현",
+   "id": "A18.N3",
+   "src": "L009643.A18.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "조문 벌칙 규정",
+   "tgt_class": "rule",
+   "obj": "성매매알선등위반",
+   "obj_class": "rule",
+   "note": "sanction 슬롯 — 제재는 sanctions 로 표현",
+   "id": "A18.N4",
+   "src": "L009643.A18.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "미수범(x) ∧ (제18조죄(x) ∨ 제19조죄(x) ∨ 제20조죄(x))",
+   "cond": "⊤",
+   "act": "처벌(x)",
+   "tgt": "미수범",
+   "tgt_class": "act",
+   "obj": "미수범",
+   "obj_class": "act",
+   "note": "제18조부터 제20조까지에 규정된 죄의 미수범을 처벌 대상으로 한다는 선언. 처벌 내용·형량은 해당 조문에서 정해짐",
+   "id": "A23.N1",
+   "src": "L009643.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "검사(x) ∧ 성매매를한사람(c)",
+   "cond": "적절인정(x,c) ∧ ¬특별한사정(c)",
+   "act": "∃ e0. 송치(e0,c) ∧ 행위자(e0,x) ∧ 상대방(e0,c)",
+   "tgt": "보호사건",
+   "tgt_class": "proceeding",
+   "obj": "보호사건",
+   "obj_class": "proceeding",
+   "note": "관할법원은 민사소송법 관할법원 참조, 보호처분 적절성은 ot",
+   "id": "A12.N1",
+   "src": "L009643.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "법원(x) ∧ 사건(c)",
+   "cond": "심리결과(c,x) ∧ 적절인정(x,c)",
+   "act": "∃ e0. 송치(e0,c) ∧ 행위자(e0,x) ∧ 대상(e0,c) ∧ 내용(e0,c)",
+   "tgt": "보호사건",
+   "tgt_class": "proceeding",
+   "obj": "보호사건",
+   "obj_class": "proceeding",
+   "note": "결정의 형식으로 행함",
+   "id": "A12.N2",
+   "src": "L009643.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "성매매알선등행위자(x) ∨ 고용모집소개알선자(x) ∨ 성매매목적인신매매자(x)",
+   "cond": "제1항채권(c,x)",
+   "act": "무효(c)",
+   "tgt": "채권",
+   "tgt_class": "right",
+   "obj": "채권",
+   "obj_class": "right",
+   "note": "'그 계약의 형식이나 명목에 관계없이' 를 무효 효과의 수식으로 처리; 주체 선택지 세 호는 any_of",
+   "id": "A10.N1",
+   "src": "L009643.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "제1항채권(c,x)",
+   "act": "양도(c) ∨ 인수(c)",
+   "tgt": "채권",
+   "tgt_class": "right",
+   "obj": "채권",
+   "obj_class": "right",
+   "note": "'또한 같다' 는 N1 효과를 양도·인수 경우로 확장하는 준용 취지; kind 는 선언으로 두되 의미상 무효 효과 확장",
+   "id": "A10.N2",
+   "src": "L009643.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "검사(x) ∨ 사법경찰관(x)",
+   "cond": "불법원인관련채무(k,x) ∧ 고소고발사건(k) ∧ 수사(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "재산상이익수단이용(k,x)",
+   "tgt": "재산상 이익 제공 수단 여부",
+   "tgt_class": "record",
+   "obj": "성매매피해자 등 보호 사건",
+   "obj_class": "proceeding",
+   "note": "이용 확인 결과를 수사·처분에 참작; 괄호 단서(검사: 송치 후 공소제기 결정 전) 는 cond 에 포함; 주체 검사/사법경찰관 선택적 any_of",
+   "id": "A10.N3",
+   "src": "L009643.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "검사(x) ∨ 사법경찰관(x)",
+   "cond": "사실관계확인면담조사(x,i) ∧ 고지받을자(y,x) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "act": "고지(e) ∧ 내용(e,무효사실) ∧ 내용(e,지원시설이용가능)",
+   "tgt": "무효 사실과 지원시설 이용 가능성",
+   "tgt_class": "record",
+   "obj": "성을 파는 행위를 한 사람 또는 성매매피해자",
+   "obj_class": "personal_data",
+   "note": "고지 대상 y 는 본인 또는 법정대리인 등",
+   "id": "A10.N4",
+   "src": "L009643.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "사람(x)",
+   "cond": "범죄단체(i) ∧ 목적범죄(i,k) ∧ 범죄단체구성(x,i)",
+   "act": "폭처법4조준용(x)",
+   "tgt": "범죄단체 구성·가입",
+   "tgt_class": "act",
+   "obj": "범죄단체",
+   "obj_class": "act",
+   "note": "처벌 양태만 지정하는 준용 조문; 세부 형량은 폭처법 제4조 소관",
+   "id": "A22.N1",
+   "src": "L009643.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법원(x)",
+   "cond": "신고자등(i) ∧ 신변보호필요(i)",
+   "act": "심리공개(x)",
+   "tgt": "심리",
+   "tgt_class": "proceeding",
+   "obj": "심리",
+   "obj_class": "proceeding",
+   "exempt": "⊥",
+   "note": "결정으로 하는 것을 요구하는 조건 생략",
+   "id": "A9.N1",
+   "src": "L009643.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "신고자등(x) ∨ 가족(x,y)",
+   "cond": "증인신문(y) ∧ 신고자등(x) ∧ 신변보호필요(x)",
+   "act": "비공개신청(x,y)",
+   "tgt": "증인신문 비공개",
+   "tgt_class": "proceeding",
+   "obj": "증인신문",
+   "obj_class": "proceeding",
+   "id": "A9.N2",
+   "src": "L009643.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재판장(x)",
+   "cond": "∃ z. 신청(z) ∧ 비공개신청(y,z)",
+   "act": "신청허가(x,y) ∨ 신문방식결정(x,y)",
+   "tgt": "신청",
+   "tgt_class": "proceeding",
+   "obj": "증인신문 비공개 신청",
+   "obj_class": "proceeding",
+   "id": "A9.N3",
+   "src": "L009643.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e c. 목적(e,c) ∧ 행위자(e,x) ∧ 근절(e,c)",
+   "tgt": "성매매, 성매매알선 등 행위 및 성매매 목적 인신매매",
+   "tgt_class": "act",
+   "obj": "성매매",
+   "obj_class": "act",
+   "note": "목적 선언 조문; 규범 효력 없음 (declaration)",
+   "id": "A1.N1",
+   "src": "L009643.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가지자체책무(x)",
+   "cond": "⊤",
+   "act": "∃ e. 교육홍보(x,e) ∧ 법제도대책(x,e)",
+   "tgt": "대책",
+   "tgt_class": "rule",
+   "obj": "성매매",
+   "obj_class": "act",
+   "note": "병렬 1/2: 교육 및 홍보 등에 관한 법적·제도적 대책 마련; 선언적 책무 (의무 여부는 N2 와 함께 판단)",
+   "id": "A3.N1",
+   "src": "L009643.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가지자체책무(x)",
+   "cond": "재원(i)",
+   "act": "∃ e. 재원조달(x,e) ∧ 대상(e,i)",
+   "tgt": "재원(財源)",
+   "tgt_class": "money",
+   "obj": "재원",
+   "obj_class": "money",
+   "note": "병렬 2/2: 필요한 재원 조달 의무 (필요성 판단은 불확정 개념)",
+   "id": "A3.N2",
+   "src": "L009643.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x)",
+   "cond": "성매매목적인신매매(i)",
+   "act": "∃ e. 인신매매방지(x,e) ∧ 대상(e,i) ∧ ∃ f. 국제협력(x,f) ∧ 형사공조(x,f)",
+   "tgt": "인신매매",
+   "tgt_class": "act",
+   "obj": "성매매목적인신매매",
+   "obj_class": "act",
+   "note": "노력의무: 국제협력 증진과 형사사법 공조 강화에 노력하여야 한다",
+   "id": "A3.N3",
+   "src": "L009643.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "s",
+    "a"
+   ],
+   "subject": "⊤",
+   "cond": "사항(s) ∧ (이법(a) ∨ 아동청소년성보호법(a) ∨ 대중문화예술산업발전법(a)) ∧ 특별규정(a,s)",
+   "act": "따름(s,a)",
+   "tgt": "사항",
+   "tgt_class": "rule",
+   "obj": "법률 적용 관계",
+   "obj_class": "rule",
+   "note": "조건의 규정 소재를 특별규정으로 축약",
+   "id": "A5.N1",
+   "src": "L009643.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "관할법원(x,y)",
+   "cond": "보호사건(y)",
+   "act": "(∃ p. 성매매장소(p,y) ∨ ∃ s. 성매매장소(s,y) ∧ 거주또는현재지(s,p)) → 가정법원(x)",
+   "tgt": "보호사건 관할",
+   "tgt_class": "proceeding",
+   "obj": "보호사건",
+   "obj_class": "proceeding",
+   "exempt": "가정법원미설치(지역)",
+   "alt": "지방법원(x)",
+   "note": "단서 조건을 exempt 와 alt 로 분리 표현; 장소·거주지 관계는 암묵적 결속",
+   "id": "A13.N1",
+   "src": "L009643.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "단독판사(x)",
+   "cond": "보호사건(y)",
+   "act": "단독판사심리결정(x,y)",
+   "tgt": "보호사건 심리와 결정",
+   "tgt_class": "proceeding",
+   "obj": "보호사건",
+   "obj_class": "proceeding",
+   "note": "직무 배정 선언",
+   "id": "A13.N2",
+   "src": "L009643.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s",
+    "p"
+   ],
+   "subject": "판사(x)",
+   "cond": "보호사건(s) ∧ 심리결과(s,x) ∧ 필요함(s)",
+   "act": "∃ d. 결정(d) ∧ 행위자(d,x) ∧ 대상(d,s) ∧ (보호처분(d) ∨ 출입금지(d) ∨ 보호관찰처분(d) ∨ 사회봉사수강명령(d) ∨ 상담위탁(d) ∨ 치료위탁(d))",
+   "tgt": "보호처분",
+   "tgt_class": "measure",
+   "obj": "보호처분",
+   "obj_class": "measure",
+   "note": "제1항 각 호 처분 중 하나를 결정으로 함",
+   "id": "A14.N1",
+   "src": "L009643.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "판사(x)",
+   "cond": "결정(d) ∧ 행위자(d,x)",
+   "act": "병과(d)",
+   "tgt": "제1항 각 호의 처분",
+   "tgt_class": "measure",
+   "obj": "보호처분",
+   "obj_class": "measure",
+   "id": "A14.N2",
+   "src": "L009643.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "y",
+    "e",
+    "a"
+   ],
+   "subject": "법원(x)",
+   "cond": "보호처분결정(d) ∧ 행위자(d,x) ∧ 보호처분결정됨(a) ∧ 대상(a,d)",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,d) ∧ (검사(y) ∨ 보호처분받은사람(y) ∨ 보호관찰관(y) ∨ 수탁기관(y)) ∧ 지체없이(a,e)",
+   "tgt": "보호처분 결정",
+   "tgt_class": "record",
+   "obj": "보호처분",
+   "obj_class": "measure",
+   "exempt": "∃ z. 국가운영아님(z) ∧ 위탁됨(z,d) ∧ ¬ 수탁동의(z)",
+   "note": "단서: 국가가 운영하지 아니하는 수탁기관에 위탁할 때에는 장으로부터 수탁 동의를 받아야 함 (별도 의무로 표현 가능)",
+   "id": "A14.N3",
+   "src": "L009643.A14.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "y",
+    "e"
+   ],
+   "subject": "법원(x)",
+   "cond": "행위자(d,x) ∧ (출입금지(d) ∨ 보호관찰처분(d) ∨ 사회봉사수강명령(d) ∨ 상담위탁(d) ∨ 치료위탁(d))",
+   "act": "∃ e c. 송부(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 자료(c) ∧ (보호관찰관(y) ∨ 수탁기관(y))",
+   "tgt": "교육·상담·치료·보호관찰 자료",
+   "tgt_class": "record",
+   "obj": "보호처분",
+   "obj_class": "measure",
+   "id": "A14.N4",
+   "src": "L009643.A14.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "법원(x)",
+   "cond": "청구자(e,y) ∧ 보호처분(i) ∧ 결정(e)",
+   "act": "변경(e,i)",
+   "tgt": "보호처분의 종류와 기간",
+   "tgt_class": "measure",
+   "obj": "보호처분",
+   "obj_class": "measure",
+   "note": "한 번만 변경 가능; 청구 주체 y 는 검사·보호관찰관·수탁기관의 장",
+   "id": "A16.N1",
+   "src": "L009643.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "법원(x)",
+   "cond": "변경(e,i) ∧ 처분기간합산(c,i)",
+   "act": "초과(c,한도)",
+   "tgt": "처분기간 한도",
+   "tgt_class": "measure",
+   "obj": "보호처분",
+   "obj_class": "measure",
+   "note": "제14조제1항제1호·제2호·제4호·제5호: 1년, 같은 항 제3호: 200시간",
+   "id": "A16.N2",
+   "src": "L009643.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법원(x)",
+   "cond": "병과가능(i)",
+   "act": "∃ e. 병과(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "징역과 벌금",
+   "tgt_class": "measure",
+   "obj": "징역과 벌금",
+   "obj_class": "measure",
+   "note": "주체는 원문에 명시되지 않음; 형벌 선고 기관으로 추정하여 법원으로 둠",
+   "id": "A24.N1",
+   "src": "L009643.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "a"
+   ],
+   "subject": "사람(x)",
+   "cond": "죄범(i) ∧ 범죄(i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ (신고(e) ∧ 상대방(e,y) ∧ 수사기관(y)) ∨ (자수(a) ∧ 행위자(a,x) ∧ 대상(a,i))",
+   "act": "∃ z. 형(z) ∧ 감경가능(z) ∧ 감경(z) ∨ 면제가능(z) ∧ 면제(z)",
+   "tgt": "형",
+   "tgt_class": "measure",
+   "obj": "죄",
+   "obj_class": "act",
+   "note": "감경과 면제 중 택일 가능한 허용; 신고 또는 자수 요건은 조건 선언으로 표현. 법 정의어 '죄' 는 의미 불명확하여 act 로 분류",
+   "id": "A26.N1",
+   "src": "L009643.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "성매매피해자(x)",
+   "cond": "성매매피해자(x)",
+   "act": "¬ 처벌(x)",
+   "tgt": "성매매",
+   "tgt_class": "act",
+   "obj": "성매매피해자",
+   "obj_class": "personal_data",
+   "note": "성매매를 한 성매매피해자를 처벌하지 아니한다는 처벌 면제 선언",
+   "id": "A6.N1",
+   "src": "L009643.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "∃ b. (검사(b) ∨ 사법경찰관(b)) ∧ 수사기관(x) ∧ 수사관(x,k)",
+   "cond": "피의자또는참고인(i,k) ∧ 수사과정(k) ∧ 상당한이유판단(i,k)",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,법정대리인) ∧ 내용(e,c) ∧ 대상(e,i) ∧ 지체없이(e)",
+   "tgt": "법정대리인·친족·변호인에 통지",
+   "tgt_class": "record",
+   "obj": "성매매피해자",
+   "obj_class": "personal_data",
+   "exempt": "부득이사유(i)",
+   "note": "통지 상대방 셋(법정대리인, 친족, 변호인)을 병렬로 나열; 모두 통지 대상으로 해석",
+   "id": "A6.N2",
+   "src": "L009643.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "∃ b. (검사(b) ∨ 사법경찰관(b)) ∧ 수사기관(x) ∧ 수사관(x,k)",
+   "cond": "피의자또는참고인(i,k) ∧ 수사과정(k) ∧ 상당한이유판단(i,k)",
+   "act": "∃ c. 보호조치(c,i) ∧ 행위자(c,x) ∧ 대상(c,i)",
+   "tgt": "보호에 필요한 조치",
+   "tgt_class": "measure",
+   "obj": "성매매피해자",
+   "obj_class": "personal_data",
+   "note": "조치 예시: 신변보호, 수사의 비공개, 친족·지원시설·성매매피해상담소 인계. 단서(부득이사유)는 원문상 N2 에만 붙어 있어 본 슬롯에는 exempt 를 두지 않음",
+   "id": "A6.N3",
+   "src": "L009643.A6.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "∃ b. (법원(b) ∨ 수사기관(b)) ∧ 수사기관(x)",
+   "cond": "신고자등(y) ∧ ∃ e. 조사신문(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "act": "¬ 보복우려(y)",
+   "tgt": "보복 우려 요건",
+   "tgt_class": "right",
+   "obj": "신고자등",
+   "obj_class": "personal_data",
+   "note": "준용 규정 중 제9조·제13조를 제외하고는 보복 우려 요건이 필요 없다는 선언 (N4 준용의 예외)",
+   "id": "A6.N5",
+   "src": "L009643.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사람(x)",
+   "cond": "성매매알선범죄(x) ∧ 범죄로얻음(i,x)",
+   "act": "몰수(i)",
+   "tgt": "금품 또는 재산",
+   "tgt_class": "money",
+   "obj": "몰수",
+   "obj_class": "measure",
+   "note": "몰수는 정의어 공통층 기호; 법원의 몰수 선고 권한으로 읽음",
+   "id": "A25.N1",
+   "src": "L009643.A25"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사람(x)",
+   "cond": "성매매알선범죄(x) ∧ 범죄로얻음(i,x) ∧ 몰수불능(i,x)",
+   "act": "추징(x,i)",
+   "tgt": "가액(價額)",
+   "tgt_class": "money",
+   "obj": "추징",
+   "obj_class": "measure",
+   "note": "추징은 몰수불능 재산의 가액을 징수하는 처분; 가액(i)은 measure 로서 act 의 인자로 둠",
+   "id": "A25.N2",
+   "src": "L009643.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "성매매알선등행위자(x)",
+   "cond": "⊤",
+   "act": "⊥",
+   "tgt": "형",
+   "tgt_class": "record",
+   "obj": "형",
+   "obj_class": "money",
+   "note": "제19조제1항 각 호 주체에 대한 형벌 부과",
+   "id": "A19.N1",
+   "src": "L009643.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "성매매알선등행위자(x)",
+   "cond": "⊤",
+   "act": "⊥",
+   "tgt": "형",
+   "tgt_class": "record",
+   "obj": "형",
+   "obj_class": "money",
+   "note": "제19조제2항 각 호 주체에 대한 형벌 부과",
+   "id": "A19.N2",
+   "src": "L009643.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "기관(x)",
+   "cond": "외국인여성(e) ∧ 범죄신고(e,k)",
+   "act": "¬ 강제퇴거명령집행(x) ∧ ¬ 보호집행(x)",
+   "tgt": "강제퇴거명령 또는 보호의 집행",
+   "tgt_class": "measure",
+   "obj": "외국인여성",
+   "obj_class": "personal_data",
+   "exempt": "∃ a. 사법경찰관(a) ∧ 불송치결정(a,k)",
+   "note": "N1 은 '…까지' 기간 조건과 예외를 vocab 으로 옮긴 것; 세부 기간은 원문 그대로 보류",
+   "id": "A11.N1",
+   "src": "L009643.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "검사(x)",
+   "cond": "외국인여성(e)",
+   "act": "∃ c. 출입국관리조치(x,c) ∧ 통보(c,e)",
+   "tgt": "출입국 관리 조치",
+   "tgt_class": "measure",
+   "obj": "외국인여성",
+   "obj_class": "personal_data",
+   "note": "수사기관 주체 동일 규범 있음",
+   "id": "A11.N2",
+   "src": "L009643.A11.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "검사(x)",
+   "cond": "공소제기(x,k) ∧ 사건(k)",
+   "act": "∃ e. 집행유예요청(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "집행 유예 또는 보호 일시해제 요청",
+   "tgt_class": "measure",
+   "obj": "강제퇴거명령",
+   "obj_class": "measure",
+   "id": "A11.N3",
+   "src": "L009643.A11.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기관(x)",
+   "cond": "외국인여성(e) ∧ 집행유예기간(e)",
+   "act": "∃ c. 지원시설이용(c) ∧ 행위자(c,x) ∧ 상대방(c,e)",
+   "tgt": "지원시설 등",
+   "tgt_class": "body",
+   "obj": "외국인여성",
+   "obj_class": "personal_data",
+   "id": "A11.N4",
+   "src": "L009643.A11.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "검사및수사기관(x)",
+   "cond": "외국인여성(e) ∧ 사실관계확인면담조사(e)",
+   "act": "∃ c. 배상신청고지(c) ∧ 행위자(c,x) ∧ 상대방(c,e)",
+   "tgt": "배상신청 가능 고지",
+   "tgt_class": "record",
+   "obj": "배상신청",
+   "obj_class": "proceeding",
+   "id": "A11.N5",
+   "src": "L009643.A11.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "장(x) ∧ 종사자(x) ∧ 지원시설(x)",
+   "cond": "성매매피해사실인지(a,i) ∧ 행위자(a,x)",
+   "act": "∃ e c. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,수사기관) ∧ 내용(e,c) ∧ 지체없이(a,e)",
+   "tgt": "성매매 피해사실",
+   "tgt_class": "record",
+   "obj": "수사기관 신고",
+   "obj_class": "proceeding",
+   "note": "주체 장·종사자는 지원시설 또는 성매매피해상담소, 조문상 '장이나 종사자'",
+   "id": "A7.N1",
+   "src": "L009643.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "∃ c. 신고(c) ∧ 행위자(c,y) ∧ 대상(c,i)",
+   "act": "¬ (∃ e. 불이익(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,신고))",
+   "tgt": "신고한 사람",
+   "tgt_class": "person",
+   "obj": "신고",
+   "obj_class": "act",
+   "note": "누구든지 주체, 이 법에 규정된 범죄 신고",
+   "id": "A7.N2",
+   "src": "L009643.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "신고자등(i) ∧ ¬ 다른법률규정(i)",
+   "act": "¬ (∃ e. 인적사항게재(e) ∧ 대상(e,i)) ∧ ¬ (∃ e. 방송(e) ∧ 대상(e,i))",
+   "tgt": "신고자등 신원정보",
+   "tgt_class": "personal_data",
+   "obj": "신고자등",
+   "obj_class": "personal_data",
+   "exempt": "다른법률규정(i)",
+   "note": "인터넷·출판물 게재 또는 방송매체 방송 금지",
+   "id": "A7.N3",
+   "src": "L009643.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "보호처분기간(x)",
+   "cond": "보호처분기간(x)",
+   "act": "¬ 초과가능(x)",
+   "tgt": "보호처분 기간",
+   "tgt_class": "measure",
+   "obj": "보호처분",
+   "obj_class": "measure",
+   "exempt": "⊥",
+   "note": "한도는 6개월(제1호·제2호·제4호), 100시간(제3호). 수치 한도는 술어로 표현하지 않고 원문 그대로 둠",
+   "id": "A15.N1",
+   "src": "L009643.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "광고행위(e) ∧ 행위자(e,x)",
+   "act": "⊥",
+   "tgt": "광고",
+   "tgt_class": "record",
+   "obj": "광고",
+   "obj_class": "record",
+   "note": "제1항 각 호 요건은 호별 광고 행위로 분리되며 이 슬롯은 처벌 조항이므로 skip 대상",
+   "id": "A20.N1",
+   "src": "L009643.A20.P1"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A18.P1",
+   "src": "L009643",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 성매매알선등위반(x) → ⊤",
+   "trigger": "성매매알선등위반(x)",
+   "cap": []
+  },
+  {
+   "id": "A18.P2",
+   "src": "L009643",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 성매매알선등위반(x) → ⊤",
+   "trigger": "성매매알선등위반(x)",
+   "cap": []
+  },
+  {
+   "id": "A18.P3",
+   "src": "L009643",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 성매매알선등위반(x) → ⊤",
+   "trigger": "성매매알선등위반(x)",
+   "cap": []
+  },
+  {
+   "id": "A18.P4",
+   "src": "L009643",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 성매매알선등위반(x) → ⊤",
+   "trigger": "성매매알선등위반(x)",
+   "cap": []
+  },
+  {
+   "id": "A21.P1",
+   "src": "L009643.A21.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 성매매수행(x) → 징역1년이하(x) ∨ 벌금300만이하(x) ∨ 구류또는과료(x)",
+   "trigger": "∀ x. 성매매수행(x)",
+   "cap": [
+    {
+     "when": "징역1년이하(x)",
+     "won": 0
+    },
+    {
+     "when": "벌금300만이하(x)",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A21.P2",
+   "src": "L009643.A21.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 제7조3항위반(x) → 벌금500만이하(x)",
+   "trigger": "∀ x. 제7조3항위반(x)",
+   "cap": [
+    {
+     "when": "벌금500만이하(x)",
+     "won": 5000000
+    }
+   ]
+  },
+  {
+   "id": "A20.P1",
+   "src": "L009643",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "광고행위(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A20.P2",
+   "src": "L009643",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "광고물(x) ∧ 제작공급(x) ∨ 광고게재(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A20.P3",
+   "src": "L009643",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "출판물(x) ∧ 배포(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A2.P2",
+   "src": "L009643.A2.P2",
+   "as": "지배관리하에 둔 것",
+   "who": "대상자(y)",
+   "scope": {
+    "uids": [
+     "L009643.A2.P1.I3.S1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A17.P1",
+   "src": "L009643.A17.P1",
+   "as": "보호사건",
+   "who": "∃ b. 가정보호사건(b)",
+   "scope": {
+    "uids": [
+     "L009643.A17.P1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

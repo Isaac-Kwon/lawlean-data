@@ -1,0 +1,2107 @@
+{
+ "law": "L000850",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "학교교과교습학원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000850.A2_2.P1.I1",
+   "gloss": "x 는 학교교과교습학원: 학교교육과정을 교습하거나 유아·장애인·학생을 대상으로 교습하는 학원",
+   "params": [
+    "x"
+   ],
+   "def": "학원(x) ∧ ∃ c. 학교교육과정(c) ∧ 교습대상(x,c)"
+  },
+  {
+   "name": "평생직업교육학원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000850.A2_2.P1.I2",
+   "gloss": "x 는 평생직업교육학원: 학교교과교습학원 외에 평생교육이나 직업교육을 목적으로 하는 학원",
+   "params": [
+    "x"
+   ],
+   "def": "학원(x) ∧ ¬ 학교교과교습학원(x) ∧ (평생교육목적(x) ∨ 직업교육목적(x))"
+  },
+  {
+   "name": "학교교육과정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000900.A23",
+   "src": "L000850.A2_2.P1.I1",
+   "gloss": "c 는 초·중등교육법 제23조에 따른 학교교육과정"
+  },
+  {
+   "name": "교습대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A2_2.P1.I1",
+   "gloss": "x 는 개체 y 를 대상으로 교습하는 학원"
+  },
+  {
+   "name": "장애인특수교육대상자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010449.A15.P1",
+   "src": "L000850.A2_2.P1.I1.S2",
+   "gloss": "x 는 장애인 등에 대한 특수교육법 제15조제1항 각 호의 장애가 있는 사람"
+  },
+  {
+   "name": "초중등학교학생",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000900.A2",
+   "src": "L000850.A2_2.P1.I1.S3",
+   "gloss": "x 는 초·중등교육법 제2조에 따른 학교의 학생"
+  },
+  {
+   "name": "직업기술분야학원취업학습",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A2_2.P1.I1.S3",
+   "gloss": "x 는 직업교육 목적 직업기술분야 학원에서 취업을 위하여 학습하는 경우"
+  },
+  {
+   "name": "평생교육목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A2_2.P1.I2",
+   "gloss": "x 는 평생교육을 목적으로 하는 학원"
+  },
+  {
+   "name": "직업교육목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A2_2.P1.I2",
+   "gloss": "x 는 직업교육을 목적으로 하는 학원"
+  },
+  {
+   "name": "교습과정분류",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "학원의 종류별 교습과정의 분류",
+   "src": "L000850.A2_2.P2",
+   "gloss": "x 는 학원 종류별 교습과정 분류(대통령령)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "말소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A17.P1",
+   "gloss": "x 는 등록 말소 처분"
+  },
+  {
+   "name": "교습정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A17.P1",
+   "gloss": "x 는 교습의 전부 또는 일부 정지 처분"
+  },
+  {
+   "name": "폐지명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A17.P2",
+   "gloss": "x 는 교습소 폐지 처분"
+  },
+  {
+   "name": "과외중지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A17.P3",
+   "gloss": "x 는 과외교습 중지 처분"
+  },
+  {
+   "name": "등록위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I1",
+   "gloss": "x 가 사유 i 에 해당하는 등록 관련 위반을 함"
+  },
+  {
+   "name": "시설미달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I3",
+   "gloss": "x 의 시설이 기준 i 에 미달함"
+  },
+  {
+   "name": "개원지연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I4",
+   "gloss": "x 가 정당한 사유 없이 개원 예정일부터 2개월 넘게 개원하지 않음"
+  },
+  {
+   "name": "휴원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I5",
+   "gloss": "x 가 정당한 사유 없이 2개월 이상 휴원함"
+  },
+  {
+   "name": "변경등록위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I6",
+   "gloss": "x 가 변경등록 없이 학원을 부정한 방법으로 운영함"
+  },
+  {
+   "name": "시험실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A12_2",
+   "gloss": "x 가 유아 대상 모집·배정 목적 시험 또는 평가를 실시함"
+  },
+  {
+   "name": "교습비징수위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15.P4",
+   "gloss": "x 가 거짓 표시 또는 등록 초과 교습비등을 징수함"
+  },
+  {
+   "name": "조정명령위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15.P6",
+   "gloss": "x 가 교습비등 조정명령을 위반함"
+  },
+  {
+   "name": "명칭표시위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_2",
+   "gloss": "x 가 명칭 표시 규정을 위반함"
+  },
+  {
+   "name": "광고위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I9",
+   "gloss": "x 가 학습자 모집 시 과대 또는 거짓 광고를 함"
+  },
+  {
+   "name": "법위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I10",
+   "gloss": "x 가 이 법 또는 그 명령을 위반함"
+  },
+  {
+   "name": "통학버스사고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I11",
+   "gloss": "x 의 어린이통학버스 사고로 어린이 i 가 사망 또는 교육부령 중상해를 입음"
+  },
+  {
+   "name": "아동학대확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1.I12",
+   "gloss": "x 에 대한 아동학대 행위가 확인됨 (아동복지법 제3조제7호)"
+  },
+  {
+   "name": "상당주의감독",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "src": "L000850.A17.P1.I12"
+  },
+  {
+   "name": "부정신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P2.I1_2",
+   "gloss": "x 가 거짓 또는 부정한 방법으로 신고를 함"
+  },
+  {
+   "name": "변경신고위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P2.I2",
+   "gloss": "x 가 변경신고 없이 교습소를 부정한 방법으로 운영함"
+  },
+  {
+   "name": "과외부정신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P3.I1_2",
+   "gloss": "x 가 거짓 또는 부정한 방법으로 과외교습 신고를 함"
+  },
+  {
+   "name": "과외변경신고위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P3.I2",
+   "gloss": "x 가 변경신고 없이 과외교습을 부정한 방법으로 함"
+  },
+  {
+   "name": "아동학대행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P3.I6",
+   "gloss": "x 가 학습자 i 에 대해 아동학대 행위를 함"
+  },
+  {
+   "name": "중상해",
+   "arity": 1,
+   "kind": "ext",
+   "see": "교육부령으로 정하는 중상해"
+  },
+  {
+   "name": "조례",
+   "arity": 0,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "행정처분의 기준과 그 밖에 필요한 사항"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "학원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000850.A2.I1",
+   "gloss": "x 는 학원",
+   "params": [
+    "x"
+   ],
+   "def": "사인(x)"
+  },
+  {
+   "name": "교습과정별",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A8",
+   "gloss": "시설 c 는 교습과정 k 별로 갖춰진다"
+  },
+  {
+   "name": "시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A8",
+   "gloss": "x 는 교습과 학습에 필요한 시설과 설비"
+  },
+  {
+   "name": "갖춤",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A8",
+   "gloss": "x 가 시설 c 를 갖추고 있다"
+  },
+  {
+   "name": "유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A8",
+   "gloss": "x 가 시설 c 를 유지하고 있다"
+  },
+  {
+   "name": "단위시설기준",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000850.A8",
+   "instrument": "시ㆍ도의 조례",
+   "what": "교습과정별 단위시설별 기준",
+   "gloss": "시설 c 는 조례가 정한 단위시설별 기준을 충족한다"
+  },
+  {
+   "name": "소방시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A8",
+   "gloss": "c 는 학원의 소방시설"
+  },
+  {
+   "name": "장부서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A15_3",
+   "gloss": "x 는 학원 등의 운영 및 교습과 관련한 장부 또는 서류이다"
+  },
+  {
+   "name": "학원설립운영자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A2.I6.S1",
+   "gloss": "x 는 학원설립ㆍ운영자이다"
+  },
+  {
+   "name": "교습자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A2.I6.S2",
+   "gloss": "x 는 교습자이다"
+  },
+  {
+   "name": "개인과외교습자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A2.I3",
+   "gloss": "x 는 개인과외교습자이다"
+  },
+  {
+   "name": "비치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_3",
+   "gloss": "x 가 서류 i 를 비치한다"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_3",
+   "gloss": "x 가 서류 i 를 관리한다"
+  },
+  {
+   "name": "교육부령방식",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "교육부령",
+   "what": "장부 또는 서류의 비치ㆍ관리 방법",
+   "src": "L000850.A15_3"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "등록수리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A7.P1",
+   "gloss": "c 는 행위자 x 가 등록 신청 e 를 수리하는 사건"
+  },
+  {
+   "name": "시설설비구비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A7.P1",
+   "gloss": "y 가 기간 g 안에 제8조 시설과 설비를 갖춘다"
+  },
+  {
+   "name": "기간내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A7.P1",
+   "gloss": "사건 e 가 기간 g 안에 있다"
+  },
+  {
+   "name": "등록말소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A7.P2",
+   "gloss": "x 가 등록 y 를 말소하는 사건 e"
+  },
+  {
+   "name": "정당사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000850.A7.P2",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "설비미구비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A7.P2",
+   "gloss": "기간 g 에 시설과 설비를 갖추지 아니함"
+  },
+  {
+   "name": "등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A6",
+   "gloss": "x 는 학원 설립ㆍ운영의 등록"
+  },
+  {
+   "name": "교육감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A7.P1",
+   "gloss": "x 는 교육감"
+  },
+  {
+   "name": "조건부등록수리가능",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000850.A7.P1",
+   "instrument": "대통령령",
+   "what": "조건부 등록 수리 기간 (기간의 구체적 길이)"
+  },
+  {
+   "name": "설비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A8",
+   "gloss": "x 는 제8조에 따른 시설과 설비"
+  },
+  {
+   "name": "정보공개대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_5.P1",
+   "gloss": "c 는 교육감이 등록 또는 신고받은 교습비등을 분류한 정보"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_5.P1",
+   "gloss": "사건 e 로 c 를 시ㆍ도교육청 홈페이지 등에 공개함"
+  },
+  {
+   "name": "공개범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000850.A15_5.P2",
+   "instrument": "대통령령",
+   "what": "학원 또는 교습소의 명칭, 위치, 교습과정, 교습과목, 정원, 교습기간, 교습시간 및 교습비등에 관한 사항"
+  },
+  {
+   "name": "처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A20",
+   "gloss": "x 는 교육감이 하는 처분"
+  },
+  {
+   "name": "교습소폐지명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A17.P2",
+   "gloss": "x 는 제17조제2항에 따른 교습소의 폐지명령 처분"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A20",
+   "gloss": "사건 e 는 개체 x 에 대한 청문을 실시하는 행위"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "교원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A3",
+   "gloss": "x 는 「초ㆍ중등교육법」·「고등교육법」 등에 따라 설립된 학교에 소속된 교원(강사 제외)"
+  },
+  {
+   "name": "학교소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A3",
+   "gloss": "x 는 학교 y 에 소속되어 있다"
+  },
+  {
+   "name": "학교",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000850.A3",
+   "see": "L000900.A2, L000899.A2",
+   "gloss": "「초ㆍ중등교육법」 제2조 또는 「고등교육법」 제2조에 따른 학교"
+  },
+  {
+   "name": "강사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000850.A3",
+   "see": "L000899.A14.P2",
+   "gloss": "「고등교육법」 제14조제2항에 따른 강사"
+  },
+  {
+   "name": "과외교습",
+   "arity": 2,
+   "kind": "def",
+   "src": "L000850.A2.I4",
+   "params": [
+    "e"
+   ],
+   "def": "∃ c. 교습(e,c)",
+   "gloss": "사건 e 는 과외교습 행위 (정의: 유아·학생·검정 준비생에게 지식·기술·예능을 교습)"
+  },
+  {
+   "name": "고유명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A15_2",
+   "gloss": "x 는 학원 또는 교습소의 고유명칭"
+  },
+  {
+   "name": "표시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_2",
+   "gloss": "사건 e 에서 명칭 c 가 표시된다"
+  },
+  {
+   "name": "명칭",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_2",
+   "gloss": "c 는 개체 x 의 명칭"
+  },
+  {
+   "name": "원격교습학원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000850.A2.I1",
+   "gloss": "제2조제1호의 학원 중 원격으로 교습하는 학원",
+   "params": [
+    "x"
+   ],
+   "def": "학원(x) ∧ 원격교습(x)"
+  },
+  {
+   "name": "원격교습",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A2.I1",
+   "gloss": "정보통신기술 등을 활용하여 원격으로 교습하는 것"
+  },
+  {
+   "name": "제4조제3항적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A24",
+   "gloss": "제4조제3항(보험·공제 가입 등 안전조치 의무)이 적용되는 것"
+  },
+  {
+   "name": "제5조적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A24",
+   "gloss": "제5조(교육환경의 정화 등)가 적용되는 것"
+  },
+  {
+   "name": "제7조적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A24",
+   "gloss": "제7조(조건부 설립등록)가 적용되는 것"
+  },
+  {
+   "name": "제8조적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A24",
+   "gloss": "제8조(시설기준)가 적용되는 것"
+  },
+  {
+   "name": "제16조제2항적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A24",
+   "gloss": "제16조제2항(교습시간 설정)이 적용되는 것"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "등록신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A6.P1",
+   "gloss": "x 는 학원설립ㆍ운영등록신청서"
+  },
+  {
+   "name": "등록사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A6.P1",
+   "gloss": "c 는 등록신청서에 기재되는 사항(인적사항, 교습과정, 강사명단, 교습비등, 시설ㆍ설비 등)"
+  },
+  {
+   "name": "등록증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A6.P3",
+   "gloss": "x 는 등록증명서"
+  },
+  {
+   "name": "등록증명서발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A6.P3",
+   "gloss": "사건 e 는 교육감이 개체 x 에 대해 등록증명서를 발급하는 행위"
+  },
+  {
+   "name": "등록자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A6.P3",
+   "gloss": "y 는 제1항에 따라 등록한 자 x"
+  },
+  {
+   "name": "게시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A6.P4",
+   "gloss": "사건 e 는 등록증명서를 학원에 게시하는 행위"
+  },
+  {
+   "name": "분실훼손",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A6.P5",
+   "gloss": "x 는 등록증명서를 잃어버리거나 못 쓰게 된 상태"
+  },
+  {
+   "name": "재발급신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A6.P5",
+   "gloss": "사건 e 는 교육감에게 재발급을 신청하는 행위"
+  },
+  {
+   "name": "등록말소처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1",
+   "gloss": "사건 k 는 제17조제1항에 따른 등록말소처분 (대상 학원 y)"
+  },
+  {
+   "name": "교습정지처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A17.P1",
+   "gloss": "사건 k 는 제17조제1항에 따른 교습정지처분 (대상 학원 y)"
+  },
+  {
+   "name": "동일교습과정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A6.P6.I1",
+   "gloss": "장소 l 에서 학원 y 가 교습하는 교습과정이 대상 처분의 교습과정과 동일함"
+  },
+  {
+   "name": "동일장소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A6.P6.I1",
+   "gloss": "장소 l 이 학원 y 의 장소와 같음"
+  },
+  {
+   "name": "등록거부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A6.P6",
+   "gloss": "사건 e 는 교육감이 제1항 등록을 거부하는 행위"
+  },
+  {
+   "name": "등록말소후1년이내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "1년 이내",
+   "src": "L000850.A6.P6.I1"
+  },
+  {
+   "name": "시도조례기준충족",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "시ㆍ도의 조례",
+   "what": "숙박시설 학교교과교습학원 등록 기준",
+   "src": "L000850.A6.P2"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "등록사항 중 변경 사항 및 등록 범위",
+   "src": "L000850.A6.P1"
+  },
+  {
+   "name": "교육부령절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "교육부령",
+   "what": "등록증명서 발급 및 재발급 절차",
+   "src": "L000850.A6.P3"
+  },
+  {
+   "name": "등록변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A6.P1",
+   "gloss": "사건 e 는 등록한 사항 c 의 변경 시도"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "직권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법원의 직권 (당사자의 신청 없이)"
+  },
+  {
+   "name": "폐원신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A10.P1",
+   "gloss": "사건 e 는 학원 폐원 신고"
+  },
+  {
+   "name": "폐업신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A10.P2",
+   "gloss": "사건 e 는 세무서장에 대한 폐업 신고"
+  },
+  {
+   "name": "사업자등록말소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A10.P2",
+   "gloss": "사건 k 는 관할 세무서장의 사업자등록 말소"
+  },
+  {
+   "name": "폐업여부정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A10.P3",
+   "gloss": "c 는 학원설립ㆍ운영자의 폐업여부에 대한 정보"
+  },
+  {
+   "name": "정보제공요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A10.P3",
+   "gloss": "사건 e 는 세무서장에게 정보 제공을 요청함"
+  },
+  {
+   "name": "직권말소필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A10.P3",
+   "gloss": "x 는 제2항 직권 말소를 위하여 필요한 경우"
+  },
+  {
+   "name": "행정처분진행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A10.P4",
+   "gloss": "a 는 제17조제1항 처분 절차가 진행 중인 기간 중 시점"
+  },
+  {
+   "name": "사전통지",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000850.A10.P4",
+   "see": "L001362.A21",
+   "gloss": "사건 e 는 행정절차법 제21조 처분 사전 통지"
+  },
+  {
+   "name": "처분확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A10.P4",
+   "gloss": "사건 e 는 처분 확정"
+  },
+  {
+   "name": "교육부령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000850.A10.P1",
+   "instrument": "교육부령",
+   "what": "신고 절차 방법"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000850.A10.P1",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "세무서장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A10.P2",
+   "gloss": "x 는 관할 세무서장"
+  },
+  {
+   "name": "요청받은세무서장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A10.P3",
+   "gloss": "x 는 요청을 받은 관할 세무서장"
+  },
+  {
+   "name": "전자정부정보제공",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000850.A10.P3",
+   "see": "L009199.A36.P1",
+   "gloss": "사건 e 는 전자정부법 제36조제1항에 따른 정보 제공"
+  },
+  {
+   "name": "구제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A10.P4",
+   "gloss": "x 는 제17조제1항에 따른 행정처분 대상"
+  },
+  {
+   "name": "유아대상시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A12_2.P1",
+   "gloss": "x 는 유아를 대상으로 모집이나 수준별 배정을 목적으로 하는 시험 또는 평가"
+  },
+  {
+   "name": "실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A12_2.P1",
+   "gloss": "사건 e 는 시험 또는 평가 x 를 실시하는 행위"
+  },
+  {
+   "name": "사전동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A12_2.P1",
+   "gloss": "사건 e 는 보호자의 사전 동의를 받는 행위(대상 x)"
+  },
+  {
+   "name": "교육활동지원진단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A12_2.P1",
+   "gloss": "사건 e 는 교육활동 지원을 목적으로 관찰·면담 방식으로 실시하는 진단 행위"
+  },
+  {
+   "name": "시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A12_2.P1",
+   "gloss": "x 는 시험 또는 평가"
+  },
+  {
+   "name": "교습비등반환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A18.P1",
+   "gloss": "사건 e 로 교습비등 i 를 학습자에게 반환함"
+  },
+  {
+   "name": "수강계속불가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A18.P1",
+   "gloss": "학습자 y 가 수강 i 를 계속할 수 없는 경우"
+  },
+  {
+   "name": "교습계속불가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A18.P1",
+   "gloss": "학원 등록말소·교습소 폐지 등으로 교습 k 를 계속할 수 없는 경우"
+  },
+  {
+   "name": "필요한조치",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "학습자를 보호하기 위하여 필요한 조치",
+   "src": "L000850.A18.P1"
+  },
+  {
+   "name": "반환사유반환금액기타사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "교습비등의 반환사유, 반환금액, 그 밖에 필요한 사항",
+   "src": "L000850.A18.P2"
+  },
+  {
+   "name": "감염자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A5_2",
+   "gloss": "x 는 의사의 진단 결과 감염병에 감염되었거나 감염된 것으로 의심되는 학습자 또는 강사"
+  },
+  {
+   "name": "감염우려자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A5_2",
+   "gloss": "x 는 감염병에 감염될 우려가 있는 학습자 또는 강사"
+  },
+  {
+   "name": "격리조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A5_2",
+   "gloss": "e 는 학원설립ㆍ운영자가 개체 y 를 학원으로부터 격리시키는 조치 사건"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000850.A5_2",
+   "phrase": "필요한 조치"
+  },
+  {
+   "name": "교육부령격리방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000850.A5_2",
+   "instrument": "교육부령",
+   "what": "격리의 방식과 절차"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "외국인강사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A15_4",
+   "gloss": "x 는 외국인강사"
+  },
+  {
+   "name": "사회교육담당자자질",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_4",
+   "gloss": "c 는 사람 x 가 갖추어야 할 사회교육 담당자로서의 자질"
+  },
+  {
+   "name": "연수계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_4",
+   "gloss": "p 는 사람 x 에 대한 연수에 관한 계획"
+  },
+  {
+   "name": "연수계획수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_4",
+   "gloss": "사건 e 에서 행위자 x 가 연수계획 p 를 수립ㆍ시행함"
+  },
+  {
+   "name": "연수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_4",
+   "gloss": "사건 e 에서 연수가 실시됨"
+  },
+  {
+   "name": "한국문화적응지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_4",
+   "gloss": "사건 e 에서 외국인강사 x 에 대한 한국 문화 적응 지원"
+  },
+  {
+   "name": "입국",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A15_4",
+   "gloss": "입국 사건 a 에서 외국인강사 x 가 입국함"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "폐쇄조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P1",
+   "gloss": "교육감 x 가 학원 또는 교습소 i 를 폐쇄하는 조치 e"
+  },
+  {
+   "name": "교습중지조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P1",
+   "gloss": "교육감 x 가 교습 등을 중지시키는 조치 e"
+  },
+  {
+   "name": "등록신고누락",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P1.I1",
+   "gloss": "x 가 i 를 등록 또는 신고 없이 설립ㆍ운영함"
+  },
+  {
+   "name": "직권말소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P1.I2",
+   "gloss": "교육감이 x 의 등록 또는 신고 사항 i 를 직권으로 말소함"
+  },
+  {
+   "name": "계속교습",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P1.I3",
+   "gloss": "x 가 정지 처분 중 계속하여 교습하거나 학습장소를 제공함"
+  },
+  {
+   "name": "등록말소폐지처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P1.I4",
+   "gloss": "x 가 제17조에 따라 등록말소 또는 교습소 폐지 처분을 받음"
+  },
+  {
+   "name": "조치목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P2",
+   "gloss": "조치 c 가 학원 또는 교습소 폐쇄 또는 교습 중지를 위한 것임"
+  },
+  {
+   "name": "표지물제거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P2.I1",
+   "gloss": "관계 공무원이 간판 등 표지물을 제거하거나 출입 제한 시설물을 설치함"
+  },
+  {
+   "name": "게시문부착",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P2.I2",
+   "gloss": "관계 공무원이 미등록 또는 행정처분 시설임을 알리는 게시문을 부착함"
+  },
+  {
+   "name": "최소범위",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "목적을 달성하기 위하여 필요한 최소한의 범위",
+   "src": "L000850.A19.P3"
+  },
+  {
+   "name": "권한증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A19.P4",
+   "gloss": "x 는 관계 공무원의 권한을 표시하는 증표"
+  },
+  {
+   "name": "증표제시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A19.P4",
+   "gloss": "관계 공무원 x 가 증표를 관계인에게 내보임"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A19.P4",
+   "gloss": "x 는 조치의 상대방이 되는 관계인"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "책무다함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A4.P1",
+   "gloss": "x 는 평생교육 담당자로서의 책무를 다한다"
+  },
+  {
+   "name": "자율창의운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A4.P1",
+   "gloss": "x 는 자율과 창의로 학원을 운영한다"
+  },
+  {
+   "name": "편의제공노력",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000850.A4.P1",
+   "phrase": "학습자에 대한 편의제공 등을 위하여 노력하는 등",
+   "gloss": "x 는 학습자에 대한 편의제공 등을 위하여 노력한다"
+  },
+  {
+   "name": "교습책무다함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A4.P2",
+   "gloss": "x 는 교습을 담당하는 자로서의 책무를 다한다"
+  },
+  {
+   "name": "과외교습중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A4.P2",
+   "gloss": "x 는 과외교습을 하고 있다"
+  },
+  {
+   "name": "안전조치취함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A4.P3",
+   "gloss": "x 는 필요한 안전조치를 취한다"
+  },
+  {
+   "name": "보험공제가입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A4.P3",
+   "gloss": "e 는 x 가 수강생 생명·신체 손해배상 보험이나 공제사업에 가입하는 사건"
+  },
+  {
+   "name": "조례위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000850.A4.P3",
+   "instrument": "조례",
+   "what": "시·도 조례로 정하는 바에 따른 보험 또는 공제 가입 방법"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "결격사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A9.P1",
+   "gloss": "사건 j 로 x 가 제9조제1항 각 호 사유 중 하나에 해당함"
+  },
+  {
+   "name": "등록결격",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000850.A9.P1",
+   "params": [
+    "x"
+   ],
+   "def": "∃ j. 결격사유(j,x)"
+  },
+  {
+   "name": "임원결격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A9.P1.I7",
+   "gloss": "법인 x 의 임원 y 가 제1호부터 제6호의2 사유에 해당함"
+  },
+  {
+   "name": "효력상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A9.P2",
+   "gloss": "사건 e 로 x 의 등록 y 가 효력을 잃음"
+  },
+  {
+   "name": "제4호벌금면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000850.A9.P2.I1",
+   "gloss": "제1항제4호의 경우에 해당함"
+  },
+  {
+   "name": "임원교체3개월",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000850.A9.P2.I2",
+   "gloss": "법인 x 가 사유 발생일부터 3개월 이내에 해당 임원 y 를 바꾸어 선임함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "교육감(x)",
+   "cond": "학원(i) ∧ 위반(i) ∧ (말소사유(i) ∨ 정지사유(i))",
+   "act": "말소(i) ∨ 교습정지(i)",
+   "tgt": "등록",
+   "tgt_class": "record",
+   "obj": "학원",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "alt": "⊥",
+   "note": "1호 해당 시 말소 의무(∧ 말소강제), 나머지는 재량",
+   "id": "A17.N1",
+   "src": "L000850.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "교육감(x)",
+   "cond": "교습소(i) ∧ 위반(i)",
+   "act": "폐지명령(i) ∨ 교습정지(i)",
+   "tgt": "교습소 폐지",
+   "tgt_class": "record",
+   "obj": "교습소",
+   "obj_class": "record",
+   "note": "1호의2 해당 시 폐지 의무",
+   "id": "A17.N2",
+   "src": "L000850.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "교육감(x)",
+   "cond": "개인과외교습자(i) ∧ 위반(i)",
+   "act": "과외중지(i)",
+   "tgt": "과외교습 중지",
+   "tgt_class": "act",
+   "obj": "개인과외교습자",
+   "obj_class": "record",
+   "note": "1호의2 해당 시 중지 의무",
+   "id": "A17.N3",
+   "src": "L000850.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "학원(x)",
+   "cond": "교습과정(k) ∧ 소유(x,k)",
+   "act": "∃ c. 시설(c) ∧ 교습과정별(c,k) ∧ 단위시설기준(c,k) ∧ 갖춤(x,c) ∧ 유지(x,c)",
+   "tgt": "교습과 학습에 필요한 시설과 설비",
+   "tgt_class": "record",
+   "obj": "학원",
+   "obj_class": "body",
+   "exempt": "소방시설(c)",
+   "note": "단서의 소방시설은 소방 관계 법령에 따르므로 제외; 단위시설기준의 내용은 조례 위임",
+   "id": "A8.N1",
+   "src": "L000850.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "학원설립운영자(x) ∨ 교습자(x) ∨ 개인과외교습자(x)",
+   "cond": "장부서류(i)",
+   "act": "비치(x,i) ∧ 교육부령방식(x,i) ∧ 관리(x,i)",
+   "tgt": "장부 또는 서류",
+   "tgt_class": "record",
+   "obj": "장부 또는 서류",
+   "obj_class": "record",
+   "note": "비치와 관리를 한 규범으로 묶음; 교육부령 위임 방식으로 이행",
+   "id": "A15_3.N1",
+   "src": "L000850.A15_3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "g"
+   ],
+   "subject": "교육감(x)",
+   "cond": "등록(y) ∧ 기간내(e,g) ∧ 설비(g)",
+   "act": "∃ e. 등록수리(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,g)",
+   "tgt": "등록",
+   "tgt_class": "record",
+   "obj": "학원 설립ㆍ운영의 등록",
+   "obj_class": "record",
+   "note": "제6조 등록 수리 시 조건으로 제8조 시설 구비를 붙일 수 있음; 기간은 대통령령 위임",
+   "id": "A7.N1",
+   "src": "L000850.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "g"
+   ],
+   "subject": "교육감(x)",
+   "cond": "등록(y) ∧ 등록한자(y) ∧ ¬정당사유(y) ∧ 설비미구비(g)",
+   "act": "∃ e. 등록말소(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "등록",
+   "tgt_class": "record",
+   "obj": "등록",
+   "obj_class": "record",
+   "id": "A7.N2",
+   "src": "L000850.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "교육감(x)",
+   "cond": "정보공개대상(c,x)",
+   "act": "∃ e. 공개(e,c) ∧ 행위자(e,x)",
+   "tgt": "교습비등 정보",
+   "tgt_class": "record",
+   "obj": "교습비등",
+   "obj_class": "money",
+   "note": "투명성 보장 목적 조항; 분류 기준은 학원 종류별 등 열거",
+   "id": "A15_5.N1",
+   "src": "L000850.A15_5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "교육감(x)",
+   "cond": "처분(p) ∧ (등록말소(p) ∨ 교습소폐지명령(p))",
+   "act": "∃ e. 청문실시(e,p) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "처분",
+   "obj_class": "measure",
+   "note": "처분 p 는 제17조제1항 등록말소 또는 제17조제2항 교습소 폐지명령에 한정; 각 호는 조건의 선언적 선택지",
+   "id": "A20.N1",
+   "src": "L000850.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "교원(x) ∧ ¬ 강사(x)",
+   "cond": "학교소속(x,y) ∧ 학교(y)",
+   "act": "∃ c. 과외교습(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "과외교습",
+   "tgt_class": "act",
+   "obj": "과외교습",
+   "obj_class": "act",
+   "note": "「고등교육법」 제14조제2항 강사는 subject 에서 제외; 소속 학교 y 의 범위는 참조 조문으로 정해지나 '그 밖의 법률에 따라 설립된 학교' 는 열린 범위",
+   "id": "A3.N1",
+   "src": "L000850.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "학원(x)",
+   "cond": "고유명칭(c) ∧ 명칭(c,x)",
+   "act": "∃ n. 표시(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,n) ∧ 명칭(n,x)",
+   "tgt": "학원의 명칭",
+   "tgt_class": "record",
+   "obj": "학원",
+   "obj_class": "body",
+   "note": "\"학원\" 문자열은 명칭 표시의 형식 요소로 대상 n 에 결속",
+   "id": "A15_2.N1",
+   "src": "L000850.A15_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "s"
+   ],
+   "subject": "교습소(x)",
+   "cond": "고유명칭(c) ∧ 명칭(c,x) ∧ 교습과목(s)",
+   "act": "∃ n. 표시(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,n) ∧ 명칭(n,x) ∧ 포함(n,s)",
+   "tgt": "교습소의 명칭",
+   "tgt_class": "record",
+   "obj": "교습소",
+   "obj_class": "body",
+   "note": "교습과목 s 와 \"교습소\" 문자열을 명칭 n 에 함께 붙여 표시",
+   "id": "A15_2.N2",
+   "src": "L000850.A15_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "원격교습학원(x)",
+   "cond": "⊤",
+   "act": "¬ 제4조제3항적용(x) ∧ ¬ 제5조적용(x) ∧ ¬ 제7조적용(x) ∧ ¬ 제8조적용(x) ∧ ¬ 제16조제2항적용(x)",
+   "tgt": "제4조제3항 등 규정의 적용",
+   "tgt_class": "rule",
+   "obj": "학원",
+   "obj_class": "body",
+   "note": "적용배제 선언; 제2조제1호 학원 정의를 참조하여 원격교습학원으로 한정",
+   "id": "A24.N1",
+   "src": "L000850.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "학원설립운영자(x)",
+   "cond": "시설설비(y,x)",
+   "act": "∃ e c. 등록신청서(c) ∧ 등록사항(c,x) ∧ 행위자(e,x) ∧ 상대방(e,교육감) ∧ 내용(e,c)",
+   "tgt": "등록 신청서 기재 사항",
+   "tgt_class": "record",
+   "obj": "학원설립ㆍ운영 등록",
+   "obj_class": "proceeding",
+   "note": "'대통령령으로 정하는 바에 따라' 는 delegation 으로 연결",
+   "id": "A6.N1",
+   "src": "L000850.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "학원설립운영자(x)",
+   "cond": "등록변경(e,x)",
+   "act": "⊤",
+   "tgt": "변경 등록 사항",
+   "tgt_class": "record",
+   "obj": "등록사항",
+   "obj_class": "record",
+   "note": "'또한 같다' 의 준용: 제1항 의무를 변경 시에도 적용",
+   "id": "A6.N2",
+   "src": "L000850.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "숙박학교교과학원(x)",
+   "cond": "∃ l. 장소(l) ∧ 동일장소(l,x) ∧ 시도조례기준충족(x)",
+   "act": "⊤",
+   "tgt": "숙박시설 학교교과교습학원 등록",
+   "tgt_class": "proceeding",
+   "obj": "학원 등록",
+   "obj_class": "proceeding",
+   "exempt": "¬ 시도조례기준충족(x)",
+   "id": "A6.N3",
+   "src": "L000850.A6.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "교육감(x)",
+   "cond": "등록자(y,x) ∧ 등록증명서(c) ∧ 교육부령절차(e)",
+   "act": "등록증명서발급(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "등록증명서",
+   "tgt_class": "record",
+   "obj": "등록증명서 발급",
+   "obj_class": "proceeding",
+   "id": "A6.N4",
+   "src": "L000850.A6.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "학원설립운영자(x)",
+   "cond": "등록증명서(c) ∧ ∃ f. 등록증명서발급(f,x) ∧ 대상(f,c)",
+   "act": "∃ e. 게시(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "등록증명서",
+   "tgt_class": "record",
+   "obj": "등록증명서 게시",
+   "obj_class": "act",
+   "id": "A6.N5",
+   "src": "L000850.A6.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "학원설립운영자(x)",
+   "cond": "분실훼손(c) ∧ 등록증명서(c)",
+   "act": "∃ e. 재발급신청(e) ∧ 행위자(e,x) ∧ 상대방(e,교육감) ∧ 교육부령절차(e)",
+   "tgt": "재발급 신청",
+   "tgt_class": "proceeding",
+   "obj": "등록증명서 재발급",
+   "obj_class": "proceeding",
+   "id": "A6.N6",
+   "src": "L000850.A6.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "교육감(x)",
+   "cond": "∃ l k. 등록말소처분(k,y) ∧ 동일장소(l,y) ∧ 동일교습과정(l,y) ∧ 등록말소후1년이내(k,e) ∨ ∃ k. 교습정지처분(k,y) ∧ 동일교습과정(l,y)",
+   "act": "∃ e. 등록거부(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "등록",
+   "tgt_class": "proceeding",
+   "obj": "학원 등록",
+   "obj_class": "proceeding",
+   "id": "A6.N7",
+   "src": "L000850.A6.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "학원설립운영자(x)",
+   "cond": "학원(c) ∧ 행위자(e,x) ∧ 휴원(e) → ⊤",
+   "act": "∃ y. 교육감(y) ∧ 상대방(e,y) ∧ 폐원신고(e) ∧ 지체없이(a,e) ∧ 교육부령정함(a)",
+   "tgt": "폐원 신고",
+   "tgt_class": "record",
+   "obj": "학원",
+   "obj_class": "personal_data",
+   "note": "원문 신고 대상은 폐원; 교육부령 위임은 교육부령정함으로 표시",
+   "id": "A10.N1",
+   "src": "L000850.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "i"
+   ],
+   "subject": "교육감(x)",
+   "cond": "학원설립운영자(i) ∧ 사업자등록말소(k) ∧ 등록사항(c) ∧ 대상(k,c)",
+   "act": "∃ e. 말소(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "등록 사항",
+   "tgt_class": "record",
+   "obj": "학원설립ㆍ운영자",
+   "obj_class": "body",
+   "alt": "폐업신고(e) ∧ 행위자(e,i)",
+   "id": "A10.N2",
+   "src": "L000850.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "교육감(x)",
+   "cond": "직권말소필요(x) ∧ 세무서장(i)",
+   "act": "∃ c. 폐업여부정보(c) ∧ 정보제공요청(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 대상(e,c)",
+   "tgt": "폐업여부 정보",
+   "tgt_class": "record",
+   "obj": "세무서장",
+   "obj_class": "body",
+   "id": "A10.N3",
+   "src": "L000850.A10.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "요청받은세무서장(x)",
+   "cond": "정보제공요청(e) ∧ 행위자(e,x)",
+   "act": "∃ c. 폐업여부정보(c) ∧ 전자정부정보제공(e,c)",
+   "tgt": "폐업여부 정보",
+   "tgt_class": "record",
+   "obj": "세무서장",
+   "obj_class": "body",
+   "id": "A10.N4",
+   "src": "L000850.A10.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "학원설립운영자(x)",
+   "cond": "행정처분진행(a,x) ∧ 구제(x)",
+   "act": "¬ ∃ e. 폐원신고(e) ∧ 행위자(e,x)",
+   "tgt": "폐원 신고",
+   "tgt_class": "proceeding",
+   "obj": "학원",
+   "obj_class": "personal_data",
+   "id": "A10.N5",
+   "src": "L000850.A10.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "교습자(x) ∨ 학원설립·운영자(x) ∨ 개인과외교습자(x)",
+   "cond": "유아(y) ∧ 유아대상시험(e) ∧ 시험(e)",
+   "act": "실시(e,x)",
+   "tgt": "시험 또는 평가",
+   "tgt_class": "proceeding",
+   "obj": "유아",
+   "obj_class": "personal_data",
+   "exempt": "∃ d f. 등록(d,y) ∧ 사전동의(f,y) ∧ 교육활동지원진단(e) ∧ 행위자(e,x)",
+   "note": "면제 단서: 등록 후 보호자 사전 동의를 받아 교육활동 지원 목적의 관찰·면담 진단은 허용",
+   "id": "A12_2.N1",
+   "src": "L000850.A12_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "개인과외교습자(x) ∨ 학원설립운영자(x) ∨ 교습자(x)",
+   "cond": "교습비등(i) ∧ (수강계속불가(i,x) ∨ 교습계속불가(k,x))",
+   "act": "∃ e. 필요한조치(e,x) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "학습자 보호 조치",
+   "tgt_class": "measure",
+   "obj": "교습비등",
+   "obj_class": "money",
+   "note": "‘등’과 ‘필요한 조치’는 open_texture 로 처리",
+   "id": "A18.N1",
+   "src": "L000850.A18.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "학원설립운영자(x)",
+   "cond": "(감염자(i) ∨ 감염우려자(i)) ∧ (학습자(i) ∨ 강사(i))",
+   "act": "격리조치(e,i) ∧ 행위자(e,x) ∧ 교육부령격리방식(e)",
+   "tgt": "학습자 및 강사",
+   "tgt_class": "person",
+   "obj": "학원",
+   "obj_class": "body",
+   "alt": "필요조치(e,i) ∧ 행위자(e,x)",
+   "note": "격리 외 필요한 조치는 필요조치 열린 범위",
+   "id": "A5_2.N1",
+   "src": "L000850.A5_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "교육감(x)",
+   "cond": "(학원설립운영자(x) ∨ 강사(x) ∨ 교습자(x)) ∧ 사회교육담당자자질(c,x) ∧ 필요(c)",
+   "act": "∃ e. 연수계획수립시행(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 연수계획(p,x) ∧ 대통령령정함(e)",
+   "tgt": "연수에 관한 계획",
+   "tgt_class": "record",
+   "obj": "학원설립ㆍ운영자",
+   "obj_class": "personal_data",
+   "note": "주체 x 가 교육감; 대상 연수 수혜자는 학원설립운영자ㆍ강사ㆍ교습자; 필요 는 불확정 개념이므로 필요(c) 로 남김",
+   "id": "A15_4.N1",
+   "src": "L000850.A15_4"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "교육감(x)",
+   "cond": "외국인강사(i) ∧ 입국(a,i)",
+   "act": "∃ e. 연수(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 입국후(e,a)",
+   "tgt": "연수",
+   "tgt_class": "proceeding",
+   "obj": "외국인강사",
+   "obj_class": "person",
+   "note": "주체는 원문상 외국인강사에 대해서이나 실시 의무자는 교육감으로 해석; 입국 후 한 번 이상 연수; 자질 향상 목적은 목적 조건으로 원문 유지",
+   "id": "A15_4.N3",
+   "src": "L000850.A15_4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "교육감(x)",
+   "cond": "학원(i) ∨ 교습소(i)",
+   "act": "∃ e. (폐쇄조치(e,x) ∨ 교습중지조치(e,x)) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "학원 또는 교습소",
+   "tgt_class": "body",
+   "obj": "학원",
+   "obj_class": "body",
+   "exempt": "¬(등록신고누락(i,x) ∨ 직권말소(i,x) ∨ 계속교습(i,x) ∨ 등록말소폐지처분(i,x))",
+   "id": "A19.N1",
+   "src": "L000850.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "i"
+   ],
+   "subject": "교육감(x)",
+   "cond": "공무원(c) ∧ 조치목적(c,i)",
+   "act": "∃ e. 표지물제거(e,c) ∧ 행위자(e,c) ∧ 대상(e,i)",
+   "tgt": "간판 또는 출입 제한 시설물",
+   "tgt_class": "measure",
+   "obj": "학원",
+   "obj_class": "body",
+   "note": "교육감이 관계 공무원에게 하게 할 수 있음",
+   "id": "A19.N2",
+   "src": "L000850.A19.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "i"
+   ],
+   "subject": "교육감(x)",
+   "cond": "공무원(c) ∧ 조치목적(c,i)",
+   "act": "∃ e. 게시문부착(e,c) ∧ 행위자(e,c) ∧ 대상(e,i)",
+   "tgt": "게시문",
+   "tgt_class": "record",
+   "obj": "학원",
+   "obj_class": "body",
+   "note": "교육감이 관계 공무원에게 하게 할 수 있음",
+   "id": "A19.N3",
+   "src": "L000850.A19.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "e"
+   ],
+   "subject": "공무원(c)",
+   "cond": "조치(e) ∧ 행위자(e,c)",
+   "act": "최소범위(e)",
+   "tgt": "조치",
+   "tgt_class": "act",
+   "obj": "조치",
+   "obj_class": "act",
+   "id": "A19.N4",
+   "src": "L000850.A19.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "f",
+    "y",
+    "z"
+   ],
+   "subject": "공무원(c)",
+   "cond": "권한증표(z) ∧ 소지(c,z)",
+   "act": "∃ f. 증표제시(f,c) ∧ 행위자(f,c) ∧ 상대방(f,y) ∧ 대상(f,z) ∧ 관계인(y)",
+   "tgt": "권한을 표시하는 증표",
+   "tgt_class": "record",
+   "obj": "관계인",
+   "obj_class": "person",
+   "note": "관계인 y 는 조치의 상대방",
+   "id": "A19.N5",
+   "src": "L000850.A19.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "학원설립·운영자(x)",
+   "cond": "⊤",
+   "act": "자율창의운영(x)",
+   "tgt": "학원 운영",
+   "tgt_class": "act",
+   "obj": "학원",
+   "obj_class": "act",
+   "note": "병렬 1/2 선언적 조항",
+   "id": "A4.N1",
+   "src": "L000850.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "학원설립·운영자(x)",
+   "cond": "⊤",
+   "act": "편의제공노력(x) ∧ 책무다함(x)",
+   "tgt": "평생교육 담당자로서의 책무",
+   "tgt_class": "act",
+   "obj": "학원설립·운영자",
+   "obj_class": "body",
+   "note": "병렬 2/2",
+   "id": "A4.N2",
+   "src": "L000850.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "교습자(x) ∨ 개인과외교습자(x)",
+   "cond": "과외교습중(x)",
+   "act": "교습책무다함(x)",
+   "tgt": "교습을 담당하는 자로서의 책무",
+   "tgt_class": "act",
+   "obj": "교습자",
+   "obj_class": "body",
+   "id": "A4.N3",
+   "src": "L000850.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "학원설립·운영자(x) ∨ 교습자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 보험공제가입(x,e) ∧ 안전조치취함(x)",
+   "tgt": "수강생 생명·신체 손해배상 보험·공제",
+   "tgt_class": "money",
+   "obj": "학원·교습소 수강생",
+   "obj_class": "personal_data",
+   "alt": "조례위임(x)",
+   "note": "조례 위임 부분은 delegation 으로 분리 가능",
+   "id": "A4.N4",
+   "src": "L000850.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "∃ j. 결격사유(j,x)",
+   "cond": "⊤",
+   "act": "∃ c. 등록(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "학원 설립ㆍ운영의 등록",
+   "tgt_class": "proceeding",
+   "obj": "학원 설립ㆍ운영의 등록",
+   "obj_class": "proceeding",
+   "note": "주체는 제1항 각 호의 어느 하나에 해당하는 자; 결격 여부는 결격사유 술어로 표현",
+   "id": "A9.N1",
+   "src": "L000850.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "학원설립운영자(x)",
+   "cond": "∃ j. 결격사유(j,x)",
+   "act": "∃ e2. 효력상실(e2,x,e)",
+   "tgt": "등록의 효력",
+   "tgt_class": "record",
+   "obj": "학원 설립ㆍ운영 등록",
+   "obj_class": "proceeding",
+   "exempt": "제4호벌금면제(x) ∨ (∃ j. 임원결격(x,j) ∧ 임원교체3개월(x,j))",
+   "note": "단서 두 경우는 면제 예외",
+   "id": "A9.N2",
+   "src": "L000850.A9.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

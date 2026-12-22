@@ -1,0 +1,1973 @@
+{
+ "law": "L013071",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "해운항만업",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "해운항만업(x)",
+   "src": "L013071.A2.I2",
+   "gloss": "x 는 해운항만업"
+  },
+  {
+   "name": "해운항만사업자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "해운항만사업자(x)",
+   "src": "L013071.A2.I3",
+   "gloss": "x 는 해운항만업을 영위하는 자"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "설립등기함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A8.P1",
+   "gloss": "사건 e 는 개체 x 가 주된 사무소 소재지에서 행한 설립등기"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A8.P1",
+   "gloss": "x 가 법인으로 성립함"
+  },
+  {
+   "name": "등기필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A8.P3",
+   "gloss": "x 는 등기가 필요한 사항"
+  },
+  {
+   "name": "등기후",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A8.P3",
+   "gloss": "사건 e 는 사건 a 보다 뒤의 등기"
+  },
+  {
+   "name": "대항가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A8.P3",
+   "gloss": "x 는 제3자 y 에게 대항할 수 있음"
+  },
+  {
+   "name": "제3자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A8.P3",
+   "gloss": "x 는 제3자"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A21",
+   "gloss": "x 가 y 를 대리인으로 선임하는 행위 (사건 e 와 개체)"
+  },
+  {
+   "name": "사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A21",
+   "gloss": "x 는 공사의 사장"
+  },
+  {
+   "name": "임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A21",
+   "gloss": "x 는 공사의 임직원"
+  },
+  {
+   "name": "재판상행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A21",
+   "gloss": "x 는 재판상의 행위"
+  },
+  {
+   "name": "재판외행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A21",
+   "gloss": "x 는 재판 외의 행위"
+  },
+  {
+   "name": "업무행위권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A21",
+   "gloss": "x 가 공사의 업무에 관하여 y 행위를 할 권한을 가짐"
+  },
+  {
+   "name": "정관정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L013071.A21",
+   "instrument": "정관",
+   "what": "임직원 선임의 방법·절차"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "주주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A331",
+   "gloss": "x 는 회사 y 의 주주"
+  },
+  {
+   "name": "자본금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A451",
+   "gloss": "x 는 회사 y 의 자본금"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "순이익발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A12.P1",
+   "gloss": "x 는 회계연도 결산에서 순이익이 생긴 경우"
+  },
+  {
+   "name": "처리순서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A12.P1",
+   "gloss": "사건 e 는 손익금 처리의 순서 단계이다"
+  },
+  {
+   "name": "이월결손금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A12.P1.I1",
+   "gloss": "x 는 이월결손금이다"
+  },
+  {
+   "name": "이월결손금보전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A12.P1.I1",
+   "gloss": "사건 e 는 개체 x 의 이월결손금 보전이다"
+  },
+  {
+   "name": "이익준비금적립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A12.P1.I2",
+   "gloss": "사건 e 는 순이익금을 이익준비금으로 적립하는 것이다"
+  },
+  {
+   "name": "보증이행준비금적립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A12.P1.I3",
+   "gloss": "사건 e 는 순이익금을 보증이행준비금으로 적립하는 것이다"
+  },
+  {
+   "name": "자본금도달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A5",
+   "gloss": "이익준비금 적립액이 공사 자본금에 이른 상태이다"
+  },
+  {
+   "name": "주주배당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A12.P1.I4",
+   "gloss": "사건 e 는 대통령령에 따른 주주에 대한 배당이다"
+  },
+  {
+   "name": "결산손실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A12.P2",
+   "gloss": "x 는 회계연도 결산 결과 손실이 생긴 경우이다"
+  },
+  {
+   "name": "적립금보전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A12.P2",
+   "gloss": "사건 e 는 손실을 적립금으로 보전하는 것이다"
+  },
+  {
+   "name": "정부보전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A12.P2",
+   "gloss": "사건 e 는 정부가 부족 금액을 보전하는 것이다"
+  },
+  {
+   "name": "자본금전입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A12.P3",
+   "gloss": "사건 e 는 적립금을 자본금으로 전입하는 것이다"
+  },
+  {
+   "name": "대통령령에따라",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "적립금 자본금 전입의 방법 및 주주배당의 방법"
+  },
+  {
+   "name": "부족금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A12.P2",
+   "gloss": "x 는 적립금으로 보전하고도 남은 부족 금액이다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "공사감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A19.P1",
+   "gloss": "x 가 사건 e 의 대상 개체 공사를 감독하는 행위"
+  },
+  {
+   "name": "감독필요명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A19.P1",
+   "gloss": "x 가 감독에 필요하다고 인정하는 명령"
+  },
+  {
+   "name": "경영건전성감독",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L013071.A19.P2",
+   "instrument": "대통령령",
+   "what": "공사 경영건전성 확보를 위한 감독의 방법"
+  },
+  {
+   "name": "경영건전성검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A19.P3",
+   "gloss": "금융위원회가 공사 경영건전성 유지를 위해 필요한 검사를 하는 행위"
+  },
+  {
+   "name": "검사결과통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A19.P3",
+   "gloss": "c 는 검사 결과 k 를 해양수산부장관에게 통보하는 사건"
+  },
+  {
+   "name": "위법부당행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A19.P4",
+   "gloss": "x 는 공사의 위법 또는 부당한 행위"
+  },
+  {
+   "name": "시정요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A19.P4",
+   "gloss": "x 가 공사에 대해 시정을 요구하는 행위"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L013071.A19.P3",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "경영건전성",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013071.A19.P3",
+   "phrase": "경영건전성"
+  },
+  {
+   "name": "공사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013071.A3",
+   "gloss": "x 는 한국해양진흥공사 (정의어)",
+   "params": [
+    "x"
+   ],
+   "def": "한국해양진흥공사(x)"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "주된사무소소재지",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013071.A4.P1",
+   "gloss": "x 는 공사의 주된 사무소 소재지 (정관으로 정함)",
+   "instrument": "정관",
+   "what": "주된 사무소 소재지"
+  },
+  {
+   "name": "지사출장소설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A4.P2",
+   "gloss": "x 가 사건 e 로 지사 또는 출장소를 둔다"
+  },
+  {
+   "name": "업무수행필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "업무 수행을 위하여 필요한 경우",
+   "src": "L013071.A4.P2",
+   "gloss": "x 의 업무 수행을 위하여 필요한 경우"
+  },
+  {
+   "name": "정관방식지사설치",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013071.A4.P2",
+   "gloss": "지사 또는 출장소의 설치는 정관으로 정하는 바에 따른다",
+   "instrument": "정관",
+   "what": "지사 또는 출장소 설치 방법"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "주권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A355",
+   "gloss": "x 는 주권"
+  },
+  {
+   "name": "자본",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A6.P1",
+   "gloss": "x 는 법인 y 의 자본"
+  },
+  {
+   "name": "분할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A6.P1",
+   "gloss": "사건 e 에서 자본 c 가 주식으로 분할됨"
+  },
+  {
+   "name": "주식종류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A6.P3",
+   "gloss": "x 는 공사가 발행할 주식의 종류 y"
+  },
+  {
+   "name": "주주권행사",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L013071.A6.P2",
+   "gloss": "사건 e 에서 주식 c 의 주주권을 행사함"
+  },
+  {
+   "name": "정부출자주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A6.P2",
+   "gloss": "x 는 정부가 출자한 공사 y 의 주식"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A6.P2",
+   "gloss": "사건 e 에서 x 와 y 가 협의함"
+  },
+  {
+   "name": "해양수산부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A6.P2",
+   "gloss": "x 는 해양수산부장관"
+  },
+  {
+   "name": "재정경제부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A6.P2",
+   "gloss": "x 는 재정경제부장관"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "주주총회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A361",
+   "gloss": "x 는 회사 y 의 주주총회"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "사채",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A469",
+   "gloss": "x 는 회사 y 의 사채"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "정관포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A7.P1",
+   "gloss": "c 는 법인 y 의 정관에 포함되어야 하는 사항"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I1",
+   "gloss": "x 는 목적에 관한 사항"
+  },
+  {
+   "name": "명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I2",
+   "gloss": "x 는 명칭에 관한 사항"
+  },
+  {
+   "name": "사무소사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I3",
+   "gloss": "x 는 주된 사무소, 지사 및 출장소에 관한 사항"
+  },
+  {
+   "name": "자본금사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I4",
+   "gloss": "x 는 자본금에 관한 사항"
+  },
+  {
+   "name": "주주총회사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I5",
+   "gloss": "x 는 주주총회에 관한 사항"
+  },
+  {
+   "name": "이사회사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I6",
+   "gloss": "x 는 이사회에 관한 사항"
+  },
+  {
+   "name": "임원직원사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I7",
+   "gloss": "x 는 임원 및 직원에 관한 사항"
+  },
+  {
+   "name": "업무집행사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I8",
+   "gloss": "x 는 업무와 그 집행에 관한 사항"
+  },
+  {
+   "name": "회계사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I9",
+   "gloss": "x 는 회계에 관한 사항"
+  },
+  {
+   "name": "공고방법사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I10",
+   "gloss": "x 는 공고의 방법에 관한 사항"
+  },
+  {
+   "name": "사채발행사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I11",
+   "gloss": "x 는 사채 발행에 관한 사항"
+  },
+  {
+   "name": "정관변경사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A7.P1.I12",
+   "gloss": "x 는 정관의 변경에 관한 사항"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013071.A7.P1.I13",
+   "instrument": "대통령령",
+   "what": "그 밖에 대통령령으로 정하는 사항",
+   "gloss": "x 는 대통령령으로 정하는 사항"
+  },
+  {
+   "name": "제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A7.P2",
+   "gloss": "x 가 y 를 제정한다"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A7.P2",
+   "gloss": "x 가 y 를 변경한다"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A7.P2",
+   "gloss": "y 에 대한 인가 행위 e"
+  },
+  {
+   "name": "차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A13",
+   "gloss": "x 가 사건 e 로 자금 또는 물자를 차입함"
+  },
+  {
+   "name": "자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A13",
+   "gloss": "c 는 자금 또는 물자이다"
+  },
+  {
+   "name": "의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A13",
+   "gloss": "사건 e 로 이사회가 의결함"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "보증가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A15",
+   "gloss": "c 는 개체 i 의 원리금 상환을 국가가 보증할 수 있는 채무 대상이다"
+  },
+  {
+   "name": "차입금",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L013071.A3 공사의 차입금",
+   "gloss": "x 는 공사의 차입금이다"
+  },
+  {
+   "name": "사채원리금",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L013071.A3 공사의 사채",
+   "gloss": "x 는 공사의 사채 원리금이다"
+  },
+  {
+   "name": "공사채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A15",
+   "gloss": "x 는 공사의 차입금 또는 사채의 원리금 채무이다"
+  },
+  {
+   "name": "보증행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A15",
+   "gloss": "e 는 국가 x 가 채무 y 의 상환을 보증하는 사건이다"
+  },
+  {
+   "name": "재무건전성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A15_2",
+   "gloss": "x 의 재무건전성 상태"
+  },
+  {
+   "name": "재무건전성유지노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A15_2",
+   "gloss": "x 가 사건 e 에서 재무건전성을 유지하기 위하여 노력하는 행위"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "비용보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A16",
+   "gloss": "x 가 사업 e 에 대해 필요한 비용을 보조함"
+  },
+  {
+   "name": "비용융자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A16",
+   "gloss": "x 가 사업 e 에 대해 필요한 비용을 융자함"
+  },
+  {
+   "name": "위탁업무",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013071.A11.P1.I11",
+   "params": [
+    "u"
+   ],
+   "def": "∃ p. 위탁(p,u)"
+  },
+  {
+   "name": "비수익사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A11.P1.I12",
+   "gloss": "u 는 공사가 수행하는 비수익적 사업 (제12호·제13호)"
+  },
+  {
+   "name": "한국은행법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A17",
+   "gloss": "x 에 대하여 한국은행법 제64조부터 제67조까지의 규정을 적용하는 상황"
+  },
+  {
+   "name": "금융기관포함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A17",
+   "gloss": "x 는 한국은행법 각 해당 조문에 규정된 금융기관에 포함되는 것으로 간주된다"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "한국해양진흥공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "x 는 한국해양진흥공사 (이 법이 설립하는 공사)"
+  },
+  {
+   "name": "해운기업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "x 는 해운기업"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "사건 e 에서 행위자가 대상을 지원함 (대상: 선박 도입·유동성 확보)"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "사건 e 에서 행위자가 대상을 설립함"
+  },
+  {
+   "name": "서비스제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "사건 e 에서 해운산업 성장에 필요한 서비스를 제공함"
+  },
+  {
+   "name": "경쟁력강화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "사건 e 에서 우리나라 해운 경쟁력을 강화함"
+  },
+  {
+   "name": "이바지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "사건 e 의 결과로 국가경제 발전에 이바지함"
+  },
+  {
+   "name": "해운산업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "x 는 해운산업"
+  },
+  {
+   "name": "국가경제발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A1",
+   "gloss": "x 는 국가경제 발전"
+  },
+  {
+   "name": "자본금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A5",
+   "gloss": "c 는 공사 k 의 자본금 금액"
+  },
+  {
+   "name": "정부등",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L013071.A5",
+   "see": "정부 등 (정부 및 그 밖의 출자 주체)",
+   "gloss": "x 는 정부 등에 해당하는 출자 주체"
+  },
+  {
+   "name": "오조원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A5",
+   "gloss": "c 는 5조원의 금액이다"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A10",
+   "gloss": "사건 e 에서 개체 x 가 명칭 n 을 사용함"
+  },
+  {
+   "name": "공사명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A10",
+   "gloss": "n 은 한국해양진흥공사 또는 이와 유사한 명칭이다"
+  },
+  {
+   "name": "누설",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L013071.A22",
+   "gloss": "사건 e 에서 x 가 정보 i 를 제3자 y 에게 알리는 행위"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A22",
+   "gloss": "x 가 직무상 정보 i 를 알게 된 상태"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013071.A22",
+   "phrase": "비밀"
+  },
+  {
+   "name": "업무수행",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013071.A18.P1",
+   "phrase": "업무를 수행하기 위하여 필요한 경우"
+  },
+  {
+   "name": "자료요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A18.P1",
+   "gloss": "e 는 공사가 y 에게 필요한 자료의 제공을 요청하는 사건"
+  },
+  {
+   "name": "공공단체",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013071.A18.P1",
+   "instrument": "대통령령",
+   "what": "자료제공 요청 대상이 되는 공공단체의 범위"
+  },
+  {
+   "name": "요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A18.P2",
+   "gloss": "제1항에 따른 자료제공 요청"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013071.A18.P2",
+   "phrase": "특별한 사유"
+  },
+  {
+   "name": "제공자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A18.P3",
+   "gloss": "x 가 업무 수행을 위하여 제공받은 자료 i"
+  },
+  {
+   "name": "목적달성",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013071.A18.P3",
+   "phrase": "목적을 달성한 경우"
+  },
+  {
+   "name": "자료관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A18.P3",
+   "gloss": "e 는 신용정보법에 따른 자료 i 의 관리"
+  },
+  {
+   "name": "자료삭제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A18.P3",
+   "gloss": "e 는 신용정보법에 따른 자료 i 의 삭제"
+  },
+  {
+   "name": "신용정보법",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L013071.A18.P3",
+   "see": "L001540"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A19",
+   "gloss": "e 는 해양수산부장관이 개체 y(공사)를 감독하는 행위"
+  },
+  {
+   "name": "검사대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A20.P1",
+   "gloss": "c 는 검사 대상이 되는 업무 상황·장부·서류·물건"
+  },
+  {
+   "name": "보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A20.P1",
+   "gloss": "x 는 공사가 제출하는 보고서"
+  },
+  {
+   "name": "검사행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A20.P1",
+   "gloss": "e 는 공무원이 검사하는 행위"
+  },
+  {
+   "name": "위탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A20.P2",
+   "gloss": "e 는 제1항 검사를 다른 기관에 맡기는 행위"
+  },
+  {
+   "name": "신분증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A20.P4",
+   "gloss": "x 는 검사자의 신분을 표시하는 증표"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A20.P4",
+   "gloss": "x 는 검사와 관계된 사람"
+  },
+  {
+   "name": "소속공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013071.A20.P1",
+   "gloss": "y 는 x 의 소속 공무원"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하면",
+   "src": "L013071.A20.P1"
+  },
+  {
+   "name": "금융감독원장",
+   "arity": 1,
+   "kind": "ext",
+   "see": "금융감독원장",
+   "src": "L013071.A20.P2"
+  },
+  {
+   "name": "금융위원회",
+   "arity": 1,
+   "kind": "ext",
+   "see": "금융위원회",
+   "src": "L013071.A20.P3"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "징역형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A23",
+   "gloss": "x 는 2년 이하의 징역"
+  },
+  {
+   "name": "벌금형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013071.A23",
+   "gloss": "x 는 2천만원 이하의 벌금"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설립등기함(e,x) ∧ 행위자(e,x) ∧ 성립(x)",
+   "tgt": "설립등기",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "id": "A8.N1",
+   "src": "L013071.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "등기필요사항(i) ∧ 대상(e,i) ∧ ¬(∃ e0. 등기후(e0,e))",
+   "act": "¬(∃ y. 제3자(y) ∧ 대항가능(x,y))",
+   "tgt": "제3자",
+   "tgt_class": "person",
+   "obj": "공사",
+   "obj_class": "body",
+   "id": "A8.N3",
+   "src": "L013071.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "사장(x)",
+   "cond": "∃ z. 임직원(y) ∧ 정관정함(x,e) ∧ 업무행위권한(y,재판상행위) ∧ 업무행위권한(y,재판외행위)",
+   "act": "∃ e. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,업무행위권한)",
+   "tgt": "대리인",
+   "tgt_class": "body",
+   "obj": "대리인",
+   "obj_class": "body",
+   "note": "대리인 정의는 행정절차법 L001362.A12 후보; 조문 내 정의 없음",
+   "id": "A21.N1",
+   "src": "L013071.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "순이익발생(x)",
+   "act": "∃ e. 처리순서(e,x)",
+   "tgt": "손익금",
+   "tgt_class": "money",
+   "obj": "손익금",
+   "obj_class": "money",
+   "note": "각 호 순서 처리의 세부는 N1 하위 호로 표현",
+   "id": "A12.N1",
+   "src": "L013071.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공사(x)",
+   "cond": "결산손실(x) ∧ 적립금보전(i,x)",
+   "act": "⊤",
+   "tgt": "손실",
+   "tgt_class": "money",
+   "obj": "손익금",
+   "obj_class": "money",
+   "note": "병렬 1/2: 제1항제3호 적립금 우선 보전 (보전 순서 선언)",
+   "id": "A12.N2",
+   "src": "L013071.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공사(x)",
+   "cond": "결산손실(x) ∧ 부족금액(i)",
+   "act": "∃ e. 정부보전(e,x) ∧ 대상(e,i)",
+   "tgt": "부족 금액",
+   "tgt_class": "money",
+   "obj": "손익금",
+   "obj_class": "money",
+   "note": "병렬 2/2: 정부가 보전할 수 있다 (정부 주체는 원문상 정부)",
+   "id": "A12.N3",
+   "src": "L013071.A12.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공사(x)",
+   "cond": "적립금(i) ∧ 대통령령에따라(x)",
+   "act": "∃ e. 자본금전입(e,x) ∧ 대상(e,i)",
+   "tgt": "적립금",
+   "tgt_class": "money",
+   "obj": "자본금",
+   "obj_class": "money",
+   "alt": "",
+   "exempt": "",
+   "note": "제1항제2호 및 제3호 적립금; 대통령령 위임",
+   "id": "A12.N4",
+   "src": "L013071.A12.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "해양수산부장관(x)",
+   "cond": "공사(i)",
+   "act": "∃ e. 공사감독(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "공사",
+   "tgt_class": "body",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "이 법 및 공공기관의 운영에 관한 법률에 따른 감독",
+   "id": "A19.N1",
+   "src": "L013071.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "해양수산부장관(x)",
+   "cond": "공사(i)",
+   "act": "∃ e. 경영건전성감독(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "공사",
+   "tgt_class": "body",
+   "obj": "공사",
+   "obj_class": "body",
+   "id": "A19.N2",
+   "src": "L013071.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "공사(i) ∧ 경영건전성(i)",
+   "act": "∃ e. 경영건전성검사(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "공사",
+   "tgt_class": "body",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "제2항에도 불구하고, 대통령령으로 정하는 바에 따라",
+   "id": "A19.N3",
+   "src": "L013071.A19.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "검사결과(k) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e c. 검사결과통보(e) ∧ 행위자(e,x) ∧ 상대방(e,해양수산부장관) ∧ 내용(e,c) ∧ 대상(e,k) ∧ 지체없이(a,e)",
+   "tgt": "검사 결과",
+   "tgt_class": "record",
+   "obj": "검사 결과",
+   "obj_class": "record",
+   "id": "A19.N4",
+   "src": "L013071.A19.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "해양수산부장관(x)",
+   "cond": "공사(i) ∧ 위법부당행위(k) ∧ 대상(k,i)",
+   "act": "∃ e. 시정요구(e,i) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,k)",
+   "tgt": "시정",
+   "tgt_class": "measure",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "조건: 금융위원회의 제3항 검사 결과 위법 또는 부당한 행위가 있을 때. 주체는 원문상 해양수산부장관이 시정을 요구하나 실제 발동은 금융위원회의 검사 결과에 따른다",
+   "id": "A19.N5",
+   "src": "L013071.A19.P4"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "업무수행필요(x) ∧ 정관방식지사설치(x)",
+   "act": "∃ e. 지사출장소설치(x,e)",
+   "tgt": "지사 또는 출장소",
+   "tgt_class": "body",
+   "obj": "공사",
+   "obj_class": "body",
+   "id": "A4.N2",
+   "src": "L013071.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "자본(c,x)",
+   "act": "∃ e. 분할(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "공사의 자본",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "id": "A6.N1",
+   "src": "L013071.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "해양수산부장관(x)",
+   "cond": "정부출자주식(c,y) ∧ 공사(y) ∧ 재정경제부장관(z)",
+   "act": "∃ e. 주주권행사(e,c) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,c)",
+   "tgt": "정부 출자 주식의 주주권",
+   "tgt_class": "right",
+   "obj": "주식",
+   "obj_class": "record",
+   "note": "협의는 행사 사건에 결합된 절차 조건으로 보고 별도 술어로 두지 않음",
+   "id": "A6.N2",
+   "src": "L013071.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "공사(x) ∧ 주식종류(y,x)",
+   "act": "∃ e. 정관정함(e,c) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c)",
+   "tgt": "주식의 종류와 1주의 금액",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "제1항 참조를 따라 N1 의 주식 발행 대상을 가리킴",
+   "id": "A6.N3",
+   "src": "L013071.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 목적(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N1",
+   "src": "L013071.A7.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 명칭(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N2",
+   "src": "L013071.A7.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 사무소사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N3",
+   "src": "L013071.A7.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 자본금사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N4",
+   "src": "L013071.A7.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 주주총회사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N5",
+   "src": "L013071.A7.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 이사회사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N6",
+   "src": "L013071.A7.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 임원직원사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N7",
+   "src": "L013071.A7.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 업무집행사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N8",
+   "src": "L013071.A7.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 회계사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N9",
+   "src": "L013071.A7.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 공고방법사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N10",
+   "src": "L013071.A7.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 사채발행사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N11",
+   "src": "L013071.A7.P1.I11"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ d. 정관포함사항(d,x) → 정관변경사항(d)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N12",
+   "src": "L013071.A7.P1.I12"
+  },
+  {
+   "slot": "N14",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "∃ p. 정관(p) ∧ 제정(x,p) ∨ 변경(x,p)",
+   "act": "∃ g. 해양수산부장관(g) ∧ 인가(e) ∧ 행위자(e,x) ∧ 상대방(e,g) ∧ 대상(e,p)",
+   "tgt": "인가",
+   "tgt_class": "measure",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A7.N14",
+   "src": "L013071.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "이사회(b) ∧ 의결(a,b) ∧ 행위자(a,x) ∧ 업무수행필요(c,x)",
+   "act": "∃ e c. 차입(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 자금(c)",
+   "tgt": "자금 또는 물자",
+   "tgt_class": "money",
+   "obj": "자금 또는 물자",
+   "obj_class": "money",
+   "note": "외국으로부터의 차입 포함; 이사회 의결은 선행 조건으로 처리",
+   "id": "A13.N1",
+   "src": "L013071.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "공사채무(y)",
+   "act": "∃ e. 보증행위(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "차입금 및 사채의 원리금 상환",
+   "tgt_class": "money",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "공사는 정의어(L013071.A3)이므로 공사채무 의 주체 한정은 정의에 의존",
+   "id": "A15.N1",
+   "src": "L013071.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "재무건전성유지노력(e,x)",
+   "tgt": "재무건전성",
+   "tgt_class": "measure",
+   "obj": "재무건전성",
+   "obj_class": "measure",
+   "note": "노력의무: 결과가 아니라 노력을 다할 것을 요구하는 의무",
+   "id": "A15_2.N1",
+   "src": "L013071.A15_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "위탁업무(e) ∨ 비수익사업(e)",
+   "act": "비용보조(x,e) ∨ 비용융자(x,e)",
+   "tgt": "필요한 비용",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "note": "예산의 범위에서 — 예산 한도는 ot 로 보지 않고 조건 생략; 허용 행위가 보조 또는 융자 중 택일",
+   "id": "A16.N1",
+   "src": "L013071.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "∃ b. 이(b)",
+   "cond": "⊤",
+   "act": "∃ e c. 설립(e) ∧ 행위자(e,b) ∧ 대상(e,c) ∧ 한국해양진흥공사(c)",
+   "tgt": "한국해양진흥공사",
+   "tgt_class": "body",
+   "obj": "한국해양진흥공사",
+   "obj_class": "body",
+   "note": "설립 규정 (목적 조항 중 첫 절)",
+   "id": "A1.N1",
+   "src": "L013071.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "k",
+    "c",
+    "x"
+   ],
+   "subject": "정부등(x)",
+   "cond": "공사(k)",
+   "act": "∃ b. 오조원(b) ∧ 자본금액(k,b) ∧ 출자(x,k)",
+   "tgt": "공사의 자본금",
+   "tgt_class": "money",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "5조원은 상수이므로 술어 오조원으로 표현; 정부 등의 출자는 출자(x,k) 로 선언",
+   "id": "A5.N1",
+   "src": "L013071.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "n"
+   ],
+   "subject": "¬공사(x)",
+   "cond": "공사명칭(n)",
+   "act": "∃ e. 명칭사용(e) ∧ 행위자(e,x) ∧ 대상(e,n)",
+   "tgt": "명칭",
+   "tgt_class": "act",
+   "obj": "명칭",
+   "obj_class": "act",
+   "note": "이 법에 따른 공사가 아닌 자가 한국해양진흥공사 또는 이와 유사한 명칭을 사용하는 행위를 금지",
+   "id": "A10.N1",
+   "src": "L013071.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "업무수행(x)",
+   "act": "자료요청(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "필요한 자료의 제공",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "y 는 국가·지방자치단체·해운항만사업자·공공단체 중 하나; 대상 범위는 대통령령 위임",
+   "id": "A18.N1",
+   "src": "L013071.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "∃ b. 요청(b) ∧ 상대방(b,y)",
+   "cond": "∃ b. 요청(b) ∧ 상대방(b,y)",
+   "act": "∃ c. 자료제공(c,y) ∧ 행위자(e,y)",
+   "tgt": "요청에 따른 자료 제공",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "exempt": "특별사유(y)",
+   "id": "A18.N2",
+   "src": "L013071.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공사(x)",
+   "cond": "제공자료(x,i) ∧ 목적달성(x,i)",
+   "act": "∃ e. 자료관리(e,i) ∧ 행위자(e,x)",
+   "tgt": "제공받은 자료",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "alt": "∃ e. 자료삭제(e,i) ∧ 행위자(e,x)",
+   "note": "관리 또는 삭제 중 신용정보법에 따른 것; 세부는 신용정보법 참조",
+   "id": "A18.N3",
+   "src": "L013071.A18.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "해양수산부장관(x)",
+   "cond": "감독(e,y) ∧ 행위자(e,x) ∧ 필요인정(x,e) ∧ 공사(y)",
+   "act": "∃ r. 보고서(r) ∧ 요구(r) ∧ 상대방(r,y)",
+   "tgt": "보고서",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "또는 소속공무원으로 하여금 공사의 업무 상황·장부·서류·물건을 검사하게 할 수 있음(같은 조항 선택 대안). 선택 대안을 act 의 ∨ 로 두지 않고 note 에 기재",
+   "id": "A20.N1",
+   "src": "L013071.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "f"
+   ],
+   "subject": "해양수산부장관(x)",
+   "cond": "필요인정(x,e) ∧ 검사행위(e) ∧ 행위자(e,x)",
+   "act": "∃ f. 위탁(f) ∧ 행위자(f,x) ∧ 대상(f,e) ∧ 상대방(f,금융감독원장)",
+   "tgt": "제1항 검사",
+   "tgt_class": "measure",
+   "obj": "검사대상",
+   "obj_class": "act",
+   "id": "A20.N2",
+   "src": "L013071.A20.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "z",
+    "e"
+   ],
+   "subject": "재정경제부장관(x) ∨ 금융위원회(x)",
+   "cond": "필요인정(x,e)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,해양수산부장관) ∧ 대상(e,보고서) ∧ 대상(e,검사)",
+   "tgt": "보고서 제출·서류 검사",
+   "tgt_class": "proceeding",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "주체 선택적(any_of): 재정경제부장관 또는 금융위원회 각자 가능한지 원문상 불명확. 두 주체를 ∨ 로 처리",
+   "id": "A20.N3",
+   "src": "L013071.A20.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "검사자(x)",
+   "cond": "검사행위(e) ∧ 행위자(e,x) ∧ (∃ g. 제1항검사(g) ∧ 대상(e,g) ∨ 제2항검사(g) ∧ 대상(e,g))",
+   "act": "∃ e2 c. 제시(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,관계인) ∧ 내용(e2,c) ∧ 신분증표(c)",
+   "tgt": "신분 증표",
+   "tgt_class": "record",
+   "obj": "관계인",
+   "obj_class": "person",
+   "note": "제1항 및 제2항에 따라 검사를 하는 사람의 신분 증표 소지 및 관계인 제시 의무",
+   "id": "A20.N4",
+   "src": "L013071.A20.P4"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A23",
+   "src": "L013071.A23",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "임직원(x) ∧ 직무상알게됨(x,i) ∧ 비밀(i)",
+   "trigger": "@breach[A22.N1](x,i,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A23",
+   "src": "L013071.A23",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "임직원(x) ∧ 직무상알게됨(x,i) ∧ 비밀(i)",
+   "trigger": "@breach[A22.N1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A17",
+   "src": "L013071.A17",
+   "as": "금융기관",
+   "who": "∀ x. 공사(x) → 한국은행법적용(x) → 금융기관포함(x)",
+   "scope": {
+    "uids": [
+     "L001550.A64",
+     "L001550.A67"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

@@ -1,0 +1,5743 @@
+{
+ "law": "L000977",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P1",
+   "gloss": "사건 e 는 x 가 y 에게 조난 사실을 신고하는 행위"
+  },
+  {
+   "name": "구난",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P1",
+   "gloss": "x 가 선박등 y 를 구난하는 행위"
+  },
+  {
+   "name": "조난선박등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A19.P1",
+   "gloss": "x 는 조난된 선박등"
+  },
+  {
+   "name": "구난작업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A19.P1",
+   "gloss": "x 는 구난작업"
+  },
+  {
+   "name": "구조본부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 구조본부의 장"
+  },
+  {
+   "name": "소방관서장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A7.P2",
+   "gloss": "x 는 소방관서의 장"
+  },
+  {
+   "name": "구난장소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P1.I1",
+   "gloss": "구난이 이루어지는 장소 y 가 x 에 해당 (영해·내수·배타적경제수역)"
+  },
+  {
+   "name": "소형선박",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "소형선박의 범위",
+   "src": "L000977.A19.P1"
+  },
+  {
+   "name": "요청구난",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P1",
+   "gloss": "구난이 제16조제3항에 따른 구조본부장·소방관서장의 요청에 의한 것"
+  },
+  {
+   "name": "긴급구난",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P1",
+   "gloss": "구난이 긴급구난에 해당"
+  },
+  {
+   "name": "알림",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P1",
+   "gloss": "사건 e 는 x 가 y 에게 구난 사실을 알리는 행위"
+  },
+  {
+   "name": "수리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P2",
+   "gloss": "사건 e 는 x 가 신고 y 를 수리하는 행위"
+  },
+  {
+   "name": "적합인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P2",
+   "gloss": "x 가 신고 y 가 구난작업 실시에 적합하다고 인정"
+  },
+  {
+   "name": "미흡인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P2",
+   "gloss": "x 가 신고 y 의 내용이 미흡하다고 인정"
+  },
+  {
+   "name": "보완",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P2",
+   "gloss": "사건 e 는 x 가 신고 y 를 보완하게 하는 행위"
+  },
+  {
+   "name": "재신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P2",
+   "gloss": "사건 e 는 x 가 y 에게 다시 신고하게 하는 행위"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L000977.A19.P1"
+  },
+  {
+   "name": "구난전신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19.P1",
+   "gloss": "구난작업 시작 전에 신고가 이루어짐"
+  },
+  {
+   "name": "신고수리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A19.P2",
+   "gloss": "x 는 신고를 수리한 상태"
+  },
+  {
+   "name": "해양수산부령",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "신고의 내용 및 서식 등 필요사항",
+   "src": "L000977.A19.P3"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "수상구조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_2",
+   "gloss": "x 는 수상구조사 자격을 가진 사람"
+  },
+  {
+   "name": "수상구조사시험합격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_2.P2",
+   "gloss": "x 는 수상구조사 시험에 합격한 사람"
+  },
+  {
+   "name": "교육과정이수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_2.P2",
+   "gloss": "x 는 교육기관에서 교육과정을 이수한 사람"
+  },
+  {
+   "name": "자격증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_2.P4",
+   "gloss": "x 는 수상구조사 자격증"
+  },
+  {
+   "name": "자격증발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_2.P4",
+   "gloss": "사건 e 는 개체 y 에게 자격증을 발급하는 행위"
+  },
+  {
+   "name": "자격부여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_2.P1",
+   "gloss": "사건 e 는 개체 y 에게 수상구조사 자격을 부여하는 행위"
+  },
+  {
+   "name": "결격사유해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_3.P1",
+   "gloss": "x 는 제30조의3 결격사유에 해당하는 사람"
+  },
+  {
+   "name": "응시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_2.P6",
+   "gloss": "사건 e 는 x 가 시험 a 에 응시하는 행위"
+  },
+  {
+   "name": "시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_2.P2",
+   "gloss": "x 는 수상구조사 시험"
+  },
+  {
+   "name": "시험관리위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_2.P8",
+   "gloss": "사건 e 는 업무를 전문기관에 위탁하는 행위"
+  },
+  {
+   "name": "시험관리능력",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "시험관리 능력이 있다고 인정되는",
+   "src": "L000977.A30_2.P8",
+   "gloss": "x 는 시험관리 능력이 있다고 인정되는 관계 전문기관"
+  },
+  {
+   "name": "전문능력",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "전문적인 능력을 갖추었다고 인정되는",
+   "src": "L000977.A30_2.P1",
+   "gloss": "x 는 수상구조 등에 필요한 전문적인 능력을 갖춘 사람"
+  },
+  {
+   "name": "교육기관지정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_2.P2",
+   "gloss": "x 는 해양경찰청장이 지정한 교육기관"
+  },
+  {
+   "name": "자격기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "등급별 자격기준 및 업무수행 범위",
+   "src": "L000977.A30_2.P3"
+  },
+  {
+   "name": "시험사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "시험과목, 시험방법, 시험에 필요한 사항",
+   "src": "L000977.A30_2.P7"
+  },
+  {
+   "name": "교육기관관리사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "교육기관의 지정 및 취소, 교육과정, 관리·감독 등",
+   "src": "L000977.A30_2.P7"
+  },
+  {
+   "name": "자격증발급방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "자격증 발급 방법",
+   "src": "L000977.A30_2.P4"
+  },
+  {
+   "name": "위탁업무",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "수상구조사 시험 실시 업무 위탁의 방법",
+   "src": "L000977.A30_2.P8"
+  },
+  {
+   "name": "효력발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_2.P5",
+   "gloss": "사건 e 는 개체 y 의 효력이 발생하는 사건 (자격증 발급받은 날부터)"
+  },
+  {
+   "name": "자격증발급받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_2.P5",
+   "gloss": "사건 e 는 x 가 자격증을 발급받는 행위"
+  },
+  {
+   "name": "발급받은날",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "자격증을 발급받은 날부터",
+   "src": "L000977.A30_2.P5",
+   "gloss": "사건 e 는 자격증 발급받은 날 이후에 일어남"
+  },
+  {
+   "name": "수색",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 수색"
+  },
+  {
+   "name": "해양수색구조활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 해양에서의 수색구조활동"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 해양수색구조기술위원회(중앙·광역·지역)"
+  },
+  {
+   "name": "소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 y 소속으로 둔다(소속 관계)"
+  },
+  {
+   "name": "정책조정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 수색구조 관련 정책조정"
+  },
+  {
+   "name": "협력체제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 유관기관·민간단체와의 협력체제"
+  },
+  {
+   "name": "신속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 신속하게 지원되어야 하는 활동"
+  },
+  {
+   "name": "효과적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 효과적으로 지원되어야 하는 활동"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "해양수색구조기술위원회의 구성·운영 등에 필요한 사항"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "수난대비기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A4.P1",
+   "gloss": "x 는 해양경찰청장이 5년 단위로 수립하는 수난대비기본계획"
+  },
+  {
+   "name": "수난대비집행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A4.P2",
+   "gloss": "x 는 수난대비기본계획을 집행하기 위하여 매년 수립ㆍ시행하는 수난대비집행계획"
+  },
+  {
+   "name": "해양경찰청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A4.P1",
+   "gloss": "x 는 해양경찰청장"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A4.P1",
+   "gloss": "사건 e 에서 행위자가 대상 계획을 세움"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A4.P2",
+   "gloss": "사건 e 에서 행위자가 대상 계획을 실시함"
+  },
+  {
+   "name": "민방위계획",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001631",
+   "gloss": "x 는 민방위기본법에 따른 민방위계획"
+  },
+  {
+   "name": "조난사고",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "조난사고(x)",
+   "src": "L000977.A2.I5",
+   "gloss": "수상에서 사람의 생명ㆍ신체 또는 선박등의 안전이 위험에 처한 상태"
+  },
+  {
+   "name": "보호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A4.P1",
+   "gloss": "사건 e 에서 행위자가 대상을 조난사고로부터 보호함"
+  },
+  {
+   "name": "수단원인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A4.P1",
+   "gloss": "조난사고 c 가 자연적ㆍ인위적 원인으로 발생함"
+  },
+  {
+   "name": "재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A4.P1",
+   "gloss": "x 는 보호 대상인 재산"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "수난대비기본계획과 수난대비집행계획의 수립 및 변경 등에 필요한 사항"
+  },
+  {
+   "name": "선장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A745",
+   "gloss": "x 는 선박 y 의 선장"
+  },
+  {
+   "name": "출항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P1",
+   "gloss": "x 는 항구 또는 포구로부터 출항한 선박"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A33.P1",
+   "gloss": "사건 e 는 통보 종류 c 에 해당하는 통보"
+  },
+  {
+   "name": "진입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P1",
+   "gloss": "x 는 선박위치통보해역에 진입한 선박"
+  },
+  {
+   "name": "선박위치통보해역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P1",
+   "gloss": "x 는 해양경찰청장이 지정·고시한 해역"
+  },
+  {
+   "name": "항해계획통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P1.I1",
+   "gloss": "c 는 항해계획통보"
+  },
+  {
+   "name": "위치통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P1.I2",
+   "gloss": "c 는 위치통보"
+  },
+  {
+   "name": "변경통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P1.I3",
+   "gloss": "c 는 변경통보"
+  },
+  {
+   "name": "최종통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P1.I4",
+   "gloss": "c 는 최종통보"
+  },
+  {
+   "name": "선박위치발신장치갖춤",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P3",
+   "gloss": "x 는 선박안전법 제30조에 따라 선박위치발신장치를 갖추고 항행하는 선박"
+  },
+  {
+   "name": "통보대상선박",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "제1항에 따른 통보를 하여야 하는 선박의 범위",
+   "src": "L000977.A33.P2"
+  },
+  {
+   "name": "통보세부기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "통보 세부기준",
+   "src": "L000977.A33.P2"
+  },
+  {
+   "name": "해상구조조정본부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A33.P1",
+   "gloss": "x 는 해상구조조정본부의 장"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "비용부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A38.P1",
+   "gloss": "x 가 사건 e 에 해당하는 조치 비용을 부담한다"
+  },
+  {
+   "name": "구조된사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A38.P1",
+   "gloss": "x 는 구조된 사람"
+  },
+  {
+   "name": "조치비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A38.P1",
+   "gloss": "c 는 제36조에 따른 조치에 소요된 비용"
+  },
+  {
+   "name": "납부기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A38.P2",
+   "gloss": "기한 k 는 특별자치도지사 등이 지정한 납부 기한"
+  },
+  {
+   "name": "납부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000977.A38.P2",
+   "gloss": "x 가 기한 k 내에 비용 c 를 납부한다"
+  },
+  {
+   "name": "납부불능",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "납부할 수 없는",
+   "src": "L000977.A38.P3",
+   "gloss": "x 가 비용 c 를 납부할 수 없는 상태"
+  },
+  {
+   "name": "국고부담",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A38.P3",
+   "gloss": "c 는 국고가 부담하는 비용"
+  },
+  {
+   "name": "납부불능기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "비용을 납부할 수 없는 기준",
+   "src": "L000977.A38.P3"
+  },
+  {
+   "name": "유족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A38.P4",
+   "gloss": "x 는 사망자의 유족"
+  },
+  {
+   "name": "사망자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A38.P4",
+   "gloss": "x 는 사망자"
+  },
+  {
+   "name": "대비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A8.P1",
+   "gloss": "x 가 사건 e 의 발생에 대비한다"
+  },
+  {
+   "name": "조난상황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A8.P1",
+   "gloss": "c 는 조난사고와 그 밖에 구조ㆍ구급이 필요한 상황이다"
+  },
+  {
+   "name": "종합상황실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A8.P1",
+   "gloss": "s 는 종합상황실이다"
+  },
+  {
+   "name": "설치운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A8.P1",
+   "gloss": "x 가 종합상황실 s 를 설치ㆍ운영한다"
+  },
+  {
+   "name": "구조정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A8.P1",
+   "gloss": "i 는 신속한 구조활동을 위한 정보이다"
+  },
+  {
+   "name": "시행규칙정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A8.P2",
+   "instrument": "해양수산부령",
+   "what": "종합상황실의 설치ㆍ운영에 필요한 사항"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "이동명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A10",
+   "gloss": "c 는 선박 i 에 대해 구조본부의 장이 명한 이동 및 대피"
+  },
+  {
+   "name": "해상기상악화",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A10.I1",
+   "phrase": "태풍, 풍랑 등 해상기상의 악화"
+  },
+  {
+   "name": "조난우려",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A10.I1",
+   "phrase": "조난이 우려되는"
+  },
+  {
+   "name": "구난방해",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A10.I2",
+   "phrase": "구난작업에 방해가 되는"
+  },
+  {
+   "name": "외국선박",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A10",
+   "see": "외국선박 정의 부재; 원문 표현"
+  },
+  {
+   "name": "영해내수수역",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A10",
+   "see": "L001438.A1 L001438.A3"
+  },
+  {
+   "name": "구조본부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A6.P1",
+   "gloss": "x 는 구조본부"
+  },
+  {
+   "name": "해양수산부령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A10",
+   "instrument": "해양수산부령",
+   "what": "이동 및 대피 명령의 방법"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "긴급피난",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A22",
+   "gloss": "x 는 현재의 위난을 피하기 위한 상당한 이유 있는 행위"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "긴급피난허가신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A12.P1",
+   "gloss": "e 는 선장 또는 소유자 x 가 긴급피난 허가를 신청하는 사건"
+  },
+  {
+   "name": "긴급피난허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A12.P1",
+   "gloss": "x 는 긴급피난의 허가"
+  },
+  {
+   "name": "조난선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A12.P1",
+   "gloss": "x 는 조난된 선박"
+  },
+  {
+   "name": "선장또는소유자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A12.P1",
+   "gloss": "x 는 조난선박의 선장 또는 소유자"
+  },
+  {
+   "name": "허가여부결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A12.P2",
+   "gloss": "e 는 신청에 대해 허가 여부를 결정하는 사건"
+  },
+  {
+   "name": "허가조건부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A12.P2",
+   "gloss": "e 는 허가에 조건을 붙이는 사건"
+  },
+  {
+   "name": "통지불허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A12.P3",
+   "gloss": "e 는 허가를 하지 아니한 사실을 알리는 사건"
+  },
+  {
+   "name": "안전조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A12.P3",
+   "gloss": "e 는 선박의 안전에 필요한 조치를 하는 사건"
+  },
+  {
+   "name": "해상기상또는선박상태고려",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A12.P3",
+   "phrase": "해상기상 또는 선박의 상태 등을 고려하여"
+  },
+  {
+   "name": "신청절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A12.P4",
+   "instrument": "해양수산부령",
+   "what": "긴급피난의 신청ㆍ허가 절차 등에 필요한 사항"
+  },
+  {
+   "name": "인명해양환경영향",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A12.P2",
+   "phrase": "인명이나 해양환경에 미치는 영향"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "중앙구조본부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A5.P3",
+   "gloss": "x 는 중앙구조본부"
+  },
+  {
+   "name": "수난구호협력기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I6",
+   "gloss": "x 는 수난구호협력기관 (수난구호를 위하여 협력하는 중앙행정기관·지방자치단체·긴급구조지원기관·대통령령으로 정하는 공공단체)"
+  },
+  {
+   "name": "수난구호민간단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A5_2.P1",
+   "gloss": "x 는 수난구호민간단체"
+  },
+  {
+   "name": "수난대비기본훈련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A5_2.P1",
+   "gloss": "x 는 수난대비기본훈련"
+  },
+  {
+   "name": "수난대비훈련실시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000977.A5_2.P1",
+   "gloss": "e 는 주체 x 가 개체 y(수난대비기본훈련) 를 실시하는 사건"
+  },
+  {
+   "name": "국회소관상임위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A5_2.P2",
+   "gloss": "x 는 국회 소관상임위원회"
+  },
+  {
+   "name": "훈련실시결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A5_2.P2",
+   "gloss": "x 는 수난대비기본훈련의 실시결과"
+  },
+  {
+   "name": "매년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A5_2.P1",
+   "gloss": "e 는 매년 주기로 반복되는 사건(또는 기간)"
+  },
+  {
+   "name": "구체적사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A5_2.P3",
+   "gloss": "x 는 수난대비기본훈련의 실시 범위·방법 등 구체적인 사항"
+  },
+  {
+   "name": "위임정하다",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000977.A5_2.P3",
+   "instrument": "대통령령",
+   "what": "수난대비기본훈련의 실시 범위 및 방법 등 구체적인 사항"
+  },
+  {
+   "name": "이송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A34",
+   "gloss": "x 는 소송의 이송"
+  },
+  {
+   "name": "수난",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17",
+   "gloss": "x 는 수상에서의 조난 (수난구호 대상이 되는 사태)"
+  },
+  {
+   "name": "조난현장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P1",
+   "gloss": "x 는 조난이 발생한 현장"
+  },
+  {
+   "name": "수난구호활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P1",
+   "gloss": "x 는 조난현장 등에서 수행되는 수난구호 업무 활동"
+  },
+  {
+   "name": "지휘",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A17.P1",
+   "gloss": "사건 e: 행위자 x 가 대상 y(수난구호활동 등)를 지휘·통제하는 행위"
+  },
+  {
+   "name": "지역구조본부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P1",
+   "gloss": "x 는 지역구조본부의 장"
+  },
+  {
+   "name": "소방서장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P1",
+   "gloss": "x 는 소방서장"
+  },
+  {
+   "name": "수난구호협력기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P1",
+   "gloss": "x 는 수난구호협력기관의 장"
+  },
+  {
+   "name": "응급의료이송사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P1",
+   "gloss": "x 는 응급의료 및 이송 등과 관련된 사항"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A17.P1",
+   "gloss": "사건 e: 행위자 x 가 상대방 y 와 사항에 관하여 협의하는 행위"
+  },
+  {
+   "name": "광역구조본부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P3",
+   "gloss": "x 는 광역구조본부의 장"
+  },
+  {
+   "name": "소방본부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P3",
+   "gloss": "x 는 소방본부장"
+  },
+  {
+   "name": "공동대응필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A17.P3",
+   "phrase": "둘 이상의 지역구조본부의 장 또는 소방서장의 공동대응 등이 필요하다고 인정하는 경우"
+  },
+  {
+   "name": "대규모수난",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A17.P4",
+   "instrument": "대통령령",
+   "what": "대규모의 수난의 범위"
+  },
+  {
+   "name": "중앙구조본부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P4",
+   "gloss": "x 는 중앙구조본부의 장"
+  },
+  {
+   "name": "소방청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P4",
+   "gloss": "x 는 소방청장"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A17.P4",
+   "phrase": "그 밖에 필요하다고 인정하는 경우"
+  },
+  {
+   "name": "수난구호요원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P5",
+   "gloss": "x 는 조난현장에서 수난구호활동에 임하는 요원"
+  },
+  {
+   "name": "조난선원승객",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P5",
+   "gloss": "x 는 조난된 선박의 선원 또는 승객"
+  },
+  {
+   "name": "현장지휘관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A17.P5",
+   "gloss": "x 는 현장지휘를 하는 지휘관"
+  },
+  {
+   "name": "따르다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A17.P5",
+   "gloss": "사건 e: 행위자 x 가 상대방 y 의 지휘·통제에 따르는 행위"
+  },
+  {
+   "name": "지휘장소",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000977.A17.P6",
+   "instrument": "대통령령",
+   "what": "구조본부의 장의 수난구호활동 지휘장소와 그 정하는 바"
+  },
+  {
+   "name": "조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 헌법에 의해 체결·공포된 조약"
+  },
+  {
+   "name": "외국구조대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "x 는 외국의 구조대"
+  },
+  {
+   "name": "진입요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "사건 e 가 개체 x 의 영해ㆍ영토ㆍ상공 진입을 요청하는 행위"
+  },
+  {
+   "name": "진입허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "사건 e 가 개체 x 의 진입을 허가하는 행위"
+  },
+  {
+   "name": "구조활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "x 는 신속한 수난구호활동"
+  },
+  {
+   "name": "체결조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "x 는 우리나라와 외국 구조대 진입에 관하여 체결한 조약"
+  },
+  {
+   "name": "영해영토상공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "x 는 우리나라의 영해ㆍ영토 또는 그 상공"
+  },
+  {
+   "name": "통보불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "x 를 관계 기관에 통보할 수 없는 상태 (원문 없음, 보충 불가)"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "x 는 관계 기관"
+  },
+  {
+   "name": "사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A22.P1",
+   "gloss": "x 는 진입허가의 사실"
+  },
+  {
+   "name": "진입요청등사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "진입요청 및 허가 등에 필요한 사항",
+   "src": "L000977.A22.P2"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "해외수난",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A23.P1",
+   "gloss": "x 는 해외에서 발생한 수난이다"
+  },
+  {
+   "name": "수색구조필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A23.P1",
+   "gloss": "x 에 대하여 수색ㆍ구조가 필요하다"
+  },
+  {
+   "name": "파견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A23.P1",
+   "gloss": "e 는 사건 x 가 구조대 k 를 파견하는 행위이다"
+  },
+  {
+   "name": "구조대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I10",
+   "gloss": "x 는 구조대이다"
+  },
+  {
+   "name": "구조대해외파견사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A23.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 구조대의 해외파견에 필요한 사항"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "피성년후견인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A10",
+   "gloss": "x 는 성년후견개시의 심판을 받은 사람"
+  },
+  {
+   "name": "피한정후견인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A13",
+   "gloss": "x 는 한정후견개시의 심판을 받은 사람"
+  },
+  {
+   "name": "후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피후견인 y 의 후견인"
+  },
+  {
+   "name": "성년후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피성년후견인 y 의 성년후견인"
+  },
+  {
+   "name": "한정후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A959_2",
+   "gloss": "x 는 피한정후견인 y 의 한정후견인"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "결격사유자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_3.P1",
+   "gloss": "x 는 수상구조사가 될 수 없는 사람(결격사유 해당자)"
+  },
+  {
+   "name": "정신질환자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000222.A3.I1",
+   "see": "정신건강증진 및 정신질환자 복지서비스 지원에 관한 법률 제3조제1호"
+  },
+  {
+   "name": "마약중독자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_3.P1.I3",
+   "gloss": "x 는 마약류관리법 제2조제2호부터 제4호의 마약·향정신성의약품 또는 대마 중독자"
+  },
+  {
+   "name": "실형선고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_3.P1.I4",
+   "gloss": "법원이 죄 k 에 대해 사람 x 에게 금고 이상의 실형을 선고함"
+  },
+  {
+   "name": "집행종료또는면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_3.P1.I4",
+   "gloss": "실형의 집행이 끝났거나 면제됨"
+  },
+  {
+   "name": "결격죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_3.P1.I4",
+   "gloss": "k 는 결격사유를 이루는 죄(이 법 제43조~제45조, 형법 제268조 과실 부분, 아청법 제7·8조 및 가중처벌되는 그 죄)"
+  },
+  {
+   "name": "개인정보보유기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_3.P2",
+   "gloss": "x 는 개인정보를 가지고 있는 기관"
+  },
+  {
+   "name": "결격관련개인정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_3.P2",
+   "gloss": "정보 i 는 수상구조사 결격사유와 관련이 있는 개인정보"
+  },
+  {
+   "name": "통보대상기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A30_3.P2",
+   "instrument": "대통령령",
+   "what": "개인정보 통보의무를 지는 기관의 범위"
+  },
+  {
+   "name": "통보사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A30_3.P3",
+   "instrument": "대통령령",
+   "what": "통보 대상 개인정보의 내용, 통보방법 및 통보에 필요한 사항"
+  },
+  {
+   "name": "교육기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A30_2.P2",
+   "gloss": "x 는 수상구조사 교육을 실시하는 교육기관",
+   "params": [
+    "x"
+   ],
+   "def": "교육기관(x)"
+  },
+  {
+   "name": "교육기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_9.P1",
+   "gloss": "x 는 교육기관의 장"
+  },
+  {
+   "name": "수상구조사교육생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_9.P1",
+   "gloss": "x 는 수상구조사 교육생"
+  },
+  {
+   "name": "종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_9.P1",
+   "gloss": "x 는 교육생에 대한 종사자"
+  },
+  {
+   "name": "피해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_9.P1",
+   "gloss": "사건 k 로 교육생·종사자가 입은 피해 (개체 y)"
+  },
+  {
+   "name": "보험등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_9.P1",
+   "gloss": "x 는 보험이나 공제(보험등)"
+  },
+  {
+   "name": "보험등가입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_9.P1",
+   "gloss": "사건 e 로 x 가 보험등 i 에 가입함"
+  },
+  {
+   "name": "보험등가입여부정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_9.P2",
+   "gloss": "c 는 보험등 가입 여부에 관한 정보"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A30_9.P1",
+   "instrument": "대통령령",
+   "what": "보험등 가입의 방법·절차"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "해양경찰청장권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_11",
+   "gloss": "x 는 제30조의2·30조의4·30조의7·30조의8에 따른 해양경찰청장의 권한"
+  },
+  {
+   "name": "소속기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_11",
+   "gloss": "x 는 해양경찰청 소속기관의 장"
+  },
+  {
+   "name": "위임상태",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000977.A30_11",
+   "instrument": "대통령령",
+   "what": "위임의 방법과 범위(대통령령으로 정하는 바에 따라)",
+   "gloss": "위임 방식은 대통령령에 위임됨"
+  },
+  {
+   "name": "조난통신",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A32.P1",
+   "gloss": "x 는 조난통신"
+  },
+  {
+   "name": "통신시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A32.P1",
+   "gloss": "x 는 조난통신을 수신할 수 있는 통신시설"
+  },
+  {
+   "name": "수신가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A32.P1",
+   "gloss": "시설 c 는 조난통신 k 를 수신할 수 있다"
+  },
+  {
+   "name": "갖춤",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A32.P1",
+   "gloss": "x 가 시설 c 를 갖추고 있다"
+  },
+  {
+   "name": "조난사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A32.P1",
+   "gloss": "x 는 조난사실"
+  },
+  {
+   "name": "조난사실식별",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000977.A32.P1",
+   "gloss": "시설 c 를 통해 조난통신 k 로부터 조난사실 s 를 알 수 있다"
+  },
+  {
+   "name": "청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A32.P1",
+   "gloss": "사건 e 는 x 가 조난통신 k 를 청취하는 행위"
+  },
+  {
+   "name": "통신망주파수등청취사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "조난통신을 청취할 통신망·주파수 등 청취에 필요한 사항",
+   "src": "L000977.A32.P2",
+   "gloss": "x 는 조난통신 청취에 필요한 통신망·주파수 등 사항"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "인도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A188",
+   "gloss": "x 는 물건의 인도 (동산 물권양도의 효력요건)"
+  },
+  {
+   "name": "신원확인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A35.P1",
+   "gloss": "x 의 신원이 확인된 상태"
+  },
+  {
+   "name": "보호자유족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A35.P1",
+   "gloss": "y 는 사람 x 의 보호자 또는 유족"
+  },
+  {
+   "name": "구조된선박물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A35.P1",
+   "gloss": "x 는 구조된 선박등 또는 물건"
+  },
+  {
+   "name": "소유자확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A35.P1",
+   "gloss": "y 가 물건 x 의 소유자로 확인된 상태"
+  },
+  {
+   "name": "인계받을자없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A35.P2",
+   "gloss": "x 를 인계받을 보호자 또는 유족이 없음"
+  },
+  {
+   "name": "표류물등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A35.P3",
+   "params": [
+    "x"
+   ],
+   "def": "표류물(x) ∨ 침몰품(x)"
+  },
+  {
+   "name": "표류물습득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A35.P3",
+   "gloss": "x 가 표류물등 y 를 습득"
+  },
+  {
+   "name": "금지물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A35.P3",
+   "gloss": "x 는 법률에 따라 소유 또는 소지가 금지된 물건"
+  },
+  {
+   "name": "습득일로부터7일",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000977.A35.P3",
+   "phrase": "습득한 날부터 7일 이내",
+   "gloss": "a 로부터 e 까지 7일 이내"
+  },
+  {
+   "name": "인계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A35.P1",
+   "gloss": "사건 e 에서 개체 x 를 개체 y 에 인계"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "여객",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A148",
+   "gloss": "x 는 여객운송 y 의 여객"
+  },
+  {
+   "name": "계획서신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I1",
+   "gloss": "x 가 여객선비상수색구조계획서를 신고 또는 비치한다"
+  },
+  {
+   "name": "훈련실시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I2",
+   "gloss": "x 가 여객선비상수색구조 훈련을 실시한다"
+  },
+  {
+   "name": "이동대피명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I3",
+   "gloss": "i 에 대한 이동 및 대피 명령(제10조)이 있다"
+  },
+  {
+   "name": "명령이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I3",
+   "gloss": "x 가 명령 i 를 이행한다"
+  },
+  {
+   "name": "신고거짓",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I4",
+   "gloss": "x 가 신고를 거짓으로 한다"
+  },
+  {
+   "name": "구조요청지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I5",
+   "gloss": "x 가 구조요청 k 에 지원을 제공한다"
+  },
+  {
+   "name": "보험가입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I6",
+   "gloss": "x 가 보험등에 가입한다"
+  },
+  {
+   "name": "보험정보알림",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I7",
+   "gloss": "x 가 보험등 가입 여부 정보를 알린다"
+  },
+  {
+   "name": "보험정보거짓",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A46.P1.I7",
+   "gloss": "x 가 거짓 정보를 알린다"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A46.P2",
+   "gloss": "기관 x 가 과태료를 부과·징수한다 (대상 i)"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L000977.A46.P1.I4"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "임차인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A618",
+   "gloss": "x 는 임대차 y 의 임차인"
+  },
+  {
+   "name": "선박소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A746",
+   "gloss": "x 는 선박 y 의 소유자"
+  },
+  {
+   "name": "선박관리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A2_2",
+   "gloss": "x 는 선박 y 의 선박관리인 (선박을 공유할 때 임명된 관리인)"
+  },
+  {
+   "name": "선박임차인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A2_2",
+   "gloss": "x 는 선박 y 의 선박임차인 (선박을 임차한 사람)"
+  },
+  {
+   "name": "선장직무대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A2_2",
+   "gloss": "x 는 선박 y 의 선장을 대신하여 그 직무를 수행하는 사람"
+  },
+  {
+   "name": "선박공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2_2",
+   "gloss": "x 는 선박을 공유하는 경우 (공유 상태에 있는 선박)"
+  },
+  {
+   "name": "선박소유자규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2_2",
+   "gloss": "x 는 이 법 또는 이 법에 따른 명령 중 선박소유자에 관한 규정"
+  },
+  {
+   "name": "선장규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2_2",
+   "gloss": "x 는 이 법 또는 이 법에 따른 명령 중 선장에 관한 규정"
+  },
+  {
+   "name": "적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A2_2",
+   "gloss": "규정 x 가 대상 y 에게 적용된다"
+  },
+  {
+   "name": "다른법률규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "다른 법률",
+   "src": "L000977.A3",
+   "gloss": "x 는 조난사고에 대해 따로 정한 다른 법률의 규정"
+  },
+  {
+   "name": "본법정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A3",
+   "gloss": "사고 x 에 대해 이 법의 규정이 적용되는 상태에서 적용됨"
+  },
+  {
+   "name": "계속항해위험",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A11",
+   "gloss": "c 는 선박 k 를 계속 항해시킬 때의 위험"
+  },
+  {
+   "name": "위험감소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A11",
+   "gloss": "e 는 사건 c 를 줄이는 행위"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "해수면수난구호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A13",
+   "gloss": "x 는 해수면에서의 수난구호 업무"
+  },
+  {
+   "name": "내수면수난구호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A13",
+   "gloss": "x 는 내수면에서의 수난구호 업무"
+  },
+  {
+   "name": "국제항행내수면운항선박수난구호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A13",
+   "gloss": "x 는 국제항행에 종사하는 내수면 운항선박에 대한 수난구호"
+  },
+  {
+   "name": "수행관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A13",
+   "gloss": "x 는 업무 y 를 수행할 관할 기관"
+  },
+  {
+   "name": "소방관서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A7.P2",
+   "gloss": "x 는 소방관서의 장"
+  },
+  {
+   "name": "상호협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A13",
+   "gloss": "x 와 y 가 상호 협조하여 수행함"
+  },
+  {
+   "name": "구난작업현장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A19_2",
+   "gloss": "x 는 구난작업이 이루어지는 현장"
+  },
+  {
+   "name": "구난작업관계자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A19_2",
+   "gloss": "x 는 구난작업에 관계된 사람"
+  },
+  {
+   "name": "명령권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A19_2",
+   "gloss": "x 는 구조본부의 장 또는 소방관서의 장"
+  },
+  {
+   "name": "안전환경필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19_2",
+   "gloss": "사건 현장 c 에 구난작업 안전관리와 환경오염 방지가 필요"
+  },
+  {
+   "name": "보강조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19_2",
+   "gloss": "c 는 인력 및 장비의 보강 조치"
+  },
+  {
+   "name": "인근선박항행조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A19_2",
+   "gloss": "c 는 인근 선박의 항행안전을 위한 조치"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A19_2",
+   "phrase": "필요한 경우"
+  },
+  {
+   "name": "안전사고대비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A20",
+   "gloss": "조건: 안전사고 및 해양오염 발생에 대비한 상황"
+  },
+  {
+   "name": "구난작업시작",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A20",
+   "gloss": "사건 e 는 구난작업을 시작하는 행위이다"
+  },
+  {
+   "name": "구난시작전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A20",
+   "gloss": "사건 a 가 사건 e 보다 앞선다 (구난작업 시작 전)"
+  },
+  {
+   "name": "제19조단서구난",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A20",
+   "gloss": "구난 e 가 제19조제1항 단서에 따른 구난작업이다 (예외 해당)"
+  },
+  {
+   "name": "구조활동완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A24.I1",
+   "gloss": "구조활동 k 가 완료되었다"
+  },
+  {
+   "name": "구조가능성소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A24.I2",
+   "gloss": "생존자를 구조할 모든 가능성이 사라졌다"
+  },
+  {
+   "name": "구조계속불필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A24.I2",
+   "phrase": "더 이상 구조활동을 계속할 필요가 없다고 인정되는 경우"
+  },
+  {
+   "name": "구조활동중지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A24",
+   "gloss": "구조활동 k 를 중지한다"
+  },
+  {
+   "name": "구조활동종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A24",
+   "gloss": "구조활동 k 를 종료한다"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "수색구조업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A27.P1.I1",
+   "gloss": "x 는 수색구조ㆍ구난업무"
+  },
+  {
+   "name": "수색구조기술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A27.P1.I2",
+   "gloss": "x 는 수색구조ㆍ구난기술"
+  },
+  {
+   "name": "간행물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A27.P1.I3",
+   "gloss": "x 는 수색구조ㆍ구난에 관한 간행물"
+  },
+  {
+   "name": "대국민홍보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A27.P1.I5",
+   "gloss": "x 는 해양사고 예방과 안전관리 의식 고취를 위한 대국민 홍보"
+  },
+  {
+   "name": "정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A27.P1.I7",
+   "gloss": "x 는 수색구조ㆍ구난기술에 관한 정보"
+  },
+  {
+   "name": "회원복리사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A27.P1.I9",
+   "instrument": "정관",
+   "what": "회원의 복리증진 등 정관으로 정하는 사항"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A27.P2",
+   "gloss": "사건 e 는 위탁업무 수행에 필요한 행정적ㆍ재정적 지원"
+  },
+  {
+   "name": "협회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A26.P1",
+   "gloss": "x 는 한국해양구조협회"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A27.P2",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "위탁업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A27.P2",
+   "gloss": "x 가 y 를 위탁받아 수행"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_5.P1",
+   "gloss": "x 가 사항 c 를 준수한다"
+  },
+  {
+   "name": "준수사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_5.P1",
+   "gloss": "c 는 x 가 준수해야 할 사항"
+  },
+  {
+   "name": "구조완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_5.P1.I1",
+   "gloss": "사건 e 는 구조 완료"
+  },
+  {
+   "name": "금품대가요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000977.A30_5.P1.I1",
+   "gloss": "x 가 y 에게 법령에 의하지 않은 금품 등 대가를 요구함"
+  },
+  {
+   "name": "명의사용허락",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000977.A30_5.P1.I2",
+   "gloss": "x 가 y 에게 자기 명의를 사용하게 함"
+  },
+  {
+   "name": "자격증대여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_5.P1.I2",
+   "gloss": "x 가 자격증을 대여함"
+  },
+  {
+   "name": "자격취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_5.P2",
+   "gloss": "x 가 수상구조사 자격을 취득함"
+  },
+  {
+   "name": "명의사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_5.P2",
+   "gloss": "x 가 명의를 사용함"
+  },
+  {
+   "name": "자격증대여받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_5.P2",
+   "gloss": "x 가 자격증을 대여받음"
+  },
+  {
+   "name": "명의사용자격증대여알선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_5.P2",
+   "gloss": "x 가 명의 사용 또는 자격증 대여를 알선함"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "보험등가입관련조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_10.P1",
+   "gloss": "x 는 보험등의 가입과 관련한 조사·관리의 대상이 되는 사건"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_10.P1",
+   "gloss": "e 는 개체 y 에 대한 자료 또는 정보 제공의 요청"
+  },
+  {
+   "name": "자료또는정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_10.P1",
+   "gloss": "c 는 자료 또는 정보"
+  },
+  {
+   "name": "보험회사등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A30_10.P1",
+   "params": [
+    "x"
+   ],
+   "def": "보험회사(x) ∨ 공제사업자(x)",
+   "gloss": "보험회사등"
+  },
+  {
+   "name": "보험협회등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_10.P1",
+   "gloss": "x 는 「보험업법」 제11장제1절의 보험협회 등"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_10.P2",
+   "gloss": "e 는 개체 y 에 대한 자료 또는 정보의 제공 행위"
+  },
+  {
+   "name": "제1항요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_10.P2",
+   "gloss": "x 는 제1항에 따라 자료 또는 정보의 제공을 요청받음"
+  },
+  {
+   "name": "공제사업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A30_10.P1",
+   "see": "원문 미정의"
+  },
+  {
+   "name": "보험회사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A30_10.P1",
+   "see": "보험업법 L001532.A2.I6"
+  },
+  {
+   "name": "해상구조조정본부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A31.P1",
+   "gloss": "x 는 해상구조조정본부"
+  },
+  {
+   "name": "해상구조조정지부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A31.P1",
+   "gloss": "x 는 해상구조조정지부"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A31.P1",
+   "gloss": "사건 e 는 개체 y 의 지정 행위"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A31.P1",
+   "gloss": "사건 e 는 개체 y 의 운영 행위"
+  },
+  {
+   "name": "지정운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A31.P2",
+   "instrument": "고시",
+   "what": "해상구조조정본부와 그 지부의 지정 및 운영 등에 필요한 사항"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "수난구호비용지급신청자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A41",
+   "gloss": "x 는 제39조에 따라 수난구호비용을 지급받고자 하는 자",
+   "params": [
+    "x"
+   ],
+   "def": "수난구호비용지급대상(x)"
+  },
+  {
+   "name": "수난구호비용지급대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A39",
+   "gloss": "x 는 제39조의 수난구호비용 지급 대상이다 (수난구호 종사자, 일시 사용 토지·건물 소유자·임차인·사용인 등)"
+  },
+  {
+   "name": "지급기한",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000977.A41",
+   "phrase": "특별자치도지사 또는 시장ㆍ군수ㆍ구청장이 정하는 기한 내에",
+   "gloss": "사건 e 는 지급기한 내에 있다"
+  },
+  {
+   "name": "조난지역관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A41",
+   "gloss": "x 는 조난지역을 관할하는 기관 y 이다 (해양경찰서장 또는 소방서장 측)"
+  },
+  {
+   "name": "경유",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000977.A41",
+   "gloss": "사건 e 는 y 를 거쳐 z 에게 이루어진다"
+  },
+  {
+   "name": "구조된",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A42",
+   "gloss": "x 는 구조된 선박등의 선장등"
+  },
+  {
+   "name": "이해관계인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A42",
+   "see": "L000047.A2.I3_2",
+   "gloss": "x 는 해양사고의 원인과 직접 관계가 없는 이해관계인 (외부 정의어)"
+  },
+  {
+   "name": "열람가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A42",
+   "gloss": "x 가 서류 y 를 열람할 수 있다"
+  },
+  {
+   "name": "서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A42",
+   "gloss": "y 는 특별자치도지사 또는 시장·군수·구청장이 수난구호비용에 관하여 작성한 서류"
+  },
+  {
+   "name": "수상구조사명의사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A44_2",
+   "gloss": "사람 x 가 수상구조사 명의를 다른 사람에게 사용하게 한 행위 (x 가 명의를 제공하는 것)"
+  },
+  {
+   "name": "명의사용수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A44_2",
+   "gloss": "사람 x 가 수상구조사 명의를 사용하거나 자격증을 대여받은 행위"
+  },
+  {
+   "name": "명의대여알선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A44_2",
+   "gloss": "사람 x 가 수상구조사 명의 사용 또는 자격증 대여를 알선한 행위"
+  },
+  {
+   "name": "수상구조사자격미취득",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_5",
+   "gloss": "x 가 수상구조사 자격을 취득하지 아니함"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 를 사실상 지배한다"
+  },
+  {
+   "name": "항공기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A896",
+   "gloss": "x 는 항공기 (상법상: 영리를 목적으로 운항에 사용하는 항공기)"
+  },
+  {
+   "name": "수상",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A2.I1",
+   "gloss": "x 는 수상(해수면과 내수면)",
+   "params": [
+    "x"
+   ],
+   "def": "해수면(x) ∨ 내수면(x)"
+  },
+  {
+   "name": "해수면",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A2.I2",
+   "see": "수상레저안전법 L001988.A2.I7",
+   "gloss": "x 는 바다의 수류나 수면"
+  },
+  {
+   "name": "내수면",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A2.I3",
+   "see": "수상레저안전법 L001988.A2.I8",
+   "gloss": "x 는 하천·댐·호수·늪·저수지 등 담수나 기수의 수류 또는 수면"
+  },
+  {
+   "name": "수난구호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A2.I4",
+   "gloss": "c 는 사건 k 에 관한 수난구호 업무 (수색·구조·구난·보호·관리·사후처리)"
+  },
+  {
+   "name": "선박등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A2.I4",
+   "gloss": "x 는 선박·항공기·수상레저기구 등 (이 법의 약칭)",
+   "params": [
+    "x"
+   ],
+   "def": "선박(x) ∨ 항공기(x) ∨ 수상레저기구(x)"
+  },
+  {
+   "name": "수상레저기구",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A2.I4",
+   "see": "수상레저안전법 L001988.A2.I3",
+   "gloss": "x 는 수상레저활동에 사용되는 선박이나 기구"
+  },
+  {
+   "name": "활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I7",
+   "gloss": "e 는 활동 (사건)"
+  },
+  {
+   "name": "조난자탐색",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I7",
+   "gloss": "e 의 목적이 조난자 또는 선박등을 찾는 것"
+  },
+  {
+   "name": "구조",
+   "arity": 2,
+   "kind": "def",
+   "src": "L000977.A2.I8",
+   "gloss": "사건 e 는 조난자를 구출해 응급조치하고 안전한 장소로 인도하는 활동 (행위자 x)",
+   "params": [
+    "e",
+    "x"
+   ],
+   "def": "활동(e) ∧ 행위자(e,x) ∧ 목적(e,조난자구출)"
+  },
+  {
+   "name": "조난자구출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I8",
+   "gloss": "e 의 목적이 조난자를 구출하는 것"
+  },
+  {
+   "name": "조난재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I9",
+   "gloss": "x 는 조난을 당한 선박등 또는 그 밖의 재산(화물 포함)"
+  },
+  {
+   "name": "단위조직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I10",
+   "gloss": "x 는 단위조직"
+  },
+  {
+   "name": "훈련된인원편성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I10",
+   "gloss": "x 가 훈련된 인원으로 편성됨"
+  },
+  {
+   "name": "장비보유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I10",
+   "gloss": "x 가 적절한 장비를 보유함"
+  },
+  {
+   "name": "해양재난구조대원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A2.I11",
+   "see": "해양재난구조대의 설치 및 운영에 관한 법률",
+   "gloss": "x 는 위 법률에 따라 위촉된 대원"
+  },
+  {
+   "name": "표류물",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A2.I12",
+   "gloss": "x 는 점유를 이탈하여 수상에 떠 있거나 떠내려가고 있는 물건",
+   "params": [
+    "x"
+   ],
+   "def": "물건(x) ∧ 점유이탈(x) ∧ 수상위치(x)"
+  },
+  {
+   "name": "점유이탈",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I12",
+   "gloss": "x 의 점유가 이탈됨"
+  },
+  {
+   "name": "수상위치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I12",
+   "gloss": "x 가 수상에 떠 있거나 떠내려가는 상태"
+  },
+  {
+   "name": "침몰품",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A2.I13",
+   "gloss": "x 는 점유를 이탈하여 수상에 가라앉은 물건",
+   "params": [
+    "x"
+   ],
+   "def": "물건(x) ∧ 점유이탈(x) ∧ 수중가라앉음(x)"
+  },
+  {
+   "name": "수중가라앉음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I13",
+   "gloss": "x 가 수상에 가라앉은 상태"
+  },
+  {
+   "name": "중앙행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A2.I6",
+   "gloss": "x 는 중앙행정기관"
+  },
+  {
+   "name": "긴급구조지원기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000977.A2.I6",
+   "see": "재난 및 안전관리 기본법 L009640.A3.I8",
+   "gloss": "x 는 긴급구조능력을 보유한 대통령령 지정 기관·단체"
+  },
+  {
+   "name": "공공단체",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "수난구호협력기관에 해당하는 공공단체의 범위",
+   "gloss": "대통령령으로 정하는 공공단체"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "자격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_8",
+   "gloss": "x 는 수상구조사 자격"
+  },
+  {
+   "name": "자격취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_8",
+   "gloss": "사건 e 가 개체 k 의 자격을 취소함"
+  },
+  {
+   "name": "자격정지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000977.A30_8",
+   "gloss": "사건 e 가 개체 k 의 자격 효력을 기간 d 동안 정지시킴"
+  },
+  {
+   "name": "부정취득",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_8.P1.I1",
+   "gloss": "x 가 거짓이나 그 밖의 부정한 방법으로 자격을 취득한 사실"
+  },
+  {
+   "name": "보수교육미이수정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_8.P1.I3",
+   "gloss": "x 가 보수교육을 받지 않아 자격이 정지된 상태"
+  },
+  {
+   "name": "정지후경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_8.P1.I3",
+   "gloss": "정지 사건 e 로부터 1년이 경과함"
+  },
+  {
+   "name": "준수위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_8.P1.I4",
+   "gloss": "x 가 제30조의5제1항 준수사항을 위반함"
+  },
+  {
+   "name": "비밀누설위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_8.P1.I5",
+   "gloss": "x 가 제30조의6 비밀 준수 의무를 위반함"
+  },
+  {
+   "name": "중대사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_8.P1",
+   "gloss": "x 가 제1호부터 제3호 중 하나에 해당하여 취소가 의무인 사유"
+  },
+  {
+   "name": "취소처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_8.P2",
+   "gloss": "사건 e 가 개체 x 에 대한 자격 취소 처분"
+  },
+  {
+   "name": "처분일로부터2년이내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_8.P2",
+   "gloss": "사건 e 가 처분일 a 로부터 2년 이내에 있음"
+  },
+  {
+   "name": "반납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_8.P3",
+   "gloss": "사건 e 는 x 가 자격증을 해양경찰청장에게 반납하는 행위"
+  },
+  {
+   "name": "취소일로부터15일이내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_8.P3",
+   "gloss": "사건 e 가 취소일 a 로부터 15일 이내에 있음"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "수난구호명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A29.P1",
+   "gloss": "x 는 제29조제1항에 따른 명령(수난구호에 종사하게 하거나 물건을 일시 사용하는 명령)"
+  },
+  {
+   "name": "수난구호종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A39.P1",
+   "gloss": "x 는 사건 k 의 수난구호명령에 따라 수난구호에 종사한 자"
+  },
+  {
+   "name": "일시사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A39.P1",
+   "gloss": "y 는 사건 k 의 수난구호명령에 따라 일시적으로 사용된 토지·건물 등의 물건"
+  },
+  {
+   "name": "사용자관계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A39.P1",
+   "gloss": "x 는 물건 y 의 소유자·임차인 또는 사용인"
+  },
+  {
+   "name": "수난구호비용",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000977.A39.P2",
+   "params": [
+    "c"
+   ],
+   "def": "∃ k. 수난구호명령(k) ∧ 비용해당(c,k)"
+  },
+  {
+   "name": "구조된선박등선장등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A39.P1.I1",
+   "gloss": "x 는 구조된 선박등의 선장등 또는 선원 등"
+  },
+  {
+   "name": "조난야기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A39.P1.I2",
+   "gloss": "x 는 고의 또는 과실로 사건 k 의 조난을 야기한 자"
+  },
+  {
+   "name": "정당거부강행구조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A39.P1.I3",
+   "gloss": "x 는 정당한 거부에도 불구하고 사건 k 의 구조를 강행한 자"
+  },
+  {
+   "name": "조난물건반출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A39.P1.I4",
+   "gloss": "x 는 조난된 물건 y 를 가져간 자"
+  },
+  {
+   "name": "지급가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A39.P1",
+   "gloss": "x 는 사건 k 에 관하여 특별자치도지사 등으로부터 수난구호비용을 지급받을 수 있다"
+  },
+  {
+   "name": "비용해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A39.P2",
+   "gloss": "c 는 사건 k 에 관한 제2항 각 호의 비용에 해당한다"
+  },
+  {
+   "name": "예인비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A39.P2.I1",
+   "gloss": "c 는 제16조제3항에 따른 조난 선박등 예인에 소요된 비용"
+  },
+  {
+   "name": "노무구조비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A39.P2.I2",
+   "gloss": "c 는 명령에 따른 수난구호 종사자 노무 보수 및 그 밖의 구조비용"
+  },
+  {
+   "name": "손실보상비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A39.P2.I3",
+   "gloss": "c 는 제29조제1항에 따른 물건 사용에 대한 손실보상비용"
+  },
+  {
+   "name": "운반보관공매비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A39.P2.I4",
+   "gloss": "c 는 구조된 물건의 운반·보관·공매에 소요된 비용"
+  },
+  {
+   "name": "구급대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A7.P1",
+   "gloss": "x 는 구급대"
+  },
+  {
+   "name": "연육로연결도서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A7.P1",
+   "gloss": "x 는 해수면과 연육로로 연결되지 아니한 도서 (소방관서 설치 도서 제외)"
+  },
+  {
+   "name": "응급환자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A7.P1",
+   "gloss": "x 는 응급환자"
+  },
+  {
+   "name": "발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A7.P1",
+   "gloss": "사건 e 에서 x 가 발생"
+  },
+  {
+   "name": "의료기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A7.P1",
+   "gloss": "x 는 의료기관"
+  },
+  {
+   "name": "응급처치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A7.P1",
+   "gloss": "사건 e 에서 x 가 응급처치를 함"
+  },
+  {
+   "name": "편성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A7.P1",
+   "gloss": "사건 e 에서 x 를 편성함"
+  },
+  {
+   "name": "인력장비조직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A7.P4",
+   "gloss": "x 는 필요한 인력·장비 및 조직체계"
+  },
+  {
+   "name": "구비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A7.P4",
+   "gloss": "사건 e 에서 x 를 갖춤"
+  },
+  {
+   "name": "위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "구조대 및 구급대의 편성·운영 등에 필요한 사항",
+   "src": "L000977.A7.P5",
+   "gloss": "x 는 편성·운영 등 필요 사항"
+  },
+  {
+   "name": "예인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A21",
+   "gloss": "x 가 선박 y 를 예인한다"
+  },
+  {
+   "name": "파손멸실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A21",
+   "gloss": "사건 e 로 선박등 y 가 파손되거나 멸실된다"
+  },
+  {
+   "name": "민형사책임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A21",
+   "gloss": "x 가 사건 e 에 대해 민사상·형사상 책임을 진다"
+  },
+  {
+   "name": "고의중과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A21",
+   "gloss": "x 가 사건 e 에 대해 고의 또는 중대한 과실이 있다"
+  },
+  {
+   "name": "피예인선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A21",
+   "gloss": "선박 y 가 예인 e 의 피예인선이다"
+  },
+  {
+   "name": "선박등소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A21",
+   "gloss": "선박 y 가 기관 또는 단체 x 에 소속된다"
+  },
+  {
+   "name": "구조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A16",
+   "gloss": "x 가 수난구호민간단체 또는 선박에게 제16조제3항에 따른 요청을 받는다"
+  },
+  {
+   "name": "보수수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A21",
+   "gloss": "x 가 예인에 대하여 보수를 받는다 (실비는 보수 아님)"
+  },
+  {
+   "name": "사전통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A21",
+   "gloss": "사건 e 에서 x 가 피예인선 y 의 선장 또는 소유자에게 예인 사실을 미리 알린다"
+  },
+  {
+   "name": "실비범위",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "민간 선박 예인의 실비 범위",
+   "src": "L000977.A21"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "선급법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28.I1",
+   "gloss": "x 는 「선박안전법」에 따라 설립된 선급법인"
+  },
+  {
+   "name": "공단검사원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28.I1",
+   "gloss": "x 는 한국해양교통안전공단의 선박검사업무에 종사하는 자"
+  },
+  {
+   "name": "회원희망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28",
+   "gloss": "x 는 협회의 회원이 되고자 하는 자"
+  },
+  {
+   "name": "수산중앙회직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28.I2",
+   "gloss": "x 는 수산업협동조합중앙회의 직원"
+  },
+  {
+   "name": "한국해운조합직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28.I2",
+   "gloss": "x 는 한국해운조합의 직원"
+  },
+  {
+   "name": "해양환경공단직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28.I2",
+   "gloss": "x 는 해양환경공단의 직원"
+  },
+  {
+   "name": "선주상호보험조합직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28.I2",
+   "gloss": "x 는 선주상호보험조합의 직원"
+  },
+  {
+   "name": "한국선주협회직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28.I2",
+   "gloss": "x 는 민법 제32조에 따라 설립된 한국선주협회의 직원"
+  },
+  {
+   "name": "수난구호학식경험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28.I4",
+   "gloss": "x 는 수난구호에 관한 학식과 경험이 풍부한 자"
+  },
+  {
+   "name": "대통령령지정자",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A28.I4",
+   "instrument": "대통령령",
+   "what": "수난구호에 관한 학식과 경험이 풍부한 자 중 회원 자격이 인정되는 자의 범위"
+  },
+  {
+   "name": "회원자격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A28",
+   "gloss": "x 는 협회 회원의 자격을 가진 자"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "부정응시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_4.P1",
+   "gloss": "x 가 사건 e 에서 부정한 방법으로 수상구조사시험에 응시했다"
+  },
+  {
+   "name": "부정행위자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_4.P1",
+   "gloss": "x 가 시험 k 에서 부정행위를 했다"
+  },
+  {
+   "name": "수상구조사시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_4.P1",
+   "gloss": "k 는 수상구조사시험이다"
+  },
+  {
+   "name": "시험정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_4.P1",
+   "gloss": "처분 e 로 시험 k 가 정지된다"
+  },
+  {
+   "name": "합격무효",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_4.P1",
+   "gloss": "처분 e 로 사람 x 의 합격이 무효가 된다"
+  },
+  {
+   "name": "응시금지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000977.A30_4.P2",
+   "gloss": "x 는 처분 e 가 있은 날부터 2년간 시험 k 에 응시할 수 없다"
+  },
+  {
+   "name": "조난현장부근",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A18.P1",
+   "gloss": "x 는 조난현장의 부근에 있는 장소"
+  },
+  {
+   "name": "구조요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A18.P1",
+   "gloss": "사건 e 에서 x 가 구조본부의 장 또는 소방관서의 장으로부터 구조요청을 받음"
+  },
+  {
+   "name": "원인제공선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A18.P1",
+   "gloss": "x 는 조난사고의 원인을 제공한 선박"
+  },
+  {
+   "name": "구조착수불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A18.P2",
+   "gloss": "사건 a 에서 x 가 구조에 착수하지 못함"
+  },
+  {
+   "name": "구조본부장또는소방관서장",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000977.A6.P1, L000977.A7.P2",
+   "gloss": "x 는 구조본부의 장 또는 소방관서의 장"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "지원요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A14.P1",
+   "gloss": "e 는 수난구호활동을 위한 지원·협조 요청 사건"
+  },
+  {
+   "name": "필요지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A14.P1",
+   "gloss": "e 는 필요한 지원과 협조를 제공하는 사건"
+  },
+  {
+   "name": "특별한사정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A14.P1",
+   "phrase": "특별한 사정"
+  },
+  {
+   "name": "합동훈련교육",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A14.P2",
+   "gloss": "e 는 구조대·구급대의 합동훈련 또는 합동교육 실시 사건"
+  },
+  {
+   "name": "상호연락체제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A14.P2",
+   "gloss": "e 는 구조대·구급대 정보교환 및 상호연락체제 구축 사건"
+  },
+  {
+   "name": "구조된사람보호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A14.P3",
+   "gloss": "e 는 구조된 사람의 보호 사무"
+  },
+  {
+   "name": "습득물건관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A14.P3",
+   "gloss": "e 는 습득한 물건의 보관·반환·공매 사무"
+  },
+  {
+   "name": "구호비용처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A14.P3",
+   "gloss": "e 는 구호비용의 산정·지급·징수 사무"
+  },
+  {
+   "name": "사후처리사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A14.P3",
+   "gloss": "e 는 그 밖의 사후처리에 관한 일체의 사무"
+  },
+  {
+   "name": "특별자치도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A14.P3",
+   "gloss": "x 는 특별자치도지사"
+  },
+  {
+   "name": "시장군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A14.P3",
+   "gloss": "x 는 시장·군수·구청장(자치구의 구청장)"
+  },
+  {
+   "name": "수난구호참여자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30.P2",
+   "gloss": "x 는 제2항의 수난구호참여자"
+  },
+  {
+   "name": "요건충족",
+   "arity": 1,
+   "kind": "ext",
+   "see": "해양수산부령",
+   "gloss": "x 는 해양수산부령으로 정하는 요건을 갖춘 자"
+  },
+  {
+   "name": "해상구조활동",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30.P2",
+   "gloss": "x 가 e 로 해상구조 및 조난사고 예방ㆍ대응 활동을 지원한 사건"
+  },
+  {
+   "name": "수당실비지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30.P2",
+   "gloss": "사건 e 는 수당 및 실비를 지급하는 행위 (대상 y)"
+  },
+  {
+   "name": "관할구역",
+   "arity": 2,
+   "kind": "ext",
+   "see": "행정절차법 L001362.A6 (관할)",
+   "gloss": "지역 r 은 개체 x 의 관할 구역"
+  },
+  {
+   "name": "경비일부지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30.P3",
+   "gloss": "사건 e 는 참여 소요경비의 일부를 지원하는 행위"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L000977.A30.P3",
+   "gloss": "조건 c 는 필요한 경우 (불확정 개념)"
+  },
+  {
+   "name": "지원사항조례",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "경비 지원에 필요한 사항",
+   "src": "L000977.A30.P3",
+   "gloss": "경비 지원 필요 사항은 지방자치단체 조례로 정한다"
+  },
+  {
+   "name": "처우별도법률",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "법률",
+   "what": "해양재난구조대원의 처우 및 운영",
+   "src": "L000977.A30.P1",
+   "gloss": "처우 및 운영은 별도의 법률로 정한다"
+  },
+  {
+   "name": "구조업무질병부상사망",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30.P7",
+   "gloss": "사람 x 가 구조업무로 인하여 질병 또는 부상, 사망에 이른 사건 e"
+  },
+  {
+   "name": "치료보상기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "치료 또는 보상금의 기준ㆍ절차",
+   "src": "L000977.A30.P7",
+   "gloss": "치료 또는 보상금의 기준ㆍ절차"
+  },
+  {
+   "name": "심해잠수구조훈련센터설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_12.P1",
+   "gloss": "사건 e 에서 x 가 센터 c 를 설치한다"
+  },
+  {
+   "name": "심해잠수사양성관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_12.P1",
+   "gloss": "c 는 심해잠수사의 양성 및 관리 목적의 사항"
+  },
+  {
+   "name": "심해잠수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_12.P2",
+   "gloss": "x 는 심해잠수사(해양재난구조대원 중 해양수산부령으로 정하는 잠수사 포함)"
+  },
+  {
+   "name": "심해잠수적합확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A30_12.P2",
+   "gloss": "신체검사 e 가 사람 y 의 심해잠수 적합성 확인을 위한 것"
+  },
+  {
+   "name": "신체검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_12.P2",
+   "gloss": "e 는 신체검사 행위"
+  },
+  {
+   "name": "심해잠수구조훈련센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A30_12.P1",
+   "gloss": "x 는 심해잠수구조훈련센터"
+  },
+  {
+   "name": "해양수산부령잠수사",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000977.A30_12.P2",
+   "instrument": "해양수산부령",
+   "what": "해양재난구조대원 중 심해잠수사에 포함되는 잠수사의 범위"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "금액정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000977.A40.P1",
+   "instrument": "대통령령",
+   "what": "수난구호비용의 금액을 정하는 방법"
+  },
+  {
+   "name": "고지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A40.P2",
+   "gloss": "사건 e 는 금액을 선장등에게 알리는 행위"
+  },
+  {
+   "name": "기간정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A40.P2",
+   "gloss": "기간 e 는 납부 기간으로 정해진 것"
+  },
+  {
+   "name": "미납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A40.P3",
+   "gloss": "선장등 y 가 정해진 기간 내 구호비용을 납부하지 아니함"
+  },
+  {
+   "name": "보관물건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A40.P3",
+   "gloss": "물건 m 은 선장등 y 가 보관하는 물건"
+  },
+  {
+   "name": "공매처분",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000977.A40.P3",
+   "instrument": "대통령령",
+   "what": "선장등이 보관하는 물건의 공매 방법"
+  },
+  {
+   "name": "충당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A40.P3",
+   "gloss": "사건 e 는 대금을 구호비용에 충당함"
+  },
+  {
+   "name": "잔여금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A40.P3",
+   "gloss": "잔여금 m 은 대금에서 구호비용을 뺀 금액으로 선장등 y 에게 돌려줄 것"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A1",
+   "gloss": "사건 e 에서 법 x 가 내용 c 를 목적으로 선언함"
+  },
+  {
+   "name": "조난사고로부터보호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A1",
+   "gloss": "c 는 조난사고로부터 국민의 생명·신체·재산을 보호하는 것"
+  },
+  {
+   "name": "복리증진이바지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A1",
+   "gloss": "c 는 공공의 복리증진에 이바지하는 것"
+  },
+  {
+   "name": "수난구호필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A34.P1",
+   "gloss": "사건 e 는 수난구호활동을 위하여 필요한 경우이다"
+  },
+  {
+   "name": "전기통신사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001733.A2.I8",
+   "gloss": "x 는 전기통신사업자"
+  },
+  {
+   "name": "방송사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000794.A2.I3",
+   "gloss": "x 는 방송사업자"
+  },
+  {
+   "name": "전기통신업무제한요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A34.P1",
+   "gloss": "사건 e 는 전기통신 업무의 전부 또는 일부를 제한하거나 정지할 것을 요청하는 것이다"
+  },
+  {
+   "name": "방송요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A34.P1",
+   "gloss": "사건 e 는 필요한 정보의 신속한 방송을 요청하는 것이다"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유",
+   "src": "L000977.A34.P2",
+   "gloss": "특별한 사유가 있다고 인정되는 상황"
+  },
+  {
+   "name": "요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A34.P2",
+   "gloss": "사건 e 는 제1항에 따른 요청을 받은 것이다"
+  },
+  {
+   "name": "응답",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A34.P2",
+   "gloss": "사건 e 는 요청에 응하는 행위이다"
+  },
+  {
+   "name": "인계받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A36",
+   "gloss": "사건 e 에서 x 가 개체 y 를 인계받음 (특별자치도지사 등)"
+  },
+  {
+   "name": "보호조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A36",
+   "gloss": "사건 e 는 개체 y 에 대한 숙소·급식·의류 제공 및 치료 등 필요한 보호조치"
+  },
+  {
+   "name": "안치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A36",
+   "gloss": "사건 e 는 개체 y 를 영안실에 안치하는 등 적절한 조치"
+  },
+  {
+   "name": "적절",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A36",
+   "phrase": "적절한 조치"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "정당한사유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000977.A45",
+   "phrase": "정당한 사유",
+   "gloss": "x 에게 정당한 사유가 없다"
+  },
+  {
+   "name": "종사명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A29.P1",
+   "gloss": "c 는 구조본부의 장 또는 소방관서의 장이 수난구호업무 종사를 명한 명령"
+  },
+  {
+   "name": "일시사용요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000977.A29.P1",
+   "gloss": "c 는 선박·자동차·항공기·토지·건물 등 물건의 일시사용 요구"
+  },
+  {
+   "name": "불응",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A45",
+   "gloss": "사람 x 가 명령 c 에 따르지 아니함"
+  },
+  {
+   "name": "거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000977.A45",
+   "gloss": "사람 x 가 일시사용 요구 c 를 거절함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "조난선박등(i) ∧ 구난(x,i) ∧ 구난장소(k,i) ∧ 구난작업(a) ∧ 구난전신고(a,i)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,구조본부장) ∧ 대상(e,i)",
+   "tgt": "조난 사실",
+   "tgt_class": "record",
+   "obj": "선박등",
+   "obj_class": "personal_data",
+   "exempt": "소형선박(i) ∧ 요청구난(x,i)",
+   "note": "조건 구난장소(k,i) 는 제1호·제2호(영해·내수·배타적경제수역) 중 하나; 긴급구난 예외는 N1 에 따른 사후 알림 의무로 처리",
+   "id": "A19.N1",
+   "src": "L000977.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "구조본부장(x) ∨ 소방관서장(x)",
+   "cond": "신고(p) ∧ 신고수리(p)",
+   "act": "∃ e. 수리(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "신고",
+   "tgt_class": "proceeding",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "alt": "적합인정(x,p) ∧ 미흡인정(x,p)",
+   "id": "A19.N2",
+   "src": "L000977.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "구조본부장(x) ∨ 소방관서장(x)",
+   "cond": "미흡인정(x,p)",
+   "act": "∃ e. 보완(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 재신고(e) ∧ 행위자(e,x)",
+   "tgt": "신고",
+   "tgt_class": "proceeding",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "id": "A19.N3",
+   "src": "L000977.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "사람(y) ∧ 전문능력(y)",
+   "act": "∃ e. 자격부여(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "수상구조사 자격",
+   "tgt_class": "right",
+   "obj": "수상구조사",
+   "obj_class": "right",
+   "id": "A30_2.N1",
+   "src": "L000977.A30_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "사람(y) ∧ 수상구조사되려는(x) ∧ 교육기관지정(y) ∧ 교육과정이수(x)",
+   "act": "∃ e. 시험합격(e) ∧ 행위자(e,x)",
+   "tgt": "시험",
+   "tgt_class": "proceeding",
+   "obj": "수상구조사",
+   "obj_class": "right",
+   "id": "A30_2.N2",
+   "src": "L000977.A30_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "사람(y) ∧ 수상구조사시험합격(y)",
+   "act": "∃ e. 자격증발급(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "자격증",
+   "tgt_class": "record",
+   "obj": "자격증",
+   "obj_class": "record",
+   "id": "A30_2.N4",
+   "src": "L000977.A30_2.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "y"
+   ],
+   "subject": "수상구조사(y)",
+   "cond": "자격증발급받음(y)",
+   "act": "∃ e. 효력발생(e) ∧ 대상(e,y) ∧ 발급받은날(e,y)",
+   "tgt": "자격 효력",
+   "tgt_class": "right",
+   "obj": "수상구조사",
+   "obj_class": "right",
+   "id": "A30_2.N5",
+   "src": "L000977.A30_2.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사람(x)",
+   "cond": "결격사유해당(x)",
+   "act": "∃ e. 응시(e,x,시험) ∧ 행위자(e,x)",
+   "tgt": "수상구조사 시험",
+   "tgt_class": "proceeding",
+   "obj": "수상구조사",
+   "obj_class": "right",
+   "id": "A30_2.N6",
+   "src": "L000977.A30_2.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "시험관리능력(y)",
+   "act": "∃ e. 시험관리위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "시험 실시 업무",
+   "tgt_class": "proceeding",
+   "obj": "수상구조사",
+   "obj_class": "right",
+   "id": "A30_2.N9",
+   "src": "L000977.A30_2.P8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "해양수색구조활동(x)",
+   "act": "신속(x) ∧ 효과적(x)",
+   "tgt": "해양수색구조활동",
+   "tgt_class": "act",
+   "obj": "해양수색구조활동",
+   "obj_class": "act",
+   "note": "목적 선언, 규범적 효과 없음",
+   "id": "A6.N1",
+   "src": "L000977.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "y"
+   ],
+   "subject": "구조본부장(y)",
+   "cond": "⊤",
+   "act": "∃ z. 위원회(z) ∧ 소속(z,y)",
+   "tgt": "해양수색구조기술위원회",
+   "tgt_class": "body",
+   "obj": "해양수색구조기술위원회",
+   "obj_class": "body",
+   "note": "중앙·광역·지역 각각 설치",
+   "id": "A6.N2",
+   "src": "L000977.A6.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "조난사고(k) ∧ 수단원인(k,e)",
+   "act": "∃ e. 보호(e) ∧ 행위자(e,x) ∧ 대상(e,재산) ∧ 상대방(e,사람)",
+   "tgt": "사람의 생명과 신체 및 재산",
+   "tgt_class": "personal_data",
+   "obj": "조난사고",
+   "obj_class": "act",
+   "note": "목적 선언 — 보호 의무의 목적절",
+   "id": "A4.N1",
+   "src": "L000977.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "⊤",
+   "act": "∃ p e. 수난대비기본계획(p) ∧ 수립(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "수난대비기본계획",
+   "tgt_class": "record",
+   "obj": "수난대비기본계획",
+   "obj_class": "record",
+   "note": "5년 단위 — 기한은 수단으로 기록",
+   "id": "A4.N2",
+   "src": "L000977.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "q",
+    "p"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "수난대비기본계획(p)",
+   "act": "∃ q e. 수난대비집행계획(q) ∧ 수립(e) ∧ 행위자(e,x) ∧ 대상(e,q) ∧ 시행(e) ∧ 집행목적(q,p)",
+   "tgt": "수난대비집행계획",
+   "tgt_class": "record",
+   "obj": "수난대비집행계획",
+   "obj_class": "record",
+   "note": "매년 수립ㆍ시행",
+   "id": "A4.N3",
+   "src": "L000977.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "q"
+   ],
+   "subject": "수난대비집행계획(x)",
+   "cond": "수난대비집행계획(q)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,민방위계획) ∧ 포함(e,q)",
+   "alt": "민방위계획(x)",
+   "tgt": "민방위계획",
+   "tgt_class": "record",
+   "obj": "수난대비집행계획",
+   "obj_class": "record",
+   "note": "민방위계획에 포함하여 수립ㆍ시행할 수 있음",
+   "id": "A4.N4",
+   "src": "L000977.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "선장(k,x)",
+   "cond": "선박(x) ∧ (출항(x) ∨ 진입(x))",
+   "act": "∃ e c. 통보(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 해상구조조정본부장(y) ∧ (항해계획통보(c) ∨ 위치통보(c) ∨ 변경통보(c) ∨ 최종통보(c))",
+   "tgt": "통보",
+   "tgt_class": "record",
+   "obj": "선박위치통보",
+   "obj_class": "act",
+   "note": "각 호 통보를 모두 하여야 하는지 호별 선택인지 원문상 명확치 않음; 상대방 y 는 해상구조조정본부의 장",
+   "id": "A33.N1",
+   "src": "L000977.A33.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "선장(k,x)",
+   "cond": "선박(x) ∧ 선박위치발신장치갖춤(x)",
+   "exempt": "¬ 위치통보을생략(x)",
+   "act": "⊤",
+   "tgt": "위치통보",
+   "tgt_class": "record",
+   "obj": "위치통보",
+   "obj_class": "act",
+   "alt": "⊤",
+   "note": "제1항제2호 위치통보 생략 가능; 생략이 허용되는 행위 자체가 규율대상",
+   "id": "A33.N3",
+   "src": "L000977.A33.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "구조된사람(x)",
+   "cond": "조치비용(c,x)",
+   "act": "비용부담(x,c)",
+   "tgt": "조치 비용",
+   "tgt_class": "money",
+   "obj": "조치 비용",
+   "obj_class": "money",
+   "note": "비용 부담의 귀속을 정함",
+   "id": "A38.N1",
+   "src": "L000977.A38.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "구조된사람(x)",
+   "cond": "조치비용(c,x) ∧ 납부기한(k,c)",
+   "act": "납부(x,c,k)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "id": "A38.N2",
+   "src": "L000977.A38.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "구조된사람(x)",
+   "cond": "조치비용(c,x) ∧ 납부불능(x,c)",
+   "act": "국고부담(c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "id": "A38.N3",
+   "src": "L000977.A38.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "구조본부장(x)",
+   "cond": "조난상황(c)",
+   "act": "대비(x,c)",
+   "tgt": "조난사고와 그 밖의 구조ㆍ구급 필요 상황",
+   "tgt_class": "act",
+   "obj": "종합상황실",
+   "obj_class": "body",
+   "note": "원문은 '대비하고' 로 병렬, 별도 의무로 나눔",
+   "id": "A8.N1",
+   "src": "L000977.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "i"
+   ],
+   "subject": "구조본부장(x)",
+   "cond": "구조정보(i)",
+   "act": "∃ s. 종합상황실(s) ∧ 설치운영(x,s) ∧ 대상(x,i)",
+   "tgt": "종합상황실",
+   "tgt_class": "body",
+   "obj": "종합상황실",
+   "obj_class": "body",
+   "note": "수집ㆍ전파 목적의 설치ㆍ운영 의무",
+   "id": "A8.N2",
+   "src": "L000977.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "구조본부장(x)",
+   "cond": "선박(i) ∧ (해상기상악화(i) ∨ 조난우려(i) ∨ 구난방해(i))",
+   "act": "∃ e. 이동명령(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "선박 이동 및 대피",
+   "tgt_class": "measure",
+   "obj": "선박",
+   "obj_class": "body",
+   "alt": null,
+   "exempt": "외국선박(i) ∧ ¬(영해내수수역(i))",
+   "note": "해양수산부령으로 정하는 바에 따라 행사. 외국선박은 영해·내수에서만 실시(단서)",
+   "id": "A10.N1",
+   "src": "L000977.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "선장또는소유자(x)",
+   "cond": "조난선박(i) ∧ 긴급피난허가신청가능(x,i)",
+   "act": "∃ e. 긴급피난허가신청(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 구조본부장(y)",
+   "tgt": "긴급피난 허가",
+   "tgt_class": "proceeding",
+   "obj": "긴급피난허가",
+   "obj_class": "proceeding",
+   "note": "긴급피난을 하려는 조난선박 한정",
+   "id": "A12.N1",
+   "src": "L000977.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e0"
+   ],
+   "subject": "구조본부장(y)",
+   "cond": "∃ e0. 긴급피난허가신청(e0,x)",
+   "act": "∃ e. 허가여부결정(e,y) ∧ 행위자(e,y) ∧ 대상(e,e0) ∧ 지체없이(e0,e)",
+   "tgt": "허가여부",
+   "tgt_class": "proceeding",
+   "obj": "긴급피난허가",
+   "obj_class": "proceeding",
+   "id": "A12.N2",
+   "src": "L000977.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "y",
+    "e0"
+   ],
+   "subject": "구조본부장(y)",
+   "cond": "∃ e0. 긴급피난허가신청(e0,x) ∧ 인명해양환경영향(e0)",
+   "act": "∃ e. 허가조건부과(e,y) ∧ 행위자(e,y) ∧ 대상(e,e0)",
+   "tgt": "허가 조건",
+   "tgt_class": "measure",
+   "obj": "긴급피난허가",
+   "obj_class": "proceeding",
+   "id": "A12.N3",
+   "src": "L000977.A12.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e0"
+   ],
+   "subject": "구조본부장(y)",
+   "cond": "해상기상또는선박상태고려(e0) ∧ ¬ 허가(e0)",
+   "act": "∃ e. 통지불허가(e,y) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,e0) ∧ 즉시(e0,e) ∧ ∃ e2. 안전조치(e2,y) ∧ 행위자(e2,y) ∧ 대상(e2,i)",
+   "tgt": "불허가 사실 및 안전조치",
+   "tgt_class": "record",
+   "obj": "긴급피난허가",
+   "obj_class": "proceeding",
+   "id": "A12.N4",
+   "src": "L000977.A12.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "중앙구조본부(x)",
+   "cond": "조난사고(e)",
+   "act": "∃ e2 y. 수난대비훈련실시(e2,x,y) ∧ 수난대비기본훈련(y) ∧ 매년(e2) ∧ 행위자(e2,x) ∧ 대상(e2,y)",
+   "tgt": "수난대비기본훈련",
+   "tgt_class": "act",
+   "obj": "수난대비기본훈련",
+   "obj_class": "act",
+   "note": "공동실시 상대방(수난구호협력기관·수난구호민간단체)은 act 에 명시되지 않은 공동 수행 결속으로 처리 필요",
+   "id": "A5_2.N1",
+   "src": "L000977.A5_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "∃ y. 수난대비기본훈련(y) ∧ 훈련실시결과(y)",
+   "act": "∃ e c. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 훈련실시결과(c) ∧ 매년(e)",
+   "tgt": "실시결과",
+   "tgt_class": "record",
+   "obj": "수난대비기본훈련",
+   "obj_class": "act",
+   "note": "상대방 y 는 국회 소관상임위원회",
+   "id": "A5_2.N2",
+   "src": "L000977.A5_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지역구조본부장(x) ∨ 소방서장(x)",
+   "cond": "조난현장(i)",
+   "act": "∃ e. 지휘(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 수난구호활동(i)",
+   "tgt": "조난현장에서의 수난구호활동 지휘",
+   "tgt_class": "act",
+   "obj": "수난구호활동",
+   "obj_class": "act",
+   "exempt": "응급의료이송사항(i) ∧ ¬(∃ e y. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 수난구호협력기관장(y) ∧ 대상(e,i))",
+   "note": "단서: 응급의료·이송 사항은 협력기관장과 협의 후에만 지휘 (협의는 의무)",
+   "id": "A17.N1",
+   "src": "L000977.A17.P1"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "광역구조본부장(x) ∨ 소방본부장(x)",
+   "cond": "공동대응필요(i)",
+   "act": "∃ e. 지휘(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "조난현장 현장지휘",
+   "tgt_class": "act",
+   "obj": "현장지휘",
+   "obj_class": "act",
+   "note": "제1항의 지휘 권한에 우선 (제1항에도 불구하고)",
+   "id": "A17.N9",
+   "src": "L000977.A17.P3"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "중앙구조본부장(x) ∨ 소방청장(x)",
+   "cond": "대규모수난(i) ∨ 필요인정(i)",
+   "act": "∃ e. 지휘(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "조난현장 현장지휘",
+   "tgt_class": "act",
+   "obj": "현장지휘",
+   "obj_class": "act",
+   "note": "제1항 및 제3항에 우선",
+   "id": "A17.N10",
+   "src": "L000977.A17.P4"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e0",
+    "y"
+   ],
+   "subject": "수난구호요원(x) ∨ 조난선원승객(x)",
+   "cond": "조난현장(e0) ∧ 현장지휘관(y)",
+   "act": "∃ e. 따르다(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,지휘)",
+   "tgt": "현장지휘관의 지휘·통제",
+   "tgt_class": "act",
+   "obj": "현장지휘",
+   "obj_class": "act",
+   "note": "제1항·제3항·제4항에 따른 지휘에 따라야 함",
+   "id": "A17.N11",
+   "src": "L000977.A17.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "중앙구조본부장(x)",
+   "cond": "외국구조대(i) ∧ 구조활동(i) ∧ 체결조약(i) ∧ ∃ e. 진입요청(e) ∧ 행위자(e,i) ∧ 대상(e,영해영토상공) ∧ 행위자(a,x) ∧ 대상(a,i)",
+   "act": "∃ e. 진입허가(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 지체없이(a,e)",
+   "tgt": "외국구조대 진입",
+   "tgt_class": "measure",
+   "obj": "외국구조대",
+   "obj_class": "body",
+   "note": "진입허가 요청 사건 e 는 cond 안에서 결속됨",
+   "id": "A22.N1",
+   "src": "L000977.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "중앙구조본부장(x)",
+   "cond": "∃ e. 진입허가(e) ∧ 행위자(e,x)",
+   "act": "∃ f c. 통보(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 내용(f,c) ∧ 사실(c) ∧ 관계기관(y)",
+   "tgt": "진입허가 사실",
+   "tgt_class": "record",
+   "obj": "관계기관",
+   "obj_class": "body",
+   "id": "A22.N2",
+   "src": "L000977.A22.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "s"
+   ],
+   "subject": "중앙구조본부장(x)",
+   "cond": "해외수난(s) ∧ 수색구조필요(s) ∧ 수난(s)",
+   "act": "∃ e. 파견(e,x,k) ∧ 구조대(k) ∧ 대상(e,s)",
+   "tgt": "구조대",
+   "tgt_class": "body",
+   "obj": "구조대",
+   "obj_class": "body",
+   "note": "조건의 수난 s 에 우리 국민ㆍ선박등과 다른 나라 국민ㆍ선박등이 포함됨",
+   "id": "A23.N1",
+   "src": "L000977.A23.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "⊤",
+   "act": "결격사유자(x) → ¬수상구조사(x)",
+   "tgt": "수상구조사 자격",
+   "tgt_class": "right",
+   "obj": "수상구조사",
+   "obj_class": "body",
+   "alt": "피성년후견인(x) ∨ 피한정후견인(x) ∨ 정신질환자(x) ∨ 마약중독자(x) ∨ (∃ k. 결격죄(k) ∧ ∃ d. 실형선고(d,k) ∧ ¬집행종료또는면제(x))",
+   "note": "제1항 각 호는 결격사유자의 열거 — 결격사유자(x) ↔ 위 열거의 선언",
+   "id": "A30_3.N1",
+   "src": "L000977.A30_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "e"
+   ],
+   "subject": "개인정보보유기관(x)",
+   "cond": "통보대상기관(x) ∧ 결격관련개인정보(i,x)",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,해양경찰청장) ∧ 대상(e,i)",
+   "tgt": "개인정보",
+   "tgt_class": "personal_data",
+   "obj": "개인정보",
+   "obj_class": "personal_data",
+   "note": "'대통령령으로 정하는 기관' 은 통보대상기관 위임 술어로 처리",
+   "id": "A30_3.N2",
+   "src": "L000977.A30_3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "교육기관장(x)",
+   "cond": "교육기관(x) ∧ 수상구조사교육생(y) ∧ 종사자(y)",
+   "act": "∃ e. 보험등가입(e,i) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "보험등 가입",
+   "tgt_class": "act",
+   "obj": "피해",
+   "obj_class": "personal_data",
+   "note": "방법·절차는 대통령령 위임 (규칙판정=delegation)",
+   "id": "A30_9.N1",
+   "src": "L000977.A30_9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "교육기관장(x)",
+   "cond": "교육기관(x) ∧ 보험등가입여부정보(c)",
+   "act": "∀ y. (수상구조사교육생(y) ∨ 종사자(y)) → ∃ e. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "가입 여부 정보",
+   "tgt_class": "record",
+   "obj": "보험등",
+   "obj_class": "measure",
+   "note": "방법·절차는 대통령령 위임 (규칙판정=delegation); 제1항 참조",
+   "id": "A30_9.N2",
+   "src": "L000977.A30_9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k",
+    "s",
+    "a"
+   ],
+   "subject": "해상구조조정본부장(x)",
+   "cond": "조난통신(k) ∧ 통신시설(c) ∧ 갖춤(x,c) ∧ 수신가능(c,k)",
+   "act": "∃ e. 청취(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 조난사실식별(c,k,s) ∧ 신속(a,e)",
+   "tgt": "조난사실",
+   "tgt_class": "record",
+   "obj": "조난통신",
+   "obj_class": "act",
+   "note": "항상 청취 의무; 신속 판단은 불확정 개념 신속",
+   "id": "A32.N1",
+   "src": "L000977.A32.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "구조본부의장(x) ∨ 소방관서의장(x)",
+   "cond": "구조된사람(i) ∧ 신원확인(i) ∧ ∃ z. 보호자유족(z,i) ∧ 보호자유족(y,i)",
+   "act": "∃ e. 인계(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "구조된 사람",
+   "tgt_class": "person",
+   "obj": "구조된 사람",
+   "obj_class": "personal_data",
+   "note": "보호자 또는 유족 존재 시 인계 의무",
+   "id": "A35.N1",
+   "src": "L000977.A35.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "v",
+    "y"
+   ],
+   "subject": "구조본부의장(x) ∨ 소방관서의장(x)",
+   "cond": "구조된선박물건(v) ∧ 소유자확인(y,v)",
+   "act": "∃ e. 인계(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,v)",
+   "tgt": "구조된 선박등 또는 물건",
+   "tgt_class": "record",
+   "obj": "구조된 선박등 또는 물건",
+   "obj_class": "record",
+   "note": "소유자 확인 시 소유자에게 인계 가능",
+   "id": "A35.N2",
+   "src": "L000977.A35.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "구조본부의장(x) ∨ 소방관서의장(x)",
+   "cond": "(구조된사람(i) ∧ (¬신원확인(i) ∨ 인계받을자없음(i))) ∨ (구조된선박물건(i) ∧ ¬∃ y. 소유자확인(y,i))",
+   "act": "∃ e z. 인계(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,i) ∧ 특별자치도지사시장군수구청장(z)",
+   "tgt": "구조된 사람 등",
+   "tgt_class": "person",
+   "obj": "구조된 사람 등",
+   "obj_class": "personal_data",
+   "id": "A35.N3",
+   "src": "L000977.A35.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "a",
+    "e"
+   ],
+   "subject": "표류물습득자(x)",
+   "cond": "표류물등(p) ∧ 표류물습득(x,p) ∧ 습득(a) ∧ 행위자(a,x) ∧ 대상(a,p)",
+   "act": "∃ e. 인도(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,p) ∧ 지체없이(a,e) ∧ 특별자치도지사시장군수구청장(z)",
+   "exempt": "∃ y. 소유자확인(y,p) ∧ ¬금지물건(p) ∧ ∃ e2. 인도(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 대상(e2,p) ∧ 습득일로부터7일(a,e2)",
+   "tgt": "표류물등",
+   "tgt_class": "record",
+   "obj": "표류물등",
+   "obj_class": "record",
+   "id": "A35.N4",
+   "src": "L000977.A35.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "구조본부의장(x) ∨ 소방관서장(x)",
+   "cond": "⊤",
+   "act": "과태료부과(x,i)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "대통령령에 따라 부과·징수",
+   "id": "A46.N8",
+   "src": "L000977.A46.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "r",
+    "s",
+    "x"
+   ],
+   "subject": "선박소유자규정(r)",
+   "cond": "선박공유(s) ∧ 선박관리인(x,s)",
+   "act": "적용(r,x)",
+   "tgt": "선박관리인",
+   "tgt_class": "person",
+   "obj": "선박소유자규정",
+   "obj_class": "rule",
+   "id": "A2_2.N1",
+   "src": "L000977.A2_2"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "r",
+    "s",
+    "x"
+   ],
+   "subject": "선박소유자규정(r)",
+   "cond": "∃ s. 임차(s) ∧ 선박임차인(x,s)",
+   "act": "적용(r,x)",
+   "tgt": "선박임차인",
+   "tgt_class": "person",
+   "obj": "선박소유자규정",
+   "obj_class": "rule",
+   "id": "A2_2.N2",
+   "src": "L000977.A2_2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "r",
+    "s",
+    "x"
+   ],
+   "subject": "선장규정(r)",
+   "cond": "∃ s. 선장직무대행(x,s)",
+   "act": "적용(r,x)",
+   "tgt": "선장직무대행",
+   "tgt_class": "person",
+   "obj": "선장규정",
+   "obj_class": "rule",
+   "id": "A2_2.N3",
+   "src": "L000977.A2_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "조난사고(x)",
+   "cond": "⊤",
+   "act": "본법정함(x,x)",
+   "tgt": "조난사고 처리 방식",
+   "tgt_class": "rule",
+   "obj": "조난사고",
+   "obj_class": "act",
+   "exempt": "∃ r. 다른법률규정(r) ∧ 적용(r,x)",
+   "note": "적용 관계를 나타내는 선언적 조문; 다른 법률 규정 r 이 있으면 적용 제외 (이 법 적용의 예외)",
+   "id": "A3.N1",
+   "src": "L000977.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "(선장(x,k) ∨ 소유자(x,k)) ∧ 조난선박(k)",
+   "cond": "계속항해위험(c,k)",
+   "act": "∃ e. 긴급피난(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 위험감소(e,c)",
+   "tgt": "긴급피난",
+   "tgt_class": "act",
+   "obj": "선박",
+   "obj_class": "act",
+   "note": "긴급피난 is borrowed from 형법 L001692.A22; 선박 from 상법 L001702.A740; 선장/소유자 relations are referenced in this statute's defs by 소유자(L001706.A211) and 선장(L001702.A745)",
+   "id": "A11.N1",
+   "src": "L000977.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "구조본부(x)",
+   "cond": "해수면수난구호(y)",
+   "act": "수행관할(x,y)",
+   "tgt": "해수면에서의 수난구호",
+   "tgt_class": "act",
+   "obj": "수난구호",
+   "obj_class": "act",
+   "id": "A13.N1",
+   "src": "L000977.A13"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "소방관서(x)",
+   "cond": "내수면수난구호(y)",
+   "act": "수행관할(x,y)",
+   "tgt": "내수면에서의 수난구호",
+   "tgt_class": "act",
+   "obj": "수난구호",
+   "obj_class": "act",
+   "exempt": "국제항행내수면운항선박수난구호(y)",
+   "id": "A13.N2",
+   "src": "L000977.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "c"
+   ],
+   "subject": "명령권자(x)",
+   "cond": "구난작업현장(k) ∧ 안전환경필요(k,c) ∧ 필요(k)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 내용(e,c) ∧ 구난작업관계자(y) ∧ (보강조치(c,c) ∨ 인근선박항행조치(c,c))",
+   "tgt": "조치",
+   "tgt_class": "measure",
+   "obj": "구난작업 관계자",
+   "obj_class": "body",
+   "note": "인근 선박 항행안전 조치의 수범자는 관계자로 봄",
+   "id": "A19_2.N1",
+   "src": "L000977.A19_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "조난선박(k) ∧ 구난(e,k) ∧ 행위자(e,x) ∧ 안전사고대비(e) ∧ 구난시작전(e,a) ∧ ¬ 제19조단서구난(e)",
+   "act": "∃ b. 보험가입(b,x) ∧ 구난시작전(b,a)",
+   "tgt": "보험 가입",
+   "tgt_class": "act",
+   "obj": "구난작업",
+   "obj_class": "act",
+   "exempt": "제19조단서구난(e)",
+   "note": "구난시작전 은 구난작업 시작 사건 a 를 가리키는 암묵적 결속; 단서는 exempt 로 처리",
+   "id": "A20.N1",
+   "src": "L000977.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "구조본부장(x)",
+   "cond": "구조활동(k) ∧ 행위자(k,x) ∧ (구조활동완료(k) ∨ 구조가능성소멸(k) ∨ 구조계속불필요(k))",
+   "act": "구조활동종료(k) ∨ 구조활동중지(k)",
+   "tgt": "구조활동",
+   "tgt_class": "act",
+   "obj": "구조활동",
+   "obj_class": "act",
+   "note": "구조활동 is a borrowed term from 상법 L001702.A775.P4 candidate; treated as prim with source L000977.A24 (암묵정의 미확정)",
+   "id": "A24.N1",
+   "src": "L000977.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,수색구조업무)",
+   "tgt": "수색구조ㆍ구난업무 지원",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A27.N1",
+   "src": "L000977.A27.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,수색구조기술)",
+   "tgt": "수색구조ㆍ구난기술 교육ㆍ조사ㆍ연구ㆍ개발",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A27.N2",
+   "src": "L000977.A27.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,간행물)",
+   "tgt": "수색구조ㆍ구난 간행물 발간",
+   "tgt_class": "record",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A27.N3",
+   "src": "L000977.A27.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,수색구조기술)",
+   "tgt": "수색구조ㆍ구난기술 자문",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A27.N4",
+   "src": "L000977.A27.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,대국민홍보)",
+   "tgt": "대국민 홍보",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A27.N5",
+   "src": "L000977.A27.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "위탁업무(e)",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,위탁업무)",
+   "tgt": "행정기관 위탁 업무",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A27.N6",
+   "src": "L000977.A27.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,정보)",
+   "tgt": "수색구조ㆍ구난기술 정보의 수집ㆍ분석 및 제공",
+   "tgt_class": "record",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A27.N7",
+   "src": "L000977.A27.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "회원복리사항(e)",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,회원복리사항)",
+   "tgt": "회원 복리증진 등 정관 사항",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "위임 대상은 정관",
+   "id": "A27.N8",
+   "src": "L000977.A27.P1.I9"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "i"
+   ],
+   "subject": "해양경찰청장(x) ∨ 지방자치단체장(x)",
+   "cond": "협회(y) ∧ 위탁업무수행(y,i) ∧ 필요(지원,i)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "행정적ㆍ재정적 지원",
+   "tgt_class": "measure",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A27.N9",
+   "src": "L000977.A27.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "수상구조사(x)",
+   "cond": "준수사항(c,x)",
+   "act": "준수(x,c)",
+   "tgt": "준수 사항",
+   "tgt_class": "act",
+   "obj": "수상구조사",
+   "obj_class": "body",
+   "note": "각 호의 사항 c 는 호별로 분해됨",
+   "id": "A30_5.N1",
+   "src": "L000977.A30_5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "자격취득(x,i) ∧ ¬자격취득(x,i)",
+   "act": "명의사용(x,i) ∨ 자격증대여받음(x,i)",
+   "tgt": "명의 또는 자격증",
+   "tgt_class": "record",
+   "obj": "수상구조사 자격",
+   "obj_class": "right",
+   "note": "원문: 자격을 취득하지 아니하고 명의를 사용하거나 자격증을 대여받는 것 금지 (병렬 1/2)",
+   "id": "A30_5.N2",
+   "src": "L000977.A30_5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 명의사용자격증대여알선(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,i)",
+   "tgt": "명의 사용 또는 자격증 대여 알선",
+   "tgt_class": "act",
+   "obj": "수상구조사 자격",
+   "obj_class": "right",
+   "note": "원문: 명의 사용이나 자격증 대여를 알선하는 것 금지 (병렬 2/2)",
+   "id": "A30_5.N3",
+   "src": "L000977.A30_5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "보험등가입관련조사(e)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 자료또는정보(c)",
+   "tgt": "자료 또는 정보",
+   "tgt_class": "record",
+   "obj": "보험회사등",
+   "obj_class": "body",
+   "note": "y 는 보험회사등 또는 보험협회등",
+   "id": "A30_10.N1",
+   "src": "L000977.A30_10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "보험회사등(x)",
+   "cond": "제1항요청받음(x,c)",
+   "act": "∃ e. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 자료또는정보(c)",
+   "tgt": "보험협회등을 통한 자료 또는 정보",
+   "tgt_class": "record",
+   "obj": "보험협회등",
+   "obj_class": "body",
+   "note": "제공 경로는 보험협회등을 통할 수 있음",
+   "id": "A30_10.N2",
+   "src": "L000977.A30_10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "자료또는정보제공요청받은자(x)",
+   "cond": "요청(e) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 자료또는정보(c) ∧ ¬정당한사유(e)",
+   "act": "∃ f. 제공(f) ∧ 행위자(f,x) ∧ 내용(f,c)",
+   "tgt": "요청에 따른 제공",
+   "tgt_class": "proceeding",
+   "obj": "자료또는정보",
+   "obj_class": "record",
+   "exempt": "정당한사유(e)",
+   "note": "제1항에 따른 요청을 받은 자",
+   "id": "A30_10.N3",
+   "src": "L000977.A30_10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e1",
+    "e2"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "⊤",
+   "act": "∃ y. 해상구조조정본부(y) ∧ ∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "해상구조조정본부와 해상구조조정지부",
+   "tgt_class": "body",
+   "obj": "해상구조조정본부",
+   "obj_class": "body",
+   "note": "지정과 운영 각각 obligation; 규칙 분해상 두 절이 같은 슬롯의 두 의무 요소이므로 act 에 지정·운영 결합 가능, 여기서는 지정 절만 표기. 운영 의무는 별도 원시 술어로 같은 슬롯에 포함시켜야 하나 단일 식 형식상 지정 절 기준으로 기록",
+   "id": "A31.N1",
+   "src": "L000977.A31.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "f",
+    "r",
+    "s"
+   ],
+   "subject": "수난구호비용지급신청자(x)",
+   "cond": "∃ g. 조난지역관할(g,f) ∧ (해양경찰서장(g) ∨ 소방서장(g))",
+   "act": "∃ c. 청구(c) ∧ 행위자(c,x) ∧ 상대방(c,특별자치도지사_또는_시장군수구청장) ∧ 경유(c,f,s) ∧ 지급기한(c,e)",
+   "tgt": "수난구호비용 지급 청구",
+   "tgt_class": "proceeding",
+   "obj": "수난구호비용",
+   "obj_class": "money",
+   "note": "'특별자치도지사 또는 시장ㆍ군수ㆍ구청장'을 단일 주체 상대방으로 처리; 해양경찰서장·소방서장은 경유 기관 f 로 처리; 제39조 참조는 수난구호비용지급신청자 술어 정의에 반영",
+   "id": "A41.N1",
+   "src": "L000977.A41"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "(구조된(x) ∧ 선장등(x)) ∨ 이해관계인(x)",
+   "cond": "서류(d)",
+   "act": "열람가능(x,d)",
+   "tgt": "서류",
+   "tgt_class": "record",
+   "obj": "수난구호비용",
+   "obj_class": "money",
+   "note": "선장등은 정의어 L000977.A37.P2 이며, 주체 구분은 원문 '구조된 선박등의 선장등과 그 밖의 이해관계인'을 따름",
+   "id": "A42.N1",
+   "src": "L000977.A42"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "사람(y) ∧ x ≠ y ∧ ⊤",
+   "act": "수상구조사명의사용(x,y) ∨ 자격증대여(x,y)",
+   "tgt": "수상구조사 명의·자격증",
+   "tgt_class": "right",
+   "obj": "수상구조사 명의·자격증",
+   "obj_class": "right",
+   "note": "제30조의5제1항제2호 위반 행위를 가리킴",
+   "id": "A44_2.N1",
+   "src": "L000977.A44_2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "사람(y) ∧ 수상구조사자격미취득(x)",
+   "act": "명의사용수령(x,y) ∨ 명의대여알선(x,y)",
+   "tgt": "수상구조사 명의·자격증",
+   "tgt_class": "right",
+   "obj": "수상구조사 명의·자격증",
+   "obj_class": "right",
+   "note": "제30조의5제2항 위반 행위를 가리킴",
+   "id": "A44_2.N2",
+   "src": "L000977.A44_2.I2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "수상구조사(k) ∧ (부정취득(k) ∨ 결격사유해당(k) ∨ 보수교육미이수정지(k) ∨ 준수위반(k) ∨ 비밀누설위반(k))",
+   "act": "∃ e. 자격취소(e,k) ∨ ∃ e d. 자격정지(e,k,d)",
+   "tgt": "자격",
+   "tgt_class": "right",
+   "obj": "자격",
+   "obj_class": "right",
+   "alt": "중대사유(k) ∧ ∃ e. 자격취소(e,k)",
+   "note": "1년 범위 정지는 d ≤ 1년; 1호~3호 해당 시 취소 의무",
+   "id": "A30_8.N1",
+   "src": "L000977.A30_8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "a"
+   ],
+   "subject": "수상구조사(x)",
+   "cond": "∃ c. 취소처분(c,x) ∧ 부정취득(x) ∧ 처분일(c,a)",
+   "act": "∃ e2. 응시(e2,x) ∧ 처분일로부터2년이내(e2,a)",
+   "tgt": "수상구조사 시험",
+   "tgt_class": "proceeding",
+   "obj": "수상구조사 시험",
+   "obj_class": "proceeding",
+   "note": "제1항제1호에 따라 취소된 사람에 한함",
+   "id": "A30_8.N2",
+   "src": "L000977.A30_8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "수상구조사(x)",
+   "cond": "∃ c. 취소처분(c,x) ∧ 처분일(c,a)",
+   "act": "∃ r. 반납(r,x) ∧ 상대방(r,해양경찰청장) ∧ 내용(r,자격증) ∧ 취소일로부터15일이내(r,a)",
+   "tgt": "자격증",
+   "tgt_class": "record",
+   "obj": "자격증",
+   "obj_class": "record",
+   "note": "제1항에 따라 취소된 사람에 한함",
+   "id": "A30_8.N3",
+   "src": "L000977.A30_8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "(수난구호종사(x,k) ∨ (∃ y. 일시사용(y,k) ∧ 사용자관계(x,y)))",
+   "cond": "수난구호명령(k) ∧ ¬구조된선박등선장등(x) ∧ ¬(∃ a. 조난야기(x,a) ∧ 대상(a,k)) ∧ ¬(∃ a. 정당거부강행구조(x,a) ∧ 대상(a,k)) ∧ ¬(∃ y. 조난물건반출(x,y))",
+   "act": "지급가능(x,k)",
+   "tgt": "수난구호비용",
+   "tgt_class": "money",
+   "obj": "수난구호비용",
+   "obj_class": "money",
+   "note": "단서(각 호 예외)는 cond 의 ¬ 로 옮김; 주체 x 는 수난구호 종사자 또는 일시사용 물건의 소유자·임차인·사용인",
+   "id": "A39.N1",
+   "src": "L000977.A39.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "구조본부장(x)",
+   "cond": "해수면(i) ∧ 수난구호(i)",
+   "act": "∃ e. 편성(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 구조대(i)",
+   "tgt": "구조대",
+   "tgt_class": "body",
+   "obj": "구조대",
+   "obj_class": "body",
+   "id": "A7.N1",
+   "src": "L000977.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "구조본부장(x)",
+   "cond": "연육로연결도서(j) ∧ 발생(e,j) ∧ 응급환자(j)",
+   "act": "∃ e2. 응급처치(e2) ∧ 행위자(e2,x) ∧ 대상(e2,j)",
+   "tgt": "응급환자",
+   "tgt_class": "person",
+   "obj": "구급대",
+   "obj_class": "body",
+   "exempt": "소방관서설치도서(j)",
+   "id": "A7.N2",
+   "src": "L000977.A7.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "소방관서장(x)",
+   "cond": "내수면(i) ∧ 수난구호(i)",
+   "act": "∃ e. 편성(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 구조대(i)",
+   "tgt": "구조대",
+   "tgt_class": "body",
+   "obj": "구조대",
+   "obj_class": "body",
+   "id": "A7.N3",
+   "src": "L000977.A7.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "소방관서장(x)",
+   "cond": "내수면(j) ∧ 응급환자(j)",
+   "act": "∃ e2. 응급처치(e2) ∧ 행위자(e2,x) ∧ 대상(e2,j)",
+   "tgt": "응급환자",
+   "tgt_class": "person",
+   "obj": "구급대",
+   "obj_class": "body",
+   "id": "A7.N4",
+   "src": "L000977.A7.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "수난구호협력기관장(x)",
+   "cond": "지원(i) ∧ 필요인정(x)",
+   "act": "∃ e. 편성(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 구조대(i)",
+   "tgt": "구조대",
+   "tgt_class": "body",
+   "obj": "구조대",
+   "obj_class": "body",
+   "alt": "⊤",
+   "id": "A7.N5",
+   "src": "L000977.A7.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "구조대(x) ∨ 구급대(x)",
+   "cond": "수난구호(i) ∨ 응급처치(i)",
+   "act": "∃ e. 구비(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 인력장비조직(i)",
+   "tgt": "인력·장비 및 조직체계",
+   "tgt_class": "rule",
+   "obj": "구조대·구급대",
+   "obj_class": "body",
+   "id": "A7.N6",
+   "src": "L000977.A7.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "예인(e,x) ∧ 피예인선(e,y)",
+   "cond": "예인(e,x) ∧ 피예인선(e,y) ∧ 파손멸실(e,y) ∧ ¬ 고의중과실(e,x)",
+   "act": "¬ 민형사책임(e,x)",
+   "tgt": "민사상·형사상 책임",
+   "tgt_class": "right",
+   "obj": "예인 책임",
+   "obj_class": "act",
+   "note": "예인 조건 (제1호~제3호) 은 N1 의 cond 에 포함되지 않음 — 원문 'Each 호' 는 별도 규칙으로 처리",
+   "id": "A21.N1",
+   "src": "L000977.A21"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "z"
+   ],
+   "subject": "예인(e,x) ∧ 피예인선(e,y)",
+   "cond": "예인(e,x) ∧ 피예인선(e,y) ∧ (선장(z,y) ∨ 소유자(z,y))",
+   "act": "∃ n. 사전통지(n,x) ∧ 상대방(n,z) ∧ 대상(n,y)",
+   "tgt": "예인 사실",
+   "tgt_class": "record",
+   "obj": "예인 사전통지",
+   "obj_class": "act",
+   "note": "사전통지 의무. '그 뜻을 미리 알려주어야 한다'",
+   "id": "A21.N2",
+   "src": "L000977.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 협회(b) ∧ 회원(x,b)",
+   "cond": "⊤",
+   "act": "회원자격(x) ↔ ((선급법인(x) ∨ 공단검사원(x)) ∧ 회원희망(x)) ∨ ((수산중앙회직원(x) ∨ 한국해운조합직원(x) ∨ 해양환경공단직원(x) ∨ 선주상호보험조합직원(x) ∨ 한국선주협회직원(x)) ∧ 회원희망(x)) ∨ (해양재난구조대원(x) ∧ 회원희망(x)) ∨ (수난구호학식경험(x) ∧ 대통령령지정자(x) ∧ 회원희망(x))",
+   "tgt": "회원 자격",
+   "tgt_class": "right",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "각 호는 선택지(OR). 1호는 선급법인 또는 공단 검사원으로 세분. 4호의 대통령령 위임은 delegated 기호로 표시",
+   "id": "A28.N1",
+   "src": "L000977.A28"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "수상구조사시험(k)",
+   "cond": "∃ x. (부정응시(x,k) ∨ 부정행위자(x,k))",
+   "act": "∃ e. 시험정지(e,k) ∧ 합격무효(e,x)",
+   "tgt": "시험 합격 및 응시 자격",
+   "tgt_class": "proceeding",
+   "obj": "수상구조사시험",
+   "obj_class": "proceeding",
+   "note": "'합격을 무효로 한다' 는 처분 행위로 실현됨",
+   "id": "A30_4.N1",
+   "src": "L000977.A30_4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "사람(x)",
+   "cond": "∃ e. 시험정지(e,k) ∧ 합격무효(e,x)",
+   "act": "¬ 응시금지(x,e,k)",
+   "tgt": "수상구조사시험 응시",
+   "tgt_class": "proceeding",
+   "obj": "수상구조사시험",
+   "obj_class": "proceeding",
+   "note": "기간 2년은 처분일로부터 기산; 제1항 참조",
+   "id": "A30_4.N2",
+   "src": "L000977.A30_4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "선장(x) ∨ 기장(x)",
+   "cond": "∃ b. 조난현장부근(b) ∧ 위치(x,b) ∧ 구조요청받음(e,x) ∧ 행위자(e,x)",
+   "act": "∃ f. 구조지원(f) ∧ 행위자(f,x) ∧ 대상(f,i) ∧ 신속(f,x)",
+   "tgt": "구조 지원",
+   "tgt_class": "act",
+   "obj": "조난된 사람",
+   "obj_class": "personal_data",
+   "exempt": "⊥",
+   "note": "단서(원인제공 선박 등의 요청 없는 구조조치 의무)는 별도 처리 대상으로 issues 에 남김",
+   "id": "A18.N1",
+   "src": "L000977.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "선장(x) ∨ 기장(x)",
+   "cond": "∃ e. 구조요청받음(e,x) ∧ 행위자(e,x) ∧ 구조착수불능(a,x) ∧ 사유(i)",
+   "act": "∃ f. 알림(f) ∧ 행위자(f,x) ∧ 상대방(f,구조본부장또는소방관서장) ∧ 내용(f,i) ∧ 지체없이(a,f)",
+   "tgt": "구조 착수 불가 사유",
+   "tgt_class": "record",
+   "obj": "구조요청",
+   "obj_class": "proceeding",
+   "id": "A18.N2",
+   "src": "L000977.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "수난구호협력기관(x)",
+   "cond": "∃ b. (구조본부장(b) ∨ 소방관서장(b)) ∧ 지원요청(e) ∧ 행위자(e,b) ∧ 상대방(e,x)",
+   "act": "∃ f. 필요지원(f) ∧ 행위자(f,x) ∧ 상대방(f,b)",
+   "exempt": "∃ s. 특별한사정(s)",
+   "tgt": "지원과 협조",
+   "tgt_class": "act",
+   "obj": "수난구호활동",
+   "obj_class": "act",
+   "note": "주체 x 는 수난구호협력기관의 장으로 읽음",
+   "id": "A14.N1",
+   "src": "L000977.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "b",
+    "x",
+    "e"
+   ],
+   "subject": "구조본부장(b) ∨ 소방관서장(b)",
+   "cond": "수난구호협력기관(x)",
+   "act": "∃ e. 합동훈련교육(e) ∧ 행위자(e,b) ∧ 상대방(e,x) ∨ ∃ e. 상호연락체제(e) ∧ 행위자(e,b) ∧ 상대방(e,x)",
+   "tgt": "합동훈련·교육 또는 상호연락체제",
+   "tgt_class": "act",
+   "obj": "구조대·구급대",
+   "obj_class": "body",
+   "note": "수난구호협력기관의 장과 협의 요건을 cond 에 포함하지 않았음; 협의 사건 미선언",
+   "id": "A14.N2",
+   "src": "L000977.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "특별자치도지사(x) ∨ 시장군수구청장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구조된사람보호(e) ∧ 행위자(e,x) ∨ 습득물건관리(e) ∧ 행위자(e,x) ∨ 구호비용처리(e) ∧ 행위자(e,x) ∨ 사후처리사무(e) ∧ 행위자(e,x)",
+   "tgt": "사후처리 사무",
+   "tgt_class": "act",
+   "obj": "구조된 사람·습득물·구호비용",
+   "obj_class": "act",
+   "note": "주체가 각자인지 공동인지 불명확(any_of 로 읽음)",
+   "id": "A14.N3",
+   "src": "L000977.A14.P3"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "수난구호참여자(y) ∧ 요건충족(y) ∧ 해상구조활동(y,e)",
+   "act": "∃ f. 수당실비지급(f,y) ∧ 행위자(f,x)",
+   "tgt": "수당 및 실비",
+   "tgt_class": "money",
+   "obj": "수당실비지급",
+   "obj_class": "money",
+   "note": "지급 주체는 원문상 명시되지 않음; 지방자치단체를 시행자로 해석",
+   "id": "A30.N2",
+   "src": "L000977.A30.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "∃ c. 필요한경우(c) ∧ 관할구역(y,x) ∧ 수난구호참여자(y) ∧ 요건충족(y) ∧ 해상구조활동(y,e)",
+   "act": "∃ f. 경비일부지원(f,x) ∧ 행위자(f,x) ∧ 대상(f,y)",
+   "tgt": "참여 소요경비",
+   "tgt_class": "money",
+   "obj": "수난구호활동 경비",
+   "obj_class": "money",
+   "id": "A30.N3",
+   "src": "L000977.A30.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "수난구호참여자(y) ∧ 요건충족(y) ∧ 구조업무질병부상사망(e,y)",
+   "act": "∃ f. 치료보상기준(f) ∧ 행위자(f,x) ∧ 대상(f,y)",
+   "tgt": "치료 또는 보상금",
+   "tgt_class": "money",
+   "obj": "구조업무 질병 부상 사망",
+   "obj_class": "record",
+   "note": "mutatis: 제29조제3항부터 제7항까지 규정을 이 상황에 맞게 적용",
+   "id": "A30.N5",
+   "src": "L000977.A30.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "심해잠수사양성관리(c)",
+   "act": "∃ e. 심해잠수구조훈련센터설치(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "심해잠수구조훈련센터",
+   "tgt_class": "record",
+   "obj": "심해잠수사",
+   "obj_class": "person",
+   "id": "A30_12.N1",
+   "src": "L000977.A30_12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "심해잠수사(y) ∨ 해양수산부령잠수사(y)",
+   "act": "∃ e. 신체검사(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 심해잠수적합확인(e,y)",
+   "tgt": "신체검사",
+   "tgt_class": "proceeding",
+   "obj": "심해잠수사",
+   "obj_class": "person",
+   "id": "A30_12.N2",
+   "src": "L000977.A30_12.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "특별자치도지사(x) ∨ 시장군수구청장(x)",
+   "cond": "수난구호비용(e) ∧ 조난선장(y)",
+   "act": "∃ c. 고지(c) ∧ 행위자(c,x) ∧ 상대방(c,y) ∧ 내용(c,e)",
+   "tgt": "수난구호비용의 금액",
+   "tgt_class": "money",
+   "obj": "수난구호비용",
+   "obj_class": "money",
+   "note": "주체가 각자인지 공동인지 불명확",
+   "id": "A40.N2",
+   "src": "L000977.A40.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "m"
+   ],
+   "subject": "특별자치도지사(x) ∨ 시장군수구청장(x)",
+   "cond": "조난선장(y) ∧ 미납(y,e) ∧ 보관물건(m,y)",
+   "act": "∃ s. 공매처분(s,m) ∧ 충당(s,e)",
+   "tgt": "보관 물건",
+   "tgt_class": "record",
+   "obj": "물건",
+   "obj_class": "record",
+   "note": "대통령령으로 정하는 바에 따라",
+   "id": "A40.N4",
+   "src": "L000977.A40.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b,x)",
+   "cond": "⊤",
+   "act": "∃ e c. 목적(e,x) ∧ 내용(e,c) ∧ 조난사고로부터보호(c) ∧ 복리증진이바지(c)",
+   "tgt": "국민의 생명과 신체 및 재산",
+   "tgt_class": "personal_data",
+   "obj": "조난사고",
+   "obj_class": "proceeding",
+   "note": "목적 선언이므로 규범력 없음; 수색·구조·구난·보호에 필요한 사항 규정은 수단이며 별도 규범으로 보지 않음",
+   "id": "A1.N1",
+   "src": "L000977.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "구조본부장(x) ∨ 소방관서장(x)",
+   "cond": "수난구호필요(e,x)",
+   "act": "∃ e2 c. 전기통신업무제한요청(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,i) ∧ 내용(e2,c) ∧ 전기통신사업자(i)",
+   "tgt": "전기통신 업무",
+   "tgt_class": "measure",
+   "obj": "전기통신사업자",
+   "obj_class": "body",
+   "note": "동일 조문 내 선택 권한: 전기통신업무 제한·정지 요청 또는 방송사업자에 대한 신속방송 요청(방송요청은 별도 권한)",
+   "id": "A34.N1",
+   "src": "L000977.A34.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "기관(x)",
+   "cond": "∃ e0. 요청받음(e0,x) ∧ 행위자(e0,y)",
+   "act": "∃ e1. 응답(e1) ∧ 행위자(e1,x) ∧ 상대방(e1,y)",
+   "exempt": "∃ b. 특별사유(b)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "전기통신 또는 방송 요청",
+   "obj_class": "act",
+   "note": "제1항의 요청을 받은 기관의 장; 응답의 구체적 내용은 원문에 없음",
+   "id": "A34.N2",
+   "src": "L000977.A34.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별자치도지사(x) ∨ 시장(x) ∨ 군수(x) ∨ 구청장(x)",
+   "cond": "구조된사람(i) ∧ 인계받음(x,i)",
+   "act": "∃ e. 보호조치(e,i) ∧ 행위자(e,x) ∧ 신속(e)",
+   "tgt": "구조된 사람 보호조치",
+   "tgt_class": "person",
+   "obj": "구조된 사람",
+   "obj_class": "person",
+   "note": "제35조제2항 인계를 전제; 숙소·급식·의류·치료 등 구체 내용은 나열 예시",
+   "id": "A36.N1",
+   "src": "L000977.A36"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "특별자치도지사(x) ∨ 시장(x) ∨ 군수(x) ∨ 구청장(x)",
+   "cond": "사망자(j) ∧ 인계받음(x,j)",
+   "act": "∃ e. 안치(e,j) ∧ 행위자(e,x) ∧ 적절(e)",
+   "tgt": "사망자 안치 조치",
+   "tgt_class": "person",
+   "obj": "사망자",
+   "obj_class": "person",
+   "note": "영안실 안치는 '등 적절한 조치'의 예시",
+   "id": "A36.N2",
+   "src": "L000977.A36"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "정당한사유없음(x) ∧ 종사명령(c) ∧ 불응(x,c)",
+   "act": "⊥",
+   "tgt": "종사명령",
+   "tgt_class": "measure",
+   "obj": "수난구호업무",
+   "obj_class": "act",
+   "note": "벌칙 조문이므로 행위 자체는 제재 trigger 로 처리",
+   "id": "A45.N1",
+   "src": "L000977.A45"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A46.P1.I1",
+   "src": "L000977.A46.P1.I1",
+   "sort": "과태료",
+   "imposer": "구조본부의장 또는 소방관서장",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A9.P1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A46.P1.I2",
+   "src": "L000977.A46.P1.I2",
+   "sort": "과태료",
+   "imposer": "구조본부의장 또는 소방관서장",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A9.P5](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A46.P1.I3",
+   "src": "L000977.A46.P1.I3",
+   "sort": "과태료",
+   "imposer": "구조본부의장 또는 소방관서장",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A10](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A46.P1.I4",
+   "src": "L000977.A46.P1.I4",
+   "sort": "과태료",
+   "imposer": "구조본부의장 또는 소방관서장",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A15.P1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A46.P1.I5",
+   "src": "L000977.A46.P1.I5",
+   "sort": "과태료",
+   "imposer": "구조본부의장 또는 소방관서장",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A18.P2](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A46.P1.I6",
+   "src": "L000977.A46.P1.I6",
+   "sort": "과태료",
+   "imposer": "구조본부의장 또는 소방관서장",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A30_9.P1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A46.P1.I7",
+   "src": "L000977.A46.P1.I7",
+   "sort": "과태료",
+   "imposer": "구조본부의장 또는 소방관서장",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A30_9.P2](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A44_2",
+   "src": "L000977.A44_2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A30_5.N1](x,y) ∨ @breach[A30_5.N2](x,y)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A45",
+   "src": "L000977.A45",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ x. 사람(x)",
+   "trigger": "@breach[A45.N1](x,c)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

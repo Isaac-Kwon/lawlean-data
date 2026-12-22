@@ -1,0 +1,926 @@
+{
+ "law": "L001974",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "대학원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A3.P1",
+   "gloss": "x 는 국방대학교에 두는 대학원 조직(안전보장대학원, 국방관리대학원)"
+  },
+  {
+   "name": "직무연수부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A3.P1",
+   "gloss": "x 는 국방대학교에 두는 직무연수부"
+  },
+  {
+   "name": "교수부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A3.P2",
+   "gloss": "x 는 국방대학교의 하부조직인 교수부"
+  },
+  {
+   "name": "부서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A3.P2",
+   "gloss": "x 는 국방대학교의 하부조직으로 필요에 따라 두는 부서"
+  },
+  {
+   "name": "조직운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "각 대학원, 직무연수부 및 교수부 등의 조직ㆍ임무 및 운영 등에 필요한 사항",
+   "src": "L001974.A3.P3",
+   "gloss": "대학원·직무연수부·교수부 등의 조직·임무·운영에 관한 사항"
+  },
+  {
+   "name": "국방대학교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A4.P1",
+   "gloss": "x 는 국방대학교"
+  },
+  {
+   "name": "기본과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A4.P1",
+   "gloss": "x 는 국방대학교의 기본과정(학위를 수여하지 아니함)"
+  },
+  {
+   "name": "학위과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A4.P1",
+   "gloss": "x 는 국방대학교의 학위과정(학위를 수여함)"
+  },
+  {
+   "name": "특별과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A4.P1",
+   "gloss": "x 는 국방대학교의 특별과정"
+  },
+  {
+   "name": "국방부장관필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001974.A4.P1",
+   "phrase": "필요하다고 인정하는 경우"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A4.P1",
+   "gloss": "x 가 과정 y 를 둔다(설치한다)"
+  },
+  {
+   "name": "수업연한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A4.P2",
+   "gloss": "y 는 과정 x 의 수업연한"
+  },
+  {
+   "name": "대통령령수업연한",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A4.P2",
+   "instrument": "대통령령",
+   "what": "학위과정의 수업연한(고등교육법 제31조에 준하여)"
+  },
+  {
+   "name": "국방부장관정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A4.P2",
+   "instrument": "국방부장관 결정",
+   "what": "특별과정의 수업연한"
+  },
+  {
+   "name": "운영필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A4.P3",
+   "instrument": "대통령령",
+   "what": "기본과정 및 학위과정의 운영 등에 필요한 사항"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "입학가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A5",
+   "gloss": "x 는 국방대학교에 입학할 수 있는 사람"
+  },
+  {
+   "name": "선발됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A5",
+   "gloss": "x 는 기관 또는 단체 y 에서 선발된 사람"
+  },
+  {
+   "name": "기본과정자격",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A5.I1",
+   "instrument": "대통령령",
+   "what": "기본과정 입학 자격 요건"
+  },
+  {
+   "name": "학위과정자격",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A5.I2",
+   "instrument": "대통령령",
+   "what": "학위과정 입학 자격 요건(고등교육법 제33조 자격 충족을 전제)"
+  },
+  {
+   "name": "특별과정자격",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A5.I3",
+   "instrument": "국방부장관",
+   "what": "특별과정 입학 자격 요건"
+  },
+  {
+   "name": "고등교육법제33조자격",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000899.A33",
+   "see": "L000899.A33"
+  },
+  {
+   "name": "대통령령위임기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A5",
+   "instrument": "대통령령",
+   "what": "군·정부기관 외 입학 선발 기관 또는 단체의 지정"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "부설기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A10.P1",
+   "gloss": "x 는 국방대학교의 부설기관"
+  },
+  {
+   "name": "연구소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A10.P1",
+   "gloss": "x 는 국가안전보장문제 연구소"
+  },
+  {
+   "name": "도서관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A10.P1",
+   "gloss": "x 는 도서관"
+  },
+  {
+   "name": "조직임무운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A10.P2",
+   "instrument": "대통령령",
+   "what": "국가안전보장문제 연구소 및 도서관의 조직·임무 및 운영 등에 필요한 사항"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "징수금받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A11.P1",
+   "gloss": "x 가 사건 e 로 개인 y 에게서 수업료 등 징수금을 받는다"
+  },
+  {
+   "name": "입학자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A11.P1",
+   "gloss": "y 는 국방대학교에 입학하는 사람으로서 x 가 속한 기관·단체의 임직원이다"
+  },
+  {
+   "name": "수업료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A11.P1",
+   "gloss": "c 는 수업료 및 그 밖의 징수금"
+  },
+  {
+   "name": "징수사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A11.P2",
+   "instrument": "국방부령",
+   "what": "수업료 및 그 밖의 징수금에 관하여 필요한 사항"
+  },
+  {
+   "name": "안보정책관리학술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A1",
+   "gloss": "x 는 국가안전보장에 관련되는 안보정책ㆍ국방관리 등에 관한 학술"
+  },
+  {
+   "name": "국가안전보장업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A1",
+   "gloss": "x 는 국가안전보장에 관한 업무"
+  },
+  {
+   "name": "전문인력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A1",
+   "gloss": "x 는 국가안전보장에 관한 업무를 담당할 전문인력"
+  },
+  {
+   "name": "운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A1",
+   "gloss": "x 는 국방대학교의 운영에 관한 사항"
+  },
+  {
+   "name": "국방대학교설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A2",
+   "gloss": "사건 e 로 국방부장관 소속 하에 국방대학교가 설치된다"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "기본과정교과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A6.P1",
+   "gloss": "x 는 기본과정의 교과"
+  },
+  {
+   "name": "학위과정교과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A6.P2",
+   "gloss": "x 는 학위과정의 교과"
+  },
+  {
+   "name": "특별과정교과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A6.P3",
+   "gloss": "x 는 특별과정의 교과"
+  },
+  {
+   "name": "국가안전보장정책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A6.P1",
+   "gloss": "x 는 국가안전보장정책"
+  },
+  {
+   "name": "국가안전보장정책수립집행필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A6.P1",
+   "gloss": "x 는 국가안전보장정책의 수립ㆍ집행에 필요한 것"
+  },
+  {
+   "name": "학문적연구필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A6.P2",
+   "gloss": "x 는 국가안전보장 및 국방과학에 관한 학문적 연구에 필요한 것"
+  },
+  {
+   "name": "국방부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A6.P2",
+   "gloss": "x 는 국방부장관"
+  },
+  {
+   "name": "교육부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A6.P2",
+   "gloss": "x 는 교육부장관"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A6.P2",
+   "gloss": "x 와 y 가 협의한다"
+  },
+  {
+   "name": "교과결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A6.P2",
+   "gloss": "x 가 교과 y 를 정한다"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "두다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A8.P1",
+   "gloss": "x 가 기관 b 에 대해 직위 c 를 둔다(설치·배치)"
+  },
+  {
+   "name": "임명",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001974.A8.P3",
+   "gloss": "x 가 y 를 직위 c 에 임명한다"
+  },
+  {
+   "name": "장성급장교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P3",
+   "gloss": "x 는 장성급(將星級) 장교"
+  },
+  {
+   "name": "교수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P3",
+   "gloss": "x 는 교수"
+  },
+  {
+   "name": "총장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P1",
+   "gloss": "x 는 국방대학교 총장"
+  },
+  {
+   "name": "부총장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P1",
+   "gloss": "x 는 국방대학교 부총장"
+  },
+  {
+   "name": "대학원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P1",
+   "gloss": "x 는 대학원장"
+  },
+  {
+   "name": "교수부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P1",
+   "gloss": "x 는 교수부장"
+  },
+  {
+   "name": "직무연수부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P1",
+   "gloss": "x 는 직무연수부장"
+  },
+  {
+   "name": "제청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A8.P3",
+   "gloss": "x 가 사건 e 에서 y 에 대해 임명을 제청한다"
+  },
+  {
+   "name": "임기2년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P4",
+   "gloss": "x 의 임기는 2년이다"
+  },
+  {
+   "name": "장성급임명예외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P4",
+   "gloss": "x 는 장성급 장교를 부총장·대학원장·교수부장으로 임명하는 경우이다"
+  },
+  {
+   "name": "교수등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001974.A8.P2",
+   "params": [
+    "x"
+   ],
+   "def": "교수(x) ∨ 부교수(x) ∨ 조교수(x)",
+   "gloss": "교수등"
+  },
+  {
+   "name": "부교수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P2",
+   "gloss": "x 는 부교수"
+  },
+  {
+   "name": "조교수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P2",
+   "gloss": "x 는 조교수"
+  },
+  {
+   "name": "필요공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A8.P2",
+   "gloss": "x 는 국방대학교에 필요한 공무원"
+  },
+  {
+   "name": "직무연수부장임명사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001974.A8.P5",
+   "instrument": "대통령령",
+   "what": "직무연수부장의 임명 및 임기 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "학위과정이수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A4.P1",
+   "gloss": "x 가 학위과정 p 를 마침"
+  },
+  {
+   "name": "학위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001974.A7",
+   "gloss": "l 은 학위"
+  },
+  {
+   "name": "학위수여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A7",
+   "gloss": "사건 e 로 x 가 학위 l 을 수여함"
+  },
+  {
+   "name": "학위등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A7",
+   "gloss": "사건 e 로 학위 l 을 등록함"
+  },
+  {
+   "name": "학위종류결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001974.A7",
+   "gloss": "사건 e 로 x 가 학위의 종류를 정함"
+  },
+  {
+   "name": "고등교육법제35조적용",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001974.A7",
+   "see": "L000899.A35",
+   "gloss": "사건 e 의 학위 수여가 고등교육법 제35조에 따른 것임 (외부 참조)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국방대학교(x)",
+   "cond": "⊤",
+   "act": "∃ d. 대학원(d) ∧ 대상(e,d) ∧ 행위자(e,x)",
+   "tgt": "안전보장대학원, 국방관리대학원 및 직무연수부",
+   "tgt_class": "body",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "note": "두다 = 설치하여 존재하게 함(자동 효과)",
+   "id": "A3.N1",
+   "src": "L001974.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국방대학교(x)",
+   "cond": "⊤",
+   "act": "∃ f. 교수부(f) ∧ 대상(e,f) ∧ 행위자(e,x) ∧ 하부조직(f,x)",
+   "tgt": "교수부와 그 밖에 필요한 부서",
+   "tgt_class": "body",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "note": "하부조직 관계로 둠; 부서의 범위는 원문상 '필요한 부서'로 불확정",
+   "id": "A3.N2",
+   "src": "L001974.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "국방부장관필요인정(x)",
+   "act": "특별과정(y) ∧ 설치(x,y)",
+   "tgt": "특별과정",
+   "tgt_class": "act",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "note": "국방부장관 주체 권한(power); 허용 표현 '둘 수 있다'",
+   "id": "A4.N1",
+   "src": "L001974.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "기본과정(y)",
+   "act": "수업연한(y,1년)",
+   "tgt": "기본과정의 수업연한",
+   "tgt_class": "act",
+   "obj": "기본과정",
+   "obj_class": "act",
+   "note": "자동 효과로 수업연한 1년 확정",
+   "id": "A4.N2",
+   "src": "L001974.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "특별과정(y)",
+   "act": "국방부장관정함(y)",
+   "tgt": "특별과정의 수업연한",
+   "tgt_class": "measure",
+   "obj": "특별과정",
+   "obj_class": "act",
+   "note": "국방부장관이 정하는 것: 내용을 위임받은 결정",
+   "id": "A4.N4",
+   "src": "L001974.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "∃ y. 선발됨(x,y) ∧ (군(y) ∨ 기관(y) ∨ 대통령령위임기관(y))",
+   "act": "입학가능(x) ∧ (기본과정(x) → 기본과정자격(x)) ∧ (학위과정(x) → 고등교육법제33조자격(x) ∧ 학위과정자격(x)) ∧ (특별과정(x) → 특별과정자격(x))",
+   "tgt": "국방대학교 입학",
+   "tgt_class": "proceeding",
+   "obj": "입학자격",
+   "obj_class": "act",
+   "note": "각 호의 구분에 따른 사람으로 한다는 것을 이 조건부 술어로 옮김. 군 정의 술어는 어휘에 없어 '군(y)' 을 사용하므로 확인 필요",
+   "id": "A5.N1",
+   "src": "L001974.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국방대학교(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 부설기관(y)",
+   "tgt": "도서관",
+   "tgt_class": "record",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "note": "연구소·도서관을 부설기관으로 둔다는 자동 효과 조항",
+   "id": "A10.N1",
+   "src": "L001974.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "총장(x)",
+   "cond": "기관단체임직원(y) ∧ 입학자(y)",
+   "act": "∃ e c. 징수금받다(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 수업료(c)",
+   "tgt": "수업료 및 그 밖의 징수금",
+   "tgt_class": "money",
+   "obj": "수업료",
+   "obj_class": "money",
+   "note": "대통령령으로 정하는 기관 또는 단체의 임직원에 대한 제한은 하위법령 위임으로, 조건 원자 기관단체임직원은 미정의 prim 으로 둔다",
+   "id": "A11.N1",
+   "src": "L001974.A11.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 도모(e) ∧ 행위자(e,x) ∧ 내용(e,x) ∧ 안보정책관리학술(x)",
+   "tgt": "안보정책관리학술",
+   "tgt_class": "act",
+   "obj": "안보정책관리학술",
+   "obj_class": "act",
+   "note": "이 법의 목적 선언; 도모·교육·연구·분석·발전 모두 포괄",
+   "id": "A1.N1",
+   "src": "L001974.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 국방대학교설치(e,국방대학교) ∧ 행위자(e,x)",
+   "tgt": "국방대학교",
+   "tgt_class": "body",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "id": "A2.N1",
+   "src": "L001974.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "c"
+   ],
+   "subject": "기본과정교과(c)",
+   "cond": "⊤",
+   "act": "국가안전보장정책수립집행필요(c)",
+   "tgt": "교과",
+   "tgt_class": "record",
+   "obj": "교과",
+   "obj_class": "record",
+   "note": "기본과정 교과의 내용 자격 규정",
+   "id": "A6.N1",
+   "src": "L001974.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "c",
+    "x",
+    "y"
+   ],
+   "subject": "학위과정교과(c)",
+   "cond": "⊤",
+   "act": "학문적연구필요(c) ∧ ∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 국방부장관(x) ∧ 교육부장관(y) ∧ 교과결정(e,c)",
+   "tgt": "교과",
+   "tgt_class": "record",
+   "obj": "교과",
+   "obj_class": "record",
+   "note": "학위과정 교과의 결정 권한 및 협의 절차",
+   "id": "A6.N2",
+   "src": "L001974.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "c",
+    "x"
+   ],
+   "subject": "특별과정교과(c)",
+   "cond": "⊤",
+   "act": "국방부장관(x) ∧ 교과결정(x,c)",
+   "tgt": "교과",
+   "tgt_class": "record",
+   "obj": "교과",
+   "obj_class": "record",
+   "note": "특별과정 교과의 결정 권한",
+   "id": "A6.N3",
+   "src": "L001974.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "총장(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 두다(e,b,c)",
+   "tgt": "총장 1명",
+   "tgt_class": "body",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "id": "A8.N1",
+   "src": "L001974.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "총장(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 두다(e,b,c)",
+   "tgt": "교수부장 1명",
+   "tgt_class": "body",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "id": "A8.N2",
+   "src": "L001974.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "총장(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 두다(e,b,c)",
+   "tgt": "교수등과 필요한 공무원",
+   "tgt_class": "body",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "id": "A8.N3",
+   "src": "L001974.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "장성급장교(y) ∧ 제청(e,x,y)",
+   "act": "∃ e. 임명(e,대통령,y,총장)",
+   "tgt": "총장",
+   "tgt_class": "body",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "id": "A8.N4",
+   "src": "L001974.A8.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "(장성급장교(y) ∨ 교수(y)) ∧ ¬(교수(y) ∧ 교수부장(y))",
+   "act": "∃ e. 임명(e,x,y,부총장)",
+   "tgt": "부총장·대학원장·교수부장",
+   "tgt_class": "body",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "exempt": "¬(교수(y)) ∨ ⊤",
+   "id": "A8.N5",
+   "src": "L001974.A8.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "임기2년(x)",
+   "tgt": "부총장·대학원장·교수부장의 임기",
+   "tgt_class": "record",
+   "obj": "국방대학교",
+   "obj_class": "body",
+   "exempt": "장성급임명예외(x)",
+   "id": "A8.N6",
+   "src": "L001974.A8.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "p",
+    "l",
+    "e"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "∃ p. 학위과정이수(p,p) ∧ 학위(l)",
+   "act": "∃ e. 학위수여(e,x) ∧ 행위자(e,x) ∧ 대상(e,l) ∧ 고등교육법제35조적용(e,l)",
+   "tgt": "학위",
+   "tgt_class": "record",
+   "obj": "학위",
+   "obj_class": "record",
+   "note": "주체 '학위과정을 마친 사람'은 조건 학위과정이수 로 옮겼고, 수여의 행위자는 국방부장관 문맥으로 둔다. 학위종류결정 은 슬롯 N1 의 위임성 판정을 따르지 않은 채 조문 범위 밖의 결정으로 두지 않음.",
+   "id": "A7.N1",
+   "src": "L001974.A7"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

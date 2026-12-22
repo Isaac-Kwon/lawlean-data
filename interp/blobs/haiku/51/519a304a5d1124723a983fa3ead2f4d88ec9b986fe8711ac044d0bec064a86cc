@@ -1,0 +1,949 @@
+{
+ "law": "L001129",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "책임자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A5_2.P1",
+   "gloss": "x 는 수사자료표의 보존ㆍ관리 책임자"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5_2.P1",
+   "gloss": "사건 e 에서 행위자가 대상(개체)을 책임자로 지정한다"
+  },
+  {
+   "name": "구분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5_2.P2",
+   "gloss": "사건 e 에서 행위자가 수사자료표를 두 종류 자료로 구분한다"
+  },
+  {
+   "name": "전산입력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5_2.P2",
+   "gloss": "사건 e 에서 행위자가 자료를 전산입력한다"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5_2.P2",
+   "gloss": "사건 e 에서 행위자가 대상 자료를 관리한다"
+  },
+  {
+   "name": "회보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5_2.P3",
+   "gloss": "사건 e 에서 행위자가 조회에 대해 회보한다"
+  },
+  {
+   "name": "밝힘",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5_2.P3",
+   "gloss": "사건 e 에서 행위자가 내용을 구체적으로 밝힌다"
+  },
+  {
+   "name": "조회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5_2.P3",
+   "gloss": "사건 k 는 범죄경력조회 또는 수사경력조회다"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "구류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 구류"
+  },
+  {
+   "name": "과료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 과료"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "실효",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7",
+   "gloss": "c 는 사건 k 로 형이 실효되는 것"
+  },
+  {
+   "name": "형받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7",
+   "gloss": "x 가 형 c 를 받는 것"
+  },
+  {
+   "name": "집행종료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7",
+   "gloss": "형 c 의 집행을 종료하는 것"
+  },
+  {
+   "name": "집행면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7",
+   "gloss": "형 c 의 집행이 면제되는 것"
+  },
+  {
+   "name": "경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7",
+   "gloss": "기간 g 이 시점 t 에 경과하는 것"
+  },
+  {
+   "name": "구분기간",
+   "arity": 3,
+   "kind": "def",
+   "src": "L001129.A7.P1",
+   "params": [
+    "c",
+    "g",
+    "i"
+   ],
+   "def": "기간(g) ∧ 형(c) ∧ 종류(i)"
+  },
+  {
+   "name": "효력상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7.P2",
+   "gloss": "판결 선고 c 의 효력이 상실되는 것"
+  },
+  {
+   "name": "최중형",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7.P2",
+   "gloss": "형 c 가 판결 중 가장 무거운 형인 것"
+  },
+  {
+   "name": "같은종류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7.P2",
+   "gloss": "형 c 와 d 가 같은 종류로 보는 것"
+  },
+  {
+   "name": "형기합산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A7.P2",
+   "gloss": "형기 c 를 d 와 합산하는 것"
+  },
+  {
+   "name": "자격정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 자격정지"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "수형인",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001129.A2.I1",
+   "gloss": "x 는 형법 제41조의 형을 받은 자",
+   "params": [
+    "x"
+   ],
+   "def": "형선고(x)"
+  },
+  {
+   "name": "수형인명부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A2.I2",
+   "gloss": "x 는 자격정지 이상의 형을 받은 수형인을 기재한 명부(공소청·군검찰부 관리)"
+  },
+  {
+   "name": "기재",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001129.A3",
+   "gloss": "e 는 사건 명부 i 에 수형인 y 를 기재하는 행위"
+  },
+  {
+   "name": "형선고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A3",
+   "gloss": "재판 r 이 개인 x 에게 형 f 를 선고함"
+  },
+  {
+   "name": "재판확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A3",
+   "gloss": "재판 r 이 확정됨"
+  },
+  {
+   "name": "자격정지이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A3",
+   "gloss": "형 f 가 자격정지 이상임"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001129.A3",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 에서 사건 e 까지 지체 없이"
+  },
+  {
+   "name": "지방공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A3",
+   "gloss": "x 는 지방공소청 또는 그 지청, 보통검찰부"
+  },
+  {
+   "name": "사면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A79",
+   "gloss": "x 는 사면·감형·복권"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "집행유예",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A62",
+   "gloss": "x 는 형의 집행유예"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A451",
+   "gloss": "x 는 재심"
+  },
+  {
+   "name": "형선고받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A2.I1",
+   "gloss": "x 는 형을 선고받았다"
+  },
+  {
+   "name": "수형인명표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A2.I3",
+   "gloss": "x 는 수형인명표 (수형인의 등록기준지 관서에서 관리하는 명표)"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A4.P1",
+   "gloss": "e 는 명표 c 를 작성하는 사건"
+  },
+  {
+   "name": "등록기준지관서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A4.P1",
+   "gloss": "x 는 수형인의 등록기준지 시·구·읍·면 사무소"
+  },
+  {
+   "name": "공소청관서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A4.P1",
+   "gloss": "x 는 지방공소청·그 지청·보통검찰부 중 하나"
+  },
+  {
+   "name": "집행유예실효취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A4.P2.I1",
+   "gloss": "x 는 형의 집행유예가 실효되거나 취소된 사실"
+  },
+  {
+   "name": "집행유예기간경과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A4.P2.I2",
+   "gloss": "x 는 형의 집행유예기간이 경과한 사실"
+  },
+  {
+   "name": "형실효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A4.P2.I3",
+   "gloss": "x 는 제7조 또는 형법 제81조에 따라 형이 실효된 사실"
+  },
+  {
+   "name": "사면감형복권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A4.P2.I4",
+   "gloss": "x 는 사면·감형·복권이 있었던 사실"
+  },
+  {
+   "name": "재심재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A4.P2.I5",
+   "gloss": "x 는 재심 개시 결정에 따라 다시 재판한 사실"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A4.P2",
+   "gloss": "e 는 사실 c 를 관서에 알리는 사건"
+  },
+  {
+   "name": "송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A4.P1",
+   "gloss": "e 는 명표 c 를 관서에 보내는 사건"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "사법경찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관"
+  },
+  {
+   "name": "피의자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A200",
+   "gloss": "x 는 사건 y 의 피의자"
+  },
+  {
+   "name": "고소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A223",
+   "gloss": "x 는 고소 (피해자 등의 범죄사실 신고와 소추 요구)"
+  },
+  {
+   "name": "고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A234",
+   "gloss": "x 는 고발"
+  },
+  {
+   "name": "수사자료표작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5.P1",
+   "gloss": "사건 e 로 개체 y(피의자) 에 대한 수사자료표 작성"
+  },
+  {
+   "name": "수사자료표송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5.P1",
+   "gloss": "사건 e 로 수사자료표 y 를 경찰청에 송부"
+  },
+  {
+   "name": "즉결심판대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A5.P1.I1",
+   "gloss": "x 는 즉결심판 대상자"
+  },
+  {
+   "name": "불송치사건피의자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A5.P1.I2",
+   "gloss": "x 는 사법경찰관 y 가 수리한 고소·고발 사건 중 불송치결정 사유에 해당하는 사건의 피의자"
+  },
+  {
+   "name": "수사자료표",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001129.A2.I4",
+   "see": "L001129.A2.I4",
+   "gloss": "수사자료표 (정의어)"
+  },
+  {
+   "name": "경찰청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A5.P1",
+   "gloss": "x 는 경찰청"
+  },
+  {
+   "name": "수사자료표범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001129.A5.P2",
+   "instrument": "대통령령",
+   "what": "수사자료표를 작성할 사법경찰관의 범위"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "해당란",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A8.P1",
+   "gloss": "c 는 수형인명부 i 의 해당란"
+  },
+  {
+   "name": "삭제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A8.P1",
+   "gloss": "사건 e 로 대상 c 를 삭제한다"
+  },
+  {
+   "name": "폐기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A8.P1",
+   "gloss": "사건 e 로 대상 c 를 폐기한다"
+  },
+  {
+   "name": "자격정지기간경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A8.P1.I3",
+   "gloss": "형 f 의 자격정지기간이 시점 t 에 경과하였다"
+  },
+  {
+   "name": "사면효력상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A8.P1.I4",
+   "gloss": "사면·복권 g 가 형 f 의 선고 효력을 상실하게 한다"
+  },
+  {
+   "name": "삭제방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "수형인명부 해당란 삭제 방법 등",
+   "src": "L001129.A8.P2"
+  },
+  {
+   "name": "목적선언",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A1",
+   "gloss": "x 는 이 법의 목적 선언"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "요청가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001129.A8_3.P1",
+   "gloss": "x 는 전과기록이나 수사경력자료의 보관·관리 또는 조회와 관련된 업무이다"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A8_3.P1",
+   "gloss": "기관 y 가 전과기록이나 수사경력자료의 보관·관리 또는 조회 업무를 담당한다"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001129.A8_3.P1",
+   "phrase": "특별한 사유"
+  },
+  {
+   "name": "제출요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001129.A8_3.P1",
+   "gloss": "사건 e 에서 행위자 x 가 상대방 y 에게 관련 자료의 제출을 요청한다"
+  },
+  {
+   "name": "제출응대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A8_3.P1",
+   "gloss": "사건 e 에서 기관의 장이 제출 요청에 따라 자료를 제출한다"
+  },
+  {
+   "name": "제출받음",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001129.A8_3.P2",
+   "gloss": "사건 e 에서 법무부장관 x 가 기관 y 로부터 제1항에 따라 자료를 제출받는다"
+  },
+  {
+   "name": "시정필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001129.A8_3.P2",
+   "phrase": "개선이나 시정이 필요한 사항"
+  },
+  {
+   "name": "시정요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001129.A8_3.P2",
+   "gloss": "사건 e 에서 법무부장관 x 가 기관의 장 y 에게 시정 등 필요한 조치를 할 것을 요구한다"
+  },
+  {
+   "name": "기관의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001129.A8_3.P1",
+   "gloss": "y 는 기관 b 의 장이다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "경찰청장(x)",
+   "cond": "⊤",
+   "act": "∃ e b. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 책임자(b)",
+   "tgt": "책임자",
+   "tgt_class": "body",
+   "obj": "수사자료표",
+   "obj_class": "record",
+   "note": "보존ㆍ관리 목적 한정은 대상 술어의 의미에 포함",
+   "id": "A5_2.N1",
+   "src": "L001129.A5_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "경찰청장(x)",
+   "cond": "수사자료표(t)",
+   "act": "∃ e c. 구분(e) ∧ 행위자(e,x) ∧ 대상(e,t) ∧ 내용(e,c) ∧ ∃ e2. 전산입력(e2) ∧ 행위자(e2,x) ∧ 대상(e2,c) ∧ 관리(e2)",
+   "tgt": "수사자료표",
+   "tgt_class": "record",
+   "obj": "수사자료표",
+   "obj_class": "record",
+   "note": "구분 후 전산입력·관리를 연쇄로 기술",
+   "id": "A5_2.N2",
+   "src": "L001129.A5_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e0",
+    "y"
+   ],
+   "subject": "경찰청장(x)",
+   "cond": "∃ k0. 조회(k0) ∧ 대상(k0,k) ∧ 회보사건(e0,k)",
+   "act": "∃ e p. 밝힘(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 내용(e,y) ∧ 용도(y) ∧ 작성자조회자(y)",
+   "tgt": "조회 회보 내용",
+   "tgt_class": "record",
+   "obj": "범죄경력조회 또는 수사경력조회",
+   "obj_class": "proceeding",
+   "note": "회보 사건 e0 과 세부 항목은 원문 나열 그대로",
+   "id": "A5_2.N3",
+   "src": "L001129.A5_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c",
+    "g",
+    "t"
+   ],
+   "subject": "수형인(x)",
+   "cond": "형(c) ∧ 받다(x,c) ∧ ¬형받다(x,c) ∧ 집행종료(c) ∧ 집행면제(c) ∧ 구분기간(c,g,i) ∧ 경과(g,t)",
+   "act": "실효(c,t)",
+   "tgt": "형",
+   "tgt_class": "measure",
+   "obj": "형의 실효",
+   "obj_class": "act",
+   "exempt": "구류(c) ∨ 과료(c)",
+   "note": "단서: 구류·과료는 집행 종료 또는 면제 시 즉시 실효",
+   "id": "A7.N1",
+   "src": "L001129.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c",
+    "k",
+    "g",
+    "t"
+   ],
+   "subject": "수형인(x)",
+   "cond": "판결(k) ∧ 선고(k,c) ∧ 최중형(c) ∧ 집행면제(c) ∧ 경과(g,t)",
+   "act": "효력상실(k,t)",
+   "tgt": "형의 선고",
+   "tgt_class": "record",
+   "obj": "형의 선고",
+   "obj_class": "act",
+   "note": "단서: 징역·금고는 같은 종류로 보고 형기 합산",
+   "id": "A7.N2",
+   "src": "L001129.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "f",
+    "y",
+    "i",
+    "e"
+   ],
+   "subject": "지방공소청(x)",
+   "cond": "재판(r) ∧ 재판확정(r) ∧ 형선고(r,y) ∧ 형(f) ∧ 자격정지이상(f) ∧ 형선고(y,f)",
+   "act": "∃ c. 수형인명부(i) ∧ 기재(e,x,i) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c) ∧ 지체없이(r,e)",
+   "tgt": "수형인",
+   "tgt_class": "person",
+   "obj": "수형인명부",
+   "obj_class": "record",
+   "note": "재판 확정 시점과 기재 사건 e 사이의 결속 및 명부 i 의 특정은 암묵적",
+   "id": "A3.N1",
+   "src": "L001129.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공소청관서(x)",
+   "cond": "∃ e. 작성(e,i) ∧ 행위자(e,x) ∧ 수형인명표(i) ∧ 자격정지이상(i)",
+   "act": "∃ e c. 송부(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ m. 등록기준지관서(m) ∧ 상대방(e,m)",
+   "tgt": "수형인명표",
+   "tgt_class": "record",
+   "obj": "수형인명표",
+   "obj_class": "record",
+   "note": "송부 사건을 e 로 표기; 대상 결속은 암묵적",
+   "id": "A4.N1",
+   "src": "L001129.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "공소청관서(x)",
+   "cond": "∃ e. 작성(e,i) ∧ 행위자(e,x) ∧ 수형인명표(i) ∧ (집행유예실효취소(k) ∨ 집행유예기간경과(k) ∨ 형실효(k) ∨ 사면감형복권(k) ∨ 재심재판(k))",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,k) ∧ ∃ m. 송부관서(m) ∧ 상대방(e,m) ∧ 송부(m,i)",
+   "tgt": "실효·취소·경과·사면 등 사실",
+   "tgt_class": "record",
+   "obj": "수형인명표",
+   "obj_class": "record",
+   "note": "각 호 사실은 k 로 묶음; 송부관서 m 은 송부 사건의 상대방",
+   "id": "A4.N2",
+   "src": "L001129.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "사법경찰관(x)",
+   "cond": "피의자(i,x) ∧ ¬즉결심판대상(i) ∧ ¬(∃ j. 불송치사건피의자(i,j))",
+   "act": "∃ e. 수사자료표작성(e,i) ∧ 행위자(e,x) ∧ ∃ b. 경찰청(b) ∧ 상대방(e,b) ∧ 수사자료표송부(e,i)",
+   "tgt": "수사자료표",
+   "tgt_class": "record",
+   "obj": "수사자료표",
+   "obj_class": "record",
+   "exempt": "즉결심판대상(i) ∨ ∃ j. 불송치사건피의자(i,j)",
+   "note": "단서는 두 호 각각 별개 면제이나 여기서는 하나의 exempt 로 묶음; 송부 대상 경찰청 기관성 및 '피의자' 결속 관계는 암묵적",
+   "id": "A5.N1",
+   "src": "L001129.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "f"
+   ],
+   "subject": "수형인명부관리자(x)",
+   "cond": "수형인명부(i) ∧ 해당란(c,i) ∧ (실효(f) ∨ (집행유예기간경과(f,t) ∨ 자격정지기간경과(f,t) ∨ ∃ g. 사면효력상실(g,f)))",
+   "act": "∃ e. 삭제(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "수형인명부의 해당란",
+   "tgt_class": "record",
+   "obj": "수형인명부",
+   "obj_class": "record",
+   "note": "조건 안의 '경과한 때'는 기간 경과 시점을 가리키며 시점 t 는 암묵 결속; 제1항 각 호 나열은 선택적 조건들의 OR",
+   "id": "A8.N1",
+   "src": "L001129.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "m"
+   ],
+   "subject": "수형인명부관리자(x)",
+   "cond": "수형인명표(m) ∧ 수형인(s) ∧ 관리(x,m) ∧ (실효(f) ∨ (집행유예기간경과(f,t) ∨ 자격정지기간경과(f,t) ∨ ∃ g. 사면효력상실(g,f)))",
+   "act": "∃ e. 폐기(e) ∧ 행위자(e,x) ∧ 대상(e,m)",
+   "tgt": "수형인명표",
+   "tgt_class": "record",
+   "obj": "수형인명표",
+   "obj_class": "record",
+   "note": "수형인명표의 관리주체는 원문에 명시되지 않아 '관리(x,m)' 는 암묵 결속",
+   "id": "A8.N2",
+   "src": "L001129.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적선언(x)",
+   "tgt": "사회복귀 보장",
+   "tgt_class": "act",
+   "obj": "전과기록",
+   "obj_class": "record",
+   "note": "선언 조문. 전과기록·수사경력자료 관리 기준과 형의 실효 기준을 정하는 목적을 밝힘",
+   "id": "A1.N1",
+   "src": "L001129.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "∃ y. 요청가능(y) ∧ 업무관련(b,y) ∧ 특별사유(x)",
+   "act": "∃ e. 제출요청(e,x,b) ∧ 대상(e,b)",
+   "tgt": "관련 자료",
+   "tgt_class": "record",
+   "obj": "전과기록·수사경력자료",
+   "obj_class": "record",
+   "note": "'필요하다고 인정하면'을 조건으로 옮김. 기관 b 는 자료 보관·관리·조회 업무를 담당하는 기관",
+   "id": "A8_3.N1",
+   "src": "L001129.A8_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "x",
+    "b"
+   ],
+   "subject": "∃ b. 기관의장(y,b)",
+   "cond": "∃ e1. 제출요청(e1,x,b) ∧ 상대방(e1,y) ∧ ¬ 특별사유(x)",
+   "act": "∃ e. 제출응대(e) ∧ 행위자(e,y) ∧ 상대방(e,x)",
+   "tgt": "요청에 따름",
+   "tgt_class": "act",
+   "obj": "자료 제출 요청",
+   "obj_class": "proceeding",
+   "note": "'이 경우'는 요청 사건으로 옮김",
+   "id": "A8_3.N2",
+   "src": "L001129.A8_3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "∃ e0. 제출받음(e0,x,y) ∧ 시정필요(y)",
+   "act": "∃ e. 시정요구(e,x,y) ∧ 대상(e,y)",
+   "tgt": "시정 등 필요한 조치",
+   "tgt_class": "measure",
+   "obj": "자료 검토 결과 시정 사항",
+   "obj_class": "record",
+   "id": "A8_3.N3",
+   "src": "L001129.A8_3.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

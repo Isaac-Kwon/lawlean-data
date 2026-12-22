@@ -1,0 +1,2357 @@
+{
+ "law": "L012235",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "소유권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 소유권"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "사전심의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A9.P1",
+   "gloss": "x 는 제12조 각 호 위원회의 전부 또는 일부 심의를 신청 전에 받는 절차(사전심의)"
+  },
+  {
+   "name": "사전심의신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A9.P1",
+   "gloss": "e 는 개체 x 가 사전심의를 토지이용 인ㆍ허가권자에게 신청하는 사건"
+  },
+  {
+   "name": "위원회심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A12",
+   "gloss": "e 는 위원회 심의를 완료하는 사건, 대상 c 는 심의 대상 신청"
+  },
+  {
+   "name": "심의완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A9.P2",
+   "gloss": "e 는 사전심의 또는 협의 요청에 따른 위원회 심의를 완료하는 사건"
+  },
+  {
+   "name": "심의생략",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A9.P4",
+   "gloss": "e 는 제2항 사전심의를 거친 신청에 대해 위원회 심의 일부 또는 전부를 생략하는 사건"
+  },
+  {
+   "name": "사전심의효력상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A9.P5",
+   "gloss": "x 사전심의는 대통령령 사유에 따라 효력을 상실한다"
+  },
+  {
+   "name": "재신청금지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A9.P5",
+   "gloss": "e 는 불허가 또는 승인 불가 판단을 받은 사전심의를 동일 내용으로 재신청하지 않는 사건"
+  },
+  {
+   "name": "서류제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A9.P6",
+   "gloss": "e 는 사전심의 결과 통보 후 2년 이내 토지이용 인ㆍ허가 서류를 갖추어 신청하는 사건"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A9.P7",
+   "gloss": "e 는 사전심의 신청 현황 또는 심의 결과를 토지 소유자에게 알리는 사건"
+  },
+  {
+   "name": "신청접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A9.P7",
+   "gloss": "a 는 사전심의 신청을 접수한 시점"
+  },
+  {
+   "name": "심의완료일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A9.P7",
+   "gloss": "a 는 심의 완료 시점"
+  },
+  {
+   "name": "사전심의위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사전심의 신청 대상ㆍ절차ㆍ서류 및 결과 통보 등에 필요한 사항"
+  },
+  {
+   "name": "사전심의효력상실사유",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사전심의를 거친 내용과 다른 내용의 토지이용 인ㆍ허가 신청 등 효력 상실 사유"
+  },
+  {
+   "name": "지체없이신청",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L012235.A9.P6"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "관련위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A6.P1",
+   "gloss": "x 는 토지이용 인ㆍ허가 관련 위원회"
+  },
+  {
+   "name": "운영지침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A6.P1",
+   "gloss": "x 는 토지이용 인ㆍ허가 관련 위원회의 운영지침 등"
+  },
+  {
+   "name": "세부운영기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A6.P2",
+   "gloss": "x 는 운영지침 등을 반영한 세부 운영기준"
+  },
+  {
+   "name": "소관중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A6.P1",
+   "gloss": "x 는 제3조 각 호의 법률을 소관하는 중앙행정기관의 장"
+  },
+  {
+   "name": "소관지방자치장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A6.P2",
+   "gloss": "x 는 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "관련법률",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A6.P1",
+   "gloss": "x 는 y 를 소관하는 법률 (제3조 각 호)"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012235.A6.P3",
+   "instrument": "대통령령",
+   "what": "관련 위원회의 운영지침 및 세부 운영기준 등에 필요한 사항",
+   "gloss": "운영지침 및 세부 운영기준 등에 필요한 사항"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "토지이용인허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235",
+   "gloss": "x 는 토지이용 인ㆍ허가 (제3조 각 호의 허가ㆍ승인)"
+  },
+  {
+   "name": "신청에따른절차",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A3",
+   "gloss": "c 는 사건 e 로 신청된 토지이용 인ㆍ허가 절차"
+  },
+  {
+   "name": "적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A3",
+   "gloss": "x 는 이 법이 적용되는 토지이용 인ㆍ허가 신청"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A7.P1",
+   "gloss": "x 가 사건 e 로 실적·성과를 보고한다"
+  },
+  {
+   "name": "보고주기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A7.P1",
+   "gloss": "사건 e 가 2년마다 이루어진다"
+  },
+  {
+   "name": "토지이용인허가권자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012235.A2.I3",
+   "params": [
+    "x"
+   ],
+   "def": "행정기관장(x)"
+  },
+  {
+   "name": "실적성과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A7.P1.I1",
+   "gloss": "c 는 토지이용 인허가의 실적과 성과 항목"
+  },
+  {
+   "name": "평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A7.P2",
+   "gloss": "x 가 사건 e 로 보고받은 내용을 평가한다"
+  },
+  {
+   "name": "포상지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A7.P2",
+   "gloss": "x 가 평가 결과에 따라 포상 또는 차등적 지원을 한다"
+  },
+  {
+   "name": "위임정하기",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L012235.A7.P3",
+   "instrument": "대통령령",
+   "what": "보고 방법·절차, 평가, 포상 등에 필요한 사항"
+  },
+  {
+   "name": "국토교통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A7.P1",
+   "gloss": "x 는 국토교통부장관"
+  },
+  {
+   "name": "산업통상부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A7.P1",
+   "gloss": "x 는 산업통상부장관"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "합동조정회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "x 는 관계 기관 간 이견을 조정하기 위한 합동조정회의"
+  },
+  {
+   "name": "이견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "x 는 관계 기관 간 의견 불일치(이견)"
+  },
+  {
+   "name": "조정신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "사건 e 는 개체 x 가 조정을 신청하는 행위"
+  },
+  {
+   "name": "민간전문가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "x 는 합동조정회의에 참석할 관련 민간전문가"
+  },
+  {
+   "name": "통지사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "c 는 회의 일시·장소 및 안건을 포함하는 통지 내용"
+  },
+  {
+   "name": "지연의결",
+   "arity": 1,
+   "kind": "ot",
+   "arity_note": "1",
+   "phrase": "제11조 기간을 초과하여 의사결정이 지연",
+   "src": "L012235.A13",
+   "gloss": "x 는 제11조에서 정한 기간을 초과하여 의사결정이 지연되고 있는 상태"
+  },
+  {
+   "name": "관계행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "x 는 관계 행정기관"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "x 는 관계 행정기관의 장"
+  },
+  {
+   "name": "소집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "사건 e 는 개체 x 가 합동조정회의를 소집하려는 행위"
+  },
+  {
+   "name": "개최",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "사건 e 는 개체 x 가 회의를 개최하는 행위"
+  },
+  {
+   "name": "참석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "사건 e 는 개체 y 가 회의에 참석하는 행위"
+  },
+  {
+   "name": "의견제시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "사건 e 는 개체 y 가 의견을 제시하는 행위"
+  },
+  {
+   "name": "수용간주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "x 는 이견 없이 조정 결과를 수용하는 것으로 간주되는 관계 행정기관"
+  },
+  {
+   "name": "조정결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "x 는 합동조정회의의 조정 결과"
+  },
+  {
+   "name": "회의일정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A13",
+   "gloss": "x 는 회의 개최 일시·장소"
+  },
+  {
+   "name": "5일전",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "회의 개최 5일 전까지",
+   "src": "L012235.A13",
+   "gloss": "사건 a 는 사건 e 보다 5일 이전에 있다"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "합동조정회의 개최의 방법 및 그 밖의 경우",
+   "src": "L012235.A13",
+   "gloss": "대통령령으로 정하는 바에 따르는 위임 사항"
+  },
+  {
+   "name": "토지이용인허가신청인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L012235.A2",
+   "gloss": "토지이용 인ㆍ허가 신청인"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000028.A2.I16",
+   "gloss": "x 는 「지능정보화 기본법」 제2조제16호의 공공기관",
+   "see": "L000028.A2.I16"
+  },
+  {
+   "name": "토지이용자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A18.P1",
+   "gloss": "x 는 토지이용을 하려는 자"
+  },
+  {
+   "name": "토지이용인허가필요자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A18.P1",
+   "gloss": "c 는 사건 y 의 토지이용 인ㆍ허가에 필요한 자료 등"
+  },
+  {
+   "name": "공공데이터",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011895.A2.I2",
+   "gloss": "x 는 공공데이터",
+   "see": "L011895.A2.I2"
+  },
+  {
+   "name": "신속구비",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L012235.A18.P1",
+   "phrase": "신속하게 구비할 수 있도록",
+   "gloss": "자료 제공이 토지이용자의 신속한 구비에 이바지함"
+  },
+  {
+   "name": "제공요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A18.P1",
+   "gloss": "사건 e 는 기관 x 에게 공공데이터 제공을 요청하는 것"
+  },
+  {
+   "name": "보유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A18.P1",
+   "gloss": "기관 x 가 자료 c 를 보유하고 있음"
+  },
+  {
+   "name": "지형도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A18.P1.I1",
+   "gloss": "x 는 지형도"
+  },
+  {
+   "name": "지적도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A18.P1.I2",
+   "gloss": "x 는 지적도"
+  },
+  {
+   "name": "토지개발보전계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A18.P1.I3",
+   "gloss": "x 는 국토종합계획·도종합계획·도시ㆍ군기본계획 등 토지의 개발과 보전에 관한 계획"
+  },
+  {
+   "name": "기반시설용량",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A18.P1.I4",
+   "gloss": "x 는 도로·수도공급설비 등 기반시설의 용량"
+  },
+  {
+   "name": "대통령령자료",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012235.A18.P1.I5",
+   "instrument": "대통령령",
+   "what": "그 밖의 자료"
+  },
+  {
+   "name": "공공데이터제공절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A18.P2",
+   "gloss": "x 는 공공데이터의 제공 절차 및 비공개 대상"
+  },
+  {
+   "name": "토지이용",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "토지이용(x)",
+   "src": "L012235.A2.I1",
+   "gloss": "토지의 사회적ㆍ경제적 가치를 증대시키기 위한 개발행위·건축·공장설립등 행위"
+  },
+  {
+   "name": "개발행위",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009294.A56",
+   "src": "L012235.A2.I1.S1",
+   "gloss": "국토계획법 제56조에 따른 개발행위"
+  },
+  {
+   "name": "건축",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001823.A2.P1.I8",
+   "src": "L012235.A2.I1.S2",
+   "gloss": "건축법 제2조제1항제8호의 건축"
+  },
+  {
+   "name": "대수선",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001823.A2.P1.I9",
+   "src": "L012235.A2.I1.S2",
+   "gloss": "건축법 제2조제1항제9호의 대수선"
+  },
+  {
+   "name": "공장설립등",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001463.A13",
+   "src": "L012235.A2.I1.S3",
+   "gloss": "산업집적법 제13조에 따른 공장설립등"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "소요기간장기화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A4",
+   "gloss": "x 는 토지이용 인ㆍ허가 소요기간의 장기화 상태"
+  },
+  {
+   "name": "불편",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A4",
+   "gloss": "c 는 개체 x 가 겪는 불편"
+  },
+  {
+   "name": "이해도향상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A4",
+   "gloss": "사건 e 로 국민의 토지이용 인ㆍ허가에 대한 이해도가 높아짐 (개체 y)"
+  },
+  {
+   "name": "정보공개제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A4",
+   "gloss": "사건 e 는 적극적 정보 공개 및 제공 조치"
+  },
+  {
+   "name": "책무노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A4",
+   "gloss": "x 가 사건 목적 달성을 위해 노력함 (의무 강도 없는 노력 의무)"
+  },
+  {
+   "name": "우선적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A5",
+   "gloss": "법 a 가 사건 e 의 절차에 다른 법률에 우선하여 적용됨"
+  },
+  {
+   "name": "제3조허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A3",
+   "gloss": "x 는 제3조 각 호의 허가ㆍ승인 절차 대상이다"
+  },
+  {
+   "name": "간소화제도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A5",
+   "gloss": "법률 x 가 이 법보다 간소화된 절차 또는 유사 제도 c 를 마련하고 있다"
+  },
+  {
+   "name": "정하는바",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A5",
+   "gloss": "사건 e 가 법률 x 에서 정하는 바에 따른 처리이다"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "전담센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A15.P1",
+   "gloss": "x 는 토지이용 인ㆍ허가 전담센터"
+  },
+  {
+   "name": "설치운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A15.P1",
+   "gloss": "사건 e 는 전담센터 c 의 설치ㆍ운영"
+  },
+  {
+   "name": "부서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A15.P1",
+   "gloss": "x 는 기존 부서"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A15.P2",
+   "gloss": "x 는 토지이용 인ㆍ허가 관련 업무"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A15.P2",
+   "gloss": "사건 e 는 업무 c 의 수행 또는 지원"
+  },
+  {
+   "name": "별도전담센터미설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A15.P1",
+   "gloss": "x 가 별도의 전담센터를 설치하지 아니한 경우 i"
+  },
+  {
+   "name": "센터장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A15.P3",
+   "gloss": "x 는 전담센터의 센터장"
+  },
+  {
+   "name": "배치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A15.P3",
+   "gloss": "사건 e 는 공무원 c 의 전담센터 배치"
+  },
+  {
+   "name": "자문단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A15.P3",
+   "gloss": "x 는 민간전문가로 구성된 자문단"
+  },
+  {
+   "name": "운영자문단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A15.P3",
+   "gloss": "사건 e 는 자문단 c 의 운영"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A15.P4",
+   "gloss": "사건 e 는 필요사항 c 에 관한 고시"
+  },
+  {
+   "name": "인력비용지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A15.P5",
+   "gloss": "사건 e 는 전담센터 설치ㆍ운영 인력과 비용의 지원"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "정보제공기능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P1.I1",
+   "gloss": "x 는 토지이용 관련 법률 및 인ㆍ허가 이력 등 정보 제공 기능"
+  },
+  {
+   "name": "신청접수기능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P1.I2",
+   "gloss": "x 는 신청인의 신청 접수 및 결과 확인 기능"
+  },
+  {
+   "name": "업무협의지원기능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P1.I3",
+   "gloss": "x 는 관계 행정기관·유관기관과의 업무협의 지원 기능"
+  },
+  {
+   "name": "성과보고평가기능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P1.I4",
+   "gloss": "x 는 제7조에 따른 성과보고 및 평가 기능"
+  },
+  {
+   "name": "상담자문기능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P1.I5",
+   "gloss": "x 는 제8조에 따른 상담·자문 신청 및 결과 통보 기능"
+  },
+  {
+   "name": "주민의견수렴지원기능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P1.I6",
+   "gloss": "x 는 제17조에 따른 주민 의견 수렴 지원 기능"
+  },
+  {
+   "name": "그밖의정보절차지원기능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P1.I7",
+   "gloss": "x 는 그 밖에 인ㆍ허가 정보 제공·절차 개선·지원 기능"
+  },
+  {
+   "name": "통합시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P1",
+   "gloss": "x 는 통합인ㆍ허가지원시스템"
+  },
+  {
+   "name": "구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A16.P1",
+   "gloss": "사건 e 로 대상 x 를 구축 (구축ㆍ운영)"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A16.P1",
+   "gloss": "사건 e 로 대상 x 를 운영"
+  },
+  {
+   "name": "국토이용정보체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P2",
+   "gloss": "x 는 「토지이용규제 기본법」 제12조의 국토이용정보체계"
+  },
+  {
+   "name": "활용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A16.P2",
+   "gloss": "사건 e 로 대상 x 를 활용"
+  },
+  {
+   "name": "전자정보처리시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P3",
+   "gloss": "x 는 「건축법」 제32조제1항의 전자정보처리 시스템"
+  },
+  {
+   "name": "공장설립온라인지원시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P3",
+   "gloss": "x 는 「산업집적활성화 및 공장설립에 관한 법률」 제6조의2의 공장설립온라인지원시스템"
+  },
+  {
+   "name": "연동",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A16.P3",
+   "gloss": "사건 e 로 대상 x 가 다른 시스템 y 와 연동됨"
+  },
+  {
+   "name": "통합시스템구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A16.P3",
+   "gloss": "x 가 통합시스템을 구축하는 경우 (조건)"
+  },
+  {
+   "name": "요청사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P4",
+   "gloss": "x 는 신청인이 통합시스템을 통해 요청한 사항"
+  },
+  {
+   "name": "통보수단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P4",
+   "gloss": "x 는 신청인이 지정한 통보 수단(문자·전자우편·문서·팩스 등)"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A16.P4",
+   "gloss": "사건 e 로 결과를 수단 y 로 제공"
+  },
+  {
+   "name": "관리정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P5",
+   "gloss": "x 는 통합시스템을 통하여 관리되는 정보"
+  },
+  {
+   "name": "정하여고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A16.P5",
+   "gloss": "국토교통부장관이 사항 x 를 정하여 고시"
+  },
+  {
+   "name": "예산범위지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A16.P6",
+   "gloss": "사건 e 로 인력·비용 x 를 예산 범위에서 지원"
+  },
+  {
+   "name": "인력비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A16.P6",
+   "gloss": "x 는 통합시스템 구축·운영에 필요한 인력과 비용"
+  },
+  {
+   "name": "이견미조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A14",
+   "gloss": "사안 k 에 관해 관계 행정기관 간 이견이 조정되지 아니한 상태(x 는 그 사안의 관계 행정기관)"
+  },
+  {
+   "name": "사안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A14",
+   "gloss": "x 는 동일한 사안"
+  },
+  {
+   "name": "중앙도시계획위원회",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L012235.A14",
+   "see": "L009294.A106",
+   "gloss": "x 는 국토교통부에 둔 중앙도시계획위원회"
+  },
+  {
+   "name": "회의개최횟수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A14",
+   "gloss": "x 는 사안 k 에 대해 합동조정회의를 개최한 횟수가 3회 이상"
+  },
+  {
+   "name": "신청서접수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A17.P1",
+   "gloss": "x 의 신청서가 접수되었다"
+  },
+  {
+   "name": "이해관계자",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L012235.A17.P1",
+   "phrase": "지역 주민 등 이해관계자",
+   "gloss": "y 는 사건 i 관련 이해관계자 (지역 주민 등)"
+  },
+  {
+   "name": "공개요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A17.P1",
+   "gloss": "y 가 사항 i 의 공개를 요청하였다"
+  },
+  {
+   "name": "심의위원회회의록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A17.P1",
+   "gloss": "x 는 각 호 위원회의 회의록 (심의 일시ㆍ장소ㆍ안건ㆍ내용ㆍ결과를 기록한 것)"
+  },
+  {
+   "name": "지방도시계획위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A17.P1.I1",
+   "gloss": "x 는 국토계획법 제113조의 지방도시계획위원회"
+  },
+  {
+   "name": "건축위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A17.P1.I2",
+   "gloss": "x 는 건축법 제4조제1항의 건축위원회"
+  },
+  {
+   "name": "통합심의위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A17.P1.I3",
+   "gloss": "x 는 제12조제1항의 통합심의위원회"
+  },
+  {
+   "name": "비공개대상정보",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001357.A9.P1",
+   "gloss": "x 는 공공기관의 정보공개에 관한 법률 제9조제1항의 비공개 대상 정보"
+  },
+  {
+   "name": "의견수렴",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A17.P2",
+   "gloss": "사건 e 는 개체 i 에 관해 지역 주민 등으로부터 의견을 수렴하는 행위"
+  },
+  {
+   "name": "공청회실시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A17.P2",
+   "gloss": "e 는 공청회 실시"
+  },
+  {
+   "name": "설명회실시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A17.P2",
+   "gloss": "e 는 설명회 실시"
+  },
+  {
+   "name": "전자적방법의견수렴",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A17.P2",
+   "gloss": "e 는 전자적인 방법 등에 의한 의견 수렴"
+  },
+  {
+   "name": "정보공개절차방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012235.A17.P3",
+   "instrument": "대통령령",
+   "what": "제1항 정보 공개의 대상ㆍ방법 및 제2항 의견 수렴 절차ㆍ방법 등 필요 사항"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A1",
+   "gloss": "x 는 이 법의 목적 (국민 불편 해소·국가경쟁력 강화에 기여)"
+  },
+  {
+   "name": "이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A1",
+   "gloss": "x 가 토지 y 를 이용한다"
+  },
+  {
+   "name": "개발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A1",
+   "gloss": "x 가 토지 y 를 개발한다"
+  },
+  {
+   "name": "인허가절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A1",
+   "gloss": "x 는 개별 법률에서 각각 규정한 인ㆍ허가 절차"
+  },
+  {
+   "name": "통합간소화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A1",
+   "gloss": "x 가 절차 y 를 통합ㆍ간소화한다"
+  },
+  {
+   "name": "국민불편",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A1",
+   "gloss": "x 는 국민이 겪는 불편"
+  },
+  {
+   "name": "국가경쟁력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A1",
+   "gloss": "x 는 국가경쟁력"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "협의필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A10.P1",
+   "gloss": "사건 i 의 토지이용 인ㆍ허가에 관해 협의가 필요하다"
+  },
+  {
+   "name": "협의절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A10.P1",
+   "gloss": "x 는 제1항의 협의절차"
+  },
+  {
+   "name": "동시착수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A10.P1",
+   "gloss": "사건 a 가 사건 e 와 동시에 착수된다"
+  },
+  {
+   "name": "분리순차신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A10.P1",
+   "gloss": "신청인 y 가 토지이용 인ㆍ허가에 관해 분리 또는 순차협의를 신청한다"
+  },
+  {
+   "name": "보완요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012235.A10.P2",
+   "gloss": "x 가 y 에게 기한을 정하여 사건 i 의 서류 보완을 요구한다"
+  },
+  {
+   "name": "서류보완제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A10.P2",
+   "gloss": "사건 e 로 사건 i 의 서류가 보완ㆍ제출되었다"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L012235.A10.P2",
+   "gloss": "사건 e 를 지체 없이 행한다"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "상담자문신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A8.P1",
+   "gloss": "e 는 개체 x 가 토지이용 인ㆍ허가 상담ㆍ자문을 신청하는 사건"
+  },
+  {
+   "name": "상담자문신청서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A8.P2",
+   "gloss": "c 는 사건 e 로 제출되는 상담ㆍ자문 신청서"
+  },
+  {
+   "name": "상담자문정보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A8.P3",
+   "gloss": "e 는 신청인에게 상담ㆍ자문 관련 정보를 제공하는 사건, c 는 제공 정보 내용"
+  },
+  {
+   "name": "연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A8.P3",
+   "gloss": "e 는 정보 제공 기한을 한 차례 7일 연장하는 사건"
+  },
+  {
+   "name": "상담자문절차위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012235.A8.P4",
+   "instrument": "대통령령",
+   "what": "상담ㆍ자문 신청 절차, 방법 등에 필요한 사항"
+  },
+  {
+   "name": "재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A451",
+   "gloss": "x 는 재심"
+  },
+  {
+   "name": "협의기간내완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A11.P1",
+   "gloss": "x 는 협의·심의 절차를 제11조 기간 내에 완료하는 상태"
+  },
+  {
+   "name": "보완기간제외",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A11.P1",
+   "gloss": "기간 c 는 보완기간으로서 협의기간 계산에서 제외된다"
+  },
+  {
+   "name": "관계기관협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A11.P1.I1",
+   "gloss": "사건 e 는 관계 기관 협의 절차 (신청·접수 후 10일 이내)"
+  },
+  {
+   "name": "위원회심의요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A11.P1.I2",
+   "gloss": "사건 e 는 위원회 심의 요청"
+  },
+  {
+   "name": "보완요구횟수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A11.P2.I1",
+   "gloss": "x 가 신청인 y 에게 보완을 요구한 횟수 (1회 한도)"
+  },
+  {
+   "name": "재심의횟수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012235.A11.P2.I2",
+   "gloss": "x 가 위원회 재심의를 한 횟수 (2회 한도)"
+  },
+  {
+   "name": "환경영향평가협의",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L002016",
+   "gloss": "환경영향평가법에 따른 환경영향평가등의 협의"
+  },
+  {
+   "name": "서류보완제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A11.P2",
+   "gloss": "재보완 및 보완기간 내 미보완 시 반려 등 횟수 제외 사유"
+  },
+  {
+   "name": "동일보완사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012235.A11.P2.I1",
+   "gloss": "x 는 이전에 요구된 것과 동일한 보완사항이다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용을하려는자(x)",
+   "cond": "토지이용(x) ∧ ¬(소유권확보(x) ∨ 사용권확보(x))",
+   "act": "∃ c. 사전심의(c) ∧ 사전심의신청(e,x) ∧ 행위자(e,x) ∧ 상대방(e,토지이용인허가권자) ∧ 내용(e,c)",
+   "tgt": "사전심의 신청",
+   "tgt_class": "proceeding",
+   "obj": "사전심의",
+   "obj_class": "proceeding",
+   "note": "제12조 위원회 심의 대상 결속",
+   "id": "A9.N1",
+   "src": "L012235.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "w"
+   ],
+   "subject": "사전심의신청인(x)",
+   "cond": "사전심의신청(e,x)",
+   "act": "∃ w. 위원회(w) ∧ 대상(e,w) ∧ 정함(e,w)",
+   "tgt": "위원회 선택",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A9.N2",
+   "src": "L012235.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "a"
+   ],
+   "subject": "토지이용인허가권자(y)",
+   "cond": "사전심의신청(a,x) ∧ 신청접수(a,y)",
+   "act": "∃ e. 심의완료(e) ∧ 행위자(e,y) ∧ 대상(e,a) ∧ 지체없이신청(a,e) ∧ 기간(e,30일이내)",
+   "tgt": "위원회 심의",
+   "tgt_class": "proceeding",
+   "obj": "사전심의",
+   "obj_class": "proceeding",
+   "id": "A9.N3",
+   "src": "L012235.A9.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "e",
+    "b"
+   ],
+   "subject": "관계행정기관(z)",
+   "cond": "협의요청(b,z)",
+   "act": "∃ e. 심의완료(e) ∧ 행위자(e,z) ∧ 대상(e,b) ∧ 기간(e,30일이내)",
+   "tgt": "소관 위원회 심의",
+   "tgt_class": "proceeding",
+   "obj": "사전심의",
+   "obj_class": "proceeding",
+   "id": "A9.N4",
+   "src": "L012235.A9.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "e",
+    "k"
+   ],
+   "subject": "토지이용인허가권자(y)",
+   "cond": "사전심의를거친신청(k) ∧ 신청(k,y)",
+   "act": "∃ e. 심의생략(e) ∧ 행위자(e,y) ∧ 대상(e,k)",
+   "tgt": "위원회 심의 일부 또는 전부",
+   "tgt_class": "proceeding",
+   "obj": "사전심의",
+   "obj_class": "proceeding",
+   "id": "A9.N5",
+   "src": "L012235.A9.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "사전심의(c)",
+   "cond": "사전심의효력상실사유(c)",
+   "act": "사전심의효력상실(c)",
+   "tgt": "사전심의 효력",
+   "tgt_class": "measure",
+   "obj": "사전심의",
+   "obj_class": "proceeding",
+   "id": "A9.N6",
+   "src": "L012235.A9.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "사전심의신청인(x)",
+   "cond": "사전심의(c) ∧ 불허가판단(c)",
+   "act": "∃ e. 재신청금지(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "동일 내용 사전심의 재신청",
+   "tgt_class": "proceeding",
+   "obj": "사전심의",
+   "obj_class": "proceeding",
+   "id": "A9.N7",
+   "src": "L012235.A9.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "사전심의신청인(x)",
+   "cond": "사전심의결과통보(c,x)",
+   "act": "∃ e. 서류제출(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 기간(e,2년이내)",
+   "tgt": "토지이용 인허가 신청",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인허가",
+   "obj_class": "proceeding",
+   "id": "A9.N8",
+   "src": "L012235.A9.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "사전심의(c)",
+   "cond": "사전심의신청인(x)",
+   "act": "사전심의효력상실(c)",
+   "tgt": "사전심의 효력",
+   "tgt_class": "measure",
+   "obj": "사전심의",
+   "obj_class": "proceeding",
+   "id": "A9.N9",
+   "src": "L012235.A9.P6"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "a",
+    "b"
+   ],
+   "subject": "토지이용인허가권자(y)",
+   "cond": "신청접수(a,y) ∧ 심의완료일(b,y)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,y) ∧ 상대방(e,소유자) ∧ 내용(e,신청현황) ∧ 기간(e,10일이내)",
+   "tgt": "사전심의 신청 현황 및 심의 결과",
+   "tgt_class": "record",
+   "obj": "사전심의",
+   "obj_class": "proceeding",
+   "id": "A9.N10",
+   "src": "L012235.A9.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "소관중앙행정기관장(x)",
+   "cond": "관련법률(y,x)",
+   "act": "∃ e c. 마련(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 운영지침(c)",
+   "tgt": "운영지침 등",
+   "tgt_class": "record",
+   "obj": "관련위원회",
+   "obj_class": "body",
+   "note": "목적: 토지이용 인ㆍ허가 절차의 간소화",
+   "id": "A6.N1",
+   "src": "L012235.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "소관지방자치장(x)",
+   "cond": "∃ w. 운영지침(w)",
+   "act": "∃ e d. 마련(e) ∧ 행위자(e,x) ∧ 내용(e,d) ∧ 세부운영기준(d) ∧ 반영(d,w)",
+   "tgt": "세부 운영기준",
+   "tgt_class": "record",
+   "obj": "관련위원회",
+   "obj_class": "body",
+   "id": "A6.N2",
+   "src": "L012235.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "토지이용인허가(x)",
+   "act": "∃ e c. 신청에따른절차(c,e) ∧ 적용대상(c)",
+   "tgt": "토지이용 인ㆍ허가 절차",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인ㆍ허가 절차",
+   "obj_class": "proceeding",
+   "note": "이 법의 적용범위 선언; 대상은 제3조 각 호의 개발행위허가·건축허가·공장설립등 승인",
+   "id": "A3.N1",
+   "src": "L012235.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "실적성과(c) ∧ 개발행위허가건축허가(c)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 보고주기(e)",
+   "tgt": "실적과 성과",
+   "tgt_class": "record",
+   "obj": "토지이용 인ㆍ허가",
+   "obj_class": "proceeding",
+   "note": "상대방은 개발행위허가·건축허가는 국토교통부장관, 공장설립등 승인은 산업통상부장관",
+   "id": "A7.N1",
+   "src": "L012235.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x) ∨ 산업통상부장관(x)",
+   "cond": "∃ e0. 보고(e0) ∧ 상대방(e0,x)",
+   "act": "∃ e. 평가(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "보고받은 내용",
+   "tgt_class": "record",
+   "obj": "토지이용 인ㆍ허가",
+   "obj_class": "proceeding",
+   "id": "A7.N2",
+   "src": "L012235.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x) ∨ 산업통상부장관(x)",
+   "cond": "∃ e0. 평가(e0) ∧ 행위자(e0,x)",
+   "act": "∃ e. 포상지원(e) ∧ 행위자(e,x)",
+   "tgt": "포상 또는 차등적 지원",
+   "tgt_class": "money",
+   "obj": "토지이용 인ㆍ허가",
+   "obj_class": "proceeding",
+   "id": "A7.N3",
+   "src": "L012235.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "관계행정기관(y) ∧ 이견(y) ∧ (조정신청(y,x) ∨ 지연의결(y) ∨ ⊤)",
+   "act": "∃ e. 개최(e) ∧ 행위자(e,x) ∧ 대상(e,합동조정회의)",
+   "tgt": "합동조정회의",
+   "tgt_class": "proceeding",
+   "obj": "합동조정회의",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "대통령령위임 적용: 개최 방법 및 그 밖의 경우는 시행령에 따름",
+   "id": "A13.N1",
+   "src": "L012235.A13.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "합동조정회의(y) ∧ 관계행정기관(z)",
+   "act": "∃ e. 개최(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "민간전문가 참석",
+   "tgt_class": "body",
+   "obj": "합동조정회의",
+   "obj_class": "body",
+   "note": "필요한 경우에 한함 (불확정 조건 '필요한 경우')",
+   "id": "A13.N3",
+   "src": "L012235.A13.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e0"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "조정신청(e0,y) ∧ 토지이용인허가신청인(y) ∧ 행위자(e0,y)",
+   "act": "∃ e. 참석(e) ∧ 행위자(e,y) ∧ 대상(e,합동조정회의) ∧ ∃ e2. 의견제시(e2) ∧ 행위자(e2,y) ∧ 대상(e2,의견)",
+   "tgt": "신청인 의견 제시",
+   "tgt_class": "proceeding",
+   "obj": "합동조정회의",
+   "obj_class": "body",
+   "note": "제1항제1호에 따른 신청인",
+   "id": "A13.N4",
+   "src": "L012235.A13.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "합동조정회의소집(x) ∧ ∃ e. 소집(e) ∧ 행위자(e,x)",
+   "act": "∀ y. 관계행정기관장(y) → ∃ e c. 통지사항(c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 5일전(a,e)",
+   "tgt": "회의 일시·장소·안건",
+   "tgt_class": "record",
+   "obj": "관계행정기관",
+   "obj_class": "body",
+   "id": "A13.N5",
+   "src": "L012235.A13.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "토지이용자(y) ∧ 토지이용인허가필요자료(c,y) ∧ 보유(x,c) ∧ (지형도(c) ∨ 지적도(c) ∨ 토지개발보전계획(c) ∨ 기반시설용량(c) ∨ 대통령령자료(c)) ∧ ∃ e. 제공요청(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,c)",
+   "act": "∃ e. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "보유 자료",
+   "tgt_class": "record",
+   "obj": "공공데이터",
+   "obj_class": "record",
+   "note": "주체는 국가·지방자치단체·공공기관 (국가·지방자치단체는 기관으로 대체 표기); 제공 절차는 제2항 참조",
+   "id": "A18.N1",
+   "src": "L012235.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ g. 공공데이터제공절차(g) ∧ 적용(g,e)",
+   "tgt": "제공 절차 및 비공개 대상",
+   "tgt_class": "rule",
+   "obj": "공공데이터",
+   "obj_class": "record",
+   "note": "「공공데이터의 제공 및 이용 활성화에 관한 법률」에 따름 (L011895)",
+   "id": "A18.N2",
+   "src": "L012235.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 토지이용(x) ↔ (개발행위(x) ∨ 건축(x) ∨ 공장설립등(x))",
+   "tgt": "토지이용",
+   "tgt_class": "act",
+   "obj": "토지이용",
+   "obj_class": "act",
+   "note": "정의 규정; 목적 행위 열거",
+   "id": "A2.N1",
+   "src": "L012235.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 토지이용인허가(x) ↔ 제3조허가승인(x)",
+   "tgt": "토지이용 인ㆍ허가",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인ㆍ허가",
+   "obj_class": "proceeding",
+   "note": "정의 규정; 제3조 참조",
+   "id": "A2.N2",
+   "src": "L012235.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x y. 토지이용인허가권자(x,y) ↔ (기관(x) ∧ ∃ l. 법률(l) ∧ 결정가능(x,y,l))",
+   "tgt": "토지이용 인ㆍ허가 여부",
+   "tgt_class": "measure",
+   "obj": "토지이용 인ㆍ허가권자",
+   "obj_class": "body",
+   "note": "정의 규정; 결정가능 술어는 제3조 법률 참조",
+   "id": "A2.N3",
+   "src": "L012235.A2.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "소요기간장기화(e)",
+   "act": "∃ e2. 정보공개제공(e2) ∧ 행위자(e2,x) ∧ 불편(e,x) ∧ 이해도향상(e,x)",
+   "tgt": "토지이용 인ㆍ허가에 대한 국민의 이해도",
+   "tgt_class": "right",
+   "obj": "토지이용인허가",
+   "obj_class": "act",
+   "note": "노력 의무, 결과 보장 아님. 주체는 국가와 지방자치단체 둘 다 (두 규범으로 분해 가능)",
+   "id": "A4.N1",
+   "src": "L012235.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이법(x)",
+   "cond": "제3조허가(e)",
+   "act": "∃ b. 우선적용(e,b) ∧ 행위자(e,x) ∧ 대상(e,b)",
+   "tgt": "토지이용 인ㆍ허가 절차",
+   "tgt_class": "proceeding",
+   "obj": "다른 법률",
+   "obj_class": "rule",
+   "exempt": "∃ l c. 법률(l) ∧ 간소화제도(l,c) ∧ 정하는바(e,l)",
+   "note": "단서: 다른 법률이 간소화된 절차 또는 유사 제도를 마련한 경우 그 법률에서 정하는 바에 따름",
+   "id": "A5.N1",
+   "src": "L012235.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설치운영(e,c) ∧ 전담센터(c) ∧ 행위자(e,x) ∧ 목적(e,업무수행(c))",
+   "tgt": "전담센터",
+   "tgt_class": "body",
+   "obj": "토지이용 인ㆍ허가 업무",
+   "obj_class": "proceeding",
+   "id": "A15.N1",
+   "src": "L012235.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "별도전담센터미설치(x,c)",
+   "act": "∃ e. 업무수행(e,c) ∧ 행위자(e,y) ∧ 부서(y) ∧ 대상(e,c)",
+   "tgt": "업무",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인ㆍ허가 업무",
+   "obj_class": "proceeding",
+   "note": "제2항 업무를 기존 부서로 수행하게 함",
+   "id": "A15.N2",
+   "src": "L012235.A15.P1"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "전담센터(c)",
+   "act": "∃ e. 배치(e,y) ∧ 공무원(y) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "공무원",
+   "tgt_class": "person",
+   "obj": "전담센터",
+   "obj_class": "body",
+   "id": "A15.N10",
+   "src": "L012235.A15.P3"
+  },
+  {
+   "slot": "N11",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "센터장(x)",
+   "cond": "전담센터(c)",
+   "act": "∃ e. 운영자문단(e,c) ∧ 행위자(e,x)",
+   "tgt": "자문단",
+   "tgt_class": "body",
+   "obj": "전담센터",
+   "obj_class": "body",
+   "id": "A15.N11",
+   "src": "L012235.A15.P3"
+  },
+  {
+   "slot": "N12",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 고시(e,c) ∧ 행위자(e,x)",
+   "tgt": "설치운영 필요사항",
+   "tgt_class": "rule",
+   "obj": "전담센터",
+   "obj_class": "body",
+   "id": "A15.N12",
+   "src": "L012235.A15.P4"
+  },
+  {
+   "slot": "N13",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "전담센터(c)",
+   "act": "∃ e. 인력비용지원(e,c) ∧ 행위자(e,x)",
+   "tgt": "인력과 비용",
+   "tgt_class": "money",
+   "obj": "전담센터",
+   "obj_class": "body",
+   "id": "A15.N13",
+   "src": "L012235.A15.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x) ∧ 정보제공기능(통합시스템)",
+   "tgt": "정보 제공 기능",
+   "tgt_class": "record",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "note": "각 호 기능 수행을 위한 구축ㆍ운영 의무; 목록 항목은 기능별 분해",
+   "id": "A16.N1",
+   "src": "L012235.A16.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x) ∧ 신청접수기능(통합시스템)",
+   "tgt": "신청 접수 및 결과 확인",
+   "tgt_class": "proceeding",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "id": "A16.N2",
+   "src": "L012235.A16.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x) ∧ 업무협의지원기능(통합시스템)",
+   "tgt": "업무협의 지원",
+   "tgt_class": "act",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "id": "A16.N3",
+   "src": "L012235.A16.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x) ∧ 성과보고평가기능(통합시스템)",
+   "tgt": "성과보고 및 평가",
+   "tgt_class": "record",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "id": "A16.N4",
+   "src": "L012235.A16.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x) ∧ 상담자문기능(통합시스템)",
+   "tgt": "상담·자문 신청 및 결과 통보",
+   "tgt_class": "proceeding",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "id": "A16.N5",
+   "src": "L012235.A16.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x) ∧ 주민의견수렴지원기능(통합시스템)",
+   "tgt": "주민 의견 수렴 지원",
+   "tgt_class": "act",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "id": "A16.N6",
+   "src": "L012235.A16.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x) ∧ 그밖의정보절차지원기능(통합시스템)",
+   "tgt": "정보 제공·절차 개선·지원",
+   "tgt_class": "act",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "id": "A16.N7",
+   "src": "L012235.A16.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x) ∧ 활용(e,국토이용정보체계)",
+   "tgt": "국토이용정보체계 활용",
+   "tgt_class": "act",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "alt": "∃ e. 구축(e,통합시스템) ∧ 행위자(e,x)",
+   "id": "A16.N8",
+   "src": "L012235.A16.P2"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "통합시스템구축(x,통합시스템)",
+   "act": "∃ e. 연동(e,통합시스템) ∧ 행위자(e,x) ∧ 대상(e,전자정보처리시스템) ∧ 상대방(e,공장설립온라인지원시스템)",
+   "tgt": "전자정보처리시스템·공장설립온라인지원시스템 연동",
+   "tgt_class": "measure",
+   "obj": "통합인ㆍ허가지원시스템",
+   "obj_class": "act",
+   "id": "A16.N9",
+   "src": "L012235.A16.P3"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "요청사항(i) ∧ 행위자(i,x) ∧ 통보수단(i)",
+   "act": "∃ e c. 제공(e,c) ∧ 행위자(e,x) ∧ 대상(e,요청사항) ∧ 내용(e,c)",
+   "tgt": "요청 사항에 대한 결과",
+   "tgt_class": "record",
+   "obj": "신청인에 대한 결과 통보",
+   "obj_class": "record",
+   "id": "A16.N10",
+   "src": "L012235.A16.P4"
+  },
+  {
+   "slot": "N11",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 정하여고시(e,관리정보) ∧ 행위자(e,x)",
+   "tgt": "관리정보 내용과 정보 제공·업무 처리 사항",
+   "tgt_class": "rule",
+   "obj": "통합인ㆍ허가지원시스템 관리정보",
+   "obj_class": "record",
+   "id": "A16.N11",
+   "src": "L012235.A16.P5"
+  },
+  {
+   "slot": "N12",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ e. 예산범위지원(e,인력비용) ∧ 행위자(e,x)",
+   "tgt": "인력과 비용의 전부 또는 일부",
+   "tgt_class": "money",
+   "obj": "통합인ㆍ허가지원시스템 구축·운영",
+   "obj_class": "act",
+   "alt": "⊤",
+   "id": "A16.N12",
+   "src": "L012235.A16.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "사안(k) ∧ 회의개최횟수(x,k) ∧ 이견미조정(k,x)",
+   "act": "∃ e m. 조정신청(e,k) ∧ 행위자(e,x) ∧ 상대방(e,m) ∧ 중앙도시계획위원회(m)",
+   "tgt": "조정 신청",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인ㆍ허가 조정",
+   "obj_class": "proceeding",
+   "note": "회의개최횟수 3회 이상은 조건 — 이 조문이 '있을 수 있다'의 허용이므로 permission",
+   "id": "A14.N1",
+   "src": "L012235.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "k",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "신청서접수(i) ∧ 토지이용인허가(i) ∧ 이해관계자(y,i) ∧ 공개요청(y,i) ∧ 심의위원회회의록(k) ∧ (지방도시계획위원회(k) ∨ 건축위원회(k) ∨ 통합심의위원회(k)) ∧ ¬ 비공개대상정보(k)",
+   "act": "∃ e. 정보공개(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,y)",
+   "tgt": "위원회 회의록",
+   "tgt_class": "record",
+   "obj": "정보",
+   "obj_class": "record",
+   "note": "「공공기관의 정보공개에 관한 법률」 제9조제1항 비공개 정보는 제외. 회의록 정의는 본문 괄호 그대로",
+   "id": "A17.N1",
+   "src": "L012235.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "신청서접수(i) ∧ 토지이용인허가(i) ∧ ∃ z. 이해관계자(z,i) ∧ 의견수렴(e,i) ∧ 행위자(e,x)",
+   "act": "공청회실시(e) ∨ 설명회실시(e) ∨ 전자적방법의견수렴(e)",
+   "tgt": "의견 수렴",
+   "tgt_class": "proceeding",
+   "obj": "의견 수렴 절차",
+   "obj_class": "proceeding",
+   "note": "'등' 은 열거 외 방법을 열어 두는 표현이므로 open texture 로 남김",
+   "id": "A17.N2",
+   "src": "L012235.A17.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "⊤",
+   "cond": "토지(t) ∧ 이용(x,t)",
+   "act": "⊤",
+   "tgt": "토지",
+   "tgt_class": "act",
+   "obj": "토지",
+   "obj_class": "act",
+   "note": "목적 선언 슬롯. 토지 이용·개발 경우를 규율 범위로 정함",
+   "id": "A1.N1",
+   "src": "L012235.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "토지이용인허가(i) ∧ 협의필요(k,i) ∧ 관계행정기관장(k)",
+   "act": "∃ a. 협의절차(a) ∧ 동시착수(a,k)",
+   "tgt": "협의절차",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인ㆍ허가",
+   "obj_class": "measure",
+   "exempt": "∃ y. 토지이용인허가신청인(y) ∧ 분리순차신청(y,i)",
+   "note": "관계 행정기관장·시ㆍ도지사·시장ㆍ군수ㆍ구청장·유관기관장 등 협의 상대 포함",
+   "id": "A10.N1",
+   "src": "L012235.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "보완요구(x,y,i) ∧ 서류보완제출(e,i)",
+   "act": "∃ a. 협의절차(a) ∧ 지체없이(e,a) ∧ 대상(a,i)",
+   "tgt": "협의절차",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인ㆍ허가",
+   "obj_class": "measure",
+   "note": "제1항의 협의절차를 가리킴 (참조 A10.P1)",
+   "id": "A10.N2",
+   "src": "L012235.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가신청인(x)",
+   "cond": "토지이용인허가신청인(x) ∧ 상담자문신청(e) ∧ 행위자(e,x)",
+   "act": "∃ c. 상담자문신청(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "상담ㆍ자문",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인ㆍ허가",
+   "obj_class": "proceeding",
+   "alt": "∃ d. 전담센터(d) ∧ 행위자(e,x) ∧ 상대방(e,d)",
+   "note": "전담센터 방문 또는 통합인허가지원시스템 이용 중 택일로 해석",
+   "id": "A8.N1",
+   "src": "L012235.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "토지이용인허가신청인(x)",
+   "cond": "상담자문신청(e) ∧ 행위자(e,x)",
+   "act": "∃ e c. 상담자문신청서(c) ∧ 행위자(e,x) ∧ 상대방(e,토지이용인허가권자) ∧ 내용(e,c) ∧ 기재(c,성명주소) ∧ 기재(c,예정부지개요) ∧ 기재(c,신청허가내용) ∧ 기재(c,상담자문사항)",
+   "tgt": "신청서",
+   "tgt_class": "record",
+   "obj": "토지이용 인ㆍ허가권자",
+   "obj_class": "body",
+   "id": "A8.N2",
+   "src": "L012235.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c",
+    "a"
+   ],
+   "subject": "토지이용인허가권자(y)",
+   "cond": "상담자문신청서(c) ∧ 접수(a,c) ∧ ¬특별한사유(a)",
+   "act": "∃ e d. 상담자문정보제공(e,d) ∧ 행위자(e,y) ∧ 상대방(e,신청인) ∧ 기한(e,a,7일이내) ∧ 내용(e,d) ∧ 정보(d,규제사항) ∧ 정보(d,세부절차) ∧ 정보(d,유사사례) ∧ 정보(d,확정고시계획) ∧ 정보(d,그밖의사항)",
+   "tgt": "정보",
+   "tgt_class": "record",
+   "obj": "토지이용 인ㆍ허가권자",
+   "obj_class": "body",
+   "exempt": "∃ e. 연장(e) ∧ 행위자(e,y) ∧ 판단(y,필요) ∧ 한차례(e)",
+   "note": "연장은 한 차례 7일, 단서 조건 판단은 토지이용 인ㆍ허가권자의 재량",
+   "id": "A8.N3",
+   "src": "L012235.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "¬ 특별사유(x) ∧ 기간내협의(e)",
+   "act": "∃ e. 협의기간내완료(x) ∧ 행위자(e,x) ∧ 대상(e,e)",
+   "tgt": "절차",
+   "tgt_class": "proceeding",
+   "obj": "토지이용 인ㆍ허가 절차",
+   "obj_class": "proceeding",
+   "note": "주체에 관계 행정기관의 장·유관기관의 장 포함; 특별사유는 원문 '특별한 사유'(open_texture)",
+   "id": "A11.N1",
+   "src": "L012235.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "토지이용인허가신청인(x)",
+   "cond": "보완기간(c) ∧ 신청인보완(c,x)",
+   "act": "보완기간제외(x,c)",
+   "tgt": "보완기간",
+   "tgt_class": "proceeding",
+   "obj": "협의기간",
+   "obj_class": "proceeding",
+   "id": "A11.N2",
+   "src": "L012235.A11.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "토지이용인허가권자(x)",
+   "cond": "¬ 횟수초과(x) ∧ 보완요구횟수(x,y)",
+   "act": "∀ n. 보완요구횟수(x,n) → 최대1회(n)",
+   "tgt": "보완요구",
+   "tgt_class": "act",
+   "obj": "관련 서류 보완 요구 및 재심의",
+   "obj_class": "proceeding",
+   "exempt": "∃ b. 동일보완사항(b) ∧ 재보완요구(b)",
+   "note": "제2항 주체 확장 포함; 횟수는 원문 숫자 그대로 (1회/2회)",
+   "id": "A11.N3",
+   "src": "L012235.A11.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "환경영향평가협의(e)",
+   "act": "⊤",
+   "tgt": "협의기간",
+   "tgt_class": "proceeding",
+   "obj": "환경영향평가 협의",
+   "obj_class": "proceeding",
+   "note": "환경영향평가법 우선 적용: 협의기간은 환경영향평가법에 따르고 보완요구는 2회 (제1·2항에 대한 특칙)",
+   "id": "A11.N4",
+   "src": "L012235.A11.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L012235.A13.P4",
+   "src": "L012235",
+   "as": "수용",
+   "who": "관계행정기관(y)",
+   "scope": {
+    "uids": [
+     "L012235.A13.P4"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

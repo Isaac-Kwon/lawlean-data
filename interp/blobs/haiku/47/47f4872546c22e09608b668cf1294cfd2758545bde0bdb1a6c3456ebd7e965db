@@ -1,0 +1,834 @@
+{
+ "law": "L001197",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "규정외비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A9",
+   "gloss": "x 는 본법에 규정하지 아니한 비용이다"
+  },
+  {
+   "name": "실비액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A9",
+   "gloss": "c 의 금액은 x 에 대한 실비액이다"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "대법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 대법원"
+  },
+  {
+   "name": "법관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법관"
+  },
+  {
+   "name": "대법원규칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A108",
+   "gloss": "x 는 대법원규칙"
+  },
+  {
+   "name": "증거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A288",
+   "gloss": "x 는 증거"
+  },
+  {
+   "name": "일당여비숙박료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A5.P1",
+   "gloss": "x 는 법관과 법원서기의 증거조사에 요하는 일당·여비·숙박료"
+  },
+  {
+   "name": "실비액산정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A5.P1",
+   "gloss": "사건 e 로 개체 x 에 실비액을 적용하여 산정함"
+  },
+  {
+   "name": "증거조사",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001197.A5.P1",
+   "see": "L001362.A33",
+   "gloss": "사건 e 는 개체 y 에 대한 증거조사"
+  },
+  {
+   "name": "시행사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001197.A5.P2",
+   "instrument": "대법원규칙",
+   "what": "실비액의 시행에 필요한 사항"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소송비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A98",
+   "gloss": "x 는 소송 y 의 소송비용"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "소송행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송행위"
+  },
+  {
+   "name": "소송비용산정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A1",
+   "gloss": "x 는 이 법 이하 조문에 따라 산정되는 소송비용"
+  },
+  {
+   "name": "소송비용목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A1",
+   "gloss": "c 는 소송행위에 필요한 한도의 소송비용"
+  },
+  {
+   "name": "인지액정액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A2",
+   "gloss": "x 는 민사소송등인지법에 의하여 붙인 인지액의 정액"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "서기료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A3",
+   "gloss": "x 는 서기료 (소장 등 서류에 대해 부과되는 금액)"
+  },
+  {
+   "name": "작성료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A3",
+   "gloss": "x 는 도면의 작성료"
+  },
+  {
+   "name": "서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A3",
+   "gloss": "x 는 소송에 필요한 서류 (소장 기타)"
+  },
+  {
+   "name": "정한금액",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001197.A3",
+   "instrument": "대법원규칙",
+   "what": "서기료 및 도면 작성료의 금액 (대법원규칙이 정한다)"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "차임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A618",
+   "gloss": "x 는 임대차 y 의 차임"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A303",
+   "gloss": "x 는 사건 y 의 증인"
+  },
+  {
+   "name": "감정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A333",
+   "gloss": "x 는 감정"
+  },
+  {
+   "name": "감정인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A333",
+   "gloss": "x 는 사건 y 의 감정인"
+  },
+  {
+   "name": "일당한도",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001197.A4",
+   "instrument": "법원 또는 수탁판사",
+   "what": "당사자·증인·감정인·통역인·번역인의 1일 일당 한도(70원 이내)를 정함"
+  },
+  {
+   "name": "여비한도",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001197.A4",
+   "instrument": "법원 또는 수탁판사",
+   "what": "기차·선박 2등 이하 차임 또는 선임, 기차없는 육로 4km당 5원 이내의 여비 한도를 정함"
+  },
+  {
+   "name": "숙박료한도",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001197.A4",
+   "instrument": "법원 또는 수탁판사",
+   "what": "1박 240원 이내의 숙박료 한도를 정함"
+  },
+  {
+   "name": "일당대상",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001197.A4",
+   "see": "당사자·증인·감정인·통역인·번역인에게 지급되는 일당의 수령 대상",
+   "gloss": "x 가 사건 y 의 일당 지급 대상자"
+  },
+  {
+   "name": "특별요금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A6",
+   "gloss": "x 는 감정·통역·번역·측량에 관한 특별요금"
+  },
+  {
+   "name": "법원정금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A6",
+   "gloss": "x 는 법원이 정한 금액"
+  },
+  {
+   "name": "감정특별요금",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001671.A169",
+   "gloss": "감정에 관한 특별요금"
+  },
+  {
+   "name": "통신비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A7",
+   "gloss": "x 는 통신과 운반에 요한 비용이다"
+  },
+  {
+   "name": "실비산정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A7",
+   "gloss": "금액 m 이 비용 x 의 실비로 산정되어야 한다"
+  },
+  {
+   "name": "공고비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A8",
+   "gloss": "x 는 관보 또는 신문지에 공고하기 위해 든 비용이다"
+  },
+  {
+   "name": "정액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A8",
+   "gloss": "x 는 정해진 정액 금액이다"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A10",
+   "gloss": "x 는 강제집행 또는 신청사건에 관한 비용"
+  },
+  {
+   "name": "산정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A10.P1",
+   "gloss": "x 가 y 의 비용을 이상 수조의 규정에 준하여 산정한다"
+  },
+  {
+   "name": "보관인관리인임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A10.P2",
+   "gloss": "법원 x 가 강제집행 또는 신청사건에 관하여 보관인 또는 관리인 y 를 임명한다"
+  },
+  {
+   "name": "법원정함",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001197.A10.P2",
+   "phrase": "법원의 정하는 바에 의한다",
+   "gloss": "x 비용의 산정은 법원이 정하는 바에 의한다"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채무 y 의 채무자"
+  },
+  {
+   "name": "공탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A487",
+   "gloss": "x 는 변제공탁 등 공탁"
+  },
+  {
+   "name": "제3채무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A10_2.P1",
+   "gloss": "x 는 민사집행법 제248조에 따라 채무액을 공탁한 제3채무자"
+  },
+  {
+   "name": "압류효력부분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A10_2.P1",
+   "gloss": "c 는 압류의 효력이 미치는 부분에 해당하는 금액"
+  },
+  {
+   "name": "공탁신고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A10_2.P2",
+   "gloss": "x 는 민사집행법 제248조제4항의 공탁신고서"
+  },
+  {
+   "name": "비용신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A10_2.P1",
+   "gloss": "사건 e 는 제3채무자 x 가 법원에 비용지급을 신청하는 행위; 대상 비용"
+  },
+  {
+   "name": "공탁금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A10_2.P3",
+   "gloss": "x 는 공탁금"
+  },
+  {
+   "name": "비용산정기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대법원규칙",
+   "what": "제1항 비용의 산정 기준 및 지급절차",
+   "src": "L001197.A10_2.P4"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "일당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A11",
+   "gloss": "x 는 증인·감정인·통역인·번역인의 일당, 여비, 숙박료 또는 그 밖의 필요한 비용"
+  },
+  {
+   "name": "비용지급청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A11",
+   "gloss": "사건 e 에서 청구 c 가 제기됨"
+  },
+  {
+   "name": "지급사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A11",
+   "gloss": "e 는 법원이 비용을 지급하는 사건"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "예납비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A12.P1",
+   "gloss": "x 는 당사자가 예납하지 아니한 비용"
+  },
+  {
+   "name": "수봉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A12.P1",
+   "gloss": "사건 e 에서 법원이 당사자로부터 비용을 수봉"
+  },
+  {
+   "name": "비용부담당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A12.P1",
+   "gloss": "y 는 판결에 의하여 비용을 부담하는 당사자 (x 사건에서)"
+  },
+  {
+   "name": "제1심수소법원결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A12.P1",
+   "gloss": "e 는 제1심 수소법원의 결정"
+  },
+  {
+   "name": "집행력채무명의효력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A12.P1",
+   "gloss": "x 는 집행력있는 채무명의와 동일한 효력을 가짐"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001197.A12.P2",
+   "gloss": "x 규정을 y 경우에 준용"
+  },
+  {
+   "name": "집행관수수료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001197.A13",
+   "gloss": "x 는 집행관 수수료"
+  },
+  {
+   "name": "수수료금액",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001197.A13",
+   "instrument": "대법원규칙",
+   "what": "집행관 수수료의 금액"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "규정외비용(x)",
+   "cond": "⊤",
+   "act": "실비액(x,x)",
+   "tgt": "비용 금액",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "note": "본법에 규정되지 않은 비용의 금액 산정 기준(실비액)을 선언하는 규정이므로 declaration 으로 표시",
+   "id": "A9.N1",
+   "src": "L001197.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "법관(x) ∨ 법원서기(x)",
+   "cond": "∃ e y. 증거조사(e,y) ∧ 행위자(e,x)",
+   "act": "실비액산정(e,일당여비숙박료(y))",
+   "tgt": "일당ㆍ여비와 숙박료",
+   "tgt_class": "money",
+   "obj": "일당ㆍ여비와 숙박료",
+   "obj_class": "money",
+   "note": "법관·법원서기는 법원 소속 직위이며 정의는 원문에 없음",
+   "id": "A5.N1",
+   "src": "L001197.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "소송비용(x)",
+   "cond": "⊤",
+   "act": "소송행위(x) → 필요한한도(x)",
+   "tgt": "소송비용",
+   "tgt_class": "money",
+   "obj": "소송비용",
+   "obj_class": "money",
+   "note": "목적·원칙 선언 (declaration)이므로 행위자 사건 구조를 쓰지 않음; 산정 방법은 이하 수조에 위임",
+   "id": "A1.N1",
+   "src": "L001197.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "인지액정액(x)",
+   "tgt": "인지액",
+   "tgt_class": "money",
+   "obj": "인지액",
+   "obj_class": "money",
+   "note": "인지액은 그 정액에 의한다는 선언적 규정",
+   "id": "A2.N1",
+   "src": "L001197.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "서류(x)",
+   "act": "∃ f. 정한금액(f,x)",
+   "tgt": "서기료 및 작성료",
+   "tgt_class": "money",
+   "obj": "서기료",
+   "obj_class": "money",
+   "note": "금액의 구체적 수치는 대법원규칙에 위임. 조문은 금액 결정 근거만 선언.",
+   "id": "A3.N1",
+   "src": "L001197.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 정하다(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 일당한도(y) ∧ 여비한도(y) ∧ 숙박료한도(y)",
+   "tgt": "일당·여비·숙박료 한도",
+   "tgt_class": "money",
+   "obj": "당사자 등 소송비용 지급 한도",
+   "obj_class": "money",
+   "note": "법원 또는 수탁판사가 정하는 위임 규정으로, 행위는 한도 설정이며 수범자 의무가 아니라 선언적 권한으로 기술",
+   "id": "A4.N1",
+   "src": "L001197.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "법원(x)",
+   "cond": "⊤",
+   "act": "∀ f. 특별요금(f) → 법원정금액(f)",
+   "tgt": "특별요금",
+   "tgt_class": "money",
+   "obj": "특별요금",
+   "obj_class": "money",
+   "note": "감정·통역·번역·측량 특별요금이 법원 정함 금액에 따른다는 원칙 선언",
+   "id": "A6.N1",
+   "src": "L001197.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "⊤",
+   "cond": "통신비(x)",
+   "act": "실비산정(x,m)",
+   "tgt": "통신비",
+   "tgt_class": "money",
+   "obj": "통신비",
+   "obj_class": "money",
+   "note": "'실비액에 의한다'는 산정 기준을 밝히는 선언으로, 실비액 판단 기준은 불확정 개념 '실비액'에 맡겨진다",
+   "id": "A7.N1",
+   "src": "L001197.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "공고비용(x)",
+   "act": "정액(x)",
+   "tgt": "공고비용",
+   "tgt_class": "money",
+   "obj": "공고비용",
+   "obj_class": "money",
+   "note": "정액의 구체적 금액은 원문에 없음; 선언적 규정",
+   "id": "A8.N1",
+   "src": "L001197.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "법원(x)",
+   "cond": "비용(c)",
+   "act": "산정(x,c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "note": "산정 주체가 법원인지 원문에 명시되지 않음. 주체는 '강제집행과 신청사건에 관한 비용' 자체의 산정으로 읽힘",
+   "id": "A10.N1",
+   "src": "L001197.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "법원(x)",
+   "cond": "보관인관리인임명(x,i) ∧ 비용(c)",
+   "act": "법원정함(x,c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "note": "'법원의 정하는 바에 의한다'는 법원 재량 위임 — ot 처리",
+   "id": "A10.N2",
+   "src": "L001197.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "제3채무자(x)",
+   "cond": "∃ c. 압류효력부분(c) ∧ 공탁(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "act": "∃ f. 비용신청(f) ∧ 행위자(f,x) ∧ 상대방(f,법원) ∧ 대상(f,e)",
+   "tgt": "비용 지급 신청",
+   "tgt_class": "proceeding",
+   "obj": "비용",
+   "obj_class": "money",
+   "note": "법원 개체는 기본 어휘 법원(1) 사용 필요",
+   "id": "A10_2.N1",
+   "src": "L001197.A10_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "제3채무자(x)",
+   "cond": "공탁신고서(f)",
+   "act": "∃ g. 비용신청(g) ∧ 행위자(g,x)",
+   "tgt": "비용 지급 신청",
+   "tgt_class": "proceeding",
+   "obj": "비용",
+   "obj_class": "money",
+   "note": "공탁신고서 제출 시점까지 신청 의무; 시간 제약은 timely 로 볼 수 있음",
+   "id": "A10_2.N2",
+   "src": "L001197.A10_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "압류효력부분(c)",
+   "act": "∃ e. 지급(e) ∧ 대상(e,c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "공탁금",
+   "obj_class": "money",
+   "note": "지급 재원은 공탁금 중에서 지급",
+   "id": "A10_2.N3",
+   "src": "L001197.A10_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "법원(x)",
+   "cond": "∃ z. 일당(y) ∧ 비용지급청구(e,c) ∧ 청구(c)",
+   "act": "∃ p. 지급(p) ∧ 행위자(p,x) ∧ 대상(p,y) ∧ 내용(p,c)",
+   "tgt": "일당·여비·숙박료 등 필요한 비용",
+   "tgt_class": "money",
+   "obj": "일당·여비·숙박료 등 필요한 비용",
+   "obj_class": "money",
+   "note": "증인·감정인·통역인·번역인에게 지급. 행위 주체는 법원, 지급은 청구에 의함",
+   "id": "A11.N1",
+   "src": "L001197.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "법원(x)",
+   "cond": "예납비용(e) ∧ 지급(x,e) ∧ 제1심수소법원결정(e)",
+   "act": "∃ e2. 수봉(e2) ∧ 행위자(e2,x) ∧ 대상(e2,e) ∧ 상대방(e2,y)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "note": "당사자 y 는 예납하지 아니한 당사자 또는 판결에 의하여 비용을 부담한 당사자",
+   "id": "A12.N1",
+   "src": "L001197.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "집행력채무명의효력(x)",
+   "tgt": "결정",
+   "tgt_class": "record",
+   "obj": "결정",
+   "obj_class": "record",
+   "id": "A12.N2",
+   "src": "L001197.A12.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "집행관수수료(x)",
+   "cond": "⊤",
+   "act": "∃ m. 수수료금액(x,m)",
+   "tgt": "집행관 수수료",
+   "tgt_class": "measure",
+   "obj": "집행관 수수료",
+   "obj_class": "money",
+   "note": "금액은 대법원규칙에 위임됨; 조문은 금액을 대법원규칙의 정한 바에 의한다고만 규정",
+   "id": "A13.N1",
+   "src": "L001197.A13"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}
