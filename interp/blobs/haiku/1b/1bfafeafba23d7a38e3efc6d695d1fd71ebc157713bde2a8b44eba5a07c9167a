@@ -1,0 +1,245 @@
+{
+ "law": "L001997",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "경력증명서발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A8",
+   "gloss": "e 는 사건 x 가 사람 y 에게 사실상 근무기간에 대한 경력증명서를 발급하는 것"
+  },
+  {
+   "name": "사실상근무경력자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "y"
+   ],
+   "def": "임용결격공무원(y) ∨ 당연퇴직공무원(y)",
+   "src": "L001997.A8"
+  },
+  {
+   "name": "취업등필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A8",
+   "gloss": "y 가 취업등을 위하여 경력증명서를 필요로 함"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "목적규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001997.A1",
+   "gloss": "x 는 이 법의 목적을 규정하는 조항"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "행사가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A5.P1",
+   "gloss": "x 가 급여 i 에 대한 권리를 2008년 9월 30일까지 행사할 수 있다"
+  },
+  {
+   "name": "급여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A5.P1",
+   "gloss": "c 는 사람 x 에 대한 공무원연금·군인연금상 급여"
+  },
+  {
+   "name": "시효기간경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A5.P2",
+   "gloss": "사건 a 에서 급여 i 의 신청이 시효기간을 지나 이루어짐"
+  },
+  {
+   "name": "신청접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A5.P2",
+   "gloss": "사건 e 에서 급여 i 가 신청됨"
+  },
+  {
+   "name": "산정기준",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A5.P2",
+   "gloss": "급여 i 가 당연퇴직사유 발생당시의 연금법에 의하여 산정됨"
+  },
+  {
+   "name": "사실상근무종료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A5.P2",
+   "gloss": "사람 x 의 사실상 근무기간이 시점 t 에 종료됨"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A5.P2",
+   "gloss": "사건 e 에서 급여 i 가 지급됨"
+  },
+  {
+   "name": "이자가산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001997.A5.P2",
+   "gloss": "급여 i 에 년 5퍼센트 이자가 사실상근무종료일부터 급여지급일까지 가산됨"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "(국가(x) ∨ 지방자치단체(x))",
+   "cond": "사실상근무경력자(y) ∧ 취업등필요(y,x)",
+   "act": "∃ e. 경력증명서발급(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "경력증명서",
+   "tgt_class": "record",
+   "obj": "사실상 근무기간",
+   "obj_class": "record",
+   "note": "발급 사건 e 는 같은 y 에 대해 존재하는 것으로 읽음; 사실상 근무기간의 정의는 제2조 제4호에 따름",
+   "id": "A8.N1",
+   "src": "L001997.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법령(b)",
+   "cond": "⊤",
+   "act": "목적규정(x)",
+   "tgt": "퇴직보상금 지급 등에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "임용결격공무원 등에 대한 퇴직보상금지급 등에 관한 특례법",
+   "obj_class": "rule",
+   "note": "목적 선언, 규범적 효력 없음",
+   "id": "A1.N1",
+   "src": "L001997.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "당연퇴직공무원(x)",
+   "cond": "급여(i,x)",
+   "act": "행사가능(x,i)",
+   "tgt": "급여를 받을 권리",
+   "tgt_class": "right",
+   "obj": "급여",
+   "obj_class": "money",
+   "note": "2008년 9월 30일까지 시효에 관계없이 행사 가능 (공무원연금법 제88조제1항 등에 불구함)",
+   "id": "A5.N1",
+   "src": "L001997.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "당연퇴직공무원(x)",
+   "cond": "신청접수(e,i) ∧ 시효기간경과(e,i)",
+   "act": "산정기준(i,x)",
+   "tgt": "급여",
+   "tgt_class": "money",
+   "obj": "급여",
+   "obj_class": "money",
+   "note": "병렬 1/2: 당연퇴직사유 발생당시 연금법에 의하여 산정",
+   "id": "A5.N2",
+   "src": "L001997.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "∃ b. (국가(b) ∨ 지방자치단체(b))",
+   "cond": "당연퇴직공무원(x) ∧ 급여(i,x) ∧ 신청접수(e,i) ∧ 시효기간경과(e,i) ∧ ∃ t. 사실상근무종료(x,t)",
+   "act": "∃ e2. 지급(e2,i) ∧ 행위자(e2,b) ∧ 대상(e2,x) ∧ 이자가산(i,x)",
+   "tgt": "급여",
+   "tgt_class": "money",
+   "obj": "급여",
+   "obj_class": "money",
+   "note": "병렬 2/2: 사실상 근무기간 종료일부터 지급일까지 년 5퍼센트 이자 가산 지급",
+   "id": "A5.N3",
+   "src": "L001997.A5.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,2476 @@
+{
+ "law": "L001351",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "계급구분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A2.P1",
+   "gloss": "x 는 1급부터 9급까지의 특정직·일반직 계급 구분의 대상 직원"
+  },
+  {
+   "name": "특정직직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A2.P1",
+   "gloss": "x 는 특정직직원"
+  },
+  {
+   "name": "일반직직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A2.P1",
+   "gloss": "x 는 일반직직원"
+  },
+  {
+   "name": "일반직공무원",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001719.A2.P2.I1",
+   "src": "L001351.A2.P1",
+   "gloss": "x 는 국가공무원법상 일반직공무원"
+  },
+  {
+   "name": "전문관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A2.P2",
+   "gloss": "x 는 특별한 전문지식과 경험이 필요한 분야에 근무하는 직원(전문관)"
+  },
+  {
+   "name": "전문지식필요분야",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 전문지식과 경험이 필요한 분야",
+   "src": "L001351.A2.P2",
+   "gloss": "x 는 특별한 전문지식과 경험이 필요한 분야"
+  },
+  {
+   "name": "계급구분적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A2.P2",
+   "gloss": "x 에 대해 y 계급 구분을 적용함"
+  },
+  {
+   "name": "직무명칭",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "계급별 직무 종류별 명칭",
+   "src": "L001351.A2.P3"
+  },
+  {
+   "name": "전문관직무",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "전문관의 직무 분야·대우",
+   "src": "L001351.A2.P3"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "5급이상직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A7.P1",
+   "gloss": "x 는 5급 이상 직원 또는 전문관"
+  },
+  {
+   "name": "임용권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A7.P1",
+   "gloss": "x 는 임용을 하는 기관"
+  },
+  {
+   "name": "제청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A7.P1",
+   "gloss": "e 는 사건 제청, 행위자 x 가 원장으로서 대통령에게 임용을 요청"
+  },
+  {
+   "name": "임용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A7.P1",
+   "gloss": "e 는 임용 행위, 대상 y 를 임명"
+  },
+  {
+   "name": "위임된임용권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A7.P1",
+   "gloss": "x 에게 위임된 5급 이상 임용권 중 1급 전보·휴직·정직·복직, 1급~3급 신규채용·승진·강임·강등·면직·해임·파면을 제외한 것"
+  },
+  {
+   "name": "6급이하직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A7.P2",
+   "gloss": "x 는 6급 이하 직원"
+  },
+  {
+   "name": "임기제직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A3.P1",
+   "gloss": "x 는 임기제직원"
+  },
+  {
+   "name": "국가정보원직무특수",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001351.A3.P1",
+   "phrase": "국가정보원의 직무의 내용과 특수성 등을 고려하여 필요한 경우"
+  },
+  {
+   "name": "임기제공무원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001719.A26_5.P1",
+   "see": "국가공무원법 제26조의5제1항"
+  },
+  {
+   "name": "임용요건위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001351.A3.P2",
+   "instrument": "대통령령",
+   "what": "임용 요건, 임용 절차, 근무상한연령 및 그 밖에 필요한 사항"
+  },
+  {
+   "name": "신원조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A8_2.P1",
+   "gloss": "x 가 사람 y 에 대해 신원조사를 한다 (인자: 수행자, 대상자 — 여기서는 신원조사 사건 e 와 대상자 y)"
+  },
+  {
+   "name": "신원조사대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8_2.P1",
+   "gloss": "x 는 임용 대상자이다"
+  },
+  {
+   "name": "임용기초",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A6.P1",
+   "gloss": "x 는 학력·자격·경력·나이를 기초로 하는 임용의 대상이다"
+  },
+  {
+   "name": "임용실증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A6.P1",
+   "gloss": "c 는 시험성적·근무성적과 그 밖의 능력의 실증에 따른 임용 결정 자료이다"
+  },
+  {
+   "name": "임용범위위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001351.A6.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 임용의 구체적인 범위, 방법, 절차 등"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "징계회부대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A28",
+   "gloss": "x 는 징계에 회부하여야 할 사건"
+  },
+  {
+   "name": "형사수사중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A28",
+   "gloss": "x 는 형사사건으로 수사 중인 사건"
+  },
+  {
+   "name": "수사시작통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A23",
+   "gloss": "e 는 제23조제3항에 따른 수사 시작의 통보 사건, 대상(e,k) 는 사건 k"
+  },
+  {
+   "name": "통보수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A28",
+   "gloss": "사건 k 에 대해 수사 시작의 통보를 받은 시점 a"
+  },
+  {
+   "name": "징계절차진행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A28",
+   "gloss": "e 는 사건 k 에 대한 징계의결 요구나 그 밖의 징계 절차 진행"
+  },
+  {
+   "name": "징계절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A28",
+   "gloss": "x 는 징계의결 요구 또는 그 밖의 징계 절차"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "변론",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A134",
+   "gloss": "x 는 변론"
+  },
+  {
+   "name": "징계위원회계속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A27.P1",
+   "gloss": "x 는 징계위원회에 계속(係屬) 중인 직원"
+  },
+  {
+   "name": "구술심사요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A27.P1",
+   "gloss": "사건 e 로 x 가 구술심사를 요청함"
+  },
+  {
+   "name": "구술변론",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A27.P1",
+   "gloss": "사건 e 로 x 가 구술변론을 함"
+  },
+  {
+   "name": "보좌인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A27.P2",
+   "gloss": "y 는 다른 직원 중에서 선정된 보좌인"
+  },
+  {
+   "name": "보좌인선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A27.P2",
+   "gloss": "사건 e 로 x 가 보좌인 y 를 선정함"
+  },
+  {
+   "name": "보좌인변론",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001351.A27.P2",
+   "gloss": "사건 e 로 y 가 x 를 위해 변론함"
+  },
+  {
+   "name": "진술기회부여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A27.P3",
+   "gloss": "사건 e 로 x 가 대상자 y 에게 진술의 기회를 줌"
+  },
+  {
+   "name": "징계의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A27.P3",
+   "gloss": "사건 e 로 x 가 대상자 y 에 대해 징계를 의결함"
+  },
+  {
+   "name": "외국거주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A27.P3",
+   "gloss": "x 는 외국에 있음"
+  },
+  {
+   "name": "징계의결무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A27.P3",
+   "gloss": "사건 e 는 무효임"
+  },
+  {
+   "name": "목적규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A1",
+   "gloss": "x 는 이 법이 규정하는 목적 선언"
+  },
+  {
+   "name": "신규채용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 신규채용이다"
+  },
+  {
+   "name": "승진임용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 승진임용이다"
+  },
+  {
+   "name": "승급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 승급이다"
+  },
+  {
+   "name": "파견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 파견이다"
+  },
+  {
+   "name": "휴직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 휴직이다"
+  },
+  {
+   "name": "정직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 정직이다"
+  },
+  {
+   "name": "강등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 강등이다"
+  },
+  {
+   "name": "면직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 면직이다"
+  },
+  {
+   "name": "해임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 해임이다"
+  },
+  {
+   "name": "파면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I1",
+   "gloss": "x 는 파면이다"
+  },
+  {
+   "name": "강임",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001351.A5.I2",
+   "gloss": "x 는 같은 직렬 내 하위 계급 임명 또는 다른 직렬 하위 계급 임명이다",
+   "params": [
+    "x"
+   ],
+   "def": "같은직렬하위임명(x) ∨ 타직렬하위임명(x)"
+  },
+  {
+   "name": "같은직렬하위임명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I2",
+   "gloss": "x 는 같은 직렬 내에서의 하위 계급에 임명하는 것이다"
+  },
+  {
+   "name": "타직렬하위임명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I2",
+   "gloss": "x 는 하위 계급이 없어 다른 직렬의 하위 계급으로 임명하는 것이다"
+  },
+  {
+   "name": "전직",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001351.A5.I3",
+   "gloss": "x 는 직렬을 달리하는 임명이다",
+   "params": [
+    "x"
+   ],
+   "def": "직렬상이임명(x)"
+  },
+  {
+   "name": "직렬상이임명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I3",
+   "gloss": "x 는 직렬을 달리하는 임명이다"
+  },
+  {
+   "name": "전보",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001351.A5.I4",
+   "gloss": "x 는 같은 계급 내 보직 변경이다",
+   "params": [
+    "x"
+   ],
+   "def": "동일계급내보직변경(x)"
+  },
+  {
+   "name": "동일계급내보직변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I4",
+   "gloss": "x 는 같은 계급 내에서의 보직 변경이다"
+  },
+  {
+   "name": "복직",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001351.A5.I5",
+   "gloss": "x 는 휴직·정직 중이거나 강등으로 직무에 종사하지 못한 직원을 직위에 복귀시키는 것이다",
+   "params": [
+    "x"
+   ],
+   "def": "직위복귀(x)"
+  },
+  {
+   "name": "직위복귀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A5.I5",
+   "gloss": "x 는 휴직·정직 중이거나 강등으로 직무에 종사하지 못한 직원을 직위에 복귀시키는 것이다"
+  },
+  {
+   "name": "임용시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A11",
+   "gloss": "x 는 직원의 임용시험이다"
+  },
+  {
+   "name": "실시관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A11",
+   "gloss": "x 가 시험 e 를 실시ㆍ관리한다"
+  },
+  {
+   "name": "원장",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001351.A4.P1",
+   "gloss": "x 는 국가정보원장이다"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001351",
+   "gloss": "국가정보원직원법 제2조제1항에서 정한 직원",
+   "params": [
+    "x"
+   ],
+   "def": "직원(x)"
+  },
+  {
+   "name": "보수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A12",
+   "gloss": "b 는 개체 x 가 받는 보수"
+  },
+  {
+   "name": "보수규정대상",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001351.A12",
+   "instrument": "대통령령",
+   "what": "직원의 보수 지급 방식과 액수를 정하는 사항"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "교육훈련실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A14.P1",
+   "gloss": "x 가 y 에 대하여 교육훈련을 실시한다"
+  },
+  {
+   "name": "직무능률증진",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "직무의 능률증진을 위한",
+   "src": "L001351.A14.P1",
+   "gloss": "교육훈련의 목적이 직무의 능률증진임"
+  },
+  {
+   "name": "교육훈련위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A14.P2",
+   "gloss": "x 가 직원 y 를 교육기관 또는 연구기관에 위탁하여 교육훈련을 받게 한다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하는 경우",
+   "src": "L001351.A14.P2",
+   "gloss": "원장이 필요하다고 인정하는 경우"
+  },
+  {
+   "name": "교육기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A14.P2",
+   "gloss": "x 는 국내외의 교육기관 또는 연구기관"
+  },
+  {
+   "name": "교육훈련성적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A14.P3",
+   "gloss": "x 는 교육훈련성적"
+  },
+  {
+   "name": "인사관리반영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A14.P3",
+   "gloss": "x 는 인사관리에 반영된다"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "직무이탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A16",
+   "gloss": "사건 e 로 직원 x 가 직무를 이탈한다"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A16",
+   "gloss": "x 는 직무"
+  },
+  {
+   "name": "상관허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A16",
+   "gloss": "사건 a 가 상관 b 의 허가이다"
+  },
+  {
+   "name": "소속상관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A16",
+   "gloss": "b 는 직원 x 의 소속 상관"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L001351.A16",
+   "gloss": "정당한 사유가 있다 (불확정 개념, 원문 그대로)"
+  },
+  {
+   "name": "원장허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A18.P1",
+   "gloss": "c 는 원장 허가를 받은 상태이다, 중 c 는 직원 x 의 다른 업무 겸직에 대한 허가 사건"
+  },
+  {
+   "name": "영리업무",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "직무 외의 영리를 목적으로 하는 업무",
+   "src": "L001351.A18.P1",
+   "gloss": "직무 외 영리를 목적으로 하는 업무 (불확정 개념)"
+  },
+  {
+   "name": "종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A18.P1",
+   "gloss": "x 가 업무 i 에 종사한다"
+  },
+  {
+   "name": "겸직업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A18.P1",
+   "gloss": "x 가 업무 i 를 겸한다"
+  },
+  {
+   "name": "영리한계",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "원장 정함",
+   "what": "영리를 목적으로 하는 업무의 한계",
+   "src": "L001351.A18.P2",
+   "gloss": "원장이 정하는 영리 업무의 한계"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "징계처분가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A24",
+   "gloss": "c 는 사건 k 에 대해 징계처분을 할 수 있는 상태"
+  },
+  {
+   "name": "징계사유해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A24",
+   "gloss": "x 가 징계 사유 i 에 해당함"
+  },
+  {
+   "name": "법령위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A24.I1",
+   "gloss": "x 가 이 법 및 국가공무원법과 그 명령을 위반한 행위 i"
+  },
+  {
+   "name": "직무의무위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A24.I2",
+   "gloss": "x 가 직무상 의무를 위반하거나 직무를 게을리한 행위 i"
+  },
+  {
+   "name": "품위위신손상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A24.I3",
+   "gloss": "x 가 직무 관련 여부와 상관없이 품위나 위신을 손상하는 행위 i"
+  },
+  {
+   "name": "징계사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A25.P1",
+   "gloss": "x 는 직원의 징계사건"
+  },
+  {
+   "name": "징계위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A25.P1",
+   "gloss": "x 는 국가정보원에 둔 징계위원회"
+  },
+  {
+   "name": "국가정보원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A25.P1",
+   "gloss": "x 는 국가정보원"
+  },
+  {
+   "name": "심사의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A25.P1",
+   "gloss": "사건 e 로 개체 c 를 심사·의결한다"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A25.P1",
+   "gloss": "사건 e 로 기관 b 가 위원회 c 를 둔다"
+  },
+  {
+   "name": "위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001351.A25.P2",
+   "instrument": "대통령령",
+   "what": "징계위원회의 구성, 종류, 권한, 심사 절차, 그 밖에 필요한 사항"
+  },
+  {
+   "name": "징계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A26",
+   "gloss": "x 는 징계 대상이 되는 직원 행위(징계 처분 자체)"
+  },
+  {
+   "name": "3급이상직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A26",
+   "gloss": "x 는 3급 이상 직원"
+  },
+  {
+   "name": "중징계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A26",
+   "gloss": "x 는 강등·해임·파면 중 하나의 처분"
+  },
+  {
+   "name": "처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A26",
+   "gloss": "사건 e 로 개체 k 에 대해 처분을 함"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "벌칙부과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A32",
+   "gloss": "x 에게 벌칙(징역·벌금)을 처한다"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A32",
+   "gloss": "x 가 규범 ID 를 위반한다 (인자: 사람, 사건)"
+  },
+  {
+   "name": "특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A30",
+   "gloss": "c 는 이 법에 직원에 대한 특별한 규정으로 존재함"
+  },
+  {
+   "name": "준용제외규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A30",
+   "gloss": "c 는 국가공무원법 제17조·제18조·제73조의3 중 하나"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A30",
+   "gloss": "사건 e 로 국가공무원법 일반직 규정 c 를 직원 x 에게 준용함"
+  },
+  {
+   "name": "체포",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 체포 행위 (사람의 신체를 구속하는 강제처분)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "간첩체포업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351",
+   "gloss": "e 는 x 가 수행한 간첩체포 및 이에 준하는 국가안전보장업무"
+  },
+  {
+   "name": "부상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351",
+   "gloss": "e 와 관련하여 x 가 부상을 입음"
+  },
+  {
+   "name": "퇴직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351",
+   "gloss": "x 가 퇴직함"
+  },
+  {
+   "name": "사망원인부상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351",
+   "gloss": "x 의 사망이 부상으로 인한 것"
+  },
+  {
+   "name": "보상대상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351",
+   "gloss": "x 는 보상 대상자이다"
+  },
+  {
+   "name": "국가유공자법보상",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001713",
+   "see": "국가유공자 등 예우 및 지원에 관한 법률에 따른 보상"
+  },
+  {
+   "name": "보훈보상법보상",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011460",
+   "see": "보훈보상대상자 지원에 관한 법률에 따른 보상"
+  },
+  {
+   "name": "보상기준정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001351",
+   "instrument": "대통령령",
+   "what": "보상 대상자 지정의 방법과 기준"
+  },
+  {
+   "name": "퇴직직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A22_2.P1",
+   "gloss": "x 는 퇴직직원(퇴직 예정자 포함)"
+  },
+  {
+   "name": "취업지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A22_2.P1",
+   "gloss": "사건 e 는 퇴직직원 y 에 대한 진로상담·직업상담·취업알선 등 취업지원"
+  },
+  {
+   "name": "창업지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A22_2.P1",
+   "gloss": "사건 e 는 퇴직직원 y 에 대한 창업상담·창업교육 등 창업지원"
+  },
+  {
+   "name": "경력개발지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A22_2.P1",
+   "gloss": "사건 e 는 퇴직직원 y 에 대한 경력개발 등 관련 지원"
+  },
+  {
+   "name": "예산범위내",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001351.A22_2.P1",
+   "phrase": "예산의 범위에서",
+   "gloss": "지원이 예산 범위 안에서 이루어짐"
+  },
+  {
+   "name": "지원필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001351.A22_2.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 지원에 관하여 필요한 사항",
+   "gloss": "지원 관련 필요 사항의 내용"
+  },
+  {
+   "name": "승진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A10.P1",
+   "gloss": "x 가 y 를 바로 하위 계급에서 승진임용한다"
+  },
+  {
+   "name": "하위계급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A10.P1",
+   "gloss": "y 는 x 의 바로 하위 계급에 있는 직원이다"
+  },
+  {
+   "name": "근무성적및경력평정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "근무성적 및 경력평정과 그 밖의 능력의 실증",
+   "src": "L001351.A10.P1",
+   "gloss": "승진 결정의 평정 및 실증 자료"
+  },
+  {
+   "name": "승진시험병행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A10.P1",
+   "gloss": "x 가 y 의 승진에 승진시험을 병행한다"
+  },
+  {
+   "name": "6급직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A10.P1",
+   "gloss": "x 는 6급 직원이다"
+  },
+  {
+   "name": "5급직원승진임용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A10.P1",
+   "gloss": "x 가 y 를 5급 직원으로 승진임용한다"
+  },
+  {
+   "name": "최저근무연수등",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "승진에 필요한 계급별 최저 근무연수 등 그 밖에 필요한 사항",
+   "src": "L001351.A10.P2",
+   "gloss": "계급별 승진 최저 근무연수 등 위임 사항"
+  },
+  {
+   "name": "공개경쟁채용시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A9",
+   "gloss": "x 는 공개경쟁 채용시험"
+  },
+  {
+   "name": "경력경쟁채용시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A9",
+   "gloss": "x 는 경력경쟁채용시험 등 (단서 대안)"
+  },
+  {
+   "name": "특별학식경험",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001351.A9",
+   "phrase": "직무에 관하여 특별한 학식ㆍ경험이나 기술 또는 연구 실적이 있는 사람"
+  },
+  {
+   "name": "구속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 구속 (구인·구금)"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "범인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A151",
+   "gloss": "x 는 범죄 y 의 범인"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 수사기관 (검사·사법경찰관리)"
+  },
+  {
+   "name": "현행범인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A211",
+   "gloss": "x 는 범죄를 실행 중이거나 실행 직후인 자"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소의 제기"
+  },
+  {
+   "name": "구속통보사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A23.P1",
+   "gloss": "e 는 사건 k(직원 i 의 구속)에 대해 원장에게 미리 통보하는 사건"
+  },
+  {
+   "name": "현행범인구속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A23.P2",
+   "gloss": "사건 k 에서 수사기관이 현행범인 직원 i 를 구속함"
+  },
+  {
+   "name": "수사개시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A23.P3",
+   "gloss": "기관 x 가 직원 i 에 대해 수사를 시작함 (사건 k)"
+  },
+  {
+   "name": "수사종결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A23.P3",
+   "gloss": "기관 x 가 직원 i 에 대해 수사를 마침 (사건 k)"
+  },
+  {
+   "name": "수사결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A23.P3",
+   "gloss": "사건 k 의 수사 결과 (공소제기 여부 결정 등)"
+  },
+  {
+   "name": "즉시",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L001351.A23.P2"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "피성년후견인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A10",
+   "gloss": "x 는 성년후견개시의 심판을 받은 사람"
+  },
+  {
+   "name": "후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피후견인 y 의 후견인"
+  },
+  {
+   "name": "성년후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피성년후견인 y 의 성년후견인"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "자격정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 자격정지"
+  },
+  {
+   "name": "선고유예",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A59",
+   "gloss": "x 는 형의 선고유예"
+  },
+  {
+   "name": "건전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P1",
+   "gloss": "x 는 사상이 건전하다"
+  },
+  {
+   "name": "단정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P1",
+   "gloss": "x 는 품행이 단정하다"
+  },
+  {
+   "name": "건강",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P1",
+   "gloss": "x 는 신체가 건강하다"
+  },
+  {
+   "name": "임용가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A8.P2",
+   "gloss": "x 는 직원 y 로 임용될 수 있다"
+  },
+  {
+   "name": "국적없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P2.I1",
+   "gloss": "x 는 대한민국 국적을 가지지 아니한 사람"
+  },
+  {
+   "name": "이중국적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P2.I2",
+   "gloss": "x 는 대한민국 국적과 외국 국적을 함께 가진 사람"
+  },
+  {
+   "name": "파산복권미필",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P2.I4",
+   "gloss": "x 는 파산선고를 받고 복권되지 아니한 사람"
+  },
+  {
+   "name": "자격정지이상형선고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P2.I5",
+   "gloss": "x 는 자격정지 이상의 형을 선고받은 사람"
+  },
+  {
+   "name": "금고이상선고유예기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P2.I6",
+   "gloss": "x 는 금고 이상 형의 선고유예를 받고 그 기간 중에 있는 사람"
+  },
+  {
+   "name": "징계면직처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A8.P2.I7",
+   "gloss": "x 는 징계에 의하여 면직처분을 받은 사람"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "매매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A563",
+   "gloss": "x 는 매매계약"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "직권남용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A123",
+   "gloss": "x 는 직권남용죄"
+  },
+  {
+   "name": "직권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법원의 직권 (당사자의 신청 없이)"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "징계의결요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A29.P1",
+   "gloss": "x 는 징계의결 요구 행위"
+  },
+  {
+   "name": "징계사유발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P1",
+   "gloss": "사건 k 에 대해 징계 사유 i 가 발생함"
+  },
+  {
+   "name": "기간경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P1",
+   "gloss": "사건 a 로부터 기간 k 가 지남"
+  },
+  {
+   "name": "시효기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P1",
+   "gloss": "징계 사유 i 에 대한 징계 요구 시효 기간 k (10년·5년·3년)"
+  },
+  {
+   "name": "수사종료통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P2",
+   "gloss": "사건 e 는 제23조제3항에 따른 수사 종료 통보이다, 대상 k 는 사건"
+  },
+  {
+   "name": "통보수령시점",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P2",
+   "gloss": "사건 k 에 대해 수사 종료 통보를 받은 시점 a"
+  },
+  {
+   "name": "잔여기간미만",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A29.P2",
+   "gloss": "x 의 남은 시효 기간이 1개월 미만이다"
+  },
+  {
+   "name": "만료간주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P2",
+   "gloss": "시효 기간 k 가 시점 a 에 만료된다고 본다"
+  },
+  {
+   "name": "징계결정확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P3",
+   "gloss": "사건 k 에 대한 징계처분 무효·취소 결정 또는 판결이 확정된 시점 a"
+  },
+  {
+   "name": "절차하자무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A29.P3",
+   "gloss": "징계위원회 구성·의결 결함 등 절차상 결함을 이유로 징계처분이 무효 또는 취소됨"
+  },
+  {
+   "name": "재징계의결요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P3",
+   "gloss": "사건 e 로 x 가 대상 k 에 대해 다시 징계의결을 요구함"
+  },
+  {
+   "name": "재요구기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A29.P3",
+   "gloss": "시점 a 로부터 3개월 이내"
+  },
+  {
+   "name": "성매매알선등금지행위",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009643.A4",
+   "src": "L001351.A29.P1.I1.S1",
+   "gloss": "성매매알선 등 행위의 처벌에 관한 법률 제4조 금지행위"
+  },
+  {
+   "name": "성폭력범죄",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011187.A2.P1",
+   "src": "L001351.A29.P1.I1.S2",
+   "gloss": "성폭력범죄의 처벌 등에 관한 특례법 제2조 성폭력범죄"
+  },
+  {
+   "name": "아동청소년대상성범죄",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L002044.A2.I2",
+   "src": "L001351.A29.P1.I1.S3",
+   "gloss": "아동·청소년의 성보호에 관한 법률 제2조제2호 성범죄"
+  },
+  {
+   "name": "성희롱",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000185.A3.I2",
+   "src": "L001351.A29.P1.I1.S4",
+   "gloss": "양성평등기본법 제3조제2호 성희롱"
+  },
+  {
+   "name": "비밀누설정치관여직권남용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A29.P1.I2.S1",
+   "gloss": "비밀누설, 정치 관여 또는 직권남용 행위"
+  },
+  {
+   "name": "국가공무원법징계부가금사유",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001719.A78_2.P1",
+   "src": "L001351.A29.P1.I2.S2",
+   "gloss": "국가공무원법 제78조의2제1항 각 호 사유"
+  },
+  {
+   "name": "징계절차정지",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L001351.A28",
+   "src": "L001351.A29.P2",
+   "gloss": "제28조에 따라 징계 절차를 밟지 못함"
+  },
+  {
+   "name": "구분시효",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "시효기간(x,10년) ∨ 시효기간(x,5년) ∨ 시효기간(x,3년)",
+   "src": "L001351.A29.P1",
+   "gloss": "제1항 각 호의 구분에 따른 기간"
+  },
+  {
+   "name": "재징계사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A29.P3",
+   "gloss": "절차상 결함 또는 징계 정도 과다를 이유로 무효·취소된 경우"
+  },
+  {
+   "name": "적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A4",
+   "gloss": "x 에게 y(법)가 적용됨"
+  },
+  {
+   "name": "특별규정존재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A4",
+   "gloss": "이 법에 특별한 규정이 있음 (인자는 그 규정을 가리키는 개체)"
+  },
+  {
+   "name": "원장차장기획실장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A4.P1",
+   "gloss": "x 는 국가정보원의 원장·차장 및 기획조정실장"
+  },
+  {
+   "name": "파견근무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A4.P2",
+   "gloss": "x 는 국가정보원 외 기관·단체 소속으로 국가정보원에 파견되어 근무하는 사람"
+  },
+  {
+   "name": "계급정년",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A22.P1",
+   "gloss": "y 는 직원 x 의 계급 정년이다"
+  },
+  {
+   "name": "강등직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A22.P2",
+   "gloss": "x 는 징계로 강등(6급으로 강등된 경우 포함)된 직원이다"
+  },
+  {
+   "name": "강등전최고계급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A22.P2.I1",
+   "gloss": "y 는 x 가 강등되기 전 계급 중 가장 높은 계급이다"
+  },
+  {
+   "name": "근무연수합산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A22.P2.I2",
+   "gloss": "x 의 강등 전 근무연수와 강등 후 근무연수를 합산한다"
+  },
+  {
+   "name": "계급정년산정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A22.P2.I2",
+   "gloss": "x 의 계급 정년을 산정하는 경우이다"
+  },
+  {
+   "name": "상반기정년도래",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A22.P3",
+   "gloss": "x 의 정년이 되는 날이 1월부터 6월 사이에 있다"
+  },
+  {
+   "name": "하반기정년도래",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A22.P3",
+   "gloss": "x 의 정년이 되는 날이 7월부터 12월 사이에 있다"
+  },
+  {
+   "name": "당연퇴직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001351.A22.P3",
+   "gloss": "x 가 기준일 d 에 당연히 퇴직된다"
+  },
+  {
+   "name": "1급직원강등처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001351.A22.P2.I1",
+   "gloss": "x 는 1급 직원으로서 강등처분을 받았다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "직원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 계급구분(c) ∧ 특정직직원(x) ∨ 일반직직원(x)",
+   "tgt": "직원",
+   "tgt_class": "body",
+   "obj": "직원",
+   "obj_class": "body",
+   "exempt": "일반직직원(x) → 일반직공무원(x)",
+   "note": "단서는 일반직직원을 국가공무원법상 일반직공무원으로 본다는 간주 조항이므로 exempt 로 표현함",
+   "id": "A2.N1",
+   "src": "L001351.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가정보원직원(x)",
+   "cond": "전문지식필요분야(y) ∧ 직원(x) ∧ 전문관(x)",
+   "act": "계급구분적용(x,y) → ⊥",
+   "tgt": "계급 구분 적용",
+   "tgt_class": "rule",
+   "obj": "전문관",
+   "obj_class": "body",
+   "note": "적용하지 아니할 수 있음 — 허용(권한) 맥락, 계급구분 적용 배제의 재량",
+   "id": "A2.N2",
+   "src": "L001351.A2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "5급이상직원(y)",
+   "cond": "⊤",
+   "act": "∃ e. 제청(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 임용(e) ∧ 행위자(e,대통령)",
+   "tgt": "5급 이상 직원",
+   "tgt_class": "person",
+   "obj": "임용",
+   "obj_class": "act",
+   "exempt": "∃ z. 위임된임용권(z,x)",
+   "note": "단서: 대통령이 원장에게 위임한 임용권은 원장이 행사",
+   "id": "A7.N1",
+   "src": "L001351.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "6급이하직원(y)",
+   "cond": "⊤",
+   "act": "∃ e. 임용(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "6급 이하 직원",
+   "tgt_class": "person",
+   "obj": "임용",
+   "obj_class": "act",
+   "note": "원장이 임용",
+   "id": "A7.N2",
+   "src": "L001351.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가정보원(x)",
+   "cond": "국가정보원직무특수(x)",
+   "act": "∃ p. 임기제직원(p) ∧ 두다(x,p)",
+   "tgt": "임기제직원",
+   "tgt_class": "body",
+   "obj": "임기제직원",
+   "obj_class": "body",
+   "id": "A3.N1",
+   "src": "L001351.A3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "임용대상자(y)",
+   "act": "신원조사(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "신원조사",
+   "tgt_class": "proceeding",
+   "obj": "신원조사",
+   "obj_class": "proceeding",
+   "note": "확인 목적(제8조제1항 사항, 애국심·성실성·신뢰성·보안성)은 목적 조항으로 인용만 하고 별도 술어로 두지 않음",
+   "id": "A8_2.N1",
+   "src": "L001351.A8_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "직원(x)",
+   "cond": "임용(i) ∧ 대상(i,x)",
+   "act": "임용기초(i)",
+   "tgt": "임용",
+   "tgt_class": "act",
+   "obj": "임용",
+   "obj_class": "act",
+   "note": "학력·자격·경력·나이를 기초로 한다는 원칙 선언에 가까움, 규범 종류는 원문 구조상 constitutive로 분류",
+   "id": "A6.N1",
+   "src": "L001351.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "직원(x)",
+   "cond": "임용(i) ∧ 대상(i,x)",
+   "act": "∃ c. 임용실증(i,c)",
+   "tgt": "임용",
+   "tgt_class": "act",
+   "obj": "임용",
+   "obj_class": "act",
+   "note": "시험성적·근무성적 등 능력 실증에 따른다는 원칙 선언",
+   "id": "A6.N2",
+   "src": "L001351.A6.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "직원(x)",
+   "cond": "징계회부대상(k) ∧ 형사수사중(k) ∧ 통보수령(a,k) ∧ 대상(a,k)",
+   "act": "¬ ∃ e. 징계절차진행(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "징계 절차",
+   "tgt_class": "proceeding",
+   "obj": "징계",
+   "obj_class": "proceeding",
+   "note": "허가 형 ‘할 수 있다’ 의 부정 — 진행하지 않을 수 있음; 수범자 x 는 징계 주체로 해석, 원문에 주체 명시 없음",
+   "id": "A28.N1",
+   "src": "L001351.A28"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "징계위원회계속(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구술심사요청(e,x) ∧ 행위자(e,x)",
+   "tgt": "구술심사",
+   "tgt_class": "proceeding",
+   "obj": "구술변론",
+   "obj_class": "proceeding",
+   "alt": "⊥",
+   "note": "구술변론을 할 수 있다는 부분은 별도 규범으로 표현 가능; 이 슬롯은 구술심사 요청 허용",
+   "id": "A27.N1",
+   "src": "L001351.A27.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "징계위원회계속(x)",
+   "cond": "∃ e0. 구술심사요청(e0,x)",
+   "act": "∃ e y. 보좌인선정(e,x) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 보좌인(y) ∧ 직원(y) ∧ 보좌인변론(e,y,x)",
+   "tgt": "보좌인",
+   "tgt_class": "person",
+   "obj": "변론",
+   "obj_class": "proceeding",
+   "note": "다른 직원 중에서 선정; 조건 제1항의 경우",
+   "id": "A27.N2",
+   "src": "L001351.A27.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적규정(x)",
+   "tgt": "국가공무원법 특례",
+   "tgt_class": "rule",
+   "obj": "국가정보원직원",
+   "obj_class": "body",
+   "note": "목적 선언이므로 행위 규범이 아니며 공법 특례 관계를 선언하는 것으로만 본다",
+   "id": "A1.N1",
+   "src": "L001351.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "임용시험(e)",
+   "act": "실시관리(e,x)",
+   "tgt": "임용시험",
+   "tgt_class": "proceeding",
+   "obj": "임용시험",
+   "obj_class": "proceeding",
+   "note": "원장의 실시ㆍ관리 권한을 선언한 조문",
+   "id": "A11.N1",
+   "src": "L001351.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "직원(y)",
+   "act": "∃ e. 교육훈련실시(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 직무능률증진(e)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "교육훈련",
+   "obj_class": "act",
+   "id": "A14.N1",
+   "src": "L001351.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "원장(x)",
+   "cond": "직원(y) ∧ 필요인정(x) ∧ 교육기관(z)",
+   "act": "∃ e. 교육훈련위탁(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,z)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "교육훈련",
+   "obj_class": "act",
+   "id": "A14.N2",
+   "src": "L001351.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "y"
+   ],
+   "subject": "교육훈련성적(y)",
+   "cond": "⊤",
+   "act": "인사관리반영(y)",
+   "tgt": "교육훈련성적",
+   "tgt_class": "record",
+   "obj": "인사관리",
+   "obj_class": "act",
+   "id": "A14.N3",
+   "src": "L001351.A14.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "직원(x)",
+   "cond": "직무(e) ∧ ¬(∃ a. 상관허가(a,b) ∧ 소속상관(b,x)) ∧ ¬정당한사유(x,e)",
+   "act": "직무이탈(e,x)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "note": "허가 또는 정당한 사유가 없을 때 직무 이탈 금지",
+   "id": "A16.N1",
+   "src": "L001351.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "직원(x)",
+   "cond": "영리업무(i)",
+   "act": "¬ 종사(x,i)",
+   "tgt": "영리 업무",
+   "tgt_class": "act",
+   "obj": "직원",
+   "obj_class": "body",
+   "exempt": "∃ e c. 원장허가(e,x) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "note": "직무 외 영리 업무 종사 금지; 원장 허가 면제 구조는 N2와 같은 조문 맥락",
+   "id": "A18.N1",
+   "src": "L001351.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "직원(x)",
+   "cond": "업무(i) ∧ ¬ 원장허가(e,x)",
+   "act": "¬ 겸직업무(x,i)",
+   "tgt": "다른 업무",
+   "tgt_class": "act",
+   "obj": "직원",
+   "obj_class": "body",
+   "note": "원장 허가 없이 다른 업무를 겸하는 것 금지",
+   "id": "A18.N2",
+   "src": "L001351.A18.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "직원(x)",
+   "cond": "징계사유해당(x,i) ∧ (법령위반(x,i) ∨ 직무의무위반(x,i) ∨ 품위위신손상(x,i))",
+   "act": "∃ e k. 징계처분(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 징계의결(k)",
+   "tgt": "징계처분",
+   "tgt_class": "measure",
+   "obj": "징계",
+   "obj_class": "measure",
+   "note": "징계 사유 셋 중 하나에 해당하는 직원에 대해 징계의결을 거쳐 징계처분을 할 수 있음. 본 조문은 권한 규정이며 의무 아님.",
+   "id": "A24.N1",
+   "src": "L001351.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "b"
+   ],
+   "subject": "국가정보원(b)",
+   "cond": "⊤",
+   "act": "∃ e c. 설치(e,b) ∧ 행위자(e,b) ∧ 내용(e,c) ∧ 징계위원회(c) ∧ ∀ s. 징계사건(s) → 심사의결(c,s)",
+   "tgt": "징계위원회",
+   "tgt_class": "body",
+   "obj": "징계사건",
+   "obj_class": "proceeding",
+   "id": "A25.N1",
+   "src": "L001351.A25.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "e2"
+   ],
+   "subject": "직원(x)",
+   "cond": "징계(k) ∧ 대상(k,x)",
+   "act": "∃ e. 징계의결(e,k) ∧ 행위자(e,징계위원회) ∧ ∃ e2. 처분(e2,k) ∧ 행위자(e2,원장)",
+   "tgt": "직원의 징계",
+   "tgt_class": "measure",
+   "obj": "징계",
+   "obj_class": "measure",
+   "exempt": "3급이상직원(x) ∧ 중징계(k)",
+   "alt": "∃ e3 y. 제청(e3,y) ∧ 행위자(e3,원장) ∧ 상대방(e3,대통령) ∧ 대상(e3,k)",
+   "note": "단서: 3급 이상 직원에 대한 강등·해임·파면은 대통령이 처분하고 원장은 제청한다. exempt·alt 로 표현. 대통령(1)은 기본 어휘에 선언됨, 원장·직원·징계위원회는 정의어로 기존 기호 사용 가능.",
+   "id": "A26.N1",
+   "src": "L001351.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "직원(x)",
+   "cond": "¬ ∃ s. 특별규정(s)",
+   "act": "∃ e. 준용(e,c) ∧ 행위자(e,x) ∧ 일반직공무원(c) ∧ ¬ 준용제외규정(c)",
+   "tgt": "국가공무원법 일반직공무원 관련 규정",
+   "tgt_class": "rule",
+   "obj": "직원",
+   "obj_class": "personal_data",
+   "exempt": "∃ s. 특별규정(s)",
+   "note": "이 법에 특별한 규정이 있는 경우를 제외하고 준용; 단서는 준용제외규정으로 처리",
+   "id": "A30.N1",
+   "src": "L001351.A30"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "직원(x)",
+   "cond": "∃ e. 간첩체포업무(e,x) ∧ 부상(e,x) ∧ 퇴직(x)",
+   "act": "보상대상자(x)",
+   "tgt": "보상 대상자",
+   "tgt_class": "right",
+   "obj": "직원",
+   "obj_class": "right",
+   "note": "가족·유족 확장 및 사망원인부상 경우 포함 부분은 원문 명사구 그대로 두어 별도 처리",
+   "id": "A13.N1",
+   "src": "L001351.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "퇴직직원(y) ∧ 예산범위내(e)",
+   "act": "(취업지원(e,y) ∨ 창업지원(e,y) ∨ 경력개발지원(e,y)) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "퇴직직원 지원",
+   "tgt_class": "person",
+   "obj": "퇴직직원",
+   "obj_class": "personal_data",
+   "note": "원장의 재량적 지원(할 수 있다)",
+   "id": "A22_2.N1",
+   "src": "L001351.A22_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "직원(x)",
+   "cond": "직원(y) ∧ 하위계급(y,x)",
+   "act": "승진(x,y) ∧ 근무성적및경력평정(y)",
+   "tgt": "직원의 승진",
+   "tgt_class": "record",
+   "obj": "직원",
+   "obj_class": "personal_data",
+   "exempt": "¬(6급직원(y) ∧ 5급직원승진임용(x,y) ∧ 승진시험병행(x,y))",
+   "note": "단서: 6급 직원을 5급 직원으로 승진임용하는 경우 대통령령이 정하는 바에 따라 승진시험 병행 가능",
+   "id": "A10.N1",
+   "src": "L001351.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "직원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 신규채용(e) ∧ 행위자(e,x)",
+   "tgt": "신규채용",
+   "tgt_class": "act",
+   "obj": "직원",
+   "obj_class": "body",
+   "exempt": "특별학식경험(x)",
+   "alt": "∃ e. 경력경쟁채용시험(e) ∧ 행위자(e,x)",
+   "note": "원문은 원칙 공개경쟁 채용시험 + 단서 경력경쟁채용시험 등 가능; 단서 조건은 exempt 로 표현",
+   "id": "A9.N1",
+   "src": "L001351.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "수사기관(x)",
+   "cond": "직원(i) ∧ 구속대상(k,i) ∧ ¬ 현행범인(i)",
+   "act": "∃ e c. 구속통보사건(e,k) ∧ 행위자(e,x) ∧ 상대방(e,원장) ∧ 내용(e,c)",
+   "tgt": "구속 사실",
+   "tgt_class": "record",
+   "obj": "직원",
+   "obj_class": "personal_data",
+   "exempt": "현행범인(i)",
+   "note": "'미리' 통보; 단서는 현행범인 면제",
+   "id": "A23.N1",
+   "src": "L001351.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "수사기관(x)",
+   "cond": "직원(i) ∧ 현행범인구속(k,i) ∧ 행위자(a,x)",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,원장) ∧ 내용(e,c) ∧ 즉시(a,e)",
+   "tgt": "구속 사실",
+   "tgt_class": "record",
+   "obj": "직원",
+   "obj_class": "personal_data",
+   "id": "A23.N2",
+   "src": "L001351.A23.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "공소청(x)",
+   "cond": "직원(i) ∧ 수사개시(k,i) ∧ 행위자(a,x)",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,원장) ∧ 내용(e,c) ∧ 즉시(a,e) ∧ 수사결과(c,k)",
+   "tgt": "수사 시작·종결 사실과 결과",
+   "tgt_class": "record",
+   "obj": "직원",
+   "obj_class": "personal_data",
+   "alt": "수사종결(x,i,k) ∧ 수사결과(c,k)",
+   "note": "수사기관 포함 주체 확장 여부는 원문상 '공소청과 수사기관' 병렬; 주체를 x 로 단순화",
+   "id": "A23.N3",
+   "src": "L001351.A23.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "직원(x)",
+   "cond": "⊤",
+   "act": "건전(x)",
+   "tgt": "사상",
+   "tgt_class": "person",
+   "obj": "직원",
+   "obj_class": "body",
+   "note": "임용 요건으로서 선언적 자격 기준",
+   "id": "A8.N1",
+   "src": "L001351.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "직원(x)",
+   "cond": "⊤",
+   "act": "단정(x)",
+   "tgt": "품행",
+   "tgt_class": "person",
+   "obj": "직원",
+   "obj_class": "body",
+   "note": "임용 요건으로서 선언적 자격 기준",
+   "id": "A8.N2",
+   "src": "L001351.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "직원(x)",
+   "cond": "⊤",
+   "act": "건강(x)",
+   "tgt": "신체",
+   "tgt_class": "person",
+   "obj": "직원",
+   "obj_class": "body",
+   "note": "임용 요건으로서 선언적 자격 기준",
+   "id": "A8.N3",
+   "src": "L001351.A8.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "(국적없음(x) ∨ 이중국적(x) ∨ 피성년후견인(x) ∨ 파산복권미필(x) ∨ 자격정지이상형선고(x) ∨ 금고이상선고유예기간(x) ∨ 징계면직처분(x))",
+   "act": "¬ 임용가능(y,x)",
+   "tgt": "직원 임용",
+   "tgt_class": "act",
+   "obj": "직원",
+   "obj_class": "body",
+   "note": "각 호 OR 결격사유; 임용 금지",
+   "id": "A8.N4",
+   "src": "L001351.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "징계의결요구(x)",
+   "cond": "징계사유발생(k,x) ∧ 기간경과(a,k) ∧ 구분시효(k)",
+   "act": "⊥",
+   "tgt": "징계의결 요구",
+   "tgt_class": "proceeding",
+   "obj": "징계 사유의 시효",
+   "obj_class": "proceeding",
+   "note": "기간 경과 후 징계의결 요구 불가 (cannot)",
+   "id": "A29.N1",
+   "src": "L001351.A29.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "징계의결요구(x)",
+   "cond": "결정확정(k,a) ∧ 절차하자무효(k) ∧ 재징계사유(k)",
+   "act": "재징계의결요구(e,x,k) ∧ 재요구기한(a,e)",
+   "tgt": "징계의결 요구",
+   "tgt_class": "proceeding",
+   "obj": "징계 사유의 시효",
+   "obj_class": "proceeding",
+   "exempt": "¬ 재징계사유(k)",
+   "note": "제1항에도 불구하고(overrides N1) 확정일부터 3개월 이내 재요구 가능",
+   "id": "A29.N3",
+   "src": "L001351.A29.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장차장기획실장(x)",
+   "cond": "∃ b. 특별규정존재(b) ∧ 대상(b,x)",
+   "act": "¬ 적용(x,y)",
+   "tgt": "이 법",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "exempt": "∃ b. 특별규정존재(b) ∧ 대상(b,x)",
+   "note": "제5장(복무) 제외 부분은 예외로 두어 적용 배제 주체만 표현함",
+   "id": "A4.N1",
+   "src": "L001351.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "파견근무자(x)",
+   "cond": "∃ b. 특별규정존재(b) ∧ 대상(b,x)",
+   "act": "¬ 적용(x,y)",
+   "tgt": "이 법",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "exempt": "∃ b. 특별규정존재(b) ∧ 대상(b,x)",
+   "note": "제13조·제14조·제5장·제23조·제9장 등 적용 예외 범위를 단순화하여 적용 배제 주체만 표현함",
+   "id": "A4.N2",
+   "src": "L001351.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "임기제직원(x)",
+   "cond": "∃ b. 특별규정존재(b) ∧ 대상(b,x)",
+   "act": "¬ 적용(x,y)",
+   "tgt": "이 법",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "exempt": "∃ b. 특별규정존재(b) ∧ 대상(b,x)",
+   "note": "제8조·제13조·제14조·제5장·제20조·제23조·제7장·제9장 등 적용 예외 범위를 단순화하여 적용 배제 주체만 표현함",
+   "id": "A4.N3",
+   "src": "L001351.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "직원(x)",
+   "cond": "강등직원(x)",
+   "act": "∃ y. 강등전최고계급(x,y) ∧ 계급정년(x,y)",
+   "tgt": "계급 정년",
+   "tgt_class": "right",
+   "obj": "정년",
+   "obj_class": "right",
+   "exempt": "∃ b. 제1항제2호(b) ∧ 적용배제(x,b)",
+   "note": "제1항제2호에도 불구하고 다음 각 호에 따른다 — 특칙",
+   "id": "A22.N1",
+   "src": "L001351.A22.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "강등직원(x)",
+   "cond": "강등전최고계급(x,y)",
+   "act": "계급정년(x,y)",
+   "tgt": "강등된 계급의 계급 정년",
+   "tgt_class": "right",
+   "obj": "정년",
+   "obj_class": "right",
+   "exempt": "1급직원강등처분(x)",
+   "alt": "∃ e. 면직(x) ∧ 1급직원강등처분(x)",
+   "id": "A22.N2",
+   "src": "L001351.A22.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "직원(x)",
+   "cond": "계급정년산정(x)",
+   "act": "근무연수합산(x)",
+   "tgt": "근무연수",
+   "tgt_class": "record",
+   "obj": "정년",
+   "obj_class": "right",
+   "id": "A22.N3",
+   "src": "L001351.A22.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "직원(x)",
+   "cond": "상반기정년도래(x)",
+   "act": "당연퇴직(x,d)",
+   "tgt": "퇴직",
+   "tgt_class": "act",
+   "obj": "정년",
+   "obj_class": "right",
+   "id": "A22.N4",
+   "src": "L001351.A22.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "직원(x)",
+   "cond": "하반기정년도래(x)",
+   "act": "당연퇴직(x,d)",
+   "tgt": "퇴직",
+   "tgt_class": "act",
+   "obj": "정년",
+   "obj_class": "right",
+   "id": "A22.N5",
+   "src": "L001351.A22.P3"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A32.P1",
+   "src": "L001351.A32",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A17.N1](x,i,k,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "L001351.A2.P1",
+   "src": "L001351",
+   "as": "일반직공무원",
+   "who": "일반직직원(x)",
+   "scope": {
+    "uids": [
+     "L001719.A2.P2.I1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A3.P2",
+   "src": "L001351",
+   "as": "임기제공무원",
+   "who": "임기제직원(x)",
+   "scope": {
+    "uids": [
+     "L001719.A26_5.P1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

@@ -1,0 +1,1057 @@
+{
+ "law": "L001221",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소송대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A87",
+   "gloss": "x 는 소송 당사자 y 의 소송대리인"
+  },
+  {
+   "name": "변호사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A87",
+   "gloss": "x 는 변호사"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "행정청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A5.P1",
+   "gloss": "x 는 행정청 (행정기본법·행정절차법상 행정청) — 다른 법령 정의 후보"
+  },
+  {
+   "name": "직원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A5.P1",
+   "gloss": "x 는 기관 y 의 직원"
+  },
+  {
+   "name": "상급행정청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A5.P1",
+   "gloss": "y 는 x 의 상급 행정청"
+  },
+  {
+   "name": "행정소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A5.P1",
+   "gloss": "x 는 행정소송"
+  },
+  {
+   "name": "행정소송수행자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A5.P1",
+   "gloss": "x 는 행정소송 수행자로 지정된 자 (y 는 그 소송)"
+  },
+  {
+   "name": "사전승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A5.P1",
+   "gloss": "e 는 상급 행정청 y 의 장이 미리 승인한 사건"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "국가소송",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001221",
+   "gloss": "x 는 국가를 당사자 또는 참가인으로 하는 소송",
+   "params": [
+    "x"
+   ],
+   "def": "소송(x) ∧ ∃ y. 국가(y) ∧ (당사자(y,x) ∨ 참가인(y,x))"
+  },
+  {
+   "name": "법무부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221",
+   "gloss": "x 는 법무부장관"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221",
+   "gloss": "x 가 y 를 대표한다 (법무부장관이 국가를 대표)"
+  },
+  {
+   "name": "참가인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221",
+   "gloss": "x 는 소송 y 의 참가인"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "조정사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221",
+   "gloss": "x 는 조정사건이다"
+  },
+  {
+   "name": "중재사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221",
+   "gloss": "x 는 중재사건이다"
+  },
+  {
+   "name": "비송사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221",
+   "gloss": "x 는 그 밖의 비송사건이다"
+  },
+  {
+   "name": "제2조준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A12",
+   "gloss": "x 에 제2조(국가의 대표자)가 준용된다"
+  },
+  {
+   "name": "제3조준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A12",
+   "gloss": "x 에 제3조가 준용된다"
+  },
+  {
+   "name": "제4조준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A12",
+   "gloss": "x 에 제4조가 준용된다"
+  },
+  {
+   "name": "제5조준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A12",
+   "gloss": "x 에 제5조가 준용된다"
+  },
+  {
+   "name": "제6조준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A12",
+   "gloss": "x 에 제6조가 준용된다"
+  },
+  {
+   "name": "제7조준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A12",
+   "gloss": "x 에 제7조가 준용된다"
+  },
+  {
+   "name": "제8조준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A12",
+   "gloss": "x 에 제8조(소송총괄관의 임명)가 준용된다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소송총괄관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A8.P1",
+   "gloss": "x 는 소관 소송사무를 총괄하도록 임명된 소송총괄관"
+  },
+  {
+   "name": "중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A8.P1",
+   "gloss": "x 는 중앙행정기관의 장"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A8.P1",
+   "gloss": "사건 e 로 x 가 y 를 소송총괄관으로 임명함"
+  },
+  {
+   "name": "소관소송사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A8.P1",
+   "gloss": "사무 s 는 기관 x 의 소관 소송사무"
+  },
+  {
+   "name": "지휘",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A8.P2",
+   "gloss": "사건 e 로 x 가 y 로부터 소관 소송사무에 관한 지휘를 받음"
+  },
+  {
+   "name": "소송수행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A8.P3",
+   "gloss": "x 는 해당 기관의 소송에 관하여 소송수행자로 지정된 직원"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A8.P3",
+   "gloss": "사건 e 로 x 가 y 를 지휘ㆍ감독함"
+  },
+  {
+   "name": "소관소송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A8.P3",
+   "gloss": "소송 s 는 기관 x 의 소송"
+  },
+  {
+   "name": "소속직원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A8.P1",
+   "gloss": "y 는 기관 x 의 소속 직원(법무 및 송무 사무 담당 4급 이상)"
+  },
+  {
+   "name": "법무송무담당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A8.P1",
+   "gloss": "x 는 법무 및 송무 사무를 담당하는 4급 이상 직원"
+  },
+  {
+   "name": "대통령령에따라",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001221.A8.P1",
+   "instrument": "대통령령",
+   "what": "소송총괄관 임명 방법"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "변제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A460",
+   "gloss": "x 는 채무 y 의 변제"
+  },
+  {
+   "name": "임의변제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A10",
+   "gloss": "c 는 사건 k 에 대해 국가가 자발적으로 하는 금전 지급"
+  },
+  {
+   "name": "지급기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A10",
+   "gloss": "x 는 임의변제의 지급기관"
+  },
+  {
+   "name": "지급절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001221.A10",
+   "instrument": "대통령령",
+   "what": "임의변제의 지급절차"
+  },
+  {
+   "name": "지급방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001221.A10",
+   "instrument": "대통령령",
+   "what": "임의변제의 지급방법"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001221.A10",
+   "instrument": "대통령령",
+   "what": "임의변제에 필요한 그 밖의 사항"
+  },
+  {
+   "name": "목적달성도모",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A1",
+   "gloss": "x 는 이 법의 목적(소송의 효율적 수행과 소송사무의 적정한 관리)을 도모함"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A2_2",
+   "gloss": "x 는 행정기관"
+  },
+  {
+   "name": "공공단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A2_2",
+   "gloss": "x 는 공공단체"
+  },
+  {
+   "name": "사인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A2_2",
+   "gloss": "x 는 사인(私人)"
+  },
+  {
+   "name": "위임받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A2_2",
+   "gloss": "x 가 y 로부터 법령에 따라 행정권한의 위임 또는 위탁을 받음"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "공공복리관계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A4",
+   "gloss": "소송 x 가 국가 이익 또는 공공복리와 중대한 관계가 있음"
+  },
+  {
+   "name": "법무부직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A4",
+   "gloss": "x 는 법무부의 직원"
+  },
+  {
+   "name": "공익법무관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001221.A3.P1",
+   "gloss": "x 는 공익법무관"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A4",
+   "gloss": "사건 e 는 법원 y 가 법무부장관의 의견 제출을 허가하는 행위"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A4",
+   "gloss": "사건 e 는 법무부장관 x 가 개체 y 를 의견 제출자로 지정하는 행위"
+  },
+  {
+   "name": "의견제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A4",
+   "gloss": "사건 e 는 법원 y 에 법률적 의견을 제출하는 행위"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "지정한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A7",
+   "gloss": "x 가 y 를 지정하여 그 소송을 수행하게 함"
+  },
+  {
+   "name": "재판상행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A7",
+   "gloss": "y 는 x 가 그 소송에서 할 수 있는 재판상의 행위(대리인 선임 제외)"
+  },
+  {
+   "name": "소송관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A7",
+   "gloss": "소송 y 는 국가를 당사자로 하는 소송"
+  },
+  {
+   "name": "송달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A174",
+   "gloss": "x 는 송달"
+  },
+  {
+   "name": "송달대상국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A9.P1",
+   "gloss": "x 는 국가소송에서 국가에 대한 송달의 대상이 되는 국가 측 당사자 (수소법원에 대응하는 공소청)"
+  },
+  {
+   "name": "수소법원대응공소청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A9.P1",
+   "gloss": "y 는 수소법원 x 에 대응하는 공소청 (지원인 경우 지방공소청)"
+  },
+  {
+   "name": "광역공소청소재지소가제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A9.P1",
+   "gloss": "광역공소청 소재지의 지방법원(산하 지원 포함)에 소가 제기된 경우 (조건 c)"
+  },
+  {
+   "name": "소송수행자또는대리인있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A9.P2",
+   "gloss": "국가소송에서 소송수행자 또는 소송대리인이 있는 경우 (조건 c)"
+  },
+  {
+   "name": "장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A9.P1",
+   "gloss": "x 는 공소청의 장"
+  },
+  {
+   "name": "국가소송비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A11",
+   "gloss": "x 는 국가소송의 비용"
+  },
+  {
+   "name": "예산계상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A11.P1",
+   "gloss": "c 는 예산 e 에 계상된 것 (법무부 소관 예산에 일괄 계상)"
+  },
+  {
+   "name": "특별회계사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A11.P2",
+   "gloss": "x 는 특별회계로 운영되는 사무 또는 사업에 관한 비용"
+  },
+  {
+   "name": "세입조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A11.P2",
+   "gloss": "사건 e 는 비용 c 를 특별회계에서 법무부 소관 일반회계로 세입 조치한 것"
+  },
+  {
+   "name": "고지서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A11.P2",
+   "gloss": "d 는 법무부 세입징수관이 발행한 고지서 e 에 의한 조치"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A13",
+   "gloss": "x 는 법무부장관의 위임 대상이 되는 권한"
+  },
+  {
+   "name": "권한위임",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001221.A13",
+   "gloss": "사건 e 로 x 가 권한 y 의 일부를 z 에게 위임함"
+  },
+  {
+   "name": "위임대상기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A13",
+   "gloss": "x 는 검찰총장, 광역공소청장 또는 지방공소청장 중 하나인 위임 상대 기관"
+  },
+  {
+   "name": "위임근거조항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A13",
+   "gloss": "y 는 x 위임의 근거가 되는 제3조, 제6조, 제8조제2항 중 하나의 조항"
+  },
+  {
+   "name": "위임방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001221.A13",
+   "instrument": "대통령령",
+   "what": "권한 위임의 바에 따른 방식과 절차"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "행정소송수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A6.P1",
+   "gloss": "x 는 행정소송을 수행하는 상황"
+  },
+  {
+   "name": "행정청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A6.P1",
+   "gloss": "x 는 행정청의 장"
+  },
+  {
+   "name": "행정청장지휘받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A6.P1",
+   "gloss": "x 는 행정소송 수행 중 법무부장관의 지휘를 받는 행정청의 장"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001221.A6.P2",
+   "phrase": "필요하다고 인정되면",
+   "gloss": "법무부장관이 행정소송에 관하여 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "수행자지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A6.P2",
+   "gloss": "사건 e 로 법무부장관이 y 를 행정소송 수행자로 지정하여 그 소송을 수행하게 한다"
+  },
+  {
+   "name": "공익법무관지정대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001221.A6.P2",
+   "gloss": "x 는 법무부 직원, 검사 또는 공익법무관 중 지정 대상이 되는 자"
+  },
+  {
+   "name": "제5조지정선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A6.P2",
+   "gloss": "x 가 제5조제1항 또는 제2항에 따라 y 를 지정하거나 선임했다"
+  },
+  {
+   "name": "해임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001221.A6.P2",
+   "gloss": "사건 e 로 법무부장관이 y 의 해임을 하게 한다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "행정청(x)",
+   "cond": "행정청(x) ∧ 상급행정청(y,x) ∧ 직원(z,y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 행정소송수행자(z,a)",
+   "tgt": "직원",
+   "tgt_class": "body",
+   "obj": "행정소송",
+   "obj_class": "proceeding",
+   "alt": "⊥",
+   "exempt": "⊥",
+   "note": "상급 행정청 직원 지정 시 상급 행정청장 사전승인이 필요 (승인 사건을 조건으로 둘 수 있으나 여기서는 act 로 표현)",
+   "id": "A5.N1",
+   "src": "L001221.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "행정청(x)",
+   "cond": "행정청(x)",
+   "act": "∃ e b. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 변호사(b) ∧ 소송대리인선임(e,b)",
+   "tgt": "변호사",
+   "tgt_class": "body",
+   "obj": "행정소송",
+   "obj_class": "proceeding",
+   "note": "변호사를 소송대리인으로 선임하여 행정소송을 수행하게 할 수 있음",
+   "id": "A5.N2",
+   "src": "L001221.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "국가소송(s)",
+   "act": "대표(x,국가)",
+   "tgt": "국가 소송 절차상 국가",
+   "tgt_class": "body",
+   "obj": "국가소송",
+   "obj_class": "proceeding",
+   "note": "'이 법에서 국가소송' 정의는 원문 괄호 정의를 따름; 대표 관계는 선언적 성격이 강하므로 kind 를 power 로 두었으나 원문상 선언(declaration)에 가까움",
+   "id": "A2.N1",
+   "src": "L001221.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "조정사건(x) ∨ 중재사건(x) ∨ 비송사건(x)",
+   "act": "제2조준용(x) ∧ 제3조준용(x) ∧ 제4조준용(x) ∧ 제5조준용(x) ∧ 제6조준용(x) ∧ 제7조준용(x) ∧ 제8조준용(x)",
+   "tgt": "제2조부터 제8조까지의 규정",
+   "tgt_class": "rule",
+   "obj": "조정사건, 중재사건, 그 밖의 비송사건",
+   "obj_class": "proceeding",
+   "note": "준용의 세부 조정(필요한 읽기 변경)은 원문에 없음",
+   "id": "A12.N1",
+   "src": "L001221.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "s"
+   ],
+   "subject": "중앙행정기관장(x)",
+   "cond": "소관소송사무(x,s) ∧ 법무송무담당(y) ∧ 소속직원(x,y)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,s) ∧ 대통령령에따라(e,x)",
+   "tgt": "소송총괄관",
+   "tgt_class": "body",
+   "obj": "소송사무",
+   "obj_class": "proceeding",
+   "note": "1명 임명; 대통령령 위임",
+   "id": "A8.N1",
+   "src": "L001221.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "s"
+   ],
+   "subject": "소송총괄관(x)",
+   "cond": "소관소송사무(y,s) ∧ 소송총괄관(x)",
+   "act": "∃ e. 지휘(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 내용(e,s) ∧ 법무부장관(y)",
+   "tgt": "지휘",
+   "tgt_class": "act",
+   "obj": "소관 소송사무",
+   "obj_class": "proceeding",
+   "id": "A8.N2",
+   "src": "L001221.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "소송총괄관(x)",
+   "cond": "소관소송(x,k) ∧ 소송수행자(y) ∧ 소속직원(x,y)",
+   "act": "∃ e. 지휘감독(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "해당 기관의 소송",
+   "obj_class": "proceeding",
+   "id": "A8.N3",
+   "src": "L001221.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "목적달성도모(x,x)",
+   "tgt": "소송의 효율적 수행과 소송사무의 적정한 관리",
+   "tgt_class": "proceeding",
+   "obj": "국가를 당사자 또는 참가인으로 하는 소송",
+   "obj_class": "proceeding",
+   "note": "목적 선언 조문; 규범적 의무가 아니므로 declaration",
+   "id": "A1.N1",
+   "src": "L001221.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "행정청(x)",
+   "tgt": "행정청",
+   "tgt_class": "body",
+   "obj": "행정청",
+   "obj_class": "body",
+   "note": "declarative 포함 규정을 행정청 정의로 옮김; 행정청 정의는 vocab def 로 둠",
+   "id": "A2_2.N1",
+   "src": "L001221.A2_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "국가소송(s) ∨ 행정소송(s)",
+   "act": "공공복리관계(s,x) → ∃ e0 y. 허가(e0) ∧ 행위자(e0,x) ∧ 대상(e0,y) ∧ 법원(y)",
+   "tgt": "의견 제출",
+   "tgt_class": "proceeding",
+   "obj": "국가소송 및 행정소송",
+   "obj_class": "proceeding",
+   "note": "본 슬롯은 법원 허가를 조건으로 한 권한 규정이므로 허가 절차를 별도 사건으로 표시",
+   "id": "A4.N1",
+   "src": "L001221.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "s"
+   ],
+   "subject": "지정대리인(x)",
+   "cond": "지정한(법무부장관,x) ∨ 지정한(공소청장,x) ∨ 지정한(행정청장,x)",
+   "act": "재판상행위(x,s) ∧ 소송관련(s,y) ∧ ¬대리인선임(x,s)",
+   "tgt": "재판상의 행위",
+   "tgt_class": "act",
+   "obj": "국가소송",
+   "obj_class": "proceeding",
+   "exempt": "⊥",
+   "note": "제3조제1항·제2항, 제5조제1항, 제6조제2항 지정 및 제13조 위임(공소청장은 위임된 경우만)을 조건으로 함",
+   "id": "A7.N1",
+   "src": "L001221.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "s",
+    "k"
+   ],
+   "subject": "법원(x)",
+   "cond": "국가소송(s) ∧ 대상(s,x)",
+   "act": "∃ e y. 송달(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,s) ∧ 장(y) ∧ 수소법원대응공소청(x,y)",
+   "tgt": "송달 대상 국가 측 장",
+   "tgt_class": "body",
+   "obj": "송달",
+   "obj_class": "record",
+   "exempt": "소송수행자또는대리인있음(s)",
+   "alt": "광역공소청소재지소가제기(s) → ∃ e y. 송달(e) ∧ 상대방(e,y) ∧ 장(y)",
+   "note": "제1항 본문은 수소법원 대응 공소청장, 단서는 광역공소청장으로 대체; 단서 조건이 alt 로 표현됨",
+   "id": "A9.N1",
+   "src": "L001221.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "s",
+    "m"
+   ],
+   "subject": "법원(x)",
+   "cond": "국가소송(s) ∧ 소송수행자또는대리인있음(s) ∧ 대리(m) ∧ 소송대리인(m,s)",
+   "act": "∃ e. 송달(e) ∧ 행위자(e,x) ∧ 상대방(e,m) ∧ 내용(e,s)",
+   "tgt": "소송수행자 또는 소송대리인",
+   "tgt_class": "person",
+   "obj": "송달",
+   "obj_class": "record",
+   "note": "제1항에도 불구하고 — N1 을 배제하는 특칙이므로 N1 의 exempt 와 같은 조건",
+   "id": "A9.N2",
+   "src": "L001221.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "국가소송비용(c)",
+   "cond": "국가소송비용(c)",
+   "act": "∃ e. 예산계상(e,c)",
+   "tgt": "국가소송의 비용",
+   "tgt_class": "money",
+   "obj": "법무부 소관 예산",
+   "obj_class": "body",
+   "id": "A11.N1",
+   "src": "L001221.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "c",
+    "e"
+   ],
+   "subject": "국가소송비용(c)",
+   "cond": "국가소송비용(c) ∧ 특별회계사무(c)",
+   "act": "세입조치(e,c)",
+   "tgt": "특별회계 비용",
+   "tgt_class": "money",
+   "obj": "일반회계 세입",
+   "obj_class": "money",
+   "note": "고지서 발행 수단(고지서 기호)은 조치의 방법으로 기술적 세부이므로 생략",
+   "id": "A11.N2",
+   "src": "L001221.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "권한(y) ∧ 위임근거조항(y,y) ∧ 위임방식(y) ∧ 위임대상기관(z)",
+   "act": "∃ e. 권한위임(e,x,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,z)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "위임 권한의 범위는 제3조·제6조·제8조제2항에 한정되며, 위임방식은 대통령령으로 정함",
+   "id": "A13.N1",
+   "src": "L001221.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "행정청장(x)",
+   "cond": "행정소송수행(a) ∧ 행정청장(x) ∧ 행위자(a,x)",
+   "act": "∃ e b. 지휘(e,b) ∧ 행위자(e,b) ∧ 상대방(e,x) ∧ 대상(e,a)",
+   "tgt": "법무부장관의 지휘",
+   "tgt_class": "body",
+   "obj": "행정소송",
+   "obj_class": "proceeding",
+   "note": "법무부장관이 행정청의 장을 지휘",
+   "id": "A6.N1",
+   "src": "L001221.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "필요인정(k) ∧ 행위(k)",
+   "act": "∃ e. 수행자지정(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,k)",
+   "tgt": "법무부 직원·검사·공익법무관",
+   "tgt_class": "person",
+   "obj": "행정소송",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2",
+   "id": "A6.N2",
+   "src": "L001221.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "제5조지정선임(z,y)",
+   "act": "∃ e. 해임(e,y) ∧ 행위자(e,x) ∧ 상대방(e,z)",
+   "tgt": "지정·선임된 사람",
+   "tgt_class": "person",
+   "obj": "행정소송수행자",
+   "obj_class": "person",
+   "note": "병렬 2/2; 제5조제1항·제2항 참조",
+   "id": "A6.N3",
+   "src": "L001221.A6.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

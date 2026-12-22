@@ -1,0 +1,668 @@
+{
+ "law": "L001417",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "거소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A19",
+   "gloss": "x 는 y 의 거소"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "상속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A997",
+   "gloss": "x 는 상속 (사망으로 개시)"
+  },
+  {
+   "name": "상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A1000",
+   "gloss": "x 는 상속 y 의 상속인"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "매각가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A4.P1",
+   "gloss": "x 는 수용 토지로서 군사상 필요 없게 되어 매각할 수 있는 토지"
+  },
+  {
+   "name": "수용자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A4.P1",
+   "gloss": "x 는 토지 y 를 수용당한 자 또는 그 상속인"
+  },
+  {
+   "name": "상환완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A4.P1",
+   "gloss": "x 는 수용대금 증권의 상환이 끝난 토지"
+  },
+  {
+   "name": "시가매각",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001417.A4.P1",
+   "gloss": "사건 e 에서 토지 y 를 수용자 z 에게 시가로 수의계약 매각"
+  },
+  {
+   "name": "편입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A4.P2",
+   "gloss": "x 는 공공사업지역에 편입된 토지"
+  },
+  {
+   "name": "동의",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001417.A4.P2",
+   "gloss": "사건 e 에서 수용자 z 가 토지 y 의 매각에 동의"
+  },
+  {
+   "name": "공공사업시행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A4.P2",
+   "gloss": "x 는 공공사업 시행자"
+  },
+  {
+   "name": "매각대상발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A4.P3",
+   "gloss": "사건 k 에서 토지 y 가 제1항에 따라 매각할 토지가 생김"
+  },
+  {
+   "name": "통지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001417.A4.P3",
+   "gloss": "사건 e 에서 수용자 z 에게 매각 사실을 알림"
+  },
+  {
+   "name": "주소거소불명",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001417.A4.P3",
+   "phrase": "주소 또는 거소를 알 수 없을 때",
+   "gloss": "수용자 y 의 주소 또는 거소를 알 수 없음"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A4.P3",
+   "gloss": "사건 e 에서 사실을 공고"
+  },
+  {
+   "name": "매수신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A4.P4",
+   "gloss": "수용자 y 가 토지 x 에 대해 매수신청을 함"
+  },
+  {
+   "name": "통지받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A4.P4",
+   "gloss": "수용자 y 가 통지를 받은 사건 e"
+  },
+  {
+   "name": "공고종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A4.P4",
+   "gloss": "마지막 공고가 끝난 날"
+  },
+  {
+   "name": "6개월이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001417.A4.P4",
+   "phrase": "6개월 이내",
+   "gloss": "사건 a 로부터 사건 e 까지 6개월 이내"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 를 사실상 지배한다"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "동원대상지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A5.P1",
+   "gloss": "x 는 국가보위법상 동원대상지역 안의 토지"
+  },
+  {
+   "name": "특별조치령무상사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A5.P1",
+   "gloss": "x 는 y 를 특별조치령에 따라 무상으로 사용 중이다 (철도·통신 특별회계 소관 국유토지·공유토지)"
+  },
+  {
+   "name": "군사상필요점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A5.P1",
+   "gloss": "x 는 y 를 군사상 필요에 따라 점유하고 있다"
+  },
+  {
+   "name": "사용필요소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A5.P2",
+   "gloss": "x 에게 토지 y 를 사용할 필요가 없게 되었다"
+  },
+  {
+   "name": "반환절차완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A5.P2",
+   "gloss": "x 가 토지 y 의 반환절차를 마쳤다"
+  },
+  {
+   "name": "반환비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A5.P3",
+   "gloss": "c 는 사용해제된 토지 k 를 반환하는 데 드는 비용이다"
+  },
+  {
+   "name": "국고부담",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A5.P3",
+   "gloss": "c 는 국고가 부담한다"
+  },
+  {
+   "name": "수용사용토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A1",
+   "gloss": "x 는 특별조치령에 따라 수용ㆍ사용된 토지"
+  },
+  {
+   "name": "정리필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A1",
+   "gloss": "x 는 이 법이 정하는 정리에 필요한 사항"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "국방부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A2.P1",
+   "gloss": "x 는 국방부장관"
+  },
+  {
+   "name": "수용된토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A2.P1",
+   "gloss": "x 는 특별조치령에 따라 수용된 토지"
+  },
+  {
+   "name": "수용대금증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A2.P1",
+   "gloss": "x 는 수용대금으로 지급한 증권"
+  },
+  {
+   "name": "증권상환완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A2.P1",
+   "gloss": "x 는 수용대금 증권의 상환이 끝난 토지"
+  },
+  {
+   "name": "환매권소멸아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A2.P1",
+   "gloss": "x 는 이 법 시행 당시 환매권이 소멸되지 아니한 토지"
+  },
+  {
+   "name": "군사상불필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A2.P1",
+   "gloss": "x 는 전부 또는 일부가 군사상 필요 없게 된 토지"
+  },
+  {
+   "name": "환매권자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A2.P1",
+   "gloss": "y 는 토지 x 를 수용당한 자 또는 그 상속인 (환매권자)"
+  },
+  {
+   "name": "환매통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A2.P1",
+   "gloss": "c 는 토지 i 를 환매할 것을 알리는 내용"
+  },
+  {
+   "name": "환매이자금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A2.P2",
+   "gloss": "c 는 수용 당시 가격에 연 5퍼센트 이자를 가산한 금액"
+  },
+  {
+   "name": "환매매수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A2.P2",
+   "gloss": "사건 e 에서 환매권자가 토지를 국고에 금액을 내고 매수"
+  },
+  {
+   "name": "마지막공고종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001417.A2.P3",
+   "gloss": "마지막 공고가 끝난 날"
+  },
+  {
+   "name": "3개월경과",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001417.A2.P3",
+   "phrase": "3개월이 지난 때",
+   "gloss": "사건 a 로부터 3개월이 지남"
+  },
+  {
+   "name": "환매권행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A2.P3",
+   "gloss": "환매권자 y 가 토지 i 에 대해 환매권을 행사함"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "재산관리관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001417.A3.P1",
+   "gloss": "c 는 재산관리관 (국유재산법 제28조에 따른)",
+   "params": [
+    "x"
+   ],
+   "def": "재산관리관(x)"
+  },
+  {
+   "name": "통지대상토지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A3.P1",
+   "gloss": "x 는 토지 y 로서 환매 통지나 공고 없이 환매권이 소멸된 토지 중 제1호·제2호에 해당하지 않는 토지"
+  },
+  {
+   "name": "군사사용계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A3.P1.I1",
+   "gloss": "토지 y 는 이 법 시행 당시 군사상 사용 중이거나 5년 이내 사용할 계획이 있다고 재산관리관 x 가 인정한 토지"
+  },
+  {
+   "name": "관리전환처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001417.A3.P1.I2",
+   "gloss": "토지 y 는 환매권 소멸 후 이 법 시행일 전까지 국유재산법에 따라 매각·교환·양여되거나 국방부장관 외 다른 소관청으로 관리전환된 토지"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "국가(x)",
+   "cond": "수용자(z,y) ∧ 상환완료(y) ∧ 매각가능(y)",
+   "act": "∃ e. 시가매각(e,y,z) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,y)",
+   "tgt": "토지",
+   "tgt_class": "measure",
+   "obj": "토지",
+   "obj_class": "measure",
+   "note": "「국유재산법」 적용 배제 (overrides L001598)",
+   "id": "A4.N1",
+   "src": "L001417.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "w"
+   ],
+   "subject": "국가(x)",
+   "cond": "매각가능(y) ∧ 편입(y) ∧ 수용자(z,y) ∧ 동의(e0,z,y)",
+   "act": "∃ e. 시가매각(e,y,w) ∧ 행위자(e,x) ∧ 상대방(e,w) ∧ 대상(e,y) ∧ 공공사업시행자(w)",
+   "tgt": "토지",
+   "tgt_class": "measure",
+   "obj": "토지",
+   "obj_class": "measure",
+   "note": "제1항에 대한 불구 규정; 동의는 수용자의 동의 사건 e0",
+   "id": "A4.N2",
+   "src": "L001417.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "z"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "매각대상발생(k,i) ∧ 수용자(z,i)",
+   "act": "∃ e c. 통지(e,x,z) ∧ 내용(e,c) ∧ 대상(e,i) ∧ 지체없이(k,e)",
+   "tgt": "매각 사실",
+   "tgt_class": "record",
+   "obj": "토지",
+   "obj_class": "measure",
+   "alt": "주소거소불명(z,i) ∧ ∃ e. 공고(e) ∧ 대상(e,i)",
+   "note": "단서는 제2조제1항 단서 준용 (mutatis)",
+   "id": "A4.N3",
+   "src": "L001417.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "군(x)",
+   "cond": "특별조치령무상사용(x,y) ∧ 군사상필요점유(x,y)",
+   "act": "무상사용(x,y)",
+   "tgt": "공유토지",
+   "tgt_class": "right",
+   "obj": "공유토지",
+   "obj_class": "right",
+   "note": "무상사용은 기간 동안의 무상 사용 허용으로 읽음",
+   "id": "A5.N1",
+   "src": "L001417.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "사용필요소멸(x,y)",
+   "act": "∃ e. 사용해제(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 지체없이(a,e)",
+   "tgt": "사용",
+   "tgt_class": "act",
+   "obj": "토지",
+   "obj_class": "right",
+   "note": "'지체 없이'는 불확정 개념 timely",
+   "id": "A5.N2",
+   "src": "L001417.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "사용필요소멸(x,y)",
+   "act": "∃ e. 반환절차완료(e,y) ∧ 행위자(e,x) ∧ 기간내(e,3개월)",
+   "tgt": "반환절차",
+   "tgt_class": "proceeding",
+   "obj": "토지",
+   "obj_class": "right",
+   "note": "'3개월 이내'는 기간 제한",
+   "id": "A5.N3",
+   "src": "L001417.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "c",
+    "k"
+   ],
+   "subject": "국가(x)",
+   "cond": "반환비용(c,k)",
+   "act": "국고부담(c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "반환 비용",
+   "obj_class": "money",
+   "note": "국고 부담을 귀속으로 기술",
+   "id": "A5.N4",
+   "src": "L001417.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "수용사용토지(x)",
+   "act": "∃ e. 규정(e) ∧ 내용(e,x) ∧ 정리필요사항(x)",
+   "tgt": "정리에 필요한 사항",
+   "tgt_class": "rule",
+   "obj": "수용ㆍ사용된 토지",
+   "obj_class": "personal_data",
+   "note": "목적 조항이므로 의무가 아닌 규정 선언으로 표시; 규정 술어는 공통 역할이 아니므로 사건 e 의 내용 관계로만 표현",
+   "id": "A1.N1",
+   "src": "L001417.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "수용된토지(i) ∧ 환매권소멸아님(i) ∧ 군사상불필요(i) ∧ 환매권자(y,i)",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 환매통지(c,i)",
+   "tgt": "환매할 것을 통지",
+   "tgt_class": "record",
+   "obj": "환매권자",
+   "obj_class": "right",
+   "exempt": "∃ y. 환매권자(y,i) ∧ 주소거소불명(y)",
+   "alt": "∃ e. 공고(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "note": "단서(주소·거소 불명 시 공고)는 alt 로 처리",
+   "id": "A2.N1",
+   "src": "L001417.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "i",
+    "e"
+   ],
+   "subject": "환매권자(y,i)",
+   "cond": "수용된토지(i) ∧ 환매권자(y,i) ∧ 증권상환완료(i)",
+   "act": "∃ e c. 환매매수(e) ∧ 행위자(e,y) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 환매이자금액(c,i)",
+   "tgt": "해당 토지를 매수",
+   "tgt_class": "right",
+   "obj": "토지",
+   "obj_class": "measure",
+   "id": "A2.N2",
+   "src": "L001417.A2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "y",
+    "i",
+    "a"
+   ],
+   "subject": "환매권자(y,i)",
+   "cond": "환매권자(y,i) ∧ 통지받음(y,a) ∧ 3개월경과(a)",
+   "act": "¬ 환매권행사(y,i)",
+   "tgt": "환매권",
+   "tgt_class": "right",
+   "obj": "환매권",
+   "obj_class": "right",
+   "id": "A2.N3",
+   "src": "L001417.A2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "통지대상토지(y,x) ∧ 재산관리관(z) ∧ 의견청취(x,z) ∧ ¬ 군사사용계획(y,z) ∧ ¬ 관리전환처리(y,z)",
+   "act": "∀ w. 수용당한자(w,y) → ∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,w) ∧ 내용(e,c) ∧ 우선매수기한(c,1998년12월31일)",
+   "tgt": "우선 매수 통지",
+   "tgt_class": "record",
+   "obj": "토지",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "alt": "주소불명(y) ∧ ∃ e. 공고(e) ∧ 행위자(e,x)",
+   "note": "주소 또는 거소를 알 수 없을 때는 제2조제1항 단서 준용 공고로 갈음; 개인 상속인 결속은 암묵",
+   "id": "A3.N1",
+   "src": "L001417.A3.P1"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L001417.A4.P4",
+   "src": "L001417",
+   "as": "매수를 포기한 것",
+   "who": "수용자(z,i)",
+   "scope": {
+    "uids": [
+     "L001417.A4.P4"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L001417.A3.P3",
+   "src": "L001417.A3.P3",
+   "as": "매수포기",
+   "who": "수용당한자(x,y)",
+   "scope": {
+    "uids": [
+     "L001417.A3.P3"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

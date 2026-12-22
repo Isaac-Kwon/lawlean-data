@@ -1,0 +1,2743 @@
+{
+ "law": "L012268",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "부정청탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A5.P1",
+   "gloss": "c 는 사람 x 가 공직자 y 에게 한 부정청탁"
+  },
+  {
+   "name": "공직자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A2.I2",
+   "gloss": "x 는 공직자 또는 공적 업무 종사자"
+  },
+  {
+   "name": "직무관련자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A5.P1.I1",
+   "gloss": "x 는 직무와 관련된 신청인"
+  },
+  {
+   "name": "신청직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A5.P1.I1",
+   "gloss": "x 는 법령의 요건에 따라 신청을 받아 처리하는 직무"
+  },
+  {
+   "name": "법령위반처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A5.P1",
+   "gloss": "사건 e 는 공직자 x 가 법령을 위반하여 처리하도록 하는 행위"
+  },
+  {
+   "name": "예외적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A5.P2",
+   "gloss": "x 는 이 법을 적용하지 아니하는 행위"
+  },
+  {
+   "name": "사회상규위배없음",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "사회상규(社會常規)에 위배되지 아니하는 것으로 인정되는",
+   "src": "L012268.A5.P2.I7"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "외부강의등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A10.P1",
+   "gloss": "e 는 사건 k 에서 행해진 외부강의등 (교육·홍보·토론회·세미나·공청회 등에서의 강의·강연·기고 등)"
+  },
+  {
+   "name": "사례금수수",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012268.A10.P1",
+   "gloss": "x 가 외부강의등 k 의 대가로 금액 m 의 사례금을 받음"
+  },
+  {
+   "name": "요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A10.P1",
+   "gloss": "외부강의등 k 가 요청받은 것"
+  },
+  {
+   "name": "사실상영향력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A10.P1",
+   "gloss": "x 의 직무·지위·직책 등에서 유래된 사실상의 영향력이 k 에 작용함"
+  },
+  {
+   "name": "대통령령금액",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012268.A10.P1",
+   "instrument": "대통령령",
+   "what": "외부강의등 사례금의 상한액"
+  },
+  {
+   "name": "사례금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A10.P1",
+   "gloss": "m 은 외부강의등의 대가로 받은 사례금"
+  },
+  {
+   "name": "초과사례금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A10.P1",
+   "gloss": "사례금 m 이 대통령령금액을 초과함"
+  },
+  {
+   "name": "외부강의등요청명세",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012268.A10.P2",
+   "instrument": "대통령령",
+   "what": "외부강의등의 요청 명세 및 신고 방법"
+  },
+  {
+   "name": "외부강의등종료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A10.P2",
+   "gloss": "외부강의등 k 를 마침 (날짜 a)"
+  },
+  {
+   "name": "서면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A10.P2",
+   "gloss": "e 는 서면으로 행해진 신고"
+  },
+  {
+   "name": "국가지방자치단체요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A10.P2",
+   "gloss": "외부강의등 k 를 요청한 자가 국가 또는 지방자치단체"
+  },
+  {
+   "name": "제한가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A10.P4",
+   "gloss": "소속기관장이 외부강의등 k 를 제한할 수 있는 상태"
+  },
+  {
+   "name": "공정직무수행저해",
+   "arity": 2,
+   "kind": "ot",
+   "arity_note": "",
+   "src": "L012268.A10.P4",
+   "phrase": "공정한 직무수행을 저해할 수 있다고 판단하는 경우"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L012268.A10.P5",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "초과금액반환",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012268.A10.P5",
+   "gloss": "x 가 제공자 y 에게 초과금액 m 을 반환함"
+  },
+  {
+   "name": "초과금액신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A10.P5",
+   "gloss": "x 가 초과 사례금 m 을 소속기관장에게 신고함"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "변호사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A87",
+   "gloss": "x 는 변호사"
+  },
+  {
+   "name": "인적사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13_2.P1",
+   "gloss": "x 는 신고자의 인적사항"
+  },
+  {
+   "name": "신고자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13_2.P1",
+   "gloss": "x 가 사건 e 의 신고자"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13_2.P1",
+   "gloss": "x 가 변호사 y 를 선임함"
+  },
+  {
+   "name": "신고대리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13_2.P1",
+   "gloss": "변호사 y 가 신고 e 를 대리함"
+  },
+  {
+   "name": "갈음서류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13_2.P1",
+   "gloss": "문서 d 가 신고자 서류를 갈음함"
+  },
+  {
+   "name": "입증자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13_2.P2",
+   "gloss": "x 는 신고자임을 입증하는 자료"
+  },
+  {
+   "name": "위임장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13_2.P2",
+   "gloss": "x 는 위임장"
+  },
+  {
+   "name": "봉인보관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13_2.P3",
+   "gloss": "기관 x 가 자료 y 를 봉인하여 보관함"
+  },
+  {
+   "name": "열람",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13_2.P3",
+   "gloss": "기관 x 가 자료 y 를 열람함"
+  },
+  {
+   "name": "본인동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13_2.P3",
+   "gloss": "신고자 y 가 열람에 동의함"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012268",
+   "gloss": "x 는 공공기관",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x) ∨ 기관(x)"
+  },
+  {
+   "name": "금품등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A2.I3",
+   "gloss": "x 는 금품등"
+  },
+  {
+   "name": "소속기관장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A2.I4",
+   "gloss": "x 는 공직자등 y 가 소속된 공공기관의 장"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "증거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A288",
+   "gloss": "x 는 증거"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소의 제기"
+  },
+  {
+   "name": "신고받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P1",
+   "gloss": "x 가 신고 y 를 받았다 (제13조제1항)"
+  },
+  {
+   "name": "이첩송부받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P1",
+   "gloss": "x 가 신고 y 를 국민권익위원회로부터 이첩 또는 송부받았다"
+  },
+  {
+   "name": "신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13.P1",
+   "gloss": "x 는 이 법 위반행위에 관한 신고"
+  },
+  {
+   "name": "종결가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P1",
+   "gloss": "x 가 신고 y 를 종결할 수 있는 사유 (제13조의3제2항 각 호)"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P3",
+   "gloss": "x 가 결과 y 를 신고자와 국민권익위원회에 통보한다"
+  },
+  {
+   "name": "조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P3",
+   "gloss": "x 가 결과 y 에 따라 공소 제기, 과태료 통보, 징계 등 필요한 조치를 한다"
+  },
+  {
+   "name": "알리다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P4",
+   "gloss": "x 가 결과 y 를 신고자에게 알린다"
+  },
+  {
+   "name": "이의신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P5",
+   "gloss": "x 가 결과 y 에 대해 이의신청을 할 수 있다"
+  },
+  {
+   "name": "재조사요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P6",
+   "gloss": "x 가 조사기관에 재조사를 요구할 수 있다"
+  },
+  {
+   "name": "충분하지않음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012268.A14.P6",
+   "phrase": "충분하지 아니하다고 인정되는 경우",
+   "gloss": "조사·감사 또는 수사 결과가 충분하지 아니하다고 인정되는 상태"
+  },
+  {
+   "name": "합리적이유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012268.A14.P6",
+   "phrase": "합리적인 이유",
+   "gloss": "재조사 요구의 합리적인 이유"
+  },
+  {
+   "name": "통보받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P5",
+   "gloss": "x 가 결과 y 를 통보받았다"
+  },
+  {
+   "name": "통지받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P5",
+   "gloss": "x 가 결과 y 를 통지받았다"
+  },
+  {
+   "name": "조사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13_3.P2",
+   "gloss": "x 는 제13조제1항제1호·제2호의 조사기관 (정의어)"
+  },
+  {
+   "name": "국민권익위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13.P1",
+   "gloss": "x 는 국민권익위원회"
+  },
+  {
+   "name": "재조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A14.P7",
+   "gloss": "x 가 사건 y 에 대해 재조사를 종료했다"
+  },
+  {
+   "name": "요지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A14.P7",
+   "gloss": "재조사 결과의 요지"
+  },
+  {
+   "name": "삭제",
+   "arity": 0,
+   "kind": "prim",
+   "src": "L012268.A14.P2",
+   "gloss": "삭제된 항 (규범 아님)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "관장업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A12",
+   "gloss": "x 는 업무 i 를 관장한다 (사건 아님: 소관 배분)"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A12",
+   "gloss": "x 는 이 법에 따른 업무 (제12조 각 호의 사항)"
+  },
+  {
+   "name": "제도개선업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A12.I1",
+   "gloss": "x 는 부정청탁·금품등 수수 금지 제도개선 및 교육·홍보계획의 수립·시행 업무"
+  },
+  {
+   "name": "기준작성업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A12.I2",
+   "gloss": "x 는 부정청탁 등 유형·판단기준·예방조치 기준의 작성·보급 업무"
+  },
+  {
+   "name": "신고처리업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A12.I3",
+   "gloss": "x 는 부정청탁 등 신고의 안내·상담·접수·처리 등 업무"
+  },
+  {
+   "name": "신고자보호업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A12.I4",
+   "gloss": "x 는 신고자 등에 대한 보호 및 보상 업무"
+  },
+  {
+   "name": "실태조사업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A12.I5",
+   "gloss": "x 는 제1호~제4호 업무 수행에 필요한 실태조사·자료 수집·관리·분석 업무"
+  },
+  {
+   "name": "과태료업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A12.I6",
+   "gloss": "x 는 신고자 등 보호 등 위반행위 관련 과태료 부과·징수 업무"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "부당이득환수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A17",
+   "gloss": "e 는 사건 k 에 대해 상대방에게 이미 지출·교부된 금액·물건·재산상 이익을 환수하는 행위이다"
+  },
+  {
+   "name": "위법확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A17",
+   "gloss": "k 는 제5조·제6조·제8조 위반으로 공직자등의 직무가 위법한 것으로 확정된 사건이다"
+  },
+  {
+   "name": "직무위반수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A17",
+   "gloss": "x 공직자등이 사건 k 의 직무를 제5조·제6조·제8조를 위반하여 수행하였다"
+  },
+  {
+   "name": "직무상대방",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A17",
+   "gloss": "y 는 사건 k 직무의 상대방이다"
+  },
+  {
+   "name": "지출교부재산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A17",
+   "gloss": "c 는 직무상대방에게 이미 지출·교부된 금액 또는 물건 또는 그 밖의 재산상 이익이다"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A1",
+   "gloss": "x 는 이 법의 목적 선언 조문의 내용"
+  },
+  {
+   "name": "금지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A1",
+   "gloss": "x 는 금품 수수 및 부정청탁을 금지하는 수단 행위"
+  },
+  {
+   "name": "보장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A1",
+   "gloss": "e 는 x 가 y 의 공정한 직무수행을 보장하는 사건"
+  },
+  {
+   "name": "확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A1",
+   "gloss": "e 는 x 가 국민의 신뢰를 확보하는 사건"
+  },
+  {
+   "name": "공정한직무수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A1",
+   "gloss": "x 는 공직자 등의 공정한 직무수행"
+  },
+  {
+   "name": "국민신뢰",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A1",
+   "gloss": "x 는 공공기관에 대한 국민의 신뢰"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "공무수행사인",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012268.A11.P1",
+   "gloss": "x 는 제11조제1항 각 호의 자로서 공무를 수행하는 자",
+   "params": [
+    "x"
+   ],
+   "def": "위원회위원(x) ∨ 위임수탁자(x) ∨ 파견인력(x) ∨ 심의평가자(x)"
+  },
+  {
+   "name": "공무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A11.P1.I3",
+   "gloss": "x 는 공공기관이 수행하는 공적 업무"
+  },
+  {
+   "name": "위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A11.P1.I1",
+   "gloss": "x 는 각종 위원회의 공직자가 아닌 위원"
+  },
+  {
+   "name": "위임수탁자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A11.P1.I2",
+   "gloss": "x 는 법령에 따라 공공기관의 권한을 위임·위탁받은 법인·단체·기관·개인"
+  },
+  {
+   "name": "파견인력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A11.P1.I3",
+   "gloss": "x 는 공무 수행을 위해 민간부문에서 공공기관에 파견 나온 사람"
+  },
+  {
+   "name": "심의평가자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A11.P1.I4",
+   "gloss": "x 는 법령에 따라 공무상 심의·평가 등을 하는 개인 또는 법인·단체"
+  },
+  {
+   "name": "공무수행자소속기관장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A11.P2",
+   "gloss": "y 는 공무수행사인 x 에 대해 제11조제2항 각 호에 따라 소속기관장으로 보는 공공기관의 장"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "공공기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A16",
+   "gloss": "x 는 공공기관의 장"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A16",
+   "gloss": "x 가 직무를 수행하는 행위 i"
+  },
+  {
+   "name": "위반사실발견",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012268.A16",
+   "gloss": "x 가 사건 k 의 위반 사실을 발견하였다 (조문 제5·6·8조 위반)"
+  },
+  {
+   "name": "위반행위",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012268.A16",
+   "gloss": "사건 k 가 제5조·제6조·제8조 위반 행위로서 직무 i 와 관련된다"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A16",
+   "gloss": "x 는 직무"
+  },
+  {
+   "name": "직무중지취소등조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A16",
+   "gloss": "사건 e 가 직무 i 를 중지하거나 취소하는 등 필요한 조치이다"
+  },
+  {
+   "name": "필요한조치",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한 조치",
+   "src": "L012268.A16"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A18",
+   "gloss": "x 가 업무 u 를 수행하거나 수행하였다"
+  },
+  {
+   "name": "수수신고업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A18.I2",
+   "gloss": "u 는 제9조에 따른 수수 금지 금품등 신고 및 처리에 관한 업무이다"
+  },
+  {
+   "name": "처리과정비밀",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A18",
+   "gloss": "정보 s 는 업무 u 의 처리 과정에서 알게 된 비밀이다"
+  },
+  {
+   "name": "공개허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P7",
+   "gloss": "x 가 정보 s 를 제7조제7항에 따라 공개한다"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A18",
+   "gloss": "x 가 비밀 s 를 누설한다"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A18",
+   "gloss": "s 는 비밀이다 (처리과정에서 알게 된 정보)"
+  },
+  {
+   "name": "부정청탁받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A6",
+   "gloss": "x 가 사건 b 에서 부정청탁을 받은 것"
+  },
+  {
+   "name": "따라",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A6",
+   "gloss": "사건 e 의 직무수행이 사건 b 의 부정청탁에 따른 것"
+  },
+  {
+   "name": "감사원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A97",
+   "gloss": "x 는 감사원"
+  },
+  {
+   "name": "사원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사단·회사 y 의 사원"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 수사기관 (검사·사법경찰관리)"
+  },
+  {
+   "name": "위반행위목격자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13.P1",
+   "gloss": "x 가 이 법 위반행위의 발생 사실을 알게 된 자"
+  },
+  {
+   "name": "신고수신기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13.P1.I2",
+   "gloss": "x 는 감사원 또는 수사기관"
+  },
+  {
+   "name": "공공기관감독기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13.P1.I1",
+   "gloss": "x 는 위반행위가 발생한 공공기관 또는 그 감독기관"
+  },
+  {
+   "name": "신고거짓",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13.P2.I1",
+   "gloss": "신고 j 의 내용이 거짓이라는 사실을 알았거나 알 수 있었던 경우"
+  },
+  {
+   "name": "금품특혜요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13.P2.I2",
+   "gloss": "신고 j 와 관련하여 y 에게 금품등이나 근무관계상 특혜를 요구한 경우"
+  },
+  {
+   "name": "부정목적신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A13.P2.I3",
+   "gloss": "신고 j 가 부정한 목적으로 행해진 경우"
+  },
+  {
+   "name": "보호보상박탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13.P2",
+   "gloss": "x 가 신고 y 에 대해 이 법에 따른 보호 및 보상을 받지 못한다"
+  },
+  {
+   "name": "신고서류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A13.P3",
+   "gloss": "문서 d 는 신고자 x 의 인적사항·신고의 취지·이유·내용을 적고 서명한 것이다"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "대법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 대법원"
+  },
+  {
+   "name": "대법원규칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A108",
+   "gloss": "x 는 대법원규칙"
+  },
+  {
+   "name": "헌법재판소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A111",
+   "gloss": "x 는 헌법재판소"
+  },
+  {
+   "name": "선거관리위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A114",
+   "gloss": "x 는 선거관리위원회"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "재청탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P2",
+   "gloss": "x 가 y 를 다시 받다 (동일한 부정청탁)"
+  },
+  {
+   "name": "부정청탁임알림",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P1",
+   "gloss": "x 가 사건 e 에서 부정청탁 y 임을 알리다"
+  },
+  {
+   "name": "거절의사표시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P1",
+   "gloss": "사건 e 에서 거절하는 의사를 명확히 표시하다"
+  },
+  {
+   "name": "사건조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P2",
+   "gloss": "x 가 y 에 대해 제1항에 따른 조치를 하다"
+  },
+  {
+   "name": "서면신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P2",
+   "gloss": "사건 e 에서 서면(전자문서 포함)으로 신고하다"
+  },
+  {
+   "name": "신고조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P3",
+   "gloss": "사건 e 에서 신고의 경위·취지·내용·증거자료를 조사하다"
+  },
+  {
+   "name": "부정청탁확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P3",
+   "gloss": "사건 e 에서 신고 내용이 부정청탁에 해당하는지 확인하다"
+  },
+  {
+   "name": "신속",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "신속하게",
+   "src": "L012268.A7.P3"
+  },
+  {
+   "name": "지장인정",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "직무 수행에 지장이 있다고 인정하는 경우",
+   "src": "L012268.A7.P4"
+  },
+  {
+   "name": "직무참여일시중지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P4.I1",
+   "gloss": "x 가 공직자등 y 에 대해 직무 참여 일시중지 조치"
+  },
+  {
+   "name": "직무대리자지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P4.I2",
+   "gloss": "x 가 공직자등 y 에 대해 직무 대리자 지정 조치"
+  },
+  {
+   "name": "전보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P4.I3",
+   "gloss": "x 가 공직자등 y 를 전보하는 조치"
+  },
+  {
+   "name": "그밖의조치",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "국회규칙·대법원규칙·헌법재판소규칙·중앙선거관리위원회규칙·대통령령",
+   "what": "제4항 각 호 외의 조치 사항",
+   "src": "L012268.A7.P4.I4"
+  },
+  {
+   "name": "대체곤란",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "직무를 수행하는 공직자등을 대체하기 지극히 어려운 경우",
+   "src": "L012268.A7.P5.I1"
+  },
+  {
+   "name": "영향미미",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공직자등의 직무수행에 미치는 영향이 크지 아니한 경우",
+   "src": "L012268.A7.P5.I2"
+  },
+  {
+   "name": "공익필요성",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공익증진을 이유로 직무수행의 필요성이 더 큰 경우",
+   "src": "L012268.A7.P5.I3"
+  },
+  {
+   "name": "직무수행허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P5",
+   "gloss": "x 가 공직자등 y 에게 직무를 수행하게 하다"
+  },
+  {
+   "name": "주기적점검",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012268.A7.P5",
+   "gloss": "담당관 x 가 공직자등 y 의 공정한 직무수행 여부를 주기적으로 확인·점검하다 (사건 e 의 수단)"
+  },
+  {
+   "name": "담당관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L012268.A20",
+   "src": "L012268.A20"
+  },
+  {
+   "name": "신고대상기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A7.P6",
+   "gloss": "x 는 감독기관·감사원·수사기관·국민권익위원회 중 하나"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A7.P7",
+   "gloss": "사건 e 에서 부정청탁 내용 및 조치사항을 인터넷 홈페이지 등에 공개하다"
+  },
+  {
+   "name": "처리사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "부정청탁의 신고·확인·처리 및 기록·관리·공개 등 필요 사항",
+   "src": "L012268.A7.P8"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "의사표시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A107",
+   "gloss": "x 는 의사표시"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "증여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A554",
+   "gloss": "x 는 증여계약"
+  },
+  {
+   "name": "배우자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 배우자"
+  },
+  {
+   "name": "수수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A8.P1",
+   "gloss": "x 가 금품등 y 를 받거나 요구 또는 약속하는 것"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A8.P5",
+   "gloss": "x 가 금품등 y 를 제공하는 것"
+  },
+  {
+   "name": "제공약속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A8.P5",
+   "gloss": "x 가 금품등 y 의 제공을 약속하거나 의사표시하는 것"
+  },
+  {
+   "name": "동일인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A8.P1",
+   "gloss": "x 와 y 가 같은 사람"
+  },
+  {
+   "name": "직무관련",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "직무와 관련하여",
+   "src": "L012268.A8.P2"
+  },
+  {
+   "name": "수수금지금품등",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "c"
+   ],
+   "def": "금품등(c) ∧ ∃ x. 공직자등(x) ∧ 직무관련(c,x)",
+   "src": "L012268.A8.P4"
+  },
+  {
+   "name": "1회금액초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A8.P1",
+   "gloss": "금품등 c 의 1회 가액이 100만원을 초과함"
+  },
+  {
+   "name": "회계연도금액초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A8.P1",
+   "gloss": "동일인으로부터 받은 금품등 합계가 회계연도 300만원을 초과함"
+  },
+  {
+   "name": "사적거래채무이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A8.P3.I3",
+   "gloss": "c 는 사적 거래(증여 제외)로 인한 채무 이행 등 정당한 권원에 의한 금품등"
+  },
+  {
+   "name": "대통령령가액이내",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "음식물·경조사비·선물 등의 가액 범위",
+   "src": "L012268.A8.P3.I2"
+  },
+  {
+   "name": "외부강의사례금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A10",
+   "gloss": "c 는 제10조의 외부강의등에 관한 사례금"
+  },
+  {
+   "name": "공공기관지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A8.P3.I1",
+   "gloss": "기관 b 가 공직자 x 에게 지급 또는 상급자가 하급자에게 위로·격려·포상 목적으로 제공하는 금품 c"
+  },
+  {
+   "name": "공식행사제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A8.P3.I6",
+   "gloss": "c 는 공식행사에서 주최자가 참석자에게 일률적으로 제공한 금품"
+  },
+  {
+   "name": "기념품홍보용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A8.P3.I7",
+   "gloss": "c 는 불특정 다수에게 배포하는 기념품·홍보용품 또는 경연·추첨 보상"
+  },
+  {
+   "name": "사회상규허용",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "다른 법령·기준 또는 사회상규에 따라 허용되는",
+   "src": "L012268.A8.P3.I8"
+  },
+  {
+   "name": "구성원상조",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A8.P3.I5",
+   "gloss": "c 는 직원상조회 등 단체가 구성원에게 제공하는 금품등 또는 장기 친분자의 어려운 처지 제공"
+  },
+  {
+   "name": "정당권원",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 권원",
+   "src": "L012268.A8.P3.I3"
+  },
+  {
+   "name": "제외대상증여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A8.P3.I3",
+   "gloss": "c 는 증여계약에 의한 금품등"
+  },
+  {
+   "name": "대가성",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "대가성 여부를 불문하고",
+   "src": "L012268.A8.P2"
+  },
+  {
+   "name": "허용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A8.P3",
+   "gloss": "금품등 c 가 수수금지 대상이 아님"
+  },
+  {
+   "name": "공정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A3.P1",
+   "gloss": "x 가 공정하게 직무를 수행하다 (분해 힌트 술어)"
+  },
+  {
+   "name": "노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A3.P1",
+   "gloss": "x 가 y 를 위하여 노력하다"
+  },
+  {
+   "name": "보호조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A3.P3",
+   "gloss": "x 가 y 에 대해 적절한 보호조치를 하다"
+  },
+  {
+   "name": "근무여건조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A3.P1",
+   "gloss": "x 가 y 의 근무 여건을 조성하다"
+  },
+  {
+   "name": "공직문화형성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A3.P2",
+   "gloss": "x 가 y 의 공직문화를 형성하다"
+  },
+  {
+   "name": "공직자등보호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A3.P3",
+   "gloss": "x 가 공직자등 y 를 불이익으로부터 보호하다"
+  },
+  {
+   "name": "신고등조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A3.P3",
+   "gloss": "y 는 x 가 위반행위 신고 등 이 법에 따른 조치를 하는 사건이다"
+  },
+  {
+   "name": "불이익",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L012268.A3.P3",
+   "phrase": "불이익을 당하지 아니하도록",
+   "gloss": "x 가 사건 e 로 불이익을 당하다 (불확정)"
+  },
+  {
+   "name": "교육",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A19.P1",
+   "gloss": "x 가 내용 c 를 교육하다"
+  },
+  {
+   "name": "서약서받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A19.P1",
+   "gloss": "x 가 서약서 c 를 받다"
+  },
+  {
+   "name": "준수약속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A19.P1",
+   "gloss": "x 가 y 준수를 약속하다"
+  },
+  {
+   "name": "유도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A19.P2",
+   "gloss": "x 가 국민에게 법 준수를 유도하다"
+  },
+  {
+   "name": "지원요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012268.A19.P3",
+   "gloss": "x 가 y 에게 지원을 요청하다 (사건 e)"
+  },
+  {
+   "name": "협력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A19.P3",
+   "gloss": "x 가 사건 e 에 적극 협력하다"
+  },
+  {
+   "name": "담당관지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A20",
+   "gloss": "x 가 공직자등 y 를 부정청탁 금지 등 담당관으로 지정한다"
+  },
+  {
+   "name": "교육상담업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A20.I1",
+   "gloss": "x 는 부정청탁 금지 및 금품등 수수 금지에 관한 교육·상담 업무"
+  },
+  {
+   "name": "신고접수처리업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A20.I2",
+   "gloss": "x 는 이 법에 따른 신고·신청의 접수, 처리 및 내용의 조사 업무"
+  },
+  {
+   "name": "위반행위통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A20.I3",
+   "gloss": "x 가 소속기관장의 위반행위를 발견하여 사건 k 의 사실을 법원 또는 수사기관에 통보한다"
+  },
+  {
+   "name": "인도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A188",
+   "gloss": "x 는 물건의 인도 (동산 물권양도의 효력요건)"
+  },
+  {
+   "name": "신고조건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A9.P1",
+   "gloss": "x 는 제9조제1항 각 호의 신고 사유에 해당하는 공직자등의 상황"
+  },
+  {
+   "name": "금품등수수약속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A9.P1",
+   "gloss": "x 가 수수 금지 금품등 c 의 제공 약속 또는 의사표시를 받았다"
+  },
+  {
+   "name": "배우자수수알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A9.P1",
+   "gloss": "x 가 배우자가 수수 금지 금품등 c 를 받거나 약속·의사표시를 받은 사실을 알게 되었다"
+  },
+  {
+   "name": "반환대상금품",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A9.P2",
+   "gloss": "c 는 x 가 제공자에게 반환해야 하는 수수 금지 금품등"
+  },
+  {
+   "name": "인도사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A9.P2",
+   "gloss": "x 는 금품등을 소속기관장에게 인도해야 하는 사유(멸실·부패·제공자 불명·반환곤란)에 해당하는 상황"
+  },
+  {
+   "name": "수수금지인정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012268.A9.P3",
+   "gloss": "c 가 수수 금지 금품등에 해당한다고 기관장 x 가 인정함"
+  },
+  {
+   "name": "수사필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012268.A9.P3",
+   "phrase": "수사의 필요성이 있다고 인정하는 때",
+   "gloss": "수사의 필요성이 있다고 인정하는 상태"
+  },
+  {
+   "name": "수사기관통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A9.P3",
+   "gloss": "사건 e 에서 기관장이 내용 c 를 수사기관에 통보함"
+  },
+  {
+   "name": "직무지장",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012268.A9.P5",
+   "phrase": "직무의 수행에 지장이 있다고 인정하는 경우",
+   "gloss": "직무 수행에 지장이 있다고 인정되는 상태"
+  },
+  {
+   "name": "제7조조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012268.A9.P5",
+   "gloss": "기관장 x 가 공직자등 y 에게 제7조제4항·제5항의 조치를 함"
+  },
+  {
+   "name": "배우자반환요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012268.A9.P7",
+   "gloss": "기관장 x 가 배우자 y 에게 금품등 c 를 제공자에게 반환하도록 요구함"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012268.A9.P8",
+   "instrument": "대통령령",
+   "what": "수수 금지 금품등의 신고 및 처리 등에 필요한 사항"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "공직자등(y) ∧ 직무수행(y)",
+   "act": "∃ e. 부정청탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ (∃ z. 공직자등(z) ∧ 행위자(e,z))",
+   "tgt": "공직자등",
+   "tgt_class": "person",
+   "obj": "부정청탁",
+   "obj_class": "act",
+   "note": "대상 조건 c1~c15 는 원문 열거 호 — 각 호는 부정청탁 내용을 정하는 조건으로 별도 술어화 필요(issues 참고)",
+   "id": "A5.N1",
+   "src": "L012268.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "사건(x)",
+   "cond": "∃ i. 호(i) ∧ 해당(x,i)",
+   "act": "¬ 적용(x)",
+   "tgt": "이 법",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "exempt": "⊥",
+   "note": "제1항 본문에도 불구하고 적용을 배제하는 특칙 (overrides L012268.A5.P1)",
+   "id": "A5.N2",
+   "src": "L012268.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "m"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "외부강의등(e,k) ∧ 요청받음(k) ∧ 사실상영향력(x,k) ∧ 사례금(m) ∧ 대통령령금액(m) ∧ 사례금수수(x,k,m)",
+   "act": "⊥",
+   "tgt": "사례금",
+   "tgt_class": "money",
+   "obj": "외부강의등",
+   "obj_class": "act",
+   "note": "금액 초과 사례금 수수 금지. 대통령령금액 은 위임 기호; 초과 조건은 cond 에서 ¬ 대통령령금액 과 결합하여 표현하는 것이 정확하나 원문 'in excess' 를 act 금지로 옮김",
+   "id": "A10.N1",
+   "src": "L012268.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "외부강의등(e,k) ∧ 사례금수수(x,k,m) ∧ 외부강의등종료(k,a)",
+   "act": "∃ e. 서면(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,소속기관장) ∧ 외부강의등요청명세(k) ∧ 기한내(a,e,10일)",
+   "exempt": "국가지방자치단체요청(k)",
+   "tgt": "외부강의등 요청 명세",
+   "tgt_class": "record",
+   "obj": "외부강의등",
+   "obj_class": "act",
+   "note": "신고 기한 10일; 기한 표현 기한내 는 시간 불확정이 아닌 명시 기간",
+   "id": "A10.N2",
+   "src": "L012268.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "∃ e. 신고(e) ∧ 행위자(e,y) ∧ 대상(e,k) ∧ 공정직무수행저해(x,k)",
+   "act": "제한가능(x,k)",
+   "tgt": "외부강의등",
+   "tgt_class": "act",
+   "obj": "외부강의등",
+   "obj_class": "act",
+   "note": "제2항 신고를 전제로 함; 주체 y 는 공직자등",
+   "id": "A10.N3",
+   "src": "L012268.A10.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "m",
+    "a"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "사례금수수(x,k,m) ∧ 초과사례금(m,k) ∧ 제공자(y,k)",
+   "act": "∃ e. 초과금액반환(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,m) ∧ 지체없이(a,e)",
+   "tgt": "초과금액",
+   "tgt_class": "money",
+   "obj": "사례금",
+   "obj_class": "money",
+   "id": "A10.N5",
+   "src": "L012268.A10.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "신고자(x,i)",
+   "cond": "신고대상(i)",
+   "act": "∃ y. 변호사(y) ∧ 선임(x,y) ∧ 신고대리(y,i)",
+   "tgt": "신고",
+   "tgt_class": "act",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "exempt": "⊥",
+   "note": "제13조제3항 적용 배제 (비실명)",
+   "id": "A13_2.N1",
+   "src": "L012268.A13_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "⊤",
+   "cond": "갈음서류(d,x)",
+   "act": "⊤",
+   "tgt": "인적사항",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "신고자 인적사항 및 서명문서를 변호사 것으로 갈음",
+   "id": "A13_2.N2",
+   "src": "L012268.A13_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "신고자(x,i) ∨ ∃ y. 변호사(y) ∧ 신고대리(y,i)",
+   "cond": "신고(i)",
+   "act": "∃ b. 국민권익위원회(b) ∧ 제출대상(i,b)",
+   "tgt": "신고",
+   "tgt_class": "proceeding",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "국민권익위원회에 신고하여야 함",
+   "id": "A13_2.N3",
+   "src": "L012268.A13_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "b"
+   ],
+   "subject": "신고자(x,i) ∨ ∃ y. 변호사(y) ∧ 신고대리(y,i)",
+   "cond": "신고(i) ∧ 국민권익위원회(b) ∧ 제출대상(i,b)",
+   "act": "입증자료(f) ∧ 위임장(g) ∧ 제출(x,f,b) ∧ 제출(x,g,b) ∧ 신고취지명시(x,i)",
+   "tgt": "인적사항 및 입증자료 및 위임장",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "신고자 인적사항 포함 제출",
+   "id": "A13_2.N4",
+   "src": "L012268.A13_2.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "b",
+    "f"
+   ],
+   "subject": "국민권익위원회(b)",
+   "cond": "제출자료(f,b)",
+   "act": "봉인보관(b,f)",
+   "tgt": "제출된 자료",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "id": "A13_2.N5",
+   "src": "L012268.A13_2.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "b",
+    "f",
+    "y"
+   ],
+   "subject": "국민권익위원회(b)",
+   "cond": "제출자료(f,b) ∧ 신고자(y,i) ∧ 신고자자료(f,i)",
+   "act": "열람(b,f)",
+   "exempt": "본인동의(y,f)",
+   "tgt": "제출된 자료",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "id": "A13_2.N6",
+   "src": "L012268.A13_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "조사기관(x)",
+   "cond": "(신고받다(x,i) ∨ 이첩송부받다(x,i)) ∧ ¬ 종결가능(x,i)",
+   "act": "∃ e. 수사(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "신고 내용",
+   "tgt_class": "proceeding",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "exempt": "종결가능(x,i)",
+   "note": "제13조제1항 신고 또는 제13조의3제3항 이첩·송부; 필요한 조사·감사·수사",
+   "id": "A14.N1",
+   "src": "L012268.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "조사기관(x)",
+   "cond": "이첩송부받다(x,i)",
+   "act": "⊤",
+   "tgt": "통보 대상 여부",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2: 국민권익위원회로부터 이첩 또는 송부받은 경우 통보 주체 한정 (규정 취지 선언)",
+   "id": "A14.N2",
+   "src": "L012268.A14.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "조사기관(x)",
+   "cond": "신고받다(x,i) ∨ 이첩송부받다(x,i)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,i) ∧ 지체없이(a,e)",
+   "tgt": "조사·감사·수사 결과",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2: 10일 이내 통보 (기한 10일 — ot 시간 제약 미표현); 공소제기·과태료통보·징계 등 조치 의무 포함",
+   "id": "A14.N3",
+   "src": "L012268.A14.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국민권익위원회(x)",
+   "cond": "통보받다(x,i)",
+   "act": "∃ e. 알리다(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,i)",
+   "tgt": "조사·감사·수사 결과",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "신고자에게 지체 없이 알림 — 신고자 역할 i 로 단순화",
+   "id": "A14.N4",
+   "src": "L012268.A14.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "신고자(x)",
+   "cond": "통보받다(x,i)",
+   "act": "∃ e. 이의신청(e) ∧ 행위자(e,x) ∧ 상대방(e,i)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2: 조사기관에 이의신청 가능",
+   "id": "A14.N5",
+   "src": "L012268.A14.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "신고자(x)",
+   "cond": "통지받다(x,i)",
+   "act": "∃ e. 이의신청(e) ∧ 행위자(e,x) ∧ 상대방(e,i)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2: 국민권익위원회에도 이의신청 가능",
+   "id": "A14.N6",
+   "src": "L012268.A14.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "국민권익위원회(x)",
+   "cond": "충분하지않음(k) ∧ 통보받다(x,k) ∧ 합리적이유(k)",
+   "act": "∃ e. 재조사요구(e) ∧ 행위자(e,x) ∧ 상대방(e,i)",
+   "tgt": "재조사",
+   "tgt_class": "proceeding",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "30일 이내 재조사 요구 — 기한 미표현; 증거자료 제출 등 합리적 이유 ot",
+   "id": "A14.N7",
+   "src": "L012268.A14.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "조사기관(x)",
+   "cond": "재조사요구(x,i)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,i)",
+   "tgt": "재조사 결과",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "7일 이내 통보 — 기한 미표현",
+   "id": "A14.N8",
+   "src": "L012268.A14.P7"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국민권익위원회(x)",
+   "cond": "통보받다(x,i) ∧ 재조사요구(x,i)",
+   "act": "∃ e. 알리다(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,요지)",
+   "tgt": "재조사 결과 요지",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "note": "통보받은 즉시 신고자에게 알림; 즉시성은 timely 로 표현 가능하나 생략",
+   "id": "A14.N9",
+   "src": "L012268.A14.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "국민권익위원회(x)",
+   "cond": "업무(u) ∧ 이법업무(u)",
+   "act": "관장업무(x,u)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "각 호 사항 열거는 u 의 내용을 제I호 술어들의 선언으로 정의함",
+   "id": "A12.N1",
+   "src": "L012268.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "c"
+   ],
+   "subject": "공공기관의장(x)",
+   "cond": "위법확정(k) ∧ 직무위반수행(x,k) ∧ 직무상대방(y,k) ∧ 지출교부재산(c,y)",
+   "act": "∃ e. 부당이득환수(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 내용(e,k)",
+   "tgt": "지출교부재산",
+   "tgt_class": "money",
+   "obj": "직무상대방 재산",
+   "obj_class": "money",
+   "note": "공공기관의 장 = 공공기관의 장 (정의어 공공기관 기반); 물건은 민법 물건 정의 후보",
+   "id": "A17.N1",
+   "src": "L012268.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "∃ e. 목적(e) ∧ 행위자(e,x) ∧ 내용(e,x)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "이법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문으로 규범력은 없으나 기호 구조만 기록",
+   "id": "A1.N1",
+   "src": "L012268.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "공공기관장(x)",
+   "cond": "공직자등(y) ∧ 직무(i) ∧ 직무수행(y,i) ∧ 위반행위(k,i) ∧ 위반사실발견(x,k)",
+   "act": "∃ e. 직무중지취소등조치(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "위법한 직무처리에 대한 조치",
+   "obj_class": "measure",
+   "note": "‘필요한 조치’는 ot 로 두고 직무중지취소등조치에 포함; 공직자등 y 는 직무수행 주체로 암묵 결속",
+   "id": "A16.N1",
+   "src": "L012268.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "u",
+    "s"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "(신고처리업무(u) ∨ 수수신고업무(u)) ∧ 업무수행(x,u) ∧ 처리과정비밀(s,u)",
+   "exempt": "공개허용(x,s)",
+   "act": "누설(x,s)",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "note": "업무수행은 과거형 포함 (수행하였던). 예외 단서는 exempt 로 처리.",
+   "id": "A18.N1",
+   "src": "L012268.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "b",
+    "e",
+    "i"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "부정청탁받음(b,x) ∧ 직무(i) ∧ 행위자(e,x) ∧ 직무수행(e,i) ∧ 따라(e,b)",
+   "act": "⊥",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "note": "금지 규범: 조건이 성립하는 직무수행 사건 e 가 존재하지 않아야 함. act 를 ⊥ 로 두어 금지를 표현",
+   "id": "A6.N1",
+   "src": "L012268.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "위반행위목격자(x)",
+   "cond": "위반행위(i) ∧ 발생(i) ∧ 알다(x,i)",
+   "act": "∃ e y. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ ( 공공기관감독기관(y) ∨ 신고수신기관(y) ∨ 국민권익위원회(y) ) ∧ 대상(e,i)",
+   "tgt": "위반행위 신고",
+   "tgt_class": "proceeding",
+   "obj": "위반행위",
+   "obj_class": "act",
+   "id": "A13.N1",
+   "src": "L012268.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "신고자(x)",
+   "cond": "신고(j) ∧ 행위자(j,x) ∧ ( 신고거짓(j) ∨ ∃ y. 금품특혜요구(j,y) ∨ 부정목적신고(j) )",
+   "act": "보호보상박탈(x,j)",
+   "tgt": "보호 및 보상",
+   "tgt_class": "right",
+   "obj": "보호 및 보상",
+   "obj_class": "right",
+   "id": "A13.N2",
+   "src": "L012268.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "d",
+    "g"
+   ],
+   "subject": "신고예정자(x)",
+   "cond": "신고(e) ∧ 행위자(e,x) ∧ 문서(d) ∧ 신고서류(d,x)",
+   "act": "∃ e2 g. 제출(e2) ∧ 행위자(e2,x) ∧ 대상(e2,d) ∧ 증거(g) ∧ 대상(e2,g)",
+   "tgt": "신고 문서 및 증거",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "id": "A13.N3",
+   "src": "L012268.A13.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "부정청탁(y) ∧ 받음(x,y)",
+   "act": "∃ e c. 부정청탁임알림(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 거절의사표시(e,c)",
+   "tgt": "부정청탁임 및 거절 의사",
+   "tgt_class": "record",
+   "obj": "부정청탁",
+   "obj_class": "act",
+   "id": "A7.N1",
+   "src": "L012268.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "∃ a. 사건조치(a,x,y) ∧ 재청탁(x,y)",
+   "act": "∃ e c. 서면신고(e) ∧ 행위자(e,x) ∧ 상대방(e,소속기관장(x)) ∧ 내용(e,c)",
+   "tgt": "동일 부정청탁 재수령 사실",
+   "tgt_class": "record",
+   "obj": "부정청탁",
+   "obj_class": "act",
+   "id": "A7.N2",
+   "src": "L012268.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "∃ s. 서면신고(s) ∧ 상대방(s,x) ∧ 내용(s,y)",
+   "act": "∃ e. 신고조사(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 부정청탁확인(e,y) ∧ 신속(e)",
+   "tgt": "신고 내용의 경위·취지·증거자료 및 부정청탁 해당 여부",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "id": "A7.N3",
+   "src": "L012268.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "공직자등(y) ∧ (부정청탁사실인지(x) ∨ 지장인정(x,y))",
+   "act": "직무참여일시중지(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "직무 참여",
+   "tgt_class": "measure",
+   "obj": "공직자등",
+   "obj_class": "measure",
+   "id": "A7.N4",
+   "src": "L012268.A7.P4.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "공직자등(y) ∧ (부정청탁사실인지(x) ∨ 지장인정(x,y))",
+   "act": "직무대리자지정(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "직무 대리자",
+   "tgt_class": "measure",
+   "obj": "공직자등",
+   "obj_class": "measure",
+   "id": "A7.N5",
+   "src": "L012268.A7.P4.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "공직자등(y) ∧ (부정청탁사실인지(x) ∨ 지장인정(x,y))",
+   "act": "전보(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "공직자등 전보",
+   "tgt_class": "measure",
+   "obj": "공직자등",
+   "obj_class": "measure",
+   "id": "A7.N6",
+   "src": "L012268.A7.P4.I3"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "공직자등(y) ∧ (부정청탁사실인지(x) ∨ 지장인정(x,y))",
+   "act": "그밖의조치(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "그 밖의 정하는 조치",
+   "tgt_class": "measure",
+   "obj": "공직자등",
+   "obj_class": "measure",
+   "id": "A7.N7",
+   "src": "L012268.A7.P4.I4"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "공직자등(y) ∧ (대체곤란(y) ∨ 영향미미(y) ∨ 공익필요성(y))",
+   "act": "∃ e. 직무수행허용(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "직무 수행 허용",
+   "tgt_class": "measure",
+   "obj": "공직자등",
+   "obj_class": "measure",
+   "note": "제4항 조치에도 불구 (overrides L012268.A7.P4)",
+   "id": "A7.N8",
+   "src": "L012268.A7.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "∃ s. 직무수행허용(s,y) ∧ 행위자(s,x) ∧ 공직자등(y)",
+   "act": "∃ e. 주기적점검(e,z,y) ∧ 행위자(e,z) ∧ 대상(e,y)",
+   "tgt": "공직자등의 공정한 직무수행 여부",
+   "tgt_class": "proceeding",
+   "obj": "공직자등",
+   "obj_class": "personal_data",
+   "note": "z 는 제20조 담당관 또는 다른 공직자등; 확인·점검을 하나의 점검 행위로 통합",
+   "id": "A7.N9",
+   "src": "L012268.A7.P5"
+  },
+  {
+   "slot": "N10",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "재청탁(x,y)",
+   "act": "∃ e. 서면신고(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,z) ∧ 신고대상기관(z)",
+   "tgt": "제2항 신고 사항",
+   "tgt_class": "record",
+   "obj": "신고",
+   "obj_class": "proceeding",
+   "id": "A7.N10",
+   "src": "L012268.A7.P6"
+  },
+  {
+   "slot": "N11",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "소속기관장(x)",
+   "cond": "부정청탁(y)",
+   "act": "∃ e c. 공개(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,y)",
+   "tgt": "부정청탁 내용 및 조치사항",
+   "tgt_class": "record",
+   "obj": "부정청탁",
+   "obj_class": "act",
+   "note": "다른 법령에 위반되지 아니하는 범위",
+   "id": "A7.N11",
+   "src": "L012268.A7.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "d"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "금품등(c) ∧ 동일인(d,x) ∧ 1회금액초과(c)",
+   "act": "¬ (수수(x,c))",
+   "tgt": "금품등",
+   "tgt_class": "money",
+   "obj": "금품등",
+   "obj_class": "money",
+   "note": "명목 무관, 1회 100만원 또는 회계연도 300만원 초과분 수수 금지",
+   "id": "A8.N1",
+   "src": "L012268.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "금품등(c) ∧ 직무관련(c,x)",
+   "act": "¬ (수수(x,c))",
+   "tgt": "금품등",
+   "tgt_class": "money",
+   "obj": "금품등",
+   "obj_class": "money",
+   "exempt": "허용(c)",
+   "note": "제1항 정한 금액 이하이며 대가성 불문",
+   "id": "A8.N2",
+   "src": "L012268.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "c"
+   ],
+   "subject": "금품등(c)",
+   "cond": "외부강의사례금(c) ∨ ∃ i. 허용(c)",
+   "act": "¬ 수수금지금품등(c)",
+   "tgt": "금품등",
+   "tgt_class": "money",
+   "obj": "금품등",
+   "obj_class": "money",
+   "note": "제3항 각 호의 예외 목록; 1호 공공기관지급, 2호 대통령령가액이내, 3호 사적거래채무이행 등 8개 호 포함",
+   "id": "A8.N3",
+   "src": "L012268.A8.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "y",
+    "c",
+    "x"
+   ],
+   "subject": "배우자(y,x) ∧ 공직자등(x)",
+   "cond": "수수금지금품등(c) ∧ 직무관련(c,x)",
+   "act": "¬ (수수(y,c) ∨ 제공약속(y,c))",
+   "tgt": "수수 금지 금품등",
+   "tgt_class": "money",
+   "obj": "금품등",
+   "obj_class": "money",
+   "note": "배우자가 받거나 요구하거나 제공받기로 약속하는 것 금지",
+   "id": "A8.N4",
+   "src": "L012268.A8.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "z",
+    "c",
+    "x"
+   ],
+   "subject": "∀ z. 누구든지(z)",
+   "cond": "수수금지금품등(c) ∧ (공직자등(x) ∨ 배우자(y,x))",
+   "act": "¬ (제공(z,c) ∨ 제공약속(z,c))",
+   "tgt": "수수 금지 금품등",
+   "tgt_class": "money",
+   "obj": "금품등",
+   "obj_class": "money",
+   "note": "누구든지 공직자등 또는 그 배우자에게 수수 금지 금품등을 제공하거나 제공 약속·의사표시 금지",
+   "id": "A8.N5",
+   "src": "L012268.A8.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ e. 노력(e,x) ∧ 근무여건조성(e,x)",
+   "tgt": "근무 여건",
+   "tgt_class": "record",
+   "obj": "공직자",
+   "obj_class": "body",
+   "note": "공직자가 공정하고 청렴하게 직무를 수행할 수 있는 근무 여건을 조성하기 위한 노력 의무",
+   "id": "A3.N1",
+   "src": "L012268.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 노력(e,x) ∧ 공직문화형성(e,x)",
+   "tgt": "공직문화",
+   "tgt_class": "act",
+   "obj": "공직자등",
+   "obj_class": "body",
+   "note": "부정청탁 및 금품등 수수를 용인하지 아니하는 공직문화 형성에 노력",
+   "id": "A3.N2",
+   "src": "L012268.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "공직자등(i) ∧ ∃ f. 신고등조치(f,i)",
+   "act": "∃ e. 보호조치(e,x) ∧ 공직자등보호(e,i) ∧ ¬ 불이익(i,f)",
+   "tgt": "공직자등",
+   "tgt_class": "person",
+   "obj": "공직자등",
+   "obj_class": "body",
+   "note": "위반행위 신고 등 조치를 함으로써 불이익을 당하지 아니하도록 적절한 보호조치를 하여야 한다",
+   "id": "A3.N3",
+   "src": "L012268.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공공기관의장(x)",
+   "cond": "⊤",
+   "act": "∃ c y. 공직자등(y) ∧ 교육(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "공직자등",
+   "tgt_class": "person",
+   "obj": "부정청탁 금지 및 금품등 수수 금지 내용",
+   "obj_class": "act",
+   "id": "A19.N1",
+   "src": "L012268.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관의장(x)",
+   "cond": "공직자등(y)",
+   "act": "∃ e. 서약서받다(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 준수약속(e,y)",
+   "tgt": "서약서",
+   "tgt_class": "record",
+   "obj": "부정청탁 금지 및 금품등 수수 금지 내용",
+   "obj_class": "act",
+   "id": "A19.N2",
+   "src": "L012268.A19.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공공기관의장(x)",
+   "cond": "⊤",
+   "act": "∃ e2. 유도(e2) ∧ 행위자(e2,x) ∧ 대상(e2,국민) ",
+   "tgt": "국민",
+   "tgt_class": "person",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "id": "A19.N3",
+   "src": "L012268.A19.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공공기관의장(x)",
+   "cond": "필요함(x)",
+   "act": "∃ e. 지원요청(e,x,국민권익위원회) ∧ 행위자(e,x) ∧ 상대방(e,국민권익위원회)",
+   "tgt": "국민권익위원회",
+   "tgt_class": "body",
+   "obj": "교육 및 홍보 등의 실시",
+   "obj_class": "act",
+   "id": "A19.N4",
+   "src": "L012268.A19.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국민권익위원회(x)",
+   "cond": "∃ e0. 지원요청(e0) ",
+   "act": "∃ e. 협력(e) ∧ 행위자(e,x)",
+   "tgt": "지원 요청",
+   "tgt_class": "proceeding",
+   "obj": "교육 및 홍보 등의 실시",
+   "obj_class": "act",
+   "id": "A19.N5",
+   "src": "L012268.A19.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관의장(x)",
+   "cond": "공직자등(y) ∧ 소속(y,x)",
+   "act": "담당관지정(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "담당관",
+   "tgt_class": "body",
+   "obj": "담당관",
+   "obj_class": "body",
+   "note": "소속 공직자등 중에서 지정. 소속(y,x) 는 암묵적 결속",
+   "id": "A20.N1",
+   "src": "L012268.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "신고조건(x) ∧ 금품등수수약속(x,i) ∧ 수수금지금품등(i)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,소속기관장) ∧ 대상(e,i) ∧ 지체없이(a,e) ∧ 서면(e)",
+   "tgt": "수수 금지 금품등 신고",
+   "tgt_class": "record",
+   "obj": "수수 금지 금품등",
+   "obj_class": "money",
+   "note": "제1항제1호와 제2호를 하나의 조건 신고조건으로 묶음",
+   "id": "A9.N1",
+   "src": "L012268.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "p",
+    "a"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "반환대상금품(c) ∧ 금품등수수약속(x,c) ∧ 제공자(p,c)",
+   "act": "(∃ e. 반환(e) ∧ 행위자(e,x) ∧ 상대방(e,p) ∧ 대상(e,c) ∧ 지체없이(a,e)) ∨ (∃ e. 거부의사표명(e) ∧ 행위자(e,x) ∧ 대상(e,c)) ∨ (∃ e. 반환요구(e) ∧ 행위자(e,x) ∧ 대상(e,c))",
+   "exempt": "인도사유(x) ∧ ∃ e. 인도(e) ∧ 행위자(e,x) ∧ 상대방(e,소속기관장) ∧ 대상(e,c)",
+   "tgt": "금품등 반환·거부",
+   "tgt_class": "money",
+   "obj": "수수 금지 금품등",
+   "obj_class": "money",
+   "note": "단서는 인도로 대체되는 예외(exempt)로 처리; 제2항 본문의 '또는 밝히도록' 은 대행 표현으로 보아 act 에 포함",
+   "id": "A9.N2",
+   "src": "L012268.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "g",
+    "c"
+   ],
+   "subject": "소속기관장(g)",
+   "cond": "(∃ e. 신고받다(e) ∧ 행위자(e,g) ∧ 대상(e,c)) ∨ (∃ e. 인도받다(e) ∧ 행위자(e,g) ∧ 대상(e,c))",
+   "act": "수수금지인정(c) → ((∃ e. 반환(e) ∧ 행위자(e,g) ∧ 대상(e,c)) ∨ (∃ e. 거부의사표시(e) ∧ 행위자(e,g) ∧ 대상(e,c)))",
+   "tgt": "금품등 반환 또는 거부 표시",
+   "tgt_class": "money",
+   "obj": "수수 금지 금품등",
+   "obj_class": "money",
+   "note": "병렬 1/2 — 반환·인도 또는 거부 표시 의무",
+   "id": "A9.N3",
+   "src": "L012268.A9.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "g",
+    "c",
+    "a"
+   ],
+   "subject": "소속기관장(g)",
+   "cond": "(∃ e. 신고받다(e) ∧ 행위자(e,g) ∧ 대상(e,c)) ∨ (∃ e. 인도받다(e) ∧ 행위자(e,g) ∧ 대상(e,c))",
+   "act": "∃ b. 수사필요(b) ∧ ∃ e. 수사기관통보(e) ∧ 행위자(e,g) ∧ 내용(e,c) ∧ 지체없이(a,e)",
+   "tgt": "수사기관 통보",
+   "tgt_class": "record",
+   "obj": "수수 금지 금품등",
+   "obj_class": "money",
+   "note": "병렬 2/2 — 수사 필요 시 지체 없이 통보",
+   "id": "A9.N4",
+   "src": "L012268.A9.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "g",
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "소속기관장(g)",
+   "cond": "소속기관장(g) ∧ 공직자등(x) ∧ 금품등수수약속(x,i) ∧ 수수금지금품등(i)",
+   "act": "∃ b. 수사필요(b) ∧ ∃ e. 수사기관통보(e) ∧ 행위자(e,g) ∧ 내용(e,i) ∧ 지체없이(a,e)",
+   "tgt": "수사기관 통보",
+   "tgt_class": "record",
+   "obj": "수수 금지 금품등",
+   "obj_class": "money",
+   "note": "제4항의 '공직자등 또는 그 배우자' 를 x 로 대표; 배우자 경우는 배우자수수알게됨 조건으로 추가 가능",
+   "id": "A9.N5",
+   "src": "L012268.A9.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "g",
+    "x",
+    "i"
+   ],
+   "subject": "소속기관장(g)",
+   "cond": "(∃ e. 수수사실알게됨(e) ∧ 행위자(e,g) ∧ 대상(e,i)) ∨ (∃ e. 신고·반환·인도·통보과정(e) ∧ 행위자(e,g) ∧ 대상(e,i)) ∧ 직무지장(x)",
+   "act": "제7조조치(g,x)",
+   "tgt": "공직자등에 대한 조치",
+   "tgt_class": "person",
+   "obj": "공직자등",
+   "obj_class": "body",
+   "note": "제7조제4항 각 호 및 제5항 조치",
+   "id": "A9.N6",
+   "src": "L012268.A9.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e0"
+   ],
+   "subject": "공직자등(x)",
+   "cond": "신고조건(x) ∨ 인도사유(x)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ (상대방(e,감독기관) ∨ 상대방(e,감사원) ∨ 상대방(e,수사기관) ∨ 상대방(e,국민권익위원회))",
+   "tgt": "신고 또는 인도 (기관 신고)",
+   "tgt_class": "proceeding",
+   "obj": "수수 금지 금품등",
+   "obj_class": "money",
+   "note": "제6항의 '같은 조 제2항 단서에 따른 인도' 포함",
+   "id": "A9.N7",
+   "src": "L012268.A9.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "g",
+    "x",
+    "c",
+    "p",
+    "a"
+   ],
+   "subject": "소속기관장(g)",
+   "cond": "배우자수수알게됨(x,c) ∧ ∃ e. 신고받다(e) ∧ 행위자(e,g) ∧ 신고자(e,x) ∧ 제1항제2호(e) ∧ 배우자반환거부(c) ∧ 수수금지인정(c)",
+   "act": "∃ e. 배우자반환요구(e) ∧ 행위자(e,g) ∧ 상대방(e,p) ∧ 대상(e,c) ∧ 지체없이(a,e)",
+   "tgt": "배우자의 금품등 반환 요구",
+   "tgt_class": "record",
+   "obj": "수수 금지 금품등",
+   "obj_class": "money",
+   "note": "제7항 — 배우자를 y 로 두고 상대방 p(제공자)로 반환 요구",
+   "id": "A9.N8",
+   "src": "L012268.A9.P7"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

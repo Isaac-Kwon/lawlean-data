@@ -1,0 +1,1791 @@
+{
+ "law": "L011021",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "농업인등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011021.A2.I1",
+   "gloss": "x 는 농업인등 (농업인 또는 농업법인 중 대통령령 기준에 해당하는 자)",
+   "params": [
+    "x"
+   ],
+   "def": "농업인(x) ∨ 농업법인(x)"
+  },
+  {
+   "name": "농업인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001979.A3.I2",
+   "see": "농업ㆍ농촌 및 식품산업 기본법 제3조제2호",
+   "gloss": "x 는 농업을 경영하거나 이에 종사하는 자로서 대통령령 기준에 해당하는 자"
+  },
+  {
+   "name": "농업법인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010958.A2.I2",
+   "see": "농어업경영체 육성 및 지원에 관한 법률 제2조제2호",
+   "gloss": "x 는 영농조합법인 또는 농업회사법인"
+  },
+  {
+   "name": "농외소득",
+   "arity": 2,
+   "kind": "def",
+   "src": "L011021.A2.I2",
+   "gloss": "c 는 사람 x 의 농외소득 (농업소득과 농업·임업 사업소득 외의 소득)",
+   "params": [
+    "x",
+    "c"
+   ],
+   "def": "소득(x,c) ∧ ¬농업소득(c) ∧ ¬농업임업사업소득(c)"
+  },
+  {
+   "name": "소득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A2.I2",
+   "gloss": "c 는 x 가 얻은 소득"
+  },
+  {
+   "name": "농업소득",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001649",
+   "see": "지방세법 제197조",
+   "gloss": "c 는 지방세법상 농업소득"
+  },
+  {
+   "name": "농업임업사업소득",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001565.A19",
+   "see": "소득세법 제19조",
+   "gloss": "c 는 농업·임업에서 발생하는 사업소득"
+  },
+  {
+   "name": "농외소득활동",
+   "arity": 2,
+   "kind": "def",
+   "src": "L011021.A2.I3",
+   "gloss": "e 는 사람 x 의 농외소득 활동 (농외소득 창출을 위한 자원·용역 활용 제품 생산·유통·홍보 등 행위로서 대통령령 규모 이하)",
+   "params": [
+    "x",
+    "e"
+   ],
+   "def": "행위(e) ∧ 행위자(e,x) ∧ ∃ c. 농외소득(x,c) ∧ 대상(e,c) ∧ 일정규모이하(e)"
+  },
+  {
+   "name": "일정규모이하",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011021.A2.I3",
+   "instrument": "대통령령",
+   "what": "농외소득 활동의 일정 규모 기준"
+  },
+  {
+   "name": "농업인등기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011021.A2.I1",
+   "instrument": "대통령령",
+   "what": "농업인 및 농업법인의 해당 기준"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "실태조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A5.P1",
+   "gloss": "x 는 농외소득원과 농외소득 활동 등에 대한 실태조사"
+  },
+  {
+   "name": "농림축산식품부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A5.P1",
+   "gloss": "x 는 농림축산식품부장관"
+  },
+  {
+   "name": "자료제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A5.P2",
+   "gloss": "x 는 실태조사를 위한 자료의 제출 또는 의견의 진술"
+  },
+  {
+   "name": "관련기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A5.P2",
+   "gloss": "x 는 관련 기업·연구기관 또는 단체"
+  },
+  {
+   "name": "협조가능사유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011021.A5.P3",
+   "phrase": "특별한 사유가 없는 한"
+  },
+  {
+   "name": "제출요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A5.P3",
+   "gloss": "x 가 사건 e 에서 자료 제출을 요청받음"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P1",
+   "gloss": "x 가 y 를 설치한다"
+  },
+  {
+   "name": "농산물가공기술활용센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A7.P1",
+   "gloss": "x 는 농산물가공기술활용센터"
+  },
+  {
+   "name": "지방농촌진흥기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000463.A3",
+   "gloss": "x 는 지방농촌진흥기관"
+  },
+  {
+   "name": "설치권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P1",
+   "gloss": "x 가 y 를 설치할 권한"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P3",
+   "gloss": "x 가 y 를 지원한다"
+  },
+  {
+   "name": "경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A7.P3",
+   "gloss": "x 는 활동에 필요한 경비"
+  },
+  {
+   "name": "예산범위지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P3",
+   "gloss": "x 가 y 를 예산의 범위에서 지원할 수 있다"
+  },
+  {
+   "name": "이행사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P2",
+   "gloss": "x 가 y 를 이행한다"
+  },
+  {
+   "name": "농외소득지원활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A7.P2",
+   "gloss": "x 는 농외소득 활동의 지원을 위한 활동"
+  },
+  {
+   "name": "설치운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A7.P4",
+   "gloss": "x 는 농산물가공기술활용센터의 설치ㆍ운영 등에 필요한 사항"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "농산물가공기술활용센터의 설치ㆍ운영 등에 필요한 사항",
+   "src": "L011021.A7.P4"
+  },
+  {
+   "name": "농외소득원개발지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P2.I1",
+   "gloss": "x 가 y 의 농외소득원 개발을 지원한다"
+  },
+  {
+   "name": "기술이전등지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P2.I2",
+   "gloss": "x 가 y 를 기술이전·지도자양성·교육·자문·상담·마케팅·홍보 지원한다"
+  },
+  {
+   "name": "공간기자재장비설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P2.I3",
+   "gloss": "x 가 y 에 필요한 공간 확보, 기자재·장비를 설치한다"
+  },
+  {
+   "name": "공동기자재장비설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P2.I4",
+   "gloss": "x 가 y 를 위해 공동으로 사용하는 기자재·장비를 설치한다"
+  },
+  {
+   "name": "성분분석품질검사실운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P2.I5",
+   "gloss": "x 가 y 제품의 성분분석, 자가 품질검사실 설치 및 운영인력 확보를 한다"
+  },
+  {
+   "name": "집적화공동활동지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A7.P2.I6",
+   "gloss": "x 가 y 를 위한 집적화 및 공동 활동을 지원한다"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "사업계획승인신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A9.P1",
+   "gloss": "x 가 제9조제1항의 사업계획 승인을 신청하는 행위 (사건)"
+  },
+  {
+   "name": "사업계획승인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A9.P1",
+   "gloss": "사업계획의 승인 (대상)"
+  },
+  {
+   "name": "사전협의요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A10.P1",
+   "gloss": "e 가 사업계획 승인 가능성 등에 관한 사전 협의 요청 행위"
+  },
+  {
+   "name": "사전협의절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011021.A10.P2",
+   "instrument": "대통령령",
+   "what": "사전 협의 절차 등에 필요한 사항"
+  },
+  {
+   "name": "시장군수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A10.P1",
+   "gloss": "x 는 시장·군수"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "원상회복",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A548",
+   "gloss": "x 는 해제로 인한 원상회복"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "취소처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12",
+   "gloss": "e 는 x 가 사업계획의 승인과 사업장의 건축허가를 취소하는 처분"
+  },
+  {
+   "name": "원상회복명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12",
+   "gloss": "e 는 x 가 해당 토지에 대해 원상회복을 명령하는 처분"
+  },
+  {
+   "name": "사유결여",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L011021.A12.P1.I1",
+   "gloss": "x 가 i 를 착공하거나 공사를 중단함에 정당한 사유가 없음"
+  },
+  {
+   "name": "미착공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12.P1.I1",
+   "gloss": "x 가 사업장 i 를 대통령령 기간까지 착공하지 아니함"
+  },
+  {
+   "name": "공사중단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12.P1.I1",
+   "gloss": "x 가 착공한 사업장 i 를 대통령령 기간 이상 중단함"
+  },
+  {
+   "name": "용지양도",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011021.A12.P1.I2",
+   "gloss": "x 가 착공 없이 사업장 용지 i 를 다른 사람 y 에게 양도함"
+  },
+  {
+   "name": "용지임대",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011021.A12.P1.I3",
+   "gloss": "x 가 사업장 용지 i 를 다른 사람 y 에게 임대함"
+  },
+  {
+   "name": "비사업용도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12.P1.I3",
+   "gloss": "x 가 사업장 용지 i 를 사업장이 아닌 용도로 사용함"
+  },
+  {
+   "name": "대집행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12.P2",
+   "gloss": "e 는 시장·군수 x 가 원상회복을 대집행으로 행하는 행위"
+  },
+  {
+   "name": "원상회복위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12.P2",
+   "gloss": "x 가 원상회복명령을 위반하여 원상회복을 하지 아니함"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12.P4",
+   "gloss": "e 는 시장·군수 x 가 사업계획 승인 취소 전에 청문을 실시하는 행위"
+  },
+  {
+   "name": "사업계획취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12.P4",
+   "gloss": "e 는 사업계획의 승인을 취소하는 처분"
+  },
+  {
+   "name": "행정대집행법",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001365",
+   "src": "L011021.A12.P3",
+   "gloss": "x 는 행정대집행법 (대집행 절차를 규율하는 법)"
+  },
+  {
+   "name": "대집행절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A12.P3",
+   "gloss": "x 는 제2항에 따른 대집행의 절차"
+  },
+  {
+   "name": "적용관계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A12.P3",
+   "gloss": "법 x 가 대상 y 에 적용됨"
+  },
+  {
+   "name": "대통령령기간",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "착공·공사중단 기간",
+   "src": "L011021.A12.P1.I1"
+  },
+  {
+   "name": "사업장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A12",
+   "gloss": "x 는 사업장"
+  },
+  {
+   "name": "사업장용지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A12.P1.I2",
+   "gloss": "x 는 사업장 용지"
+  },
+  {
+   "name": "건축허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A12.P1",
+   "gloss": "x 는 사업장의 건축허가"
+  },
+  {
+   "name": "청문",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001362.A2.I5",
+   "src": "L011021.A12.P4",
+   "gloss": "x 는 청문"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011021.A15.P1",
+   "gloss": "법 제15조제1항의 기관으로 제1항 각 호에 해당하는 자",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x) ∧ (공공기관운영법제4조해당(x) ∨ 대통령령공공기관(x))"
+  },
+  {
+   "name": "공공기관운영법제4조해당",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A4",
+   "see": "공공기관의 운영에 관한 법률 제4조"
+  },
+  {
+   "name": "대통령령공공기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011021.A15.P1.I2",
+   "instrument": "대통령령",
+   "what": "그 밖에 대통령령으로 정하는 공공기관"
+  },
+  {
+   "name": "농외소득활동제품",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011021.A7.P2.I5",
+   "gloss": "농외소득 활동제품",
+   "params": [
+    "x"
+   ],
+   "def": "농외소득활동제품(x)"
+  },
+  {
+   "name": "구매",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011021.A15.P1",
+   "gloss": "e 는 x 가 y 를 구매하는 사건"
+  },
+  {
+   "name": "구매촉진",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011021.A15.P1",
+   "gloss": "e 는 x 가 y 구매를 우선적으로 촉진하는 사건"
+  },
+  {
+   "name": "구매계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A15.P2",
+   "gloss": "e 는 x 가 구매계획 c 를 수립하는 사건"
+  },
+  {
+   "name": "구매계획공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A15.P2",
+   "gloss": "e 는 x 가 구매계획 c 를 공표하는 사건"
+  },
+  {
+   "name": "구매계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A15.P2",
+   "gloss": "x 는 농외소득 활동제품 구매계획"
+  },
+  {
+   "name": "협의",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011021.A15.P3",
+   "gloss": "e 는 x 가 y 와 c 에 관해 협의하는 사건"
+  },
+  {
+   "name": "수의계약구매",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011021.A15.P4",
+   "gloss": "e 는 x 가 y 를 수의계약으로 구매하는 사건"
+  },
+  {
+   "name": "수의계약절차관계법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A15.P5",
+   "gloss": "x 의 수의계약 절차 및 방법은 관계 법령에 따른다"
+  },
+  {
+   "name": "기관평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A15.P6",
+   "gloss": "e 는 감독기관 x 가 공공기관 y 에 대해 실시하는 기관평가"
+  },
+  {
+   "name": "감독기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A15.P6",
+   "gloss": "x 는 감독기관의 장"
+  },
+  {
+   "name": "구매실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A15.P6",
+   "gloss": "x 는 농외소득 활동제품 구매실적"
+  },
+  {
+   "name": "구매실적포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A15.P6",
+   "gloss": "e 는 x 가 기관평가 y 에 구매실적을 포함하는 사건"
+  },
+  {
+   "name": "미리",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L011021.A15.P3",
+   "phrase": "미리"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "농림축산식품부장관권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A16",
+   "gloss": "x 는 이 법에 따른 농림축산식품부장관의 권한"
+  },
+  {
+   "name": "권한일부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A16",
+   "gloss": "c 는 농림축산식품부장관 권한의 일부 e"
+  },
+  {
+   "name": "농촌진흥청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A16",
+   "gloss": "x 는 농촌진흥청장"
+  },
+  {
+   "name": "위임가능",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011021.A16",
+   "instrument": "대통령령",
+   "what": "농림축산식품부장관 권한의 농촌진흥청장 위임 방법과 범위"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "농외소득원개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A1",
+   "gloss": "x 는 농업인등이 생산하는 자원과 용역을 활용한 농외소득원 개발"
+  },
+  {
+   "name": "농외소득확대기회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A1",
+   "gloss": "x 는 농외소득 확대의 기회"
+  },
+  {
+   "name": "국민경제발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A1",
+   "gloss": "x 는 균형있는 국민경제 발전"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A1",
+   "gloss": "x 는 이 법의 목적 (선언적 목적 조항)"
+  },
+  {
+   "name": "농외소득활동시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A3",
+   "gloss": "x 는 농외소득 활동을 위한 시책"
+  },
+  {
+   "name": "시책수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A3",
+   "gloss": "e 는 주체 x 가 시책을 수립ㆍ시행하는 사건의 명제 (행위자 관계로 표현)"
+  },
+  {
+   "name": "지원방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A3",
+   "gloss": "x 는 시책 추진에 필요한 행정적ㆍ재정적 지원방안 등"
+  },
+  {
+   "name": "시책추진필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A3",
+   "gloss": "x 는 시책 c 의 추진에 필요하다"
+  },
+  {
+   "name": "행정재정지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A3",
+   "gloss": "x 는 행정적ㆍ재정적 지원방안을 마련하여야 할 주체"
+  },
+  {
+   "name": "관련단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A6",
+   "gloss": "x 는 농업인등의 농외소득 활동 촉진과 관련된 단체"
+  },
+  {
+   "name": "재정지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A6",
+   "gloss": "사건 e 는 주체가 대상 단체에 재정 및 그 밖의 지원을 제공하는 행위"
+  },
+  {
+   "name": "촉진필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011021.A6",
+   "phrase": "촉진하기 위하여",
+   "gloss": "지원이 농외소득 활동 촉진에 필요하다고 판단되는 요건"
+  },
+  {
+   "name": "품질및안전관리사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A8",
+   "gloss": "x 는 품질 및 안전 관리에 필요한 사항"
+  },
+  {
+   "name": "품질생산성향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A8",
+   "gloss": "x 는 농외소득 활동제품 등의 품질·생산성 향상 (목적)"
+  },
+  {
+   "name": "소비자보호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A8",
+   "gloss": "x 는 소비자 보호 (목적)"
+  },
+  {
+   "name": "사업계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A9.P1",
+   "gloss": "x 는 농외소득 활동에 관한 사업계획"
+  },
+  {
+   "name": "승인신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A9.P2",
+   "gloss": "사건 e 에서 x 가 사업계획 y 의 승인을 신청함"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A9.P2",
+   "gloss": "사건 e 는 승인 여부의 통지"
+  },
+  {
+   "name": "승인여부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A9.P2",
+   "gloss": "내용 c 가 사업계획 p 의 승인 여부"
+  },
+  {
+   "name": "통지기한경과",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L011021.A9.P2",
+   "phrase": "30일 이내",
+   "gloss": "신청 접수 a 로부터 통지 사건 e 까지 30일 이내"
+  },
+  {
+   "name": "지침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A9.P3",
+   "gloss": "x 는 사업계획 승인 업무 처리 지침"
+  },
+  {
+   "name": "고시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A9.P3",
+   "gloss": "사건 e 는 고시"
+  },
+  {
+   "name": "업무처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A9.P3",
+   "gloss": "사건 e 에서 x 가 사업계획 승인 업무를 처리함"
+  },
+  {
+   "name": "농외소득개시절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A9.P3",
+   "gloss": "농업인등의 농외소득 활동 개시에 따른 절차"
+  },
+  {
+   "name": "사업계획절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사업계획 작성 방법 및 절차",
+   "src": "L011021.A9.P1"
+  },
+  {
+   "name": "여성기업지원법적용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011021.A13",
+   "gloss": "x 가 「여성기업지원에 관한 법률」에 따라 지원하는 경우의 지원 주체 조건",
+   "see": "L001993"
+  },
+  {
+   "name": "농촌여성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A13",
+   "gloss": "y 는 농촌 여성"
+  },
+  {
+   "name": "농외소득활동촉진대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A13",
+   "gloss": "c 는 농외소득 활동 촉진의 대상"
+  },
+  {
+   "name": "자금인력기술교육직거래장터지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A13",
+   "gloss": "사건 e 는 농촌 여성에게 자금·인력·기술·교육·직거래 장터 등을 지원하는 행위 (지원 내용 c)"
+  },
+  {
+   "name": "우선지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A13",
+   "gloss": "사건 e 가 다른 지원보다 먼저 이루어짐 (c 는 지원 내용)"
+  },
+  {
+   "name": "종합계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P1",
+   "gloss": "e 는 x 가 종합계획 c 를 수립하는 사건"
+  },
+  {
+   "name": "종합계획시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P1",
+   "gloss": "e 는 x 가 종합계획 c 를 시행하는 사건"
+  },
+  {
+   "name": "종합계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A4.P1",
+   "gloss": "x 는 농업인등의 농외소득원 개발 및 농외소득 활동을 위한 종합계획"
+  },
+  {
+   "name": "종합계획통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P3",
+   "gloss": "e 는 x 가 종합계획을 y 에게 통보하는 사건"
+  },
+  {
+   "name": "자료협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P2",
+   "gloss": "e 는 x 가 y 에게 종합계획 수립에 필요한 자료 제출 또는 의견 진술 등의 협조를 요청하는 사건"
+  },
+  {
+   "name": "종합계획수립필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011021.A4.P2",
+   "phrase": "필요한 때"
+  },
+  {
+   "name": "추진계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A4.P4",
+   "gloss": "x 는 종합계획에 따른 연도별 추진계획"
+  },
+  {
+   "name": "추진계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P4",
+   "gloss": "e 는 x 가 추진계획 c 를 수립하는 사건"
+  },
+  {
+   "name": "추진계획시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P4",
+   "gloss": "e 는 x 가 추진계획 c 를 시행하는 사건"
+  },
+  {
+   "name": "시행계획연계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P4",
+   "gloss": "e 는 x 가 추진계획을 농촌진흥사업 연도별 시행계획과 연계하는 사건"
+  },
+  {
+   "name": "추진실적제출",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011021.A4.P5",
+   "gloss": "e 는 x 가 전년도 추진실적과 해당 연도 추진계획을 y 에게 제출하는 사건"
+  },
+  {
+   "name": "추진실적평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P5",
+   "gloss": "e 는 x 가 추진계획에 따른 추진실적 c 를 평가하는 사건"
+  },
+  {
+   "name": "평가결과반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A4.P6",
+   "gloss": "e 는 x 가 평가결과 c 를 다음연도 추진계획 수립 시에 반영하는 사건"
+  },
+  {
+   "name": "종합계획추진필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011021.A4.P7",
+   "instrument": "대통령령",
+   "what": "종합계획과 추진계획의 수립 및 시행에 필요한 사항"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A4.P1",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "특별자치도지사등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011021.A4.P3",
+   "gloss": "x 는 특별시장·광역시장·도지사 및 특별자치도지사"
+  },
+  {
+   "name": "농촌진흥사업시행계획",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011021.A4.P4",
+   "see": "L000463.A5"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "무상대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A14.P1",
+   "gloss": "x 가 y 를 무상으로 대부함"
+  },
+  {
+   "name": "농업인등추진필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A14.P1",
+   "gloss": "x 가 농외소득 활동 추진을 위해 필요함, y 는 그 추진 사업"
+  },
+  {
+   "name": "목적사업미시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A14.P2",
+   "gloss": "y 는 x 가 대부받은 날부터 2년이 지나도록 시행하지 아니한 목적사업"
+  },
+  {
+   "name": "대부받음",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011021.A14.P2",
+   "gloss": "x 가 y 를 사건 a 에서 대부받은 날(시점)"
+  },
+  {
+   "name": "해지가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A14.P2",
+   "gloss": "x 가 대부계약 y 를 해지할 수 있음"
+  },
+  {
+   "name": "해제가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011021.A14.P2",
+   "gloss": "x 가 대부계약 y 를 해제할 수 있음"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "∃ s. 실태조사(s) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "실태조사",
+   "tgt_class": "proceeding",
+   "obj": "농외소득원과 농외소득 활동",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L011021.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "∃ s. 실태조사(s)",
+   "act": "∃ c. 자료제출(c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ ∃ y. 관련기관(y) ∧ 상대방(e,y)",
+   "tgt": "자료 제출 또는 의견 진술",
+   "tgt_class": "record",
+   "obj": "관련 기업·연구기관 및 단체",
+   "obj_class": "body",
+   "id": "A5.N2",
+   "src": "L011021.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "관련기관(x)",
+   "cond": "제출요청받음(x,c) ∧ ¬ 협조가능사유없음(x)",
+   "act": "∃ f. 협조(f) ∧ 행위자(f,x) ∧ 대상(f,c)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "자료 제출 요청",
+   "obj_class": "act",
+   "exempt": "협조가능사유없음(x)",
+   "note": "협조 행위 술어는 norms 내 직접 사용; 제출요청받음은 N2 의 요청을 가리킴",
+   "id": "A5.N3",
+   "src": "L011021.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "∃ z. 지방농촌진흥기관(z)",
+   "act": "설치(x,y) ∧ 농산물가공기술활용센터(y)",
+   "tgt": "농산물가공기술활용센터",
+   "tgt_class": "measure",
+   "obj": "농산물가공기술활용센터",
+   "obj_class": "record",
+   "note": "목적: 농외소득원 개발 및 지원, 설치 장소는 지방농촌진흥기관",
+   "id": "A7.N1",
+   "src": "L011021.A7.P1"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "농외소득지원활동(y)",
+   "act": "예산범위지원(x,y) ∧ 경비(y)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "농외소득 활동 지원 경비",
+   "obj_class": "money",
+   "id": "A7.N8",
+   "src": "L011021.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농업인등(x)",
+   "cond": "¬ 사업계획승인신청(x)",
+   "act": "∃ y. 시장군수(y) ∧ 사전협의요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,사업계획승인)",
+   "tgt": "사업계획 승인 가능성 등 사전 협의",
+   "tgt_class": "proceeding",
+   "obj": "사전 협의",
+   "obj_class": "proceeding",
+   "note": "신청 전이라는 시점 조건을 cond 에 부정으로 표현",
+   "id": "A10.N1",
+   "src": "L011021.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "승인",
+    "건축",
+    "토지",
+    "e"
+   ],
+   "subject": "시장군수(x)",
+   "cond": "사업계획승인(승인자) ∧ (미착공(승인자,사업장) ∨ 공사중단(승인자,사업장) ∨ 용지양도(승인자,사업장,y) ∨ 용지임대(승인자,사업장,y) ∨ 비사업용도(승인자,사업장))",
+   "act": "∃ e. 취소처분(e) ∧ 행위자(e,x) ∧ 대상(e,승인) ∧ 대상(e,건축) ∨ 원상회복명령(e) ∧ 행위자(e,x) ∧ 대상(e,토지)",
+   "tgt": "사업계획 승인과 건축허가",
+   "tgt_class": "measure",
+   "obj": "사업계획 승인",
+   "obj_class": "measure",
+   "exempt": "⊥",
+   "note": "각 호 조건을 cond 에 OR로 묶음; 취소·명령 택일 가능 (may)",
+   "id": "A12.N1",
+   "src": "L011021.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시장군수(x)",
+   "cond": "원상회복위반(승인자,토지)",
+   "act": "∃ e. 대집행(e) ∧ 행위자(e,x) ∧ 대상(e,원상회복)",
+   "tgt": "원상회복",
+   "tgt_class": "act",
+   "obj": "원상회복명령",
+   "obj_class": "measure",
+   "id": "A12.N2",
+   "src": "L011021.A12.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "시장군수(x)",
+   "cond": "∃ n. 취소처분(n) ∧ 대상(n,승인자) ∧ 사업계획취소(n)",
+   "act": "∃ e. 청문실시(e) ∧ 행위자(e,x)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "사업계획 승인 취소",
+   "obj_class": "measure",
+   "id": "A12.N4",
+   "src": "L011021.A12.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "공공기관(x) ∧ 장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구매촉진(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 농외소득활동제품(y)",
+   "tgt": "농외소득 활동제품 구매",
+   "tgt_class": "act",
+   "obj": "농외소득 활동제품",
+   "obj_class": "record",
+   "note": "우선적 촉진의 정도는 원문에 정의 없음",
+   "id": "A15.N1",
+   "src": "L011021.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "공공기관(x) ∧ 장(x)",
+   "cond": "∃ p. 농업인등(p) ∧ 생산(p,c) ∧ 농외소득활동제품(c)",
+   "act": "∃ e. 구매계획수립(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 구매계획(c) ∧ ∃ f. 구매계획공표(f,c) ∧ 행위자(f,x) ∧ 내용(f,c)",
+   "tgt": "구매계획",
+   "tgt_class": "record",
+   "obj": "농외소득 활동제품",
+   "obj_class": "record",
+   "id": "A15.N2",
+   "src": "L011021.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "공공기관(x) ∧ 장(x)",
+   "cond": "∃ e0. 구매계획수립(e0,c) ∧ 행위자(e0,x)",
+   "act": "∃ e. 협의(e,x,농림축산식품부장관) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 미리(e,e0)",
+   "tgt": "구매계획 작성",
+   "tgt_class": "record",
+   "obj": "구매계획",
+   "obj_class": "record",
+   "id": "A15.N3",
+   "src": "L011021.A15.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "농외소득활동제품(y) ∧ ∃ p. 농업인등(p) ∧ 생산(p,y)",
+   "act": "∃ e. 수의계약구매(e,x,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "농외소득 활동제품",
+   "tgt_class": "record",
+   "obj": "농외소득 활동제품",
+   "obj_class": "record",
+   "id": "A15.N4",
+   "src": "L011021.A15.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "∃ e. 수의계약구매(e,x,x)",
+   "act": "수의계약절차관계법령(x)",
+   "tgt": "수의계약 절차 및 방법",
+   "tgt_class": "act",
+   "obj": "수의계약",
+   "obj_class": "act",
+   "id": "A15.N5",
+   "src": "L011021.A15.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "p",
+    "e"
+   ],
+   "subject": "감독기관(x) ∧ 장(x)",
+   "cond": "∃ e0. 기관평가(e0,x,y) ∧ 행위자(e0,x) ∧ 대상(e0,y) ∧ 공공기관(y)",
+   "act": "∃ e. 구매실적포함(e,x,e0) ∧ 행위자(e,x) ∧ 내용(e,구매실적)",
+   "tgt": "구매실적",
+   "tgt_class": "record",
+   "obj": "기관평가",
+   "obj_class": "proceeding",
+   "id": "A15.N6",
+   "src": "L011021.A15.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "농림축산식품부장관권한(c) ∧ 위임가능(c)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 농촌진흥청장(y)",
+   "tgt": "권한 일부",
+   "tgt_class": "right",
+   "obj": "농림축산식품부장관 권한",
+   "obj_class": "right",
+   "note": "대통령령으로 정하는 바에 따라 일부를 위임할 수 있음; 위임 방법은 위임가능 으로 위임",
+   "id": "A16.N1",
+   "src": "L011021.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x) ∧ 농외소득원개발(x) ∧ 농외소득확대기회(x) ∧ 국민경제발전(x)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "선언적 목적 조항으로 규범 효력 없음; 지원 수단과 이바지 관계는 술어로만 기록",
+   "id": "A1.N1",
+   "src": "L011021.A1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "p"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "농외소득활동시책(c) ∧ 시책추진필요(p,c)",
+   "act": "∃ e. 행위자(e,x) ∧ 대상(e,p) ∧ 지원방안(p)",
+   "tgt": "행정적ㆍ재정적 지원방안",
+   "tgt_class": "measure",
+   "obj": "농외소득 활동 시책",
+   "obj_class": "act",
+   "note": "주체는 국가 및 지방자치단체, 대상의 결속은 암묵적",
+   "id": "A3.N2",
+   "src": "L011021.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "e"
+   ],
+   "subject": "(국가(x) ∨ 지방자치단체(x))",
+   "cond": "관련단체(b) ∧ 농외소득활동(x) ∧ 촉진필요(b)",
+   "act": "재정지원(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,b)",
+   "tgt": "관련 단체",
+   "tgt_class": "body",
+   "obj": "농업인등의 농외소득 활동",
+   "obj_class": "act",
+   "note": "주체 x 는 국가 또는 지방자치단체; 농외소득활동(x) 은 사건 대상이 아니라 촉진 대상이므로 cond 의 원문 결속은 불완전함",
+   "id": "A6.N1",
+   "src": "L011021.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "p"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "품질및안전관리사항(s) ∧ (품질생산성향상(p) ∨ 소비자보호(p))",
+   "act": "∃ e c. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 내용(e,c) ∧ 지원목적(c,p)",
+   "tgt": "품질 및 안전 관리에 필요한 사항",
+   "tgt_class": "measure",
+   "obj": "농외소득 활동제품",
+   "obj_class": "record",
+   "note": "'지원목적(c,p)' 은 vocab 에 추가되지 않은 서술이므로 연결 술어로만 쓰였음; 행위자 x 의 주체 범위는 국가 및 지방자치단체 전체(목록 인자 x 는 상위 주체)",
+   "id": "A8.N1",
+   "src": "L011021.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "농업인등(x)",
+   "cond": "사업계획(p) ∧ 사업계획절차(p)",
+   "act": "∃ e. 사업(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "사업계획",
+   "tgt_class": "record",
+   "obj": "농외소득 활동 사업",
+   "obj_class": "act",
+   "note": "승인 조건은 같은 조 제1항 후단 'of 시장·군수의 승인' 으로 act 에 포함 필요; 승인 사건의 행위자는 별도 기호로 미표현",
+   "id": "A9.N1",
+   "src": "L011021.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "시장군수(x)",
+   "cond": "승인신청(a,y,p) ∧ 사업계획(p)",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 승인여부(c,p)",
+   "tgt": "승인 여부",
+   "tgt_class": "record",
+   "obj": "사업계획 승인 신청",
+   "obj_class": "proceeding",
+   "exempt": "통지기한경과(a,e)",
+   "note": "신청자 y 는 승인신청(a,y,p) 의 신청인; 시간 제약은 timely 기호로 처리",
+   "id": "A9.N2",
+   "src": "L011021.A9.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "업무처리(e,x) ∧ 농외소득개시절차(e)",
+   "act": "∃ g. 지침(g) ∧ 고시(g) ∧ 행위자(g,x)",
+   "tgt": "지침",
+   "tgt_class": "record",
+   "obj": "사업계획 승인 업무",
+   "obj_class": "proceeding",
+   "id": "A9.N4",
+   "src": "L011021.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "∃ b. 국가(b) ∧ 행위자(b,x) ∨ ∃ b. 지방자치단체(b) ∧ 행위자(b,x)",
+   "cond": "여성기업지원법적용(x) ∧ 농촌여성(y) ∧ 농외소득활동촉진대상(c)",
+   "act": "∃ e. 자금인력기술교육직거래장터지원(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 우선지원(e,c)",
+   "tgt": "농촌 여성",
+   "tgt_class": "person",
+   "obj": "농외소득 활동",
+   "obj_class": "act",
+   "note": "목적 조항(여권신장·농업농촌 유지발전)은 조건 원자에서 제외함",
+   "id": "A13.N1",
+   "src": "L011021.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 종합계획수립(e,x,c) ∧ 종합계획(c) ∧ 관계중앙행정기관장와협의(e)",
+   "tgt": "종합계획",
+   "tgt_class": "record",
+   "obj": "농업인등의 농외소득 활동 지원 종합계획",
+   "obj_class": "record",
+   "note": "5년마다 수립·시행; 시행 부분은 N1 계열로 동일 조문에 포함",
+   "id": "A4.N1",
+   "src": "L011021.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "종합계획수립필요(e)",
+   "act": "∃ e. 자료협조요청(e,x,y)",
+   "tgt": "자료 제출 또는 의견 진술 등의 협조",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A4.N2",
+   "src": "L011021.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "종합계획(c) ∧ 종합계획수립(e,x,c)",
+   "act": "∃ e. 종합계획통보(e,x,y) ∧ 관계중앙행정기관장(y) ∨ 특별자치도지사등(y)",
+   "tgt": "종합계획",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A4.N3",
+   "src": "L011021.A4.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "종합계획(c)",
+   "act": "∃ e c2. 추진계획수립(e,x,c2) ∧ 추진계획(c2) ∧ 시행계획연계(e,x,c2)",
+   "tgt": "추진계획",
+   "tgt_class": "record",
+   "obj": "추진계획",
+   "obj_class": "record",
+   "id": "A4.N4",
+   "src": "L011021.A4.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 추진실적제출(e,x,y)",
+   "tgt": "추진실적 및 추진계획",
+   "tgt_class": "record",
+   "obj": "추진계획",
+   "obj_class": "record",
+   "note": "병렬 1/2; 대통령령 위임 바에 따름",
+   "id": "A4.N5",
+   "src": "L011021.A4.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "추진계획(c)",
+   "act": "∃ e. 추진실적평가(e,x,c)",
+   "tgt": "추진실적",
+   "tgt_class": "record",
+   "obj": "추진계획",
+   "obj_class": "record",
+   "note": "병렬 2/2; 주체 표기는 원문 기준 농림축산식품부장관",
+   "id": "A4.N6",
+   "src": "L011021.A4.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "추진계획(c)",
+   "act": "∃ e. 평가결과반영(e,x,c)",
+   "tgt": "평가결과",
+   "tgt_class": "record",
+   "obj": "추진계획",
+   "obj_class": "record",
+   "id": "A4.N7",
+   "src": "L011021.A4.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "농업인등추진필요(x,y) ∧ 농업인등(i) ∧ 국유재산(y) ∨ 공유재산(y) ∨ 물품(y)",
+   "act": "무상대부(x,y) ∧ 농업인등(i) ∧ 상대방(e,i)",
+   "tgt": "국유재산과 공유재산 및 물품",
+   "tgt_class": "record",
+   "obj": "농업인등",
+   "obj_class": "personal_data",
+   "note": "'필요한 때에는' 은 조건 불확정 개념이므로 ot 처리 필요, 대부 근거 법은 참조로만 연결",
+   "id": "A14.N1",
+   "src": "L011021.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "a",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "대부받음(i,y,a) ∧ 목적사업미시행(y,x) ∧ 대부계약(y)",
+   "act": "해제가능(x,y) ∨ 해지가능(x,y)",
+   "tgt": "대부계약",
+   "tgt_class": "right",
+   "obj": "대부계약",
+   "obj_class": "right",
+   "note": "'2년이 지나도록' 은 기간 조건으로 원문 그대로 유지, 제1항 참조는 L011021.A14.P1",
+   "id": "A14.N2",
+   "src": "L011021.A14.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A9.P2",
+   "src": "L011021",
+   "as": "승인한 것",
+   "who": "사업계획(p)",
+   "scope": {
+    "uids": [
+     "L011021.A9.P2"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

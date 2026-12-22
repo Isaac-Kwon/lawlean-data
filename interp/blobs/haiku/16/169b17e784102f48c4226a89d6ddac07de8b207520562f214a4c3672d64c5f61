@@ -1,0 +1,1784 @@
+{
+ "law": "L013239",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "합병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A174",
+   "gloss": "x 는 회사의 합병"
+  },
+  {
+   "name": "지역특화작목",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013239.A2.I1",
+   "gloss": "x 는 지역별로 고유한 자연환경과 사회적·지리적 여건에 특화되어 생산되는 농축산물과 부산물",
+   "params": [
+    "x"
+   ],
+   "def": "농축산물(x) ∨ 부산물(x)"
+  },
+  {
+   "name": "지역특화작목산업",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013239.A2.I2",
+   "gloss": "x 는 지역특화작목을 생산하거나 가공·유통·판매하는 등 지역특화작목과 관련된 재화 또는 용역을 제공하는 산업",
+   "params": [
+    "x"
+   ],
+   "def": "산업(x) ∧ ∃ c. 지역특화작목(c) ∧ 관련재화용역(x,c)"
+  },
+  {
+   "name": "지역특화작목연구기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013239.A2.I3",
+   "gloss": "x 는 농촌진흥법 제3조에 따른 지방농촌진흥기관 등 지역특화작목 연구개발·기술보급을 하는 기관으로서 대통령령으로 정하는 기관",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x) ∧ 연구개발기술보급(x) ∧ 대통령령정함(x)"
+  },
+  {
+   "name": "기술이전",
+   "arity": 2,
+   "kind": "def",
+   "src": "L013239.A2.I4",
+   "gloss": "사건 e 는 지역특화작목 관련 기술이 기술보유자로부터 그 외의 자에게 양도·실시권허락·기술지도·공동연구·합작투자·인수합병 등의 방법으로 이전되는 것",
+   "params": [
+    "e",
+    "t"
+   ],
+   "def": "이전(e) ∧ 대상(e,t) ∧ 지역특화작목관련기술(t)"
+  },
+  {
+   "name": "사업화",
+   "arity": 2,
+   "kind": "def",
+   "src": "L013239.A2.I5",
+   "gloss": "사건 e 는 지역특화작목 관련 기술을 이용하여 제품을 개발·생산 또는 유통·판매하거나 그 과정의 관련 기술을 향상시키는 것",
+   "params": [
+    "e",
+    "t"
+   ],
+   "def": "이용(e) ∧ 대상(e,t) ∧ 지역특화작목관련기술(t)"
+  },
+  {
+   "name": "농축산물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A2.I1",
+   "gloss": "x 는 농축산물"
+  },
+  {
+   "name": "부산물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A2.I1",
+   "gloss": "x 는 농축산물의 부산물"
+  },
+  {
+   "name": "산업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A2.I2",
+   "gloss": "x 는 산업"
+  },
+  {
+   "name": "관련재화용역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A2.I2",
+   "gloss": "x 는 y 와 관련된 재화 또는 용역"
+  },
+  {
+   "name": "연구개발기술보급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A2.I3",
+   "gloss": "x 는 지역특화작목에 관한 연구개발 및 기술보급 등을 하는 기관"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013239.A2.I3",
+   "instrument": "대통령령",
+   "what": "지역특화작목연구기관의 범위",
+   "gloss": "x 는 대통령령으로 정하는 기관"
+  },
+  {
+   "name": "이전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A2.I4",
+   "gloss": "사건 e 는 기술의 이전"
+  },
+  {
+   "name": "지역특화작목관련기술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A2.I4",
+   "gloss": "x 는 지역특화작목 관련 기술"
+  },
+  {
+   "name": "이용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A2.I5",
+   "gloss": "사건 e 는 기술의 이용"
+  },
+  {
+   "name": "실태조사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013239.A7.P1",
+   "gloss": "x 는 농촌진흥청장이 지역특화작목 현황 등에 대해 종합계획 시행계획 수행을 위해 조사하는 실태조사이다",
+   "params": [
+    "x"
+   ],
+   "def": "실태조사(x)"
+  },
+  {
+   "name": "농촌진흥청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A7.P1",
+   "gloss": "x 는 농촌진흥청장"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A7.P2",
+   "gloss": "x 는 실태조사를 위해 제공 요청되는 자료"
+  },
+  {
+   "name": "자료제공요청받은자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A7.P2",
+   "gloss": "x 는 실태조사를 위해 자료 제공을 요청받은 자"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013239.A7.P2",
+   "phrase": "필요하면"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013239.A7.P2",
+   "phrase": "특별한 사유가 없으면"
+  },
+  {
+   "name": "내용범위방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013239.A7.P3",
+   "instrument": "대통령령",
+   "what": "실태조사의 내용ㆍ범위ㆍ방법 및 그 밖에 필요한 사항"
+  },
+  {
+   "name": "지역특화작목연구개발사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A12.P1",
+   "gloss": "e 는 연구개발 사업의 실시 행위에 쓰인 사업 개체. 공동연구사업도 포함"
+  },
+  {
+   "name": "지역특화작목기술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A12.P1",
+   "gloss": "x 는 지역특화작목 관련 기술"
+  },
+  {
+   "name": "종합계획",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L013239.A5.P1",
+   "src": "L013239.A12.P1",
+   "gloss": "x 는 종합계획"
+  },
+  {
+   "name": "공동연구사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A12.P2",
+   "gloss": "x 는 공동연구사업"
+  },
+  {
+   "name": "보급사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A12.P3",
+   "gloss": "x 는 개발된 지역특화작목기술의 보급사업"
+  },
+  {
+   "name": "지방농촌진흥기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000463.A3",
+   "src": "L013239.A12.P4",
+   "gloss": "x 는 농촌진흥법상 지방농촌진흥기관 등"
+  },
+  {
+   "name": "효율적추진",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "효율적으로 추진하기 위하여",
+   "src": "L013239.A12.P2"
+  },
+  {
+   "name": "대통령령정바",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "공동연구사업의 실시 방법과 절차",
+   "src": "L013239.A12.P2"
+  },
+  {
+   "name": "대통령령위임보급",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지방농촌진흥기관 등과의 협력 방법",
+   "src": "L013239.A12.P4"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지역특화작목의 연구개발 및 보급 등에 필요한 사항",
+   "src": "L013239.A12.P5"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A13.P1",
+   "gloss": "x 가 사건 e 에서 개체 y 에 비용을 지원한다"
+  },
+  {
+   "name": "실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A13.P2",
+   "gloss": "x 가 사업 e 를 실시한다"
+  },
+  {
+   "name": "비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A13.P1",
+   "gloss": "x 는 기술이전·사업화 및 기술개발에 필요한 비용"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A13.P2",
+   "gloss": "x 는 지역특화작목 기술의 이전 및 사업화 등 실용화 촉진 사업"
+  },
+  {
+   "name": "시범사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A13.P3",
+   "gloss": "x 는 지역특화작목기술의 이용·보급 확산을 위한 시범사업"
+  },
+  {
+   "name": "하위법령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013239.A13.P4",
+   "instrument": "대통령령",
+   "what": "기술이전·사업화와 시범사업 등에 필요한 사항"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "실천계획",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L013239.A9.P1",
+   "gloss": "x 는 실천계획 (L013239.A9.P1 정의)"
+  },
+  {
+   "name": "추진실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A16.P1",
+   "gloss": "x 는 실천계획에 따른 추진실적"
+  },
+  {
+   "name": "평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A16.P1",
+   "gloss": "e 는 추진실적 x 를 평가하는 행위"
+  },
+  {
+   "name": "지원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A16.P1",
+   "gloss": "x 는 이 법에 따른 지원사업"
+  },
+  {
+   "name": "조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A16.P1",
+   "gloss": "e 는 지원사업 x 를 조정하는 행위"
+  },
+  {
+   "name": "평가결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A16.P1",
+   "gloss": "r 는 사건 e 의 평가 결과"
+  },
+  {
+   "name": "지역특화작목등지원평가사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013239.A16.P2",
+   "instrument": "대통령령",
+   "what": "지역특화작목 지원사업의 평가 등에 필요한 사항",
+   "gloss": "x 는 대통령령으로 정할 지원사업 평가 등 필요 사항"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "위임권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A17.P1",
+   "gloss": "x 는 농촌진흥청장이 이 법에 따라 위임할 수 있는 권한의 일부"
+  },
+  {
+   "name": "위임받은업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A17.P3",
+   "gloss": "x 는 제1항에 따라 위임받은 업무의 일부"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P4",
+   "gloss": "x 는 시ㆍ도지사"
+  },
+  {
+   "name": "시장군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A17.P1",
+   "gloss": "x 는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "소속기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A17.P1",
+   "gloss": "x 는 소속 기관의 장"
+  },
+  {
+   "name": "관련기관법인단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A17.P2",
+   "gloss": "x 는 관련 기관 또는 법인ㆍ단체"
+  },
+  {
+   "name": "이법업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A17.P2",
+   "gloss": "x 는 이 법에 따른 업무의 일부"
+  },
+  {
+   "name": "재위임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A17.P1",
+   "gloss": "e 는 시ㆍ도지사가 위임받은 권한을 시장ㆍ군수ㆍ구청장에게 다시 위임하는 사건"
+  },
+  {
+   "name": "위임사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A17.P1",
+   "gloss": "e 는 농촌진흥청장이 권한 i 를 상대에게 위임하는 사건"
+  },
+  {
+   "name": "위탁사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A17.P2",
+   "gloss": "e 는 업무 i 를 관련 기관 또는 법인ㆍ단체에 위탁하는 사건"
+  },
+  {
+   "name": "재위탁사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A17.P3",
+   "gloss": "e 는 위임받은 업무 i 를 관련 기관 또는 법인ㆍ단체에 위탁하는 사건"
+  },
+  {
+   "name": "위임정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "위임·위탁의 방식과 바"
+  },
+  {
+   "name": "지역특화작목산업성장기반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A1",
+   "gloss": "x 는 지역특화작목산업의 새로운 성장 동력 기반"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A1",
+   "gloss": "e 는 목적 c 를 가진다"
+  },
+  {
+   "name": "동력",
+   "arity": 1,
+   "kind": "ext",
+   "see": "형법 L001692.A346",
+   "gloss": "x 는 동력 (법령상 정의 없음, 암묵정의 거부)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A3.P1",
+   "gloss": "x 는 지역특화작목의 연구개발 및 육성을 위하여 필요한 시책이다"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A3.P1",
+   "gloss": "행위자 e 가 대상 c 를 수립한다"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A3.P1",
+   "gloss": "행위자 e 가 대상 c 를 시행한다"
+  },
+  {
+   "name": "지원방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A3.P2",
+   "gloss": "x 는 제1항 시책의 수립ㆍ시행에 필요한 기술적ㆍ재정적 지원 방안이다"
+  },
+  {
+   "name": "마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A3.P2",
+   "gloss": "행위자 e 가 대상 c 를 마련한다"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "다른법률특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A4",
+   "gloss": "c 는 지역특화작목의 연구개발 및 육성에 관하여 다른 법률에 특별한 규정이 있는 경우"
+  },
+  {
+   "name": "이법률적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A4",
+   "gloss": "c 에 대해 이 법률에서 정하는 바에 따른다"
+  },
+  {
+   "name": "연구개발시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A11.P1",
+   "gloss": "x 는 종합계획에 따라 수립된 연구개발 시책"
+  },
+  {
+   "name": "공동사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A11.P1",
+   "gloss": "x 는 지역특화작목 육성 및 발전에 필요한 공동 사업"
+  },
+  {
+   "name": "지원수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A11.P2",
+   "gloss": "x 가 y 로부터 지원을 받았다"
+  },
+  {
+   "name": "연구시설장비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A11.P2",
+   "gloss": "x 는 연구 시설 및 장비"
+  },
+  {
+   "name": "소유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A11.P2",
+   "gloss": "x 가 y 를 소유하고 있다"
+  },
+  {
+   "name": "공동활용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A11.P2",
+   "gloss": "사건 e 는 y 의 공동활용 협조 행위"
+  },
+  {
+   "name": "수출경쟁력향상조건",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013239.A14",
+   "phrase": "지역특화작목의 경쟁력 향상과 수출 촉진 등을 위하여",
+   "gloss": "사업이 지역특화작목의 경쟁력 향상과 수출 촉진 등을 위한 것임"
+  },
+  {
+   "name": "각호해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A14",
+   "gloss": "사업 i 가 제14조 각 호 중 하나에 해당함"
+  },
+  {
+   "name": "수출용품목개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A14.I1",
+   "gloss": "지역특화작목을 활용한 수출용 품목 개발 사업"
+  },
+  {
+   "name": "수확후관리유통기술개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A14.I2",
+   "gloss": "지역특화작목의 수출에 필요한 수확 후 관리 및 유통 관련 기술개발 사업"
+  },
+  {
+   "name": "연구개발결과활용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A14.I3",
+   "gloss": "지역특화작목 연구개발 결과의 사용ㆍ양도ㆍ대여 사업"
+  },
+  {
+   "name": "필요인정사업",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013239.A14.I4",
+   "phrase": "필요하다고 인정하는",
+   "gloss": "농촌진흥청장이 지역특화작목의 수출 경쟁력 향상 등을 위하여 필요하다고 인정하는 사업"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "사업자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "사업(x)",
+   "src": "L013239.A8.P2.I4",
+   "gloss": "지역특화작목 관련 사업을 하는 자"
+  },
+  {
+   "name": "연구개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A10",
+   "gloss": "x 는 지역특화작목 연구개발"
+  },
+  {
+   "name": "시설장비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A10.I1",
+   "gloss": "사건 e 의 내용 c 가 연구 관련 시설 및 장비 지원"
+  },
+  {
+   "name": "전문교육연수지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A10.I2",
+   "gloss": "사건 e 의 내용 c 가 전문교육 및 연수사업 지원"
+  },
+  {
+   "name": "연구개발필요사업지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A10.I3",
+   "gloss": "사건 e 의 내용 c 가 연구개발을 위하여 필요한 사업 지원"
+  },
+  {
+   "name": "지역특화작목위원회심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A5.P1",
+   "gloss": "사건 e 에서 개체 p 가 지역특화작목위원회의 심의를 거침"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P1",
+   "gloss": "x 는 연도별 시행계획"
+  },
+  {
+   "name": "종합계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A5.P1",
+   "gloss": "사건 e 에서 종합계획 c 를 수립함"
+  },
+  {
+   "name": "시행계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A5.P1",
+   "gloss": "사건 e 에서 시행계획 s 를 수립함"
+  },
+  {
+   "name": "시행계획시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A5.P1",
+   "gloss": "사건 e 에서 시행계획 s 를 시행함"
+  },
+  {
+   "name": "종합계획포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A5.P2",
+   "gloss": "종합계획 c 에 사항 m 이 포함됨"
+  },
+  {
+   "name": "자료제출요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A5.P3",
+   "gloss": "사건 e 에서 자료 제출을 요청함"
+  },
+  {
+   "name": "자료제출협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A5.P3",
+   "gloss": "요청을 받은 자 y 가 자료 제출에 협조함"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013239.A5.P3",
+   "phrase": "필요한 경우"
+  },
+  {
+   "name": "기본방향중장기목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P2.I1",
+   "gloss": "x 는 기본 방향과 중장기 목표 사항"
+  },
+  {
+   "name": "투자재원확보방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P2.I2",
+   "gloss": "x 는 투자재원 확보방안 사항"
+  },
+  {
+   "name": "인력양성활용사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P2.I3",
+   "gloss": "x 는 인력 양성 및 효율적 활용 사항"
+  },
+  {
+   "name": "성과확산사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P2.I4",
+   "gloss": "x 는 연구개발 성과 확산·기술이전·사업화 사항"
+  },
+  {
+   "name": "협력방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P2.I5",
+   "gloss": "x 는 국내외 기관·대학·기업과의 협력 방안"
+  },
+  {
+   "name": "시설장비운영지원사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P2.I6",
+   "gloss": "x 는 지역특화작목연구기관 시설·장비 운영 지원 사항"
+  },
+  {
+   "name": "기타필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P2.I7",
+   "gloss": "x 는 농촌진흥청장이 필요하다고 인정하는 사항"
+  },
+  {
+   "name": "중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P3",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P3",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "기관법인단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P3",
+   "gloss": "x 는 기관·법인·단체의 장"
+  },
+  {
+   "name": "요청을받은자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A5.P3",
+   "gloss": "x 는 자료 제출 요청을 받은 자"
+  },
+  {
+   "name": "사단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 사단법인"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "지역특화작목발전협회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A15.P1",
+   "gloss": "x 는 지역특화작목발전협회(협회)"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A15.P1",
+   "gloss": "사건 e 에서 행위자가 개체 y(협회)를 설립한다"
+  },
+  {
+   "name": "회원자격자",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013239.A15.P3",
+   "instrument": "대통령령",
+   "what": "협회의 회원이 될 수 있는 자"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A15.P4",
+   "gloss": "x 는 협회가 수행하는 업무"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A15.P4",
+   "gloss": "사건 e 에서 협회가 업무 x 를 수행한다"
+  },
+  {
+   "name": "경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013239.A15.P5",
+   "gloss": "x 는 협회 사업에 드는 경비"
+  },
+  {
+   "name": "충당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A15.P5",
+   "gloss": "사건 e 에서 경비 x 를 회비·사업수입금 등으로 충당한다"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013239.A15.P6",
+   "gloss": "사건 e 에서 민법 사단법인 규정을 협회에 준용한다"
+  },
+  {
+   "name": "협회설립등사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013239.A15.P7",
+   "instrument": "대통령령",
+   "what": "협회의 설립 등에 필요한 사항"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 조사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 실태조사(i)",
+   "tgt": "실태",
+   "tgt_class": "record",
+   "obj": "실태조사",
+   "obj_class": "record",
+   "note": "효율적 수행 목적 조건은 생략",
+   "id": "A7.N1",
+   "src": "L013239.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "실태조사(e) ∧ 필요(x)",
+   "act": "∃ r. 요청(r) ∧ 행위자(r,x) ∧ 상대방(r,y) ∧ 대상(r,e) ∧ 자료(e)",
+   "tgt": "자료 제공",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "관계 중앙행정기관의 장 등 상대방 범위는 원문 열거",
+   "id": "A7.N2",
+   "src": "L013239.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "r"
+   ],
+   "subject": "자료제공요청받은자(y)",
+   "cond": "∃ x. 요청(r) ∧ 행위자(r,x) ∧ 상대방(r,y) ∧ 특별한사유(y)",
+   "act": "⊤",
+   "tgt": "요청에 따른 자료 제공",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "exempt": "특별한사유(y)",
+   "note": "이에 따라야 한다의 행위 내용을 요청 응답으로 정리",
+   "id": "A7.N3",
+   "src": "L013239.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "종합계획(e)",
+   "act": "∃ e. 지역특화작목연구개발사업(e) ∧ 행위자(e,x)",
+   "tgt": "연구개발 사업",
+   "tgt_class": "act",
+   "obj": "지역특화작목 관련 기술의 연구개발 사업",
+   "obj_class": "act",
+   "note": "각 호 목록은 대상 기술의 범위 한정; 각 호 항목은 별도 사안으로 분해하지 않음",
+   "id": "A12.N1",
+   "src": "L013239.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "∃ e1. 지역특화작목연구개발사업(e1) ∧ 행위자(e1,x) ∧ 효율적추진(x,e1) ∧ 대통령령정바(x,e1)",
+   "act": "∃ e. 공동연구사업(e) ∧ 행위자(e,x)",
+   "tgt": "공동연구사업",
+   "tgt_class": "act",
+   "obj": "연구개발 사업",
+   "obj_class": "act",
+   "id": "A12.N2",
+   "src": "L013239.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "지역특화작목기술(e)",
+   "act": "∃ e2. 보급사업(e2) ∧ 행위자(e2,x)",
+   "tgt": "보급사업",
+   "tgt_class": "act",
+   "obj": "개발된 지역특화작목기술",
+   "obj_class": "act",
+   "id": "A12.N3",
+   "src": "L013239.A12.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "∃ e1. 보급사업(e1) ∧ 효율적추진(x,e1) ∧ 대통령령위임보급(x,e1)",
+   "act": "∃ g e2. 지방농촌진흥기관(g) ∧ 협력(e2,x,g) ∧ 대상(e2,e1)",
+   "tgt": "보급사업",
+   "tgt_class": "act",
+   "obj": "보급사업",
+   "obj_class": "act",
+   "id": "A12.N4",
+   "src": "L013239.A12.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "비용(y)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "지역특화작목 기술개발 및 사업화 비용",
+   "obj_class": "money",
+   "id": "A13.N1",
+   "src": "L013239.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "사업(y)",
+   "act": "∃ e. 실시(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "실용화 촉진 사업",
+   "obj_class": "act",
+   "id": "A13.N2",
+   "src": "L013239.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "시범사업(y)",
+   "act": "∃ e. 실시(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "시범사업",
+   "tgt_class": "act",
+   "obj": "시범사업",
+   "obj_class": "act",
+   "id": "A13.N3",
+   "src": "L013239.A13.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "추진실적(i) ∧ 평가(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 지원사업(j) ∧ 평가결과(r,e)",
+   "act": "∃ f. 조정(f,j) ∧ 행위자(f,x) ∧ 대상(f,j) ∧ 내용(f,r) ∨ ∃ g. 취소(g,j) ∧ 행위자(g,x) ∧ 대상(g,j) ∧ 내용(g,r)",
+   "tgt": "지원사업",
+   "tgt_class": "proceeding",
+   "obj": "지원사업",
+   "obj_class": "proceeding",
+   "note": "조정 또는 취소 중 하나를 선택적으로 할 수 있다는 허용 규범",
+   "id": "A16.N1",
+   "src": "L013239.A16.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i",
+    "y"
+   ],
+   "subject": "농촌진흥청장(x) ∨ 시도지사(x) ∨ 시장군수구청장(x)",
+   "cond": "위임권한(i)",
+   "act": "위임사건(e,i) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ (소속기관장(y) ∨ 시도지사(y) ∨ 시장군수구청장(y)) ∧ 위임정함(i)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "위임 주체를 농촌진흥청장으로 한정하여 기술; 시ㆍ도지사 주체 경우는 별도 판단 필요",
+   "id": "A17.N1",
+   "src": "L013239.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i",
+    "y"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "위임권한(i)",
+   "act": "재위임(e,i) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 시장군수구청장(y)",
+   "tgt": "권한",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "이 경우 = N1 의 위임 이후",
+   "id": "A17.N2",
+   "src": "L013239.A17.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i",
+    "z"
+   ],
+   "subject": "농촌진흥청장(x) ∨ 시도지사(x) ∨ 시장군수구청장(x)",
+   "cond": "이법업무(i)",
+   "act": "위탁사건(e,i) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 관련기관법인단체(z) ∧ 위임정함(i)",
+   "tgt": "업무의 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "주체 중 누구인지 선택적(any_of)",
+   "id": "A17.N3",
+   "src": "L013239.A17.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i",
+    "z"
+   ],
+   "subject": "시도지사(x) ∨ 시장군수구청장(x)",
+   "cond": "위임받은업무(i)",
+   "act": "재위탁사건(e,i) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 관련기관법인단체(z) ∧ 위임정함(i)",
+   "tgt": "위임받은 업무의 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "주체 시ㆍ도지사/시장ㆍ군수ㆍ구청장 선택적",
+   "id": "A17.N4",
+   "src": "L013239.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e c. 목적(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "지역특화작목산업 성장 기반",
+   "tgt_class": "rule",
+   "obj": "지역특화작목산업",
+   "obj_class": "act",
+   "note": "목적 조항(선언). 사항 규정과 기반 조성을 통해 농업인 소득증대·농업농촌 발전에 이바지함을 목적으로 함",
+   "id": "A1.N1",
+   "src": "L013239.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "시책(c)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∨ ∃ e. 시행(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "시책",
+   "tgt_class": "measure",
+   "obj": "시책",
+   "obj_class": "measure",
+   "note": "수립과 시행 모두 요구되며 원문은 '수립ㆍ시행하여야 한다'로 병렬 의무",
+   "id": "A3.N1",
+   "src": "L013239.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "지원방안(c)",
+   "act": "∃ e. 마련(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "지원 방안",
+   "tgt_class": "measure",
+   "obj": "지원 방안",
+   "obj_class": "measure",
+   "note": "제1항 시책과 연결된 지원 방안 마련 의무",
+   "id": "A3.N2",
+   "src": "L013239.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "¬ 다른법률특별규정(c)",
+   "act": "이법률적용(c)",
+   "tgt": "지역특화작목의 연구개발 및 육성",
+   "tgt_class": "act",
+   "obj": "지역특화작목",
+   "obj_class": "act",
+   "note": "다른 법률에 특별한 규정이 있는 경우를 제외하고는 이 법률이 적용된다는 적용 관계 선언",
+   "id": "A4.N1",
+   "src": "L013239.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "종합계획(p) ∧ 연구개발시책(s) ∧ 공동사업(k)",
+   "act": "∃ e. 실시(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "공동 사업",
+   "tgt_class": "act",
+   "obj": "지역특화작목",
+   "obj_class": "act",
+   "note": "지역특화작목연구기관·대학·민간단체·기업과의 공동 추진은 수단 조건",
+   "id": "A11.N1",
+   "src": "L013239.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "지역특화작목연구기관(y) ∧ 지원수령(y,농촌진흥청장)",
+   "cond": "연구시설장비(z) ∧ 소유(y,z)",
+   "act": "∃ e. 공동활용(e,z) ∧ 행위자(e,y) ∧ 협조(e)",
+   "tgt": "연구 시설 및 장비의 공동활용",
+   "tgt_class": "act",
+   "obj": "연구 시설 및 장비",
+   "obj_class": "record",
+   "note": "협조의 정도 '적극'은 불확정 개념; 협조는 실시 술어로 근사",
+   "id": "A11.N2",
+   "src": "L013239.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "수출경쟁력향상조건(x,i) ∧ (각호해당(x,i))",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "사업",
+   "tgt_class": "proceeding",
+   "obj": "지역특화작목",
+   "obj_class": "record",
+   "note": "각 호 목록은 cond 의 각호해당으로 묶음; 호별 세부는 sym 에 별도 표기하지 않음",
+   "id": "A14.N1",
+   "src": "L013239.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "(지역특화작목연구기관(y) ∨ 사업자(y)) ∧ 연구개발(c)",
+   "act": "∃ e c. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ (시설장비지원(e,c) ∨ 전문교육연수지원(e,c) ∨ 연구개발필요사업지원(e,c))",
+   "tgt": "지원",
+   "tgt_class": "act",
+   "obj": "사업자",
+   "obj_class": "body",
+   "note": "기반 조성·촉진 목적 조건을 cond 에 포함하지 않음; 각 호는 act 의 선택지로 표현",
+   "id": "A10.N1",
+   "src": "L013239.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "지역특화작목위원회심의(p,x) ∧ 종합계획(c) ∧ 행위자(e,x)",
+   "act": "종합계획수립(e,c)",
+   "tgt": "종합계획",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "note": "5년마다 기한은 별도 처리",
+   "id": "A5.N1",
+   "src": "L013239.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "e"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "시행계획(s) ∧ 행위자(e,x)",
+   "act": "시행계획수립(e,s) ∧ 시행계획시행(e,s)",
+   "tgt": "시행계획",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "note": "매년 기한은 별도 처리",
+   "id": "A5.N2",
+   "src": "L013239.A5.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "m"
+   ],
+   "subject": "종합계획(c)",
+   "cond": "기본방향중장기목표(m)",
+   "act": "종합계획포함(c,m)",
+   "tgt": "기본 방향과 중장기 목표",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A5.N3",
+   "src": "L013239.A5.P2.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "m"
+   ],
+   "subject": "종합계획(c)",
+   "cond": "투자재원확보방안(m)",
+   "act": "종합계획포함(c,m)",
+   "tgt": "투자재원 확보방안",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A5.N4",
+   "src": "L013239.A5.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "m"
+   ],
+   "subject": "종합계획(c)",
+   "cond": "인력양성활용사항(m)",
+   "act": "종합계획포함(c,m)",
+   "tgt": "인력 양성 및 활용",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A5.N5",
+   "src": "L013239.A5.P2.I3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "m"
+   ],
+   "subject": "종합계획(c)",
+   "cond": "성과확산사항(m)",
+   "act": "종합계획포함(c,m)",
+   "tgt": "성과 확산·기술이전·사업화",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A5.N6",
+   "src": "L013239.A5.P2.I4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "m"
+   ],
+   "subject": "종합계획(c)",
+   "cond": "협력방안(m)",
+   "act": "종합계획포함(c,m)",
+   "tgt": "협력 방안",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A5.N7",
+   "src": "L013239.A5.P2.I5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "m"
+   ],
+   "subject": "종합계획(c)",
+   "cond": "시설장비운영지원사항(m)",
+   "act": "종합계획포함(c,m)",
+   "tgt": "시설·장비 운영 지원",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A5.N8",
+   "src": "L013239.A5.P2.I6"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "m",
+    "x"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "기타필요사항(m)",
+   "act": "종합계획포함(c,m)",
+   "tgt": "기타 필요 사항",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A5.N9",
+   "src": "L013239.A5.P2.I7"
+  },
+  {
+   "slot": "N10",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "필요한경우(e) ∧ 종합계획(c) ∧ 시행계획(s)",
+   "act": "∃ e. 자료제출요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "상대방 y 는 중앙행정기관장·지방자치단체장·기관법인단체장 중 하나",
+   "id": "A5.N10",
+   "src": "L013239.A5.P3"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "요청을받은자(y)",
+   "cond": "⊤",
+   "act": "자료제출협조(e,y)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "exempt": "특별한사유(e)",
+   "note": "요청을 받은 자 y 는 자료제출요청 사건의 상대방",
+   "id": "A5.N11",
+   "src": "L013239.A5.P3"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "농촌진흥청장(x)",
+   "cond": "확정(c) ∧ 종합계획(c)",
+   "act": "∀ y. 시도지사(y) → ∃ e. 통보(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "종합계획·시행계획 확정 사실",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A5.N12",
+   "src": "L013239.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "g",
+    "h"
+   ],
+   "subject": "⊤",
+   "cond": "∃ l. 지역특화작목(l) ∧ 발전(g,l)",
+   "act": "∃ e. 설립(e) ∧ 행위자(e,g) ∧ 대상(e,h) ∧ 지역특화작목발전협회(h)",
+   "tgt": "협회",
+   "tgt_class": "body",
+   "obj": "지역특화작목발전협회",
+   "obj_class": "body",
+   "note": "약칭 협회 정의 포함",
+   "id": "A15.N1",
+   "src": "L013239.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "h"
+   ],
+   "subject": "⊤",
+   "cond": "지역특화작목발전협회(h)",
+   "act": "법인(h)",
+   "tgt": "협회",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A15.N2",
+   "src": "L013239.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "∃ h. 지역특화작목발전협회(h) ∧ 회원자격(y,h)",
+   "act": "사업자(y) ∨ 회원자격자(y)",
+   "tgt": "회원",
+   "tgt_class": "person",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "회원자격 세부는 위임",
+   "id": "A15.N3",
+   "src": "L013239.A15.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "h",
+    "u"
+   ],
+   "subject": "지역특화작목발전협회(h)",
+   "cond": "업무(u) ∧ 조사연구발굴개선건의(u)",
+   "act": "∃ e. 업무수행(e,u) ∧ 행위자(e,h)",
+   "tgt": "지역특화작목 조사·연구·발굴 및 개선 건의",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A15.N4",
+   "src": "L013239.A15.P4.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "h",
+    "u"
+   ],
+   "subject": "지역특화작목발전협회(h)",
+   "cond": "업무(u) ∧ 사업화연구개발제안(u)",
+   "act": "∃ e. 업무수행(e,u) ∧ 행위자(e,h)",
+   "tgt": "사업화를 위한 연구개발 제안",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A15.N5",
+   "src": "L013239.A15.P4.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "h",
+    "u"
+   ],
+   "subject": "지역특화작목발전협회(h)",
+   "cond": "업무(u) ∧ 공동홍보마케팅품질관리(u)",
+   "act": "∃ e. 업무수행(e,u) ∧ 행위자(e,h)",
+   "tgt": "사업자의 공동 홍보·마케팅·품질관리",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A15.N6",
+   "src": "L013239.A15.P4.I3"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "h",
+    "u"
+   ],
+   "subject": "지역특화작목발전협회(h)",
+   "cond": "업무(u) ∧ 통계작성실태조사(u)",
+   "act": "∃ e. 업무수행(e,u) ∧ 행위자(e,h)",
+   "tgt": "지역특화작목 관련 통계작성 및 실태조사",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A15.N7",
+   "src": "L013239.A15.P4.I4"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "h",
+    "u"
+   ],
+   "subject": "지역특화작목발전협회(h)",
+   "cond": "업무(u) ∧ ∃ g. 위탁대행(g,u) ∧ (기관(g))",
+   "act": "∃ e. 업무수행(e,u) ∧ 행위자(e,h)",
+   "tgt": "국가 또는 지방자치단체가 위탁하거나 대행하게 하는 사업",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "국가·지방자치단체를 기관(g)으로 묶음",
+   "id": "A15.N8",
+   "src": "L013239.A15.P4.I5"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "h",
+    "u"
+   ],
+   "subject": "지역특화작목발전협회(h)",
+   "cond": "업무(u) ∧ 생산재배기술지원(u)",
+   "act": "∃ e. 업무수행(e,u) ∧ 행위자(e,h)",
+   "tgt": "지역특화작목별 생산 및 재배기술 지원",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A15.N9",
+   "src": "L013239.A15.P4.I6"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "h",
+    "u"
+   ],
+   "subject": "지역특화작목발전협회(h)",
+   "cond": "업무(u) ∧ 정관사업(u)",
+   "act": "∃ e. 업무수행(e,u) ∧ 행위자(e,h)",
+   "tgt": "협회의 정관으로 정하는 사업",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "정관 내용은 협회 정관에 위임",
+   "id": "A15.N10",
+   "src": "L013239.A15.P4.I7"
+  },
+  {
+   "slot": "N11",
+   "kind": "declaration",
+   "vars": [
+    "h",
+    "c"
+   ],
+   "subject": "지역특화작목발전협회(h)",
+   "cond": "경비(c)",
+   "act": "∃ e. 충당(e,c) ∧ 행위자(e,h) ∧ 내용(e,c)",
+   "tgt": "사업 경비",
+   "tgt_class": "money",
+   "obj": "협회 사업",
+   "obj_class": "act",
+   "id": "A15.N11",
+   "src": "L013239.A15.P5"
+  },
+  {
+   "slot": "N12",
+   "kind": "permission",
+   "vars": [
+    "g",
+    "h",
+    "c"
+   ],
+   "subject": "기관(g)",
+   "cond": "경비(c) ∧ 지역특화작목발전협회(h)",
+   "act": "∃ e. 지원(e,g,h) ∧ 행위자(e,g) ∧ 대상(e,c)",
+   "tgt": "경비의 일부",
+   "tgt_class": "money",
+   "obj": "협회 사업 경비",
+   "obj_class": "money",
+   "note": "예산 범위 제한",
+   "id": "A15.N12",
+   "src": "L013239.A15.P5"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

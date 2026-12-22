@@ -1,0 +1,2684 @@
+{
+ "law": "L010163",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A8.P1",
+   "gloss": "e 는 개체 x(종합계획)를 확정하는 사건"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A8.P1",
+   "gloss": "e 는 개체 x(확정된 사항)를 변경하는 사건"
+  },
+  {
+   "name": "경미사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010163.A8.P1",
+   "instrument": "대통령령",
+   "what": "변경 시 확정 절차를 요하지 않는 경미한 사항의 범위"
+  },
+  {
+   "name": "종합계획",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A2.I5",
+   "see": "L010163.A2.I5",
+   "gloss": "제7조에 따라 수립된 종합계획"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A8.P2",
+   "gloss": "e 는 종합계획 확정·변경을 알리는 사건"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010163.A8.P2",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이 이루어짐"
+  },
+  {
+   "name": "의견제시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A8.P3",
+   "gloss": "e 는 협의 요청에 대해 의견을 내는 사건"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010163.A8.P3",
+   "phrase": "특별한 사유",
+   "gloss": "요청 받은 기관장이 30일 기한을 넘기는 것이 정당화되는 사유"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A2.I8",
+   "see": "L010163.A2.I8",
+   "gloss": "시·도지사"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "사업시행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A10.P1",
+   "gloss": "x 는 종합계획 및 사업계획에 따른 사업을 행할 수 있는 자로서 사업시행자"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A10.P1",
+   "gloss": "x 는 종합계획 및 사업계획에 따른 사업"
+  },
+  {
+   "name": "사업대상범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010163.A10.P2",
+   "instrument": "대통령령",
+   "what": "제1항 각 호의 사업시행자가 시행할 수 있는 사업의 대상과 범위"
+  },
+  {
+   "name": "공기업준정부기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A10.P1.I3",
+   "see": "L010375.A5",
+   "gloss": "x 는 공공기관의 운영에 관한 법률 제5조에 따른 공기업 및 준정부기관"
+  },
+  {
+   "name": "지방공사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A10.P1.I4",
+   "see": "L001648",
+   "gloss": "x 는 지방공기업법에 의한 지방공사"
+  },
+  {
+   "name": "시행승인자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A10.P1.I5",
+   "gloss": "x 는 제11조제1항에 따라 사업의 시행승인을 받은 자"
+  },
+  {
+   "name": "농림어업인단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A10.P3",
+   "gloss": "x 는 농·림·어업인 또는 그 단체, 또는 상공인단체"
+  },
+  {
+   "name": "우선지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A10.P3",
+   "gloss": "지방자치단체의 장 x 가 사업 k 의 시행자를 우선적으로 지정"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A10.P3",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "환경기초조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A28.P1",
+   "gloss": "x 는 환경기초조사"
+  },
+  {
+   "name": "공여구역주변지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A28.P1",
+   "gloss": "x 는 공여구역주변지역 또는 반환공여구역주변지역"
+  },
+  {
+   "name": "실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A28.P1",
+   "gloss": "e 는 환경기초조사 x 를 실시하는 사건"
+  },
+  {
+   "name": "정기적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A28.P1",
+   "gloss": "사건 e 가 정기적으로 이루어짐"
+  },
+  {
+   "name": "예방대책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A28.P1",
+   "gloss": "x 는 환경 오염 및 예방대책"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A28.P1",
+   "gloss": "e 는 예방대책 x 를 수립하는 사건"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A28.P1",
+   "gloss": "e 는 예방대책 x 를 시행하는 사건"
+  },
+  {
+   "name": "기초",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A28.P1",
+   "gloss": "e 는 환경기초조사 결과를 기초로 삼는 사건"
+  },
+  {
+   "name": "토양오염제거완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A12.P5",
+   "gloss": "반환공여구역의 토양오염 등 제거가 완료됨"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "환경기초조사의 방법ㆍ시기 등 필요한 사항",
+   "src": "L010163.A28.P2"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "반환공여구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A14.P1",
+   "gloss": "x 는 반환공여구역"
+  },
+  {
+   "name": "국유지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A14.P1",
+   "gloss": "x 는 국유지"
+  },
+  {
+   "name": "종합계획포함사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P1",
+   "gloss": "사업 e 가 종합계획에 포함된 사업이고 토지 i 가 그 사업 추진에 사용된다"
+  },
+  {
+   "name": "매입소요경비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P1",
+   "gloss": "c 는 토지 i 의 매입 소요경비"
+  },
+  {
+   "name": "하천편입대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A14.P1.I1",
+   "gloss": "x 는 반환 당시 하천으로 이용되거나 「하천법」에 의해 하천으로 편입되어야 하는 토지"
+  },
+  {
+   "name": "도로공원조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P1.I2",
+   "gloss": "토지 i 를 관할 지방자치단체가 도로·공원으로 조성하고자 한다"
+  },
+  {
+   "name": "장기분할상환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P2",
+   "gloss": "대금 c 를 기간 f 동안 분할상환하게 한다"
+  },
+  {
+   "name": "공공사업시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P2.I1",
+   "gloss": "지방자치단체 또는 지방공사가 사업을 직접 시행한다"
+  },
+  {
+   "name": "피징발피수용조합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P2.I2",
+   "gloss": "피징발자·피수용자가 조합을 구성하여 사업을 시행한다"
+  },
+  {
+   "name": "생계이주대책대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P2.I3",
+   "gloss": "주한미군 이전으로 인한 생계·이주대책 대상자를 위하여 사업을 시행한다"
+  },
+  {
+   "name": "도시군계획사업시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P2.I4",
+   "gloss": "제10조제1항제5호 사업시행자가 도시·군계획시설사업을 시행하고 특별회계 종료 전까지 분할상환한다"
+  },
+  {
+   "name": "분할납부계약",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P3",
+   "gloss": "지방자치단체가 분할납부 계약에 따라 대금을 분할 납부한다"
+  },
+  {
+   "name": "영구시설물설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A14.P3",
+   "gloss": "x 는 건물 또는 그 밖의 영구시설물"
+  },
+  {
+   "name": "사용수익허가대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P3",
+   "gloss": "토지 i 에 대해 사용·수익 허가 또는 대부를 한다"
+  },
+  {
+   "name": "매각대금체납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P3",
+   "gloss": "지방자치단체가 매각대금을 체납한다"
+  },
+  {
+   "name": "민간매각",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P4",
+   "gloss": "국가가 반환공여구역 i 를 민간에게 매각한다"
+  },
+  {
+   "name": "토지이용계획부합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A14.P4",
+   "gloss": "매각이 종합계획 및 지방자치단체 토지이용계획에 부합할 수 있도록 한다"
+  },
+  {
+   "name": "대통령령위임보조",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보조금 지급 방법과 절차",
+   "src": "L010163.A14.P1"
+  },
+  {
+   "name": "분할상환위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "장기분할상환의 세부 기준",
+   "src": "L010163.A14.P2"
+  },
+  {
+   "name": "사업지정경비",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L010163.A14.P1"
+  },
+  {
+   "name": "지원인정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "지원 인정 여부(재량)",
+   "src": "L010163.A14.P1"
+  },
+  {
+   "name": "지체없이분할상환조건",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L010163.A14.P2"
+  },
+  {
+   "name": "미리협의",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "미리",
+   "src": "L010163.A14.P4"
+  },
+  {
+   "name": "신설증설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A15.P1",
+   "gloss": "x 가 개체 y(공장)를 신설 또는 증설한다"
+  },
+  {
+   "name": "공장",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001463.A2.I1",
+   "gloss": "건축면적 500제곱미터 이상의 공장(지식산업센터 포함)"
+  },
+  {
+   "name": "지식산업센터",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001463.A2.I13",
+   "gloss": "동일 건축물에 제조업, 지식산업 등이 입주하는 시설"
+  },
+  {
+   "name": "과밀억제권역",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000266.A6.P1.I1",
+   "gloss": "인구와 산업이 지나치게 집중되어 정비가 필요한 지역"
+  },
+  {
+   "name": "성장관리권역",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000266.A6.P1.I2",
+   "gloss": "이전 인구와 산업을 계획적으로 유치·관리할 지역"
+  },
+  {
+   "name": "반환공여구역주변지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A15.P1",
+   "gloss": "반환공여구역 주변으로서 이 법에 따라 지정된 지역"
+  },
+  {
+   "name": "산업단지조성사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A15.P1",
+   "gloss": "반환공여구역 등에 추진하는 산업단지 및 공업용지 조성사업"
+  },
+  {
+   "name": "업종한정",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "공장 신설이 허용되는 업종의 범위",
+   "src": "L010163.A15.P1"
+  },
+  {
+   "name": "총허용량배정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A15.P2",
+   "gloss": "국토교통부장관이 지역 공장 총허용량을 별도로 배정한다"
+  },
+  {
+   "name": "수도권정비위원회심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A15.P2",
+   "gloss": "수도권정비위원회의 심의를 거친다"
+  },
+  {
+   "name": "대규모개발사업",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000266.A19",
+   "gloss": "수도권에서 시행하는 대규모 개발사업"
+  },
+  {
+   "name": "공업용지조성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A15.P3",
+   "gloss": "공업용지의 조성을 목적으로 하는 사업"
+  },
+  {
+   "name": "심의면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A15.P3",
+   "gloss": "수도권정비위원회 심의를 받지 아니한다"
+  },
+  {
+   "name": "개발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A19",
+   "gloss": "e 는 구역 x 의 개발이다"
+  },
+  {
+   "name": "교육목적달성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A19",
+   "gloss": "e 는 교육목적 달성 행위이다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010163.A19",
+   "phrase": "필요하다고 인정하는",
+   "gloss": "교육부장관 x 가 사건 e 에 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "교육재정특별지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A19",
+   "gloss": "e 는 x 가 교부금 c 를 특별 지원하는 사건이다"
+  },
+  {
+   "name": "지방교육재정교부금",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A19",
+   "see": "L000880",
+   "gloss": "x 는 지방교육재정교부금이다"
+  },
+  {
+   "name": "교부방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010163.A19",
+   "instrument": "대통령령",
+   "what": "지방교육재정교부금의 특별 지원 방식과 절차"
+  },
+  {
+   "name": "개발계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A21.P1",
+   "gloss": "x 가 사업구역에 관한 개발계획 e 를 수립하거나 변경함"
+  },
+  {
+   "name": "사업구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A21.P1",
+   "gloss": "x 는 지원도시사업구역"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A21.P1",
+   "gloss": "사건 e 로 개발계획 c 에 대해 승인을 얻음"
+  },
+  {
+   "name": "개발계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A21.P1",
+   "gloss": "x 는 지원도시사업구역 개발계획"
+  },
+  {
+   "name": "중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A21.P1",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "협의",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010163.A21.P1",
+   "gloss": "사건 e 에서 x 가 y 와 개발계획 내용을 협의함"
+  },
+  {
+   "name": "경미변경",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010163.A21.P1",
+   "instrument": "대통령령",
+   "what": "개발계획의 경미한 사항 변경"
+  },
+  {
+   "name": "관보고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A21.P2",
+   "gloss": "사건 e 에서 내용 c 를 관보에 고시함"
+  },
+  {
+   "name": "서류송부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010163.A21.P2",
+   "gloss": "사건 e 에서 사본 c 를 y 에게 송부함"
+  },
+  {
+   "name": "열람",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A21.P2",
+   "gloss": "사건 e 에서 서류 c 를 일반인이 열람할 수 있게 함"
+  },
+  {
+   "name": "일반인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A21.P2",
+   "gloss": "x 는 일반인"
+  },
+  {
+   "name": "개발계획내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A21.P2",
+   "gloss": "x 는 승인 또는 변경승인 내용"
+  },
+  {
+   "name": "관계서류사본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A21.P2",
+   "gloss": "x 는 관계 서류의 사본"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A27.P1",
+   "gloss": "x 가 개체 i 에 대해 지원을 한다"
+  },
+  {
+   "name": "육성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A27.P1",
+   "gloss": "x 가 i 생산기반을 육성한다"
+  },
+  {
+   "name": "농림해양수산업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A27.P1",
+   "gloss": "x 는 농림해양수산업 관련 사항"
+  },
+  {
+   "name": "생산기반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A27.P1",
+   "gloss": "x 는 농림해양수산업 생산기반"
+  },
+  {
+   "name": "지원대상지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A27.P1",
+   "gloss": "x 가 사안 i 를 지원 대상으로 정한다"
+  },
+  {
+   "name": "대통령령에의한지원조건",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010163.A27.P1",
+   "instrument": "대통령령",
+   "what": "지원의 방법·절차·기준"
+  },
+  {
+   "name": "우선납품",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010163.A27.P2",
+   "gloss": "x 가 y 를 생산지 물품 c 의 군부대 납품 우선 대상으로 한다"
+  },
+  {
+   "name": "생산지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A27.P2",
+   "gloss": "c 가 지역 z 안에서 생산되었다"
+  },
+  {
+   "name": "농산물축산물수산물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A27.P2",
+   "gloss": "c 는 농산물·축산물·수산물"
+  },
+  {
+   "name": "군부대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A27.P2",
+   "gloss": "y 는 군부대"
+  },
+  {
+   "name": "우선적",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010163.A27.P2",
+   "phrase": "우선적으로"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "공공시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A30.P1",
+   "gloss": "x 는 도로·공원·철도·수도 등 공공시설"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A30.P1",
+   "gloss": "사건 e 로 개체 y 를 새로 설치함"
+  },
+  {
+   "name": "사업시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A30.P1",
+   "gloss": "사건 e 가 이 법에 의한 사업의 시행임"
+  },
+  {
+   "name": "개발행위허가",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L009294.A2",
+   "see": "국토의 계획 및 이용에 관한 법률",
+   "gloss": "x 가 y 에 대해 개발행위허가를 받음"
+  },
+  {
+   "name": "귀속규율",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A30.P1",
+   "gloss": "사건 e 의 공공시설 귀속에 관하여 준용 규정이 적용됨"
+  },
+  {
+   "name": "재산가치평가기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010163.A30.P2",
+   "instrument": "대통령령",
+   "what": "귀속·양도 대상 공공시설의 재산가치 평가기준 및 설치비용"
+  },
+  {
+   "name": "조성토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A32",
+   "gloss": "x 는 사업시행자가 조성하는 토지 또는 시설 등"
+  },
+  {
+   "name": "분양받을자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A32",
+   "gloss": "y 는 사건 e 의 대상인 조성토지를 분양받거나 이용하고자 하는 자"
+  },
+  {
+   "name": "대금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A32",
+   "gloss": "e 는 y 가 x 에게 대금의 전부 또는 일부를 미리 지급하는 사건"
+  },
+  {
+   "name": "대금지급방식",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010163.A32",
+   "instrument": "대통령령",
+   "what": "대금을 미리 받는 방법 및 범위"
+  },
+  {
+   "name": "방위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A1",
+   "gloss": "x 는 대한민국의 방위"
+  },
+  {
+   "name": "공여구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A1",
+   "gloss": "x 는 미합중국 군대에게 공여되거나 공여되었던 구역"
+  },
+  {
+   "name": "주변지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A1",
+   "gloss": "x 는 공여구역으로 인해 낙후된 주변지역"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A1",
+   "gloss": "x 는 이 법의 목적 사항"
+  },
+  {
+   "name": "사업계획수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A9.P1",
+   "gloss": "x 가 연도별 사업계획을 수립함"
+  },
+  {
+   "name": "사업계획제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A9.P1",
+   "gloss": "사건 e 로 x 가 사업계획을 행정안전부장관에게 제출함"
+  },
+  {
+   "name": "사업계획확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A9.P2",
+   "gloss": "x 가 사업계획을 관계 중앙행정기관 협의를 거쳐 확정함"
+  },
+  {
+   "name": "사업계획확정통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A9.P3",
+   "gloss": "사건 e 로 확정된 사업계획을 통지함"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A9.P4",
+   "gloss": "사건 e 로 x 가 관계 시장ㆍ군수ㆍ구청장의 의견을 청취함"
+  },
+  {
+   "name": "의견반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A9.P4",
+   "gloss": "x 가 청취한 의견을 사업계획에 반영함"
+  },
+  {
+   "name": "확정된종합계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A8.P1",
+   "gloss": "y 가 x 에 의해 확정된 종합계획임"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A24.P1",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "사회기반시설",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A24.P1",
+   "see": "L001587.A2.I1",
+   "gloss": "x 는 사회기반시설에 대한 민간투자법상 사회기반시설"
+  },
+  {
+   "name": "지원대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A24.P1",
+   "gloss": "시설 i 는 지원 대상 시설로서 지역 r 안에 설치되도록 정해진 것"
+  },
+  {
+   "name": "우선설치",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "우선적으로 설치되도록",
+   "src": "L010163.A24.P1",
+   "gloss": "지원 e 가 시설 i 의 우선적 설치에 필요한 정도로 이루어짐"
+  },
+  {
+   "name": "필요지원",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한 지원",
+   "src": "L010163.A24.P1",
+   "gloss": "지원 e 가 필요한 정도의 것임"
+  },
+  {
+   "name": "도로",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A24.P2",
+   "see": "L001821.A2.I1",
+   "gloss": "x 는 도로법상 도로"
+  },
+  {
+   "name": "도로건설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A24.P2",
+   "gloss": "도로 r 의 건설 사업 k"
+  },
+  {
+   "name": "지방자치단체추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A24.P2",
+   "gloss": "도로 r 의 건설을 지방자치단체가 추진함"
+  },
+  {
+   "name": "건설비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A24.P2",
+   "gloss": "사업 k 의 건설에 소요되는 비용"
+  },
+  {
+   "name": "비용일부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A24.P2",
+   "gloss": "비용 m 의 일부"
+  },
+  {
+   "name": "도로법제85조1항적용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A24.P2",
+   "see": "L001821.A85.P1",
+   "gloss": "도로에 관한 비용 부담 규정 (도로법 제85조제1항)이 적용되는 사안 k"
+  },
+  {
+   "name": "예산범위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010163.A34_2",
+   "phrase": "예산의 범위 안에서",
+   "gloss": "사건 e 가 예산의 범위 안에서 이루어짐"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "감면가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A35.P1",
+   "gloss": "x 가 개체 i 에 대해 조세 등을 감면할 수 있는 조건"
+  },
+  {
+   "name": "종합계획필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010163.A35.P1",
+   "phrase": "필요한 경우"
+  },
+  {
+   "name": "회사설립자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A35.P1",
+   "gloss": "x 가 지역 안에서 회사를 설립하는 자"
+  },
+  {
+   "name": "공장이전자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A35.P1",
+   "gloss": "x 가 지역으로 공장을 이전해 오는 자"
+  },
+  {
+   "name": "조세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A35.P1",
+   "gloss": "감면 대상 조세"
+  },
+  {
+   "name": "부담금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A35.P2",
+   "gloss": "감면 대상 부담금 (개발부담금·농지조성비·대체초지조성비·점사용료)"
+  },
+  {
+   "name": "수수료사용료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A35.P3",
+   "gloss": "인허가 사유로 부과되는 수수료 및 사용료"
+  },
+  {
+   "name": "인허가받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A35.P3",
+   "gloss": "x 가 사업 i 에 대해 관계 법률상 인허가를 받은 상태"
+  },
+  {
+   "name": "사업추진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A35.P3",
+   "gloss": "종합계획·개발계획에 포함된 사업"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A36",
+   "gloss": "권한 x 가 개체 y 에 속한다 (관계중앙행정기관장의 권한)"
+  },
+  {
+   "name": "일부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A36",
+   "gloss": "x 는 권한의 일부"
+  },
+  {
+   "name": "위임받은지역장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A36",
+   "gloss": "x 는 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "위임대상권한",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010163.A36",
+   "instrument": "대통령령",
+   "what": "권한 중 일부를 위임할 범위와 방법"
+  },
+  {
+   "name": "지원도시사업구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A20.P1",
+   "gloss": "x 는 지원도시사업구역"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A20.P1",
+   "gloss": "사건 e 로 행위자 x 가 개체 y 를 지정함 (지원도시사업구역, 사업시행자 등)"
+  },
+  {
+   "name": "지원도시개발사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A20.P2",
+   "gloss": "x 는 지원도시개발사업자 (사업시행자로 지정된 자)"
+  },
+  {
+   "name": "제안",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A20.P2",
+   "gloss": "사건 e 로 x 가 y(지원도시사업구역 지정)를 국토교통부장관에게 제안함"
+  },
+  {
+   "name": "국토교통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A20.P1",
+   "gloss": "x 는 국토교통부장관"
+  },
+  {
+   "name": "중앙행정기관의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A20.P3",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A20.P4",
+   "gloss": "사건 e 로 내용 c 를 관보에 고시함"
+  },
+  {
+   "name": "관보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A20.P4",
+   "gloss": "x 는 관보"
+  },
+  {
+   "name": "주민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A20.P5",
+   "gloss": "x 는 주민"
+  },
+  {
+   "name": "관계전문가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A20.P5",
+   "gloss": "x 는 관계전문가"
+  },
+  {
+   "name": "지원도시사업구역변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A20.P3",
+   "gloss": "x 는 지원도시사업구역의 지정 또는 변경 대상"
+  },
+  {
+   "name": "경미한변경",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010163.A20.P3",
+   "instrument": "대통령령",
+   "what": "지원도시사업구역의 경미한 사항 변경"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010163.A20.P2",
+   "instrument": "대통령령",
+   "what": "지정 제안 시 작성할 필요한 사항"
+  },
+  {
+   "name": "공동화지역",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010163.A20.P1",
+   "phrase": "주한미군기지 이전지역으로 공동화된 지역"
+  },
+  {
+   "name": "지역경제활성화",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010163.A20.P1",
+   "phrase": "지역경제 활성화"
+  },
+  {
+   "name": "낙후지역발전",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010163.A20.P1",
+   "phrase": "낙후지역의 발전"
+  },
+  {
+   "name": "미리",
+   "arity": 1,
+   "kind": "timely",
+   "src": "L010163.A20.P3",
+   "phrase": "미리"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A20.P2.I3",
+   "see": "L010375.A4"
+  },
+  {
+   "name": "민간개발사업자자격",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A20.P2.I5",
+   "see": "L010163.A22"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "제출",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010163.A7.P1",
+   "gloss": "x 가 대상 c 를 상대 y 에게 제출함"
+  },
+  {
+   "name": "행정안전부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A7.P1",
+   "gloss": "x 는 행정안전부장관"
+  },
+  {
+   "name": "시군구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A2.I9",
+   "gloss": "x 는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A7.P2",
+   "gloss": "종합계획 c 가 사항 s 를 포함함"
+  },
+  {
+   "name": "지침기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A7.P3",
+   "gloss": "x 는 지침 또는 기준"
+  },
+  {
+   "name": "정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A7.P3",
+   "gloss": "x 가 지침 또는 기준 c 를 정함"
+  },
+  {
+   "name": "주둔훈련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A7.P2.I2",
+   "gloss": "주한미군의 주둔 및 훈련"
+  },
+  {
+   "name": "발전목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A7.P2.I1",
+   "gloss": "공여구역주변지역 발전 목표 및 기본방향"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "외국학교법인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010163.A18.P1",
+   "gloss": "x 는 외국학교법인"
+  },
+  {
+   "name": "외국교육기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009411.A2.I5",
+   "gloss": "x 는 외국의 법령에 근거하여 설립ㆍ운영되는 교육기관"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A18.P1",
+   "gloss": "사건 e 에서 x 가 외국교육기관 y 를 설립한다"
+  },
+  {
+   "name": "승인권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A18.P1.I1",
+   "gloss": "x 는 구분에 따른 승인권자 (교육감 또는 교육부장관)"
+  },
+  {
+   "name": "교육감",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010163.A18.P1.I1",
+   "gloss": "x 는 해당 구역을 관할하는 교육감"
+  },
+  {
+   "name": "교육부장관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010163.A18.P1.I2",
+   "gloss": "x 는 교육부장관"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A18.P2",
+   "gloss": "조문 y 를 사항 x 에 준용한다"
+  },
+  {
+   "name": "설립운영지원임용사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A18.P2",
+   "gloss": "x 는 외국교육기관의 설립과 운영 및 지원, 교원의 임용 등에 관한 사항"
+  },
+  {
+   "name": "사립학교법제3조",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000888.A3",
+   "gloss": "학교법인이 아니면 사립학교를 설치ㆍ경영할 수 없다는 규정"
+  },
+  {
+   "name": "공여구역주변지역지원사항",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010163.A3",
+   "gloss": "x 는 공여구역주변지역이나 반환공여구역주변지역의 발전이나 활용 지원에 관한 사항"
+  },
+  {
+   "name": "우선적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A3",
+   "gloss": "e 는 이 법이 다른 법률에 우선하여 적용되는 사건"
+  },
+  {
+   "name": "주한미군기지이전특별법",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010163.A3",
+   "see": "L009844",
+   "gloss": "x 는 주한미군기지 이전에 따른 평택시 등의 지원 등에 관한 특별법"
+  },
+  {
+   "name": "교육문화관광시설",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010163.A26.P1",
+   "params": [
+    "y"
+   ],
+   "def": "각급학교(y) ∨ 문화시설(y) ∨ 관광숙박위락시설(y) ∨ 체육시설(y)"
+  },
+  {
+   "name": "각급학교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A26.P1",
+   "gloss": "y 는 각급 학교"
+  },
+  {
+   "name": "문화시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A26.P1",
+   "gloss": "y 는 문예회관·도서관·박물관 등을 포함한 문화시설"
+  },
+  {
+   "name": "관광숙박위락시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A26.P1",
+   "gloss": "y 는 관광·숙박·위락시설"
+  },
+  {
+   "name": "체육시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A26.P1",
+   "gloss": "y 는 체육시설"
+  },
+  {
+   "name": "설치유치가능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010163.A26.P1",
+   "phrase": "적절히 설치ㆍ유치될 수 있도록"
+  },
+  {
+   "name": "이전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A26.P2",
+   "gloss": "사건 e 로 개체 y 를 공여구역주변지역 등으로 이전함"
+  },
+  {
+   "name": "이전신청자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A26.P2",
+   "gloss": "x 가 y 를 공여구역주변지역 등으로 이전하고자 하는 자"
+  },
+  {
+   "name": "인허가등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A26.P2",
+   "gloss": "사건 e 는 x 가 y 에 대해 인ㆍ허가등을 하는 사건"
+  },
+  {
+   "name": "지역외교육문화관광시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A26.P2",
+   "gloss": "y 는 공여구역주변지역ㆍ반환공여구역ㆍ반환공여구역주변지역 외의 지역에 설치된 교육ㆍ문화ㆍ관광시설"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "자료제출명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A37.P1",
+   "gloss": "e 는 사업승인권자가 사업시행자 y 에게 자료 제출을 명하는 사건"
+  },
+  {
+   "name": "사업장출입검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A37.P1",
+   "gloss": "e 는 소속 공무원이 사업장에 출입하여 검사하는 사건"
+  },
+  {
+   "name": "증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A37.P2",
+   "gloss": "x 는 출입·검사 공무원의 권한을 표시하는 증표"
+  },
+  {
+   "name": "증표제시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A37.P2",
+   "gloss": "e 는 공무원이 증표를 관계인에게 내보이는 사건"
+  },
+  {
+   "name": "출입검사담당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A37.P2",
+   "gloss": "x 는 제1항에 따라 출입·검사 업무를 담당하는 공무원"
+  },
+  {
+   "name": "검토",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A13.P1",
+   "gloss": "e 는 개체 x(국방군사시설)를 우선적으로 검토하는 사건이다"
+  },
+  {
+   "name": "국방군사시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A13.P1",
+   "gloss": "x 는 국방군사시설"
+  },
+  {
+   "name": "추진사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A13.P1",
+   "gloss": "x 는 종합계획 및 지원도시사업구역에 포함되어 추진에 필요한 사업"
+  },
+  {
+   "name": "국방부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010163.A13.P1",
+   "gloss": "x 는 국방부장관"
+  },
+  {
+   "name": "공공사업의제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A13.P2",
+   "gloss": "사업 k 가 사업 i 에 대해 공공사업으로 본다는 의제 관계",
+   "see": "L000917.A20_2.P2, L001417.A4.P2"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "자료제출이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A37.P1",
+   "gloss": "사건 e 에서 x 가 자료제출 명령을 이행함"
+  },
+  {
+   "name": "허위자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A39.P1",
+   "gloss": "사건 e 에서 x 가 허위의 자료를 제출함"
+  },
+  {
+   "name": "검사거부방해기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010163.A39.P1",
+   "gloss": "사건 e 에서 x 가 검사를 거부ㆍ방해 또는 기피함"
+  },
+  {
+   "name": "과태료부과징수",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010163.A39.P2",
+   "instrument": "대통령령",
+   "what": "과태료의 부과ㆍ징수 방법"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "관계중앙행정기관장협의(x) ∧ 수립(i) ∧ 종합계획(i) ∧ 확정(k) ∧ 대상(k,i)",
+   "act": "확정(k,i)",
+   "tgt": "종합계획",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "note": "협의·수립은 제7조 참조; 서술형이므로 declaration 으로 분류",
+   "id": "A8.N1",
+   "src": "L010163.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "종합계획(i) ∧ 확정(k) ∧ 대상(k,i) ∧ 변경(k2) ∧ 대상(k2,i)",
+   "act": "변경(k2,i)",
+   "tgt": "확정된 사항",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "exempt": "경미사항(i)",
+   "note": "'또한 같다'는 N1 의 확정 규율을 변경에 준용; 단서는 exempt 로",
+   "id": "A8.N2",
+   "src": "L010163.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "종합계획(i) ∧ (확정(k,i) ∨ 변경(k,i)) ∧ 행위자(k,x)",
+   "act": "∀ y. 시도지사(y) → ∃ e. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 지체없이(k,e)",
+   "tgt": "확정·변경 사실",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "note": "관계 중앙행정기관의 장에 대한 통지는 같은 형식으로 병렬; 여기서는 시·도지사만 기재 (관계 중앙행정기관의 장은 y 로 확장 가능)",
+   "id": "A8.N3",
+   "src": "L010163.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "i",
+    "e",
+    "a"
+   ],
+   "subject": "협의요청수령기관장(y)",
+   "cond": "협의요청(e,i) ∧ 수령(a,y,e) ∧ ¬특별한사유(y,e)",
+   "act": "∃ e2. 의견제시(e2) ∧ 행위자(e2,y) ∧ 대상(e2,e) ∧ 기한30일이내(a,e2)",
+   "tgt": "협의 요청에 대한 의견",
+   "tgt_class": "record",
+   "obj": "협의",
+   "obj_class": "proceeding",
+   "note": "'30일 이내'는 수령일로부터의 기한; 기한30일이내 는 수치 기한으로 원문 유지",
+   "id": "A8.N4",
+   "src": "L010163.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "사업(x) ∨ 자(x)",
+   "cond": "⊤",
+   "act": "사업시행자(x) ↔ (기관(x) ∨ 지방자치단체(x) ∨ 공기업준정부기관(x) ∨ 지방공사(x) ∨ 시행승인자(x))",
+   "tgt": "사업시행자",
+   "tgt_class": "body",
+   "obj": "사업시행자",
+   "obj_class": "body",
+   "note": "자(者)에 대한 자격 정의형 조문",
+   "id": "A10.N1",
+   "src": "L010163.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "사업(k) ∧ 농림어업인단체(x)",
+   "act": "우선지정(x,k)",
+   "tgt": "사업 시행자",
+   "tgt_class": "body",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "사업을 시행하고자 하는 자가 농·림·어업인 또는 그 단체이거나 상공인단체인 경우 우선 지정 가능 (재량)",
+   "id": "A10.N3",
+   "src": "L010163.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "공여구역주변지역(y) ∧ 환경기초조사(y)",
+   "act": "∃ e. 실시(e,y) ∧ 행위자(e,x) ∧ 정기적(e) ∧ 기초(e,y) ∧ ∃ p. 예방대책(p) ∧ 수립(e,p) ∧ 시행(e,p)",
+   "tgt": "환경기초조사",
+   "tgt_class": "record",
+   "obj": "환경 오염 및 예방대책",
+   "obj_class": "measure",
+   "exempt": "∃ k. 토양오염제거완료(k) ∧ 반환공여구역주변지역(y)",
+   "note": "단서는 반환공여구역주변지역 환경기초조사의 시한을 제12조제5항 완료 시점으로 한정하며 exempt 가 아닌 시한 조건임",
+   "id": "A28.N1",
+   "src": "L010163.A28.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x)",
+   "cond": "지방자치단체(x) ∧ 반환공여구역(i) ∧ 종합계획포함사업(e,i) ∧ (하천편입대상(i) ∨ 도로공원조성(i))",
+   "act": "∃ c. 매입소요경비(c,i) ∧ 보조(x,i)",
+   "tgt": "매입 소요경비",
+   "tgt_class": "money",
+   "obj": "반환공여구역 내 국유지",
+   "obj_class": "record",
+   "note": "보조 대상 주체 기관은 국가, 수혜는 지방자치단체 (원문 '지방자치단체가 ...사용하고자 하는'); 보조 내용은 대통령령 위임",
+   "id": "A14.N1",
+   "src": "L010163.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "반환공여구역(i) ∧ (공공사업시행(e,i) ∨ 피징발피수용조합(e,i) ∨ 생계이주대책대상(e,i) ∨ 도시군계획사업시행(e,i))",
+   "act": "∃ f. 장기분할상환(f,i) ∧ 5년이상(f) ∧ 20년이하(f)",
+   "tgt": "대금 분할상환",
+   "tgt_class": "money",
+   "obj": "반환공여구역 매각대금",
+   "obj_class": "money",
+   "id": "A14.N2",
+   "src": "L010163.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "지방자치단체(y) ∧ 분할납부계약(y,i) ∧ 영구시설물설치(i)",
+   "act": "사용수익허가대부(x,i)",
+   "exempt": "매각대금체납(y,i)",
+   "tgt": "토지 사용·수익 허가 또는 대부",
+   "tgt_class": "measure",
+   "obj": "반환공여구역 토지",
+   "obj_class": "record",
+   "note": "단서: 체납 시 국유재산법 제52조에 따라 매각계약 해제 가능(N3 단서는 별도 권한으로 취급하며 exempt 가 아니라 해제 권한)",
+   "id": "A14.N3",
+   "src": "L010163.A14.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "반환공여구역(i) ∧ 민간매각(e,i) ∧ 지방자치단체(y)",
+   "act": "∃ e2. 협의(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 대상(e2,i) ∧ 토지이용계획부합(i,y)",
+   "tgt": "민간 매각 전 관할 지방자치단체장과의 협의",
+   "tgt_class": "proceeding",
+   "obj": "반환공여구역 매각",
+   "obj_class": "act",
+   "id": "A14.N4",
+   "src": "L010163.A14.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "관계자(x)",
+   "cond": "산업단지조성사업(y) ∧ 과밀억제권역(y) ∨ 성장관리권역(y)",
+   "act": "신설증설(x,y) ∧ 공장(y)",
+   "tgt": "공장",
+   "tgt_class": "measure",
+   "obj": "공장",
+   "obj_class": "measure",
+   "exempt": "¬ 업종한정(x,y)",
+   "note": "공장 신설은 대통령령 업종에 한함(단서); 수도권정비계획법 제7·8조 및 산업집적법 제20조 적용 배제",
+   "id": "A15.N1",
+   "src": "L010163.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "신설증설(x,y)",
+   "act": "총허용량배정(x,y)",
+   "tgt": "공장 총허용량",
+   "tgt_class": "measure",
+   "obj": "공장",
+   "obj_class": "measure",
+   "note": "제18조 적용 배제, 제21조 위원회 심의를 거침",
+   "id": "A15.N2",
+   "src": "L010163.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "d"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "반환공여구역(d) ∨ 반환공여구역주변지역(d) ∧ 개발(e,d) ∧ 교육목적달성(e) ∧ 필요인정(x,e)",
+   "act": "∃ c. 지방교육재정교부금(c) ∧ 교육재정특별지원(e,x) ∧ 내용(e,c) ∧ 교부방식(c)",
+   "tgt": "지방교육재정교부금",
+   "tgt_class": "money",
+   "obj": "지방교육재정교부금",
+   "obj_class": "money",
+   "note": "'대통령령이 정하는 바에 따라'는 교부방식 위임. 'd' 는 개발 대상 구역의 인자, 조건 괄호 구조는 원문 나열을 따른 것이며 '반환공여구역이나 반환공여구역주변지역'의 선택적 결합을 함께 묶음",
+   "id": "A19.N1",
+   "src": "L010163.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지원도시개발사업자(x)",
+   "cond": "사업구역(c) ∧ 개발계획(c)",
+   "act": "∃ e. 개발계획수립(e,x) ∧ 대상(e,c) ∧ 승인(e,c)",
+   "tgt": "개발계획 승인",
+   "tgt_class": "record",
+   "obj": "지원도시사업구역 개발계획",
+   "obj_class": "record",
+   "note": "대통령령에 따른 절차; 국토교통부장관의 승인을 얻어야 함",
+   "id": "A21.N1",
+   "src": "L010163.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "경미변경(x)",
+   "act": "⊤",
+   "tgt": "경미한 사항 변경",
+   "tgt_class": "record",
+   "obj": "개발계획",
+   "obj_class": "record",
+   "note": "N1 의 승인·협의 요건 면제",
+   "id": "A21.N2",
+   "src": "L010163.A21.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "개발계획(c) ∧ 승인(e,c)",
+   "act": "∃ e. 관보고시(e,c)",
+   "tgt": "승인 내용",
+   "tgt_class": "record",
+   "obj": "개발계획",
+   "obj_class": "record",
+   "note": "대통령령이 정하는 바에 따라 관보에 고시",
+   "id": "A21.N3",
+   "src": "L010163.A21.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "관계서류사본(c)",
+   "act": "∀ y. 지방자치단체장(y) ∧ 관할(y,c) → ∃ e. 서류송부(e,c,y)",
+   "tgt": "관계 서류 사본",
+   "tgt_class": "record",
+   "obj": "개발계획",
+   "obj_class": "record",
+   "id": "A21.N4",
+   "src": "L010163.A21.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c"
+   ],
+   "subject": "지방자치단체장(y)",
+   "cond": "관계서류사본(c) ∧ 서류송부(e,c,y)",
+   "act": "∃ e. 열람(e,c) ∧ 대상(e,일반인)",
+   "tgt": "관계 서류 사본",
+   "tgt_class": "record",
+   "obj": "관계 서류 사본",
+   "obj_class": "record",
+   "id": "A21.N5",
+   "src": "L010163.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "공여구역주변지역(i) ∧ 농림해양수산업(i) ∧ 생산기반(i) ∧ 육성(i)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 대통령령에의한지원조건(e,i)",
+   "tgt": "생산기반 육성",
+   "tgt_class": "act",
+   "obj": "농림해양수산업 생산기반",
+   "obj_class": "act",
+   "note": "대통령령이 정하는 바에 의하여 — 위임 조건은 대통령령에의한지원조건으로 분리",
+   "id": "A27.N1",
+   "src": "L010163.A27.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "z",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "생산지(c,z) ∧ (공여구역주변지역(z) ∨ 반환공여구역주변지역(z)) ∧ 농산물축산물수산물(c)",
+   "act": "∃ e. 우선납품(e,x,y,c) ∧ 군부대(y)",
+   "tgt": "군부대 납품",
+   "tgt_class": "act",
+   "obj": "농산물·축산물·수산물",
+   "obj_class": "record",
+   "note": "노력의무 — 결과 달성 의무가 아니므로 act 는 노력 행위로 표시하는 것이 정확함; 우선적으로는 ot 로 처리",
+   "id": "A27.N2",
+   "src": "L010163.A27.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "사업시행자(x)",
+   "cond": "사업시행(e,x) ∧ 공공시설(y)",
+   "act": "설치(e,y)",
+   "tgt": "공공시설",
+   "tgt_class": "measure",
+   "obj": "공공시설",
+   "obj_class": "measure",
+   "note": "준용·간주 부분은 별도 기호로 표현되지 않아 생략",
+   "id": "A30.N1",
+   "src": "L010163.A30.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "사업시행자(x)",
+   "cond": "조성토지(e) ∧ 분양받을자(y,e)",
+   "act": "∃ e. 대금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,e) ∧ 대금지급방식(e,x)",
+   "tgt": "대금의 전부 또는 일부",
+   "tgt_class": "money",
+   "obj": "조성토지",
+   "obj_class": "measure",
+   "note": "'미리 받을 수 있다'는 허용 규범. 방식은 대통령령에 위임",
+   "id": "A32.N1",
+   "src": "L010163.A32"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x)",
+   "tgt": "이 법의 목적",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문으로 규범적 효력보다는 해석 기준",
+   "id": "A1.N1",
+   "src": "L010163.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "확정된종합계획(p,x)",
+   "act": "∃ e. 사업계획제출(e,x) ∧ 상대방(e,행정안전부장관) ∧ 대상(e,사업계획수립)",
+   "tgt": "사업계획",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "note": "사업계획 수립 및 제출 두 행위를 한 규범에 묶음",
+   "id": "A9.N1",
+   "src": "L010163.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "e"
+   ],
+   "subject": "행정안전부장관(y)",
+   "cond": "사업계획확정(x)",
+   "act": "∀ z. 관계중앙행정기관장(z) → ∃ e. 사업계획확정통지(e) ∧ 행위자(e,y) ∧ 상대방(e,z) ∧ 지체없이(a,e)",
+   "tgt": "확정 사실",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "note": "지체없이 의 기준 사건 a 는 사업계획 확정 행위",
+   "id": "A9.N3",
+   "src": "L010163.A9.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "특별시장광역시장도지사(x)",
+   "cond": "사업계획수립(x)",
+   "act": "∃ e. 의견청취(e) ∧ 행위자(e,x) ∧ 대상(e,시장군수구청장의견)",
+   "tgt": "관계 시장ㆍ군수ㆍ구청장 의견",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "id": "A9.N4",
+   "src": "L010163.A9.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "o"
+   ],
+   "subject": "특별시장광역시장도지사(x)",
+   "cond": "사업계획수립(x) ∧ 의견(o) ∧ ¬ 특별한사유(x)",
+   "act": "의견반영(x,o)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "exempt": "특별한사유(x)",
+   "id": "A9.N5",
+   "src": "L010163.A9.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "r"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "공여구역주변지역(r) ∨ 반환공여구역(r) ∨ 반환공여구역주변지역(r)",
+   "act": "∃ e c. 지원(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 지원대상(c,i) ∧ 우선설치(e,i) ∧ 사회기반시설(i)",
+   "tgt": "교통시설·전력·상수도시설 등 사회기반시설",
+   "tgt_class": "measure",
+   "obj": "사회기반시설",
+   "obj_class": "measure",
+   "note": "지원 대상 지역 r 과 시설 i 의 설치 관계는 원문 '안에'를 지원대상으로 옮김",
+   "id": "A24.N1",
+   "src": "L010163.A24.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "r",
+    "m"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "도로건설(k,r) ∧ 지방자치단체추진(k,r) ∧ 건설비용(m,k) ∧ 도로법제85조1항적용(k)",
+   "act": "∃ e c. 지원(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 비용일부(c,m)",
+   "tgt": "건설비용의 일부",
+   "tgt_class": "money",
+   "obj": "도로 건설 비용",
+   "obj_class": "money",
+   "note": "'도로법 제85조제1항에도 불구하고'는 해당 규정을 배제하는 특칙이므로 적용 조건으로 도로법제85조1항적용(k)를 두되 배제 효과는 note 로 남김",
+   "id": "A24.N2",
+   "src": "L010163.A24.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "종합계획(c) ∧ 예산범위(e,c)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 필요지원(e,c)",
+   "tgt": "종합계획의 추진",
+   "tgt_class": "act",
+   "obj": "종합계획",
+   "obj_class": "act",
+   "note": "주체가 국가 및 지방자치단체이므로 선택 관계로 표시",
+   "id": "A34_2.N1",
+   "src": "L010163.A34_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "종합계획필요(x) ∧ 회사설립자(y,x)",
+   "act": "감면가능(x,y)",
+   "tgt": "조세",
+   "tgt_class": "money",
+   "obj": "조세",
+   "obj_class": "money",
+   "note": "조세 감면 근거는 「조세특례제한법」·「지방세특례제한법」·조례 위임",
+   "id": "A35.N1",
+   "src": "L010163.A35.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "종합계획필요(x) ∧ 사업시행자(y)",
+   "act": "감면가능(x,y)",
+   "tgt": "부담금",
+   "tgt_class": "money",
+   "obj": "부담금",
+   "obj_class": "money",
+   "id": "A35.N2",
+   "src": "L010163.A35.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "사업추진(i) ∧ ∃ z. 인허가받음(z,i)",
+   "act": "∀ f. 수수료사용료(f) → ¬부과(f)",
+   "tgt": "수수료 및 사용료",
+   "tgt_class": "money",
+   "obj": "수수료 및 사용료",
+   "obj_class": "money",
+   "note": "면제는 declarative 로 기록",
+   "id": "A35.N3",
+   "src": "L010163.A35.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "p",
+    "y"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "권한(p,x) ∧ 일부(p)",
+   "act": "∃ z. 위임받은지역장(z) ∧ 대상(p,z)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "위임 범위는 대통령령으로 정하는 바에 따르므로 위임대상권한 으로 위임됨",
+   "id": "A36.N1",
+   "src": "L010163.A36"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "공동화지역(y) ∧ 지역경제활성화(y) ∧ 낙후지역발전(y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 지원도시사업구역(y)",
+   "tgt": "지원도시사업구역",
+   "tgt_class": "measure",
+   "obj": "지원도시사업구역",
+   "obj_class": "measure",
+   "note": "국토계획법 제8조·제22조 규정에도 불구하고",
+   "id": "A20.N1",
+   "src": "L010163.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x) ∨ 공공기관(x) ∨ 지방공사(x) ∨ 민간개발사업자자격(x)",
+   "cond": "필요사항(z)",
+   "act": "∃ e. 제안(e) ∧ 행위자(e,x) ∧ 상대방(e,국토교통부장관) ∧ 대상(e,y) ∧ 지원도시사업구역(y)",
+   "tgt": "지정 제안",
+   "tgt_class": "proceeding",
+   "obj": "지원도시사업구역",
+   "obj_class": "measure",
+   "id": "A20.N2",
+   "src": "L010163.A20.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "z",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ w. 제안(w) ∧ 행위자(w,z) ∧ 대상(w,y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 지원도시개발사업자(z)",
+   "tgt": "지원도시개발사업자",
+   "tgt_class": "person",
+   "obj": "사업시행자",
+   "obj_class": "body",
+   "id": "A20.N3",
+   "src": "L010163.A20.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "지원도시사업구역변경(y)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,중앙행정기관의장) ∧ 상대방(e,지방자치단체장) ∧ 대상(e,y) ∧ 미리(e)",
+   "exempt": "해제(y) ∨ 경미한변경(y)",
+   "tgt": "지정·변경안",
+   "tgt_class": "record",
+   "obj": "지원도시사업구역",
+   "obj_class": "measure",
+   "id": "A20.N4",
+   "src": "L010163.A20.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "지원도시사업구역변경(y) ∨ 해제(y)",
+   "act": "∃ e. 고시(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c) ∧ 관보(c)",
+   "tgt": "지정·변경·해제 고시",
+   "tgt_class": "record",
+   "obj": "지원도시사업구역",
+   "obj_class": "measure",
+   "id": "A20.N5",
+   "src": "L010163.A20.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "지원도시사업구역지정(y)",
+   "act": "∃ e. 의견청취(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 상대방(e,관계전문가) ∧ 대상(e,y)",
+   "exempt": "경미한변경(y)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "지원도시사업구역",
+   "obj_class": "measure",
+   "id": "A20.N6",
+   "src": "L010163.A20.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "∃ n. 행정안전부장관(n)",
+   "act": "∃ e. 수립(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 종합계획(c)",
+   "tgt": "종합계획",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "note": "대통령령 위임 바에 따라 수립",
+   "id": "A7.N1",
+   "src": "L010163.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "n"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "종합계획(c) ∧ 행정안전부장관(n)",
+   "act": "∃ e. 제출(e,c) ∧ 행위자(e,x) ∧ 상대방(e,n) ∧ 대상(e,c)",
+   "tgt": "종합계획",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A7.N2",
+   "src": "L010163.A7.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "특별시장광역시장도지사(x)",
+   "cond": "이경우(x)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 시군구청장(y)",
+   "tgt": "시장ㆍ군수ㆍ구청장",
+   "tgt_class": "body",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A7.N3",
+   "src": "L010163.A7.P2.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "시군구청장(y) ∧ 이경우(x)",
+   "act": "∃ e. 신청(e,y) ∧ 행위자(e,y) ∧ 상대방(e,x)",
+   "tgt": "신청",
+   "tgt_class": "proceeding",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A7.N4",
+   "src": "L010163.A7.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "s"
+   ],
+   "subject": "종합계획(c)",
+   "cond": "∃ p. 종합계획(p)",
+   "act": "포함(c,s)",
+   "tgt": "사항",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A7.N5",
+   "src": "L010163.A7.P2.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "외국학교법인(x)",
+   "cond": "∃ b. 반환공여구역(b) ∧ 승인권자(z) ∧ 승인(z,b)",
+   "act": "∃ e. 설립(e,x,y)",
+   "tgt": "외국교육기관",
+   "tgt_class": "body",
+   "obj": "외국교육기관",
+   "obj_class": "body",
+   "exempt": "∃ l. 사립학교법제3조(l) ∧ 적용(l,x)",
+   "alt": null,
+   "note": "사립학교법 제3조 불구; 설립 장소는 대통령령 위임",
+   "id": "A18.N1",
+   "src": "L010163.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "설립운영지원임용사항(x)",
+   "act": "∃ l. 준용(l,x)",
+   "tgt": "설립과 운영 등 사항",
+   "tgt_class": "rule",
+   "obj": "외국교육기관",
+   "obj_class": "body",
+   "note": "mutatis: 법령 간 준용",
+   "id": "A18.N2",
+   "src": "L010163.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "a"
+   ],
+   "subject": "⊤",
+   "cond": "공여구역주변지역지원사항(a)",
+   "act": "∃ e. 우선적용(e) ∧ 행위자(e,a) ∧ 상대방(e,a)",
+   "tgt": "다른 법률",
+   "tgt_class": "rule",
+   "obj": "다른 법률",
+   "obj_class": "rule",
+   "exempt": "∃ b. 주한미군기지이전특별법(b) ∧ 대상(e,b)",
+   "note": "다른 법률의 적용 관계 선언; 예외 법률 제외",
+   "id": "A3.N1",
+   "src": "L010163.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "중앙행정기관장(x)",
+   "cond": "교육문화관광시설(y) ∧ 설치유치가능(y)",
+   "act": "∃ e. 지원(e,x) ∧ 대상(e,y) ∧ 내용(e,i)",
+   "tgt": "필요한 비용",
+   "tgt_class": "money",
+   "obj": "교육ㆍ문화ㆍ관광시설",
+   "obj_class": "act",
+   "note": "공여구역주변지역ㆍ반환공여구역 및 반환공여구역주변지역에 시설이 적절히 설치ㆍ유치될 수 있도록 하는 목적 조건",
+   "id": "A26.N1",
+   "src": "L010163.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "행정기관(x)",
+   "cond": "교육문화관광시설(y) ∧ ∃ e. 이전신청자(e,x) ∧ 대상(e,y) ∧ (공여구역주변지역(i) ∨ 반환공여구역(i) ∨ 반환공여구역주변지역(i))",
+   "act": "∃ e. 인허가등(e,x) ∧ 대상(e,y) ∧ 우선적(e)",
+   "tgt": "인ㆍ허가등",
+   "tgt_class": "proceeding",
+   "obj": "교육ㆍ문화ㆍ관광시설 이전",
+   "obj_class": "act",
+   "note": "제1항의 설치 및 지역외교육문화관광시설의 이전 신청을 전제로 함",
+   "id": "A26.N2",
+   "src": "L010163.A26.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "사업승인권자(x)",
+   "cond": "사업시행자(y) ∧ 사업(y)",
+   "act": "∃ e. 자료제출명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,y)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "사업시행자",
+   "obj_class": "person",
+   "note": "제10조제1항제5호 및 제3항에 따른 사업시행자로 한정. 소속 공무원 출입검사도 같은 조항의 권한으로 병렬 규정",
+   "id": "A37.N1",
+   "src": "L010163.A37.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "e"
+   ],
+   "subject": "출입검사담당(x)",
+   "cond": "∃ e0. 사업장출입검사(e0) ∧ 행위자(e0,x) ∧ 증표(z) ∧ 권한표시(z,x)",
+   "act": "∀ w. 관계인(w) → ∃ e. 증표제시(e) ∧ 행위자(e,x) ∧ 상대방(e,w) ∧ 대상(e,z)",
+   "tgt": "증표",
+   "tgt_class": "record",
+   "obj": "관계인",
+   "obj_class": "person",
+   "note": "제1항에 따라 출입·검사 업무를 담당하는 공무원에 한정",
+   "id": "A37.N2",
+   "src": "L010163.A37.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "∃ b. 추진사업(b) ∧ 국방군사시설(k) ∧ 필요(b,k)",
+   "act": "∃ e. 검토(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 우선적(e)",
+   "tgt": "국방군사시설 이전·징발해제·군사시설보호구역 해제",
+   "tgt_class": "measure",
+   "obj": "국방군사시설",
+   "obj_class": "measure",
+   "note": "'우선적'은 불확정 개념. 세 가지 해제·이전 유형은 tgt 로만 기록",
+   "id": "A13.N1",
+   "src": "L010163.A13.P1"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A39.P1",
+   "src": "L010163.A39.P1",
+   "sort": "과태료",
+   "imposer": "사업승인권자",
+   "mandatory": true,
+   "subject": "∀ x. 자료제출명령이행안함(x) ∨ 허위자료제출(x) ∨ 검사거부방해기피(x) → 피제재자(x)",
+   "trigger": "@breach[A37.P1](x,i,k,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "L010163.A30.P1.deem",
+   "src": "L010163.A30.P1",
+   "as": "개발행위허가를 받은 자",
+   "who": "사업시행자(x)",
+   "scope": {
+    "uids": [
+     "L010163.A30.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A13.P2",
+   "src": "L010163",
+   "as": "공공사업",
+   "who": "∃ b. 사업(b) ∧ 반환공여구역주변지역추진(b)",
+   "scope": {
+    "uids": [
+     "L000917.A20_2.P2",
+     "L001417.A4.P2"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

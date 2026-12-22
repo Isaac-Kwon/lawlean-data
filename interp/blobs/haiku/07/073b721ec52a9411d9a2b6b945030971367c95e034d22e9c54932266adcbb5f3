@@ -1,0 +1,2400 @@
+{
+ "law": "L009644",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "주식회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A170",
+   "gloss": "x 는 주식회사"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "외부감사대상",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001701.A4",
+   "see": "L001701.A4",
+   "gloss": "x 는 주식회사 등의 외부감사에 관한 법률 제4조에 따른 외부감사대상 회사"
+  },
+  {
+   "name": "직전사업연도기준충족",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009644.A6_2",
+   "instrument": "대통령령",
+   "what": "직전 사업연도 말의 자산총액 등이 정하는 기준"
+  },
+  {
+   "name": "법인사업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009644.A6_2",
+   "see": "법인(1)",
+   "gloss": "x 는 법인사업자"
+  },
+  {
+   "name": "약속어음발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6_2",
+   "gloss": "사건 e 는 주체 x 가 약속어음 i 를 발행하는 행위"
+  },
+  {
+   "name": "전자어음발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6_2",
+   "gloss": "사건 e 는 주체 x 가 어음 i 를 전자어음으로 발행하는 행위"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "사항기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P1",
+   "gloss": "x 가 전자어음 e 에 사항 c 를 기재함"
+  },
+  {
+   "name": "전자어음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A2.I2",
+   "gloss": "x 는 전자문서로 작성되고 등록된 약속어음"
+  },
+  {
+   "name": "발행인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P1",
+   "gloss": "x 가 전자어음 i 의 발행인"
+  },
+  {
+   "name": "지급청구금융기관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P1.I2",
+   "gloss": "기관 b 는 전자어음 i 의 지급을 청구할 금융기관"
+  },
+  {
+   "name": "동일성정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P1.I3",
+   "gloss": "c 는 전자어음 i 의 동일성을 표시하는 정보"
+  },
+  {
+   "name": "사업자고유정보기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P1.I4",
+   "gloss": "c 는 전자어음의 사업자고유정보"
+  },
+  {
+   "name": "지급지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P2",
+   "gloss": "지역 l 은 어음법 제75조제4호에 따른 지급지로 본다"
+  },
+  {
+   "name": "금융기관지역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P2",
+   "gloss": "지역 l 은 금융기관 b 가 있는 지역"
+  },
+  {
+   "name": "전자서명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A2.I3",
+   "gloss": "x 가 전자어음 i 에 전자서명을 함"
+  },
+  {
+   "name": "기명날인또는서명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001230.A75.I7",
+   "gloss": "x 가 어음에 기명날인 또는 서명을 함"
+  },
+  {
+   "name": "만기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P5",
+   "gloss": "날짜 d 는 전자어음 i 의 만기"
+  },
+  {
+   "name": "발행일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A6.P5",
+   "gloss": "날짜 d 는 전자어음 i 의 발행일"
+  },
+  {
+   "name": "백지어음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001230.A10",
+   "gloss": "x 는 어음법 제10조의 백지어음"
+  },
+  {
+   "name": "전자문서송신",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L002000.A6.P1",
+   "gloss": "x 가 타인 y 에게 전자문서 i 를 송신함"
+  },
+  {
+   "name": "전자문서수신",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L002000.A6.P2",
+   "gloss": "y 가 x 로부터 전자문서 i 를 수신함"
+  },
+  {
+   "name": "3개월",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A6.P5",
+   "gloss": "기간 p 는 3개월"
+  },
+  {
+   "name": "보증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A428",
+   "gloss": "x 는 주채무 y 의 보증인"
+  },
+  {
+   "name": "증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A303",
+   "gloss": "x 는 사건 y 의 증인"
+  },
+  {
+   "name": "뜻기재전자문서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A8.P1",
+   "gloss": "y 는 x 가 보증의 뜻을 기재하여 작성한 전자문서"
+  },
+  {
+   "name": "첨부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009644.A8.P1",
+   "gloss": "x 가 사건 e 에서 문서 y 를 전자어음 z 에 첨부함"
+  },
+  {
+   "name": "전자어음보증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A8.P1",
+   "gloss": "x 가 전자어음 y 를 보증함"
+  },
+  {
+   "name": "준용조문",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009644.A8.P2",
+   "gloss": "규정 y 를 규정 z 에 준용함"
+  },
+  {
+   "name": "발행인보증인치환",
+   "arity": 0,
+   "kind": "prim",
+   "src": "L009644.A8.P2",
+   "gloss": "준용 시 발행인을 보증인으로, 발행을 보증으로 읽음"
+  },
+  {
+   "name": "금액일부지급담보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A8.P3",
+   "gloss": "보증이 전자어음 y 의 금액 일부 지급을 담보함"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A16.P1",
+   "gloss": "x 는 전자어음관리기관이 수행하여야 할 업무"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A16.P1",
+   "gloss": "x 가 업무 y 를 수행한다"
+  },
+  {
+   "name": "전자어음관리기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009644.A2.I4",
+   "src": "L009644.A16",
+   "gloss": "제3조제1항에 따라 법무부장관의 지정을 받은 기관"
+  },
+  {
+   "name": "전자정보처리조직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A16.P1.I1",
+   "gloss": "x 는 전자어음관리기관의 전자정보처리 조직"
+  },
+  {
+   "name": "전자어음거래",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A16.P1.I3",
+   "gloss": "x 는 전자어음을 매개로 한 거래"
+  },
+  {
+   "name": "추적검색",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A16.P1.I3",
+   "gloss": "기록 c 가 전자어음거래 k 를 추적·검색할 수 있다"
+  },
+  {
+   "name": "기록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A16.P1.I2",
+   "gloss": "x 는 보존 대상 기록"
+  },
+  {
+   "name": "보존",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A16.P1.I2",
+   "gloss": "x 가 기록 y 를 보존한다"
+  },
+  {
+   "name": "오류정정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A16.P1.I3",
+   "gloss": "기록 c 로 오류 e 를 확인·정정할 수 있다"
+  },
+  {
+   "name": "보존기록종류",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보존하여야 하는 기록의 종류와 방법 및 보존기간",
+   "src": "L009644.A16.P2"
+  },
+  {
+   "name": "선의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 사실 y 를 알지 못한다 (선의)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "이용자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A2.I7",
+   "gloss": "x 는 전자어음관리기관에 등록하고 그 시스템을 이용하여 전자어음거래를 하는 자"
+  },
+  {
+   "name": "발행상황잔액결제정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A17.P1",
+   "gloss": "c 는 전자어음 y 관련 발행상황 및 잔액 등 결제 정보"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A17.P1",
+   "gloss": "사건 e 는 정보 c 를 상대방에게 제공함"
+  },
+  {
+   "name": "업무상알게됨",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009644.A17.P2",
+   "gloss": "x 는 전자어음거래와 관련하여 업무상 사항 c 를 알게 됨"
+  },
+  {
+   "name": "신상사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A17.P2.I1",
+   "gloss": "c 는 이용자의 신상에 관한 사항"
+  },
+  {
+   "name": "거래계좌실적정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A17.P2.I2",
+   "gloss": "c 는 이용자의 거래계좌 및 전자어음거래 내용과 실적에 관한 정보 또는 자료"
+  },
+  {
+   "name": "동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A17.P2",
+   "gloss": "사건 e 는 이용자 y 가 동의함"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A17.P2",
+   "gloss": "사건 e 는 정보 c 를 누설함"
+  },
+  {
+   "name": "금융실명단서해당",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L000549.A4.P1",
+   "gloss": "사건 e 가 금융실명거래 및 비밀보장에 관한 법률 제4조제1항 단서에 따른 경우"
+  },
+  {
+   "name": "그밖의법률해당",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L009644.A17.P2",
+   "gloss": "사건 e 가 그 밖의 법률에서 정한 경우"
+  },
+  {
+   "name": "사전승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A17.P3",
+   "gloss": "사건 e 는 법무부장관으로부터 사전승인을 받음"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A17.P3",
+   "gloss": "사건 e 는 사항 c 를 공개함"
+  },
+  {
+   "name": "법무부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A17.P3",
+   "gloss": "x 는 법무부장관"
+  },
+  {
+   "name": "선의거래자보호목적",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "건전한 전자어음 발행ㆍ유통과 선의의 거래자 보호를 위하여",
+   "gloss": "사건 e 가 건전한 전자어음 발행ㆍ유통과 선의의 거래자 보호 목적에 부합함"
+  },
+  {
+   "name": "대통령령정경우",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "공개 가능한 경우의 범위",
+   "gloss": "x 가 대통령령으로 정하는 경우에 해당함"
+  },
+  {
+   "name": "대통령령정바에따름",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "정보 제공의 방식과 절차",
+   "gloss": "사건 e 가 대통령령으로 정하는 바에 따라 이루어짐"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A5",
+   "gloss": "사건 e 에서 개체 y 가 전자어음관리기관에 등록됨"
+  },
+  {
+   "name": "약관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A18.P1",
+   "gloss": "x 는 전자어음거래에 관한 약관"
+  },
+  {
+   "name": "약관발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P1",
+   "gloss": "사건 e 에서 약관을 발급함"
+  },
+  {
+   "name": "설명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P1",
+   "gloss": "사건 e 에서 내용을 설명함"
+  },
+  {
+   "name": "제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P2",
+   "gloss": "사건 e 에서 약관을 제정함"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P2",
+   "gloss": "사건 e 에서 약관을 변경함"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P2",
+   "gloss": "사건 e 에서 법무부장관의 승인을 받음"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P2",
+   "gloss": "사건 e 에서 법무부장관에게 통보함"
+  },
+  {
+   "name": "구체적명시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P1",
+   "gloss": "사건 e 에서 약관을 구체적으로 밝힘"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P1",
+   "gloss": "사건 e 에서 이용자가 발급을 요청함"
+  },
+  {
+   "name": "불리영향없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A18.P2",
+   "gloss": "변경이 이용자의 권익이나 의무에 불리한 영향이 없다고 법무부장관이 정함"
+  },
+  {
+   "name": "대통령령발급방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "약관 발급의 방법"
+  },
+  {
+   "name": "등록시점",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A18.P1",
+   "gloss": "사건 e 가 전자어음 등록 시점에 일어남"
+  },
+  {
+   "name": "10일이내",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "변경 후 10일 이내",
+   "src": "L009644.A18.P2"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "이의제기처리절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A19.P1",
+   "gloss": "x 는 이용자의 의견·불만을 반영하고 손해배상 절차를 마련하는 대상이 되는 절차"
+  },
+  {
+   "name": "정당의견",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009644.A19.P1",
+   "phrase": "정당한 의견이나 불만",
+   "gloss": "c 는 이용자가 제기한 정당한 의견 또는 불만 (정당성은 불확정 개념)"
+  },
+  {
+   "name": "제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A19.P1",
+   "gloss": "사건 e 로 이용자가 의견·불만을 제기함"
+  },
+  {
+   "name": "반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A19.P1",
+   "gloss": "사건 e 로 정당의견을 처리에 반영함"
+  },
+  {
+   "name": "손해배상절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A19.P1",
+   "gloss": "x 는 전자어음거래에서 입은 손해를 배상하기 위한 절차"
+  },
+  {
+   "name": "마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A19.P1",
+   "gloss": "사건 e 로 절차를 갖춤"
+  },
+  {
+   "name": "입은손해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A19.P1",
+   "gloss": "c 는 이용자가 전자어음거래에서 입은 손해"
+  },
+  {
+   "name": "구체적밝힘",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A19.P2",
+   "gloss": "사건 e 로 절차를 구체적으로 밝힘"
+  },
+  {
+   "name": "대통령령에의한방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "이의제기 반영 및 손해배상 절차의 방법"
+  },
+  {
+   "name": "어음법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A4",
+   "gloss": "c 는 사건 e 에서 전자어음 관계에 어음법이 적용되는 사항"
+  },
+  {
+   "name": "본법규정외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A4",
+   "gloss": "x 는 이 법에서 정한 것 외의 사항"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채무 y 의 채무자"
+  },
+  {
+   "name": "통지있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A10",
+   "gloss": "x 에 대해 제9조제4항에 따른 통지가 있었다"
+  },
+  {
+   "name": "정보처리지급완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A10",
+   "gloss": "x 에 대해 전자어음관리기관 정보처리 조직에 의한 지급이 완료되었다"
+  },
+  {
+   "name": "어음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A10",
+   "gloss": "i 는 어음이다"
+  },
+  {
+   "name": "어음채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A10",
+   "gloss": "x 는 어음 i 의 채무자이다"
+  },
+  {
+   "name": "환수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A10",
+   "gloss": "x 가 어음 i 를 환수하였다"
+  },
+  {
+   "name": "어음법39조적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A11",
+   "gloss": "x 규정이 어음법 제39조제1항부터 제3항까지에 해당함"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "금융기관간주",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009644.A24",
+   "gloss": "x 는 「특정경제범죄 가중처벌 등에 관한 법률」 제2조에 따른 금융기관으로 본다",
+   "params": [
+    "x"
+   ],
+   "def": "⊤"
+  },
+  {
+   "name": "기일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A165",
+   "gloss": "x 는 기일"
+  },
+  {
+   "name": "지급청구전자문서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A9.P1",
+   "gloss": "전자문서 d 는 전자어음 i 에 대한 지급청구의 뜻이 기재된 전자문서"
+  },
+  {
+   "name": "지급을위한제시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A9.P1",
+   "gloss": "사건 e 는 전자어음 i 에 대한 어음법 제38조제1항의 지급을 위한 제시"
+  },
+  {
+   "name": "송신",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009644.A9.P1",
+   "gloss": "사건 e 로 x 가 금융기관 b 에 전자문서 d 를 송신함"
+  },
+  {
+   "name": "수신",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009644.A9.P1",
+   "gloss": "사건 e 로 금융기관 b 가 x 로부터 전자문서 d 를 수신함"
+  },
+  {
+   "name": "제시효력부여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A9.P1",
+   "gloss": "사건 e 는 전자어음관리기관에 대한 제시로서 지급을 위한 제시와 같은 효력을 가짐"
+  },
+  {
+   "name": "자동지급제시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A9.P1",
+   "gloss": "전자어음관리기관 정보처리 조직에 의하여 전자어음 i 가 만기일 이전에 자동으로 지급 제시됨"
+  },
+  {
+   "name": "시기기준",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A9.P2",
+   "gloss": "사건 e 의 송신·수신 시기는 전자문서 및 전자거래 기본법 제6조제1항·제2항에 따름"
+  },
+  {
+   "name": "계좌기재",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009644.A9.P3",
+   "gloss": "x 가 지급청구 전자문서 d 에 어음금을 수령할 금융기관 계좌 a 를 기재함"
+  },
+  {
+   "name": "금융기관계좌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A9.P3",
+   "gloss": "a 는 어음금을 수령할 금융기관의 계좌"
+  },
+  {
+   "name": "지급사실통지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009644.A9.P4",
+   "gloss": "사건 e 로 금융기관 b 가 전자어음관리기관에 지급 k 의 사실을 통지함"
+  },
+  {
+   "name": "지급제시수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A9.P4",
+   "gloss": "금융기관 b 가 지급 제시 k 를 받음"
+  },
+  {
+   "name": "어음금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A9.P4",
+   "gloss": "금융기관 b 가 제시 k 에 따라 어음금을 지급함"
+  },
+  {
+   "name": "정보처리조직지급완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A9.P4",
+   "gloss": "전자어음관리기관 정보처리 조직에 의하여 지급이 완료됨"
+  },
+  {
+   "name": "전자어음소지인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A13.P1",
+   "gloss": "x 는 전자어음의 소지인"
+  },
+  {
+   "name": "상환청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A13.P1",
+   "gloss": "x 가 상환의무자 y 에게 상환청구를 함"
+  },
+  {
+   "name": "상환의무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A13.P1",
+   "gloss": "x 는 상환의무자"
+  },
+  {
+   "name": "상환청구전자문서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A13.P1",
+   "gloss": "c 는 상환청구의 뜻을 기재한 전자문서"
+  },
+  {
+   "name": "첨부문서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A13.P1.I1",
+   "gloss": "x 가 문서 y 를 첨부함"
+  },
+  {
+   "name": "상환금액지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A13.P2",
+   "gloss": "x 가 상환금액을 지급함"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A5",
+   "gloss": "x 는 상인 y 의 영업"
+  },
+  {
+   "name": "합병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A174",
+   "gloss": "x 는 회사의 합병"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A3",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 전자어음관리기관으로 지정함"
+  },
+  {
+   "name": "지정취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A21.P1",
+   "gloss": "사건 e 는 지정을 취소하는 행위"
+  },
+  {
+   "name": "부정지정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A21.P1.I1",
+   "gloss": "x 가 거짓이나 그 밖의 부정한 방법으로 제3조에 따른 지정을 받은 상태"
+  },
+  {
+   "name": "정당사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009644.A21.P1.I2",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "영업중단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A21.P1.I2",
+   "gloss": "x 가 기간 y 동안 계속하여 영업을 하지 아니한 상태"
+  },
+  {
+   "name": "사실상영업종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A21.P1.I3",
+   "gloss": "x 가 법인의 합병·파산·폐업 등으로 사실상 영업을 종료한 상태"
+  },
+  {
+   "name": "지정취소처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A21.P2",
+   "gloss": "x 에 대한 지정취소처분이 있음"
+  },
+  {
+   "name": "지급업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A21.P2",
+   "gloss": "전자어음거래의 지급을 위한 업무"
+  },
+  {
+   "name": "선행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A21.P2",
+   "gloss": "사건 a 가 사건 b 보다 먼저 일어남"
+  },
+  {
+   "name": "청문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A21.P3",
+   "gloss": "사건 e 는 청문을 실시하는 행위"
+  },
+  {
+   "name": "관보공고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A21.P3",
+   "gloss": "사건 e 는 내용을 관보에 공고하는 행위"
+  },
+  {
+   "name": "일반인고지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A21.P3",
+   "gloss": "사건 e 는 내용을 컴퓨터통신 등으로 일반인에게 알리는 행위"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L009644.A21.P3",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "약속어음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A1",
+   "gloss": "x 는 전자적 방식으로 발행ㆍ유통되는 약속어음"
+  },
+  {
+   "name": "발행유통",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A1",
+   "gloss": "행위자 x 가 개체 y 를 전자적 방식으로 발행ㆍ유통함"
+  },
+  {
+   "name": "어음권리행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A1",
+   "gloss": "x 가 어음상의 권리 y 를 행사할 수 있도록 함"
+  },
+  {
+   "name": "국민경제향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A1",
+   "gloss": "x 는 국민경제의 향상"
+  },
+  {
+   "name": "지정신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A3.P2",
+   "gloss": "사건 e 에서 x 가 전자어음관리기관 지정을 받으려고 신청함"
+  },
+  {
+   "name": "설립법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A3.P2.I1",
+   "gloss": "x 는 민법 제32조에 따라 설립된 법인"
+  },
+  {
+   "name": "설립주식회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A3.P2.I1",
+   "gloss": "x 는 상법에 따라 설립된 주식회사"
+  },
+  {
+   "name": "전자어음관리기관으로지정받으려는자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A3.P2",
+   "gloss": "x 는 전자어음관리기관으로 지정받으려는 자"
+  },
+  {
+   "name": "요건충족",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기술능력·재정능력·시설 및 장비 등 요건",
+   "src": "L009644.A3.P2.I2"
+  },
+  {
+   "name": "지정절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "전자어음관리기관의 지정절차와 그 밖에 필요한 사항",
+   "src": "L009644.A3.P3"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "명령준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A20.P1",
+   "gloss": "x 가 법 또는 법에 따른 명령을 준수함"
+  },
+  {
+   "name": "감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A20.P1",
+   "gloss": "사건 e 는 x 의 y 에 대한 감독"
+  },
+  {
+   "name": "시설장비서류물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A20.P2",
+   "gloss": "c 는 전자어음관리 업무에 관한 시설·장비·서류 그 밖의 물건"
+  },
+  {
+   "name": "보고요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A20.P2",
+   "gloss": "사건 e 는 x 가 y 에게 업무 보고를 하게 하는 행위"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "검사의 방법·절차 및 권한 일부 위임 사항",
+   "src": "L009644.A20.P2"
+  },
+  {
+   "name": "자료제출명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A20.P3",
+   "gloss": "사건 e 는 x 가 y 에게 자료 제출을 명하는 행위"
+  },
+  {
+   "name": "이용자거래자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A20.P3",
+   "gloss": "c 는 이용자의 전자어음거래 정보 등 필요한 자료"
+  },
+  {
+   "name": "위반우려",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A20.P4",
+   "gloss": "k 는 법 또는 명령 위반으로 건전한 운영을 해치거나 이용자 권익을 침해할 우려가 있다고 인정되는 상태"
+  },
+  {
+   "name": "시정명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A20.P4.I1",
+   "gloss": "사건 e 는 위반행위에 대한 시정명령"
+  },
+  {
+   "name": "주의경고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A20.P4.I2",
+   "gloss": "사건 e 는 주의·경고 또는 문책 요구"
+  },
+  {
+   "name": "해임직무정지요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A20.P4.I3",
+   "gloss": "사건 e 는 임원 해임권고 또는 직무정지 요구"
+  },
+  {
+   "name": "협의요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A20.P5",
+   "gloss": "사건 e 는 x 가 금융위원회에 협의를 요청하는 행위"
+  },
+  {
+   "name": "권한위임위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A20.P5",
+   "gloss": "사건 e 는 x 가 권한 일부를 위임하거나 위탁하는 행위"
+  },
+  {
+   "name": "준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A15",
+   "gloss": "사건 e 에서 x 가 기준 c 를 준수함"
+  },
+  {
+   "name": "안전성기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009644.A15",
+   "instrument": "대통령령",
+   "what": "전자어음거래의 전자적 전송ㆍ처리를 위한 인력, 시설, 전자적 장치 등에 관한 기준"
+  },
+  {
+   "name": "등록가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A5.P1",
+   "gloss": "사건 e 는 전자어음 i 를 전자어음관리기관에 등록하는 행위"
+  },
+  {
+   "name": "지급거절전자문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A12.P1",
+   "gloss": "x 는 지급거절 전자문서"
+  },
+  {
+   "name": "지급거절",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A12.P1",
+   "gloss": "x 는 금융기관이 지급 제시를 거절한 사건"
+  },
+  {
+   "name": "공정증서로봄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009644.A12.P2",
+   "gloss": "x 는 어음법 제44조제1항의 공정증서로 본 대상"
+  },
+  {
+   "name": "확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A12.P2",
+   "gloss": "사건 e 에서 전자어음관리기관이 문서 내용을 확인함"
+  },
+  {
+   "name": "작성일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A12.P3",
+   "gloss": "날짜 d 는 공정증서의 작성일"
+  },
+  {
+   "name": "수신일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A12.P3",
+   "gloss": "날짜 d 는 전자문서 f 를 수신한 날"
+  },
+  {
+   "name": "확인방법절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009644.A12.P4",
+   "instrument": "대통령령",
+   "what": "지급거절 전자문서의 확인 방법 및 절차, 그 밖에 필요한 사항"
+  },
+  {
+   "name": "착오",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A109",
+   "gloss": "x 는 의사표시 y 에 관한 착오 (법률행위 내용의 중요부분)"
+  },
+  {
+   "name": "반환의사통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A14.P1",
+   "gloss": "사건 e 에서 개체 c 가 반환 의사를 전자어음관리기관에 통지함"
+  },
+  {
+   "name": "착오반환요건",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009644.A14.P1",
+   "phrase": "착오 등을 이유로"
+  },
+  {
+   "name": "반환요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A14.P1",
+   "gloss": "x 가 착오 등을 이유로 전자어음 i 의 반환을 받으려 함"
+  },
+  {
+   "name": "발행배서무효기록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A14.P2",
+   "gloss": "사건 e 로 전자어음 i 의 발행 또는 배서가 없었던 것으로 보게 됨"
+  },
+  {
+   "name": "기록말소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A14.P2",
+   "gloss": "사건 e 로 전자어음 i 의 발행 또는 배서에 관한 기록을 말소함"
+  },
+  {
+   "name": "수령거부의사통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A14.P3",
+   "gloss": "사건 e 로 수신자 x 가 전자어음 i 의 수령 거부 의사를 전자어음관리기관에 통지함"
+  },
+  {
+   "name": "수령거부간주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A14.P3",
+   "gloss": "수신자 x 가 전자어음 i 를 수령하지 아니한 것으로 봄"
+  },
+  {
+   "name": "수령거부사실증명문서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A14.P3",
+   "gloss": "사건 e 로 전자어음관리기관이 수신자 x 의 청구에 따라 수령 거부 사실을 증명하는 문서를 발급함"
+  },
+  {
+   "name": "수령거부청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009644.A14.P3",
+   "gloss": "수신자 x 가 수령 거부 사실 증명 문서 발급을 청구함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "(외부감사대상(x) ∨ (법인사업자(x) ∧ 직전사업연도기준충족(x)))",
+   "cond": "약속어음발행(e,x) ∧ 대상(e,i) ∧ 약속어음(i)",
+   "act": "∃ f. 전자어음발행(f,x) ∧ 대상(f,i)",
+   "tgt": "약속어음 발행",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "note": "외부감사대상 주식회사 및 직전 사업연도 말 기준 법인사업자로 주어를 한정; 기준의 내용은 대통령령 위임",
+   "id": "A6_2.N1",
+   "src": "L009644.A6_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "발행인(x,i)",
+   "cond": "전자어음(i)",
+   "act": "∀ c. 사항기재(c,i) → ∃ e. 사항기재(e,i) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "기재 사항",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "personal_data",
+   "note": "대상 사항은 어음법 제75조 1,2,3,5,6호 사항을 포함하는 목록으로 세부는 암묵",
+   "id": "A6.N1",
+   "src": "L009644.A6.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "b"
+   ],
+   "subject": "발행인(x,i)",
+   "cond": "전자어음(i)",
+   "act": "지급청구금융기관(b,i) ∧ ∃ e. 사항기재(e,i) ∧ 행위자(e,x) ∧ 내용(e,b)",
+   "tgt": "지급청구 금융기관",
+   "tgt_class": "body",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A6.N2",
+   "src": "L009644.A6.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "발행인(x,i)",
+   "cond": "전자어음(i)",
+   "act": "동일성정보(c,i) ∧ ∃ e. 사항기재(e,i) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "동일성 표시 정보",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A6.N3",
+   "src": "L009644.A6.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "발행인(x,i)",
+   "cond": "전자어음(i)",
+   "act": "사업자고유정보기재(c,i) ∧ ∃ e. 사항기재(e,i) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "사업자고유정보",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L009644.A6.P1.I4"
+  },
+  {
+   "slot": "N8",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "d",
+    "m"
+   ],
+   "subject": "발행인(x,i)",
+   "cond": "전자어음(i) ∧ 발행일(d,i) ∧ 만기(m,i)",
+   "act": "¬ 초과(m,d,3개월)",
+   "tgt": "전자어음의 만기",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A6.N8",
+   "src": "L009644.A6.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "발행인(x,i)",
+   "cond": "백지어음(i)",
+   "act": "¬ 발행(x,i,전자어음)",
+   "tgt": "백지어음",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A6.N9",
+   "src": "L009644.A6.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "전자어음보증(x,y)",
+   "cond": "전자어음(y)",
+   "act": "∃ d. 뜻기재전자문서(d,x) ∧ 첨부(e,d,y)",
+   "tgt": "보증의 뜻을 기재한 전자문서",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "personal_data",
+   "id": "A8.N1",
+   "src": "L009644.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "전자어음보증(x,y)",
+   "cond": "전자어음(y)",
+   "act": "¬ 금액일부지급담보(x,y)",
+   "tgt": "금액 일부의 지급",
+   "tgt_class": "money",
+   "obj": "전자어음",
+   "obj_class": "personal_data",
+   "id": "A8.N3",
+   "src": "L009644.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수행(x,e) ∧ 업무(e) ∧ 내용(e,e)",
+   "tgt": "전자정보처리 조직 통한 처리",
+   "tgt_class": "act",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "note": "발행·배서·보증·권리행사를 조직을 통해 이루어지도록 하는 조치",
+   "id": "A16.N1",
+   "src": "L009644.A16.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "기록(i)",
+   "act": "보존(x,i)",
+   "tgt": "발행인·배서인·소지인 변동·권리행사 기록",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A16.N2",
+   "src": "L009644.A16.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "전자어음거래(i)",
+   "act": "∃ c. 기록(c) ∧ 추적검색(c,i) ∧ 오류정정(c,i)",
+   "tgt": "추적·검색·오류정정 기록",
+   "tgt_class": "record",
+   "obj": "전자어음거래",
+   "obj_class": "record",
+   "id": "A16.N3",
+   "src": "L009644.A16.P1.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "이용자(y) ∧ 신청(e,y) ∧ 발행상황잔액결제정보(c,y)",
+   "act": "제공(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대통령령정바에따름(e)",
+   "tgt": "결제 정보",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "personal_data",
+   "note": "신청 주체 y 를 이용자로 결속",
+   "id": "A17.N1",
+   "src": "L009644.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "∃ z. 업무상알게됨(x,z)",
+   "cond": "신상사항(c) ∧ 업무상알게됨(x,c) ∧ ¬ 동의(e,y)",
+   "act": "제공(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "exempt": "금융실명단서해당(e,y) ∨ 그밖의법률해당(e,y)",
+   "tgt": "이용자 신상 정보",
+   "tgt_class": "personal_data",
+   "obj": "이용자 신상",
+   "obj_class": "personal_data",
+   "id": "A17.N2",
+   "src": "L009644.A17.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "∃ z. 업무상알게됨(x,z)",
+   "cond": "거래계좌실적정보(c) ∧ 업무상알게됨(x,c) ∧ ¬ 동의(e,y)",
+   "act": "제공(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "exempt": "금융실명단서해당(e,y) ∨ 그밖의법률해당(e,y)",
+   "tgt": "거래계좌 및 실적 정보",
+   "tgt_class": "personal_data",
+   "obj": "거래계좌 실적 정보",
+   "obj_class": "personal_data",
+   "id": "A17.N3",
+   "src": "L009644.A17.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "선의거래자보호목적(e,c) ∧ 대통령령정경우(e)",
+   "act": "사전승인(e,x) ∧ 공개(e,c)",
+   "tgt": "제1항과 제2항 사항 등",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "personal_data",
+   "id": "A17.N4",
+   "src": "L009644.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "전자어음(i) ∧ 등록시점(e,i)",
+   "act": "∃ c. 약관(c) ∧ 구체적명시(e,c) ∧ 행위자(e,x)",
+   "tgt": "약관",
+   "tgt_class": "record",
+   "obj": "약관",
+   "obj_class": "record",
+   "note": "대통령령 위임 부분은 N2 에서 분리. 병렬 1/2 의 약관 명시 부분만 표현",
+   "id": "A18.N1",
+   "src": "L009644.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "y"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "전자어음(i) ∧ 약관(c) ∧ 이용자(y) ∧ 요청(e,y)",
+   "act": "∃ e d. 약관발급(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 대통령령발급방법(d)",
+   "tgt": "약관",
+   "tgt_class": "record",
+   "obj": "약관",
+   "obj_class": "record",
+   "note": "발급 및 내용 설명 의무. 내용 설명은 별도 사건으로 병렬",
+   "id": "A18.N2",
+   "src": "L009644.A18.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "약관(c) ∧ 제정(k,c) ∧ 행위자(k,x)",
+   "act": "∃ e. 승인(e,c) ∧ 행위자(e,x) ∧ 상대방(e,법무부장관) ∧ 대상(e,c)",
+   "tgt": "약관",
+   "tgt_class": "record",
+   "obj": "약관",
+   "obj_class": "record",
+   "exempt": "∃ e. 불리영향없음(c) ∧ 변경(e,c) ∧ 행위자(e,x)",
+   "alt": "∃ e. 통보(e,c) ∧ 행위자(e,x) ∧ 상대방(e,법무부장관) ∧ 10일이내(e,c)",
+   "note": "단서: 불리영향 없음이 법무부장관에 의해 정해진 경우에는 승인 대신 변경 후 10일 이내 통보로 갈음",
+   "id": "A18.N3",
+   "src": "L009644.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "이용자(i) ∧ 전자어음거래(i)",
+   "act": "∃ e c. 반영(e,x) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 정당의견(c,i) ∧ 대통령령에의한방법(x)",
+   "tgt": "정당한 의견이나 불만",
+   "tgt_class": "record",
+   "obj": "이의제기처리절차",
+   "obj_class": "proceeding",
+   "note": "병렬 분절: 법 조문은 N1·N2 가 하나의 의무 문장을 이룸. 규칙판정 위임 적용",
+   "id": "A19.N1",
+   "src": "L009644.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "이용자(i) ∧ 전자어음거래(i) ∧ 입은손해(k,i)",
+   "act": "∃ e. 마련(e,x) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 손해배상절차(k)",
+   "tgt": "손해배상 절차",
+   "tgt_class": "proceeding",
+   "obj": "손해배상절차",
+   "obj_class": "proceeding",
+   "note": "병렬 분절 2/2: N1 과 같은 항 제1항의 두 번째 의무",
+   "id": "A19.N2",
+   "src": "L009644.A19.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "등록(p,x) ∧ 전자어음관리기관(x)",
+   "act": "∃ e. 구체적밝힘(e,x) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 내용(e,p)",
+   "tgt": "제1항에 따른 절차",
+   "tgt_class": "proceeding",
+   "obj": "이의제기처리절차",
+   "obj_class": "proceeding",
+   "note": "제1항 절차 참조(L009644.A19.P1). 서술어 '밝히다' 는 구체적밝힘으로 선언. 표지 술어 미확정",
+   "id": "A19.N3",
+   "src": "L009644.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "∀ c. 본법규정외(c) → 어음법적용(c)",
+   "act": "∀ c. 본법규정외(c) → 어음법적용(c)",
+   "tgt": "전자어음 관계 사항",
+   "tgt_class": "rule",
+   "obj": "전자어음",
+   "obj_class": "rule",
+   "note": "「어음법」은 참조 L001230 로 해소됨; 적용 관계의 선언이므로 수범자 없음",
+   "id": "A4.N1",
+   "src": "L009644.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "어음법39조적용(x)",
+   "cond": "전자어음(x)",
+   "act": "¬ 적용(x)",
+   "tgt": "「어음법」 제39조제1항부터 제3항까지의 규정",
+   "tgt_class": "rule",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "note": "「어음법」 제39조제1항부터 제3항까지의 규정은 전자어음에 적용하지 아니한다. 이 규정은 어음법 제39조제1항(L001230.A39.P1)·제3항(L001230.A39.P3) 및 그 사이 항을 포함하는 것으로 읽음",
+   "id": "A11.N1",
+   "src": "L009644.A11"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d",
+    "a"
+   ],
+   "subject": "∃ y. 소지인(x,i)",
+   "cond": "전자어음(i) ∧ 지급청구전자문서(d,i) ∧ 지급을위한제시(e,i) ∧ 행위자(e,x) ∧ 금융기관계좌(a)",
+   "act": "∃ e2. 계좌기재(e2,x,d) ∧ 대상(e2,a)",
+   "tgt": "어음금 수령 금융기관 계좌",
+   "tgt_class": "record",
+   "obj": "지급청구 전자문서",
+   "obj_class": "record",
+   "id": "A9.N3",
+   "src": "L009644.A9.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "b",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "∃ y. 지급청구금융기관(b,i) ∧ 지급제시수령(b,k) ∧ 어음금지급(b,k)",
+   "cond": "전자어음(i) ∧ 지급제시수령(b,k) ∧ 어음금지급(b,k)",
+   "act": "∃ e. 지급사실통지(e,b,k) ∧ 행위자(e,b)",
+   "tgt": "지급사실",
+   "tgt_class": "record",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "exempt": "정보처리조직지급완료(k)",
+   "id": "A9.N4",
+   "src": "L009644.A9.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i",
+    "k"
+   ],
+   "subject": "전자어음소지인(x)",
+   "cond": "상환청구(x,y)",
+   "act": "∃ e c. 첨부문서(e,i) ∧ 상환청구전자문서(c,y) ∧ 송신(e,c)",
+   "tgt": "상환청구 전자문서",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "personal_data",
+   "note": "첨부 대상 문서는 전자어음·배서전자문서·지급거절 전자문서",
+   "id": "A13.N1",
+   "src": "L009644.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "i",
+    "k"
+   ],
+   "subject": "상환의무자(y)",
+   "cond": "상환금액지급(y)",
+   "act": "∃ e. 지급사실통지(e) ∧ 행위자(e,y)",
+   "tgt": "지급사실",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "personal_data",
+   "id": "A13.N2",
+   "src": "L009644.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "전자어음관리기관(y) ∧ (부정지정(y) ∨ (∃ a. 영업중단(y,a) ∧ ¬정당사유(a)) ∨ 사실상영업종료(y))",
+   "act": "∃ e. 지정취소(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "지정",
+   "tgt_class": "measure",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "note": "제2호의 '정당한 사유 없이'는 부정 조건으로 읽음",
+   "id": "A21.N1",
+   "src": "L009644.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "지정취소처분(x)",
+   "act": "∃ e. 지급업무(e) ∧ 행위자(e,x) ∧ 선행(e,y)",
+   "tgt": "지급업무",
+   "tgt_class": "act",
+   "obj": "전자어음거래",
+   "obj_class": "act",
+   "note": "'그 취소처분이 있기 전에 한 거래'를 선행 관계로 표현",
+   "id": "A21.N2",
+   "src": "L009644.A21.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "지정취소(i) ∧ 행위자(i,x)",
+   "act": "∃ e. 관보공고(e) ∧ 행위자(e,x) ∧ 지체없이(i,e)",
+   "tgt": "지정 취소 내용",
+   "tgt_class": "record",
+   "obj": "지정",
+   "obj_class": "measure",
+   "id": "A21.N3",
+   "src": "L009644.A21.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "지정취소(i) ∧ 행위자(i,x)",
+   "act": "∃ e. 일반인고지(e) ∧ 행위자(e,x) ∧ 지체없이(i,e)",
+   "tgt": "지정 취소 내용",
+   "tgt_class": "record",
+   "obj": "지정",
+   "obj_class": "measure",
+   "id": "A21.N4",
+   "src": "L009644.A21.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ y. 약속어음(y) ∧ 발행유통(x,y) ∧ ∃ r. 권리(r) ∧ 어음권리행사(x,r) ∧ 국민경제향상(x)",
+   "tgt": "약속어음",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "note": "목적 선언: 전자적 방식 발행ㆍ유통과 어음상 권리 행사 가능하게 함으로써 국민경제 향상에 이바지함",
+   "id": "A1.N1",
+   "src": "L009644.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "⊤",
+   "act": "∃ b. 전자어음관리기관(b) ∧ 지정(e,b) ∧ 행위자(e,x) ∧ 대상(e,b)",
+   "tgt": "전자어음관리기관",
+   "tgt_class": "body",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "id": "A3.N1",
+   "src": "L009644.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "전자어음관리기관으로지정받으려는자(x)",
+   "cond": "∃ b. 전자어음관리기관(b) ∧ 지정신청(e,x) ∧ 대상(e,b)",
+   "act": "(설립법인(x) ∨ 설립주식회사(x)) ∧ 요건충족(x)",
+   "tgt": "지정 요건",
+   "tgt_class": "proceeding",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "note": "각 호 요건을 모두 갖추어야 함(AND)",
+   "id": "A3.N2",
+   "src": "L009644.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "전자어음관리기관(y)",
+   "act": "∃ e. 감독(e,y) ∧ 행위자(e,x) ∧ 대상(e,명령준수)",
+   "tgt": "명령 준수 여부",
+   "tgt_class": "measure",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "id": "A20.N1",
+   "src": "L009644.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "전자어음관리기관(y) ∧ 감독(e,y) ∧ 필요(e)",
+   "act": "∃ e2. 보고요구(e2,y) ∧ 행위자(e2,x)",
+   "alt": "∃ e3 b. 검사(e3,b) ∧ 행위자(e3,x) ∧ 대상(e3,b) ∧ 시설장비서류물건(b) ∧ ∃ e4. 대통령령정바에따름(e4)",
+   "tgt": "업무 보고 또는 물건 검사",
+   "tgt_class": "measure",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "id": "A20.N2",
+   "src": "L009644.A20.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "전자어음관리기관(y) ∧ 필요(i)",
+   "act": "∃ e. 자료제출명령(e,y) ∧ 행위자(e,x) ∧ 내용(e,이용자거래자료)",
+   "tgt": "이용자 거래 자료",
+   "tgt_class": "record",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "id": "A20.N3",
+   "src": "L009644.A20.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "전자어음관리기관(y) ∧ 위반우려(k)",
+   "act": "∃ e. (시정명령(e) ∨ 주의경고(e) ∨ 해임직무정지요구(e)) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "시정 또는 제재 조치",
+   "tgt_class": "measure",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "id": "A20.N4",
+   "src": "L009644.A20.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "감독(e,x) ∨ 검사(e,x)",
+   "act": "∃ e2. (협의요청(e2,금융위원회) ∨ 권한위임위탁(e2,x)) ∧ 행위자(e2,x)",
+   "tgt": "협의 또는 권한 위임·위탁",
+   "tgt_class": "act",
+   "obj": "전자어음관리기관",
+   "obj_class": "body",
+   "id": "A20.N5",
+   "src": "L009644.A20.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "∃ c. 안전성기준(c)",
+   "act": "∃ e. 준수(e,x) ∧ 대상(e,c)",
+   "tgt": "대통령령으로 정하는 기준",
+   "tgt_class": "rule",
+   "obj": "전자어음거래",
+   "obj_class": "act",
+   "note": "안전 확보·지급 확실성 보장은 기준 준수의 목적이므로 act 에서 생략. 준수 술어를 사건 형태로 확장하고, 안전성기준은 인자 1개로 재선언",
+   "id": "A15.N1",
+   "src": "L009644.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "전자어음발행자(x) ∧ 전자어음(i)",
+   "cond": "발행하려(x,i)",
+   "act": "∃ e. 등록(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "전자어음",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "note": "전자어음발행자는 본 법 vocab 에 없어 발행하려 는 cond 로 처리; 발행자 술어는 주체 역할로 대체",
+   "id": "A5.N1",
+   "src": "L009644.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "전자어음관리기관(x)",
+   "cond": "전자어음(i) ∧ 의견참고(x,i)",
+   "act": "∃ e. 거부(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∨ ∃ e. 제한(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "전자어음 등록",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "note": "의견참고 술어는 vocab 추가 없이 cond 에 포함; 거부·제한 술어는 설정 필요",
+   "id": "A5.N2",
+   "src": "L009644.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "전자어음권리행사자(x)",
+   "cond": "전자어음(i)",
+   "act": "∃ e. 배서(e) ∨ 보증(e) ∨ 권리행사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 전자문서(e)",
+   "tgt": "전자어음 배서·보증·권리행사",
+   "tgt_class": "act",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "note": "이 법에 따른 전자문서로만 가능 — 방식 제한을 전자문서(e) 로 표현",
+   "id": "A5.N4",
+   "src": "L009644.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "지급제시(k,i) ∧ 수령(x,k) ∧ 지급거절(k)",
+   "act": "∃ f. 지급거절전자문서(f) ∧ 작성(x,f)",
+   "tgt": "지급거절 전자문서",
+   "tgt_class": "record",
+   "obj": "지급거절 전자문서",
+   "obj_class": "record",
+   "note": "지급거절 전자문서 작성의 방식 의무(전자문서로 하여야 함); 작성(x,f) 는 원문 '전자문서로 하여야 한다'의 해석",
+   "id": "A12.N1",
+   "src": "L009644.A12.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "전자어음을발행하거나배서한자(x)",
+   "cond": "전자어음(i) ∧ 발행배서(x,i) ∧ 착오반환요건(x,i)",
+   "act": "∃ s. 소지인(s,i) ∧ ∃ e2 c. 반환의사통지(e2) ∧ 행위자(e2,s) ∧ 상대방(e2,k) ∧ 내용(e2,c) ∧ 대상(e2,i)",
+   "tgt": "반환 의사",
+   "tgt_class": "act",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A14.N1",
+   "src": "L009644.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "i",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "전자어음(i) ∧ 반환의사통지(e)",
+   "act": "발행배서무효기록(e,i)",
+   "tgt": "전자어음",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A14.N2",
+   "src": "L009644.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i",
+    "e"
+   ],
+   "subject": "전자어음관리기관(k)",
+   "cond": "전자어음(i) ∧ 반환의사통지(e) ∧ 대상(e,i)",
+   "act": "기록말소(e,i)",
+   "tgt": "발행 또는 배서 기록",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A14.N3",
+   "src": "L009644.A14.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "전자어음의수신자(x)",
+   "cond": "전자어음(i) ∧ 수신(x,i)",
+   "act": "∃ e2 c. 수령거부의사통지(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,k) ∧ 내용(e2,c) ∧ 대상(e2,i)",
+   "tgt": "수령 거부 의사",
+   "tgt_class": "act",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A14.N4",
+   "src": "L009644.A14.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "전자어음(i) ∧ 수령거부의사통지(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "수령거부간주(x,i)",
+   "tgt": "전자어음",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A14.N5",
+   "src": "L009644.A14.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "전자어음관리기관(k)",
+   "cond": "전자어음(i) ∧ 수령거부의사통지(e0) ∧ 수령거부청구(x,i)",
+   "act": "∃ e2 d. 수령거부사실증명문서(e2,d) ∧ 행위자(e2,k) ∧ 상대방(e2,x) ∧ 대상(e2,i)",
+   "tgt": "수령 거부 사실 증명 문서",
+   "tgt_class": "record",
+   "obj": "전자어음",
+   "obj_class": "record",
+   "id": "A14.N6",
+   "src": "L009644.A14.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L009644.A6.P2",
+   "src": "L009644",
+   "as": "지급지",
+   "who": "금융기관지역(l,b)",
+   "scope": {
+    "uids": [
+     "L009644.A6.P2"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L009644.A6.P3",
+   "src": "L009644",
+   "as": "기명날인또는서명",
+   "who": "전자서명(x,i)",
+   "scope": {
+    "uids": [
+     "L009644.A6.P3"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L009644.A6.P4",
+   "src": "L009644",
+   "as": "발행",
+   "who": "전자문서송신(x,y,i) ∧ 전자문서수신(y,x,i)",
+   "scope": {
+    "uids": [
+     "L009644.A6.P4"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A10",
+   "src": "L009644",
+   "as": "환수한 것",
+   "who": "어음채무자(x,i)",
+   "scope": {
+    "uids": [
+     "L009644.A10"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A24",
+   "src": "L009644.A24",
+   "as": "금융기관",
+   "who": "전자어음관리기관(x)",
+   "scope": {
+    "uids": [
+     "L001136.A2"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L009644.A9.P1",
+   "src": "L009644",
+   "as": "어음법 제38조제1항의 지급을 위한 제시",
+   "who": "지급을위한제시(e,i)",
+   "scope": {
+    "uids": [
+     "L001230.A38.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L009644.A13.P3",
+   "src": "L009644",
+   "as": "환수",
+   "who": "상환의무자(y)",
+   "scope": {
+    "uids": [
+     "L009644.A13.P3"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

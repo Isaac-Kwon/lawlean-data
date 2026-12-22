@@ -1,0 +1,406 @@
+{
+ "law": "L000595",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "임시수입부가세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595",
+   "gloss": "x 는 임시수입부가세 (이 법이 부과하는 세금)"
+  },
+  {
+   "name": "수입물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595",
+   "gloss": "x 는 수입물품"
+  },
+  {
+   "name": "부과",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000595",
+   "gloss": "e 는 주체 x 가 대상 y 를 상대 z 에 대하여 부과하는 사건 (행위자=주체, 대상=세금, 내용=상대 물품)"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595",
+   "gloss": "x 는 목적 y 를 가진다 (이 법의 입법목적 선언)"
+  },
+  {
+   "name": "국제수지개선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595",
+   "gloss": "x 는 국제수지 개선 (목적 항목)"
+  },
+  {
+   "name": "국민경제균형발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595",
+   "gloss": "x 는 국민경제의 균형 있는 발전 (목적 항목)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "국제수지개선필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000595.A2.I1",
+   "phrase": "국제수지를 개선하기 위하여 수입수요를 긴급히 억제할 필요가 있는 경우"
+  },
+  {
+   "name": "국제수지악화우려",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000595.A2.I2",
+   "phrase": "주요 교역국의 경제 사정의 변동 등으로 인하여 국제수지가 악화될 우려가 있어 이에 긴급히 대처할 필요가 있는 경우"
+  },
+  {
+   "name": "부과방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000595.A2",
+   "instrument": "대통령령",
+   "what": "임시수입부가세의 부과 방법"
+  },
+  {
+   "name": "부가세",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000595.A2",
+   "gloss": "이 법에서 정의된 부가세",
+   "params": [
+    "x"
+   ],
+   "def": "부가세(x)"
+  },
+  {
+   "name": "무세물품",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000595.A3",
+   "see": "L001556",
+   "gloss": "관세법 별표 관세율표상 무세(無稅) 물품"
+  },
+  {
+   "name": "과세표준",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A4.P1",
+   "gloss": "c 는 부가세 x 의 과세표준"
+  },
+  {
+   "name": "과세가격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001556.A15",
+   "gloss": "c 는 과세가격으로 정해지는 과세 기준"
+  },
+  {
+   "name": "과세대상물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A4.P2",
+   "gloss": "x 는 부가세 과세 대상 물품"
+  },
+  {
+   "name": "세율",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A4.P2",
+   "gloss": "r 은 부가세 x 의 세율"
+  },
+  {
+   "name": "동일율",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A4.P2",
+   "gloss": "r 은 모든 과세 대상 물품에 동일하게 적용되는 율"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000595.A4.P2",
+   "instrument": "대통령령",
+   "what": "부가세 세율 결정 (100분의 30 범위)"
+  },
+  {
+   "name": "관세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A6.P1",
+   "gloss": "x 는 관세"
+  },
+  {
+   "name": "징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A6.P1",
+   "gloss": "e 는 개체 x 에 대한 징수 사건"
+  },
+  {
+   "name": "동시징수",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000595.A6.P1",
+   "gloss": "사건 e 가 관세 징수 사건 f 와 동시에 일어남"
+  },
+  {
+   "name": "분할납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A6.P2",
+   "gloss": "e 는 개체 x 에 대한 분할납부 사건"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595",
+   "gloss": "c 는 사건 e 에서 관세법의 규정을 부가세에 준용하는 규정"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 헌법에 의해 체결·공포된 조약"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "면제가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A5.P1",
+   "gloss": "x 는 부가세를 면제할 수 있는 물품"
+  },
+  {
+   "name": "관세감면물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A5.P1",
+   "gloss": "x 는 다른 법령·조약 등에 따라 관세가 감면되는 물품"
+  },
+  {
+   "name": "감면관세징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A5.P3",
+   "gloss": "사건 e 는 물품 i 에 대해 감면된 관세를 징수하는 것"
+  },
+  {
+   "name": "부가세면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A5.P3",
+   "gloss": "물품 i 의 부가세가 면제된 상태"
+  },
+  {
+   "name": "부가세징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A5.P3",
+   "gloss": "사건 e 는 물품 i 의 면제된 부가세를 징수하는 것"
+  },
+  {
+   "name": "수입",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000595.A5.P1",
+   "see": "L001556.A2.I1",
+   "gloss": "사건 e 는 물품 i 의 수입(관세법 정의어)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "이법(x)",
+   "act": "∃ e. 목적(e,x) ∧ 행위자(e,x) ∧ 내용(e,국민경제균형발전) ∧ 대상(e,국제수지개선)",
+   "tgt": "국민경제의 균형 있는 발전",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언, 규범력 없음; 수단(국제수지 개선)은 대상 항목으로 표기",
+   "id": "A1.N1",
+   "src": "L000595.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "대통령(x)",
+   "cond": "(국제수지개선필요(i) ∨ 국제수지악화우려(i))",
+   "act": "∃ e. 부과(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 임시수입부가세(i)",
+   "tgt": "임시수입부가세",
+   "tgt_class": "measure",
+   "obj": "임시수입부가세",
+   "obj_class": "money",
+   "note": "대통령령으로 정하는 바에 따라 부과 가능 — 부과방법은 delegated",
+   "id": "A2.N1",
+   "src": "L000595.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "부가세(x)",
+   "cond": "수입물품(x) ∧ ¬ 무세물품(x)",
+   "act": "∃ e. 부과(e,x)",
+   "tgt": "수입물품",
+   "tgt_class": "act",
+   "obj": "부가세",
+   "obj_class": "money",
+   "note": "「관세법」 별표 관세율표의 무세물품은 제외. 규칙판정 슬롯이라 원문 그대로 적용",
+   "id": "A3.N1",
+   "src": "L000595.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "부가세(x)",
+   "cond": "⊤",
+   "act": "∃ c. 과세표준(x,c) ∧ ∀ g. 과세대상물품(g) → 과세가격(c,g)",
+   "tgt": "과세표준",
+   "tgt_class": "measure",
+   "obj": "부가세",
+   "obj_class": "money",
+   "note": "참조 조문 「관세법」 제15조·제18조·제27조~제36조에 의한 과세가격 규정 적용",
+   "id": "A4.N1",
+   "src": "L000595.A4.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t",
+    "f"
+   ],
+   "subject": "부가세(x)",
+   "cond": "관세(t) ∧ 징수(f,t)",
+   "act": "∃ e. 징수(e,x) ∧ 동시징수(e,f,x)",
+   "tgt": "부가세",
+   "tgt_class": "money",
+   "obj": "부가세",
+   "obj_class": "money",
+   "id": "A6.N1",
+   "src": "L000595.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "부가세(x)",
+   "cond": "⊤",
+   "act": "¬ ∃ e. 분할납부(e,x)",
+   "tgt": "부가세",
+   "tgt_class": "money",
+   "obj": "부가세",
+   "obj_class": "money",
+   "id": "A6.N2",
+   "src": "L000595.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "대통령(x)",
+   "cond": "관세감면물품(i) ∧ 수입(e,i)",
+   "act": "면제가능(i)",
+   "tgt": "부가세",
+   "tgt_class": "money",
+   "obj": "부가세",
+   "obj_class": "money",
+   "note": "주체 미명시(행정청 권한으로 해석 가능); 대통령령 위임 물품 판정은 하위법령 필요",
+   "id": "A5.N1",
+   "src": "L000595.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "행정청(x)",
+   "cond": "관세감면물품(i) ∧ 부가세면제(i) ∧ 감면관세징수(k,i)",
+   "act": "∃ e. 부가세징수(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "면제된 부가세",
+   "tgt_class": "money",
+   "obj": "부가세",
+   "obj_class": "money",
+   "note": "수범자 미상: 원문에 징수 주체 없음, 행정청 가정",
+   "id": "A5.N2",
+   "src": "L000595.A5.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

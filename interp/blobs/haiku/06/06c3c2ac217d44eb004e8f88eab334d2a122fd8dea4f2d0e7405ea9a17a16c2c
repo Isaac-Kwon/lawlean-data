@@ -1,0 +1,2093 @@
+{
+ "law": "L009637",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A5",
+   "gloss": "x 가 개체 y 에 특별 지원(보조·융자)을 제공한다"
+  },
+  {
+   "name": "특별지원가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A5.P1",
+   "gloss": "x 에게 개체 y 에 대해 특별 지원이 허용되는 상태(예외 판단은 norm 의 exempt 로)"
+  },
+  {
+   "name": "농어업등",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009637.A2.I4",
+   "see": "농어업등",
+   "gloss": "농업등과 어업등"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A5.P1.I9",
+   "gloss": "x 는 농어업등 경쟁력 향상을 위한 사업"
+  },
+  {
+   "name": "경쟁력향상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A5.P1",
+   "gloss": "사업 x 가 농어업등 y 의 경쟁력을 높인다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하는",
+   "src": "L009637.A5.P1.I9",
+   "gloss": "장관 x 가 사업 y 를 필요하다고 인정하는 판단"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "농어업등의 피해산정 기준과 방식, 보조·융자의 구체적 기준·기간·절차 등에 필요한 사항",
+   "src": "L009637.A5.P2"
+  },
+  {
+   "name": "기금",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009637.A13.P1",
+   "gloss": "x 는 자유무역협정 이행지원기금",
+   "params": [
+    "x"
+   ],
+   "def": "기금설치(x)"
+  },
+  {
+   "name": "기금설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A13.P1",
+   "gloss": "x 는 정부가 설치한 자유무역협정 이행지원기금"
+  },
+  {
+   "name": "농어업인등피해우려",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A13.P1",
+   "gloss": "x 는 협정 이행으로 피해를 입거나 입을 우려가 있는 농어업인등"
+  },
+  {
+   "name": "재원확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A13.P1",
+   "gloss": "e 는 농어업인등 지원대책에 필요한 재원을 확보하는 행위(목적: 기금 설치)"
+  },
+  {
+   "name": "기금계정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A13.P2",
+   "gloss": "x 는 한국은행에 설치하는 기금계정"
+  },
+  {
+   "name": "수입지출명확화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A13.P2",
+   "gloss": "e 는 기금의 수입과 지출을 명확히 하는 행위"
+  },
+  {
+   "name": "농림축산식품부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A13.P2",
+   "gloss": "x 는 농림축산식품부장관"
+  },
+  {
+   "name": "한국은행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A13.P2",
+   "gloss": "x 는 한국은행"
+  },
+  {
+   "name": "농어업인등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009637.A2.I7",
+   "params": [
+    "x"
+   ],
+   "def": "농업인등(x) ∨ 어업인등(x)",
+   "gloss": "농어업인등이란 농업인등과 어업인등을 말한다"
+  },
+  {
+   "name": "협정",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009637.A3",
+   "see": "L009637.A3",
+   "gloss": "정의어 협정"
+  },
+  {
+   "name": "품목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A9.P1",
+   "gloss": "x 는 과수ㆍ시설원예ㆍ축산ㆍ수산 등의 품목"
+  },
+  {
+   "name": "계속곤란",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009637.A9.P1",
+   "phrase": "계속하는 것이 곤란하다고 인정되는",
+   "gloss": "사업 x 를 계속하는 것이 곤란하다고 인정되는 품목 y"
+  },
+  {
+   "name": "폐업지원금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A9.P1",
+   "gloss": "x 는 폐업지원금"
+  },
+  {
+   "name": "시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A9.P1",
+   "gloss": "x 는 폐업지원금을 지급하는 시책"
+  },
+  {
+   "name": "폐업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A9.P1",
+   "gloss": "사람 x 가 품목 y 에 대하여 폐업하는 것"
+  },
+  {
+   "name": "시행기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A9.P1",
+   "gloss": "x 는 시책의 일정 기간"
+  },
+  {
+   "name": "대상품목선정기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009637.A9.P2",
+   "instrument": "대통령령",
+   "what": "대상 품목의 선정기준"
+  },
+  {
+   "name": "폐업지원금지급기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009637.A9.P2",
+   "instrument": "대통령령",
+   "what": "폐업지원금의 지급기준ㆍ산출방법ㆍ지급절차 및 시행기간 등에 필요한 사항"
+  },
+  {
+   "name": "운용관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A16.P1",
+   "gloss": "x 가 기금 i 를 운용ㆍ관리한다"
+  },
+  {
+   "name": "위탁가능사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A16.P2",
+   "gloss": "사무 k 는 기금의 운용ㆍ관리에 관한 사무다"
+  },
+  {
+   "name": "위탁대상",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009637.A16.P2",
+   "instrument": "대통령령",
+   "what": "기금의 운용ㆍ관리 사무를 위탁받을 자"
+  },
+  {
+   "name": "위탁필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009637.A16.P3",
+   "instrument": "대통령령",
+   "what": "기금의 운용ㆍ관리 및 사무 위탁에 필요한 사항"
+  },
+  {
+   "name": "기금조성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A14.P1",
+   "gloss": "x 는 기금 지원계획의 시행에 필요한 기금을 조성한다"
+  },
+  {
+   "name": "기금지원계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A14.P1",
+   "gloss": "x 가 기간 e 동안의 기금 지원계획 c 를 수립한다"
+  },
+  {
+   "name": "기금지원계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A14.P1",
+   "gloss": "c 는 농어업인 지원을 위한 기금 지원계획이다"
+  },
+  {
+   "name": "재원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A14.P3",
+   "gloss": "r 은 기금 f 의 조성 재원이다"
+  },
+  {
+   "name": "재원차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A14.P4",
+   "gloss": "x 가 자금 m 을 차입한다"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "협정이행수입급증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A12",
+   "gloss": "c 는 협정 e 의 이행으로 수입량이 급격히 증가한 상태"
+  },
+  {
+   "name": "관할구역생산집중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A12",
+   "gloss": "y 는 지방자치단체 x 의 관할구역에 생산이 집중되어 있는 농산물 또는 수산물"
+  },
+  {
+   "name": "가격하락피해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A12",
+   "gloss": "y 의 가격이 하락하거나 생산액이 감소하는 등 피해가 발생한 상태"
+  },
+  {
+   "name": "지역경제안정우려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009637.A12",
+   "phrase": "지역경제의 안정을 해칠 우려가 있다고 판단하는 경우"
+  },
+  {
+   "name": "지원계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A12",
+   "gloss": "c 는 품목 y 에 대한 지원계획"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "기금운용계획안",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010301.A66",
+   "gloss": "c 는 회계연도 k 의 기금운용계획안"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010301.A66",
+   "gloss": "k 는 회계연도"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A17",
+   "gloss": "x 가 회계연도 k 에 계획안 c 를 수립함"
+  },
+  {
+   "name": "자유무역협정이행위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A19.P1",
+   "gloss": "x 는 자유무역협정 이행에 따른 농업인등 지원위원회 또는 어업인등 지원위원회"
+  },
+  {
+   "name": "해양수산부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A19.P1",
+   "gloss": "x 는 해양수산부장관"
+  },
+  {
+   "name": "위원회위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A19.P3",
+   "gloss": "y 는 위원회 x 의 위원"
+  },
+  {
+   "name": "위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A19.P2",
+   "gloss": "y 는 위원회 x 의 위원장"
+  },
+  {
+   "name": "심의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A19.P4",
+   "gloss": "c 는 위원회 x 가 심의하는 사항"
+  },
+  {
+   "name": "조직운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009637.A19.P5",
+   "instrument": "대통령령",
+   "what": "지원위원회의 조직 및 운영에 필요한 사항"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "농업인등지원센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A20.P1",
+   "gloss": "x 는 농업인등 지원센터(지원센터)"
+  },
+  {
+   "name": "어업인등지원센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A20.P1",
+   "gloss": "x 는 어업인등 지원센터(지원센터)"
+  },
+  {
+   "name": "지원센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A20.P1",
+   "gloss": "x 는 자유무역협정 이행에 따른 농업인등·어업인등 지원센터"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A20.P1",
+   "gloss": "사건 e 는 개체 y 를 지원센터로 지정하는 행위"
+  },
+  {
+   "name": "출연금교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A20.P2",
+   "gloss": "사건 e 는 지원센터에 출연금 또는 보조금을 교부하는 행위"
+  },
+  {
+   "name": "운영경비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A20.P2",
+   "gloss": "c 는 지원센터 y 의 운영에 소요되는 경비"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009637.A20.P2",
+   "phrase": "예산의 범위에서"
+  },
+  {
+   "name": "심의거침",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009637.A20.P1",
+   "phrase": "농업인등 지원위원회 또는 어업인등 지원위원회의 심의를 거쳐"
+  },
+  {
+   "name": "연구기관단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A20.P1",
+   "gloss": "x 는 농어업등에 관련된 연구기관 또는 단체"
+  },
+  {
+   "name": "협정이행영향조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A20.P1",
+   "gloss": "사건 e 는 협정 이행이 농산물·수산물 수입량과 가격에 미치는 영향을 조사·분석하는 행위"
+  },
+  {
+   "name": "지원센터운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009637.A20.P3",
+   "instrument": "대통령령",
+   "what": "지원센터의 지정·운영 및 감독 등에 필요한 사항"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "농어업인지원투자융자계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A12_2.P1",
+   "gloss": "x 는 농어업인지원 투자ㆍ융자계획 보고서"
+  },
+  {
+   "name": "농어업인지원성과분석보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A12_2.P2",
+   "gloss": "x 는 농어업인지원 성과분석보고서"
+  },
+  {
+   "name": "국회소관상임위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A12_2.P1",
+   "gloss": "x 는 국회 소관 상임위원회"
+  },
+  {
+   "name": "회계연도개시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A12_2.P1",
+   "gloss": "x 는 매 회계연도의 개시 시점"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A12_2.P1",
+   "gloss": "사건 e 는 보고서 c 를 국회 소관 상임위원회에 제출하는 행위"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A12_2.P1",
+   "gloss": "사건 e 는 보고서 c 를 작성하는 행위"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A12_2.P1",
+   "gloss": "보고서 c 에 항목 d 가 포함됨"
+  },
+  {
+   "name": "재정지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A12_2.P1",
+   "gloss": "x 는 농어업인지원 종합대책에 따른 재정지원"
+  },
+  {
+   "name": "작성방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "농어업인지원 투자ㆍ융자계획과 성과분석보고서의 구체적인 작성방법 및 제출에 필요한 사항",
+   "src": "L009637.A12_2.P3"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A15",
+   "gloss": "x 가 기금 i 를 용도 k 에 사용한다"
+  },
+  {
+   "name": "용도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A15",
+   "gloss": "k 는 기금의 용도이다"
+  },
+  {
+   "name": "농어업인등피해보전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A6",
+   "gloss": "k 는 농어업인등의 피해보전"
+  },
+  {
+   "name": "지원금을받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A21.P1",
+   "gloss": "x 가 지원금 i 를 받았다"
+  },
+  {
+   "name": "지원금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A21.P1",
+   "gloss": "i 는 제5조·제6조·제9조부터 제12조까지에 따른 지원금"
+  },
+  {
+   "name": "환수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A21.P1",
+   "gloss": "x 가 지원금 i 의 전부 또는 일부를 환수하다"
+  },
+  {
+   "name": "환수가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A21.P1",
+   "gloss": "환수 사유 k 에 대해 환수가 허용된다"
+  },
+  {
+   "name": "부정지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A21.P1.I1",
+   "gloss": "x 가 지원금 i 를 거짓이나 그 밖의 부정한 방법으로 지급받았다"
+  },
+  {
+   "name": "과오지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A21.P1.I2",
+   "gloss": "지원금 i 가 과오지급되었다"
+  },
+  {
+   "name": "폐업후재개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A21.P1.I3",
+   "gloss": "폐업한 농어업인등 x 가 제9조 폐업 지원 대상 품목을 다시 재배·사육·포획·채취 또는 양식하였다"
+  },
+  {
+   "name": "대통령령사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009637.A21.P1.I3",
+   "instrument": "대통령령",
+   "what": "폐업 후 재개가 환수 사유가 되는 경우"
+  },
+  {
+   "name": "국세징수예",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A21.P2",
+   "gloss": "x 가 지원금 i 를 환수하는 경우 국세 징수의 예에 따른다"
+  },
+  {
+   "name": "지방세징수예",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A21.P2",
+   "gloss": "x 가 지원금 i 를 환수하는 경우 지방세 징수의 예에 따른다"
+  },
+  {
+   "name": "환수하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A21.P2",
+   "gloss": "x 가 지원금 i 를 환수하다"
+  },
+  {
+   "name": "환수주체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A21.P1",
+   "gloss": "x 는 농림축산식품부장관, 해양수산부장관 또는 지방자치단체의 장"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "위임권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A23.P1",
+   "gloss": "x 는 사건 e 의 위임 대상 권한 또는 업무 (지원·환수 관련)"
+  },
+  {
+   "name": "구청장등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A23.P1",
+   "gloss": "x 는 특별시장·광역시장·도지사·특별자치도지사·시장·군수·구청장 (위임 상대 기관장)"
+  },
+  {
+   "name": "대행업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A23.P2",
+   "gloss": "x 는 사건 e 의 대행 대상 수납 업무 (공매납입금 등 징수)"
+  },
+  {
+   "name": "수납대행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A23.P2",
+   "gloss": "x 는 대통령령으로 정하는 수납 업무 대행자"
+  },
+  {
+   "name": "수납대행경비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A23.P3",
+   "gloss": "x 는 사건 e 의 수납업무 대행으로 드는 경비"
+  },
+  {
+   "name": "수납대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A23.P3",
+   "gloss": "사건 a: 제2항에 따라 공매납입금 수납업무를 대행하게 한 행위"
+  },
+  {
+   "name": "수산발전기금",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L012311.A46",
+   "gloss": "수산업·어촌 발전 기본법 제46조의 수산발전기금"
+  },
+  {
+   "name": "자유무역협정",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009637.A2.I1",
+   "gloss": "x 는 무역자유화를 내용으로 하여 대한민국이 다른 나라나 지역무역연합체와 체결한 국제협정으로서 농산물 또는 수산물 등에 대한 관세의 감축 및 철폐, 시장접근의 확대 등에 관한 사항을 포함하는 협정",
+   "params": [
+    "x"
+   ],
+   "def": "협정(x)"
+  },
+  {
+   "name": "이행사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A3",
+   "gloss": "e 는 협정 c 의 이행으로 생긴 사건"
+  },
+  {
+   "name": "피해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A3",
+   "gloss": "d 는 사건 e 로 농어업인등에게 생긴 피해"
+  },
+  {
+   "name": "농어업등경쟁력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A3",
+   "gloss": "x 는 농어업등의 경쟁력"
+  },
+  {
+   "name": "구조조정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A3",
+   "gloss": "x 는 원활한 구조조정"
+  },
+  {
+   "name": "경영안정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A3",
+   "gloss": "x 는 경영안정"
+  },
+  {
+   "name": "마라케쉬협정허용범위",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009637.A3 「세계무역기구 설립을 위한 마라케쉬협정」",
+   "gloss": "x 는 세계무역기구 설립을 위한 마라케쉬협정이 허용하는 범위"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한 조치",
+   "gloss": "e 는 사건 c 가 피해 최소화 등을 위해 필요한 조치인지 여부(불확정)"
+  },
+  {
+   "name": "수입량급증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A10",
+   "gloss": "e 는 협정의 이행으로 수입량이 급격히 증가하는 사건 (사건 e, 개체 x)"
+  },
+  {
+   "name": "피해우려",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A10",
+   "gloss": "x 가 y 의 피해를 입을 우려가 있다"
+  },
+  {
+   "name": "농산물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A2.I9",
+   "gloss": "x 는 농산물 (정의어)"
+  },
+  {
+   "name": "수산물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A2.I10",
+   "gloss": "x 는 수산물 (정의어)"
+  },
+  {
+   "name": "생산자단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A2.I8",
+   "gloss": "x 는 생산자단체 (정의어)"
+  },
+  {
+   "name": "수매비축가공",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009637.A10",
+   "gloss": "e 는 주체 x 가 대상 y 에 대해 생산자단체의 수매ㆍ비축 및 가공을 지원하는 사건"
+  },
+  {
+   "name": "가공",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001706.A259",
+   "gloss": "x 는 가공 행위 (민법 용어 후보)"
+  },
+  {
+   "name": "급격증가경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "급격히",
+   "gloss": "수입량 증가가 급격한지 여부 (불확정 개념)"
+  },
+  {
+   "name": "피해우려있음",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "입을 우려가 있는",
+   "gloss": "x 가 y 의 피해를 입을 우려가 있다는 불확정 개념"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A18.P1",
+   "gloss": "x 가 y 를 임명한다"
+  },
+  {
+   "name": "기금수입징수관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P1",
+   "gloss": "x 는 기금수입징수관"
+  },
+  {
+   "name": "기금재무관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P1",
+   "gloss": "x 는 기금재무관"
+  },
+  {
+   "name": "기금지출관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P1",
+   "gloss": "x 는 기금지출관"
+  },
+  {
+   "name": "기금출납공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P1",
+   "gloss": "x 는 기금출납공무원"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A18.P2",
+   "gloss": "x 가 y 의 사무를 위탁받았다(제16조제2항 위탁)"
+  },
+  {
+   "name": "기금수입담당임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P2",
+   "gloss": "x 는 기금수입 담당 임원"
+  },
+  {
+   "name": "기금지출원인행위담당임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P2",
+   "gloss": "x 는 기금지출원인행위 담당 임원"
+  },
+  {
+   "name": "기금지출원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P2",
+   "gloss": "x 는 기금지출원"
+  },
+  {
+   "name": "기금출납원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P2",
+   "gloss": "x 는 기금출납원"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009637.A18.P2",
+   "see": "독점규제 및 공정거래에 관한 법률 L001591.A2.I6",
+   "gloss": "위탁받은 기관의 임원"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A18.P2",
+   "gloss": "위탁받은 기관의 직원"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A18.P2",
+   "gloss": "x 가 y 의 업무를 한다"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "피해보전직접지불금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A7.P1",
+   "gloss": "x 가 개체 y 에 대해 피해보전직접지불금을 지급한다"
+  },
+  {
+   "name": "지원대상품목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A7.P1",
+   "gloss": "x 는 피해보전직접지불금 지원대상품목"
+  },
+  {
+   "name": "평균가격미만하락",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A7.P1.I1",
+   "gloss": "품목 i 의 해당 연도 평균가격이 기준가격 미만으로 하락한 사실 (사건 k)"
+  },
+  {
+   "name": "기준가격",
+   "arity": 2,
+   "kind": "def",
+   "src": "L009637.A7.P1.I1",
+   "params": [
+    "i",
+    "p"
+   ],
+   "def": "∃ q. 직전오년평균가격(i,q) ∧ 기준가격산출(p,q)"
+  },
+  {
+   "name": "총수입량초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A7.P1.I2",
+   "gloss": "품목 i 의 해당 연도 총수입량이 기준총수입량을 초과한다"
+  },
+  {
+   "name": "상대국수입량초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A7.P1.I2",
+   "gloss": "품목 i 의 협정상대국으로부터의 해당 연도 수입량이 기준수입량을 초과한다"
+  },
+  {
+   "name": "협정발효연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A7.P1",
+   "gloss": "x 는 협정의 발효연도"
+  },
+  {
+   "name": "요건충족판단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A7.P2",
+   "gloss": "사건 e: 주체가 품목 i 에 대해 제1항 각 호 요건 충족 여부를 판단한다"
+  },
+  {
+   "name": "조사분석심의거침",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009637.A7.P2",
+   "phrase": "제20조 지원센터의 조사ㆍ분석 및 제19조 지원위원회의 심의를 거침"
+  },
+  {
+   "name": "평균가격조사방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009637.A7.P3",
+   "instrument": "농림축산식품부령 또는 해양수산부령",
+   "what": "평균가격 조사 방법과 총수입량 등 산출방법"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "공매납입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A22.P1",
+   "gloss": "x 는 제22조제1항에 따라 수입자에게 납부하게 하는 공매납입금"
+  },
+  {
+   "name": "수입이익금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A22.P1",
+   "gloss": "x 는 국내가격과 수입가격 간 차액의 범위에서 부과되는 수입이익금"
+  },
+  {
+   "name": "관세할당수입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A22.P1",
+   "gloss": "사건 e 는 관세할당물량이 적용되는 농산물·수산물을 양허관세로 수입하는 행위이고 x 가 수행함"
+  },
+  {
+   "name": "양허관세수입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A22.P1",
+   "gloss": "x 는 협정에서 정한 양허관세로 농산물 또는 수산물을 수입하는 자(수입자)"
+  },
+  {
+   "name": "공매납입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A22.P1",
+   "gloss": "사건 e 는 수입자 x 에게 공매납입금을 납부하게 하는 행위"
+  },
+  {
+   "name": "수입이익금부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A22.P1",
+   "gloss": "사건 e 는 수입자 x 에게 수입이익금을 부과하는 행위"
+  },
+  {
+   "name": "기금납입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A22.P2",
+   "gloss": "사건 e 는 공매납입금 또는 수입이익금 c 를 기금 또는 수산발전기금에 납입하는 행위"
+  },
+  {
+   "name": "미납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A22.P2",
+   "gloss": "기한 d 까지 금전 c 를 납부하지 않은 상태"
+  },
+  {
+   "name": "국세체납처분예징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A22.P2",
+   "gloss": "사건 e 는 미납 금전 c 를 국세 체납처분의 예에 따라 징수하는 행위"
+  },
+  {
+   "name": "정하여진날",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009637.A22.P2",
+   "phrase": "정하여진 날까지",
+   "gloss": "d 는 정하여진 날(불확정 기한)"
+  },
+  {
+   "name": "품목별수입자결정",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009637.A22.P3",
+   "instrument": "고시",
+   "what": "농산물·수산물 품목별 수입자 결정 등 수입 관리에 필요한 사항"
+  },
+  {
+   "name": "가공업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A11",
+   "gloss": "x 는 농산물 또는 수산물의 가공업"
+  },
+  {
+   "name": "피해입음",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009637.A11",
+   "phrase": "피해를 입는 경우",
+   "gloss": "x 가 사건 k(협정의 이행으로 인한 피해)로 피해를 입는 경우"
+  },
+  {
+   "name": "매출급감",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009637.A11",
+   "phrase": "매출이 급격히 감소하는 등",
+   "gloss": "x 의 매출이 급격히 감소함"
+  },
+  {
+   "name": "경영정상화자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A11",
+   "gloss": "c 는 경영정상화에 필요한 자금"
+  },
+  {
+   "name": "자금지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009637.A11",
+   "gloss": "사건 e 에서 정부가 가공업자에게 자금을 지원함"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A24",
+   "gloss": "x 는 농업인등 지원위원회 또는 어업인등 지원위원회의 위원 (L009637.A19.P1 정의어 참조)"
+  },
+  {
+   "name": "비공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A24",
+   "gloss": "x 는 공무원이 아니다"
+  },
+  {
+   "name": "형법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009637.A24",
+   "gloss": "x 에 대해 형법 제127조 및 제129조부터 제132조까지의 벌칙 규정이 적용되는 상황"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y)",
+   "act": "지원(x,y)",
+   "tgt": "농지 구입·임차 등 농업경영 규모 확대",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "note": "목록 항목 1호 (농지 구입·임차 등)",
+   "id": "A5.N1",
+   "src": "L009637.A5.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y)",
+   "act": "지원(x,y)",
+   "tgt": "용수 공급 및 배수로·경작로 등 생산기반시설 정비",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "id": "A5.N2",
+   "src": "L009637.A5.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y)",
+   "act": "지원(x,y)",
+   "tgt": "고품질 농산물 또는 수산물의 생산 촉진",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "note": "우량종자·우량종축 공급 및 농자재 지원 등",
+   "id": "A5.N3",
+   "src": "L009637.A5.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y)",
+   "act": "지원(x,y)",
+   "tgt": "친환경 농산물 또는 수산물의 생산·유통 촉진",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "id": "A5.N4",
+   "src": "L009637.A5.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y)",
+   "act": "지원(x,y)",
+   "tgt": "농산물 또는 수산물 가공·유통 시설의 설치 및 운영",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "id": "A5.N5",
+   "src": "L009637.A5.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y)",
+   "act": "지원(x,y)",
+   "tgt": "농산물 또는 수산물의 품종 개발·품질 향상·가공 촉진 등 연구·개발 및 보급",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "id": "A5.N6",
+   "src": "L009637.A5.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y)",
+   "act": "지원(x,y)",
+   "tgt": "농어업등 생산시설 현대화 및 규모확대 촉진",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "id": "A5.N7",
+   "src": "L009637.A5.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y)",
+   "act": "지원(x,y)",
+   "tgt": "농어업등 경영·기획·유통·광고·회계·기술개발·작목전환 등을 위한 상담 및 기법개발 촉진",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "id": "A5.N8",
+   "src": "L009637.A5.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업등(y) ∧ 협정이행피해우려(y) ∧ 사업(z) ∧ 경쟁력향상(z,y) ∧ ∃ m. 장관(m) ∧ 필요인정(m,z)",
+   "act": "지원(x,z)",
+   "tgt": "농어업등 경쟁력을 높이는 사업",
+   "tgt_class": "act",
+   "obj": "농어업등",
+   "obj_class": "act",
+   "note": "농림축산식품부장관 또는 해양수산부장관의 필요 인정이 조건",
+   "id": "A5.N9",
+   "src": "L009637.A5.P1.I9"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업인등피해우려(i)",
+   "act": "∃ e. 재원확보(e,x) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 기금설치(x)",
+   "tgt": "기금",
+   "tgt_class": "measure",
+   "obj": "자유무역협정 이행지원기금",
+   "obj_class": "measure",
+   "note": "목적절(재원 확보 위하여)을 재원확보 사건으로 표현",
+   "id": "A13.N1",
+   "src": "L009637.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "g"
+   ],
+   "subject": "농림축산식품부장관(y)",
+   "cond": "기금(g)",
+   "act": "∃ e b. 기금계정(b) ∧ 설치(e) ∧ 행위자(e,y) ∧ 대상(e,b) ∧ 한국은행(c) ∧ 수입지출명확화(e,g)",
+   "tgt": "기금계정",
+   "tgt_class": "record",
+   "obj": "기금계정",
+   "obj_class": "record",
+   "note": "설치 술어 미선언이면 기계 실패 가능; 목적절은 수입지출명확화로 처리",
+   "id": "A13.N2",
+   "src": "L009637.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "k"
+   ],
+   "subject": "정부(x)",
+   "cond": "품목(i) ∧ 사업(k) ∧ 계속곤란(k,i) ∧ 이행(k,i) ∧ 농어업인등(y) ∧ 폐업(y,i)",
+   "act": "∃ c. 시책(c) ∧ 행위자(c,x) ∧ 대상(c,i) ∧ 내용(c,폐업지원금)",
+   "tgt": "폐업지원금",
+   "tgt_class": "money",
+   "obj": "시책",
+   "obj_class": "act",
+   "note": "일정 기간 시행할 수 있다: 시행기간을 시책의 기간으로 둔다",
+   "id": "A9.N1",
+   "src": "L009637.A9.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "기금(i)",
+   "act": "운용관리(x,i)",
+   "tgt": "기금",
+   "tgt_class": "measure",
+   "obj": "기금",
+   "obj_class": "money",
+   "note": "기금 운용ㆍ관리 주체를 정하는 선언",
+   "id": "A16.N1",
+   "src": "L009637.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "위탁가능사무(k,i) ∧ 대통령령(z) ∧ 위탁대상(y)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,y)",
+   "tgt": "사무",
+   "tgt_class": "act",
+   "obj": "기금 운용ㆍ관리 사무",
+   "obj_class": "act",
+   "id": "A16.N2",
+   "src": "L009637.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ c. 기금지원계획(c) ∧ 기금지원계획수립(x,c)",
+   "tgt": "기금지원계획",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "personal_data",
+   "id": "A14.N1",
+   "src": "L009637.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "기금조성(x)",
+   "tgt": "기금",
+   "tgt_class": "money",
+   "obj": "기금",
+   "obj_class": "money",
+   "id": "A14.N2",
+   "src": "L009637.A14.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ c. 기금지원계획(c) ∧ 기금지원계획수립(x,c)",
+   "tgt": "기금지원계획",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "money",
+   "id": "A14.N3",
+   "src": "L009637.A14.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "기금",
+   "tgt_class": "money",
+   "obj": "기금",
+   "obj_class": "money",
+   "id": "A14.N4",
+   "src": "L009637.A14.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "재원차입(x,m)",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "기금",
+   "obj_class": "money",
+   "id": "A14.N5",
+   "src": "L009637.A14.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "협정이행수입급증(e,y) ∧ 관할구역생산집중(x,y) ∧ 가격하락피해(y) ∧ 지역경제안정우려(x,y)",
+   "act": "∃ c. 지원계획(c,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c)",
+   "tgt": "해당품목 지원계획",
+   "tgt_class": "record",
+   "obj": "농산물 또는 수산물 지원",
+   "obj_class": "money",
+   "note": "지원계획 수립 후 제5조·제6조·제9조부터 제11조까지에 따른 지원을 할 수 있음(permission)",
+   "id": "A12.N1",
+   "src": "L009637.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g",
+    "k",
+    "c"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "기금(g) ∧ 회계연도(k)",
+   "act": "∃ c. 기금운용계획안(c,k) ∧ 수립(x,k,c) ∧ 대상(e,c)",
+   "tgt": "기금운용계획안",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "대상(e,c) 은 수립 행위를 사건으로 본 것이 아니라 간략화된 표현; 기금운용계획안 수립은 「국가재정법」 제66조 절차를 따른다는 참조(L010301.A66)만 연결하며 그 세부 절차는 규칙 밖",
+   "id": "A17.N1",
+   "src": "L009637.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "⊤",
+   "act": "∃ w. 자유무역협정이행위원회(w) ∧ 소속(w,x)",
+   "tgt": "지원위원회",
+   "tgt_class": "body",
+   "obj": "지원위원회",
+   "obj_class": "body",
+   "note": "심의 목적 조건(경쟁력·피해 최소화)은 open_texture 로 남김; 소속 술어는 목록에 없으니 prim 추가 필요",
+   "id": "A19.N1",
+   "src": "L009637.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "자유무역협정이행위원회(x)",
+   "cond": "⊤",
+   "act": "∃ m. 위원장(x,m) ∧ (농림축산식품부장관(m) ∨ 해양수산부장관(m))",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "지원위원회",
+   "obj_class": "body",
+   "id": "A19.N2",
+   "src": "L009637.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "자유무역협정이행위원회(x)",
+   "cond": "⊤",
+   "act": "∃ n. 위원회위원(x,n) ∧ 위원수상한(n,20)",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "지원위원회",
+   "obj_class": "body",
+   "note": "구성 원칙 선언; 위원 구성 세부(차관·추천·위촉)는 open_texture",
+   "id": "A19.N3",
+   "src": "L009637.A19.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "자유무역협정이행위원회(x)",
+   "cond": "심의사항(x,c)",
+   "act": "심의(x,c)",
+   "tgt": "심의사항",
+   "tgt_class": "act",
+   "obj": "지원위원회",
+   "obj_class": "body",
+   "note": "심의 대상 목록은 ④ 각 호 참조",
+   "id": "A19.N4",
+   "src": "L009637.A19.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "연구기관단체(y) ∧ 심의거침(e)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "연구기관 또는 단체",
+   "tgt_class": "body",
+   "obj": "지원센터",
+   "obj_class": "body",
+   "note": "주체는 두 장관 중 각자 또는 한 명 (선택적 any_of), 조문은 '또는' 으로 연결",
+   "id": "A20.N1",
+   "src": "L009637.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "지원센터(y) ∧ 운영경비(c,y) ∧ 예산범위(c)",
+   "act": "∃ e c. 출연금교부(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "출연금 또는 보조금",
+   "tgt_class": "money",
+   "obj": "지원센터",
+   "obj_class": "body",
+   "note": "주체는 두 장관 중 각자 또는 한 명 (선택적 any_of)",
+   "id": "A20.N2",
+   "src": "L009637.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "재정지원(c) ∧ 작성(e) ∧ 행위자(e,x)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 상대방(e,국회소관상임위원회)",
+   "tgt": "농어업인지원 투자ㆍ융자계획",
+   "tgt_class": "record",
+   "obj": "농어업인지원 투자ㆍ융자계획",
+   "obj_class": "record",
+   "note": "개시 120일 전까지 제출",
+   "id": "A12_2.N1",
+   "src": "L009637.A12_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어업인지원투자융자계획(c)",
+   "act": "포함(c,성과목표) ∧ 포함(c,기대효과) ∧ 포함(c,재원조달계획) ∧ 포함(c,연차별재정지원계획)",
+   "tgt": "농어업인지원 투자ㆍ융자계획",
+   "tgt_class": "record",
+   "obj": "농어업인지원 투자ㆍ융자계획",
+   "obj_class": "record",
+   "id": "A12_2.N2",
+   "src": "L009637.A12_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "재정지원(c) ∧ 작성(e) ∧ 행위자(e,x)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 상대방(e,국회소관상임위원회)",
+   "tgt": "농어업인지원 성과분석보고서",
+   "tgt_class": "record",
+   "obj": "농어업인지원 성과분석보고서",
+   "obj_class": "record",
+   "note": "매년 5월 31일까지 제출",
+   "id": "A12_2.N3",
+   "src": "L009637.A12_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "기금(i)",
+   "cond": "용도(k)",
+   "act": "사용(x,k)",
+   "tgt": "용도",
+   "tgt_class": "rule",
+   "obj": "기금",
+   "obj_class": "record",
+   "id": "A15.N1",
+   "src": "L009637.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "환수주체(x)",
+   "cond": "지원금(i) ∧ 지원금을받다(y,i) ∧ 환수사유(k,y,i)",
+   "act": "환수(x,i)",
+   "tgt": "지원금",
+   "tgt_class": "money",
+   "obj": "지원금",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "환수 사유 k 는 I1·I2·I3 중 하나, 전부 또는 일부 환수 가능",
+   "id": "A21.N1",
+   "src": "L009637.A21.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "위임권한(y,x) ∧ 대통령령으로정함(x)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,z) ∧ 구청장등(z)",
+   "tgt": "권한 또는 업무의 일부",
+   "tgt_class": "right",
+   "obj": "농어업인등 지원·지원금 환수 권한",
+   "obj_class": "right",
+   "note": "주체 선택적(any_of): 두 장관 각자 또는 함께인지 원문상 불분명; 법 제5·6·9~11조·제21조제1항 참조; 위임 방법은 대통령령",
+   "id": "A23.N1",
+   "src": "L009637.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "대행업무(y,x) ∧ 대통령령으로정함(x)",
+   "act": "∃ e. 대행(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,z) ∧ 수납대행자(z)",
+   "tgt": "수납 업무",
+   "tgt_class": "act",
+   "obj": "공매납입금 등의 징수",
+   "obj_class": "money",
+   "note": "주체 선택적(any_of): 두 장관 각자 또는 함께인지 불분명; 제22조 참조",
+   "id": "A23.N2",
+   "src": "L009637.A23.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "수납대행(a,x,k)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 출처(e,기금) ∨ 출처(e,수산발전기금)",
+   "tgt": "수납 대행 경비",
+   "tgt_class": "money",
+   "obj": "기금 또는 수산발전기금",
+   "obj_class": "money",
+   "note": "제2항에 따라 대행하게 한 경우에 한함; 지급 출처 기금 또는 수산발전기금",
+   "id": "A23.N3",
+   "src": "L009637.A23.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "d"
+   ],
+   "subject": "정부(x)",
+   "cond": "이행사건(e,c) ∧ 협정(c) ∧ 피해(d,e) ∧ 농어업인등(d)",
+   "act": "∃ f. 조치(f) ∧ 행위자(f,x) ∧ 필요조치(f,c) ∧ 마라케쉬협정허용범위(f) ∧ 대상(f,d)",
+   "tgt": "농어업인등의 피해",
+   "tgt_class": "right",
+   "obj": "자유무역협정",
+   "obj_class": "act",
+   "note": "목적 조항: 피해 최소화, 경쟁력 제고, 구조조정·경영안정 도모는 필요조치의 목적으로 act 에 포함하지 않음. 조치 술어는 어휘 목록에 없어 새로 선언 필요(조치/1).",
+   "id": "A3.N1",
+   "src": "L009637.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "∃ c. 협정(c) ∧ 수입량급증(e,c) ∧ 농산물(y) ∨ 수산물(y) ∧ (피해(x,y) ∨ 피해우려있음(x,y))",
+   "act": "∃ e2 p. 수매비축가공(e2,x,y) ∧ 생산자단체(p) ∧ 행위자(e2,p)",
+   "tgt": "생산자단체의 수매ㆍ비축 및 가공",
+   "tgt_class": "act",
+   "obj": "농산물 또는 수산물",
+   "obj_class": "record",
+   "note": "지원 주체 x 는 정부; 수단 조건은 협정의 이행(이행) 으로 인한 것임",
+   "id": "A10.N1",
+   "src": "L009637.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "∃ z. 소속공무원(z) ∧ 임명(x,z) ∧ 기금수입징수관(z) ∧ 기금재무관(z) ∧ 기금지출관(z) ∧ 기금출납공무원(z)",
+   "tgt": "기금 수입 지출 사무",
+   "tgt_class": "proceeding",
+   "obj": "기금",
+   "obj_class": "rule",
+   "id": "A18.N1",
+   "src": "L009637.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "위탁(x,y)",
+   "act": "∃ z. 임원(z) ∧ 기금수입담당임원(z) ∧ 기금지출원인행위담당임원(z) ∧ 임명(x,z)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "기금",
+   "obj_class": "rule",
+   "id": "A18.N2",
+   "src": "L009637.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "위탁(x,y)",
+   "act": "∃ z. 직원(z) ∧ 기금지출원(z) ∧ 임명(x,z) ∧ 기금출납원(z)",
+   "tgt": "기금지출원과 기금출납원",
+   "tgt_class": "body",
+   "obj": "기금",
+   "obj_class": "rule",
+   "id": "A18.N3",
+   "src": "L009637.A18.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기금수입담당임원(x)",
+   "cond": "위탁(x,y)",
+   "act": "업무수행(x,기금수입징수관업무) ∧ 업무수행(y,기금재무관업무)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "기금",
+   "obj_class": "rule",
+   "id": "A18.N4",
+   "src": "L009637.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "지원대상품목(i) ∧ (평균가격미만하락(i,k) ∧ 협정발효연도(k)) ∧ (총수입량초과(i,k) ∧ 상대국수입량초과(i,k))",
+   "act": "∃ e. 피해보전직접지불금지급(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "피해보전직접지불금",
+   "tgt_class": "money",
+   "obj": "피해보전직접지불금",
+   "obj_class": "money",
+   "note": "'각 호 모두' 를 AND 로 읽음; 1호 조건의 '다만' 단서(발효연도 특칙)는 cond 에 반영, 기간 특칙 세부는 생략",
+   "id": "A7.N1",
+   "src": "L009637.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "지원대상품목(i)",
+   "act": "∃ e. 요건충족판단(e,i) ∧ 행위자(e,x) ∧ 조사분석심의거침(e,i)",
+   "tgt": "요건 충족 여부",
+   "tgt_class": "proceeding",
+   "obj": "피해보전직접지불금",
+   "obj_class": "money",
+   "note": "조사·분석 주체는 제20조 지원센터, 심의 주체는 제19조 지원위원회; 두 절차를 거칠 것을 요구",
+   "id": "A7.N2",
+   "src": "L009637.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "관세할당수입(e,y) ∧ 양허관세수입(e,y) ∧ 공매납입금(c)",
+   "act": "공매납입(e,y) ∧ 대상(e,c)",
+   "tgt": "공매납입금",
+   "tgt_class": "money",
+   "obj": "공매납입금",
+   "obj_class": "money",
+   "note": "'정하는 바에 따라'의 방식은 장관이 정함; 주체가 각자인지 한 명인지 원문상 불분명. 수입이익금 부과 권한과 한 항의 두 문장으로 이루어짐",
+   "id": "A22.N1",
+   "src": "L009637.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "공매납입금(c) ∨ 수입이익금(c)",
+   "cond": "⊤",
+   "act": "∃ e. 기금납입(e,c) ∧ 대상(e,c)",
+   "tgt": "기금 또는 수산발전기금",
+   "tgt_class": "body",
+   "obj": "공매납입금·수입이익금",
+   "obj_class": "money",
+   "note": "'정하는 바에 따라'는 장관이 정함; 납입 대상은 기금 또는 수산발전기금",
+   "id": "A22.N2",
+   "src": "L009637.A22.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "d"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "미납(d,c) ∧ 정하여진날(d) ∧ 공매납입금(c)",
+   "act": "국세체납처분예징수(e,c)",
+   "tgt": "미납 금전",
+   "tgt_class": "money",
+   "obj": "공매납입금·수입이익금",
+   "obj_class": "money",
+   "note": "'정하여진 날'은 불확정 기한이라 open_texture 로 다룸",
+   "id": "A22.N3",
+   "src": "L009637.A22.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 해양수산부장관(x)",
+   "cond": "품목별수입자결정(e,x)",
+   "act": "⊤",
+   "tgt": "수입 관리 사항",
+   "tgt_class": "rule",
+   "obj": "수입 관리",
+   "obj_class": "rule",
+   "note": "'협정 및 관세법 등에 따라' 정하여 고시하는 위임 규정; 내용은 고시에 위임됨",
+   "id": "A22.N4",
+   "src": "L009637.A22.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "정부(x)",
+   "cond": "가공업(i) ∧ 피해입음(i,k) ∧ 협정이행(k,i) ∧ 매출급감(i,k)",
+   "act": "∃ e c. 자금지원(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 경영정상화자금(c)",
+   "tgt": "경영정상화에 필요한 자금",
+   "tgt_class": "money",
+   "obj": "농산물 또는 수산물 가공업",
+   "obj_class": "business",
+   "note": "'피해를 입는 경우'·'매출이 급격히 감소하는 등'은 불확정 개념; 가공업자 개인의 지위는 원문에 명시되지 않음",
+   "id": "A11.N1",
+   "src": "L009637.A11"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L009637.A24",
+   "src": "L009637.A24",
+   "as": "공무원",
+   "who": "∀ x. 위원(x) ∧ 비공무원(x) ∧ 형법적용(x)",
+   "scope": {
+    "uids": [
+     "L001692.A127",
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}
