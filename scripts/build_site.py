@@ -244,14 +244,38 @@ def pack_analyses(root: Path, out: Path) -> int:
     return len(files)
 
 
+PAGES_SKIP_DIR = "batches"  # path component of raw message-batch files in a run (interp/README.md, Pages)
+
+
+def interp_skipped(root: Path) -> set[str]:
+    """Blob paths (relative to root) that the Pages site leaves out: blobs that every stage index references only by
+    a path with a `batches` component (raw message-batch JSONL of the haiku runs). They stay in the repository; the
+    stage indexes still name them, so a reader fetches them from the repository."""
+    only: dict[str, bool] = {}
+    base = root / "interp"
+    for f in list(base.glob("laws/*/*/stages.json")) + list(base.glob("studies/*/stages.json")):
+        rel = f.relative_to(base).parts
+        track = "studies" if rel[0] == "studies" else rel[2]
+        for entry in tree.read_json(f)["entries"]:
+            for fl in entry["files"]:
+                skip = PAGES_SKIP_DIR in fl["path"].split("/")[:-1]
+                parts = [x["sha256"] for x in fl["split"]["parts"]] if fl.get("split") else [fl["sha256"]]
+                for sha in parts:
+                    key = f"interp/blobs/{track}/{sha[:2]}/{sha}"
+                    only[key] = only.get(key, True) and skip
+    return {k for k, v in only.items() if v}
+
+
 def pack_interp(root: Path, out: Path) -> int:
     """interp/ (interpretation outputs: stage indexes per law and track, content-addressed blobs; interp/README.md) is
-    stored gzip-compressed file by file, same names plus .gz. Not validated like laws/ and index/; the exporter's
-    own checks apply (docs/DATA.md, Interpretation outputs). The Pages size limit still applies to the whole site."""
+    stored gzip-compressed file by file, same names plus .gz, once interp/index.json exists. Raw message batches
+    (`interp_skipped`) are left out. Not validated like laws/ and index/; the exporter's own checks apply
+    (docs/DATA.md, Interpretation outputs). The Pages size limit still applies to the whole site."""
     base = root / "interp"
     if not (base / "index.json").is_file():
         return 0
-    files = sorted(p for p in base.rglob("*") if p.is_file())
+    skipped = interp_skipped(root)
+    files = sorted(p for p in base.rglob("*") if p.is_file() and p.relative_to(root).as_posix() not in skipped)
     for p in files:
         put(out, p.relative_to(root).as_posix(), pack(p.read_bytes()))
     return len(files)

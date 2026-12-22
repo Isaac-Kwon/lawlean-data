@@ -159,6 +159,19 @@ class AnalysesTest(unittest.TestCase):
             self.assertEqual(build_site.pack_interp(root, out), 2)
             self.assertEqual(gzip.decompress((out / "interp/blobs/free/ab/abcdef.gz").read_bytes()), b"x\n")
 
+    def test_interp_leaves_out_raw_batches(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root, out = Path(tmp) / "root", Path(tmp) / "out"
+            sha_b, sha_k = "b" * 64, "c" * 64
+            write(root, "interp/index.json", "{}\n")
+            write(root, f"interp/blobs/haiku/bb/{sha_b}", "raw\n")
+            write(root, f"interp/blobs/haiku/cc/{sha_k}", "kept\n")
+            files = [{"path": "run/batches/b1.jsonl", "sha256": sha_b}, {"path": "run/units.jsonl", "sha256": sha_k}]
+            write(root, "interp/laws/L1/haiku/stages.json", json.dumps({"entries": [{"files": files}]}))
+            self.assertEqual(build_site.interp_skipped(root), {f"interp/blobs/haiku/bb/{sha_b}"})
+            self.assertEqual(build_site.pack_interp(root, out), 3)
+            self.assertFalse((out / f"interp/blobs/haiku/bb/{sha_b}.gz").exists())
+
     def test_analyses_are_packed_file_by_file(self):
         with tempfile.TemporaryDirectory() as tmp:
             root, out = Path(tmp) / "r", Path(tmp) / "o"
