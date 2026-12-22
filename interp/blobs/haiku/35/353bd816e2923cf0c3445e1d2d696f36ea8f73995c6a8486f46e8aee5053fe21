@@ -1,0 +1,3033 @@
+{
+ "law": "L000754",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A6.P1",
+   "gloss": "x 는 관계중앙행정기관의 장"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A6.P1",
+   "gloss": "x 는 연차별 생명공학 시행계획"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A5.P2",
+   "gloss": "x 는 기본계획"
+  },
+  {
+   "name": "과학기술정보통신부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A6.P2",
+   "gloss": "x 는 과학기술정보통신부장관"
+  },
+  {
+   "name": "시행계획수립의사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A6.P2",
+   "gloss": "x 가 시행계획을 수립하고자 함 (사건 e)"
+  },
+  {
+   "name": "기본지침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A6.P3",
+   "gloss": "x 는 시행계획 수립에 필요한 기본지침"
+  },
+  {
+   "name": "시행계획수립필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A6.P3",
+   "gloss": "시행계획 수립을 위하여 필요한 때"
+  },
+  {
+   "name": "소관분야",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A6.P1",
+   "gloss": "x 가 기관 y 의 소관 분야"
+  },
+  {
+   "name": "총괄수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A6.P1",
+   "gloss": "y 를 x 가 총괄하여 수립하고 시행함"
+  },
+  {
+   "name": "시행계획필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "시행계획의 수립 및 시행에 관하여 필요한 사항",
+   "src": "L000754.A6.P4"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "정책센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A24.P1",
+   "gloss": "x 는 생명공학정책전문기관(정책센터)으로 지정된 기관"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A24.P1",
+   "gloss": "사건 e 로 주체 x 가 개체 y 를 정책센터로 지정함"
+  },
+  {
+   "name": "지정취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A24.P3",
+   "gloss": "사건 e 로 주체 x 가 개체 y 의 정책센터 지정을 취소함"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A24.P2",
+   "gloss": "사건 e 로 주체 x 가 정책센터 사업 비용의 일부 또는 전부를 지원함"
+  },
+  {
+   "name": "지정요건",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "과학기술정보통신부령",
+   "what": "정책센터 지정 요건",
+   "src": "L000754.A24.P3.I1"
+  },
+  {
+   "name": "지정목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A24.P3.I2",
+   "gloss": "정책센터 지정 목적 (y 는 기관 x 의 지정 목적)"
+  },
+  {
+   "name": "목적달성",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "목적을 달성할 수 없게 된",
+   "src": "L000754.A24.P3.I2",
+   "gloss": "x 가 지정 목적을 달성할 수 없게 된 상태"
+  },
+  {
+   "name": "사업비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A24.P2",
+   "gloss": "x 는 정책센터 사업 수행에 드는 비용"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "예산의 범위에서",
+   "src": "L000754.A24.P2",
+   "gloss": "x 는 예산의 범위 안에 있는 지원 한도"
+  },
+  {
+   "name": "운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "과학기술정보통신부장관",
+   "what": "정책센터의 지정·지정취소와 운영에 필요한 사항",
+   "src": "L000754.A24.P4"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A5.P1",
+   "gloss": "e 는 x 가 계획을 y 에게 제출하는 사건"
+  },
+  {
+   "name": "분야별계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A5.P1",
+   "gloss": "x 는 소관 분야별 생명공학육성에 관한 계획"
+  },
+  {
+   "name": "종합조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A5.P2",
+   "gloss": "e 는 x 가 관계부처 제출 계획을 종합·조정하는 사건"
+  },
+  {
+   "name": "기본계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A5.P2",
+   "gloss": "e 는 x 가 기본계획 y 를 수립하는 사건"
+  },
+  {
+   "name": "기본계획포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A5.P3",
+   "gloss": "c 는 기본계획 y 에 포함되어야 하는 사항"
+  },
+  {
+   "name": "확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A5.P4",
+   "gloss": "e 는 x 가 기본계획을 확정하는 사건"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A5.P4",
+   "gloss": "e 는 심의회가 대상을 심의하는 사건"
+  },
+  {
+   "name": "생명공학종합정책심의회",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000754.A7",
+   "gloss": "x 는 생명공학종합정책심의회"
+  },
+  {
+   "name": "기본계획사항위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기본계획의 수립에 필요한 사항",
+   "src": "L000754.A5.P5",
+   "gloss": "기본계획 수립에 필요한 사항은 대통령령으로 정함"
+  },
+  {
+   "name": "생명공학",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A2.I1",
+   "gloss": "x 는 생명공학 (학문과 기술, 기초의과학 포함)"
+  },
+  {
+   "name": "연구개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A15.P1",
+   "gloss": "x 는 생명공학 연구개발"
+  },
+  {
+   "name": "활성화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A15.P1",
+   "gloss": "사건 e 가 개체 c 를 활성화함"
+  },
+  {
+   "name": "응용촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A15.P1",
+   "gloss": "사건 e 가 산업적 응용을 촉진함"
+  },
+  {
+   "name": "지원시책강구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A15.P1",
+   "gloss": "사건 e 가 사항 c 에 대한 지원시책을 강구함"
+  },
+  {
+   "name": "사업화촉진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A15.P2",
+   "gloss": "x 는 사업화 촉진"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A15.P2.I3",
+   "instrument": "대통령령",
+   "what": "사업화 촉진을 위하여 필요한 사항"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "감정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A333",
+   "gloss": "x 는 감정"
+  },
+  {
+   "name": "관계중앙행정기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000754.A2.I3",
+   "gloss": "x 는 재정경제부 등 관계중앙행정기관(정의어)",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x)"
+  },
+  {
+   "name": "통계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A21.P1",
+   "gloss": "x 는 생명공학 기술개발 및 산업화 정책 수립에 관련된 통계"
+  },
+  {
+   "name": "통계조사분석유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A21.P1",
+   "gloss": "사건 e 는 x 가 통계 c 를 조사·분석·유지하는 행위"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A21.P2",
+   "gloss": "x 는 통계 조사 등에 관련된 자료"
+  },
+  {
+   "name": "자료요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000754.A21.P2",
+   "gloss": "사건 e 는 x 가 상대방 y 에게 자료 c 를 요청하는 행위"
+  },
+  {
+   "name": "요청상대방",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A21.P2",
+   "gloss": "x 는 자료 요청을 받을 수 있는 다른 관계중앙행정기관장·지방자치단체장·기업·대학·연구기관·의료기관·공공기관·단체의 장"
+  },
+  {
+   "name": "자료제출요청받은자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A21.P3",
+   "gloss": "x 는 제2항에 따라 자료 제출을 요청받은 자"
+  },
+  {
+   "name": "민감정보",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011357.A23",
+   "gloss": "x 는 개인정보 보호법 제23조의 민감정보"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유",
+   "gloss": "c 는 자료 협조 의무를 면제할 특별한 사유"
+  },
+  {
+   "name": "협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A21.P3",
+   "gloss": "사건 e 는 x 가 요청받은 자료 c 에 협조하는 행위"
+  },
+  {
+   "name": "통계조사분석대상방법",
+   "arity": 0,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항·제2항에 따른 통계 조사·분석의 대상과 방법"
+  },
+  {
+   "name": "육성시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A8.P1",
+   "gloss": "x 는 생명공학의 효율적 육성을 위한 종합적 시책 (기초연구 및 산업적 응용연구에 관한)"
+  },
+  {
+   "name": "기초의과학",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000754.A2.I2",
+   "params": [
+    "x"
+   ],
+   "def": "생명현상기전연구(x)",
+   "gloss": "x 는 기초의과학 (생리학·병리학·약리학 등 원천지식 제공 학문)"
+  },
+  {
+   "name": "기초의과학연구개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A8.P2",
+   "gloss": "x 는 기초의과학 분야의 연구개발 촉진 및 육성업무"
+  },
+  {
+   "name": "소관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A8.P2",
+   "gloss": "x 는 y 의 소관 업무로 정해짐"
+  },
+  {
+   "name": "기초의과학육성시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A8.P2",
+   "gloss": "x 는 기초의과학 육성 시책"
+  },
+  {
+   "name": "분야별세부시책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A8.P3",
+   "gloss": "y 는 기관 x 가 소관 분야별로 강구하는 세부시책"
+  },
+  {
+   "name": "세부시책내용",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A8.P4",
+   "instrument": "대통령령",
+   "what": "제3항 세부시책의 내용과 범위 등 필요한 사항"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A8.P2",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A8.P2",
+   "gloss": "사건 e 에서 x 와 y 가 협의"
+  },
+  {
+   "name": "기술개발산업화촉진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A8.P3",
+   "gloss": "x 는 생명공학 기술개발 및 산업화 촉진"
+  },
+  {
+   "name": "새기술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A10.P1",
+   "gloss": "x 는 새로운 생명공학기술이다"
+  },
+  {
+   "name": "영향",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A10.P1",
+   "gloss": "c 는 생명공학기술이 사회 등에 미치는 영향이다 (경제ㆍ사회ㆍ문화ㆍ윤리 및 환경)"
+  },
+  {
+   "name": "기술영향평가대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A10.P1",
+   "gloss": "기술 t 가 영향 c 에 대해 평가 대상이다"
+  },
+  {
+   "name": "평가결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A10.P1",
+   "gloss": "c 는 사건 e 의 결과이다"
+  },
+  {
+   "name": "사전",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000754.A10.P1",
+   "phrase": "사전에",
+   "gloss": "평가 e 가 기술 적용 이전에 이루어짐"
+  },
+  {
+   "name": "정책반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A10.P1",
+   "gloss": "사건 e 가 결과 c 를 정책에 반영하는 사건이다"
+  },
+  {
+   "name": "절차방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000754.A10.P2",
+   "instrument": "대통령령",
+   "what": "기술영향평가의 절차와 방법 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A12.P1",
+   "gloss": "e 는 대상 c 의 촉진 행위"
+  },
+  {
+   "name": "공동융복합연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A12.P1",
+   "gloss": "x 는 학계·연구기관·의료기관·산업계 간의 공동·융복합연구"
+  },
+  {
+   "name": "추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A12.P2",
+   "gloss": "e 는 사업 c 의 추진 행위"
+  },
+  {
+   "name": "융복합사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A12.P2",
+   "gloss": "x 는 생명공학 융복합연구 촉진을 위한 사업 (I1~I5)"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A12.P3",
+   "instrument": "대통령령",
+   "what": "제1항 및 제2항에 따른 공동·융복합연구 촉진에 필요한 사항"
+  },
+  {
+   "name": "국제협력추진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A13.P1",
+   "gloss": "x 는 생명공학 관련 국제협력을 추진하는 행위 (사건 아님, 개체 의미)"
+  },
+  {
+   "name": "동향파악",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A13.P1",
+   "gloss": "e 는 x 가 국제적 동향을 파악하는 행위 (개체 x 의 행위 사건)"
+  },
+  {
+   "name": "국제협력추진사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A13.P1",
+   "gloss": "e 는 x 가 국제협력을 적극 추진하는 행위"
+  },
+  {
+   "name": "협력사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A13.P2",
+   "gloss": "e 는 x 가 외국 정부·국제기구·연구개발 기관 등과 협력하는 행위"
+  },
+  {
+   "name": "사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A13.P2",
+   "gloss": "e 는 x 가 각 호 사업을 하는 행위"
+  },
+  {
+   "name": "참여허용사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A13.P2",
+   "gloss": "e 는 x 가 우리나라 기관·단체를 공동으로 참여하게 하는 행위"
+  },
+  {
+   "name": "참여희망",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A13.P2",
+   "gloss": "x 는 y 가 해당 사업 참여를 원하는 기관인 관계"
+  },
+  {
+   "name": "지원사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A13.P3",
+   "gloss": "e 는 x 가 공동 참여 기관에 예산 범위에서 지원하는 행위"
+  },
+  {
+   "name": "공동참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A13.P3",
+   "gloss": "y 는 제2항 후단에 따라 공동으로 참여하는 기관·단체"
+  },
+  {
+   "name": "필요지원",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한",
+   "src": "L000754.A13.P3",
+   "gloss": "필요한 지원 — 불확정 개념"
+  },
+  {
+   "name": "국제협력사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "국제협력과 관련하여 필요한 사항",
+   "src": "L000754.A13.P2.I6",
+   "gloss": "대통령령으로 정하는 국제협력 사항"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "실험지침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A14.P1",
+   "gloss": "x 는 생명공학연구 및 산업화 촉진을 위한 실험지침"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A14.P1",
+   "gloss": "사건 e 에서 행위자가 대상 x 를 작성함"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A14.P1",
+   "gloss": "사건 e 에서 행위자가 대상 x 를 시행함"
+  },
+  {
+   "name": "강구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A14.P2",
+   "gloss": "사건 e 에서 행위자가 조치 x 를 강구함"
+  },
+  {
+   "name": "사전방지조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A14.P2",
+   "gloss": "x 는 생물학적 위험성·환경 악영향·윤리 문제의 사전방지에 필요한 조치"
+  },
+  {
+   "name": "안전기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A14.P2",
+   "gloss": "x 는 유전적으로 변형된 생물체의 이전·취급·사용에 대한 안전기준"
+  },
+  {
+   "name": "마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A14.P2",
+   "gloss": "사건 e 에서 행위자가 대상 x 를 마련함"
+  },
+  {
+   "name": "필요한",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000754.A14.P2",
+   "phrase": "필요한"
+  },
+  {
+   "name": "임상검정체제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A17.P1",
+   "gloss": "x 는 생명공학 관련제품에 대한 임상 및 검정체제"
+  },
+  {
+   "name": "확립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A17.P1",
+   "gloss": "행위자 x 가 대상 y 를 확립한다"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A17.P2",
+   "instrument": "대통령령",
+   "what": "제1항의 임상 및 검정체제확립에 관하여 필요한 사항"
+  },
+  {
+   "name": "전문인력양성시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A18.P1",
+   "gloss": "x 는 전문인력 양성에 관한 시책"
+  },
+  {
+   "name": "인력수요대응",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000754.A18.P1",
+   "phrase": "효율적으로 대응하기 위하여",
+   "gloss": "x 가 인력수요에 효율적으로 대응하는 것"
+  },
+  {
+   "name": "인력수급전망",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A18.P2",
+   "gloss": "사건 e 가 생명공학 인력수급을 전망하는 것"
+  },
+  {
+   "name": "전망결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A18.P2",
+   "gloss": "x 는 인력수급 전망의 결과"
+  },
+  {
+   "name": "시책반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A18.P2",
+   "gloss": "사건 e 가 결과를 기본계획 및 시책에 반영하는 것"
+  },
+  {
+   "name": "협력",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000754.A18.P3",
+   "gloss": "사건 e 가 x 와 y 가 대상 목적으로 협력하는 것"
+  },
+  {
+   "name": "산업계대학연구기관의료기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A18.P3",
+   "gloss": "x 는 산업계·대학·연구기관·의료기관 등 협력 상대"
+  },
+  {
+   "name": "전문인력양성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A18.P3",
+   "gloss": "x 는 생명공학 전문인력 양성"
+  },
+  {
+   "name": "사업추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A18.P3",
+   "gloss": "사건 e 가 사업 x 를 추진하는 것"
+  },
+  {
+   "name": "산학연협력사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A18.P3.I1",
+   "gloss": "x 는 생명공학 전문인력 양성을 위한 산학연 협력사업"
+  },
+  {
+   "name": "해외파견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A18.P3.I2",
+   "gloss": "x 는 국내 인력의 해외 연구기관 등으로의 파견 사업"
+  },
+  {
+   "name": "해외인력유치지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A18.P3.I3",
+   "gloss": "x 는 해외 전문인력 유치 지원 사업"
+  },
+  {
+   "name": "대통령령사업",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A18.P3.I4",
+   "instrument": "대통령령",
+   "what": "전문인력 양성을 위한 그 밖의 사업"
+  },
+  {
+   "name": "분류체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A20.P1",
+   "gloss": "x 는 생명공학 분류체계"
+  },
+  {
+   "name": "분류체계수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A20.P1",
+   "gloss": "x 가 분류체계 k 를 수립·보완·발전시킨다"
+  },
+  {
+   "name": "분류체계위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A20.P2",
+   "instrument": "대통령령",
+   "what": "분류체계 수립에 필요한 사항"
+  },
+  {
+   "name": "표준화시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A20_2.P1",
+   "gloss": "x 는 생명공학기술 표준화에 관한 시책"
+  },
+  {
+   "name": "생명공학기술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A2.I1",
+   "gloss": "x 는 생명공학기술"
+  },
+  {
+   "name": "산업표준화법상한국산업표준",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000754.A20_2.P1.I1",
+   "see": "L001460",
+   "gloss": "e 는 산업표준화법에 따라 제정된 한국산업표준이고 x 는 그 적용 사항"
+  },
+  {
+   "name": "표준개발보급확산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A20_2.P1.I1",
+   "gloss": "x 가 e 로 생명공학기술의 표준을 개발·보급·확산하는 사건"
+  },
+  {
+   "name": "표준화연구정보조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A20_2.P1.I2",
+   "gloss": "x 가 e 로 표준화 관련 연구개발 및 정보를 조사하는 사건"
+  },
+  {
+   "name": "표준화국제협력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A20_2.P1.I3",
+   "gloss": "x 가 e 로 표준화에 관한 국제협력을 하는 사건"
+  },
+  {
+   "name": "표준화필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A20_2.P1.I4",
+   "instrument": "대통령령",
+   "what": "생명공학기술 표준화에 필요한 사항"
+  },
+  {
+   "name": "시책추진필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A20_2.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 시책의 수립ㆍ추진 등에 필요한 사항"
+  },
+  {
+   "name": "정부행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A22.P1",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "규제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A22.P1",
+   "gloss": "x 는 생명공학 관련 규제 (기술혁신·신산업 창출에 지장을 주는 규제 포함)"
+  },
+  {
+   "name": "지장초래",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A22.P1",
+   "gloss": "x 는 y 의 기술혁신·신산업 창출에 지장을 초래한다"
+  },
+  {
+   "name": "불필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000754.A22.P1",
+   "phrase": "불필요한",
+   "gloss": "x 규제가 불필요하다는 불확정 개념"
+  },
+  {
+   "name": "환경변화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A22.P1",
+   "gloss": "x 는 국내외 환경변화"
+  },
+  {
+   "name": "제도규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A22.P1",
+   "gloss": "x 는 제도나 규정"
+  },
+  {
+   "name": "규제발굴",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A22.P2",
+   "gloss": "사건 e 는 규제 c 에 대해 개선이 필요한 규제를 발굴하는 행위"
+  },
+  {
+   "name": "의견수렴",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A22.P2",
+   "gloss": "사건 e 는 이해관계자·전문가 의견을 수렴하는 행위"
+  },
+  {
+   "name": "개선방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A22.P2",
+   "gloss": "x 는 개선방안"
+  },
+  {
+   "name": "개선필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A22.P2",
+   "gloss": "x 규제는 개선이 필요하다"
+  },
+  {
+   "name": "이해관계자전문가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A22.P2",
+   "gloss": "x 는 이해관계자·전문가"
+  },
+  {
+   "name": "검토",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A22.P2",
+   "gloss": "사건 e 는 개선방안을 검토하는 행위"
+  },
+  {
+   "name": "기초의과학육성지원기구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A25.P1",
+   "gloss": "x 는 기초의과학육성지원기구(육성지원기구)"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A25.P1",
+   "gloss": "사건 e 로 개체 x 가 육성지원기구를 운영한다"
+  },
+  {
+   "name": "경비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A25.P2",
+   "gloss": "사건 e 로 정부가 육성지원기구의 운영 경비를 지원한다"
+  },
+  {
+   "name": "수입신고수리전반출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A26.P2",
+   "gloss": "x 가 수입신고 수리 전에 반출되는 물품이다"
+  },
+  {
+   "name": "관련자재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A26.P2",
+   "gloss": "x 는 생명공학연구활동에 필요한 관련 자재ㆍ기기나 시약이다"
+  },
+  {
+   "name": "국내미생산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A26.P2",
+   "gloss": "x 는 국내에서 생산하지 아니하는 품목이다"
+  },
+  {
+   "name": "통관시급",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000754.A26.P2",
+   "phrase": "변질 등의 이유로 통관이 시급히 필요한",
+   "gloss": "x 는 변질 등의 이유로 통관이 시급히 필요하다"
+  },
+  {
+   "name": "생명공학연구활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A26.P2",
+   "gloss": "x 는 생명공학연구활동이다"
+  },
+  {
+   "name": "반출절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A26.P2",
+   "instrument": "대통령령",
+   "what": "수입신고 수리 전 반출의 방법과 절차"
+  },
+  {
+   "name": "생명공학연구기반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A1",
+   "gloss": "x 는 생명공학연구의 기반이다"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A1",
+   "gloss": "x 는 이 법이 달성하려는 목적이다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "시책수립추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A3.P1",
+   "gloss": "x 가 생명공학 촉진 종합 시책을 세우고 추진한다 (x 는 정부, 두번째 인자는 시책)"
+  },
+  {
+   "name": "진흥시책수립추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A3.P2",
+   "gloss": "x 가 지역 실정에 맞는 진흥시책을 세우고 추진한다"
+  },
+  {
+   "name": "성과활용노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A3.P3",
+   "gloss": "x 가 기술개발 성과가 유용하게 활용되도록 노력한다 (두번째 인자는 성과)"
+  },
+  {
+   "name": "기술개발수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A3.P3",
+   "gloss": "x 가 생명공학 기술개발을 적극 수행한다"
+  },
+  {
+   "name": "생명공학기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A3.P3",
+   "gloss": "x 는 기업·대학·연구기관 및 생명공학 관련 기관·단체 등"
+  },
+  {
+   "name": "생명공학촉진목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A3.P1",
+   "gloss": "x 는 이 법의 목적 (생명공학 기술개발 및 산업화 촉진)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "특별규정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000754.A4",
+   "phrase": "다른 법률에 특별한 규정이 있는 경우",
+   "gloss": "x 는 생명공학에 관하여 이 법과 달리 정하는 다른 법률의 특별한 규정이다"
+  },
+  {
+   "name": "이법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A4",
+   "gloss": "x 사안 y 에 대해 이 법이 적용된다"
+  },
+  {
+   "name": "연구개발사업실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A11.P1",
+   "gloss": "x 가 사건 e 로 연구개발사업을 실시한다"
+  },
+  {
+   "name": "연구개발사업추진필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000754.A11.P2",
+   "phrase": "필요하면"
+  },
+  {
+   "name": "연구과제선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A11.P2",
+   "gloss": "x 가 사건 e 로 연구과제를 선정한다"
+  },
+  {
+   "name": "협약연구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A11.P2",
+   "gloss": "x 가 사건 e 로 협약을 맺어 연구하게 한다"
+  },
+  {
+   "name": "비용지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A11.P3",
+   "gloss": "x 가 사건 e 로 연구개발사업 수행 기관에 소요 비용을 지원한다"
+  },
+  {
+   "name": "연구개발사업수행기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A11.P3",
+   "gloss": "x 는 제2항에 따라 연구개발사업을 수행하는 기관·단체"
+  },
+  {
+   "name": "예비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 예비"
+  },
+  {
+   "name": "산업활성화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A16.P1",
+   "gloss": "x 는 생명공학 분야 산업을 활성화하는 목적"
+  },
+  {
+   "name": "혁신주체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A16.P1",
+   "gloss": "x 는 학계·연구기관·의료기관·산업계 등 혁신주체"
+  },
+  {
+   "name": "육성지원시책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A16.P1",
+   "gloss": "c 는 혁신주체를 육성·지원하기 위한 시책"
+  },
+  {
+   "name": "시책강구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A16.P1",
+   "gloss": "x 가 시책 c 를 강구함"
+  },
+  {
+   "name": "창업촉진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A16.P2",
+   "gloss": "x 는 생명공학 분야 창업을 촉진하는 목적"
+  },
+  {
+   "name": "예비창업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A16.P2",
+   "gloss": "x 는 예비창업자 또는 창업자"
+  },
+  {
+   "name": "발굴육성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A16.P2",
+   "gloss": "x 가 예비창업자·창업자 y 를 발굴·육성함"
+  },
+  {
+   "name": "해외진출사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A16.P2",
+   "gloss": "c 는 해외진출 지원 등에 관한 사업"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "위탁업무종사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A28",
+   "gloss": "x 는 제27조제2항에 따라 위탁받은 업무에 종사하는 기관·단체의 임직원"
+  },
+  {
+   "name": "형법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A28",
+   "gloss": "x 에 대해 「형법」 제129조부터 제132조까지의 규정을 적용하는 맥락"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "심의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A7.P1",
+   "gloss": "x 는 생명공학종합정책심의회"
+  },
+  {
+   "name": "심의결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A7.P2",
+   "gloss": "e 는 심의회 x 가 사항 c 를 심의 결정하는 사건"
+  },
+  {
+   "name": "심의사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A7.P2",
+   "gloss": "x 는 심의회가 심의 결정하는 사항"
+  },
+  {
+   "name": "위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A7.P3",
+   "gloss": "x 는 심의회 b 의 위원장"
+  },
+  {
+   "name": "위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A7.P4",
+   "gloss": "x 는 심의회 b 의 위원"
+  },
+  {
+   "name": "실무위원회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A7.P5",
+   "gloss": "x 는 심의회 b 에 둔 실무위원회"
+  },
+  {
+   "name": "관계중앙행정기관차관급공무원",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A7.P4.I1",
+   "instrument": "대통령령",
+   "what": "위원이 될 관계중앙행정기관의 차관급 공무원의 범위"
+  },
+  {
+   "name": "생명공학관계자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A7.P4.I2",
+   "gloss": "x 는 학계·연구기관·의료기관·산업계에 종사하는 생명공학 관계자 또는 생명윤리 전문가"
+  },
+  {
+   "name": "위촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A7.P4.I2",
+   "gloss": "e 는 과학기술정보통신부장관 x 가 사람 y 를 위원으로 위촉하는 사건"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000754.A7.P6",
+   "instrument": "대통령령",
+   "what": "심의회와 실무위원회의 조직, 구성 및 운영 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "사전검토",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A7.P5",
+   "gloss": "e 는 실무위원회가 심의 사항 c 를 사전에 검토하는 사건"
+  },
+  {
+   "name": "위임업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A7.P5",
+   "gloss": "c 는 심의회가 실무위원회에 위임한 업무"
+  },
+  {
+   "name": "주요정책",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000754.A7.P2.I2",
+   "phrase": "중요정책"
+  },
+  {
+   "name": "뇌연구촉진기본계획",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000754.A7.P2.I6",
+   "see": "L000753.A5.P2"
+  },
+  {
+   "name": "합성생물학육성기본계획",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000754.A7.P2.I9_2",
+   "see": "L014871"
+  },
+  {
+   "name": "생명공학학문기술",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ b. 생물체(b) ∧ 연구활용(x,b)",
+   "src": "L000754.A2.I1",
+   "gloss": "x 는 생명공학의 정의에 해당하는 학문과 기술이다"
+  },
+  {
+   "name": "생명공학포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A2.I1",
+   "gloss": "c 는 생명공학의 정의에 기초의과학이 포함된다는 내용"
+  },
+  {
+   "name": "생물체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A2.I1",
+   "gloss": "x 는 생물체이다"
+  },
+  {
+   "name": "연구활용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A2.I1",
+   "gloss": "x 가 b 를 연구·활용한다"
+  },
+  {
+   "name": "생명현상연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A2.I2",
+   "gloss": "p 는 생명현상의 기전·질병 원인에 대한 연구이다"
+  },
+  {
+   "name": "원천지식제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A2.I2",
+   "gloss": "x 가 p 를 통해 생명공학의 원천지식을 제공한다"
+  },
+  {
+   "name": "재정경제부목록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A2.I3",
+   "gloss": "x 는 재정경제부 등 열거된 관계중앙행정기관 중 하나이다"
+  },
+  {
+   "name": "과학기술정보통신부목록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A2.I3",
+   "gloss": "x 는 과학기술정보통신부 등 열거된 관계중앙행정기관 중 하나이다"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "생명공학연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A23.P1",
+   "gloss": "x 는 생명공학연구(기초의과학연구 제외)"
+  },
+  {
+   "name": "유전자원연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A23.P1",
+   "gloss": "x 는 유전자원의 이용과 보전에 관한 연구"
+  },
+  {
+   "name": "중추기능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A23.P1",
+   "gloss": "x 가 y 의 중추적 기능을 담당한다"
+  },
+  {
+   "name": "협조체제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A23.P1",
+   "gloss": "x 가 y 들 사이의 상호유기적 협조체제를 유지ㆍ발전시킨다"
+  },
+  {
+   "name": "연구원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A23.P1",
+   "gloss": "x 는 한국생명공학연구원(재단법인)"
+  },
+  {
+   "name": "특정연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A23.P2",
+   "gloss": "x 는 특정연구기관육성법의 적용을 받는 특정연구기관"
+  },
+  {
+   "name": "생명공학정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A19",
+   "gloss": "x 는 생명공학 관련 정보"
+  },
+  {
+   "name": "연구개발활성화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A19.P1",
+   "gloss": "x 는 생명공학 연구개발 활성화 및 산업화 촉진의 목적"
+  },
+  {
+   "name": "방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A19.P1",
+   "gloss": "x 는 생명공학 정보의 수집ㆍ관리ㆍ활용 방안"
+  },
+  {
+   "name": "체계적종합적",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "체계적ㆍ종합적으로",
+   "src": "L000754.A19.P1",
+   "gloss": "e 가 체계적ㆍ종합적 방식으로 이루어짐"
+  },
+  {
+   "name": "주기적조사",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "주기적으로",
+   "src": "L000754.A19.P2",
+   "gloss": "e 가 주기적으로 행해짐"
+  },
+  {
+   "name": "조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A19.P2",
+   "gloss": "e 는 대상 y 를 조사하는 사건"
+  },
+  {
+   "name": "요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A19.P2",
+   "gloss": "e 는 대상 y 를 요구하는 사건"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L000754.A19.P2",
+   "gloss": "x 가 필요한 경우에 해당"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000754.A2.I3",
+   "src": "L000754.A19.P2",
+   "gloss": "x 는 관계중앙행정기관 또는 국공립 연구기관 등"
+  },
+  {
+   "name": "세부사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A19.P3",
+   "gloss": "x 는 생명공학 정보의 범위ㆍ조사시기ㆍ대상기관 등에 관한 세부사항"
+  },
+  {
+   "name": "대통령령위임세부",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "생명공학 정보의 범위, 조사시기, 대상기관 등에 관한 세부사항",
+   "src": "L000754.A19.P3"
+  },
+  {
+   "name": "권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A27.P1",
+   "gloss": "c 는 x 의 권한"
+  },
+  {
+   "name": "업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A27.P2",
+   "gloss": "c 는 x 의 업무"
+  },
+  {
+   "name": "위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A27.P1",
+   "gloss": "사건 e 는 권한 c 를 대통령령 방식으로 일부 위임하는 것"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000754.A27.P2",
+   "gloss": "사건 e 는 업무 c 를 대통령령 방식으로 일부 위탁하는 것"
+  },
+  {
+   "name": "행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A27.P1",
+   "gloss": "x 는 다른 행정기관이나 그 소속 기관의 장"
+  },
+  {
+   "name": "생명공학관련기관단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A27.P2",
+   "gloss": "x 는 생명공학 관련 기관ㆍ단체"
+  },
+  {
+   "name": "위탁관리경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000754.A27.P3",
+   "gloss": "x 는 제2항에 따른 위탁관리에 소요되는 경비"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "기본계획(g) ∧ 소관분야(g,x)",
+   "act": "∃ e. 시행계획(p) ∧ 수립(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "시행계획",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "exempt": "∃ y. 농림축산식품부장관(y) ∧ 총괄수립시행(y,p)",
+   "note": "단서: 농촌진흥청장·산림청장 소관 분야는 농림축산식품부장관이 총괄",
+   "id": "A6.N1",
+   "src": "L000754.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "시행계획수립의사(e,x)",
+   "act": "∃ f. 과학기술정보통신부장관(f) ∧ 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,f)",
+   "tgt": "과학기술정보통신부장관과 협의",
+   "tgt_class": "proceeding",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "note": "기한: 수립 이전 (미리)",
+   "id": "A6.N2",
+   "src": "L000754.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "f",
+    "b",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(f)",
+   "cond": "시행계획수립필요(f) ∧ 기본지침(b)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,f) ∧ 상대방(e,y) ∧ 대상(e,b) ∧ 관계중앙행정기관장(y)",
+   "tgt": "기본지침",
+   "tgt_class": "record",
+   "obj": "기본지침",
+   "obj_class": "record",
+   "id": "A6.N3",
+   "src": "L000754.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "생명공학정책(y) ∧ 지원효율(y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 정책센터(y)",
+   "tgt": "생명공학정책전문기관",
+   "tgt_class": "body",
+   "obj": "정책센터",
+   "obj_class": "body",
+   "note": "지원 대상·목적 조건은 원문의 수립·조정·기술개발·활용 지원 목적",
+   "id": "A24.N1",
+   "src": "L000754.A24.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "예산범위(c) ∧ 정책센터(y) ∧ 사업비용(c)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c)",
+   "tgt": "사업 수행 비용",
+   "tgt_class": "money",
+   "obj": "정책센터",
+   "obj_class": "body",
+   "id": "A24.N2",
+   "src": "L000754.A24.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "정책센터(y) ∧ 지정(y) ∧ (지정요건(i,y) ∨ 지정목적(i,y) ∧ 목적달성(i,y))",
+   "act": "∃ e. 지정취소(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "정책센터 지정",
+   "tgt_class": "right",
+   "obj": "정책센터",
+   "obj_class": "body",
+   "note": "호 구분: I1=지정요건 부적합, I2=목적 달성 불능 (선택 조건)",
+   "id": "A24.N3",
+   "src": "L000754.A24.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 운영사항(e) ∧ 행위자(e,x)",
+   "tgt": "정책센터 지정·지정취소·운영 사항",
+   "tgt_class": "rule",
+   "obj": "정책센터",
+   "obj_class": "body",
+   "id": "A24.N4",
+   "src": "L000754.A24.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "분야별계획(p) ∧ 소관(x,p)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 상대방(e,과학기술정보통신부장관)",
+   "tgt": "분야별 계획",
+   "tgt_class": "record",
+   "obj": "생명공학육성에 관한 계획",
+   "obj_class": "record",
+   "id": "A5.N1",
+   "src": "L000754.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "∀ q. (분야별계획(q) ∧ 제출(e0,q)) → ∃ r. 관계부처제출계획(r)",
+   "act": "∃ e p. 기본계획수립(e,p) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 종합조정(e,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "생명공학육성기본계획",
+   "obj_class": "record",
+   "note": "제1항 제출 계획을 종합·조정하여 수립, 의무 성격은 원문이 '수립한다'로 선언적",
+   "id": "A5.N2",
+   "src": "L000754.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "p",
+    "c"
+   ],
+   "subject": "기본계획(p)",
+   "cond": "기본계획(p)",
+   "act": "∀ c. 기본계획포함사항(c,p) → ⊤",
+   "tgt": "포함 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A5.N3",
+   "src": "L000754.A5.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "기본계획(p) ∧ 심의(e0,p)",
+   "act": "∃ e. 확정(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "생명공학종합정책심의회(제7조)의 심의를 거침",
+   "id": "A5.N4",
+   "src": "L000754.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 지원시책강구(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "지원시책",
+   "tgt_class": "measure",
+   "obj": "생명공학 연구개발",
+   "obj_class": "act",
+   "note": "다음 각호 사항 (1~8호) 은 c 의 내용으로 열거됨",
+   "id": "A15.N1",
+   "src": "L000754.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "사업화촉진(c)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "사업화 지원",
+   "tgt_class": "measure",
+   "obj": "생명공학 관련 사업화",
+   "obj_class": "act",
+   "note": "각 호 지원 (1~3호) 중 하나 이상",
+   "id": "A15.N2",
+   "src": "L000754.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "통계(t)",
+   "act": "통계조사분석유지(e,t) ∧ 행위자(e,x)",
+   "tgt": "관련 통계",
+   "tgt_class": "record",
+   "obj": "통계",
+   "obj_class": "record",
+   "note": "조사·분석·유지 세 행위를 하나의 의무로 묶음; 목적(효율적 정책 수립)은 조건 밖의 수단",
+   "id": "A21.N1",
+   "src": "L000754.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "자료(c) ∧ 요청상대방(y)",
+   "act": "∃ e. 자료요청(e,c,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "관련 자료",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "제1항 통계 조사 등을 위하여 필요한 경우라는 조건을 cond 에 넣지 않음(불확정)",
+   "id": "A21.N2",
+   "src": "L000754.A21.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c"
+   ],
+   "subject": "자료제출요청받은자(y)",
+   "cond": "자료(c) ∧ ¬ (민감정보(c) ∧ 특별한사유(c))",
+   "act": "∃ e. 협조(e,c) ∧ 행위자(e,y)",
+   "tgt": "요청 자료",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "민감정보 등 특별한 사유가 있으면 협조 의무 면제; 단서 조건을 원문대로 ¬ 로 표현",
+   "id": "A21.N3",
+   "src": "L000754.A21.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 추진(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 육성시책(c)",
+   "tgt": "육성시책",
+   "tgt_class": "act",
+   "obj": "생명공학",
+   "obj_class": "act",
+   "note": "정의어 생명공학 은 학문·기술; 대상 객체로 사용",
+   "id": "A8.N1",
+   "src": "L000754.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "기초의과학연구개발(x) ∨ 기초의과학육성시책(x)",
+   "act": "∃ e. 소관(e,과학기술정보통신부장관) ∧ 소관(e,보건복지부장관) ∧ 대상(e,x)",
+   "tgt": "기초의과학 연구개발 촉진 및 육성업무",
+   "tgt_class": "act",
+   "obj": "기초의과학",
+   "obj_class": "act",
+   "id": "A8.N2",
+   "src": "L000754.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x) ∧ 보건복지부장관(y)",
+   "cond": "기초의과학육성시책(z)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,z)",
+   "tgt": "기초의과학 육성 시책",
+   "tgt_class": "record",
+   "obj": "기초의과학",
+   "obj_class": "act",
+   "id": "A8.N3",
+   "src": "L000754.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z"
+   ],
+   "subject": "관계중앙행정기관(x)",
+   "cond": "기술개발산업화촉진(z) ∧ 필요(z)",
+   "act": "∃ e w. 강구(e) ∧ 행위자(e,x) ∧ 대상(e,w) ∧ 분야별세부시책(x,w)",
+   "tgt": "소관 분야별 세부시책",
+   "tgt_class": "record",
+   "obj": "생명공학",
+   "obj_class": "act",
+   "note": "필요 는 불확정 개념으로 취급되지 않음 — 원문 '필요한' 은 조건 개체로 처리",
+   "id": "A8.N4",
+   "src": "L000754.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t",
+    "c",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "새기술(t) ∧ 영향(c,t)",
+   "act": "∃ e. 평가(e) ∧ 행위자(e,x) ∧ 대상(e,t) ∧ 내용(e,c) ∧ 사전(e,t) ∧ ∃ d. 정책반영(d) ∧ 행위자(d,x) ∧ 대상(d,c)",
+   "tgt": "영향",
+   "tgt_class": "act",
+   "obj": "기술영향평가",
+   "obj_class": "proceeding",
+   "note": "'평가 결과를 정책에 반영' 을 같은 규범의 두 번째 행위로 묶음",
+   "id": "A10.N1",
+   "src": "L000754.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "공동융복합연구(c)",
+   "act": "∃ e c. 촉진(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "공동·융복합연구",
+   "tgt_class": "act",
+   "obj": "공동·융복합연구",
+   "obj_class": "act",
+   "note": "대상(e,c) 의 목적(생명공학 연구개발 효율적 육성)은 원문 조건으로 남김",
+   "id": "A12.N1",
+   "src": "L000754.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "융복합사업(c)",
+   "act": "∃ e. 추진(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "융복합연구 촉진 사업",
+   "obj_class": "act",
+   "note": "각 호(I1~I5)의 사업 목록은 융복합사업 술어의 정의로 둠",
+   "id": "A12.N2",
+   "src": "L000754.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ a. 동향파악(a,x)",
+   "tgt": "국제적 동향",
+   "tgt_class": "act",
+   "obj": "생명공학",
+   "obj_class": "act",
+   "note": "목적 선언 부분 포함",
+   "id": "A13.N1",
+   "src": "L000754.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 국제협력추진사건(e,x) ∧ 행위자(e,x)",
+   "tgt": "국제협력",
+   "tgt_class": "act",
+   "obj": "국제협력",
+   "obj_class": "act",
+   "note": "적극 추진은 open_texture 후보",
+   "id": "A13.N2",
+   "src": "L000754.A13.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 협력사건(e,x) ∧ 행위자(e,x)",
+   "tgt": "외국 정부·국제기구·연구개발 기관",
+   "tgt_class": "body",
+   "obj": "국제협력",
+   "obj_class": "act",
+   "exempt": "⊥",
+   "note": "각 호 사업 수행 허용의 근거 조항",
+   "id": "A13.N3",
+   "src": "L000754.A13.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "참여희망(y,x)",
+   "act": "∃ e. 참여허용사건(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "기업·대학·연구기관 등",
+   "tgt_class": "body",
+   "obj": "공동참여",
+   "obj_class": "act",
+   "id": "A13.N4",
+   "src": "L000754.A13.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "공동참여(y)",
+   "act": "∃ e. 지원사건(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 필요지원(e)",
+   "tgt": "공동 참여 기관",
+   "tgt_class": "body",
+   "obj": "지원",
+   "obj_class": "money",
+   "id": "A13.N5",
+   "src": "L000754.A13.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ c. 실험지침(c) ∧ 작성(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "실험지침",
+   "tgt_class": "record",
+   "obj": "실험지침",
+   "obj_class": "record",
+   "note": "촉진 목적 규정, 내용은 자율 판단",
+   "id": "A14.N1",
+   "src": "L000754.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "실험지침(c)",
+   "act": "∃ j. 사전방지조치(j) ∧ 강구(e,j) ∧ 행위자(e,x) ∧ 대상(e,j) ∧ 필요한(j)",
+   "tgt": "사전방지 조치",
+   "tgt_class": "act",
+   "obj": "실험지침",
+   "obj_class": "record",
+   "note": "행위 주체를 정부로 가정, 원문은 실험지침에 서술",
+   "id": "A14.N2",
+   "src": "L000754.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "실험지침(c)",
+   "act": "∃ s. 안전기준(s) ∧ 마련(e,s) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "안전기준",
+   "tgt_class": "record",
+   "obj": "실험지침",
+   "obj_class": "record",
+   "note": "유전적으로 변형된 생물체 이전·취급·사용 대상",
+   "id": "A14.N3",
+   "src": "L000754.A14.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ y. 임상검정체제(y) ∧ 확립(x,y)",
+   "tgt": "검정체제",
+   "tgt_class": "record",
+   "obj": "생명공학 관련제품",
+   "obj_class": "record",
+   "note": "선언적 규정, 행위 대상은 임상 및 검정체제",
+   "id": "A17.N1",
+   "src": "L000754.A17.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e p. 마련(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 전문인력양성시책(p) ∧ 인력수요대응(a,x)",
+   "tgt": "전문인력 양성 시책",
+   "tgt_class": "measure",
+   "obj": "시책",
+   "obj_class": "record",
+   "note": "마련 술어는 규칙 분해 힌트 기반; 수단 효율적은 인력수요대응(a,x) 로 처리",
+   "id": "A18.N1",
+   "src": "L000754.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 인력수급전망(e) ∧ 행위자(e,x) ∧ 내용(e,e)",
+   "tgt": "인력수급 전망",
+   "tgt_class": "record",
+   "obj": "인력수급",
+   "obj_class": "record",
+   "note": "협의 조건(관계중앙행정기관의 장과 협의)은 생략; 병렬 1/2",
+   "id": "A18.N2",
+   "src": "L000754.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "전망결과(r)",
+   "act": "∃ e. 시책반영(e) ∧ 행위자(e,x) ∧ 내용(e,r) ∧ 대상(e,r)",
+   "tgt": "전망 결과",
+   "tgt_class": "record",
+   "obj": "기본계획 및 시책",
+   "obj_class": "record",
+   "note": "노력하여야 한다는 의무; 병렬 2/2",
+   "id": "A18.N3",
+   "src": "L000754.A18.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 사업추진(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "다음 각 호의 사업",
+   "tgt_class": "proceeding",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "협력(e,x,y) 와 추진이 함께 규율됨; 협력 대상은 산업계대학연구기관의료기관 등",
+   "id": "A18.N4",
+   "src": "L000754.A18.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "생명공학(k)",
+   "act": "∃ e. 분류체계수립(e,k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "분류체계",
+   "tgt_class": "rule",
+   "obj": "생명공학",
+   "obj_class": "act",
+   "note": "효율적 관리 목적은 declaration 으로 보고 act 에서 생략; 지속적 보완·발전 의무는 같은 규범의 act 에 포함하지 않음",
+   "id": "A20.N1",
+   "src": "L000754.A20.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "표준화시책(s) ∧ ∃ e. 수립추진(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "표준화 시책",
+   "tgt_class": "act",
+   "obj": "생명공학기술 표준화 시책",
+   "obj_class": "act",
+   "alt": "⊥",
+   "id": "A20_2.N1",
+   "src": "L000754.A20_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부행위(x)",
+   "cond": "⊤",
+   "act": "∃ r. 규제(r) ∧ 지장초래(r,x) ∧ 불필요(r)",
+   "tgt": "불필요한 규제",
+   "tgt_class": "rule",
+   "obj": "생명공학 관련 규제",
+   "obj_class": "rule",
+   "note": "완화·해소 목표 선언",
+   "id": "A22.N1",
+   "src": "L000754.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "정부행위(x)",
+   "cond": "규제(r) ∧ 불필요(r)",
+   "act": "∃ e. 완화(e) ∧ 행위자(e,x) ∧ 대상(e,r)",
+   "tgt": "불필요한 규제",
+   "tgt_class": "rule",
+   "obj": "생명공학 관련 규제",
+   "obj_class": "rule",
+   "id": "A22.N2",
+   "src": "L000754.A22.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "규제(c)",
+   "act": "∃ e. 의견수렴(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "이해관계자 의견",
+   "tgt_class": "record",
+   "obj": "생명공학 관련 규제",
+   "obj_class": "rule",
+   "id": "A22.N3",
+   "src": "L000754.A22.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "규제(c)",
+   "act": "∃ e. 검토(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "개선방안",
+   "tgt_class": "record",
+   "obj": "생명공학 관련 규제",
+   "obj_class": "rule",
+   "id": "A22.N4",
+   "src": "L000754.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "기초의과학육성지원기구(y)",
+   "act": "지정(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 운영(e,y)",
+   "tgt": "육성지원기구",
+   "tgt_class": "body",
+   "obj": "기초의과학육성지원기구",
+   "obj_class": "body",
+   "note": "may: 기초의과학을 육성하기 위하여 지정·운영할 수 있음. 지정과 운영이 한 조문에서 허용됨",
+   "id": "A25.N1",
+   "src": "L000754.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "기초의과학육성지원기구(y)",
+   "act": "경비지원(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "운영 경비",
+   "tgt_class": "money",
+   "obj": "기초의과학육성지원기구",
+   "obj_class": "body",
+   "note": "예산의 범위안에서 지원할 수 있음",
+   "id": "A25.N2",
+   "src": "L000754.A25.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "개인정보처리자(x)",
+   "cond": "관련자재(i) ∧ 국내미생산(i) ∧ 통관시급(i)",
+   "act": "수입신고수리전반출(i) ∧ 반출절차(i)",
+   "tgt": "물품",
+   "tgt_class": "act",
+   "obj": "관련 자재ㆍ기기나 시약",
+   "obj_class": "act",
+   "note": "주체 x 는 원문에 명시되지 않음; 관세법 규정에도 불구하고 적용",
+   "id": "A26.N1",
+   "src": "L000754.A26.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x)",
+   "tgt": "생명공학연구의 기반",
+   "tgt_class": "record",
+   "obj": "생명공학",
+   "obj_class": "act",
+   "note": "목적·원칙 선언 조항으로 의무·권한을 부여하지 않음",
+   "id": "A1.N1",
+   "src": "L000754.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "정부(x)",
+   "cond": "생명공학촉진목적(p)",
+   "act": "시책수립추진(x,p)",
+   "tgt": "종합적인 시책",
+   "tgt_class": "measure",
+   "obj": "생명공학 기술개발 및 산업화 촉진",
+   "obj_class": "act",
+   "id": "A3.N1",
+   "src": "L000754.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "⊤",
+   "act": "진흥시책수립추진(x,p)",
+   "tgt": "진흥시책",
+   "tgt_class": "measure",
+   "obj": "생명공학 기술개발 및 산업화 촉진",
+   "obj_class": "act",
+   "note": "국가 시책과 지역 특성 반영을 조건으로 둘 수 있으나 원문이 상세하지 않음",
+   "id": "A3.N2",
+   "src": "L000754.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "∃ g. 생명공학기관(x)",
+   "cond": "⊤",
+   "act": "기술개발수행(x,t) ∧ 성과활용노력(x,t)",
+   "tgt": "기술개발 성과",
+   "tgt_class": "act",
+   "obj": "생명공학 기술개발",
+   "obj_class": "act",
+   "note": "기업·대학·연구기관 및 생명공학 관련 기관·단체 등을 생명공학기관으로 묶음",
+   "id": "A3.N3",
+   "src": "L000754.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "생명공학(x) ∧ ¬ 특별규정(x)",
+   "act": "이법적용(x,x)",
+   "tgt": "생명공학에 관한 사안",
+   "tgt_class": "act",
+   "obj": "생명공학",
+   "obj_class": "act",
+   "note": "다른 법률 특별규정이 있으면 그 법률이 우선; 원문 '에 의한다'는 이 법 적용을 뜻함",
+   "id": "A4.N1",
+   "src": "L000754.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 연구개발사업실시(e) ∧ 행위자(e,x)",
+   "tgt": "연구개발사업",
+   "tgt_class": "proceeding",
+   "obj": "연구개발사업",
+   "obj_class": "proceeding",
+   "id": "A11.N1",
+   "src": "L000754.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "연구개발사업추진필요(x)",
+   "act": "∃ e. 연구과제선정(e) ∧ 행위자(e,x)",
+   "tgt": "연구과제",
+   "tgt_class": "proceeding",
+   "obj": "연구개발사업",
+   "obj_class": "proceeding",
+   "id": "A11.N2",
+   "src": "L000754.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "연구개발사업추진필요(x)",
+   "act": "∃ e. 협약연구(e) ∧ 행위자(e,x)",
+   "tgt": "협약",
+   "tgt_class": "act",
+   "obj": "연구과제",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2 — 같은 조건 아래 협약을 맺어 연구하게 할 수 있음",
+   "id": "A11.N3",
+   "src": "L000754.A11.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "∃ y. 연구개발사업수행기관(y)",
+   "act": "∃ e. 비용지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "연구개발사업",
+   "obj_class": "proceeding",
+   "note": "'제2항에 따라'는 수행기관이 제2항의 협약 대상임을 가리킴; 지원 범위 '전부 또는 일부'는 개방",
+   "id": "A11.N4",
+   "src": "L000754.A11.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x) ∧ 정부(x)",
+   "cond": "산업활성화(c)",
+   "act": "∃ y. 혁신주체(y) ∧ 육성지원시책(c,y) ∧ 시책강구(x,c)",
+   "tgt": "혁신주체 육성·지원 시책",
+   "tgt_class": "measure",
+   "obj": "혁신주체",
+   "obj_class": "body",
+   "id": "A16.N1",
+   "src": "L000754.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "창업촉진(y)",
+   "act": "발굴육성(x,y) ∧ 예비창업자(y)",
+   "tgt": "예비창업자 또는 창업자",
+   "tgt_class": "person",
+   "obj": "창업",
+   "obj_class": "act",
+   "id": "A16.N2",
+   "src": "L000754.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "해외진출사업(c) ∧ 사업추진(x,c)",
+   "tgt": "해외진출 지원 등에 관한 사업",
+   "tgt_class": "proceeding",
+   "obj": "창업",
+   "obj_class": "act",
+   "id": "A16.N3",
+   "src": "L000754.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "⊤",
+   "act": "∃ b. 심의회(b) ∧ 행위자(e,x) ∧ 대상(e,b)",
+   "tgt": "심의회",
+   "tgt_class": "body",
+   "obj": "심의회",
+   "obj_class": "body",
+   "id": "A7.N1",
+   "src": "L000754.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "b"
+   ],
+   "subject": "심의회(b)",
+   "cond": "⊤",
+   "act": "∀ c. 심의사항(c) → ∃ e. 심의결정(e,b) ∧ 내용(e,c)",
+   "tgt": "심의 사항",
+   "tgt_class": "act",
+   "obj": "심의회",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L000754.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "b"
+   ],
+   "subject": "심의회(b)",
+   "cond": "⊤",
+   "act": "∃ w. 위원장(w,b) ∧ 위원(w,b)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "심의회",
+   "obj_class": "body",
+   "id": "A7.N3",
+   "src": "L000754.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "심의회(b)",
+   "act": "위원장(x,b)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "심의회",
+   "obj_class": "body",
+   "id": "A7.N4",
+   "src": "L000754.A7.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "심의회(b)",
+   "cond": "위임업무(c,b) ∧ 사전검토(e,c)",
+   "act": "∃ f. 실무위원회(f,b)",
+   "tgt": "실무위원회",
+   "tgt_class": "body",
+   "obj": "심의회",
+   "obj_class": "body",
+   "id": "A7.N5",
+   "src": "L000754.A7.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "용어(x)",
+   "cond": "⊤",
+   "act": "생명공학학문기술(x)",
+   "tgt": "용어의 뜻",
+   "tgt_class": "rule",
+   "obj": "생명공학",
+   "obj_class": "rule",
+   "note": "정의 규범 (병렬 1/2)",
+   "id": "A2.N1",
+   "src": "L000754.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "용어(x)",
+   "cond": "⊤",
+   "act": "∃ c. 생명공학포함(c,x)",
+   "tgt": "기초의과학(基礎醫科學)",
+   "tgt_class": "rule",
+   "obj": "생명공학",
+   "obj_class": "rule",
+   "note": "병렬 2/2",
+   "id": "A2.N2",
+   "src": "L000754.A2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "용어(x)",
+   "cond": "⊤",
+   "act": "기초의과학(x)",
+   "tgt": "기초의과학의 뜻",
+   "tgt_class": "rule",
+   "obj": "기초의과학",
+   "obj_class": "rule",
+   "note": "정의 규범",
+   "id": "A2.N3",
+   "src": "L000754.A2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "용어(x)",
+   "cond": "⊤",
+   "act": "관계중앙행정기관(x)",
+   "tgt": "관계중앙행정기관의 뜻",
+   "tgt_class": "rule",
+   "obj": "관계중앙행정기관",
+   "obj_class": "rule",
+   "note": "정의 규범",
+   "id": "A2.N4",
+   "src": "L000754.A2.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "생명공학연구(x)",
+   "tgt": "생명공학연구",
+   "tgt_class": "act",
+   "obj": "생명공학연구",
+   "obj_class": "act",
+   "exempt": "기초의과학연구(x)",
+   "id": "A23.N1",
+   "src": "L000754.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "협조체제(x,y)",
+   "tgt": "협조체제",
+   "tgt_class": "act",
+   "obj": "협조체제",
+   "obj_class": "act",
+   "id": "A23.N2",
+   "src": "L000754.A23.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "∃ y. 기관(y) ∧ 설립(x,y)",
+   "tgt": "연구원",
+   "tgt_class": "body",
+   "obj": "연구원",
+   "obj_class": "body",
+   "note": "재단법인 설립; 법인 근거 민법 L001706.A43",
+   "id": "A23.N3",
+   "src": "L000754.A23.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "특정연구기관(x)",
+   "tgt": "특정연구기관",
+   "tgt_class": "body",
+   "obj": "연구원",
+   "obj_class": "body",
+   "note": "특정연구기관육성법 적용 근거",
+   "id": "A23.N4",
+   "src": "L000754.A23.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "정부(x)",
+   "cond": "연구개발활성화(k) ∧ 방안(k) ∧ 체계적종합적(k,k)",
+   "act": "∃ e. 마련(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "수집ㆍ관리ㆍ활용 방안",
+   "tgt_class": "record",
+   "obj": "생명공학 정보",
+   "obj_class": "personal_data",
+   "note": "마련 술어는 vocab 에 없어 공통 술어로 사용",
+   "id": "A19.N1",
+   "src": "L000754.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "생명공학정보(i)",
+   "act": "∃ e. 조사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 주기적조사(e,e)",
+   "tgt": "생명공학 정보",
+   "tgt_class": "record",
+   "obj": "생명공학 정보",
+   "obj_class": "personal_data",
+   "id": "A19.N2",
+   "src": "L000754.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "∃ c. 필요한경우(c) ∧ 관계기관(y) ∧ 생명공학정보(i)",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "생명공학 정보와 관련 자료",
+   "tgt_class": "record",
+   "obj": "생명공학 정보",
+   "obj_class": "personal_data",
+   "id": "A19.N3",
+   "src": "L000754.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "권한(x,c) ∧ 행정기관장(y)",
+   "act": "∃ e. 위임가능(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 대통령령위임(e)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "power",
+   "note": "규칙판정=delegation: 위임 방법은 대통령령에 위임됨",
+   "id": "A27.N1",
+   "src": "L000754.A27.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "업무(x,c) ∧ 생명공학관련기관단체(y)",
+   "act": "∃ e. 위탁가능(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 대통령령위임(e)",
+   "tgt": "업무의 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "규칙판정=delegation: 위탁 방법은 대통령령에 위임됨",
+   "id": "A27.N2",
+   "src": "L000754.A27.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "위탁관리경비(c)",
+   "act": "∃ e. 경비지원(e,x) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "위탁관리 경비",
+   "tgt_class": "money",
+   "obj": "위탁관리경비",
+   "obj_class": "money",
+   "note": "제2항 참조는 위탁관리 대상을 가리킴",
+   "id": "A27.N3",
+   "src": "L000754.A27.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A28",
+   "src": "L000754.A28",
+   "as": "공무원",
+   "who": "∀ x. 위탁업무종사(x) → 공무원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

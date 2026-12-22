@@ -1,0 +1,201 @@
+{
+ "law": "L001156",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "정부허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001156.A3.I1",
+   "gloss": "x 는 정부가 허가한 행위(또는 이동)"
+  },
+  {
+   "name": "정부필요이동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001156.A3.I2",
+   "gloss": "x 는 정부의 필요에 따라 재산을 이동하거나 이동 결과를 생기게 하는 행위"
+  },
+  {
+   "name": "일상수요품이동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001156.A3.I3",
+   "gloss": "x 는 여행 또는 일시 체재에 필요한 일상수요품의 이동"
+  },
+  {
+   "name": "도피금지적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001156.A1",
+   "gloss": "x 에 대해 제1조(국내재산 도피 금지)가 적용되는 행위"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "위반행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001156.A4",
+   "gloss": "x 는 제1조가 금지한 재산 도피 행위"
+  },
+  {
+   "name": "법인업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001156.A4",
+   "gloss": "x 는 법인 y 의 업무에 속하는 행위"
+  },
+  {
+   "name": "종업원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001156.A4",
+   "gloss": "x 는 법인 y 의 대표자·사용인·그 밖의 종업원 등 법인 관련자"
+  },
+  {
+   "name": "주의감독",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "상당한 주의와 감독",
+   "src": "L001156.A4",
+   "gloss": "법인 y 가 위반행위 방지를 위하여 해당 업무에 관하여 상당한 주의와 감독을 다한 상태"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001156.A2",
+   "gloss": "x 가 규범 행위 e 를 위반한다"
+  },
+  {
+   "name": "도피행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001156.A1",
+   "gloss": "e 는 제1조가 금지한 국내재산 도피 행위이다"
+  },
+  {
+   "name": "목적물가격",
+   "arity": 2,
+   "kind": "measure",
+   "src": "L001156.A2",
+   "gloss": "c 는 범죄행위 k 의 목적물 가격(원)이다"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001156.A2",
+   "see": "L001692.A67",
+   "gloss": "x 는 징역형"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001156.A2",
+   "gloss": "x 는 금고형"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "정부허가(x) ∨ 정부필요이동(x) ∨ 일상수요품이동(x)",
+   "act": "¬ 도피금지적용(x)",
+   "tgt": "제1조 적용",
+   "tgt_class": "rule",
+   "obj": "국내재산 도피 금지",
+   "obj_class": "rule",
+   "note": "제1조 적용 배제 — 각 호 중 하나에 해당하면 제1조를 적용하지 아니함",
+   "id": "A3.N1",
+   "src": "L001156.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "법인(y)",
+   "cond": "∃ z. 종업원(z,y) ∧ 법인업무(e,y) ∧ 위반행위(e) ∧ 행위자(e,z)",
+   "act": "∃ p. 형(p) ∧ 대상(p,y)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "벌금",
+   "obj_class": "money",
+   "exempt": "주의감독(y)",
+   "note": "행위자를 벌하는 외에 법인에도 벌금형을 과한다는 선언. 단서는 법인이 상당한 주의·감독을 다했을 때 면제",
+   "id": "A4.N1",
+   "src": "L001156.A4"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A4.P1",
+   "src": "L001156.A4",
+   "sort": "과태료",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "법인(y)",
+   "trigger": "∃ z. 종업원(z,y) ∧ 위반행위(e) ∧ 행위자(e,z) ∧ 법인업무(e,y)",
+   "cap": []
+  },
+  {
+   "id": "A2.P1",
+   "src": "L001156.A2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ e. 도피행위(e) ∧ 행위자(e,x)",
+   "trigger": "@breach[A1.N1](x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 1000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

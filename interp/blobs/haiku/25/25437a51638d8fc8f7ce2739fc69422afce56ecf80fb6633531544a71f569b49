@@ -1,0 +1,537 @@
+{
+ "law": "L000001",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "등록사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A3",
+   "gloss": "x 는 제3조 각 호의 등록사항이다"
+  },
+  {
+   "name": "등록사항변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A8",
+   "gloss": "개체 x 의 등록사항 i 가 변경되었다"
+  },
+  {
+   "name": "변경신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A8",
+   "gloss": "사건 e 는 변경신고이다"
+  },
+  {
+   "name": "변경일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A8",
+   "gloss": "사건 a 는 변경 사실의 인지 시점이다"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "등록자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A7.P1",
+   "gloss": "x 는 재외국민등록을 한 사람"
+  },
+  {
+   "name": "90일초과체류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A9_2",
+   "gloss": "x 가 기간 e 동안 90일을 초과하여 계속하여 국내에 거주 또는 체류함"
+  },
+  {
+   "name": "귀국",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A9_2",
+   "gloss": "x 가 의사를 가지고 국내로 귀국함"
+  },
+  {
+   "name": "국내거주의사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A9_2",
+   "gloss": "x 가 국내에 거주 또는 체류할 의사를 가짐"
+  },
+  {
+   "name": "귀국일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A9_2",
+   "gloss": "c 는 개체 x 의 귀국일 시점"
+  },
+  {
+   "name": "재외동포청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A9_2",
+   "gloss": "x 는 재외동포청장"
+  },
+  {
+   "name": "신고사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A9_2",
+   "gloss": "c 는 귀국 신고의 대상 사실 내용"
+  },
+  {
+   "name": "90일이내",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000001.A9_2",
+   "gloss": "사건 a 가 시점 t 로부터 90일 이내에 일어남"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "재외국민등록부파일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A10",
+   "gloss": "x 는 전산정보처리조직에 따라 기록·보관되는 재외국민등록부 파일"
+  },
+  {
+   "name": "전산처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A10",
+   "gloss": "x 가 등록사항 i 를 전산정보처리조직에 따라 처리함"
+  },
+  {
+   "name": "재외국민등록부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A6",
+   "gloss": "x 는 제6조에 따른 재외국민등록부"
+  },
+  {
+   "name": "이중등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A5",
+   "gloss": "사건 e 는 재외국민 등록을 이중으로 하는 행위이다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "사실조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A12.P1",
+   "gloss": "x 는 말소 대상자 확인을 위한 사실 조사"
+  },
+  {
+   "name": "말소대상자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A12.P1",
+   "gloss": "y 는 사실 조사의 대상자 (x 에 대하여)"
+  },
+  {
+   "name": "요청가능자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A12.P1.I1",
+   "gloss": "c 는 사실 조사에 필요하여 요청할 수 있는 자료 (말소 대상자에 관한 것)"
+  },
+  {
+   "name": "가족관계등록정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A12.P1.I1",
+   "gloss": "c 는 가족관계 등록사항에 관한 전산정보자료"
+  },
+  {
+   "name": "출입국자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A12.P1.I2",
+   "gloss": "c 는 출입국 사실에 관한 자료"
+  },
+  {
+   "name": "국적상실자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A12.P1.I3",
+   "gloss": "c 는 국적 상실에 관한 자료"
+  },
+  {
+   "name": "관계기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A12.P1",
+   "gloss": "x 는 자료 요청의 상대방인 관계 기관의 장"
+  },
+  {
+   "name": "정당한이유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 이유",
+   "src": "L000001.A12.P2",
+   "gloss": "사유 e 가 정당한 이유에 해당함"
+  },
+  {
+   "name": "요청거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A12.P2",
+   "gloss": "사건 e 는 자료 제공 요청에 대한 거부"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A4",
+   "gloss": "e 는 재외국민 등록 행위"
+  },
+  {
+   "name": "등록공관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A7.P1",
+   "gloss": "x 는 등록공관의 장"
+  },
+  {
+   "name": "등본교부신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A7.P1",
+   "gloss": "e 는 재외국민등록부 등본 교부 신청 사건"
+  },
+  {
+   "name": "재외국민등록부등본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A7.P1",
+   "gloss": "x 는 재외국민등록부 등본"
+  },
+  {
+   "name": "등본교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A7.P1",
+   "gloss": "e 는 재외국민등록부 등본을 교부받는 사건"
+  },
+  {
+   "name": "등본교부방식",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000001.A7.P2",
+   "instrument": "대통령령",
+   "what": "재외국민등록부 등본 교부의 세부 방식",
+   "gloss": "c 는 e 에 대해 대통령령으로 정하는 등본 교부 방식"
+  },
+  {
+   "name": "문서교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A7.P2",
+   "gloss": "e 는 문서로 하는 교부"
+  },
+  {
+   "name": "모사전송교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A7.P2",
+   "gloss": "e 는 모사전송으로 하는 교부"
+  },
+  {
+   "name": "전자문서교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000001.A7.P2",
+   "gloss": "e 는 전자문서로 하는 교부"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "거소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A19",
+   "gloss": "x 는 y 의 거소"
+  },
+  {
+   "name": "외국일정지역거주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A4",
+   "gloss": "x 가 외국의 일정한 지역에 주소나 거소를 정하였다(d 는 그 정한 날)"
+  },
+  {
+   "name": "주소정한날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A4",
+   "gloss": "사건 d 는 x 가 외국 일정 지역에 주소나 거소를 정한 날이다"
+  },
+  {
+   "name": "거주또는체류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000001.A1",
+   "gloss": "y 가 장소 z 에 거주하거나 체류함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "등록자(x)",
+   "cond": "등록사항(i) ∧ 등록사항변경(x,i) ∧ 변경일(a,x)",
+   "act": "∃ e. 변경신고(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 지체없이(a,e)",
+   "tgt": "변경신고",
+   "tgt_class": "proceeding",
+   "obj": "등록사항",
+   "obj_class": "record",
+   "note": "기한 '30일 이내'를 지체없이 술어로 근사화; 기간 수치는 원문에 있으나 timely 기호로 표시 필요",
+   "id": "A8.N1",
+   "src": "L000001.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "c",
+    "t"
+   ],
+   "subject": "등록자(x)",
+   "cond": "90일초과체류(x,i) ∧ 국내거주의사(x) ∧ 귀국(i,x) ∧ 귀국일(t,x)",
+   "act": "∃ e c. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 신고사실(c,x) ∧ 90일이내(e,t)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "귀국신고",
+   "obj_class": "act",
+   "note": "상대방 y 는 재외동포청장; 역할 명시 위해 y 를 vars 에 추가 필요, 간소화를 위해 상대방은 재외동포청장(y) 로 암묵",
+   "id": "A9_2.N1",
+   "src": "L000001.A9_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "재외국민(y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 이중등록(e,y)",
+   "act": "⊥",
+   "tgt": "재외국민 등록",
+   "tgt_class": "record",
+   "obj": "재외국민등록",
+   "obj_class": "record",
+   "id": "A5.N1",
+   "src": "L000001.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "재외동포청장(x)",
+   "cond": "말소대상자(x,y) ∧ 사실조사(x)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 요청가능자료(c,y)",
+   "tgt": "자료",
+   "tgt_class": "record",
+   "obj": "말소 대상자에 대한 자료",
+   "obj_class": "record",
+   "note": "관계 기관의 장 상대방은 관계기관장(상대방) 으로 해석 가능",
+   "id": "A12.N1",
+   "src": "L000001.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "z",
+    "e"
+   ],
+   "subject": "관계기관장(z)",
+   "cond": "∃ c. 요청가능자료(c,z) ∧ 요청(e) ∧ 상대방(e,z)",
+   "act": "¬ ∃ d. 요청거부(d,e) ∧ 행위자(d,z)",
+   "exempt": "정당한이유(d)",
+   "tgt": "자료 제공 요청",
+   "tgt_class": "proceeding",
+   "obj": "자료",
+   "obj_class": "record",
+   "id": "A12.N2",
+   "src": "L000001.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "z"
+   ],
+   "subject": "등록자(x)",
+   "cond": "등록자(x) ∧ (재외동포청장(z) ∨ 등록공관장(z))",
+   "act": "∃ e. 등본교부신청(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,재외국민등록부등본)",
+   "tgt": "재외국민등록부 등본",
+   "tgt_class": "record",
+   "obj": "재외국민등록부 등본",
+   "obj_class": "record",
+   "note": "교부받을 수 있다 — 교부는 신청의 결과 사건으로 별도 규율하지 않음",
+   "id": "A7.N1",
+   "src": "L000001.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "등록자(x)",
+   "cond": "등록자(x) ∧ 등본교부신청(e) ∧ 행위자(e,x) ∧ 등본교부방식(c,e)",
+   "act": "∃ f. (문서교부(f) ∨ 모사전송교부(f) ∨ 전자문서교부(f)) ∧ 행위자(f,x) ∧ 내용(f,재외국민등록부등본) ∧ 대상(f,e)",
+   "tgt": "재외국민등록부 등본",
+   "tgt_class": "record",
+   "obj": "재외국민등록부 등본",
+   "obj_class": "record",
+   "note": "교부 주체는 원문에 명시되지 않아 교부 행위 주체를 등록자 x 로 둠",
+   "id": "A7.N2",
+   "src": "L000001.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "등록대상자(x)",
+   "cond": "외국일정지역거주(x,d) ∧ 주소정한날(x,d)",
+   "act": "∃ b. 등록공관(b) ∧ ∃ e. 등록(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 90일이내(e,d)",
+   "tgt": "등록",
+   "tgt_class": "proceeding",
+   "obj": "거소",
+   "obj_class": "record",
+   "note": "등록대상자는 법 제3조 정의어; 주소·거소 정한 날 d 를 조건에서 도입",
+   "id": "A4.N1",
+   "src": "L000001.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. (국민(y) ∧ ∃ z. 장소(z) ∧ 거주또는체류(y,z)) → ∃ e. 등록(e) ∧ 대상(e,y)",
+   "tgt": "외국에 거주하거나 체류하는 대한민국 국민",
+   "tgt_class": "person",
+   "obj": "재외국민",
+   "obj_class": "person",
+   "note": "목적 조항이나 등록 제도의 근거를 선언하는 형태이므로 constitutive로 옮김",
+   "id": "A1.N1",
+   "src": "L000001.A1"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A10",
+   "src": "L000001",
+   "as": "재외국민등록부",
+   "who": "재외국민등록부파일(x)",
+   "scope": {
+    "uids": [
+     "L000001.A6"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}
