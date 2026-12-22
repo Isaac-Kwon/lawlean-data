@@ -1,0 +1,2100 @@
+{
+ "law": "L000221",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "검진자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 검진(e) ∧ 행위자(e,x)",
+   "src": "L000221.A8",
+   "gloss": "x 는 제8조에 따른 검진을 하는 사람"
+  },
+  {
+   "name": "역학조사자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 역학조사(e) ∧ 행위자(e,x)",
+   "src": "L000221.A10",
+   "gloss": "x 는 제10조에 따른 역학조사를 하는 사람"
+  },
+  {
+   "name": "권한증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A11",
+   "gloss": "c 는 사람 x 의 권한을 나타내는 증표"
+  },
+  {
+   "name": "증표지님",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A11",
+   "gloss": "사람 x 가 증표 c 를 지니고 있음"
+  },
+  {
+   "name": "증표제시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000221.A11",
+   "gloss": "사건 e 에서 x 가 증표 c 를 관계인 y 에게 보여줌"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A11",
+   "gloss": "x 는 관계인"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "전문진료기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A13.P1",
+   "gloss": "x 는 후천성면역결핍증 예방·관리·감염인 보호지원 또는 치료를 위한 전문진료기관"
+  },
+  {
+   "name": "연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A13.P1",
+   "gloss": "x 는 후천성면역결핍증 예방·관리·감염인 보호지원 또는 치료를 위한 연구기관"
+  },
+  {
+   "name": "설치운영필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000221.A13.P1",
+   "phrase": "필요한",
+   "gloss": "시설 x 의 설치·운영이 목적상 필요함"
+  },
+  {
+   "name": "질병관리청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A13.P1",
+   "gloss": "x 는 질병관리청장"
+  },
+  {
+   "name": "설치운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000221.A13.P2",
+   "instrument": "대통령령",
+   "what": "전문진료기관 또는 연구기관의 설치 및 운영에 필요한 사항"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A22",
+   "gloss": "x 는 이 조의 각 호에 든 비용"
+  },
+  {
+   "name": "부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A22",
+   "gloss": "행위자 e 가 비용 x 를 부담한다"
+  },
+  {
+   "name": "보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A22",
+   "gloss": "행위자 e 가 비용 x 의 전부 또는 일부를 보조한다"
+  },
+  {
+   "name": "검진비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A22.I1",
+   "gloss": "x 는 제8조에 따른 검진 비용"
+  },
+  {
+   "name": "역학조사비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A22.I2",
+   "gloss": "x 는 제10조에 따른 역학조사 비용"
+  },
+  {
+   "name": "전문진료기관설치운영비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A22.I3",
+   "gloss": "x 는 제13조에 따른 전문진료기관 또는 연구기관의 설치ㆍ운영 비용"
+  },
+  {
+   "name": "전문진료비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A22.I4",
+   "gloss": "x 는 제13조에 따른 전문진료기관에서의 진료 비용"
+  },
+  {
+   "name": "생활보호비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A22.I5",
+   "gloss": "x 는 제20조에 따른 생활보호 비용"
+  },
+  {
+   "name": "위탁교육홍보비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A22.I6",
+   "gloss": "x 는 제23조제2항에 따라 위탁받은 단체 또는 기관의 예방 교육과 홍보 비용"
+  },
+  {
+   "name": "위탁시설비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A22.I7",
+   "gloss": "x 는 제23조제3항에 따라 위탁받은 단체 또는 기관의 요양시설 및 쉼터 설치ㆍ운영 비용"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 0,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "비용 부담의 방법(바에 따른 부담 방식)",
+   "src": "L000221.A22"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "검진받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A12",
+   "gloss": "x 가 사건 e 에서 검진(A8) 또는 역학조사(A10)를 받음"
+  },
+  {
+   "name": "역학조사받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A12",
+   "gloss": "x 가 사건 e 에서 역학조사(A10)를 받음"
+  },
+  {
+   "name": "검사결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A12",
+   "gloss": "c 는 사건 e 에서 검진 또는 역학조사의 결과"
+  },
+  {
+   "name": "증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A12",
+   "gloss": "c 는 결과를 나타내는 증명서"
+  },
+  {
+   "name": "발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A12",
+   "gloss": "사건 e 에서 증명서 c 를 발급함"
+  },
+  {
+   "name": "보건복지부령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "증명서 발급 방법과 절차",
+   "src": "L000221.A12"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "목적달성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A1",
+   "gloss": "x 는 이 법의 목적(국민건강의 보호에 이바지함)에 해당하는 상태이다"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "미성년자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "법정대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 y 의 법정대리인 (친권자·후견인 등 법률이 정한 대리인)"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "검진결과통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A8_2.P1",
+   "gloss": "c 는 검진 결과 통보 사건 e 의 내용 (검진 결과)"
+  },
+  {
+   "name": "공동생활자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P1",
+   "gloss": "x 는 군, 교정시설 등 공동생활을 하는 검진 대상자"
+  },
+  {
+   "name": "미성년심신취약자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P1",
+   "gloss": "x 는 미성년자, 심신미약자, 심신상실자 중 하나"
+  },
+  {
+   "name": "감염판정자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P2",
+   "gloss": "x 는 감염인으로 판정을 받은 사람"
+  },
+  {
+   "name": "비밀유지통보방법",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A8_2.P2",
+   "gloss": "e 는 면접통보 등 검진 결과 비밀이 유지되는 통보 방법"
+  },
+  {
+   "name": "검진결과서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P3",
+   "gloss": "x 는 후천성면역결핍증에 관한 검진결과서"
+  },
+  {
+   "name": "근로자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P3",
+   "gloss": "x 는 사업주에게 고용된 근로자"
+  },
+  {
+   "name": "사업주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P3",
+   "gloss": "x 는 근로자를 고용한 사업주"
+  },
+  {
+   "name": "검진대상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P1",
+   "gloss": "x 는 후천성면역결핍증 검진의 대상자"
+  },
+  {
+   "name": "검진수행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P1",
+   "gloss": "x 는 후천성면역결핍증에 관한 검진을 한 자"
+  },
+  {
+   "name": "기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8_2.P1",
+   "gloss": "x 는 해당 기관의 장"
+  },
+  {
+   "name": "법정대리",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000221.A8_2.P1",
+   "see": "민사소송법 L001700.A56",
+   "gloss": "y 는 x 의 법정대리인"
+  },
+  {
+   "name": "부양",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A974",
+   "gloss": "x 는 부양의무"
+  },
+  {
+   "name": "감염인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A2.I1",
+   "gloss": "x 는 인체면역결핍바이러스에 감염된 사람"
+  },
+  {
+   "name": "감염시킬우려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000221.A14.P1",
+   "phrase": "감염시킬 우려가 있다고 인정되는",
+   "gloss": "x 가 사람 y 에게 감염시킬 우려"
+  },
+  {
+   "name": "치료요양권고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A14",
+   "gloss": "기관 x 가 감염인 y 에게 전문진료기관 또는 요양시설에서 치료나 요양을 받도록 권고함"
+  },
+  {
+   "name": "요양시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A16",
+   "gloss": "x 는 제16조에 따른 감염인 요양 및 치료 시설"
+  },
+  {
+   "name": "예방치료기술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A17_2",
+   "gloss": "x 는 후천성면역결핍증의 예방과 치료를 위한 의약품 또는 기술이다"
+  },
+  {
+   "name": "노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A17_2.P1",
+   "gloss": "x 가 e 의 방식으로 의약품 및 기술 확보에 힘쓴다"
+  },
+  {
+   "name": "확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A17_2.P1",
+   "gloss": "x 가 y 를 확보하도록 한다"
+  },
+  {
+   "name": "연구사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A17_2.P2",
+   "gloss": "y 는 의약품 및 기술 확보를 위한 연구 사업이다"
+  },
+  {
+   "name": "지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000221.A17_2.P2",
+   "gloss": "x 가 y 에 대해 z 를 지원한다"
+  },
+  {
+   "name": "노력하는의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A17_2.P1",
+   "gloss": "x 는 노력하여야 할 의무를 진다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "정기검진대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P1",
+   "gloss": "x 는 제8조제1항의 정기검진을 받아야 하는 사람(종사자)"
+  },
+  {
+   "name": "정기검진업소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P1",
+   "gloss": "x 는 정기검진을 받아야 하는 종사자가 있는 업소"
+  },
+  {
+   "name": "감염인종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A18.P1",
+   "gloss": "x 가 업소 y 에 종사하고 있다"
+  },
+  {
+   "name": "경영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A18.P2",
+   "gloss": "x 가 업소 y 를 경영한다"
+  },
+  {
+   "name": "검진수검",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A18.P2",
+   "gloss": "x 는 검진을 받았다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "양벌대상행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A28",
+   "gloss": "x 가 y 의 업무에 관하여 제26조 또는 제27조의 위반행위를 함"
+  },
+  {
+   "name": "벌금형부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A28",
+   "gloss": "x 에게 해당 조문의 벌금형을 과함"
+  },
+  {
+   "name": "양벌대상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A28",
+   "gloss": "x 는 법인의 대표자 또는 법인·개인의 대리인·사용인·그 밖의 종업원"
+  },
+  {
+   "name": "상당주의감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A28",
+   "gloss": "x 가 y 의 위반행위 방지를 위해 업무에 관하여 상당한 주의와 감독을 다함"
+  },
+  {
+   "name": "위반행위25",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A25",
+   "gloss": "x 가 제25조제1호 위반행위를 함"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "배우자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 배우자"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "수시검진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P1",
+   "gloss": "x 에 대해 수시검진이 이루어짐"
+  },
+  {
+   "name": "정기검진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P1",
+   "gloss": "x 에 대해 정기검진이 이루어짐"
+  },
+  {
+   "name": "공중접촉업소종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P1",
+   "gloss": "x 는 공중과 접촉이 많은 업소에 종사하는 사람"
+  },
+  {
+   "name": "검진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A8.P2",
+   "gloss": "사건 e 로 개인 y 에 대해 후천성면역결핍증 검진을 함"
+  },
+  {
+   "name": "감염의심자",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000221.A8.P2",
+   "phrase": "충분한 사유",
+   "gloss": "x 는 후천성면역결핍증에 감염되었다고 판단되는 충분한 사유가 있는 사람"
+  },
+  {
+   "name": "감염위험환경자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P2",
+   "gloss": "x 는 감염되기 쉬운 환경에 있는 사람"
+  },
+  {
+   "name": "감염인배우자성접촉자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P2.I1",
+   "gloss": "x 는 감염인의 배우자 또는 성 접촉자"
+  },
+  {
+   "name": "예방검진필요자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P2.I2",
+   "gloss": "x 는 예방을 위하여 검진이 필요하다고 질병관리청장이 인정한 사람"
+  },
+  {
+   "name": "해외입국외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P3",
+   "gloss": "x 는 해외에서 입국하는 외국인"
+  },
+  {
+   "name": "장기체류자",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000221.A8.P3",
+   "instrument": "대통령령",
+   "what": "장기체류자의 범위",
+   "gloss": "x 는 대통령령으로 정하는 장기체류자"
+  },
+  {
+   "name": "음성확인서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A8.P3",
+   "gloss": "문서 d 는 사람 x 가 입국 전 1개월 이내 발급받은 후천성면역결핍증 음성확인서"
+  },
+  {
+   "name": "입국전1개월이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P3",
+   "gloss": "문서 d 의 발급이 입국 전 1개월 이내"
+  },
+  {
+   "name": "음성확인서제시불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P3",
+   "gloss": "x 가 음성확인서를 보여주지 못함"
+  },
+  {
+   "name": "입국후72시간이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P3",
+   "gloss": "검진이 입국 후 72시간 이내에 이루어짐"
+  },
+  {
+   "name": "보여줌",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000221.A8.P3",
+   "gloss": "사건 e 에서 x 가 y 에게 d 를 보여줌"
+  },
+  {
+   "name": "사실알림",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000221.A8.P4",
+   "gloss": "사건 e 에서 x 가 y 에게 사실 c 를 알림"
+  },
+  {
+   "name": "익명검진사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P4",
+   "gloss": "c 는 이름 등을 밝히지 않고 검진받을 수 있다는 사실"
+  },
+  {
+   "name": "익명검진신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A8.P4",
+   "gloss": "사람 y 가 익명검진을 신청함"
+  },
+  {
+   "name": "검진선행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A8.P4",
+   "gloss": "사건 a 가 검진 e 보다 앞섬"
+  },
+  {
+   "name": "감염인검출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P5",
+   "gloss": "검진 결과 x 가 감염인으로 밝혀짐"
+  },
+  {
+   "name": "신고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000221.A8.P5",
+   "gloss": "사건 e 에서 x 가 y 에게 신고함"
+  },
+  {
+   "name": "보건소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P5",
+   "gloss": "x 는 관할 보건소장"
+  },
+  {
+   "name": "익명관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A8.P5",
+   "gloss": "사건 e 에서 정보 i 를 익명으로 관리함"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P1",
+   "gloss": "x 는 시ㆍ도지사"
+  },
+  {
+   "name": "시군구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P1",
+   "gloss": "x 는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "보건복지부령",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000221.A8.P5",
+   "instrument": "보건복지부령",
+   "what": "신고 방법과 절차",
+   "gloss": "보건복지부령으로 정하는 바"
+  },
+  {
+   "name": "감염인정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A8.P5",
+   "gloss": "i 는 감염인의 정보"
+  },
+  {
+   "name": "역학조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A10",
+   "gloss": "c 는 사건 k 에 대해 주체 x 가 하는 역학조사 (검진·전파 경로 파악 등)"
+  },
+  {
+   "name": "시장군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A10",
+   "gloss": "x 는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "쉼터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A16.P1",
+   "gloss": "x 는 감염인에 대한 정보 제공, 상담 및 자활 등을 위한 시설이다"
+  },
+  {
+   "name": "설치운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A16.P1",
+   "gloss": "e 는 x 가 시설을 설치ㆍ운영하는 행위이다"
+  },
+  {
+   "name": "보건복지부령필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "요양시설 및 쉼터의 설치ㆍ운영에 필요한 사항",
+   "src": "L000221.A16.P2"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "혈액",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000221.A9.P1",
+   "see": "L001784.A2.I1",
+   "gloss": "x 는 인체에서 채혈한 혈구 및 혈장"
+  },
+  {
+   "name": "혈액원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000221.A9.P1",
+   "see": "L001784.A2.I3",
+   "gloss": "x 는 혈액관리업무를 수행하기 위하여 허가를 받은 자"
+  },
+  {
+   "name": "혈액제제",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000221.A9.P1",
+   "see": "L001784.A2.I8",
+   "gloss": "x 는 혈액을 원료로 제조한 의약품"
+  },
+  {
+   "name": "수입자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P1",
+   "gloss": "x 는 혈액이나 혈액제제를 수입하는 자"
+  },
+  {
+   "name": "수입혈액제제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P1",
+   "gloss": "x 는 수입한 혈액제제"
+  },
+  {
+   "name": "감염여부검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A9.P1",
+   "gloss": "e 는 대상 y 에 대하여 인체면역결핍바이러스 감염 여부를 검사한 사건"
+  },
+  {
+   "name": "감염없음증명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P1",
+   "gloss": "x 에 대해 수출국가의 감염 없음 증명서류가 첨부되어 있다"
+  },
+  {
+   "name": "검사불요인정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P1",
+   "gloss": "질병관리청장이 x 의 검사가 필요 없다고 인정하였다"
+  },
+  {
+   "name": "의사또는의료기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P2",
+   "gloss": "x 는 의사 또는 의료기관"
+  },
+  {
+   "name": "이식행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P2.I1",
+   "gloss": "e 는 장기·조직의 이식 행위"
+  },
+  {
+   "name": "정액제공행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P2.I2",
+   "gloss": "e 는 정액 제공 행위"
+  },
+  {
+   "name": "매개체사용행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P2.I3",
+   "gloss": "e 는 인체면역결핍바이러스 감염 위험이 있는 매개체의 사용 행위"
+  },
+  {
+   "name": "매개체",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 매개체사용행위(e) ∧ 대상(e,x)",
+   "src": "L000221.A9.P2.I3",
+   "gloss": "감염 위험이 있는 매개체"
+  },
+  {
+   "name": "감염",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A9.P3",
+   "gloss": "x 는 인체면역결핍바이러스에 감염된 것으로 나타났다"
+  },
+  {
+   "name": "유통판매사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A9.P3",
+   "gloss": "e 는 x 를 유통·판매하거나 사용하는 행위"
+  },
+  {
+   "name": "검사받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A9.P3",
+   "gloss": "y 가 x 에 대하여 제1항·제2항의 검사를 받았다"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "질병관리청장권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A23.P1",
+   "gloss": "c 는 이 법에 따른 질병관리청장의 권한이다"
+  },
+  {
+   "name": "권한일부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A23.P1",
+   "gloss": "c 는 질병관리청장 권한의 일부이다"
+  },
+  {
+   "name": "국립검역소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A23.P1",
+   "gloss": "x 는 국립검역소장"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A23.P2",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "예방교육홍보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A23.P2",
+   "gloss": "c 는 제3조제1항에 따른 예방을 위한 교육과 홍보이다"
+  },
+  {
+   "name": "민간단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A23.P2",
+   "gloss": "x 는 민간단체"
+  },
+  {
+   "name": "관계전문기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A23.P2",
+   "gloss": "x 는 관계 전문기관"
+  },
+  {
+   "name": "요양시설쉼터",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000221.A16.P1",
+   "params": [
+    "c"
+   ],
+   "def": "요양시설(c) ∨ 쉼터(c)",
+   "gloss": "c 는 요양시설 또는 쉼터"
+  },
+  {
+   "name": "위임대상",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000221.A23.P1",
+   "instrument": "대통령령",
+   "what": "질병관리청장 권한 일부의 위임 방법·범위"
+  },
+  {
+   "name": "위탁방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000221.A23.P2",
+   "instrument": "대통령령",
+   "what": "교육·홍보 위탁의 방법"
+  },
+  {
+   "name": "위탁방법운영",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000221.A23.P3",
+   "instrument": "대통령령",
+   "what": "요양시설·쉼터 설치·운영 위탁의 방법"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "c 는 감염인에 대하여 업무상 알게 된 비밀"
+  },
+  {
+   "name": "업무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "x 가 업무상 정보 c 를 알게 됨"
+  },
+  {
+   "name": "감염인비밀",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "정보 c 가 감염인 y 에 관한 비밀이다"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "사건 e 에서 x 가 비밀 c 를 제3자에게 누설함"
+  },
+  {
+   "name": "사무종사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "x 가 국가 또는 지방자치단체에서 후천성면역결핍증 예방·관리 및 감염인 보호·지원 사무에 종사함"
+  },
+  {
+   "name": "진료참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "x 가 감염인 y 의 진단·검안·진료 또는 간호에 참여함"
+  },
+  {
+   "name": "기록관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "x 가 감염인 y 에 관한 기록을 유지·관리함"
+  },
+  {
+   "name": "법령정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "이 법, 이 법에 따른 명령 또는 다른 법령이 누설을 허용하도록 정한 경우"
+  },
+  {
+   "name": "본인동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "본인 y 가 누설 e 에 동의함"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "치료권고불이행",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000221.A15.P1",
+   "gloss": "x 는 제14조에 따른 치료 권고에 따르지 아니한 감염인이다",
+   "phrase": "치료 권고에 따르지 아니하는"
+  },
+  {
+   "name": "다른사람감염우려높음",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000221.A15.P1",
+   "gloss": "x 는 주의 능력과 주위 환경 등으로 보아 감염인 i 가 다른 사람에게 감염시킬 우려가 높다고 인정한다",
+   "phrase": "다른 사람에게 감염시킬 우려가 높다고 인정되는"
+  },
+  {
+   "name": "치료보호조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A15.P1",
+   "gloss": "c 는 감염인 i 에 대한 치료 및 보호조치이다"
+  },
+  {
+   "name": "강제집행",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000221.A15.P1",
+   "gloss": "사건 e 는 주체 x 가 감염인 i 에 대하여 조치를 강제로 집행하는 행위이다"
+  },
+  {
+   "name": "집행권한증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A15.P2",
+   "gloss": "c 는 집행하는 사람의 권한을 나타내는 증표이다"
+  },
+  {
+   "name": "집행자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A15.P2",
+   "gloss": "y 는 강제 집행 e 를 집행하는 사람이다"
+  },
+  {
+   "name": "제1항강제경우",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A15.P2",
+   "gloss": "사건 e 는 제1항에 따른 강제 집행이다"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "비밀누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A7",
+   "gloss": "x 가 사건 e 로 감염인에 대하여 업무상 알게 된 비밀 c 를 누설한다"
+  },
+  {
+   "name": "검사미실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A9",
+   "gloss": "x 가 사건 i 에 대하여 법정 감염 여부 검사를 하지 아니하였다"
+  },
+  {
+   "name": "업소종사강요",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000221.A18.P2",
+   "gloss": "x 가 사람 y 를 업소 b 에 종사하도록 하였다"
+  },
+  {
+   "name": "업소경영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A8.P1",
+   "gloss": "x 가 업소 b 를 경영한다"
+  },
+  {
+   "name": "검진미수검",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A18.P2",
+   "gloss": "y 는 검진을 받지 아니한 사람"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "협조요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A21.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 협조를 요구함"
+  },
+  {
+   "name": "관계기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A21.P1",
+   "gloss": "x 는 관계 기관의 장"
+  },
+  {
+   "name": "예방관리보호지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A21.P1",
+   "gloss": "e 는 후천성면역결핍증의 예방·관리와 감염인의 보호·지원에 관한 사안"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000221.A21.P2",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "협조요구받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A21.P2",
+   "gloss": "y 가 사건 e 의 요구를 받음"
+  },
+  {
+   "name": "협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A21.P2",
+   "gloss": "사건 a 에서 y 가 요구에 협조함"
+  },
+  {
+   "name": "징역형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000221.A25",
+   "gloss": "x 에게 3년 이하의 징역형을 처한다"
+  },
+  {
+   "name": "위반제9조3항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000221.A25.I1",
+   "gloss": "x 가 제9조제3항을 위반함 (i 는 혈액·수입혈액제제·장기·조직·정액·매개체 중 하나)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "y"
+   ],
+   "subject": "검진자(x) ∨ 역학조사자(x)",
+   "cond": "권한증표(c,x) ∧ 증표지님(x,c)",
+   "act": "∃ e. 증표제시(e,x,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ ∀ y. 관계인(y) → 상대방(e,y)",
+   "tgt": "증표",
+   "tgt_class": "record",
+   "obj": "증표",
+   "obj_class": "record",
+   "note": "제8조·제10조 행위 주체 x 를 검진자/역학조사자 술어로 묶음; 관계인 y 는 보여주는 상대방. 원문 '보여주어야 한다'의 조건 시점은 원문에 명시되지 않아 지니고 있는 상태를 전제로 함",
+   "id": "A11.N1",
+   "src": "L000221.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "질병관리청장(x)",
+   "cond": "전문진료기관(f) ∨ 연구기관(f)",
+   "act": "∃ e. 설치운영(e) ∧ 행위자(e,x) ∧ 대상(e,f) ∧ 설치운영필요(e,f)",
+   "tgt": "전문진료기관 또는 연구기관",
+   "tgt_class": "body",
+   "obj": "전문진료기관 또는 연구기관",
+   "obj_class": "body",
+   "note": "설치운영 술어는 행위 사건을 나타내는 암묵 술어로 취급; 목적 조건은 설치운영필요 ot 로 표시",
+   "id": "A13.N1",
+   "src": "L000221.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "비용(x) ∧ (검진비용(x) ∨ 역학조사비용(x) ∨ 전문진료기관설치운영비용(x) ∨ 전문진료비용(x) ∨ 생활보호비용(x) ∨ 위탁교육홍보비용(x) ∨ 위탁시설비용(x))",
+   "act": "∃ e. (부담(e) ∧ 행위자(e,국가) ∨ 부담(e) ∧ 행위자(e,지방자치단체)) ∧ 대상(e,x) ∨ ∃ e. (보조(e) ∧ 행위자(e,국가) ∨ 보조(e) ∧ 행위자(e,지방자치단체)) ∧ 대상(e,x)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "note": "위임사항(대통령령으로 정하는 바에 따른 부담 방식)은 delegated 기호로 분리. 각 호의 비용 항목은 참조 조문 ID 기준으로 분류.",
+   "id": "A22.N1",
+   "src": "L000221.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "행정주체(x)",
+   "cond": "∃ e. 검진받음(e,x) ∨ 역학조사받음(e,x)",
+   "act": "∃ e c. 발급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 증명서(c) ∧ 검사결과(c,e) ∧ 보건복지부령정함(e)",
+   "tgt": "증명서",
+   "tgt_class": "record",
+   "obj": "검진 결과",
+   "obj_class": "record",
+   "note": "상대방 y 는 사람(x 를 검진받은 사람으로 한정); 행정주체는 원문 주체 명시 없음으로 보완 필요",
+   "id": "A12.N1",
+   "src": "L000221.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적달성(x)",
+   "tgt": "국민건강의 보호",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "선언적 목적 규정으로 규범이 아니며 행위 주체 없음",
+   "id": "A1.N1",
+   "src": "L000221.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "i",
+    "e"
+   ],
+   "subject": "검진수행자(x)",
+   "cond": "검진대상자(i) ∧ 검진결과통보(k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "act": "∀ y. (사람(y) ∧ y ≠ i) → ¬ ∃ e2. 상대방(e2,y) ∧ 행위자(e2,x) ∧ 내용(e2,k)",
+   "tgt": "검진 결과",
+   "tgt_class": "record",
+   "obj": "검진 결과",
+   "obj_class": "record",
+   "exempt": "공동생활자(i) ∨ 미성년심신취약자(i)",
+   "id": "A8_2.N1",
+   "src": "L000221.A8_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "검진수행자(x)",
+   "cond": "∃ k. 검진결과통보(k) ∧ 행위자(e,x)",
+   "act": "∀ y. 감염판정자(y) → ∃ e2. 통보방법(e2) ∧ 비밀유지통보방법(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y)",
+   "tgt": "감염인 통보",
+   "tgt_class": "proceeding",
+   "obj": "검진 결과",
+   "obj_class": "record",
+   "id": "A8_2.N2",
+   "src": "L000221.A8_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사업주(x)",
+   "cond": "근로자(y)",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,z) ∧ 검진결과서(z)",
+   "tgt": "검진결과서",
+   "tgt_class": "record",
+   "obj": "검진결과서",
+   "obj_class": "record",
+   "id": "A8_2.N3",
+   "src": "L000221.A8_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "f"
+   ],
+   "subject": "질병관리청장(x) ∨ 시도지사(x) ∨ 시장군수구청장(x)",
+   "cond": "감염인(y) ∧ (∃ p. 감염시킬우려(p,y)) ∧ (전문진료기관(f) ∨ 요양시설(f))",
+   "act": "치료요양권고(x,y) ∧ 대상(x,f)",
+   "tgt": "감염인",
+   "tgt_class": "person",
+   "obj": "치료 또는 요양",
+   "obj_class": "act",
+   "note": "각 호(검진결과 감염인 판명자, 감염 우려 감염인, 생계유지 능력 없고 부양·보호 받지 않는 감염인)는 cond 의 다른 분해를 위해 ot 술어로 처리 가능하나 여기서는 단일 조건으로 압축함",
+   "id": "A14.N1",
+   "src": "L000221.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "질병관리청장(x)",
+   "cond": "예방치료기술(i)",
+   "act": "∃ e. 노력(e,x) ∧ 확보(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "의약품 및 기술",
+   "tgt_class": "act",
+   "obj": "후천성면역결핍증",
+   "obj_class": "act",
+   "note": "노력하여야 한다: 결과 보장이 아닌 노력 의무",
+   "id": "A17_2.N1",
+   "src": "L000221.A17_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "질병관리청장(x)",
+   "cond": "연구사업(y) ∧ 확보목적(y,i) ∧ 예방치료기술(i)",
+   "act": "∃ e. 지원(e,x,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "연구 사업",
+   "tgt_class": "proceeding",
+   "obj": "의약품 및 기술 확보",
+   "obj_class": "act",
+   "note": "제1항에 따른 확보를 목적으로 하는 연구 사업에 한정",
+   "id": "A17_2.N2",
+   "src": "L000221.A17_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "감염인(x)",
+   "cond": "정기검진업소(b) ∧ 정기검진대상(x)",
+   "act": "¬ 감염인종사(x,b)",
+   "tgt": "업소 종사",
+   "tgt_class": "act",
+   "obj": "감염인",
+   "obj_class": "personal_data",
+   "note": "제8조제1항 참조의 해소로 정기검진업소·정기검진대상을 조건에 둠",
+   "id": "A18.N1",
+   "src": "L000221.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "y",
+    "b"
+   ],
+   "subject": "경영(y,b)",
+   "cond": "정기검진업소(b)",
+   "act": "∀ x. (감염인(x) ∨ (사람(x) ∧ ¬ 검진수검(x))) → ¬ 종사하게함(y,x,b)",
+   "tgt": "종사하게 함",
+   "tgt_class": "act",
+   "obj": "감염인",
+   "obj_class": "personal_data",
+   "note": "'검진을 받지 아니한 사람'을 사람(x) ∧ ¬검진수검(x)로 옮김; 종사하게함은 개인 어휘로 선언 필요",
+   "id": "A18.N2",
+   "src": "L000221.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "양벌대상자(x)",
+   "cond": "양벌대상행위(z,y) ∧ 행위자(z,x)",
+   "act": "벌금형부과(y)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "법인 또는 개인",
+   "obj_class": "body",
+   "exempt": "상당주의감독(y,z)",
+   "note": "양벌규정: 행위자 처벌 외에 법인 또는 개인에게 벌금형을 과함; 단서 면책",
+   "id": "A28.N1",
+   "src": "L000221.A28"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "양벌대상자(x)",
+   "cond": "위반행위25(z,y) ∧ 행위자(z,x)",
+   "act": "벌금부과(y)",
+   "tgt": "벌금",
+   "tgt_class": "money",
+   "obj": "법인 또는 개인",
+   "obj_class": "body",
+   "exempt": "상당주의감독(y,z)",
+   "note": "제25조제1호 위반 시 법인 또는 개인을 3천만원 이하의 벌금에 처함; 단서 면책",
+   "id": "A28.N2",
+   "src": "L000221.A28"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "질병관리청장(x) ∨ 시도지사(x) ∨ 시군구청장(x)",
+   "cond": "공중접촉업소종사자(y)",
+   "act": "∃ e. 검진(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ (정기검진(y) ∨ 수시검진(y))",
+   "tgt": "정기검진 또는 수시검진",
+   "tgt_class": "act",
+   "obj": "검진",
+   "obj_class": "act",
+   "id": "A8.N1",
+   "src": "L000221.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "질병관리청장(x) ∨ 시도지사(x) ∨ 시군구청장(x)",
+   "cond": "(감염의심자(y) ∨ 감염위험환경자(y)) ∧ (감염인배우자성접촉자(y) ∨ 예방검진필요자(y))",
+   "act": "∃ e. 검진(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "후천성면역결핍증 검진",
+   "tgt_class": "act",
+   "obj": "검진",
+   "obj_class": "act",
+   "id": "A8.N2",
+   "src": "L000221.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "해외입국외국인(x) ∧ 장기체류자(x)",
+   "cond": "음성확인서(d,x) ∧ 입국전1개월이내(d)",
+   "act": "∃ e. 보여줌(e,x,d) ∧ 행위자(e,x) ∧ ∃ y. 질병관리청장(y) ∧ 상대방(e,y)",
+   "tgt": "음성확인서",
+   "tgt_class": "record",
+   "obj": "음성확인서",
+   "obj_class": "record",
+   "id": "A8.N3",
+   "src": "L000221.A8.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "해외입국외국인(x) ∧ 장기체류자(x)",
+   "cond": "음성확인서제시불능(x)",
+   "act": "∃ e. 검진(e) ∧ 대상(e,x) ∧ 입국후72시간이내(e)",
+   "tgt": "검진",
+   "tgt_class": "act",
+   "obj": "검진",
+   "obj_class": "act",
+   "id": "A8.N4",
+   "src": "L000221.A8.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "∃ e0. 검진(e0) ∧ 행위자(e0,x)",
+   "cond": "익명검진사실(c)",
+   "act": "∀ y. 검진대상자(y) → ∃ e. 사실알림(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 검진선행(e,e0)",
+   "tgt": "익명검진 사실",
+   "tgt_class": "record",
+   "obj": "검진",
+   "obj_class": "act",
+   "id": "A8.N5",
+   "src": "L000221.A8.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "∃ e0. 검진(e0) ∧ 행위자(e0,x)",
+   "cond": "익명검진신청(e0,y)",
+   "act": "∃ e. 검진(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "익명검진",
+   "tgt_class": "act",
+   "obj": "검진",
+   "obj_class": "act",
+   "id": "A8.N6",
+   "src": "L000221.A8.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "∃ e0. 검진(e0) ∧ 행위자(e0,x)",
+   "cond": "감염인검출(y)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 보건소장(z) ∧ 내용(e,y) ∧ 보건복지부령(e)",
+   "tgt": "감염인 정보 신고",
+   "tgt_class": "record",
+   "obj": "감염인",
+   "obj_class": "personal_data",
+   "note": "보건복지부령 위임 방법",
+   "id": "A8.N7",
+   "src": "L000221.A8.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "∃ e. 신고(e) ∧ 행위자(e,x)",
+   "cond": "감염인정보(i)",
+   "act": "∃ e2. 익명관리(e2,i) ∧ 행위자(e2,x)",
+   "tgt": "감염인 정보",
+   "tgt_class": "personal_data",
+   "obj": "감염인",
+   "obj_class": "personal_data",
+   "id": "A8.N8",
+   "src": "L000221.A8.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "(질병관리청장(x) ∨ 시도지사(x) ∨ 시장군수구청장(x))",
+   "cond": "(감염인(y) ∨ 감염의심자(y)) ∧ 대상(k,y)",
+   "act": "∃ e. 역학조사(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,k)",
+   "tgt": "감염인 및 감염 의심자",
+   "tgt_class": "person",
+   "obj": "역학조사",
+   "obj_class": "measure",
+   "note": "검진이나 전파 경로 파악 등을 위한 역학조사; 권한 규범(power)으로 분류",
+   "id": "A10.N1",
+   "src": "L000221.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "질병관리청장(x) ∨ 시도지사(x)",
+   "cond": "요양시설(s) ∨ 쉼터(s)",
+   "act": "∃ e. 설치운영(e,x) ∧ 대상(e,s)",
+   "tgt": "요양시설 및 쉼터",
+   "tgt_class": "record",
+   "obj": "요양시설",
+   "obj_class": "measure",
+   "note": "주체는 질병관리청장 또는 시ㆍ도지사 중 하나이며, 설치와 운영 중 어느 하나만 해도 허용되는지는 원문이 명시하지 않음. 대상은 요양시설과 쉼터 두 가지를 포괄",
+   "id": "A16.N1",
+   "src": "L000221.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "수입자(x)",
+   "cond": "(혈액원(i) ∨ 수입혈액제제(i)) ∧ 수입자(x)",
+   "act": "∃ e. 감염여부검사(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 보건복지부령(e)",
+   "exempt": "수입혈액제제(i) ∧ 감염없음증명(i) ∧ 검사불요인정(i)",
+   "tgt": "인체면역결핍바이러스 감염 여부",
+   "tgt_class": "record",
+   "obj": "혈액",
+   "obj_class": "personal_data",
+   "note": "대상 선택(혈액원 채혈 혈액 또는 수입 혈액제제)은 cond 에 흡수",
+   "id": "A9.N2",
+   "src": "L000221.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "의사또는의료기관(x)",
+   "cond": "∃ e. (이식행위(e) ∨ 정액제공행위(e) ∨ 매개체사용행위(e)) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "act": "∃ f. 감염여부검사(f,k) ∧ 행위자(f,x) ∧ 보건복지부령(f) ∧ 선행(f,e)",
+   "tgt": "인체면역결핍바이러스 감염 여부",
+   "tgt_class": "record",
+   "obj": "장기",
+   "obj_class": "record",
+   "note": "행위 전 검사 의무; 주체가 개별인지 선택적인지 원문에 명시 없음",
+   "id": "A9.N3",
+   "src": "L000221.A9.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "e",
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "(혈액(x) ∨ 수입혈액제제(x) ∨ 장기(x) ∨ 조직(x) ∨ 정액(x) ∨ 매개체(x)) ∧ (감염(x) ∨ ¬(∃ f. 검사받음(f,x)))",
+   "act": "유통판매사용(e,x) ∧ 행위자(e,y)",
+   "tgt": "혈액·수입혈액제제·장기·조직·정액·매개체",
+   "tgt_class": "act",
+   "obj": "혈액",
+   "obj_class": "personal_data",
+   "note": "제1항·제2항 검사를 받지 아니하거나 감염으로 나타난 대상의 유통·판매·사용 금지; 장기·조직·정액은 정의되지 않은 일반 명사",
+   "id": "A9.N4",
+   "src": "L000221.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "e"
+   ],
+   "subject": "질병관리청장(x)",
+   "cond": "질병관리청장권한(c,x) ∧ 권한일부(c,c) ∧ 위임대상(c,x)",
+   "act": "∃ e. ∃ y. 국립검역소장(y) ∧ 대상(e,c) ∧ 상대방(e,y) ∧ 행위자(e,x)",
+   "tgt": "질병관리청장 권한의 일부",
+   "tgt_class": "right",
+   "obj": "질병관리청장 권한",
+   "obj_class": "right",
+   "alt": "∃ e. ∃ y. 시도지사(y) ∧ 대상(e,c) ∧ 상대방(e,y) ∧ 행위자(e,x)",
+   "note": "시ㆍ도지사 또는 국립검역소장 중 하나에 위임 (선택적); 위임대상 기호는 대통령령 위임 내용을 가리킴",
+   "id": "A23.N1",
+   "src": "L000221.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "e"
+   ],
+   "subject": "(질병관리청장(x) ∨ 지방자치단체장(x))",
+   "cond": "예방교육홍보(c,c) ∧ 위탁방법(c,x)",
+   "act": "∃ e. ∃ y. (민간단체(y) ∨ 관계전문기관(y)) ∧ 대상(e,c) ∧ 상대방(e,y) ∧ 행위자(e,x)",
+   "tgt": "예방을 위한 교육과 홍보",
+   "tgt_class": "act",
+   "obj": "예방을 위한 교육과 홍보",
+   "obj_class": "act",
+   "note": "주체는 질병관리청장 또는 지방자치단체의 장 (선택적 주체); 제3조제1항 참조",
+   "id": "A23.N2",
+   "src": "L000221.A23.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "e"
+   ],
+   "subject": "(질병관리청장(x) ∨ 시도지사(x))",
+   "cond": "요양시설쉼터(c) ∧ 설치운영(c,c) ∧ 위탁방법운영(c,x)",
+   "act": "∃ e. ∃ y. (민간단체(y) ∨ 관계전문기관(y)) ∧ 대상(e,c) ∧ 상대방(e,y) ∧ 행위자(e,x)",
+   "tgt": "요양시설 및 쉼터의 설치ㆍ운영",
+   "tgt_class": "act",
+   "obj": "요양시설 및 쉼터의 설치ㆍ운영",
+   "obj_class": "act",
+   "note": "주체는 질병관리청장 또는 시ㆍ도지사 (선택적 주체, 각자 또는 한 명 — 원문 미확정)",
+   "id": "A23.N3",
+   "src": "L000221.A23.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "y"
+   ],
+   "subject": "사무종사(x) ∨ (∃ z. 진료참여(x,z)) ∨ (∃ w. 기록관리(x,w))",
+   "cond": "비밀(c) ∧ 감염인비밀(c,y) ∧ 업무상알게됨(x,c) ∧ 누설(e,x,c)",
+   "act": "⊥",
+   "tgt": "비밀",
+   "tgt_class": "personal_data",
+   "obj": "비밀",
+   "obj_class": "personal_data",
+   "exempt": "법령정함(e) ∨ 본인동의(e,y)",
+   "note": "주체 세 호의 선언을 ∨로 묶음. 재직·퇴직 무관(시간 조건 없음). 진료참여·기록관리의 대상 감염인을 ∃로 묶음",
+   "id": "A7.N1",
+   "src": "L000221.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "c"
+   ],
+   "subject": "질병관리청장(x) ∨ 특별자치시장등(x)",
+   "cond": "감염인(i) ∧ 치료권고불이행(i) ∧ 다른사람감염우려높음(x,i)",
+   "act": "∃ e c. 강제집행(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 치료보호조치(c,i)",
+   "tgt": "치료 및 보호조치",
+   "tgt_class": "measure",
+   "obj": "감염인",
+   "obj_class": "personal_data",
+   "id": "A15.N1",
+   "src": "L000221.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "c"
+   ],
+   "subject": "집행자(x,e)",
+   "cond": "제1항강제경우(e) ∧ 강제집행(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 집행권한증표(c)",
+   "act": "∀ y. 관계인(y) → ∃ f. 보여줌(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 내용(f,c)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "강제 집행",
+   "obj_class": "act",
+   "id": "A15.N2",
+   "src": "L000221.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "질병관리청장(x)",
+   "cond": "예방관리보호지원(e)",
+   "act": "∃ q. 협조요구(q) ∧ 행위자(q,x) ∧ 상대방(q,y) ∧ 내용(q,e) ∧ 관계기관장(y)",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "협조",
+   "obj_class": "act",
+   "note": "요구할 수 있다 — 재량적 권한",
+   "id": "A21.N1",
+   "src": "L000221.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "a"
+   ],
+   "subject": "관계기관장(y)",
+   "cond": "∃ q. 협조요구받음(q,y) ∧ 내용(q,e) ∧ 예방관리보호지원(e)",
+   "act": "∃ a. 협조(a,y) ∧ 대상(a,e)",
+   "tgt": "요구",
+   "tgt_class": "proceeding",
+   "obj": "협조",
+   "obj_class": "act",
+   "exempt": "∃ b. 정당한사유(b) ∧ 거부(b,y)",
+   "note": "제2항 본문 '적극적으로 협조하여야 한다'를 의무로 읽고, 거부 금지는 정당한사유 단서로 처리함",
+   "id": "A21.N2",
+   "src": "L000221.A21.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A26.I1",
+   "src": "L000221.A26.I1",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ e c. 비밀누설(e,c) ∧ 행위자(e,x) ∧ 비밀(c)",
+   "trigger": "∃ e c. 비밀누설(e,c) ∧ 행위자(e,x) ∧ 비밀(c)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3
+    }
+   ]
+  },
+  {
+   "id": "A26.I1-벌금",
+   "src": "L000221.A26.I1",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ e c. 비밀누설(e,c) ∧ 행위자(e,x) ∧ 비밀(c)",
+   "trigger": "∃ e c. 비밀누설(e,c) ∧ 행위자(e,x) ∧ 비밀(c)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A26.I2",
+   "src": "L000221.A26.I2",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "@breach[A9.N1](x,i,k,a)",
+   "trigger": "@breach[A9.N1](x,i,k,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3
+    }
+   ]
+  },
+  {
+   "id": "A26.I2-벌금",
+   "src": "L000221.A26.I2",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "@breach[A9.N1](x,i,k,a)",
+   "trigger": "@breach[A9.N1](x,i,k,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A26.I3",
+   "src": "L000221.A26.I3",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ y b. 감염인(y) ∧ 업소경영(x,b) ∧ 업소종사강요(x,y,b)",
+   "trigger": "∃ y b. 감염인(y) ∧ 업소경영(x,b) ∧ 업소종사강요(x,y,b)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3
+    }
+   ]
+  },
+  {
+   "id": "A26.I3-벌금",
+   "src": "L000221.A26.I3",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ y b. 감염인(y) ∧ 업소경영(x,b) ∧ 업소종사강요(x,y,b)",
+   "trigger": "∃ y b. 감염인(y) ∧ 업소경영(x,b) ∧ 업소종사강요(x,y,b)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A25.I1",
+   "src": "L000221.A25.I1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ i e. 유통판매사용(e,x) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 매개체(i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 0
+    }
+   ]
+  },
+  {
+   "id": "A25.I2",
+   "src": "L000221.A25.I2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "감염인(x)",
+   "trigger": "∃ i. @breach[A19.N1](x,i,y)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 0
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

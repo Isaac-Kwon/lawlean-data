@@ -1,0 +1,1819 @@
+{
+ "law": "L000502",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "농어민",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000502.A2.I2",
+   "see": "L000502.A2.I2",
+   "gloss": "x 는 대통령령으로 정하는 농어민"
+  },
+  {
+   "name": "저축희망자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A4.P1",
+   "gloss": "x 는 농어가목돈마련저축을 하려는 사람"
+  },
+  {
+   "name": "저축기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000502.A2.I1",
+   "see": "L000502.A2.I1",
+   "gloss": "x 는 저축기관"
+  },
+  {
+   "name": "농어가목돈마련저축계약",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P1",
+   "gloss": "c 는 농어가목돈마련저축 계약으로서 저축기관 x 와 저축희망자 y 가 체결한 계약"
+  },
+  {
+   "name": "체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P1",
+   "gloss": "e 는 계약 c 를 체결하는 행위"
+  },
+  {
+   "name": "농어민해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P1",
+   "gloss": "y 가 농어민에 해당함"
+  },
+  {
+   "name": "여부확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P1",
+   "gloss": "a 는 저축희망자 y 가 농어민에 해당하는지 여부를 확인하는 행위"
+  },
+  {
+   "name": "과세정보제공요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000502.A4.P2",
+   "gloss": "e 는 국세청에 과세정보 제공을 요청하는 행위; 대상 개인 y, 목적 c"
+  },
+  {
+   "name": "동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P2",
+   "gloss": "y 가 요청에 동의함"
+  },
+  {
+   "name": "확인필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P2",
+   "gloss": "농어민 확인을 위하여 필요한 경우"
+  },
+  {
+   "name": "요청사항명시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P2",
+   "gloss": "요청 e 에 납세자 인적사항과 사용목적을 명시함"
+  },
+  {
+   "name": "국세청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A4.P3",
+   "gloss": "x 는 국세청장"
+  },
+  {
+   "name": "과세정보통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P3",
+   "gloss": "e 는 과세정보를 저축기관에 통보하는 행위"
+  },
+  {
+   "name": "제공요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A4.P3",
+   "gloss": "국세청장 x 가 과세정보 제공 요청을 받음"
+  },
+  {
+   "name": "저축계약사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000502.A4.P4",
+   "instrument": "대통령령",
+   "what": "저축금액, 저축 기간, 저축 방법, 그 밖에 저축 계약에 관하여 필요한 사항"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000502.A4.P3",
+   "instrument": "대통령령",
+   "what": "과세정보 통보의 방법"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "손실보전",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000502.A13",
+   "gloss": "c 는 주체 x 가 사건 k 로 입은 손실을 보전하는 행위"
+  },
+  {
+   "name": "이자변경불가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A5.P2",
+   "gloss": "x 저축기관이 저축 계약 y 의 이자 지급률 또는 조건을 계약 체결 시보다 불리하게 변경하지 못함"
+  },
+  {
+   "name": "손실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A13",
+   "gloss": "k 는 x 가 이자 변경 제한으로 입는 손실"
+  },
+  {
+   "name": "매년",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "매년",
+   "src": "L000502.A13",
+   "gloss": "사건 e 가 해당 연도에 속하는지 여부"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "감독상필요명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A17.P1",
+   "gloss": "명령 c 는 사건 e 에 대해 감독상 필요한 명령이다"
+  },
+  {
+   "name": "보고명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A17.P2",
+   "gloss": "사건 e 는 저축기관에 대한 업무 보고 명령이다"
+  },
+  {
+   "name": "업무검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A17.P2",
+   "gloss": "사건 e 는 업무를 소속 공무원이 검사하게 하는 것이다"
+  },
+  {
+   "name": "권한위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A17.P3",
+   "gloss": "사건 e 는 제1항·제2항 권한을 금융감독원장에게 위탁하는 것이다"
+  },
+  {
+   "name": "금융위원회",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000502.A17",
+   "gloss": "금융위원회"
+  },
+  {
+   "name": "금융감독원장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000552.A24",
+   "gloss": "「금융위원회의 설치 등에 관한 법률」 제24조에 따른 금융감독원의 장"
+  },
+  {
+   "name": "필요시",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000502.A17.P2",
+   "phrase": "필요할 때에는"
+  },
+  {
+   "name": "지급받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P1",
+   "gloss": "x 가 저축장려금 i 를 지급받았다"
+  },
+  {
+   "name": "저축장려금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A6",
+   "gloss": "x 는 저축장려금"
+  },
+  {
+   "name": "부정저축계약",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P1.I1",
+   "gloss": "x 가 거짓이나 그 밖의 부정한 방법으로 농어가목돈마련저축 계약 k 를 했다"
+  },
+  {
+   "name": "잘못지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P1.I2",
+   "gloss": "저축장려금 i 가 x 에게 잘못 지급되었다"
+  },
+  {
+   "name": "환수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P1",
+   "gloss": "사건 e 로 금융위원회가 저축장려금 i 를 환수한다"
+  },
+  {
+   "name": "환수사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P1",
+   "gloss": "x 에 대해 i 를 환수할 사유 k 가 있다"
+  },
+  {
+   "name": "반환의무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P2",
+   "gloss": "x 가 환수된 저축장려금을 반환할 자이다"
+  },
+  {
+   "name": "반환기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P2",
+   "gloss": "기간 t 이내에 x 가 반환을 마쳤다"
+  },
+  {
+   "name": "징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P2",
+   "gloss": "사건 e 로 국세 및 지방세 체납처분의 예에 따라 징수한다"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P3",
+   "gloss": "사건 e 로 환수 업무 일부를 저축기관에 위탁한다"
+  },
+  {
+   "name": "과세정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A20.P4",
+   "gloss": "x 는 과세정보"
+  },
+  {
+   "name": "과세정보요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P4",
+   "gloss": "사건 e 로 국세청에 과세정보 제공을 요청한다"
+  },
+  {
+   "name": "과세정보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P4",
+   "gloss": "사건 e 로 국세청이 저축기관에 과세정보를 제공한다"
+  },
+  {
+   "name": "납입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A20.P5",
+   "gloss": "사건 e 로 환수한 저축장려금 i 를 기금에 납입한다"
+  },
+  {
+   "name": "환수필요",
+   "arity": 1,
+   "kind": "ot",
+   "arity_check": 1,
+   "phrase": "환수를 위해 필요한 경우",
+   "src": "L000502.A20.P4",
+   "gloss": "x 에 대해 환수를 위해 필요하다"
+  },
+  {
+   "name": "대통령령환수방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "환수 방법과 절차",
+   "src": "L000502.A20.P1"
+  },
+  {
+   "name": "기금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A7.P1",
+   "gloss": "x 는 기금"
+  },
+  {
+   "name": "불리한여부",
+   "arity": 0,
+   "kind": "prim",
+   "src": "L000502.A20.P1"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "재산형성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "x 는 농어민의 재산 형성"
+  },
+  {
+   "name": "저축의욕",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "x 는 농어민의 저축 의욕"
+  },
+  {
+   "name": "생활기반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "x 는 농어민의 안정된 생활기반"
+  },
+  {
+   "name": "농어민소득",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "x 는 농어민 소득"
+  },
+  {
+   "name": "자금공급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "x 는 농ㆍ수산ㆍ축산 자금의 공급"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "사건 e 로 이 법이 대상 x 를 지원한다"
+  },
+  {
+   "name": "유도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "사건 e 로 이 법이 대상 x 를 저축으로 유도한다"
+  },
+  {
+   "name": "증대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "사건 e 로 이 법이 대상 x 를 증대시킨다"
+  },
+  {
+   "name": "발전기여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "사건 e 로 이 법이 대상 x 의 발전에 이바지한다"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "이 법의 목적은 x 이다 (사건 e)"
+  },
+  {
+   "name": "농업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000502.A1",
+   "see": "농업ㆍ농촌 및 식품산업 기본법 L001979.A3.I1",
+   "gloss": "x 는 농업"
+  },
+  {
+   "name": "수산업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000502.A1",
+   "see": "수산업협동조합법 L001487.A2.I1",
+   "gloss": "x 는 수산업"
+  },
+  {
+   "name": "축산업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A1",
+   "gloss": "x 는 축산업"
+  },
+  {
+   "name": "유가증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A65",
+   "gloss": "x 는 유가증권"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "운용관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A8.P1",
+   "gloss": "x 가 기금 i 를 운용ㆍ관리한다"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A8.P2",
+   "gloss": "x 가 사무 k 를 y 에게 위탁할 수 있는 관계"
+  },
+  {
+   "name": "사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A8.P2",
+   "gloss": "x 는 기금의 운용ㆍ관리에 관한 사무"
+  },
+  {
+   "name": "한국은행총재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A8.P2",
+   "gloss": "x 는 한국은행총재"
+  },
+  {
+   "name": "기업회계원칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A8.P3",
+   "gloss": "x 는 기업회계의 원칙"
+  },
+  {
+   "name": "회계처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A8.P3",
+   "gloss": "x 가 기금 i 를 기업회계 원칙에 따라 회계처리한다"
+  },
+  {
+   "name": "운용방법",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A8.P4",
+   "gloss": "x 가 기금 i 를 각 호의 방법으로 운용한다"
+  },
+  {
+   "name": "운용수단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A8.P4.I1",
+   "gloss": "c 는 기금 운용 수단 w 에 해당한다 (1호: 국채 등 유가증권 매입)"
+  },
+  {
+   "name": "유가증권매입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A8.P4.I1",
+   "gloss": "x 는 금융위원회가 지정하는 유가증권 등의 매입 대상"
+  },
+  {
+   "name": "금융회사예치대여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A8.P4.I2",
+   "gloss": "x 는 금융회사에 일시적 예치 또는 단기 대여하는 행위"
+  },
+  {
+   "name": "한국은행예치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A8.P4.I3",
+   "gloss": "x 는 한국은행에 예치하는 행위"
+  },
+  {
+   "name": "국무회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A88",
+   "gloss": "x 는 국무회의"
+  },
+  {
+   "name": "운용계획작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A9",
+   "gloss": "사건 e 로 회계연도 y 의 기금 조달 및 운용계획을 작성함"
+  },
+  {
+   "name": "심의승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A9",
+   "gloss": "사건 e 가 국무회의 심의를 거친 조달 및 운용계획의 대통령 승인 요청임"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A9",
+   "gloss": "x 는 회계연도"
+  },
+  {
+   "name": "조달및운용계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A9",
+   "gloss": "x 는 기금의 조달 및 운용계획"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A10.P1",
+   "gloss": "x 가 y 를 해당 직에 임명한다"
+  },
+  {
+   "name": "기금수입징수관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A10.P1",
+   "gloss": "x 는 기금수입징수관"
+  },
+  {
+   "name": "기금재무관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A10.P1",
+   "gloss": "x 는 기금재무관"
+  },
+  {
+   "name": "기금지출관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A10.P1",
+   "gloss": "x 는 기금지출관"
+  },
+  {
+   "name": "기금출납공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A10.P1",
+   "gloss": "x 는 기금출납공무원"
+  },
+  {
+   "name": "기금수입담당부총재보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A10.P2",
+   "gloss": "x 는 기금수입 담당 부총재보"
+  },
+  {
+   "name": "기금지출원인행위담당부총재보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A10.P2",
+   "gloss": "x 는 기금지출원인행위 담당 부총재보"
+  },
+  {
+   "name": "기금지출직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A10.P2",
+   "gloss": "x 는 기금지출직원"
+  },
+  {
+   "name": "기금출납직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A10.P2",
+   "gloss": "x 는 기금출납직원"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A10.P2",
+   "gloss": "x 가 y 의 직무를 수행한다"
+  },
+  {
+   "name": "기금운용필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A11.P1",
+   "gloss": "x 는 기금의 운용상 필요한 상황이다"
+  },
+  {
+   "name": "일시차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A11.P1",
+   "gloss": "e 는 개체 x 가 한국은행으로부터 일시 차입하는 사건이다"
+  },
+  {
+   "name": "차입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A11.P2",
+   "gloss": "c 는 제11조 제1항에 따른 일시 차입금이다"
+  },
+  {
+   "name": "상환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A11.P2",
+   "gloss": "e 는 차입금 c 를 상환하는 사건이다"
+  },
+  {
+   "name": "차입일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A11.P2",
+   "gloss": "d 는 차입 c 의 차입일이다"
+  },
+  {
+   "name": "기간내",
+   "arity": 3,
+   "kind": "timely",
+   "src": "L000502.A11.P2",
+   "phrase": "차입일부터 1년 이내에",
+   "gloss": "사건 a 와 e 사이 기간이 1년 이내이다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "결산보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A12.P1",
+   "gloss": "x 는 기금의 결산보고서"
+  },
+  {
+   "name": "결산보고서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A12.P1",
+   "gloss": "사건 e 에서 x 가 회계연도 결산보고서 c 를 작성한다"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A12.P1",
+   "gloss": "사건 e 에서 대통령이 결산보고서 c 를 승인한다"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A12.P1",
+   "gloss": "사건 e 에서 국무회의가 결산보고서 c 를 심의한다"
+  },
+  {
+   "name": "다음회계연도3월31일까지",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000502.A12.P1",
+   "phrase": "다음 회계연도 3월 31일까지",
+   "gloss": "사건 a 에서 e 가 다음 회계연도 3월 31일 이내에 이루어진다"
+  },
+  {
+   "name": "농어가목돈마련저축자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A14.P1",
+   "gloss": "x 는 농어가목돈마련저축자금이다"
+  },
+  {
+   "name": "조성및운용계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A14.P1",
+   "gloss": "c 는 사건 k 의 자금 조성 및 운용계획이다"
+  },
+  {
+   "name": "중앙회별",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A14.P1",
+   "gloss": "c 는 저축기관 중앙회별로 구분된 것이다"
+  },
+  {
+   "name": "조성자금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A14.P2",
+   "gloss": "c 는 농어가목돈마련저축으로 조성된 자금이다"
+  },
+  {
+   "name": "농수축산자금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A14.P2",
+   "gloss": "c 는 농·수산·축산 자금으로 운용된 자금이다"
+  },
+  {
+   "name": "계정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A15.P1",
+   "gloss": "x 는 농어가목돈마련저축자금을 관리하기 위해 따로 설치된 계정"
+  },
+  {
+   "name": "계정설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A15.P1",
+   "gloss": "사건 e 에서 기관 x 가 계정을 따로 설치함"
+  },
+  {
+   "name": "관리운용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A15.P2",
+   "gloss": "기관 x 가 자금 i 를 자기 계산으로 관리·운용함"
+  },
+  {
+   "name": "자기계산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A15.P2",
+   "gloss": "기관 x 가 자기 계산으로 행위함(자금 i 에 대해)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "저촉규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A18",
+   "gloss": "x 는 이 법에 저촉되는 규정이다"
+  },
+  {
+   "name": "따른다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A18",
+   "gloss": "법령 x 는 법령 y 에 따른다 (이 법이 우선)"
+  },
+  {
+   "name": "거짓부정지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A21",
+   "gloss": "c 는 사건 k 에서 거짓이나 그 밖의 부정한 방법으로 저축장려금을 지급받은 행위"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "농업인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "농업ㆍ농촌 및 식품산업 기본법 제3조제2호",
+   "gloss": "x 는 농업인"
+  },
+  {
+   "name": "어업인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "수산업ㆍ어촌 발전 기본법 제3조제3호",
+   "gloss": "x 는 어업인"
+  },
+  {
+   "name": "농어가목돈마련저축",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "목돈마련목적(x)",
+   "src": "L000502.A2.I3",
+   "gloss": "x 는 농어가목돈마련저축"
+  },
+  {
+   "name": "목돈마련목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A2.I3",
+   "gloss": "x 는 농어민이 일정 기간 저축을 한 후 현금으로 저축 원리금과 저축 장려금을 받는 것을 목적으로 하는 저축이다"
+  },
+  {
+   "name": "농업협동조합 법인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "농업협동조합법",
+   "gloss": "x 는 농업협동조합법에 따라 설립된 지역농업협동조합, 지역축산업협동조합 또는 품목별ㆍ업종별 협동조합"
+  },
+  {
+   "name": "수산업협동조합 법인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "수산업협동조합법",
+   "gloss": "x 는 수산업협동조합법에 따라 설립된 지구별 또는 업종별 수산업협동조합"
+  },
+  {
+   "name": "산림조합 법인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "산림조합법",
+   "gloss": "x 는 산림조합법에 따라 설립된 지역산림조합 또는 품목별ㆍ업종별 산림조합"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A6",
+   "gloss": "e 는 주체 x 가 상대 y 에게 저축장려금을 지급하는 사건"
+  },
+  {
+   "name": "저축장려금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A6",
+   "gloss": "c 는 농어민 y 의 저축 계약에 따라 지급되는 저축장려금"
+  },
+  {
+   "name": "저축계약기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A6",
+   "gloss": "a 는 저축 계약 c 의 계약 기간 중 시점"
+  },
+  {
+   "name": "지급률방법",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A6",
+   "gloss": "r 는 저축장려금의 지급률 또는 지급 방법 중 하나이며 계약 c 에 정해진 것"
+  },
+  {
+   "name": "불리하게변경",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000502.A6",
+   "gloss": "e 는 계약 c 의 지급률 또는 지급 방법 r 을 계약 체결 시보다 불리하게 바꾸는 사건"
+  },
+  {
+   "name": "지급위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "저축장려금 지급 방법 및 바에 관한 사항",
+   "src": "L000502.A6"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "목적지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A3.P1",
+   "gloss": "사건 e 는 농어민의 생활안정·저축 의욕 고취·재산 형성을 지원함"
+  },
+  {
+   "name": "조치마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A3.P1",
+   "gloss": "x 가 사건 e 에서 지원에 필요한 조치를 마련함"
+  },
+  {
+   "name": "우선",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000502.A3.P1",
+   "phrase": "우선적으로",
+   "gloss": "사건 e 가 다른 조치에 우선하여 행해짐"
+  },
+  {
+   "name": "실천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A3.P1",
+   "gloss": "사건 e 가 조치 c 를 실천함"
+  },
+  {
+   "name": "이행절차",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000502.A3.P2",
+   "gloss": "사건 e 는 주체 x 가 개인 y 에 대해 저축 절차·방법을 이행함"
+  },
+  {
+   "name": "편의제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A3.P2",
+   "gloss": "사건 e 는 필요한 편의를 제공함"
+  },
+  {
+   "name": "저축계약기간만료전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000502.A5.P2",
+   "gloss": "k 는 농어가목돈마련저축 계약 기간이 아직 만료되지 않은 계약이다"
+  },
+  {
+   "name": "저축금액이자변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000502.A5.P2",
+   "gloss": "e 는 계약 k 의 저축금액에 대한 이자 지급률 또는 그 밖의 조건을 바꾸는 행위이다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "농어민(x)",
+   "cond": "저축희망자(y) ∧ 농어가목돈마련저축(y)",
+   "act": "∃ e c. 체결(e) ∧ 행위자(e,x) ∧ 상대방(e,저축기관) ∧ 내용(e,c) ∧ 농어가목돈마련저축계약(c,x)",
+   "tgt": "계약",
+   "tgt_class": "record",
+   "obj": "농어가목돈마련저축",
+   "obj_class": "act",
+   "note": "주체는 농어가목돈마련저축을 하려는 농어민",
+   "id": "A4.N1",
+   "src": "L000502.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "저축희망자(y) ∧ 행위자(a,x) ∧ 대상(a,y)",
+   "act": "여부확인(a,y)",
+   "tgt": "농어민 해당 여부",
+   "tgt_class": "record",
+   "obj": "농어민",
+   "obj_class": "personal_data",
+   "id": "A4.N2",
+   "src": "L000502.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "확인필요(x,y) ∧ 동의(y,x)",
+   "act": "∃ e. 과세정보제공요청(e) ∧ 행위자(e,x) ∧ 상대방(e,국세청) ∧ 대상(e,y)",
+   "tgt": "과세정보 제공",
+   "tgt_class": "record",
+   "obj": "근로소득·사업소득·재산소득·공적이전소득 과세정보",
+   "obj_class": "personal_data",
+   "id": "A4.N3",
+   "src": "L000502.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "과세정보제공요청(e) ∧ 행위자(e,x)",
+   "act": "요청사항명시(e,납세자인적사항)",
+   "tgt": "납세자 인적사항",
+   "tgt_class": "record",
+   "obj": "과세정보 제공요청",
+   "obj_class": "proceeding",
+   "id": "A4.N4",
+   "src": "L000502.A4.P2.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "과세정보제공요청(e) ∧ 행위자(e,x)",
+   "act": "요청사항명시(e,사용목적)",
+   "tgt": "사용목적",
+   "tgt_class": "record",
+   "obj": "과세정보 제공요청",
+   "obj_class": "proceeding",
+   "id": "A4.N5",
+   "src": "L000502.A4.P2.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국세청장(x)",
+   "cond": "제공요청받음(x,e) ∧ 대통령령정함(e)",
+   "act": "∃ f. 과세정보통보(f) ∧ 행위자(f,x) ∧ 상대방(f,저축기관) ∧ 대상(f,y)",
+   "tgt": "과세정보",
+   "tgt_class": "record",
+   "obj": "과세정보",
+   "obj_class": "personal_data",
+   "id": "A4.N6",
+   "src": "L000502.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "기금(x)",
+   "cond": "저축기관(y) ∧ 이자변경불가(y,z) ∧ 손실(k,y)",
+   "act": "∃ e c. 손실보전(c) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c) ∧ 매년(e,k)",
+   "tgt": "저축기관의 손실",
+   "tgt_class": "money",
+   "obj": "손실보전",
+   "obj_class": "money",
+   "note": "손실보전은 재량(할 수 있다)이므로 power. 조건의 z 는 제5조제2항 계약 y 를 가리키는 암묵적 결속",
+   "id": "A13.N1",
+   "src": "L000502.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "∃ y. 저축기관(y) ∧ 상대방(e,y)",
+   "act": "∃ e c. 감독상필요명령(c,e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "명령",
+   "tgt_class": "act",
+   "obj": "저축기관",
+   "obj_class": "body",
+   "note": "기관의 권한(power) 으로도 볼 수 있으나 허용형으로 표기",
+   "id": "A17.N1",
+   "src": "L000502.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "z"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "필요시(e) ∧ 행위자(e,x)",
+   "act": "∃ e y z. 보고명령(e) ∧ 상대방(e,y) ∧ 저축기관(y) ∧ 내용(e,z) ∧ 업무검사(e) ∧ 공무원(z)",
+   "tgt": "업무 보고 및 검사",
+   "tgt_class": "act",
+   "obj": "저축기관",
+   "obj_class": "body",
+   "note": "원문은 보고 명령 또는 공무원 검사를 택일하는 구조; 식은 두 행위를 병치한 것으로 단순화",
+   "id": "A17.N2",
+   "src": "L000502.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "r"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "권한위탁(e) ∧ 행위자(e,x) ∧ 내용(e,r)",
+   "act": "∃ e y. 권한위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 금융감독원장(y)",
+   "tgt": "권한",
+   "tgt_class": "right",
+   "obj": "금융감독원장",
+   "obj_class": "body",
+   "note": "위탁 대상은 제1항·제2항의 권한",
+   "id": "A17.N3",
+   "src": "L000502.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "저축장려금(i) ∧ ∃ y. 농어민(y) ∧ 지급받다(y,i) ∧ (부정저축계약(y,k) ∨ 잘못지급(i,y))",
+   "act": "∃ e. 환수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "저축장려금",
+   "tgt_class": "money",
+   "obj": "저축장려금",
+   "obj_class": "money",
+   "note": "환수 방법은 대통령령에 위임되어 규칙판정 대상",
+   "id": "A20.N1",
+   "src": "L000502.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "환수(e) ∧ 반환의무자(y,i) ∧ ¬ 반환기간(y,i)",
+   "act": "∃ e. 징수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "반환 금액",
+   "tgt_class": "money",
+   "obj": "저축장려금",
+   "obj_class": "money",
+   "id": "A20.N2",
+   "src": "L000502.A20.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "환수(e) ∧ 행위자(e,x)",
+   "act": "∃ e b. 위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 기관(b) ∧ 저축기관(b) ∧ 대상(e,i)",
+   "tgt": "환수 업무 일부",
+   "tgt_class": "act",
+   "obj": "환수 업무",
+   "obj_class": "act",
+   "id": "A20.N3",
+   "src": "L000502.A20.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "환수필요(x) ∧ 과세정보(k)",
+   "act": "∃ e. 과세정보요청(e) ∧ 행위자(e,x) ∧ 상대방(e,국세청) ∧ 대상(e,k)",
+   "tgt": "과세정보",
+   "tgt_class": "record",
+   "obj": "과세정보",
+   "obj_class": "record",
+   "note": "제4조제2항 각 호 사항 명시는 과세정보 요청의 내용 요건",
+   "id": "A20.N4",
+   "src": "L000502.A20.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "b"
+   ],
+   "subject": "국세청(x)",
+   "cond": "∃ e. 과세정보요청(e) ∧ 상대방(e,x) ∧ 대상(e,k)",
+   "act": "∃ e2. 과세정보제공(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,b) ∧ 저축기관(b) ∧ 대상(e2,k)",
+   "tgt": "과세정보",
+   "tgt_class": "record",
+   "obj": "과세정보",
+   "obj_class": "record",
+   "note": "국세기본법 제81조의13 에도 불구하는 특칙",
+   "id": "A20.N5",
+   "src": "L000502.A20.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "∃ e. 환수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ e b. 납입(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 기금(b) ∧ 대상(e,i)",
+   "tgt": "저축장려금",
+   "tgt_class": "money",
+   "obj": "저축장려금",
+   "obj_class": "money",
+   "id": "A20.N6",
+   "src": "L000502.A20.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e x. 목적(e,x) ∧ 발전기여(e,x)",
+   "tgt": "농업ㆍ수산업ㆍ축산업의 발전",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문으로 규범력 없음",
+   "id": "A1.N1",
+   "src": "L000502.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "기금(i)",
+   "act": "운용관리(x,i)",
+   "tgt": "기금",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "id": "A8.N1",
+   "src": "L000502.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "사무(k) ∧ 한국은행총재(y)",
+   "act": "위탁가능(x,k,y)",
+   "tgt": "사무",
+   "tgt_class": "act",
+   "obj": "기금",
+   "obj_class": "record",
+   "id": "A8.N2",
+   "src": "L000502.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "기금(i)",
+   "cond": "기업회계원칙(x)",
+   "act": "회계처리(x,i)",
+   "tgt": "기금",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "id": "A8.N3",
+   "src": "L000502.A8.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "w",
+    "c"
+   ],
+   "subject": "기금(i)",
+   "cond": "운용수단(c,w)",
+   "act": "운용방법(x,i)",
+   "tgt": "기금",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "하위 각 호 1~3 의 수단 w 를 열거; 호 본문은 별도 슬롯이 아니라 cond 로 흡수",
+   "id": "A8.N4",
+   "src": "L000502.A8.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "f"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "회계연도(y) ∧ 기금(f)",
+   "act": "∃ e c. 운용계획작성(e,c) ∧ 행위자(e,x) ∧ 대상(e,f) ∧ 내용(e,c) ∧ 조달및운용계획(c) ∧ 회계연도별(c,y)",
+   "tgt": "조달 및 운용계획",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "회계연도마다 → ∀ y 로 해석 가능. 심의·승인은 N1 과 같은 문장이지만 별도 의무 절이므로 N1 한 슬롯 안에 함께 두지 않음",
+   "id": "A9.N1",
+   "src": "L000502.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 기금수입징수관(y)",
+   "tgt": "기금수입징수관",
+   "tgt_class": "body",
+   "obj": "기금",
+   "obj_class": "record",
+   "id": "A10.N1",
+   "src": "L000502.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "∃ w. 위탁(w) ∧ 대상(w,x)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 기금지출직원(y)",
+   "tgt": "기금지출직원",
+   "tgt_class": "body",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "원문 '기금수입 담당 부총재보' 등 복수 임명 생략",
+   "id": "A10.N2",
+   "src": "L000502.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기금수입담당부총재보(x)",
+   "cond": "이경우(x)",
+   "act": "직무수행(x,y)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "조건 '이 경우'는 N2 의 임명 전제로 해석, 별도 원자 미선언",
+   "id": "A10.N3",
+   "src": "L000502.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "기금운용필요(x)",
+   "act": "∃ b. 한국은행(b) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 내용(e,b) ∧ 일시차입(e,x)",
+   "tgt": "일시 차입",
+   "tgt_class": "act",
+   "obj": "기금",
+   "obj_class": "money",
+   "note": "기금의 부담으로 한국은행으로부터 차입; 수단 부담은 명시적 술어로 생략",
+   "id": "A11.N1",
+   "src": "L000502.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "a"
+   ],
+   "subject": "기금(x)",
+   "cond": "차입금(c) ∧ ∃ d. 차입일(d,c) ∧ 기간내(a,e,d)",
+   "act": "∃ e. 상환(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "일시 차입금",
+   "tgt_class": "money",
+   "obj": "일시 차입금",
+   "obj_class": "money",
+   "note": "상환 기한은 차입일부터 1년 이내; 주체 기금의 결속은 암묵적",
+   "id": "A11.N2",
+   "src": "L000502.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "g"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "기금(g) ∧ 회계연도결산(x,g)",
+   "act": "∃ e. 결산보고서작성(e,c) ∧ 행위자(e,x) ∧ 대상(e,g) ∧ 심의(e2,c) ∧ 승인(e3,c) ∧ 다음회계연도3월31일까지(e3,e)",
+   "tgt": "결산보고서",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "money",
+   "note": "심의·승인 주체는 각각 국무회의·대통령; 회계연도 결산 조건은 암묵적 결속",
+   "id": "A12.N1",
+   "src": "L000502.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "국가재정법 제68조제1항 및 제73조",
+   "tgt_class": "rule",
+   "obj": "기금 결산 승인",
+   "obj_class": "rule",
+   "id": "A12.N2",
+   "src": "L000502.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "회계연도(k)",
+   "act": "∃ e c. 작성(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 조성및운용계획(c,k) ∧ 중앙회별(c,k)",
+   "tgt": "운용계획",
+   "tgt_class": "record",
+   "obj": "농어가목돈마련저축자금",
+   "obj_class": "personal_data",
+   "id": "A14.N1",
+   "src": "L000502.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "농어가목돈마련저축자금(i) ∧ 조성자금(c,i)",
+   "act": "∃ e. 운용(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 농수축산자금(c,i)",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "농어가목돈마련저축자금",
+   "obj_class": "money",
+   "id": "A14.N2",
+   "src": "L000502.A14.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "농어가목돈마련저축자금(c)",
+   "act": "∃ e. 계정설치(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "계정",
+   "tgt_class": "record",
+   "obj": "농어가목돈마련저축자금",
+   "obj_class": "money",
+   "id": "A15.N1",
+   "src": "L000502.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "농어가목돈마련저축자금(i)",
+   "act": "∃ e. 관리운용(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 자기계산(e,x)",
+   "tgt": "농어가목돈마련저축자금",
+   "tgt_class": "money",
+   "obj": "농어가목돈마련저축자금",
+   "obj_class": "money",
+   "id": "A15.N2",
+   "src": "L000502.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "법령(x)",
+   "cond": "∃ y. 법령(y) ∧ 저촉규정(y)",
+   "act": "따른다(이법,y)",
+   "tgt": "저촉되는 규정",
+   "tgt_class": "rule",
+   "obj": "다른 법령",
+   "obj_class": "rule",
+   "note": "「한국은행법」·「은행법」 참조는 참조 목록에 따름; 이 법은 농어가목돈마련저축에 관한 법률",
+   "id": "A18.N1",
+   "src": "L000502.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "농어민(y) ∧ 저축계약(c,y) ∧ 저축완료(y,c)",
+   "act": "∃ r. 저축장려금지급(r,y) ∧ 지급(e,x,y) ∧ 대상(e,r) ∧ 지급위임사항(r)",
+   "tgt": "저축장려금",
+   "tgt_class": "money",
+   "obj": "저축장려금",
+   "obj_class": "money",
+   "alt": "∃ b. 저축기관(b) ∧ 지급(e,b,y) ∧ 이자등(e)",
+   "note": "저축기관 이자 지급은 저축장려금과 별개이며 대통령령 위임",
+   "id": "A6.N1",
+   "src": "L000502.A6"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "r",
+    "a",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "저축계약기간(a,c) ∧ 지급률방법(r,c)",
+   "act": "∀ e. 불리하게변경(e,c,r) → ⊥",
+   "tgt": "지급률 또는 지급 방법",
+   "tgt_class": "measure",
+   "obj": "저축장려금",
+   "obj_class": "money",
+   "note": "'이 경우'는 저축 계약 기간 전체를 지칭; 계약 체결 시 정한 것보다 불리한 변경 금지",
+   "id": "A6.N2",
+   "src": "L000502.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "목적지원(e,x) ∧ 행위자(e,x) ∧ 조치마련(e,x)",
+   "tgt": "지원 조치",
+   "tgt_class": "measure",
+   "obj": "농어민",
+   "obj_class": "personal_data",
+   "note": "병렬 구조: 정부·한국은행·저축기관 공통 선언",
+   "id": "A3.N1",
+   "src": "L000502.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "∃ m. 조치마련(m,x)",
+   "act": "∃ f. 실천(f,m) ∧ 행위자(f,x)",
+   "tgt": "지원 조치",
+   "tgt_class": "measure",
+   "obj": "농어민",
+   "obj_class": "personal_data",
+   "note": "실천 술어 미선언, 실천(f) 은 prim 으로 추가 필요",
+   "id": "A3.N2",
+   "src": "L000502.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "a"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "∃ y. 농어가목돈마련저축(y,i) ∧ 농어민(i) ∧ 저축계약기간(a,i)",
+   "act": "∃ e. 이행절차(e,x,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "alt": "⊥",
+   "tgt": "저축 절차·방법",
+   "tgt_class": "proceeding",
+   "obj": "농어가목돈마련저축",
+   "obj_class": "record",
+   "note": "'그 밖에 필요한 편의' 는 별도 사건: 편의제공(e,x) ∧ 행위자(e,x)",
+   "id": "A3.N3",
+   "src": "L000502.A3.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "c"
+   ],
+   "subject": "저축기관(x)",
+   "cond": "농어가목돈마련저축계약(k,x,y) ∧ 저축계약기간만료전(k) ∧ 조건(c,k)",
+   "act": "∃ e. 저축금액이자변경(e,k) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 불리하게변경(e,k,c)",
+   "tgt": "이자 지급률 또는 조건",
+   "tgt_class": "right",
+   "obj": "농어가목돈마련저축 계약",
+   "obj_class": "right",
+   "note": "'저축 계약 체결 시 정한 것보다 불리하게' 는 불리하게변경(e,k,c) 로 표현. 불리하게변경 은 어휘 목록에 3항으로 선언되어 있으므로 vocab 에서 재선언하지 않음",
+   "id": "A5.N2",
+   "src": "L000502.A5.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A21",
+   "src": "L000502.A21",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 거짓부정지급(x,k) → ⊤",
+   "trigger": "@breach[A21.N1](x,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

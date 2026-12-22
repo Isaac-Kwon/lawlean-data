@@ -1,0 +1,1021 @@
+{
+ "law": "L009475",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "소유권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 소유권"
+  },
+  {
+   "name": "항공기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A896",
+   "gloss": "x 는 항공기 (상법상: 영리를 목적으로 운항에 사용하는 항공기)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "지뢰",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009475.A2.I1",
+   "params": [
+    "x"
+   ],
+   "def": "지뢰(x)",
+   "gloss": "땅속·땅 표면 등에 설치되어 사람·차량이 접근·접촉하면 폭발하도록 만들어진 탄약"
+  },
+  {
+   "name": "탄약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A2.I1",
+   "gloss": "x 는 탄약"
+  },
+  {
+   "name": "원격투발지뢰",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009475.A2.I2",
+   "params": [
+    "x"
+   ],
+   "def": "지뢰(x) ∧ 원격투발(x)",
+   "gloss": "야포·유도탄·로켓·박격포 등으로 500미터 이상 떨어진 곳으로 쏘거나 항공기에서 떨어뜨리는 지뢰"
+  },
+  {
+   "name": "원격투발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A2.I2",
+   "gloss": "x 지뢰가 500미터 이상 떨어진 곳으로 투발되는 방식"
+  },
+  {
+   "name": "대인지뢰",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009475.A2.I3",
+   "params": [
+    "x"
+   ],
+   "def": "지뢰(x) ∧ 대인목적(x)",
+   "gloss": "사람이 접근·접촉하면 폭발하여 사람을 죽이거나 다치게 할 목적으로 만들어진 지뢰"
+  },
+  {
+   "name": "대인목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A2.I3",
+   "gloss": "x 가 사람을 죽이거나 다치게 할 목적으로 만들어졌음"
+  },
+  {
+   "name": "부비트랩",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009475.A2.I4",
+   "params": [
+    "x"
+   ],
+   "def": "장치물체(x) ∧ 뜻밖작동(x)",
+   "gloss": "겉보기에 해가 없으나 사람이 건드리거나 접근·안전하다고 여긴 행동 시 뜻밖에 작동하여 사람을 죽이거나 다치게 하도록 고안·제조·개조된 장치나 물체"
+  },
+  {
+   "name": "장치물체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A2.I4",
+   "gloss": "x 는 장치 또는 물체"
+  },
+  {
+   "name": "뜻밖작동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A2.I4",
+   "gloss": "x 가 사람의 건드림·접근·안전하다고 여긴 행동에 뜻밖에 작동하도록 고안됨"
+  },
+  {
+   "name": "그밖의장치",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009475.A2.I5",
+   "params": [
+    "x"
+   ],
+   "def": "사람직접설치(x) ∧ 살상목적장치(x)",
+   "gloss": "사람이 직접 설치하며 즉석 제조 폭파장치 또는 직접·원격조종이나 일정 시간 후 자동작동 방식으로 사람을 죽이거나 다치게 하도록 만들어진 탄약 및 장치"
+  },
+  {
+   "name": "사람직접설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A2.I5",
+   "gloss": "x 는 사람이 직접 설치하는 것이며 즉석에서 제조됨"
+  },
+  {
+   "name": "살상목적장치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A2.I5",
+   "gloss": "x 가 사람을 죽이거나 다치게 하도록 만들어진 탄약 또는 장치"
+  },
+  {
+   "name": "이전",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009475.A2.I6",
+   "params": [
+    "x"
+   ],
+   "def": "행위(x) ∧ 대상이전(x)",
+   "gloss": "유상 또는 무상으로 지뢰나 지뢰에 대한 소유권·통제권을 대한민국 영역 밖으로 내보내거나 대한민국 영역으로 들여오는 행위"
+  },
+  {
+   "name": "대상이전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A2.I6",
+   "gloss": "x 행위가 지뢰 또는 그 소유권·통제권을 대한민국 영역 경계로 이동시킴"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "장치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4",
+   "gloss": "x 는 부비트랩 또는 그 밖의 장치"
+  },
+  {
+   "name": "붙임",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009475.A4",
+   "gloss": "행위자 x 가 장치 i 를 대상 y 에 붙이거나 결합하는 것 (사건 e)"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A4",
+   "gloss": "행위자 x 가 장치 i 를 사용하는 것"
+  },
+  {
+   "name": "보호표장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I1",
+   "gloss": "x 는 국제법규에 따라 보호되는 군사기, 적십자표장, 민방위표장 등 표장·표지·신호"
+  },
+  {
+   "name": "병자부상자사체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I2",
+   "gloss": "x 는 병자, 부상자 또는 사체"
+  },
+  {
+   "name": "화장매장무덤",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I3",
+   "gloss": "x 는 화장장, 매장지 또는 무덤"
+  },
+  {
+   "name": "의료대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I4",
+   "gloss": "x 는 의료시설, 의료장비, 의료품 또는 의료수송수단"
+  },
+  {
+   "name": "아동용물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I5",
+   "gloss": "x 는 어린이용 장난감 및 어린이의 급식·의류·건강·위생·교육을 위해 특별히 제작된 물품 (휴대용 준용 물품 포함)"
+  },
+  {
+   "name": "음식음료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I6",
+   "gloss": "x 는 음식물 또는 음료수"
+  },
+  {
+   "name": "주방용품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I7",
+   "gloss": "x 는 군부대·군 주둔지·군 보급시설이 아닌 장소에 있는 식기 등 주방용 물품 또는 기구"
+  },
+  {
+   "name": "종교용품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I8",
+   "gloss": "x 는 종교적 용도로 사용되는 것이 명백한 물품"
+  },
+  {
+   "name": "문화유산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I9",
+   "gloss": "x 는 인류의 문화적·정신적 유산인 역사적 기념물, 예술품 또는 종교적 예배장소"
+  },
+  {
+   "name": "동물또는사체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A4.I10",
+   "gloss": "x 는 동물 또는 그 사체"
+  },
+  {
+   "name": "군부대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A6",
+   "gloss": "x 는 군부대의 장"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A6",
+   "gloss": "x 가 장치 i 를 설치"
+  },
+  {
+   "name": "인근민간인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A6",
+   "gloss": "y 는 장치 i 인근 지역에 사는 민간인"
+  },
+  {
+   "name": "피해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A6",
+   "gloss": "장치 i 로 인한 생명·신체·재산 피해 k"
+  },
+  {
+   "name": "사전경고등조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A6",
+   "gloss": "조치 e 가 피해 방지를 위한 사전경고 등 필요 조치"
+  },
+  {
+   "name": "방지목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A6",
+   "gloss": "조치 e 가 피해 k 방지를 위한 것"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 모든",
+   "src": "L009475.A6",
+   "gloss": "불확정: 필요한 모든 조치"
+  },
+  {
+   "name": "생산자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A9",
+   "gloss": "x 는 개체 y 를 생산하는 자이다"
+  },
+  {
+   "name": "표시사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A9",
+   "gloss": "c 는 지뢰 i 의 표면에 표시되어야 하는 사항의 한 항목이다"
+  },
+  {
+   "name": "생산국",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A9",
+   "gloss": "c 는 생산국 항목이다"
+  },
+  {
+   "name": "제조일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A9",
+   "gloss": "c 는 제조일 항목이다"
+  },
+  {
+   "name": "제조일련번호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A9",
+   "gloss": "c 는 제조일련번호 항목이다"
+  },
+  {
+   "name": "표면표시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009475.A9",
+   "gloss": "사건 e 는 지뢰 i 의 표면에 항목 c 를 한글 또는 영문으로 표시하는 행위이다"
+  },
+  {
+   "name": "목적규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A1",
+   "gloss": "x 는 이 법이 규정하는 목적"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "설치군부대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A8.P1",
+   "gloss": "x 는 지뢰·부비트랩 등을 설치한 군부대의 장"
+  },
+  {
+   "name": "설치지역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A8.P1",
+   "gloss": "지역 i 는 설치군부대장 x 가 지뢰 등을 설치한 지역"
+  },
+  {
+   "name": "설치장치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A8.P1",
+   "gloss": "장치 d 는 설치군부대장 x 가 설치한 지뢰·부비트랩 또는 그 밖의 장치"
+  },
+  {
+   "name": "정보기록대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A8.P1",
+   "gloss": "정보 i 는 설치지역 또는 설치장치에 관하여 제1항 각 호로 기록·유지되는 정보"
+  },
+  {
+   "name": "기록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A8.P1",
+   "gloss": "사건 e 는 정보를 기록하는 행위"
+  },
+  {
+   "name": "유지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A8.P1",
+   "gloss": "사건 e 는 정보를 유지하는 행위"
+  },
+  {
+   "name": "관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A8.P2",
+   "gloss": "사건 e 는 정보를 군사기밀보호법에 따라 관리하는 행위"
+  },
+  {
+   "name": "군사기밀보호법정함",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000928",
+   "src": "L009475.A8.P2",
+   "gloss": "사건 e 는 군사기밀보호법에서 정하는 바에 따른 것(외부 법령 참조)"
+  },
+  {
+   "name": "원격투발지뢰제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A8.P1.I3",
+   "gloss": "장치 d 는 원격투발지뢰로서 제3항 개별위치 기록 대상에서 제외됨"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "사형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 사형"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "유기징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A42",
+   "gloss": "x 는 유기징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "금지무기사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A3",
+   "gloss": "x 는 제3조에 따라 사용이 금지되는 무기를 사용하는 행위"
+  },
+  {
+   "name": "제4제5조위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A10.P1",
+   "gloss": "x 가 제4조 또는 제5조를 위반하는 행위"
+  },
+  {
+   "name": "살해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A10.P1.I1",
+   "gloss": "사건 e 로 사람 p 를 죽임"
+  },
+  {
+   "name": "상해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A10.P1.I3",
+   "gloss": "사건 e 로 사람 p 의 신체를 다치게 함"
+  },
+  {
+   "name": "상해사망",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A10.P1.I2",
+   "gloss": "사건 e 의 상해로 사람 p 가 사망에 이름"
+  },
+  {
+   "name": "장치사용이전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A10.P2",
+   "gloss": "x 가 지뢰, 부비트랩 또는 그 밖의 장치를 사용하거나 이전하는 행위"
+  },
+  {
+   "name": "경계표지훼손",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A10.P3",
+   "gloss": "x 가 제7조제3항을 위반하여 경계표지를 제거·훼손·파괴·은폐하는 행위"
+  },
+  {
+   "name": "장치결합",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009475.A5",
+   "gloss": "사건 e 로 x 가 장치 i 에 다른 장치 등 j 를 결합한다"
+  },
+  {
+   "name": "변형무기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A5",
+   "gloss": "x 는 장치 i 를 제3조제1호에 따른 무기가 되도록 변형한 상태이다"
+  },
+  {
+   "name": "무기사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A5",
+   "gloss": "x 가 장치 i 를 사용한다"
+  },
+  {
+   "name": "제3조1호무기",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ b. 국내보급탐지장비(b) ∧ 탐지작업(b,x) ∧ 자장작동지뢰(x)",
+   "src": "L009475.A3.I1"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "경계표지설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A7.P1",
+   "gloss": "x 가 장소 y 의 주위에 경계표지를 설치한다"
+  },
+  {
+   "name": "지뢰지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A7.P1",
+   "gloss": "z 는 지뢰로 인하여 민간인에게 피해를 줄 수 있는 지역이다"
+  },
+  {
+   "name": "경계표지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A7.P1",
+   "gloss": "c 는 별표의 요건을 갖춘 경계표지이다"
+  },
+  {
+   "name": "지뢰설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A7.P1",
+   "gloss": "x 가 지뢰 w 를 설치한다"
+  },
+  {
+   "name": "제3조3호요건미비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009475.A7.P2",
+   "gloss": "w 는 제3조제3호 각 목의 요건을 갖추지 아니한 지뢰이다"
+  },
+  {
+   "name": "감시접근차단조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A7.P2",
+   "gloss": "e 는 지뢰 설치지역 z 에 민간인이 접근할 수 없도록 하는 감시 및 접근 차단 조치이다"
+  },
+  {
+   "name": "단서면제요건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A7.P2",
+   "gloss": "지뢰 w 의 파편 각도가 수평각 90도 이하, 사용시간 72시간 이내, 설치지역 z 가 설치 군부대와 붙어 있다"
+  },
+  {
+   "name": "경계표지제거등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A7.P3",
+   "gloss": "a 는 설치된 경계표지 y 를 제거·훼손·파괴·은폐하는 행위이다"
+  },
+  {
+   "name": "경계표지효용침해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009475.A7.P3",
+   "gloss": "a 는 경계표지 y 의 효용을 해치는 행위이다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "장치(i) ∧ 붙임(x,i,y) ∧ (보호표장(y) ∨ 병자부상자사체(y) ∨ 화장매장무덤(y) ∨ 의료대상(y) ∨ 아동용물품(y) ∨ 음식음료(y) ∨ 주방용품(y) ∨ 종교용품(y) ∨ 문화유산(y) ∨ 동물또는사체(y))",
+   "act": "⊥",
+   "tgt": "장치",
+   "tgt_class": "measure",
+   "obj": "장치",
+   "obj_class": "measure",
+   "note": "붙이거나 결합하여 사용하는 행위를 금지; 대상 y 가 각 호 중 하나인 경우. 원문 술어 '붙이다/결합하다/사용하다' 는 붙임 하나로 묶고 사용은 별도 사용(x,i) 로 둘 수 있으나 여기서는 금지 행위 붙임으로 표현",
+   "id": "A4.N1",
+   "src": "L009475.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "군부대장(x)",
+   "cond": "∃ i. (지뢰(i) ∨ 부비트랩(i) ∨ 그밖의장치(i)) ∧ 설치(x,i) ∧ ∃ y. 인근민간인(y,i) ∧ 피해(k,i)",
+   "act": "∃ e. 사전경고등조치(e) ∧ 방지목적(e,k) ∧ 필요(e)",
+   "tgt": "사전경고 등 조치",
+   "tgt_class": "act",
+   "obj": "민간인 생명·신체·재산 피해",
+   "obj_class": "personal_data",
+   "note": "'필요한 모든 조치'는 불확정 개념 필요(e) 로 둠; 여러 조치 중 존재 양화로 단순화",
+   "id": "A6.N1",
+   "src": "L009475.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지뢰(i) ∧ 생산자(x,i)",
+   "cond": "표시사항(c,i) ∧ 생산국(c)",
+   "act": "∃ e. 표면표시(e,i,c) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "생산국",
+   "tgt_class": "record",
+   "obj": "지뢰",
+   "obj_class": "act",
+   "note": "한글 또는 영문 표시 방식 조건은 표면표시 술어에 포함",
+   "id": "A9.N1",
+   "src": "L009475.A9.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지뢰(i) ∧ 생산자(x,i)",
+   "cond": "표시사항(c,i) ∧ 제조일(c)",
+   "act": "∃ e. 표면표시(e,i,c) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "제조일",
+   "tgt_class": "record",
+   "obj": "지뢰",
+   "obj_class": "act",
+   "note": "한글 또는 영문 표시 방식 조건은 표면표시 술어에 포함",
+   "id": "A9.N2",
+   "src": "L009475.A9.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지뢰(i) ∧ 생산자(x,i)",
+   "cond": "표시사항(c,i) ∧ 제조일련번호(c)",
+   "act": "∃ e. 표면표시(e,i,c) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "제조일련번호",
+   "tgt_class": "record",
+   "obj": "지뢰",
+   "obj_class": "act",
+   "note": "한글 또는 영문 표시 방식 조건은 표면표시 술어에 포함",
+   "id": "A9.N3",
+   "src": "L009475.A9.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b,x)",
+   "cond": "⊤",
+   "act": "목적규정(x)",
+   "tgt": "필요한 사항",
+   "tgt_class": "rule",
+   "obj": "지뢰 등 특정 재래식무기의 사용과 이전 규제",
+   "obj_class": "rule",
+   "note": "목적 선언 조문이며 의무·권한 규범이 아니다. 협약 제2의정서 참조는 미해소.",
+   "id": "A1.N1",
+   "src": "L009475.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "설치군부대장(x)",
+   "cond": "설치지역(i,x)",
+   "act": "∃ e. 기록(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "설치지역 정보",
+   "tgt_class": "record",
+   "obj": "지뢰 등 설치지역 정보",
+   "obj_class": "record",
+   "note": "위치 및 경계 정보에 한정",
+   "id": "A8.N1",
+   "src": "L009475.A8.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "설치군부대장(x)",
+   "cond": "설치장치(d,x)",
+   "act": "∃ e. 기록(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "설치 장치 정보",
+   "tgt_class": "record",
+   "obj": "설치 장치 정보",
+   "obj_class": "record",
+   "note": "종류·수량·설치방법·기폭장치 형태 및 수명 정보를 기록",
+   "id": "A8.N2",
+   "src": "L009475.A8.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "설치군부대장(x)",
+   "cond": "설치장치(d,x) ∧ ¬ 원격투발지뢰제외(d)",
+   "act": "∃ e. 기록(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "개별 설치 위치",
+   "tgt_class": "record",
+   "obj": "개별 설치 위치 정보",
+   "obj_class": "record",
+   "note": "원격투발지뢰는 제외",
+   "id": "A8.N3",
+   "src": "L009475.A8.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "설치군부대장(x)",
+   "cond": "정보기록대상(i,x)",
+   "act": "∃ e. 관리(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 군사기밀보호법정함(e)",
+   "tgt": "기록 유지 정보",
+   "tgt_class": "record",
+   "obj": "기록 유지 정보",
+   "obj_class": "record",
+   "id": "A8.N4",
+   "src": "L009475.A8.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "사람(x) ∧ (금지무기사용(x) ∨ 제4제5조위반(x))",
+   "cond": "사람(p) ∧ 살해(x,p)",
+   "act": "사형(x) ∨ 형(x)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "형",
+   "obj_class": "money",
+   "note": "사형, 무기 또는 7년 이상의 징역 — 선택적 형벌; '무기' 는 정의되지 않은 형벌 종류",
+   "id": "A10.N2",
+   "src": "L009475.A10.P1.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "사람(x) ∧ (금지무기사용(x) ∨ 제4제5조위반(x))",
+   "cond": "사람(p) ∧ 상해사망(x,p)",
+   "act": "유기징역(x)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "징역",
+   "obj_class": "money",
+   "id": "A10.N3",
+   "src": "L009475.A10.P1.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "사람(x) ∧ (금지무기사용(x) ∨ 제4제5조위반(x))",
+   "cond": "사람(p) ∧ 상해(x,p)",
+   "act": "징역(x)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "징역",
+   "obj_class": "money",
+   "note": "1년 이상 10년 이하의 징역",
+   "id": "A10.N4",
+   "src": "L009475.A10.P1.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x) ∧ 장치사용이전(x)",
+   "cond": "⊤",
+   "act": "징역(x) ∨ 벌금(x)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "징역",
+   "obj_class": "money",
+   "note": "1년 이하의 징역 또는 1천만원 이하의 벌금",
+   "id": "A10.N5",
+   "src": "L009475.A10.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x) ∧ 경계표지훼손(x)",
+   "cond": "⊤",
+   "act": "징역(x) ∨ 벌금(x)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "징역",
+   "obj_class": "money",
+   "note": "6개월 이하의 징역 또는 500만원 이하의 벌금",
+   "id": "A10.N6",
+   "src": "L009475.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "j"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "(지뢰(i) ∨ 부비트랩(i) ∨ 그밖의장치(i)) ∧ ∃ e. 장치결합(e,x,i,j)",
+   "act": "변형무기(x,i) ∧ 무기사용(x,i)",
+   "tgt": "장치 등",
+   "tgt_class": "measure",
+   "obj": "지뢰 등 특정 재래식무기",
+   "obj_class": "act",
+   "note": "제5조 본문은 결합·변형·사용을 하나의 금지 문장으로 묶음. 결합(j)은 장치결합 술어로 분리하여 act 에 포함하지 않고 cond 에 둠. 제3조1호 무기 해소는 참조 목록 기준",
+   "id": "A3.N1",
+   "src": "L009475.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z"
+   ],
+   "subject": "군부대장(x)",
+   "cond": "∃ w. (지뢰설치(x,w) ∧ 설치지역(z,w)) ∨ (지뢰지역(z) ∧ 관할(x,z))",
+   "act": "∃ e c. 경계표지설치(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 내용(e,c) ∧ 경계표지(c)",
+   "tgt": "경계표지",
+   "tgt_class": "record",
+   "obj": "지뢰지역",
+   "obj_class": "record",
+   "note": "별표 요건 충족은 경계표지(c) 술어에 포함",
+   "id": "A7.N1",
+   "src": "L009475.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "w",
+    "z"
+   ],
+   "subject": "군부대장(x) ∧ 관할(x,z)",
+   "cond": "지뢰설치(z,w) ∧ 대인지뢰(w) ∧ ¬ 원격투발지뢰(w) ∧ 제3조3호요건미비(w)",
+   "act": "∃ e. 감시접근차단조치(e,z) ∧ 행위자(e,x) ∧ 대상(e,z)",
+   "exempt": "단서면제요건(w,z)",
+   "tgt": "민간인 접근 차단",
+   "tgt_class": "act",
+   "obj": "지뢰지역",
+   "obj_class": "record",
+   "note": "제1항 경계표지 설치는 N1 에서 별도 의무",
+   "id": "A7.N2",
+   "src": "L009475.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "∃ b. 사람(b) ∧ 행위자(a,b)",
+   "cond": "∃ e0 c0. 경계표지설치(e0) ∧ 경계표지(c0) ∧ 대상(e0,y)",
+   "act": "¬ (경계표지제거등(a,y) ∨ 경계표지효용침해(a,y))",
+   "tgt": "경계표지",
+   "tgt_class": "record",
+   "obj": "경계표지",
+   "obj_class": "record",
+   "id": "A7.N3",
+   "src": "L009475.A7.P3"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A10.P1.I1",
+   "src": "L009475",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A10.N2](x,p)",
+   "cap": []
+  },
+  {
+   "id": "A10.P1.I2",
+   "src": "L009475",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A10.N3](x,p)",
+   "cap": []
+  },
+  {
+   "id": "A10.P1.I3",
+   "src": "L009475",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A10.N4](x,p)",
+   "cap": []
+  },
+  {
+   "id": "A10.P2",
+   "src": "L009475",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A10.N5](x)",
+   "cap": []
+  },
+  {
+   "id": "A10.P3",
+   "src": "L009475",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A10.N6](x)",
+   "cap": []
+  }
+ ],
+ "deemings": []
+}

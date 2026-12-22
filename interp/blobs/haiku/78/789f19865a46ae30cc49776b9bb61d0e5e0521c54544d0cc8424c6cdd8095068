@@ -1,0 +1,1479 @@
+{
+ "law": "L010945",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "장기임대지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010945.A5",
+   "gloss": "x 가 e 로 y 에게 차액을 지원한다"
+  },
+  {
+   "name": "임대료차등부과",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010945.A5",
+   "gloss": "사업주체 x 가 소득수준별로 임대료를 차등 부과한다(개체 y, 기준 c)"
+  },
+  {
+   "name": "표준임대조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A5",
+   "gloss": "c 는 예산 범위에서 적용되는 표준 임대조건"
+  },
+  {
+   "name": "차액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A5",
+   "gloss": "c 는 표준 임대조건 산출 임대료 총액과 차등 부과 임대료 총액의 차액"
+  },
+  {
+   "name": "지원방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010945.A5",
+   "instrument": "대통령령",
+   "what": "차액 지원의 방법과 절차"
+  },
+  {
+   "name": "노후화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A8.P1",
+   "gloss": "x 는 건축물의 노후화(방지 대상)"
+  },
+  {
+   "name": "노후건축물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A8.P1",
+   "gloss": "x 는 노후건축물"
+  },
+  {
+   "name": "장기공공임대주택",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ y. 장기공공임대주택정의(x)",
+   "src": "L010945.A2.I1",
+   "gloss": "장기공공임대주택(정의어)"
+  },
+  {
+   "name": "장기공공임대주택정의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A2.I1",
+   "gloss": "x 는 다음 각 목 중 어느 하나에 해당하는 주택"
+  },
+  {
+   "name": "복지서비스시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A2.I4",
+   "gloss": "x 는 복지서비스시설(부대시설·복리시설·생산활동시설 등)"
+  },
+  {
+   "name": "사업주체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A2.I3",
+   "gloss": "x 는 사업주체(국가·지방자치단체·한국토지주택공사·지방공사)"
+  },
+  {
+   "name": "건축물",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001823.A2.P1.I2",
+   "gloss": "x 는 건축물(건축법 정의)"
+  },
+  {
+   "name": "리모델링",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A8.P1",
+   "gloss": "x 를 y 로 리모델링(주택법 제2조 정의 참조)"
+  },
+  {
+   "name": "기능향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A8.P1",
+   "gloss": "x 의 기능을 향상"
+  },
+  {
+   "name": "재원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A8.P2",
+   "gloss": "x 는 리모델링에 사용되는 재원"
+  },
+  {
+   "name": "리모델링시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A8.P2",
+   "gloss": "사업주체 x 가 제1항에 따라 장기공공임대주택 및 복지서비스시설 y 를 리모델링함"
+  },
+  {
+   "name": "재원지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A8.P2",
+   "gloss": "국가 x 가 재원 y 를 지원함"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L010945.A8.P1",
+   "gloss": "x 에 필요한 경우(불확정)"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "건폐율용적률높이완화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A10.P1",
+   "gloss": "c 는 사업 e 에서 건폐율·용적률·높이제한을 완화하는 조치"
+  },
+  {
+   "name": "리모델링재정비사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A10.P1",
+   "gloss": "x 는 제8조 리모델링 또는 제9조 재정비사업"
+  },
+  {
+   "name": "주변환경고려",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A10.P2",
+   "gloss": "사업 e 에서 바람길 등 주변 환경적 요인을 고려함"
+  },
+  {
+   "name": "임대의무기간적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A10.P3",
+   "gloss": "기존 장기공공임대주택 i 에 임대의무기간을 적용함"
+  },
+  {
+   "name": "도시공원확보기준완화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A10.P4",
+   "gloss": "사업 e 에서 도시공원 또는 녹지 확보 기준을 완화함"
+  },
+  {
+   "name": "통합심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A10.P4",
+   "gloss": "지방도시계획위원회(통합심의위원회 포함)의 심의를 거침"
+  },
+  {
+   "name": "건설공급관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A11",
+   "gloss": "사건 e 로 이 법에서 정하지 않은 사항 k 가 다뤄짐 — 원문 '건설ㆍ공급 및 관리에 관하여'"
+  },
+  {
+   "name": "이법미규정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010945.A11",
+   "phrase": "이 법에서 정하지 아니한 사항",
+   "gloss": "사항 k 가 이 법에서 정하지 않은 사항이다"
+  },
+  {
+   "name": "주택법적용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010945.A11",
+   "see": "L001809",
+   "gloss": "주택법이 적용되는 사항"
+  },
+  {
+   "name": "공동주택관리법적용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010945.A11",
+   "see": "L012345",
+   "gloss": "공동주택관리법이 적용되는 사항"
+  },
+  {
+   "name": "공공주택특별법적용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010945.A11",
+   "see": "L009595",
+   "gloss": "공공주택 특별법이 적용되는 사항"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "임대차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A618",
+   "gloss": "x 는 임대차"
+  },
+  {
+   "name": "임차인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A618",
+   "gloss": "x 는 임대차 y 의 임차인"
+  },
+  {
+   "name": "단지전체소유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A9.P1",
+   "gloss": "x 가 단지 y 전체를 소유하고 있다"
+  },
+  {
+   "name": "재정비사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A9.P1",
+   "gloss": "사업 e 는 주체 x 가 실시하는 재정비사업"
+  },
+  {
+   "name": "해체",
+   "arity": 2,
+   "kind": "ext",
+   "see": "건축물관리법 L013478.A2.I7",
+   "gloss": "건축물을 멸실시킴"
+  },
+  {
+   "name": "사업계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A9.P2",
+   "gloss": "p 는 재정비사업의 사업계획"
+  },
+  {
+   "name": "사업계획승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009595.A35.P1",
+   "gloss": "사업계획 p 에 대해 승인 a 를 받음"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A9.P2",
+   "gloss": "사건 e 는 사업계획 p 를 60일 이상 공고함"
+  },
+  {
+   "name": "임차인대표회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009595.A50.P1",
+   "gloss": "x 는 임차인대표회의"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A9.P2",
+   "gloss": "사건 e 는 사업계획을 임차인대표회의에 제출함"
+  },
+  {
+   "name": "입주자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A9.P2.I2",
+   "gloss": "y 는 입주자등"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A9.P3",
+   "gloss": "사건 e 는 사업계획에 대한 협의"
+  },
+  {
+   "name": "임대차계약",
+   "arity": 1,
+   "kind": "ext",
+   "see": "민법 L001706.A618",
+   "gloss": "c 는 임대차계약"
+  },
+  {
+   "name": "임대차계약해지",
+   "arity": 2,
+   "kind": "ext",
+   "see": "민법 L001706.A543",
+   "gloss": "사건 e 는 임대차계약 c 의 해지"
+  },
+  {
+   "name": "갱신계약",
+   "arity": 2,
+   "kind": "ext",
+   "see": "민법 L001706.A625",
+   "gloss": "사건 e 는 임대차계약 c 의 갱신"
+  },
+  {
+   "name": "재정비사업승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A9.P4",
+   "gloss": "사업계획 p 가 협의 결과를 반영하여 승인됨"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사업계획 작성ㆍ공고, 우선 입주, 이주ㆍ이전대책 등에 필요한 사항"
+  },
+  {
+   "name": "공급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A9.P1",
+   "gloss": "사건 e 는 세대를 장기공공임대주택으로 공급함"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010945.A3.P1",
+   "gloss": "x 는 입주자 삶의 질 향상 기본계획(5년마다 수립)",
+   "params": [
+    "x"
+   ],
+   "def": "입주자삶질향상기본계획(x)"
+  },
+  {
+   "name": "입주자삶질향상기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P1",
+   "gloss": "x 는 입주자 삶의 질 향상 기본계획"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P4",
+   "gloss": "x 는 기본계획에 따른 연도별 시행계획"
+  },
+  {
+   "name": "기본방향및목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P2.I1",
+   "gloss": "x 는 입주자 삶의 질 향상의 기본방향 및 목표"
+  },
+  {
+   "name": "공동체활성화프로그램",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P2.I2",
+   "gloss": "x 는 입주자 공동체 활성화를 위한 프로그램 개발 및 재정 지원에 관한 사항"
+  },
+  {
+   "name": "편의시설비용지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P2.I3",
+   "gloss": "x 는 노약자ㆍ장애인을 위한 승강기 등 편의시설 설치 및 보수비용 지원에 관한 사항"
+  },
+  {
+   "name": "유지보수비용지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P2.I4",
+   "gloss": "x 는 시설물 노후화 등으로 인한 유지보수 및 기능 향상에 필요한 비용 지원에 관한 사항"
+  },
+  {
+   "name": "복지시설장비운영비지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P2.I5",
+   "gloss": "x 는 복지서비스시설 내 장비 설치 및 시설 운영에 필요한 비용 지원에 관한 사항"
+  },
+  {
+   "name": "주거복지증진사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010945.A3.P2.I6",
+   "instrument": "대통령령",
+   "what": "입주자의 주거복지증진을 위하여 필요한 사항"
+  },
+  {
+   "name": "기본계획사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010945.A3.P5",
+   "instrument": "대통령령",
+   "what": "기본계획 및 시행계획의 수립ㆍ시행에 필요한 사항"
+  },
+  {
+   "name": "연도별",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P4",
+   "gloss": "x 는 연도 단위로 나뉜 계획"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A3.P3",
+   "gloss": "사건 e 로 개체 y 를 국회 소관 상임위원회에 보고"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A3.P1",
+   "gloss": "사건 e 로 개체 y 를 수립"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A3.P1",
+   "gloss": "사건 e 로 개체 y 를 시행"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A3.P2",
+   "gloss": "기본계획 y 에 사항 c 가 포함됨 (사건 e)"
+  },
+  {
+   "name": "국회소관상임위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P3",
+   "gloss": "x 는 국회 소관 상임위원회"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P1",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "국토교통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P1",
+   "gloss": "x 는 국토교통부장관"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P4",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "기본계획제1항수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P3",
+   "gloss": "x 는 제1항에 따라 기본계획을 수립한 때"
+  },
+  {
+   "name": "5년마다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3.P1",
+   "gloss": "사건 e 가 5년 주기로 반복됨"
+  },
+  {
+   "name": "실태조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A3_3.P1",
+   "gloss": "사건 e 는 x 의 장기공공임대주택 실태조사 실시"
+  },
+  {
+   "name": "실태조사사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010945.A3_3.P1",
+   "instrument": "대통령령",
+   "what": "장기공공임대주택 시설물 노후화, 편의시설 설치, 복지서비스시설 내 장비 설치 현황 등 실태조사 사항"
+  },
+  {
+   "name": "효율적수립시행",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010945.A3_3.P1",
+   "phrase": "효율적으로 수립ㆍ시행하기 위하여"
+  },
+  {
+   "name": "자료요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A3_3.P2",
+   "gloss": "사건 e 는 x 가 상대 y 에게 필요한 자료 제출 또는 의견 진술을 요청함"
+  },
+  {
+   "name": "관계기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3_3.P2",
+   "gloss": "x 는 관계 중앙행정기관 또는 관련 기관ㆍ단체의 장"
+  },
+  {
+   "name": "특별한사정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010945.A3_3.P2",
+   "phrase": "특별한 사정"
+  },
+  {
+   "name": "요청받은자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A3_3.P2",
+   "gloss": "x 는 요청을 받은 자"
+  },
+  {
+   "name": "요청준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A3_3.P2",
+   "gloss": "사건 e 는 x 가 요청에 따름"
+  },
+  {
+   "name": "입주자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A2.I4",
+   "gloss": "x 는 입주자"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A3_3.P3",
+   "gloss": "사건 e 는 x 가 y 의 의견을 들음"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "공동시설사용",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010945.A10_4.P1",
+   "gloss": "사업주체 x 가 입주자 동의를 받아 공동시설 i 를 단체 y 에게 사용하게 함"
+  },
+  {
+   "name": "공동시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A10_4.P1",
+   "gloss": "x 는 「주택법」 제2조제14호나목에 따른 공동시설으로서 대통령령으로 정하는 시설"
+  },
+  {
+   "name": "사회적기업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010365.A2.I1",
+   "see": "사회적기업 육성법 제2조제1호",
+   "gloss": "x 는 사회적기업"
+  },
+  {
+   "name": "사회적협동조합",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011528.A2.I3",
+   "see": "협동조합 기본법 제2조제3호",
+   "gloss": "x 는 사회적협동조합"
+  },
+  {
+   "name": "비영리단체",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010945.A10_4.P1.I3",
+   "instrument": "대통령령",
+   "what": "입주자의 주거복지증진을 위한 사업을 수행하는 비영리단체"
+  },
+  {
+   "name": "입주자동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A10_4.P1",
+   "gloss": "x 가 입주자 i 로부터 동의를 받음"
+  },
+  {
+   "name": "신고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010945.A10_4.P2",
+   "gloss": "사업주체 x 가 관할 구청장 y 에게 사건 e 를 신고함"
+  },
+  {
+   "name": "구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A10_4.P2",
+   "gloss": "x 는 자치구의 구청장"
+  },
+  {
+   "name": "공동주택관리사항준용",
+   "arity": 0,
+   "kind": "prim",
+   "src": "L010945.A10_4.P3",
+   "gloss": "입주자 동의 비율·절차·신고·취소·과태료 부과에 「공동주택관리법」 제35조·제102조를 준용"
+  },
+  {
+   "name": "경개",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A500",
+   "gloss": "x 는 경개"
+  },
+  {
+   "name": "시설개선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A1",
+   "gloss": "x 는 장기공공임대주택의 시설개선"
+  },
+  {
+   "name": "주거환경개선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A1",
+   "gloss": "x 는 장기공공임대주택 입주자의 주거환경개선"
+  },
+  {
+   "name": "주거복지증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A1",
+   "gloss": "x 는 장기공공임대주택 입주자의 주거복지증진"
+  },
+  {
+   "name": "삶의질향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010945.A1",
+   "gloss": "x 는 삶의 질 향상"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "이주신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A6",
+   "gloss": "사건 e 는 입주자 x 가 다른 장기공공임대주택으로의 이주를 신청하는 행위"
+  },
+  {
+   "name": "입주배정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A6",
+   "gloss": "사건 e 는 사업주체가 신청순위에 따라 입주를 배정하는 행위"
+  },
+  {
+   "name": "리모델링사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A6.I1",
+   "gloss": "x 가 현재 거주하는 주택 i 를 리모델링하거나 재정비사업을 실시하는 경우"
+  },
+  {
+   "name": "퇴거사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A6.I2",
+   "gloss": "천재지변이나 재난으로 인해 x 가 주택 i 에서 퇴거하여야 하는 경우"
+  },
+  {
+   "name": "책임외사유",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "입주자의 책임으로 돌릴 수 없는 사유",
+   "src": "L010945.A6.I3",
+   "gloss": "x 에게 책임을 돌릴 수 없는 사유가 있는 경우"
+  },
+  {
+   "name": "신청순위",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "신청순위",
+   "gloss": "신청의 순위"
+  },
+  {
+   "name": "입주자참여계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010945.A4",
+   "gloss": "c 는 사업주체 x 가 수립한 입주자 커뮤니티 활성화 계획"
+  },
+  {
+   "name": "입주자참여촉진",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010945.A4",
+   "phrase": "입주자의 참여를 촉진",
+   "gloss": "x 가 입주자의 참여를 촉진하는 행위"
+  },
+  {
+   "name": "입주자협력",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010945.A4",
+   "phrase": "입주자와 협력",
+   "gloss": "x 가 입주자와 협력하는 행위"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "사업주체(y) ∧ 임대료차등부과(y,x,c) ∧ 표준임대조건(c) ∧ 차액(c)",
+   "act": "∃ e. 장기임대지원(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "차액",
+   "tgt_class": "money",
+   "obj": "사업주체",
+   "obj_class": "body",
+   "note": "지원 방법은 대통령령(지원방법)에 위임. 예산 범위 한정은 open_texture 로 취급 가능",
+   "id": "A5.N1",
+   "src": "L010945.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "y"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "건축물(b) ∧ 노후화(b) ∧ 필요한경우(x) ∧ 장기공공임대주택(y)",
+   "act": "리모델링(y,y) ∧ 기능향상(y)",
+   "tgt": "장기공공임대주택 및 복지서비스시설",
+   "tgt_class": "record",
+   "obj": "장기공공임대주택",
+   "obj_class": "record",
+   "note": "'리모델링'의 정의는 「주택법」 제2조 참조(ext 정의 연결); 목적어 'y'와 복지서비스시설 포함 여부는 원문상 결합 불명확",
+   "id": "A8.N1",
+   "src": "L010945.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "사업주체(z) ∧ 리모델링시행(z,y) ∧ 재원(y)",
+   "act": "재원지원(x,y)",
+   "tgt": "재원",
+   "tgt_class": "money",
+   "obj": "재원",
+   "obj_class": "money",
+   "note": "'제1항에 따라' 조건은 리모델링시행으로 표현; 정의상 사업주체 z 는 복지서비스시설 포함",
+   "id": "A8.N2",
+   "src": "L010945.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "리모델링재정비사업(x)",
+   "act": "건폐율용적률높이완화(e,c)",
+   "tgt": "건폐율ㆍ용적률ㆍ높이제한",
+   "tgt_class": "rule",
+   "obj": "건폐율ㆍ용적률ㆍ높이제한",
+   "obj_class": "rule",
+   "exempt": "¬ 대통령령범위(c)",
+   "alt": "⊥",
+   "id": "A10.N1",
+   "src": "L010945.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "f"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "리모델링재정비사업(x)",
+   "act": "∃ e f. 주변환경고려(e,f) ∧ 행위자(e,x) ∧ 대상(e,f)",
+   "tgt": "주변 환경적 요인",
+   "tgt_class": "record",
+   "obj": "리모델링재정비사업",
+   "obj_class": "act",
+   "id": "A10.N2",
+   "src": "L010945.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "재정비사업실시(x) ∧ 기존장기공공임대주택(i)",
+   "act": "¬ 임대의무기간적용(x,i)",
+   "tgt": "임대의무기간",
+   "tgt_class": "rule",
+   "obj": "장기공공임대주택",
+   "obj_class": "act",
+   "id": "A10.N3",
+   "src": "L010945.A10.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "재정비사업(x)",
+   "act": "∃ g. 통합심의(e,g) ∧ 도시공원확보기준완화(e,c)",
+   "tgt": "도시공원 또는 녹지 확보 기준",
+   "tgt_class": "rule",
+   "obj": "도시공원 또는 녹지 확보 기준",
+   "obj_class": "rule",
+   "exempt": "¬ 대통령령범위(c)",
+   "id": "A10.N4",
+   "src": "L010945.A10.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "k"
+   ],
+   "subject": "⊤",
+   "cond": "장기공공임대주택(k) ∧ 건설공급관리(e,k) ∧ 이법미규정(k)",
+   "act": "주택법적용(k) ∧ 공동주택관리법적용(k) ∧ 공공주택특별법적용(k)",
+   "tgt": "사항",
+   "tgt_class": "rule",
+   "obj": "장기공공임대주택",
+   "obj_class": "rule",
+   "note": "건설공급관리(e,k) 의 e 는 암묵적 사건 결속; 적용 대상이 법령 간 관계이므로 declaration 으로 분류",
+   "id": "A11.N1",
+   "src": "L010945.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "단지전체소유(x,i)",
+   "act": "∃ e. 재정비사업(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "재정비사업",
+   "tgt_class": "act",
+   "obj": "재정비사업",
+   "obj_class": "act",
+   "id": "A9.N1",
+   "src": "L010945.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "n"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "재정비사업(e) ∧ 행위자(e,x)",
+   "act": "∃ f. 공급(f) ∧ 행위자(f,x) ∧ 내용(f,n) ∧ 장기공공임대주택(n)",
+   "tgt": "장기공공임대주택 세대수",
+   "tgt_class": "record",
+   "obj": "장기공공임대주택",
+   "obj_class": "personal_data",
+   "note": "기존 세대수 이상을 공급",
+   "id": "A9.N2",
+   "src": "L010945.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "재정비사업(e) ∧ 행위자(e,x)",
+   "act": "∃ p. 사업계획(p) ∧ 대상(e,p)",
+   "tgt": "사업계획",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "id": "A9.N3",
+   "src": "L010945.A9.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "t"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "사업계획(p) ∧ 행위자(x,p)",
+   "act": "∃ e. 공고(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 제출(e) ∧ 상대방(e,t) ∧ 임차인대표회의(t)",
+   "tgt": "사업계획 공고 및 제출",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "note": "병렬 2/2 — 60일 이상 공고 후 임차인대표회의 제출",
+   "id": "A9.N4",
+   "src": "L010945.A9.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "y"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "사업계획(p) ∧ 행위자(x,p)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 상대방(e,y) ∧ (임차인대표회의(y) ∨ 입주자등(y))",
+   "tgt": "사업계획",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "id": "A9.N5",
+   "src": "L010945.A9.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "p"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "사업계획(p) ∧ 재정비사업승인(p,x) ∧ 임대차계약(c)",
+   "act": "¬ ∃ e. 임대차계약해지(e,c) ∧ 행위자(e,x)",
+   "tgt": "임대차계약 해지 또는 갱신",
+   "tgt_class": "right",
+   "obj": "임대차계약",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "협의 결과를 반영한 사업계획에 대해 승인을 받은 경우에 한함",
+   "id": "A9.N6",
+   "src": "L010945.A9.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ b. 관계중앙행정기관장(b) ∧ 협의(e,b)",
+   "act": "∃ p. 입주자삶질향상기본계획(p) ∧ 수립(e,p) ∧ 5년마다(e)",
+   "tgt": "입주자 삶의 질 향상 기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "협의 는 수립의 전제 조건으로 기술; 수립 시한 5년 주기",
+   "id": "A3.N1",
+   "src": "L010945.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "기본방향및목표(c) ∧ 포함(p,c)",
+   "tgt": "기본계획 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 I1: 기본계획에 포함되어야 할 사항",
+   "id": "A3.N2",
+   "src": "L010945.A3.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "공동체활성화프로그램(c) ∧ 포함(p,c)",
+   "tgt": "기본계획 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 I2",
+   "id": "A3.N3",
+   "src": "L010945.A3.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "편의시설비용지원(c) ∧ 포함(p,c)",
+   "tgt": "기본계획 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 I3",
+   "id": "A3.N4",
+   "src": "L010945.A3.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "유지보수비용지원(c) ∧ 포함(p,c)",
+   "tgt": "기본계획 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 I4",
+   "id": "A3.N5",
+   "src": "L010945.A3.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "복지시설장비운영비지원(c) ∧ 포함(p,c)",
+   "tgt": "기본계획 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 I5",
+   "id": "A3.N6",
+   "src": "L010945.A3.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "주거복지증진사항(c) ∧ 포함(p,c)",
+   "tgt": "기본계획 사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 I6: 대통령령 위임 사항 포함",
+   "id": "A3.N7",
+   "src": "L010945.A3.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ q. 입주자삶질향상기본계획(q) ∧ 수립(e,q) ∧ 기본계획제1항수립(x)",
+   "act": "∃ b. 국회소관상임위원회(b) ∧ 보고(e,b)",
+   "tgt": "기본계획 수립 사실",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3.N8",
+   "src": "L010945.A3.P3"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "국토교통부장관(x) ∨ 지방자치단체장(x)",
+   "cond": "기본계획(p)",
+   "act": "∃ q. 시행계획(q) ∧ 수립(e,q) ∧ 연도별(q)",
+   "tgt": "연도별 시행계획",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "note": "주체 확장: 국토교통부장관 및 지방자치단체의 장",
+   "id": "A3.N9",
+   "src": "L010945.A3.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x) ∨ 지방자치단체장(x)",
+   "cond": "∃ p. 효율적수립시행(p,x)",
+   "act": "∃ e. 실태조사(e,x) ∧ 행위자(e,x) ∧ ∃ c. 실태조사사항(c,x)",
+   "tgt": "실태조사",
+   "tgt_class": "proceeding",
+   "obj": "실태조사",
+   "obj_class": "proceeding",
+   "note": "실태조사 대상 사항은 대통령령 위임",
+   "id": "A3_3.N1",
+   "src": "L010945.A3_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부장관(x) ∨ 지방자치단체장(x)",
+   "cond": "필요한경우(x) ∧ 실태조사사항(c,x)",
+   "act": "∃ e. 자료요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 관계기관장(y)",
+   "tgt": "자료 제출 또는 의견 진술",
+   "tgt_class": "record",
+   "obj": "실태조사",
+   "obj_class": "proceeding",
+   "note": "관계기관장 y 는 관계 중앙행정기관 또는 관련 기관ㆍ단체의 장",
+   "id": "A3_3.N2",
+   "src": "L010945.A3_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "요청받은자(y)",
+   "cond": "∃ e0. 자료요청(e0) ∧ 상대방(e0,y) ∧ ¬특별한사정(y)",
+   "act": "∃ e. 요청준수(e) ∧ 행위자(e,y)",
+   "tgt": "요청에 따름",
+   "tgt_class": "act",
+   "obj": "실태조사",
+   "obj_class": "proceeding",
+   "exempt": "특별한사정(y)",
+   "note": "특별한 사정이 있으면 면제",
+   "id": "A3_3.N3",
+   "src": "L010945.A3_3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x) ∨ 지방자치단체장(x)",
+   "cond": "필요한경우(x)",
+   "act": "∃ e. 의견청취(e) ∧ 행위자(e,x) ∧ ∃ y. (사업주체(y) ∨ 입주자(y)) ∧ 대상(e,y)",
+   "tgt": "사업주체 및 입주자의 의견",
+   "tgt_class": "person",
+   "obj": "실태조사",
+   "obj_class": "proceeding",
+   "id": "A3_3.N4",
+   "src": "L010945.A3_3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "공동시설(i) ∧ 입주자동의(x,i) ∧ (사회적기업(y) ∨ 사회적협동조합(y) ∨ 비영리단체(y))",
+   "act": "공동시설사용(x,i,y)",
+   "tgt": "공동시설",
+   "tgt_class": "record",
+   "obj": "복지서비스시설",
+   "obj_class": "personal_data",
+   "note": "영리행위 수반 사용 포함; 「공동주택관리법」 제35조제1항제1호 적용 배제(에도 불구)",
+   "id": "A10_4.N1",
+   "src": "L010945.A10_4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "∃ i y. 공동시설사용(x,i,y)",
+   "act": "∃ e c. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 구청장(c)",
+   "tgt": "신고",
+   "tgt_class": "proceeding",
+   "obj": "공동시설사용",
+   "obj_class": "act",
+   "id": "A10_4.N2",
+   "src": "L010945.A10_4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이법(b) ∧ 적용대상(b,x)",
+   "cond": "⊤",
+   "act": "∃ e y. 지원(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ (시설개선(y) ∨ 주거환경개선(y) ∨ 주거복지증진(y))",
+   "tgt": "필요한 사항",
+   "tgt_class": "act",
+   "obj": "장기공공임대주택 입주자",
+   "obj_class": "personal_data",
+   "note": "목적·원칙 선언 조문이므로 행위의 실질 효력은 없다; '이 법'은 법 자체를 가리키므로 술어로 표현",
+   "id": "A1.N1",
+   "src": "L010945.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "입주자(x)",
+   "cond": "장기공공임대주택(i) ∧ 거주(x,i) ∧ (리모델링사유(x,i) ∨ 퇴거사유(x,i) ∨ 책임외사유(x,i))",
+   "act": "∃ e. 이주신청(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "이주",
+   "tgt_class": "proceeding",
+   "obj": "장기공공임대주택",
+   "obj_class": "act",
+   "note": "거주 술어는 정의되지 않은 암묵 결속",
+   "id": "A6.N1",
+   "src": "L010945.A6"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "사업주체(y)",
+   "cond": "∃ x. 입주자(x) ∧ ∃ i. 장기공공임대주택(i) ∧ 이주신청(e,x,i) ∧ 신청순위(e)",
+   "act": "∃ f. 입주배정(f) ∧ 행위자(f,y) ∧ 대상(f,e)",
+   "tgt": "신청",
+   "tgt_class": "proceeding",
+   "obj": "입주배정",
+   "obj_class": "act",
+   "id": "A6.N2",
+   "src": "L010945.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사업주체(x)",
+   "cond": "입주자(y)",
+   "act": "∃ c. 입주자참여계획(c,x) ∧ 입주자참여촉진(x,y) ∧ 입주자협력(x,y)",
+   "tgt": "입주자의 참여",
+   "tgt_class": "person",
+   "obj": "입주자",
+   "obj_class": "person",
+   "note": "조문은 삶의 질 향상 목적하의 계획 수립·참여 촉진·협력을 하나의 의무로 묶음; 계획 수립은 목적 조항 성격이 있음",
+   "id": "A4.N1",
+   "src": "L010945.A4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L010945.A10_4.P3.deem",
+   "src": "L010945.A10_4.P3",
+   "as": "사업주체",
+   "who": "∃ b. 입주자등(b)",
+   "scope": {
+    "uids": [
+     "L010945.A10_4.P3"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

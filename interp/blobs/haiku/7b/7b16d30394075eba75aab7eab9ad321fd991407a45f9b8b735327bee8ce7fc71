@@ -1,0 +1,107 @@
+{
+ "law": "L001220",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "재난발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001220.A4",
+   "gloss": "x 는 제1조의 재난이 발생한 상태 (지금은 개체 x 로 둔다)"
+  },
+  {
+   "name": "공고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001220.A4",
+   "gloss": "사건 e 는 x 가 y(소명자료·제출날짜)를 관할 지방법원 소재지 일간신문에 공고하는 행위"
+  },
+  {
+   "name": "소명자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001220.A4",
+   "gloss": "y 는 제2조의 소송관계인이 제출할 구체적인 소명 자료 (x 는 그 소송관계인 쪽 개체)"
+  },
+  {
+   "name": "제출날짜",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001220.A4",
+   "gloss": "y 는 소명자료의 제출 날짜"
+  },
+  {
+   "name": "관할지방법원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001220.A4",
+   "gloss": "y 는 법원 x 관할의 지방법원"
+  },
+  {
+   "name": "일간신문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001220.A4",
+   "gloss": "x 는 지방법원 소재지에서 발간하는 일간신문"
+  },
+  {
+   "name": "공고횟수2회이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001220.A4",
+   "gloss": "사건 e 는 2회 이상 반복된 공고 중 하나"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "법원(x) ∧ 법원장(x)",
+   "cond": "재난발생(i) ∧ 관할(x,y) ∧ 관할지방법원(y,x) ∧ 소명자료(i,y) ∧ 제출날짜(i,y)",
+   "act": "∃ e. 공고(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,y) ∧ 공고횟수2회이상(e)",
+   "tgt": "소명자료와 제출 날짜",
+   "tgt_class": "record",
+   "obj": "소명자료",
+   "obj_class": "record",
+   "note": "제2조 소송관계인 주체는 소명자료 i 와 y 에 암묵 결속; 법원장 신분은 법원(x)의 술어로 처리",
+   "id": "A4.N1",
+   "src": "L001220.A4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

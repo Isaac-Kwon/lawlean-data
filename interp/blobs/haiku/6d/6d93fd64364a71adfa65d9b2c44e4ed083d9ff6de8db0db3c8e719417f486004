@@ -1,0 +1,415 @@
+{
+ "law": "L000383",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "관할수역내어업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A2",
+   "gloss": "x 는 관할수역 내에서 어업을 하려고 하는 자이다"
+  },
+  {
+   "name": "허가받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000383.A2",
+   "gloss": "x 는 기관 b 로부터 허가를 받는다"
+  },
+  {
+   "name": "해양수산부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A2",
+   "gloss": "b 는 해양수산부장관이다"
+  },
+  {
+   "name": "어업허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A2",
+   "gloss": "a 는 관할수역내 어업에 대한 허가이다"
+  },
+  {
+   "name": "관할수역",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000383.A1",
+   "gloss": "x 는 어업자원보호를 위한 관할수역이다",
+   "params": [
+    "x"
+   ],
+   "def": "∃ s. 해양(x) ∧ 경계선간(x,s)"
+  },
+  {
+   "name": "해양",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A1",
+   "gloss": "x 는 해양이다"
+  },
+  {
+   "name": "경계선간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000383.A1",
+   "gloss": "x 는 y 로 조성되는 경계선 사이의 해역이다"
+  },
+  {
+   "name": "어업자원보호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A1",
+   "gloss": "x 는 어업자원을 보호하기 위한 목적이다"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "수색",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 수색"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "사법경찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관"
+  },
+  {
+   "name": "사법경찰관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관 또는 사법경찰리"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "범죄수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 는 전조의 범죄수사 (제3조 위반 범죄에 대한 수사)"
+  },
+  {
+   "name": "해군함정승무장교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 는 해군함정의 승무장교"
+  },
+  {
+   "name": "해군사병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 는 해군함정의 사병"
+  },
+  {
+   "name": "대통령령공무원",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000383.A4",
+   "instrument": "대통령령",
+   "what": "사법경찰관리의 직무를 행하는 그 밖의 공무원의 범위"
+  },
+  {
+   "name": "직무집행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 가 사건 y 에 대해 사법경찰관리의 직무를 행한다"
+  },
+  {
+   "name": "범칙선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 는 범칙선박"
+  },
+  {
+   "name": "회항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 는 범칙선박의 회항 조치"
+  },
+  {
+   "name": "혐의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "사건 k 에 대해 x 에게 제2조 위반의 혐의가 있다"
+  },
+  {
+   "name": "단순통과선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 는 단순한 통과선박"
+  },
+  {
+   "name": "정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 를 정지시키는 처분"
+  },
+  {
+   "name": "임검",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 에 대한 임검"
+  },
+  {
+   "name": "수색처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 에 대한 수색"
+  },
+  {
+   "name": "기타처분",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000383.A4",
+   "phrase": "기타 필요한 처분"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000383.A4",
+   "phrase": "필요하다고 인정한"
+  },
+  {
+   "name": "수사진행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A4",
+   "gloss": "x 는 전항의 수사"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "징역형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A3",
+   "gloss": "x 는 3년 이하의 징역형"
+  },
+  {
+   "name": "벌금형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A3",
+   "gloss": "x 는 3천만원 이하의 벌금형"
+  },
+  {
+   "name": "소유소지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000383.A3",
+   "gloss": "x 가 물건 i 를 소유하거나 소지하고 있다"
+  },
+  {
+   "name": "어선구제품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000383.A3",
+   "gloss": "i 는 어선, 어구, 채포물, 양식물 및 그 제품이다"
+  },
+  {
+   "name": "몰수처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000383.A3",
+   "gloss": "법원이 물건 i 를 몰수한다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "b"
+   ],
+   "subject": "관할수역내어업(x)",
+   "cond": "∃ b. 해양수산부장관(b) ∧ 어업허가(a)",
+   "act": "∃ b. 해양수산부장관(b) ∧ 허가받다(x,b) ∧ 대상(a,x)",
+   "tgt": "허가",
+   "tgt_class": "right",
+   "obj": "관할수역내의 어업",
+   "obj_class": "act",
+   "note": "하려고 하는 자 — 어업을 하려는 의사 단계부터 적용되는 것으로 읽음",
+   "id": "A2.N1",
+   "src": "L000383.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "해양(x)",
+   "act": "관할수역(x)",
+   "tgt": "해양",
+   "tgt_class": "record",
+   "obj": "관할수역",
+   "obj_class": "rule",
+   "note": "한반도 해안과 부속도서 연결 경계선으로 조성되는 해역을 관할수역으로 정함. 경계선 좌표 세부(ㄱ~ㅈ)는 기하 열거로 원문 보존",
+   "id": "A1.N1",
+   "src": "L000383.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "해군함정승무장교(x) ∨ 해군사병(x) ∨ 대통령령공무원(x)",
+   "cond": "범죄수사(x)",
+   "act": "∃ e. 직무집행(e,x) ∧ 행위자(e,x)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "사법경찰관리",
+   "obj_class": "body",
+   "id": "A4.N1",
+   "src": "L000383.A4"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "b",
+    "a"
+   ],
+   "subject": "사법경찰관(x)",
+   "cond": "수사진행(x) ∧ 필요인정(a,x) ∧ 범칙선박(b)",
+   "act": "∃ e. 회항(e) ∧ 행위자(e,x) ∧ 대상(e,b)",
+   "tgt": "범칙선박의 회항",
+   "tgt_class": "measure",
+   "obj": "범칙선박",
+   "obj_class": "act",
+   "id": "A4.N2",
+   "src": "L000383.A4"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "k"
+   ],
+   "subject": "사법경찰관(x)",
+   "cond": "혐의(k,i) ∧ 단순통과선박(i) ∧ 필요인정(a,x)",
+   "act": "∃ e. 정지(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ f. 임검(f) ∧ 행위자(f,x) ∧ 대상(f,i) ∧ ∃ g. 수색처분(g) ∧ 행위자(g,x) ∧ 대상(g,i) ∧ ∃ h. 기타처분(h) ∧ 행위자(h,x) ∧ 대상(h,i)",
+   "tgt": "선박",
+   "tgt_class": "act",
+   "obj": "선박",
+   "obj_class": "act",
+   "note": "기타처분의 범위는 원문에 한정 없음; 사법경찰관 주체는 사법경찰관리 정의 차용 가정",
+   "id": "A4.N3",
+   "src": "L000383.A4"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A3.P1",
+   "src": "L000383.A3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. @breach[L000383.A2.N1](x,k,a)",
+   "trigger": "@breach[L000383.A2.N1](x,k,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

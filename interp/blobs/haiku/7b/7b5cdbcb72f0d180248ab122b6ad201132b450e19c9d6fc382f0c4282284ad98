@@ -1,0 +1,1880 @@
+{
+ "law": "L009222",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "민주화운동",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009222.A2",
+   "gloss": "x 는 민주화운동 (대통령령으로 정하는 활동)",
+   "params": [
+    "x"
+   ],
+   "def": "활동(x) ∧ 대통령령정함(x)"
+  },
+  {
+   "name": "활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A2",
+   "gloss": "x 는 활동 (국민의 자유와 권리를 회복ㆍ신장시킨 활동)"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009222.A2",
+   "instrument": "대통령령",
+   "what": "민주화운동에 해당하는 활동의 범위"
+  },
+  {
+   "name": "설립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A1",
+   "gloss": "x 는 민주화운동기념사업회를 설립하는 것"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "기념사업회",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009222.A3",
+   "gloss": "x 는 민주화운동기념사업회(이하 기념사업회)이다",
+   "params": [
+    "x"
+   ],
+   "def": "법인(x)"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "정관포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A5.P1",
+   "gloss": "c 는 법인 x 의 정관에 포함되어야 하는 사항"
+  },
+  {
+   "name": "사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A5.P1",
+   "gloss": "x 는 정관에 기재될 사항 (목적, 명칭, 소재지 등)"
+  },
+  {
+   "name": "정관변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A5.P2",
+   "gloss": "사건 e 는 법인 x 의 정관 변경 행위"
+  },
+  {
+   "name": "정관변경인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A5.P2",
+   "gloss": "사건 e 는 행정안전부장관이 정관 변경을 인가하는 행위"
+  },
+  {
+   "name": "행정안전부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A5.P2",
+   "gloss": "x 는 행정안전부장관"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A6",
+   "gloss": "x 가 사업 e 를 수행한다"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A6",
+   "gloss": "x 는 이 법 제6조에 열거된 사업의 하나이다"
+  },
+  {
+   "name": "사업목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A6",
+   "gloss": "사업 e 는 목적 p 를 달성하기 위한 것이다"
+  },
+  {
+   "name": "기념관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009222.A6.I1",
+   "see": "L009222.A6.I1",
+   "gloss": "민주화운동기념관"
+  },
+  {
+   "name": "기념사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A6.I1",
+   "gloss": "x 는 기념관의 건립 또는 운영 사업이다"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "임기기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A8.P1",
+   "gloss": "x 의 임기가 기간 c 로 정해져 있다"
+  },
+  {
+   "name": "연임가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A8.P1",
+   "gloss": "x 는 연임할 수 있다"
+  },
+  {
+   "name": "임기동일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A8.P1",
+   "gloss": "x 의 임기는 y 의 임기와 같다"
+  },
+  {
+   "name": "이사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A8.P1",
+   "gloss": "x 는 이사장이다"
+  },
+  {
+   "name": "부이사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A8.P1",
+   "gloss": "x 는 부이사장이다"
+  },
+  {
+   "name": "기념사업회이사",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009222.A8.P1",
+   "gloss": "x 는 이 법의 이사이다 (민법 이사 차용)"
+  },
+  {
+   "name": "기념사업회감사",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009222.A8.P2",
+   "gloss": "x 는 이 법의 감사이다 (민법 감사 차용)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A10",
+   "gloss": "x 는 기념사업회의 임원"
+  },
+  {
+   "name": "결격사유해당",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001719.A33",
+   "phrase": "「국가공무원법」 제33조 각 호의 결격사유에 해당하는 사람"
+  },
+  {
+   "name": "임원결격",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009222.A10",
+   "params": [
+    "x"
+   ],
+   "def": "국민(x) ∧ ¬국민(x) ∨ 결격사유해당(x) ∨ ∃ p. 정관(p,기념사업회) ∧ 정관에서임원금지(p,x)"
+  },
+  {
+   "name": "정관에서임원금지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A10.I3",
+   "gloss": "정관 p 가 x 를 임원이 될 수 없게 한다"
+  },
+  {
+   "name": "심의의결사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A11.P1",
+   "gloss": "x 는 기념사업회의 업무에 관한 중요 사항"
+  },
+  {
+   "name": "이사회설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A11.P1",
+   "gloss": "x 는 기념사업회에 두는 이사회"
+  },
+  {
+   "name": "이사회구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A11.P2",
+   "gloss": "x 는 이사회 y 를 구성하는 이사장·부이사장·이사 중 하나"
+  },
+  {
+   "name": "소집요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A11.P3",
+   "gloss": "사건 e 는 재적 이사 3분의 1 이상이 이사회 소집을 요구한 사건"
+  },
+  {
+   "name": "의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A11.P3",
+   "gloss": "x 는 이사회 y 의 의장"
+  },
+  {
+   "name": "재적과반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A11.P4",
+   "gloss": "사건 e 는 재적 이사 과반수의 출석과 출석 이사 과반수의 찬성으로 이루어진 의결"
+  },
+  {
+   "name": "정관특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A11.P4",
+   "gloss": "정관에 이사회 의결에 관한 특별한 규정이 있음"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L009222.A11.P3",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 와 e 사이 지체 없이"
+  },
+  {
+   "name": "출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A11.P5",
+   "gloss": "사건 e 는 x 가 이사회 y 에 출석한 사건"
+  },
+  {
+   "name": "진술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A11.P5",
+   "gloss": "사건 e 는 의견을 진술하는 사건"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "사업계획예산결산심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A12.I1",
+   "gloss": "c 는 사건 k 로 심의·의결되는 사업계획과 예산 및 결산에 관한 사항"
+  },
+  {
+   "name": "정관변경의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A12.I2",
+   "gloss": "c 는 사건 k 로 의결되는 정관 변경에 관한 사항"
+  },
+  {
+   "name": "해산의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A12.I3",
+   "gloss": "c 는 사건 k 로 의결되는 기념사업회 해산에 관한 사항"
+  },
+  {
+   "name": "임원임면의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A12.I4",
+   "gloss": "c 는 사건 k 로 의결되는 임원의 임면에 관한 사항"
+  },
+  {
+   "name": "재산처분의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A12.I5",
+   "gloss": "c 는 사건 k 로 의결되는 재산의 취득·관리 및 처분에 관한 사항"
+  },
+  {
+   "name": "정관권한사항의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A12.I6",
+   "gloss": "c 는 사건 k 로 의결되는 정관에 따라 이사회 권한에 속하는 사항"
+  },
+  {
+   "name": "운영중요사항의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A12.I7",
+   "gloss": "c 는 사건 k 로 의결되는 운영상 중요한 사항으로서 이사장이 회의에 부치는 사항"
+  },
+  {
+   "name": "사무처",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A13.P1",
+   "gloss": "x 는 기념사업회에 둔 사무처이다"
+  },
+  {
+   "name": "사무처설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A13.P1",
+   "gloss": "사건 e 로 기념사업회 b 에 사무처를 둔다"
+  },
+  {
+   "name": "사무처관련사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A13.P2",
+   "gloss": "c 는 사무처에 관한 사항이다"
+  },
+  {
+   "name": "정관정함",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "정관",
+   "what": "사무처에 관한 사항을 정관으로 정한다",
+   "src": "L009222.A13.P2"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "보조",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009222.A14.P1",
+   "gloss": "x 가 예산 범위에서 사건 e 로 경비 c 를 보조한다"
+  },
+  {
+   "name": "사업업무경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A14.P1",
+   "gloss": "x 는 기념사업회의 사업과 업무 수행에 필요한 경비"
+  },
+  {
+   "name": "출연",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009222.A14.P2",
+   "gloss": "x 가 사건 e 로 재산 c 를 기념사업회에 출연한다"
+  },
+  {
+   "name": "기부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009222.A14.P2",
+   "gloss": "x 가 사건 e 로 재산 c 를 기념사업회에 기부한다"
+  },
+  {
+   "name": "기념사업회재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A14.P2",
+   "gloss": "x 는 기념사업회의 업무 수행 지원을 위해 출연되는 금전 또는 재산"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "예산의 범위에서",
+   "src": "L009222.A14.P1"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "무상대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A15",
+   "gloss": "c 는 개체 x 가 대상 y 를 무상으로 대부하는 것"
+  },
+  {
+   "name": "기념사업회설립운영필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009222.A15",
+   "phrase": "기념사업회의 설립과 운영을 위하여 필요한 경우"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009222.A15",
+   "see": "L001598.A2.I1"
+  },
+  {
+   "name": "공유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009222.A15",
+   "see": "L010000.A2.I1"
+  },
+  {
+   "name": "관람료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A16",
+   "gloss": "c 는 기념관 k 의 관람료"
+  },
+  {
+   "name": "이용료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A16",
+   "gloss": "c 는 기념관 k 의 자료 또는 시설 이용에 대한 이용료"
+  },
+  {
+   "name": "이용료받기",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009222.A16",
+   "gloss": "사건 e 에서 x 가 c 를 받는다"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A17",
+   "gloss": "c 는 회계연도"
+  },
+  {
+   "name": "정부회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A17",
+   "gloss": "c 는 정부의 회계연도"
+  },
+  {
+   "name": "회계연도따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A17",
+   "gloss": "x 의 회계연도는 정부의 회계연도에 따른다"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A18.P1",
+   "gloss": "x 는 기념사업회의 사업계획서"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A18.P1",
+   "gloss": "x 는 기념사업회의 예산서"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A18.P1",
+   "gloss": "사건 e 는 주체가 문서를 행정기관에 제출하는 행위"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A18.P1",
+   "gloss": "사건 e 는 행정안전부장관이 계획·예산을 승인하는 행위"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A18.P1",
+   "gloss": "사건 e 는 승인받은 주요 내용을 바꾸는 행위"
+  },
+  {
+   "name": "주요내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A18.P1",
+   "gloss": "x 는 사업계획 및 예산의 주요 내용"
+  },
+  {
+   "name": "목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A18.P2",
+   "gloss": "x 는 사업계획서에 표시할 목표"
+  },
+  {
+   "name": "방침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A18.P2",
+   "gloss": "x 는 사업계획서에 표시할 방침"
+  },
+  {
+   "name": "주요사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A18.P2",
+   "gloss": "x 는 사업계획서에 표시할 주요 사업의 내용"
+  },
+  {
+   "name": "필요예산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A18.P2",
+   "gloss": "x 는 사업계획서에 표시할 필요 예산"
+  },
+  {
+   "name": "표시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A18.P2",
+   "gloss": "사건 e 는 문서 x 에 항목을 구분하여 기재하는 행위"
+  },
+  {
+   "name": "첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A18.P2",
+   "gloss": "사건 e 는 내용을 명백히 하는 자료를 문서에 덧붙이는 행위"
+  },
+  {
+   "name": "명백화자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A18.P2",
+   "gloss": "x 는 그 내용을 명백히 하는 데 필요한 자료"
+  },
+  {
+   "name": "시작전",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "해당 회계연도가 시작되기 전까지",
+   "gloss": "사건 e 가 회계연도 x 의 시작 이전인지 여부"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "결산서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A19",
+   "gloss": "e 는 개체 x 가 결산서 i 를 작성하는 사건"
+  },
+  {
+   "name": "세입세출결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A19",
+   "gloss": "i 는 매 회계연도의 세입ㆍ세출결산서"
+  },
+  {
+   "name": "결산서검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A19",
+   "gloss": "e 는 결산서 i 에 대해 공인회계사의 검사를 받는 사건"
+  },
+  {
+   "name": "공인회계사검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A19",
+   "gloss": "k 는 공인회계사의 검사"
+  },
+  {
+   "name": "회계연도종료후60일이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L009222.A19",
+   "phrase": "해당 회계연도가 끝난 후 60일 이내에",
+   "gloss": "사건 a 로부터 e 가 60일 이내에 일어남"
+  },
+  {
+   "name": "결산서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A19",
+   "gloss": "e 는 결산서 i 를 제출하는 사건"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A20.P1",
+   "gloss": "e 는 기념사업회가 상대에게 자료 제공을 요청하는 사건"
+  },
+  {
+   "name": "자료제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A20.P1",
+   "gloss": "c 는 열람·복사·대여·위탁전시 등 요청 대상 자료 제공 행위"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A20.P1",
+   "gloss": "x 는 국가기관·지방자치단체·교육기관·연구단체 그 밖의 관계인"
+  },
+  {
+   "name": "요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A20.P2",
+   "gloss": "a 는 제1항 요청을 받은 사건, y 는 받은 자"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유",
+   "src": "L009222.A20.P2",
+   "gloss": "x 는 협조 면제의 특별한 사유가 있는 상황"
+  },
+  {
+   "name": "협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A20.P2",
+   "gloss": "e 는 요청에 응하여 협조하는 사건"
+  },
+  {
+   "name": "지도감독",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009222.A21",
+   "gloss": "x 가 사건 e 에서 대상 y 의 업무를 지도·감독한다"
+  },
+  {
+   "name": "기념사업회업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A21",
+   "gloss": "y 는 기념사업회의 업무이다"
+  },
+  {
+   "name": "준용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A22",
+   "gloss": "x 는 이 법에서 규정한 것을 제외하고 준용되는 규정"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A9.P1",
+   "gloss": "x 가 y 를 대표한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A9.P1",
+   "gloss": "x 가 y 의 업무를 총괄한다"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A9.P1",
+   "gloss": "x 가 y 를 지휘·감독한다"
+  },
+  {
+   "name": "대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A9.P2",
+   "gloss": "x 가 y 의 직무를 대행한다"
+  },
+  {
+   "name": "부득이사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009222.A9.P2",
+   "phrase": "부득이한 사유"
+  },
+  {
+   "name": "심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A9.P3",
+   "gloss": "x 가 y 를 심의·의결한다"
+  },
+  {
+   "name": "처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009222.A9.P3",
+   "gloss": "x 가 y 를 처리한다"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A9.P1",
+   "gloss": "x 는 기념사업회의 소속 직원"
+  },
+  {
+   "name": "중요사항",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009222.A9.P3",
+   "phrase": "중요 사항"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A9.P1",
+   "gloss": "x 는 기념사업회의 업무"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009222.A9.P2",
+   "gloss": "x 는 임원의 직무"
+  },
+  {
+   "name": "감사자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009222.A9.P4",
+   "see": "L001706.A66",
+   "gloss": "감사 (민법 정의어)"
+  },
+  {
+   "name": "정관정함2",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009222.A9.P2",
+   "instrument": "정관",
+   "what": "임원의 직무 대행 방법"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "설립(민주화운동기념사업회)",
+   "tgt": "민주화운동기념사업회",
+   "tgt_class": "body",
+   "obj": "민주화운동기념사업회",
+   "obj_class": "body",
+   "note": "목적 선언 조문이므로 실질 규범이 아니라 설립 근거 선언으로 기록",
+   "id": "A1.N1",
+   "src": "L009222.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "기념사업회(x)",
+   "tgt": "민주화운동기념사업회",
+   "tgt_class": "body",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "법인격 부여의 선언적 구성 규정",
+   "id": "A3.N1",
+   "src": "L009222.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "목적에 관한 사항을 정관에 포함",
+   "id": "A5.N1",
+   "src": "L009222.A5.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "명칭",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "명칭에 관한 사항을 정관에 포함",
+   "id": "A5.N2",
+   "src": "L009222.A5.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "주된 사무소의 소재지",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N3",
+   "src": "L009222.A5.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "사업과 그 집행에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N4",
+   "src": "L009222.A5.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "조직에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N5",
+   "src": "L009222.A5.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "임원 및 직원에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N6",
+   "src": "L009222.A5.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "이사회의 운영에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N7",
+   "src": "L009222.A5.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "자산 및 회계에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N8",
+   "src": "L009222.A5.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "정관의 변경에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N9",
+   "src": "L009222.A5.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사항(c)",
+   "act": "정관포함(c,x)",
+   "tgt": "공고방법에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N10",
+   "src": "L009222.A5.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "∃ z. 정관(z,x) ∧ 정관변경(e,x) ∧ 행위자(e,x) ∧ 대상(e,z)",
+   "act": "∃ e2 b. 정관변경인가(e2,b) ∧ 행정안전부장관(b) ∧ 행위자(e2,b) ∧ 대상(e2,z)",
+   "tgt": "정관 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 변경 시 행정안전부장관 인가를 받아야 함; 인가 주체는 행정안전부장관",
+   "id": "A5.N11",
+   "src": "L009222.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사업(e) ∧ 사업목적(e,목적)",
+   "act": "수행(x,e)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "목적은 제1조 참조. 수행은 '해야 한다'가 아니라 기관의 사업 수행 권한·임무 서술이므로 power 로 둠.",
+   "id": "A6.N1",
+   "src": "L009222.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "기념사업회이사(x)",
+   "cond": "⊤",
+   "act": "임기기간(x,삼년) ∧ 연임가능(x)",
+   "tgt": "이사의 임기",
+   "tgt_class": "right",
+   "obj": "이사",
+   "obj_class": "body",
+   "note": "임기 3년 및 연임 허용",
+   "id": "A8.N1",
+   "src": "L009222.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x) ∨ 부이사장(y)",
+   "cond": "⊤",
+   "act": "임기동일(x,y)",
+   "tgt": "이사장·부이사장의 임기",
+   "tgt_class": "body",
+   "obj": "이사장·부이사장",
+   "obj_class": "body",
+   "note": "이사장·부이사장 임기는 이사 임기와 같음 (교차 참조는 기념사업회이사 임기)",
+   "id": "A8.N2",
+   "src": "L009222.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "기념사업회감사(x)",
+   "cond": "⊤",
+   "act": "임기기간(x,이년)",
+   "tgt": "감사의 임기",
+   "tgt_class": "right",
+   "obj": "감사",
+   "obj_class": "body",
+   "note": "임기 2년",
+   "id": "A8.N3",
+   "src": "L009222.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "기념사업회감사(x)",
+   "cond": "⊤",
+   "act": "연임가능(x)",
+   "tgt": "감사의 임기",
+   "tgt_class": "right",
+   "obj": "감사",
+   "obj_class": "body",
+   "note": "감사 연임 허용",
+   "id": "A8.N4",
+   "src": "L009222.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "임원결격(x)",
+   "act": "¬(∃ e. 임원(x) ∧ 기념사업회(e))",
+   "tgt": "기념사업회의 임원",
+   "tgt_class": "body",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "열거 1·2·3호의 선언을 하나의 조건 임원결격(x) 으로 묶음; 1호 '대한민국 국민이 아닌 사람' 은 국민(x) 의 부정으로 해석",
+   "id": "A10.N1",
+   "src": "L009222.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "심의의결사항(x)",
+   "act": "∃ b. 이사회설치(b) ∧ 행위자(e,x) ∧ 대상(e,b)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A11.N1",
+   "src": "L009222.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "y"
+   ],
+   "subject": "이사회(y)",
+   "cond": "⊤",
+   "act": "∀ z. 이사회구성(z,y) → 이사(z) ∨ 이사장(z) ∨ 부이사장(z)",
+   "tgt": "이사",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A11.N2",
+   "src": "L009222.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "이사장(x)",
+   "cond": "소집요구(e,y) ∨ ⊤",
+   "act": "∃ b. 이사회(b) ∧ 대상(e,b) ∧ 행위자(e,x) ∧ 의장(x,b)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "exempt": "소집요구(e,y) ∧ ¬ 지체없이(e,e)",
+   "alt": "⊥",
+   "note": "단서는 지체없이 소집 의무를 부과하는 조건부 규범",
+   "id": "A11.N3",
+   "src": "L009222.A11.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "이사회(y)",
+   "cond": "¬ 정관특별규정(y)",
+   "act": "재적과반(e) ∧ 행위자(e,y) ∧ 대상(e,y)",
+   "tgt": "의결",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A11.N4",
+   "src": "L009222.A11.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "감사(x)",
+   "cond": "이사회(y)",
+   "act": "출석(e,y) ∧ 행위자(e,x) ∧ 진술(e) ∧ 내용(e,x)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A11.N5",
+   "src": "L009222.A11.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 사업계획예산결산심의(c,k)",
+   "tgt": "사업계획과 예산 및 결산에 관한 사항",
+   "tgt_class": "record",
+   "obj": "사업계획과 예산 및 결산",
+   "obj_class": "record",
+   "id": "A12.N1",
+   "src": "L009222.A12.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 정관변경의결(c,k)",
+   "tgt": "정관의 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A12.N2",
+   "src": "L009222.A12.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 해산의결(c,k)",
+   "tgt": "기념사업회의 해산",
+   "tgt_class": "act",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "id": "A12.N3",
+   "src": "L009222.A12.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 임원임면의결(c,k)",
+   "tgt": "임원의 임면",
+   "tgt_class": "person",
+   "obj": "임원",
+   "obj_class": "body",
+   "id": "A12.N4",
+   "src": "L009222.A12.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 재산처분의결(c,k)",
+   "tgt": "재산의 취득·관리 및 처분",
+   "tgt_class": "money",
+   "obj": "재산",
+   "obj_class": "money",
+   "id": "A12.N5",
+   "src": "L009222.A12.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 정관권한사항의결(c,k)",
+   "tgt": "정관에 따라 권한에 속하는 사항",
+   "tgt_class": "act",
+   "obj": "정관상 권한사항",
+   "obj_class": "rule",
+   "id": "A12.N6",
+   "src": "L009222.A12.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "p"
+   ],
+   "subject": "이사회(x)",
+   "cond": "∃ p. 이사장(p) ∧ 회부(p,c)",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 운영중요사항의결(c,k)",
+   "tgt": "운영상 중요한 사항",
+   "tgt_class": "act",
+   "obj": "기념사업회 운영사항",
+   "obj_class": "act",
+   "id": "A12.N7",
+   "src": "L009222.A12.I7"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "b"
+   ],
+   "subject": "기념사업회(b)",
+   "cond": "⊤",
+   "act": "∃ e. 사무처설치(e,b) ∧ 행위자(e,b)",
+   "tgt": "사무처",
+   "tgt_class": "body",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "업무 처리 목적의 선언적 부분은 act 로 옮기지 않음",
+   "id": "A13.N1",
+   "src": "L009222.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "사무처관련사항(c,x)",
+   "act": "⊤",
+   "tgt": "사무처에 관한 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "위임 대상: 정관으로 정함",
+   "id": "A13.N2",
+   "src": "L009222.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "사업업무경비(c)",
+   "act": "∃ e. 보조(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 예산범위(e)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "기념사업회 사업 경비",
+   "obj_class": "money",
+   "note": "예산범위는 불확정 개념 ot",
+   "id": "A14.N1",
+   "src": "L009222.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "개인(x) ∨ 법인(x) ∨ 단체(x)",
+   "cond": "기념사업회재산(c)",
+   "act": "∃ e. (출연(e) ∨ 기부(e)) ∧ 행위자(e,x) ∧ 상대방(e,기념사업회) ∧ 내용(e,c)",
+   "tgt": "재산",
+   "tgt_class": "money",
+   "obj": "기념사업회 출연금",
+   "obj_class": "money",
+   "id": "A14.N2",
+   "src": "L009222.A14.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "기념사업회설립운영필요(x) ∧ (국유재산(y) ∨ 공유재산(y)) ∧ 기념사업회(z)",
+   "act": "무상대부(x,y)",
+   "tgt": "국유재산이나 공유재산",
+   "tgt_class": "measure",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "「국유재산법」·「공유재산 및 물품 관리법」 적용 배제(overrides); 대부 상대방 z 는 원문에서 기념사업회로 암묵 결속",
+   "id": "A15.N1",
+   "src": "L009222.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "k"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "기념관(k)",
+   "act": "∃ e c. 이용료받기(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c) ∧ (관람료(c,k) ∨ 이용료(c,k))",
+   "tgt": "관람료와 이용료",
+   "tgt_class": "money",
+   "obj": "기념관",
+   "obj_class": "record",
+   "note": "관람료와 이용료를 모두 받을 수 있다는 허용 규범으로 옮김",
+   "id": "A16.N1",
+   "src": "L009222.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "정부회계연도(c)",
+   "act": "회계연도따름(x,c)",
+   "tgt": "회계연도",
+   "tgt_class": "rule",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "선언적 규정: 기념사업회의 회계연도는 정부의 회계연도를 따른다",
+   "id": "A17.N1",
+   "src": "L009222.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e",
+    "f"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "회계연도(f) ∧ 시작전(e,f) ∧ 사업계획서(d) ∨ 예산서(d)",
+   "act": "∃ e2. 제출(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,행정안전부장관) ∧ 대상(e2,d) ∧ 시작전(e2,f)",
+   "tgt": "사업계획서 및 예산서",
+   "tgt_class": "record",
+   "obj": "사업계획 및 예산",
+   "obj_class": "proceeding",
+   "note": "승인받아야 한다는 부분은 N1 act 의 후속 의무로 보며 별도 규범 생략",
+   "id": "A18.N1",
+   "src": "L009222.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "주요내용(c) ∧ 승인(e) ∧ 대상(e,c) ∧ 변경(e2) ∧ 대상(e2,c)",
+   "act": "⊤",
+   "tgt": "주요 내용 변경",
+   "tgt_class": "act",
+   "obj": "사업계획 및 예산",
+   "obj_class": "proceeding",
+   "note": "N1 과 같은 절차 적용을 가리키는 준용 성격",
+   "id": "A18.N2",
+   "src": "L009222.A18.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사업계획서(d)",
+   "act": "표시(e,d) ∧ 목표(g) ∧ 방침(h) ∧ 주요사업(j) ∧ 필요예산(k) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "목표·방침·주요 사업·필요 예산",
+   "tgt_class": "record",
+   "obj": "사업계획서 및 예산서",
+   "obj_class": "record",
+   "id": "A18.N3",
+   "src": "L009222.A18.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "m"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "사업계획서(d) ∧ 명백화자료(m)",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,m) ∧ 내용(e,d)",
+   "tgt": "명백화 자료",
+   "tgt_class": "record",
+   "obj": "사업계획서 및 예산서",
+   "obj_class": "record",
+   "id": "A18.N4",
+   "src": "L009222.A18.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "변경(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "⊤",
+   "tgt": "사업계획서 변경",
+   "tgt_class": "record",
+   "obj": "사업계획서 및 예산서",
+   "obj_class": "record",
+   "note": "N3·N4 절차를 준용한다는 선언",
+   "id": "A18.N5",
+   "src": "L009222.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "세입세출결산서(i) ∧ 결산서작성(x,i) ∧ 공인회계사검사(k) ∧ 결산서검사(a,i) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e. 결산서제출(e) ∧ 행위자(e,x) ∧ 상대방(e,행정안전부장관) ∧ 내용(e,i) ∧ 회계연도종료후60일이내(a,e)",
+   "tgt": "세입ㆍ세출결산서",
+   "tgt_class": "record",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "제출 기한의 기산점은 회계연도 종료이며 a 는 검사 완료 사건으로 둠; 원문은 기한 기산 사건을 명시하지 않아 검사 사건 a 로 근사",
+   "id": "A19.N1",
+   "src": "L009222.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "기념사업회(x)",
+   "cond": "관계인(y) ∧ 자료제공(c,y)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "자료 제공 요청",
+   "tgt_class": "proceeding",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "대상 y 는 국가기관·지방자치단체·교육기관·연구단체 등 관계인; 'their' 연결은 원문 나열",
+   "id": "A20.N1",
+   "src": "L009222.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "a",
+    "e",
+    "c"
+   ],
+   "subject": "요청받음(a,y)",
+   "cond": "¬ 특별사유(a)",
+   "act": "∃ e c. 협조(e) ∧ 행위자(e,y) ∧ 내용(e,c)",
+   "tgt": "요청에 대한 협조",
+   "tgt_class": "act",
+   "obj": "자료 제공 요청",
+   "obj_class": "proceeding",
+   "exempt": "특별사유(a)",
+   "note": "제1항 요청을 받은 자 y 는 L009222.A20.P1 의 요청 사건 참조",
+   "id": "A20.N2",
+   "src": "L009222.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "기념사업회업무(y)",
+   "act": "∃ e. 지도감독(e,x,y)",
+   "tgt": "기념사업회의 업무",
+   "tgt_class": "act",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "지도·감독의 구체 내용은 조문에 없음",
+   "id": "A21.N1",
+   "src": "L009222.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "⊤",
+   "act": "대표(x,y)",
+   "tgt": "기념사업회",
+   "tgt_class": "body",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "id": "A9.N1",
+   "src": "L009222.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "업무(y)",
+   "act": "총괄(x,y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "id": "A9.N2",
+   "src": "L009222.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "직원(y)",
+   "act": "지휘감독(x,y)",
+   "tgt": "소속 직원",
+   "tgt_class": "person",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "id": "A9.N3",
+   "src": "L009222.A9.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "임원(x)",
+   "cond": "∃ w. 이사장(w) ∧ 부득이사유(w) ∧ 직무(y) ∧ 정관정함2(z,y)",
+   "act": "대행(x,y)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "정관으로 정하는 바에 따라 — 정관정함2 위임",
+   "id": "A9.N4",
+   "src": "L009222.A9.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사(x)",
+   "cond": "중요사항(y)",
+   "act": "∃ m. 이사회(m) ∧ 출석(x,m) ∧ 심의의결(x,y)",
+   "tgt": "중요 사항",
+   "tgt_class": "act",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "id": "A9.N5",
+   "src": "L009222.A9.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사(x)",
+   "cond": "사항(y)",
+   "act": "처리(x,y)",
+   "tgt": "위임받은 사항",
+   "tgt_class": "act",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "note": "이사회 또는 이사장으로부터 위임받은 사항 — 위임 결속 생략",
+   "id": "A9.N6",
+   "src": "L009222.A9.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "감사자(x)",
+   "cond": "사항(y)",
+   "act": "감사(x,y)",
+   "tgt": "업무·운영·회계 사항",
+   "tgt_class": "act",
+   "obj": "기념사업회",
+   "obj_class": "body",
+   "id": "A9.N7",
+   "src": "L009222.A9.P4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

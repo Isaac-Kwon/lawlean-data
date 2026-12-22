@@ -1,0 +1,483 @@
+{
+ "law": "L010404",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "목적달성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A1",
+   "gloss": "x 는 이자제한법의 목적(국민경제생활의 안정과 경제정의의 실현)을 달성함"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채무 y 의 채무자"
+  },
+  {
+   "name": "선이자사전공제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A3",
+   "gloss": "x 가 선이자를 사전공제한 경우"
+  },
+  {
+   "name": "공제액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A3",
+   "gloss": "x 가 채무 y 에서 사전공제한 금액"
+  },
+  {
+   "name": "수령액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A3",
+   "gloss": "채무자 x 가 채무 y 에서 실제 수령한 금액"
+  },
+  {
+   "name": "최고이자율한도액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A3",
+   "gloss": "수령액을 원본으로 하여 제2조제1항 최고이자율로 계산한 금액 (x 는 채무자, y 는 채무)"
+  },
+  {
+   "name": "초과공제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A3",
+   "gloss": "공제액이 최고이자율한도액을 초과하는 부분 (x 는 채무자, y 는 채무)"
+  },
+  {
+   "name": "원본충당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A3",
+   "gloss": "x 의 초과공제 부분이 채무 y 의 원본에 충당된 것"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "복리약정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A5",
+   "gloss": "x 는 이자에 대하여 다시 이자를 지급하기로 하는 복리약정이다"
+  },
+  {
+   "name": "최고이자율초과부분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A5",
+   "gloss": "c 는 복리약정 x 에서 제2조제1항의 최고이자율을 초과하는 부분에 해당하는 금액이다"
+  },
+  {
+   "name": "무효부분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A5",
+   "gloss": "c 는 무효로 되는 금액이다"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "예정배상액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A6",
+   "gloss": "x 는 당사자가 채무 불이행에 관하여 미리 정한 배상액"
+  },
+  {
+   "name": "부당",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010404.A6",
+   "phrase": "부당하다고 인정한"
+  },
+  {
+   "name": "감액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A6",
+   "gloss": "사건 e 로 예정배상액 c 를 상당한 액까지 줄임"
+  },
+  {
+   "name": "상당액",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010404.A6",
+   "phrase": "상당한 액"
+  },
+  {
+   "name": "금전채무불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A6",
+   "gloss": "x 는 채무 y 의 불이행으로 금전을 목적으로 한 것"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "인가허가등록마침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A7",
+   "gloss": "x 는 다른 법률에 따라 인가ㆍ허가ㆍ등록을 마친 금융업 또는 대부업이다"
+  },
+  {
+   "name": "불법사금융업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010404.A7",
+   "see": "L009348.A2.I7",
+   "gloss": "x 는 대부업 등의 등록 및 금융이용자 보호에 관한 법률 제2조제7호의 불법사금융업자이다"
+  },
+  {
+   "name": "이법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A7",
+   "gloss": "법 x 의 이 법(이자제한법) 적용 여부 — 적용 아님 상태를 기술한다"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "최고이자율초과수취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A8.P1",
+   "gloss": "x 가 사건 e 에서 제2조제1항의 최고이자율을 초과하여 이자 i 를 받은 사실"
+  },
+  {
+   "name": "최고이자율초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A8.P1",
+   "gloss": "사건 e 에서 받은 이자가 최고이자율을 초과함"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "최고이자율",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A2.P1",
+   "gloss": "x 는 대차 y 에 관한 계약상의 최고이자율"
+  },
+  {
+   "name": "임의지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A2.P4",
+   "gloss": "사건 e 에서 채무자 x 가 초과 이자를 임의로 지급했다"
+  },
+  {
+   "name": "초과지급금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A2.P4",
+   "gloss": "x 는 초과 지급된 이자 상당금액"
+  },
+  {
+   "name": "원본소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A2.P4",
+   "gloss": "x 는 소멸한 원본"
+  },
+  {
+   "name": "대차원금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010404.A2.P5",
+   "gloss": "x 는 대차 y 의 원금"
+  },
+  {
+   "name": "소액대차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010404.A2.P5",
+   "gloss": "x 는 대차원금이 10만원 미만인 대차"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010404.A2.P1",
+   "instrument": "대통령령",
+   "what": "금전대차 계약상 최고이자율의 구체적 수치 (25퍼센트 이하)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적달성(x)",
+   "tgt": "국민경제생활의 안정과 경제정의의 실현",
+   "tgt_class": "act",
+   "obj": "이자",
+   "obj_class": "act",
+   "note": "목적 선언 조문. 최고한도를 정하는 수단(제2조 이하)을 통해 달성하는 목적으로 읽음",
+   "id": "A1.N1",
+   "src": "L010404.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "복리약정(x)",
+   "cond": "최고이자율초과부분(c,x)",
+   "act": "무효부분(c)",
+   "tgt": "금액",
+   "tgt_class": "money",
+   "obj": "복리약정",
+   "obj_class": "act",
+   "note": "무효 효과는 법률 효과로서 자동 발생하며 행위자의 행위를 요하지 않는다. 최고이자율의 내용은 제2조제1항(L010404.A2.P1) 참조로 해소하며 이 슬롯에서는 최고이자율초과부분 술어로 흡수한다.",
+   "id": "A5.N1",
+   "src": "L010404.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "법원(x)",
+   "cond": "예정배상액(c) ∧ 금전채무불이행(y) ∧ 당사자(z,y) ∧ 부당(c)",
+   "act": "∃ e. 감액(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상당액(e)",
+   "tgt": "예정 배상액",
+   "tgt_class": "money",
+   "obj": "배상액",
+   "obj_class": "money",
+   "note": "부당 인정 여부는 법원의 판단 (open texture), 당사자 z 는 y 의 당사자",
+   "id": "A6.N1",
+   "src": "L010404.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "인가허가등록마침(x) ∨ 불법사금융업자(x)",
+   "act": "¬ 이법적용(x,이자제한법)",
+   "tgt": "이 법의 적용",
+   "tgt_class": "rule",
+   "obj": "이자제한법",
+   "obj_class": "rule",
+   "note": "적용범위 배제: 인가ㆍ허가ㆍ등록을 마친 금융업ㆍ대부업 및 불법사금융업자에 대해 이 법을 적용하지 않는다",
+   "id": "A7.N1",
+   "src": "L010404.A7"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "c",
+    "y"
+   ],
+   "subject": "계약(c)",
+   "cond": "최고이자율초과(y,c)",
+   "act": "무효부분(y)",
+   "tgt": "초과 부분",
+   "tgt_class": "money",
+   "obj": "계약상의 이자",
+   "obj_class": "money",
+   "id": "A2.N3",
+   "src": "L010404.A2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i",
+    "p"
+   ],
+   "subject": "채무자(x)",
+   "cond": "채무(i) ∧ 임의지급(x,p) ∧ 초과지급금(p) ∧ 최고이자율초과(p,i)",
+   "act": "원본충당(p,i)",
+   "tgt": "초과 지급 이자 상당금액",
+   "tgt_class": "money",
+   "obj": "원본",
+   "obj_class": "money",
+   "id": "A2.N4",
+   "src": "L010404.A2.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "채무자(x)",
+   "cond": "초과지급금(p) ∧ 원본소멸(p)",
+   "act": "∃ e. 반환청구(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "반환",
+   "tgt_class": "right",
+   "obj": "초과 지급 이자 상당금액",
+   "obj_class": "money",
+   "id": "A2.N5",
+   "src": "L010404.A2.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "d",
+    "i"
+   ],
+   "subject": "대차(d)",
+   "cond": "대차원금(i,d) ∧ 소액대차(d)",
+   "act": "¬ 적용(d)",
+   "tgt": "제1항",
+   "tgt_class": "rule",
+   "obj": "대차",
+   "obj_class": "act",
+   "id": "A2.N6",
+   "src": "L010404.A2.P5"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A8.P1",
+   "src": "L010404.A8.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. ⊤ → ⊤",
+   "trigger": "∀ x i e. 이자(i) ∧ 행위자(e,x) ∧ 최고이자율초과수취(e,i) → @breach[L010404.A2.P1](x,i,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A3",
+   "src": "L010404.A3",
+   "as": "원본충당",
+   "who": "초과공제(x,y)",
+   "scope": {
+    "uids": [
+     "L010404.A3"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

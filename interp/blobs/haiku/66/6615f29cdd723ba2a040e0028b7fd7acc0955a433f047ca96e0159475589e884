@@ -1,0 +1,913 @@
+{
+ "law": "L001729",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "보험료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험료"
+  },
+  {
+   "name": "세액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A5.P1",
+   "gloss": "x 는 교육세 세액"
+  },
+  {
+   "name": "교육세액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A5.P1",
+   "gloss": "x 는 교육세액"
+  },
+  {
+   "name": "스와프거래",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A5.P1",
+   "gloss": "x 는 한국은행과의 환매조건부외화자금매각거래(스와프거래)"
+  },
+  {
+   "name": "수익금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A5.P1",
+   "gloss": "x 는 사업자 y 의 수익금액"
+  },
+  {
+   "name": "스와프수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A5.P1",
+   "gloss": "x 는 스와프거래 y 와 관련하여 발생한 수익금액"
+  },
+  {
+   "name": "비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A5.P1",
+   "gloss": "x 는 스와프거래 y 와 관련된 비용"
+  },
+  {
+   "name": "과세표준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A5.P1",
+   "gloss": "x 는 세율을 곱하는 과세표준"
+  },
+  {
+   "name": "조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A5.P2",
+   "gloss": "x 세율을 y 의 범위에서 조정하는 행위"
+  },
+  {
+   "name": "수익금액정의",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "수익금액(x,y)",
+   "src": "L001729.A5.P3",
+   "gloss": "과세표준이 되는 수익금액(이자·배당금·수수료·보증료·매각익·상환익·보험료 등)"
+  },
+  {
+   "name": "공제금액",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001729.A5.P3",
+   "instrument": "대통령령",
+   "what": "보험료에서 공제할 비상위험준비금 등 금액 및 그 밖의 수익금액 범위"
+  },
+  {
+   "name": "계산방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001729.A5.P3",
+   "instrument": "대통령령",
+   "what": "수익금액의 계산에 관한 사항"
+  },
+  {
+   "name": "과세기간분수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A5.P4",
+   "gloss": "x 는 제8조에 따른 과세기간 y 분의 수익금액"
+  },
+  {
+   "name": "주류",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001566.A2.I1",
+   "gloss": "x 는 주세법상 주류"
+  },
+  {
+   "name": "금융보험업자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001729.A3.I1",
+   "gloss": "x 는 금융·보험업자"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "교육세납부의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A3",
+   "gloss": "x 는 이 법에 따라 교육세를 납부할 의무를 진다"
+  },
+  {
+   "name": "개별소비세납세의무자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001570",
+   "src": "L001729.A3.I2",
+   "gloss": "x 는 개별소비세법에 따른 개별소비세의 납세의무자"
+  },
+  {
+   "name": "교통에너지환경세납세의무자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000623",
+   "src": "L001729.A3.I3",
+   "gloss": "x 는 교통ㆍ에너지ㆍ환경세법에 따른 교통ㆍ에너지ㆍ환경세의 납세의무자"
+  },
+  {
+   "name": "주세납세의무자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001566",
+   "src": "L001729.A3.I4",
+   "gloss": "x 는 주세법에 따른 주세(주정, 탁주, 약주 제외)의 납세의무자"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A1",
+   "gloss": "c 는 이 법이 달성하려는 목적 내용이다"
+  },
+  {
+   "name": "용어뜻",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A2",
+   "gloss": "x 는 이 법에서 사용하는 용어의 뜻"
+  },
+  {
+   "name": "정의따름",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A2",
+   "gloss": "x 의 뜻은 이 법에서 정하는 바에 따른다 (다른 법령의 정의를 따름)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "합병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A174",
+   "gloss": "x 는 회사의 합병"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "중간예납세액납부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "x 가 과세기간 k 의 중간예납세액을 기관 b 에 납부함"
+  },
+  {
+   "name": "중간예납기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "기간 p 는 과세기간 k 의 중간예납기간"
+  },
+  {
+   "name": "중간예납기간종료후2개월이내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "시점 t 가 중간예납기간 p 종료 후 2개월 이내임"
+  },
+  {
+   "name": "중간예납세액산정",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "k"
+   ],
+   "def": "∃ t. 직전과세기간산출세액확정(x,t) ∧ 중간예납세액(x,k)",
+   "src": "L001729.A8_2.P1",
+   "gloss": "직전 과세기간 교육세 확정 산출세액에 월수 기준 3배 곱셈으로 산정한 금액"
+  },
+  {
+   "name": "직전과세기간산출세액확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "시점 t 에 직전 과세기간 교육세 산출세액이 확정됨"
+  },
+  {
+   "name": "중간예납세액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "금액 c 는 과세기간 k 의 중간예납세액"
+  },
+  {
+   "name": "중간예납세액면제사유",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "k"
+   ],
+   "def": "신설법인최초과세기간(x,k) ∨ 확정산출세액없음(x,k) ∨ 납부기한까지직전세액미확정(x,k)",
+   "src": "L001729.A8_2.P1",
+   "gloss": "중간예납세액을 0으로 하는 예외 사유들"
+  },
+  {
+   "name": "신설법인최초과세기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "과세기간 k 는 법인 x 의 설립 후 최초 과세기간"
+  },
+  {
+   "name": "확정산출세액없음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "직전 최초 과세기간의 확정 산출세액이 없음"
+  },
+  {
+   "name": "납부기한까지직전세액미확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "중간예납기간 납부기한까지 직전 과세기간 교육세액이 확정되지 않음"
+  },
+  {
+   "name": "합병분할사업연도변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A8_2.P2",
+   "gloss": "법인 x 에 합병·분할·사업연도 변경 등이 있음 (시점 k)"
+  },
+  {
+   "name": "관할세무서한국은행체신관서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "기관 b 는 납세지 관할 세무서, 한국은행(대리점 포함) 또는 체신관서"
+  },
+  {
+   "name": "중간예납방법",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "중간예납세액 납부 방법",
+   "src": "L001729.A8_2.P1"
+  },
+  {
+   "name": "중간예납특례",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "합병·분할·사업연도 변경 등이 있는 경우의 중간예납",
+   "src": "L001729.A8_2.P2"
+  },
+  {
+   "name": "사업연도3개월이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A8.P1.I1",
+   "gloss": "법인 x 의 사업연도가 3개월 이하"
+  },
+  {
+   "name": "신설법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A8_2.P1",
+   "gloss": "x 는 새로 설립된 법인"
+  },
+  {
+   "name": "교육세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A13",
+   "gloss": "x 는 교육세"
+  },
+  {
+   "name": "과세표준세액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A13",
+   "gloss": "c 는 교육세 과세표준이 되는 세액 e 항목"
+  },
+  {
+   "name": "필요경비손금산입불가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A13",
+   "gloss": "세액 c 는 소득세법 또는 법인세법에 따라 필요경비 또는 손금에 산입되지 아니하는 세액"
+  },
+  {
+   "name": "소득금액계산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A13",
+   "gloss": "사건 e 는 x 의 소득금액을 계산하는 행위"
+  },
+  {
+   "name": "교육세부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A13",
+   "gloss": "c 에 교육세가 부과되어 있다"
+  },
+  {
+   "name": "산출세액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "c 는 과세기간 k 의 과세표준에 대한 산출세액"
+  },
+  {
+   "name": "공제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "사건 e 로 c 를 과세기간 k 의 산출세액에서 공제함"
+  },
+  {
+   "name": "과세기간종료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "시점 t 가 과세기간 k 의 종료일이 속하는 달의 말일임"
+  },
+  {
+   "name": "신고납부기한내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "사건 e 가 과세기간 k 의 종료 달 말일부터 3개월(연결납세방식이면 4개월) 이내임"
+  },
+  {
+   "name": "연결납세방식적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "x 는 연결납세방식을 적용받는 금융ㆍ보험업자"
+  },
+  {
+   "name": "납세지관할세무서장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "y 는 x 의 납세지 관할 세무서장"
+  },
+  {
+   "name": "과세표준초과중간예납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "과세기간 k 에 중간예납세액이 산출세액을 초과함"
+  },
+  {
+   "name": "초과금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "c 는 과세기간 k 에서 중간예납세액이 산출세액을 초과하는 금액"
+  },
+  {
+   "name": "환급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "사건 e 로 c 를 국세기본법 제51조에 따라 환급함"
+  },
+  {
+   "name": "충당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "사건 e 로 c 를 다른 국세 및 강제징수비에 충당함"
+  },
+  {
+   "name": "신고대상납세의무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A9.P2",
+   "gloss": "x 는 제3조제2호부터 제4호까지의 규정에 따른 납세의무자"
+  },
+  {
+   "name": "해당세법세액신고납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P2",
+   "gloss": "사건 e 로 x 가 해당 세법에 따른 세액을 신고ㆍ납부함"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P2",
+   "gloss": "사건 e 로 개체 c 를 신고함"
+  },
+  {
+   "name": "납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A9.P1",
+   "gloss": "사건 e 로 세액 c 를 납부함"
+  },
+  {
+   "name": "신고납부필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A9.P3",
+   "gloss": "x 는 제1항 및 제2항에 따른 신고ㆍ납부에 필요한 사항"
+  },
+  {
+   "name": "신고납부필요사항규정",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항 및 제2항에 따른 신고ㆍ납부에 필요한 사항",
+   "src": "L001729.A9.P3"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "보험계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약"
+  },
+  {
+   "name": "준용받는수익금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A7.P1",
+   "gloss": "x 는 법인세법 제40조·제43조 및 소득세법 제39조의 귀속시기 규정을 준용받는 수익금액"
+  },
+  {
+   "name": "과세기간",
+   "arity": 1,
+   "kind": "ext",
+   "see": "국세기본법 L001586.A2.I13",
+   "gloss": "x 는 과세기간"
+  },
+  {
+   "name": "보험료수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A7.P2.I1",
+   "gloss": "c 는 보험료 항목 수익이고 과세기간 k 에 귀속됨"
+  },
+  {
+   "name": "보험계약유지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A7.P2.I1.S1",
+   "gloss": "x 보험계약이 계속 유지됨"
+  },
+  {
+   "name": "보험계약해지시점",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A7.P2.I1.S2",
+   "gloss": "x 보험계약이 과세기간 k 에 해지됨"
+  },
+  {
+   "name": "대출이자수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A7.P2.I2",
+   "gloss": "c 는 보험약관에 따른 대출금에서 발생한 이자이고 과세기간 k 에 실제 수입됨"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001729.A12.P1",
+   "gloss": "x 는 규정 y 를 이 조문 상황에 맞게 준용한다"
+  },
+  {
+   "name": "금융보험환급세액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A12.P1",
+   "gloss": "x 는 금융·보험업자의 수익금액에 부과된 교육세로서 잘못 또는 초과 납부된 금액"
+  },
+  {
+   "name": "간접세환급세액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A12.P2",
+   "gloss": "x 는 개별소비세액·교통에너지환경세액·주세액에 부과된 교육세로서 잘못 또는 초과 납부된 금액 및 해당 세액 환급 시 그에 부과된 교육세"
+  },
+  {
+   "name": "국세환급규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A12.P1",
+   "gloss": "x 는 국세기본법 제51조·제51조의2·제52조~제54조 중 하나의 규정"
+  },
+  {
+   "name": "간접세환급규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001729.A12.P2",
+   "gloss": "x 는 개별소비세법·교통에너지환경세법·주세법상 환급 규정 또는 국세기본법상 환급 규정 중 하나"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융보험업자(x)",
+   "cond": "수익금액(y,x)",
+   "act": "∃ e c. 세액(c) ∧ 과세표준(y) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "세액",
+   "tgt_class": "money",
+   "obj": "교육세",
+   "obj_class": "money",
+   "note": "세율 곱셈 계산 규칙을 세액 산정 관계로 압축",
+   "id": "A5.N1",
+   "src": "L001729.A5.P1"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "행정청(x)",
+   "cond": "교육투자재원조달필요(e) ∨ 수급필요(e)",
+   "act": "∃ r. 조정(r,e) ∧ 행위자(r,x)",
+   "tgt": "세율",
+   "tgt_class": "measure",
+   "obj": "교육세",
+   "obj_class": "money",
+   "note": "조정 범위는 100분의 30 이내, 주체는 대통령령에 따른 행정권한",
+   "id": "A5.N5",
+   "src": "L001729.A5.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융보험업자(x)",
+   "cond": "수익금액(y,x)",
+   "act": "⊤",
+   "tgt": "수익금액",
+   "tgt_class": "money",
+   "obj": "수익금액",
+   "obj_class": "money",
+   "note": "정의 슬롯. 대통령령 위임 포함",
+   "id": "A5.N6",
+   "src": "L001729.A5.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융보험업자(x)",
+   "cond": "과세기간분수익(y,x)",
+   "act": "⊤",
+   "tgt": "수익금액 총액",
+   "tgt_class": "money",
+   "obj": "과세기간",
+   "obj_class": "record",
+   "note": "제8조 과세기간 기준 귀속",
+   "id": "A5.N8",
+   "src": "L001729.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "금융보험업자(x) ∨ 개별소비세납세의무자(x) ∨ 교통에너지환경세납세의무자(x) ∨ 주세납세의무자(x)",
+   "cond": "⊤",
+   "act": "교육세납부의무(x)",
+   "tgt": "교육세",
+   "tgt_class": "money",
+   "obj": "교육세",
+   "obj_class": "money",
+   "note": "각 호의 선언적 열거이며 실질 의무 발생 규범은 다른 조문이 담당",
+   "id": "A3.N1",
+   "src": "L001729.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "법(x)",
+   "cond": "⊤",
+   "act": "목적(x,c)",
+   "tgt": "재원 확보",
+   "tgt_class": "act",
+   "obj": "교육재정",
+   "obj_class": "act",
+   "note": "목적 선언, 규율 대상 없음",
+   "id": "A1.N1",
+   "src": "L001729.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "용어뜻(x)",
+   "cond": "⊤",
+   "act": "정의따름(x)",
+   "tgt": "용어의 뜻",
+   "tgt_class": "rule",
+   "obj": "용어",
+   "obj_class": "rule",
+   "exempt": "∃ d. 용어뜻정의(d) ∧ 이법정의(d,x)",
+   "note": "예외: 이 법에서 따로 정한 경우 제외; 정의 원천은 국세기본법·개별소비세법·교통·에너지·환경세법·주세법",
+   "id": "A2.N1",
+   "src": "L001729.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "p",
+    "t",
+    "b"
+   ],
+   "subject": "금융보험업자(x) ∧ ¬사업연도3개월이하(x)",
+   "cond": "중간예납기간(p,k) ∧ 중간예납기간종료후2개월이내(p,t) ∧ 관할세무서한국은행체신관서(b)",
+   "act": "∃ c. 중간예납세액(c,k) ∧ 중간예납세액산정(x,k) ∧ 중간예납세액납부(x,k,b)",
+   "tgt": "중간예납세액",
+   "tgt_class": "money",
+   "obj": "교육세",
+   "obj_class": "money",
+   "exempt": "중간예납세액면제사유(x,k)",
+   "note": "기간 t 는 p 종료 후 2개월 이내 시점; 대통령령 방법 위임",
+   "id": "A8_2.N1",
+   "src": "L001729.A8_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "교육세(x) ∧ 과세표준세액(c,x) ∧ 필요경비손금산입불가(c,x) ∧ 교육세부과(c,x) ∧ 소득금액계산(e,x)",
+   "act": "¬ ∃ d. 산입(d,c) ∧ 행위자(d,e)",
+   "tgt": "필요경비 또는 손금",
+   "tgt_class": "record",
+   "obj": "교육세",
+   "obj_class": "money",
+   "note": "산입 불가를 자동 효과로 봄; 산입은 소득금액 계산 시 필요경비 또는 손금 산입 행위",
+   "id": "A13.N1",
+   "src": "L001729.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "e"
+   ],
+   "subject": "금융보험업자(x)",
+   "cond": "과세기간종료(k) ∧ 산출세액(c,k) ∧ 중간예납세액(c,k)",
+   "act": "∃ e. 신고납부기한내(e,k) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 납부(e,c) ∧ 납세지관할세무서장(y,x)",
+   "exempt": "¬ 과세기간종료(k)",
+   "tgt": "세액",
+   "tgt_class": "money",
+   "obj": "금융보험업자",
+   "obj_class": "body",
+   "note": "단서(초과 금액의 환급 또는 충당)는 별도 규범으로 쓰지 않고 issues 에 기재",
+   "id": "A9.N1",
+   "src": "L001729.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "신고대상납세의무자(x)",
+   "cond": "해당세법세액신고납부(e,x)",
+   "act": "∃ e2 c. 교육세(c) ∧ 신고(e2,c) ∧ 행위자(e2,x)",
+   "tgt": "교육세",
+   "tgt_class": "money",
+   "obj": "교육세",
+   "obj_class": "money",
+   "note": "조건절 '해당 세법에 따라 해당 세액을 신고ㆍ납부하는 때에는' 을 cond 에 반영",
+   "id": "A9.N2",
+   "src": "L001729.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "금융보험업자(x)",
+   "cond": "수익금액(x) ∧ ¬ 보험료수익(x,x)",
+   "act": "준용받는수익금액(x)",
+   "tgt": "수익금액의 귀속시기",
+   "tgt_class": "rule",
+   "obj": "수익금액",
+   "obj_class": "money",
+   "note": "준용 조문의 구체적 읽기 변경은 원문에 없음",
+   "id": "A7.N1",
+   "src": "L001729.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "금융보험업자(x)",
+   "cond": "보험료수익(c,k) ∨ 대출이자수익(c,k)",
+   "act": "∃ k. 과세기간(k) ∧ 보험료수익(c,k) ∧ 대출이자수익(c,k)",
+   "tgt": "수익금액의 귀속시기",
+   "tgt_class": "rule",
+   "obj": "수익금액",
+   "obj_class": "money",
+   "note": "제1항 불구 및 호별 귀속시기 규정; 원문 호별 세부는 별도 슬롯에서 처리",
+   "id": "A7.N2",
+   "src": "L001729.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "금융보험환급세액(x) ∧ 국세환급규정(y)",
+   "act": "준용(x,y)",
+   "tgt": "환급 규정",
+   "tgt_class": "rule",
+   "obj": "교육세 환급",
+   "obj_class": "rule",
+   "note": "준용 규정: 「국세기본법」 제51조, 제51조의2, 제52조부터 제54조까지",
+   "id": "A12.N1",
+   "src": "L001729.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "간접세환급세액(x) ∧ 간접세환급규정(y)",
+   "act": "준용(x,y)",
+   "tgt": "환급 규정",
+   "tgt_class": "rule",
+   "obj": "교육세 환급",
+   "obj_class": "rule",
+   "note": "준용 규정: 「국세기본법」 제51조·제51조의2·제52조부터 제54조까지, 「개별소비세법」 제20조·제20조의2, 「교통·에너지·환경세법」 제17조, 「주세법」 제18조·제19조",
+   "id": "A12.N2",
+   "src": "L001729.A12.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

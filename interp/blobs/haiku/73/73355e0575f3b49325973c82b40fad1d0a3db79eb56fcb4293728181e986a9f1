@@ -1,0 +1,735 @@
+{
+ "law": "L010717",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "보증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A428",
+   "gloss": "x 는 주채무 y 의 보증인"
+  },
+  {
+   "name": "증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A303",
+   "gloss": "x 는 사건 y 의 증인"
+  },
+  {
+   "name": "보증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A1",
+   "gloss": "x 는 아무런 대가 없이 호의로 이루어지는 보증"
+  },
+  {
+   "name": "방지대상피해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A1",
+   "gloss": "x 는 보증인의 경제적·정신적 피해"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "보증채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A428",
+   "gloss": "x 는 보증채무"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "보증계약체결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A4",
+   "gloss": "x 는 보증계약을 체결하는 시점의 사건"
+  },
+  {
+   "name": "최고액특정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A4",
+   "gloss": "사건 e 에서 x 가 보증채무 i 의 최고액을 서면으로 특정함"
+  },
+  {
+   "name": "보증기간갱신",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A4",
+   "gloss": "x 는 보증기간을 갱신하는 시점의 사건"
+  },
+  {
+   "name": "최고액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A4",
+   "gloss": "x 는 보증채무의 최고액(最高額)"
+  },
+  {
+   "name": "서면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A4",
+   "gloss": "x 는 서면으로 작성된 것"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "채권자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채권 y 의 채권자"
+  },
+  {
+   "name": "채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채무 y 의 채무자"
+  },
+  {
+   "name": "주채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A428",
+   "gloss": "x 는 보증된 채무 y 의 주채무자"
+  },
+  {
+   "name": "근보증",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010717.A6.P1",
+   "gloss": "x 는 계속적으로 발생하는 채무를 보증하는 보증계약",
+   "params": [
+    "x"
+   ],
+   "def": "보증계약(x) ∧ ∃ y. 채무(y) ∧ 계속적발생(y)"
+  },
+  {
+   "name": "계속적발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A6.P1",
+   "gloss": "x 는 특정 원인 또는 계속적 거래로부터 계속적으로 발생하는 채무"
+  },
+  {
+   "name": "최고액서면특정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A6.P1",
+   "gloss": "사건 e 가 채무 c 의 최고액을 서면으로 특정함"
+  },
+  {
+   "name": "효력없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A6.P2",
+   "gloss": "x 는 효력이 없는 보증계약"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "금융기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010717.A2.I3",
+   "gloss": "x 는 금융기관 (L010717.A2.I3 정의어)"
+  },
+  {
+   "name": "신용정보집중제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P1",
+   "gloss": "c 는 종합신용정보집중기관으로부터 제공받은 채무자의 채무관련 신용정보"
+  },
+  {
+   "name": "채무관련신용정보",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010717.A2.I4",
+   "gloss": "x 는 채무관련 신용정보"
+  },
+  {
+   "name": "기명날인또는서명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P1",
+   "gloss": "사건 e 에서 보증인이 서면에 기명날인 또는 서명한다"
+  },
+  {
+   "name": "동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P2",
+   "gloss": "사건 e 에서 채무자가 동의한다"
+  },
+  {
+   "name": "제시요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P3",
+   "gloss": "사건 e 에서 보증인이 채무관련 신용정보의 제시를 요구한다"
+  },
+  {
+   "name": "제시응답",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P4",
+   "gloss": "사건 e 에서 금융기관이 제시요구에 응한다"
+  },
+  {
+   "name": "제시하지아니함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P3",
+   "gloss": "사건 e 에서 금융기관이 채무관련 신용정보를 보증인에게 제시하지 아니한다"
+  },
+  {
+   "name": "해지통고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P4",
+   "gloss": "사건 e 에서 보증인이 보증계약 해지를 통고한다"
+  },
+  {
+   "name": "해지효력발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P4",
+   "gloss": "사건 e 에서 해지의 효력이 생긴다"
+  },
+  {
+   "name": "사실인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P4",
+   "gloss": "보증인 x 가 시점 a 에 제시요구 불응 사실을 안다"
+  },
+  {
+   "name": "신용정보",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001540.A2.I1",
+   "see": "L001540.A2.I1",
+   "gloss": "x 는 신용정보 (신용정보법 정의어)"
+  },
+  {
+   "name": "신용정보제시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A8.P1",
+   "gloss": "사건 e 에서 채무관련 신용정보를 보증인에게 제시한다"
+  },
+  {
+   "name": "날",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A8.P4",
+   "gloss": "x 는 날짜 (기산점)"
+  },
+  {
+   "name": "제시기한7일이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010717.A8.P4",
+   "phrase": "7일 이내",
+   "gloss": "사건 a 로부터 사건 e 까지 7일 이내"
+  },
+  {
+   "name": "통고기한1개월이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010717.A8.P4",
+   "phrase": "1개월 이내",
+   "gloss": "사건 a 로부터 사건 e 까지 1개월 이내"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010717.A8.P1",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이"
+  },
+  {
+   "name": "위반약정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A11",
+   "gloss": "x 는 이 법에 위반하는 약정이다"
+  },
+  {
+   "name": "보증인불리약정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A11",
+   "gloss": "x 는 보증인에게 불리한 약정이다"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "주채무불이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A5.P1",
+   "gloss": "i 는 주채무자가 원본·이자 그 밖의 채무를 3개월 이상 이행하지 아니한 상태"
+  },
+  {
+   "name": "이행기능불가예지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A5.P1",
+   "gloss": "i 는 주채무자가 이행기에 이행할 수 없음을 미리 안 상태"
+  },
+  {
+   "name": "장기불이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A5.P2",
+   "gloss": "i 는 주채무자가 원본·이자 그 밖의 채무를 1개월 이상 이행하지 아니한 상태"
+  },
+  {
+   "name": "금융기관채권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A5.P2",
+   "gloss": "x 는 보증계약을 체결한 금융기관인 채권자"
+  },
+  {
+   "name": "보증인청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A5.P3",
+   "gloss": "사건 e 에서 보증인 y 가 청구한다"
+  },
+  {
+   "name": "주채무내용이행여부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A5.P3",
+   "gloss": "c 는 주채무의 내용 및 그 이행 여부"
+  },
+  {
+   "name": "의무위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010717.A5.P4",
+   "gloss": "x 는 제5조 제1항부터 제3항까지의 의무를 위반한 상태"
+  },
+  {
+   "name": "손해입음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A5.P4",
+   "gloss": "보증인 y 가 x 로 인하여 손해를 입은 상태"
+  },
+  {
+   "name": "채무면함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010717.A5.P4",
+   "gloss": "보증인 y 가 손해를 입은 한도에서 채무를 면한다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x)",
+   "tgt": "보증인 피해 방지",
+   "tgt_class": "rule",
+   "obj": "보증인 보호",
+   "obj_class": "rule",
+   "note": "목적 선언 — 규범 효력 없음",
+   "id": "A1.N1",
+   "src": "L010717.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "보증계약당사자(x)",
+   "cond": "보증채무(i) ∧ 보증계약체결(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ c. 최고액(c) ∧ 내용(e,c) ∧ 서면(c) ∧ 최고액특정(e,i)",
+   "tgt": "보증채무의 최고액",
+   "tgt_class": "record",
+   "obj": "보증채무",
+   "obj_class": "money",
+   "note": "보증계약당사자 x 는 계약 체결 주체로 암묵 결속",
+   "id": "A4.N1",
+   "src": "L010717.A4"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "보증기간갱신(e)",
+   "act": "⊤",
+   "tgt": "최고액 특정 의무",
+   "tgt_class": "rule",
+   "obj": "보증기간",
+   "obj_class": "act",
+   "note": "N1 의무를 보증기간 갱신 시에도 동일하게 적용한다는 선언",
+   "id": "A4.N2",
+   "src": "L010717.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보증인(x)",
+   "cond": "채권자(y) ∧ 계속적발생(y)",
+   "act": "∃ c. 근보증(c) ∧ 행위자(c,x) ∧ 대상(c,y)",
+   "tgt": "계속적으로 발생하는 채무",
+   "tgt_class": "right",
+   "obj": "보증계약",
+   "obj_class": "act",
+   "note": "채권자·주채무자 사이의 계속적 거래 등에 의한 채무에 대하여 보증 가능",
+   "id": "A6.N1",
+   "src": "L010717.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "보증인(x)",
+   "cond": "근보증(c) ∧ 행위자(c,x)",
+   "act": "∃ e. 최고액서면특정(e,c) ∧ 행위자(e,x)",
+   "tgt": "채무의 최고액",
+   "tgt_class": "record",
+   "obj": "보증계약",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "이 경우는 근보증인 경우에 한함",
+   "id": "A6.N2",
+   "src": "L010717.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "보증계약(c)",
+   "cond": "근보증(c) ∧ ¬ (∃ e. 최고액서면특정(e,c))",
+   "act": "효력없음(c)",
+   "tgt": "보증계약",
+   "tgt_class": "act",
+   "obj": "보증계약",
+   "obj_class": "act",
+   "id": "A6.N3",
+   "src": "L010717.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "금융기관(x) ∧ 보증계약체결(e,x) ∧ 신용정보집중제공(i,x) ∧ 채무관련신용정보(i)",
+   "act": "∃ c. 신용정보제시(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "채무관련 신용정보",
+   "tgt_class": "record",
+   "obj": "채무관련 신용정보",
+   "obj_class": "personal_data",
+   "note": "보증계약 체결 시 적용",
+   "id": "A8.N1",
+   "src": "L010717.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "금융기관(x) ∧ 보증계약체결(e,x)",
+   "act": "∃ f. 기명날인또는서명(f,y) ∧ 행위자(f,y) ∧ 대상(f,e) ∧ 서면(e)",
+   "tgt": "서면 기명날인 또는 서명",
+   "tgt_class": "record",
+   "obj": "보증계약 서면",
+   "obj_class": "record",
+   "id": "A8.N2",
+   "src": "L010717.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "보증기간갱신(e,x)",
+   "act": "⊤",
+   "tgt": "보증기간 갱신",
+   "tgt_class": "act",
+   "obj": "보증기간",
+   "obj_class": "act",
+   "note": "N1·N2 의 적용을 보증기간 갱신에 준용하는 선언",
+   "id": "A8.N3",
+   "src": "L010717.A8.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "금융기관(x) ∧ 제시하는사건(e,x,i)",
+   "act": "∃ f. 동의(f,y) ∧ 행위자(f,y) ∧ 대상(f,i)",
+   "tgt": "채무자 동의",
+   "tgt_class": "right",
+   "obj": "채무관련 신용정보",
+   "obj_class": "personal_data",
+   "note": "제1항에 따른 제시 시 적용",
+   "id": "A8.N4",
+   "src": "L010717.A8.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "보증인(x)",
+   "cond": "금융기관(y) ∧ 제시하지아니함(e,y,i)",
+   "act": "∃ f. 제시요구(f,x) ∧ 상대방(f,y) ∧ 대상(f,i)",
+   "tgt": "채무관련 신용정보 제시",
+   "tgt_class": "record",
+   "obj": "채무관련 신용정보",
+   "obj_class": "personal_data",
+   "id": "A8.N5",
+   "src": "L010717.A8.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "a"
+   ],
+   "subject": "보증인(x)",
+   "cond": "제시요구(a,x) ∧ 제시기한7일이내(a,e) ∧ ¬ 제시응답(e,y) ∧ 사실인지(x,a)",
+   "act": "∃ f. 해지통고(f,x) ∧ 대상(f,e) ∧ 통고기한1개월이내(a,f)",
+   "tgt": "보증계약 해지 통고",
+   "tgt_class": "record",
+   "obj": "보증계약",
+   "obj_class": "act",
+   "id": "A8.N6",
+   "src": "L010717.A8.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "f"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "해지통고(f,x)",
+   "act": "∃ g. 해지효력발생(g,e) ∧ 대상(g,f) ∧ 지체없이(f,g)",
+   "tgt": "해지 효력",
+   "tgt_class": "act",
+   "obj": "보증계약 해지",
+   "obj_class": "act",
+   "note": "통고 후 1개월 경과 시 효력 발생",
+   "id": "A8.N7",
+   "src": "L010717.A8.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "위반약정(x) ∧ 보증인불리약정(x)",
+   "cond": "⊤",
+   "act": "효력없음(x)",
+   "tgt": "약정",
+   "tgt_class": "act",
+   "obj": "약정",
+   "obj_class": "act",
+   "note": "효력 없음은 자동 효과이므로 constitutive 로 볼 수도 있으나 원문 선언형 문장이라 declaration 으로 표시",
+   "id": "A11.N1",
+   "src": "L010717.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "채권자(x)",
+   "cond": "(주채무불이행(i) ∨ 이행기능불가예지(i)) ∧ 주채무자(z,i)",
+   "act": "∀ y. 보증인(y,i) → ∃ e c. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 지체없이(a,e)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "보증인",
+   "obj_class": "person",
+   "id": "A5.N1",
+   "src": "L010717.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "금융기관채권자(x)",
+   "cond": "장기불이행(i)",
+   "act": "∀ y. 보증인(y,i) → ∃ e c. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 지체없이(a,e)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "보증인",
+   "obj_class": "person",
+   "id": "A5.N2",
+   "src": "L010717.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "채권자(x)",
+   "cond": "보증인청구(e,y)",
+   "act": "∃ e2 c. 알림(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 내용(e2,c) ∧ 주채무내용이행여부(c)",
+   "tgt": "주채무의 내용 및 그 이행 여부",
+   "tgt_class": "record",
+   "obj": "보증인",
+   "obj_class": "person",
+   "id": "A5.N3",
+   "src": "L010717.A5.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보증인(y)",
+   "cond": "의무위반(x) ∧ 손해입음(y,x)",
+   "act": "채무면함(y,x)",
+   "tgt": "채무",
+   "tgt_class": "right",
+   "obj": "보증인",
+   "obj_class": "person",
+   "id": "A5.N4",
+   "src": "L010717.A5.P4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}
