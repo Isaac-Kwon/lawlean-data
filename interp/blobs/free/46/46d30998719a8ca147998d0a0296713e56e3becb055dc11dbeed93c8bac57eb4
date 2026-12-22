@@ -1,0 +1,199 @@
+# NOTES — 대한민국헌법 제3장 국회 (제40조–제65조) in Lean 4 (no-harness continuation)
+
+Input: `data/legalize-kr/kr/대한민국헌법/헌법.md` (헌법 제10호), `KRConst/Base.lean`, `NOTES_Base.md`, `prompt.md`.
+Output: `KRConst/Assembly.lean` (module `KRConst.Assembly`, imports `KRConst.Base` only) and this file.
+Nothing else in the workspace was read. No web access. `Base.lean` and the project files were not edited.
+
+## Status
+
+- Check command, from the project directory: `lake env lean KRConst/Assembly.lean` → exit code 0, no errors, no warnings, no output.
+- `sorry`: 0. `axiom` declarations: 0.
+- `#print axioms` (run through `lean --stdin`, not left in the file): `[propext]` for the structures, the model and the theorems on the articles; `[propext, Quot.sound]` for the arithmetic lemmas proved with `omega`. No `sorryAx`, no `Classical.choice`.
+- Size: 1969 lines. 53 paragraph-level fields in `NationalAssembly` (every paragraph of Arts. 40–65), 7 fields in `Links`, 80 theorems (18 on vote counting, 5 on day windows, 5 on alternative readings, 43 consequences, 8 for the model, `satisfiable`).
+- Model: `Model.polity` satisfies Arts. 1–39 (`Constitution`, re-used from Base), Base's `Bridges`, Arts. 40–65 (`NationalAssembly`) and `Links`. See section 1, "Model".
+
+## 1. How the chapter is modelled
+
+**Extension, not duplication.** `AssemblyPolity extends KRConst.Polity`. Base's persons, acts, statutes, conduct, `conforms`, `Statutory`, `inForceAt`, `now`, `ground`, `doer` and the features `arrest`, `detention`, `flagrantOffender`, `prosecution`, `punishment`, `aggressiveWar`, `compelsSelfIncrimination` are used as they are. New words are in `KRConst.Assembly`: `Role` (17), `Mark` (36 qualities of acts), `ChamberConduct` (2), `Charge` (8 duties of persons), `Principle` (4), `Organ` (6), `Competence` (22 powers, each with a holder), `Obligation` (11 duties of organs, each with a bearer), `Topic` (8 matters left to statute), `TreatyClass` (7), `SessionKind`, `MotionKind` (7).
+
+**New sorts.** Chapter III is mostly procedure, so the polity gets four sorts of its own: `Motion` (a question put to the vote, with `roll`, `tally`, `movers`, `target`, `kind`), `Bill` (with the days of its journey: `sentAt`, `signedAt`, `returnedAt`, `resentAt`, `speakerPromulgatedAt`, `commencement`), `Session`, `Sitting`; fiscal years are natural numbers.
+
+**Three kinds of sentence.**
+
+| Text pattern | Rendering |
+|---|---|
+| A rule that says when something counts: "…찬성으로 의결한다", "법률로서 확정된다", "집회된다", "정지된다" | constitutive: recorded facts (numbers, days) ↔ or → a status (`carried`, `isLaw`, `validRequest`, `promulgated`, `suspended`, `discarded`) |
+| A ban or a condition on an act of public authority: "체포 또는 구금되지 아니한다", "…없이 …할 수 없다", "국회의 의결을 얻어야 한다", "동의권을 가진다" | as in Base: the act conforms only if the condition is met (`… → P.conforms a → …`, `P.Barred k`) |
+| A power or a duty: "할 수 있다", "속한다", "하여야 한다" | `P.empowered w`, `P.bound o` for organs; `P.bears p c` for persons; "법률로 정한다" → `P.ByLaw m` (same shape as Base's `ByStatute`, over `Topic`) |
+
+**Arithmetic is real.** `Majority n k := n < 2k`, `TwoThirds n k := 2n ≤ 3k`, `OneThird n k := n ≤ 3k`, `Quarter n k := n ≤ 4k`; `OrdinaryPass` (49) and `OverridePass` (53④) combine them on a `Tally` (present, ayes, noes). Part 2 proves what follows from these meanings alone (minimum numbers at 200 members, tie, comparison of thresholds).
+
+**Calendar is real.** Days are `Nat`. `InWindow 15 s t` ("15일 이내"), `Past n s d`, `Unsigned n s t`, `DueBy 90 start d` ("개시 90일 전까지"), `EffectiveAt c d t` (53⑦). Missing dates are `none`. All are decidable, so no classical axiom is needed for the case split in `no_pocket_veto`.
+
+**Art. 53 as three routes.** `isLaw b` is linked to the facts by 53①④⑤ (sufficient) and by a closure clause placed in `art40` (necessary): `SignedInTime b ∨ Overridden b ∨ Defaulted b`. `promulgated b d` is linked to the President's and the Speaker's acts by 53⑥, with `SpeakerTurn b d` for "it has fallen to the Speaker". `inForceAt` (Base) is linked to `promulgated` by 53⑦, as a necessary condition.
+
+**Links are separate.** Seven presuppositions sit in `Links`, outside `NationalAssembly`, as Base does with `Bridges`: sound tallies; consent = an ordinary resolution; prosecution and punishment = liability outside the Assembly; expulsion restricts the right of Art. 25; a tax-rate rule is a rule on taxation (38); a bill dropped at term end is not voted on again; a punishment in an impeachment decision goes beyond removal.
+
+**Alternatives are Lean objects.** `namespace Reading`: `Art41_2ActualNumber`, `Art46_2FreeMandate`, `MembersAreOfficials`, `Art50_1WithQuorum`, `Art53_7Inclusive`, `Art65_1GroundRequired`, with theorems relating them to the chosen fields, and `art49_tie_rule_is_redundant`.
+
+**Model.** `Model.polity` keeps Base's two persons and two acts (the base is `{ Toy.polity with now := 1000 }`; Arts. 1–39 are re-established field by field from `Toy.general` and `Toy.rights`, only 2① needing a new proof). Added: 8 votes on a roll of 299 (a passage 120:80; a tie 100:100; a consent; an override at exactly two thirds of 270; an expulsion one vote short of two thirds; an impeachment at 150; a dismissal one vote short of a majority; a closing vote), 6 bills (promulgated in time; vetoed, re-passed and promulgated by the Speaker on day 206; left unsigned and promulgated by the Speaker on day 321; partly vetoed and a statute by 53③⑤; vetoed and dead at term end; pending), 2 sessions, 2 sittings. Base's civilian is a member and Speaker, arrested during a session with the Assembly's consent; the other person holds a statutory impeachable office and is suspended. `satisfiable` states these witnesses. Limits: only two acts exist, so every act-level field other than 44① is satisfied vacuously; the model shows consistency, not independence. `Reading.MembersAreOfficials` is false in the model (Base's model has no public official); only `member_duties` uses it.
+
+## 2. Readings chosen, article by article
+
+| Art. | Reading chosen | Alternatives not chosen |
+|---|---|---|
+| 40 | A power, plus two closure clauses: every statute in force is what a bill became, and a bill becomes a statute only by one of the three routes of 53. | 40 as a bare attribution of power; "입법권" as covering all rule-making (64①, 75, 95, 108, 113②, 114⑥, 117 give rule-making to others). |
+| 41① | Constitutive: a member is a person elected under all four principles. Normative: an act that rules on the electoral system conforms only if it respects each principle. | Principles as conditions on each election act; a fifth, unwritten principle (자유선거). |
+| 41② | "200인 이상" is a floor on the number fixed by statute (`seats`); the number in office (`roll`) may be lower through vacancies. No ceiling. | `Reading.Art41_2ActualNumber`: at least 200 in office at every vote (then every ordinary resolution has ≥ 51 votes). A ceiling implied by "200인 이상" (e.g. below 300). |
+| 41③ | Statutory reservation only. | "비례대표제" as a constitutional mandate that such a system exist. |
+| 42 | `termYears = 4`. Start, end and by-election successors are not modelled. | — |
+| 43 | A duty of each member plus a statutory reservation; which offices is wholly for statute. | Constitutive incompatibility (taking the office ends the seat). |
+| 44① | An arrest or detention of a member during a session conforms only if the member is a flagrant offender or the Assembly consents. "구금" → Base's `detention` (구속). Applies on top of 12③. | Coverage of custody to enforce a final sentence; of administrative detention. |
+| 44② | Continuing, during the session, a custody begun before it, against the Assembly's demand and outside flagrante delicto, does not conform. | A duty to release that leaves the custody lawful until release. |
+| 45 | No act that holds a member to account outside the Assembly for a speech or vote given in the Assembly in the course of duty conforms. No exception. | Exception for statements known to be false (대법원 2007. 1. 12. 2005다57752 is said to allow one — unverified); extension to acts incidental to duty (대법원 1992. 9. 22. 91도3317 — unverified). |
+| 46① | A duty. | — |
+| 46② | Two duties: national interest first; follow conscience. | `Reading.Art46_2FreeMandate`: a shield against binding instructions (헌재 2003. 10. 30. 2002헌라1 is said to derive the free mandate from 7①, 45, 46② — unverified). |
+| 46③ | Two duties (no gain by abuse; no brokering). | Voidness of the contract or disposition. |
+| 47① | At most one regular session per calendar year, plus a duty to convene it; an extraordinary session exists only at the President's request or that of a quarter of the roll. | "매년 1회" as "at least once". |
+| 47② | Constitutive caps: 100 and 30 days. No yearly total. | — |
+| 47③ | A condition of a session convened at the President's request. | A duty whose breach leaves the session valid. |
+| 48 | Duty to elect; at most one Speaker and two Vice-Speakers at a time; they are members. | Speaker from outside the membership (the text does not exclude it). |
+| 49 | General rule as an equivalence (`carried ↔ OrdinaryPass`) for votes without a special rule. 2문 stated for every vote. 재적의원 is the roll at the time of the vote. | 1문 as a necessary condition only; 재적의원 as the statutory number. |
+| 50① | Duty to sit in public; a sitting is closed only by a carried closing vote or the Speaker's security finding; the closing vote needs a majority of those present (no quorum stated). | `Reading.Art50_1WithQuorum`. Whether committees are "국회의 회의" (헌재 2000. 6. 29. 98헌마443 is said to apply the rule to committees — unverified). |
+| 51 | One status, "dropped for want of a decision", equivalent to "undecided when the term ran out". Applies to a bill awaiting reconsideration under 53④. | 단서 not applying to returned bills. |
+| 52 | Two powers. No rule on how many members must sign. | "국회의원" as each single member, which would make a statutory minimum of sponsors a restriction. |
+| 53① | Two duties; only a passed bill is sent; promulgation within 15 days makes the bill a statute. No date is set for sending. | Promulgation as merely declaratory of a statute that exists from the vote. |
+| 53② | A request counts only if within the 15 days and with objections; it counts if in addition it respects ③. "폐회 중에도": the window ignores sessions. | Return impossible when the Assembly cannot receive it. |
+| 53③ | A partial or amending request is no request: the bill becomes a statute when the 15 days end (`partial_veto_is_no_veto`). | The request stands as a request on the whole bill; or the defect can be cured within the period. |
+| 53④ | Duty to reconsider; `carried ↔ OverridePass` for the second vote; re-passage makes the bill a statute. "전과 같은 의결" = the same bill. | Re-passage in amended form as a new bill. |
+| 53⑤ | After day 15, with no promulgation in time and no request that counts, the bill is a statute. | — |
+| 53⑥ | Two duties; a statute is promulgated on the day the President does it, or the day the Speaker does it once it has fallen to him (5 days after confirmation under ⑤, or after the re-sent law reached the Government under ④), and not otherwise. | Late presidential promulgation after the Speaker's turn as invalid. |
+| 53⑦ | Necessary condition of being in force: promulgated on day `d`, and `d + 20 < t` if the bill has no clause of its own; with a clause naming day `c`, `d ≤ t` and `c ≤ t`. | `Reading.Art53_7Inclusive` (`d + 20 ≤ t`); a clause that puts the statute in force before promulgation. |
+| 54① | Power; spending conforms only under a resolved budget or under ③. | Power only. |
+| 54② | Two duties; compliance is a derived fact (`SubmittedOnTime`, `DecidedOnTime`). | Deadlines as conditions of validity of a late budget. |
+| 54③ | Provisional execution conforms only when no budget is resolved, in line with the previous year's budget, for one of the three purposes. | — |
+| 55① | Multi-year spending needs a fixed term and a resolution. | — |
+| 55② | Reserve: lump sum and resolution. Later approval of spending is a duty of the Government, not a condition of the spending. "차기국회" not resolved (next session or next Assembly). | Approval as a condition; refusal as voiding the spending. |
+| 57 | An increase of an item or a new item conforms only with the Government's consent. | — |
+| 58 | Prior resolution as a condition. | — |
+| 59 | Statutory reservation. | Also a ban on delegating rates to lower norms. |
+| 60① | A listed treaty is "헌법에 의하여 체결" (6①) only with consent; the act of concluding or ratifying it conforms only with consent. List read as exhaustive. Timing of consent not modelled. | Consent as political control without effect on validity. |
+| 60② | Consent as a condition of the three acts. | Prior consent only. |
+| 61 | Three powers and a statutory reservation. Limits come from elsewhere (12②, 17, 18). | — |
+| 62① | A power of the three office-holders. The President is not on the list. | — |
+| 62② | A duty of the one called; a power of 국무총리·국무위원 to send a substitute. 정부위원 have no such power in the text. | — |
+| 63 | A recommendation with no legal consequence; thresholds as necessary conditions; target is 국무총리 or 국무위원. | Binding effect on the President (the wording was "해임의결" in earlier constitutions). |
+| 64① | Power; a rule that conflicts with a statute does not conform. | — |
+| 64②③ | Two powers; expulsion needs two thirds of the roll and an expulsion act rests on such a vote. | Qualification review as a duty. |
+| 64④ | No decision of a "법원" on such a disposition conforms; whether the Constitutional Court is a 법원 here is left to the meaning of the mark. | Ordinary courts only, leaving competence disputes and constitutional complaints open. |
+| 65① | `mayImpeach p ↔ listed office ∧ violation in office`; a resolution can be carried only against a listed office, but the ground is not a condition of `carried`. | `Reading.Art65_1GroundRequired`; a "grave" violation (헌재 2004. 5. 14. 2004헌나1 is said to require gravity for removal, not for the resolution — unverified). |
+| 65② | Thresholds as necessary conditions, split by whether the target is the President. | — |
+| 65③ | Suspension from the carried vote until the trial is decided; an exercise of the office by a suspended person does not conform. | Suspension from service of the resolution on the person ("의결을 받은 자"). |
+| 65④ | A conforming impeachment decision carries no sanction beyond removal; a removed person keeps civil and criminal liability. | — |
+
+## 3. Assumptions
+
+1. **Time unit.** Base's `time`, `now`, `inForceAt` are read as day numbers. "n일 이내" after day `s` is `s … s + n`; "20일을 경과함으로써" is `d + 20 < t`; "개시 n일 전까지" is `d + n ≤ start`.
+2. **One bill, one statute.** `becomes b l` ties a statute to the bill it came from; amending statutes are statutes of their own. Repeal, expiry and invalidation are not modelled, so 53⑦ gives only a necessary condition of `inForceAt`.
+3. **Art. 40 is closed over `Law`.** Every `Law` in force comes from a bill under 53. Statutes that were in force before this Constitution (부칙 제5조) and emergency orders with the force of statute (76) are outside; if another module treats either as a `Law`, `art40` must be weakened.
+4. **Static record.** A bill's dates are facts of the whole history; `isLaw` and `Defaulted` are judged as of `now`. There is no state machine.
+5. **Consent and resolution are marks.** "국회의 동의", "국회의 의결을 얻어" are marks on the act that needs them; `Links.consent_is_resolution` ties consent to a vote. For the other marks no vote is tied.
+6. **Roles as in Base.** One case per person; a member's immunity is asked about for the act at hand. Whether the person is still a member at the time of the act is not tracked (45 protects former members too).
+7. **Flat deontics**, as in Base: `empowered`, `bound`, `bears` are unrelated primitives; non-performance of a duty has no modelled consequence, except where the text gives one (53⑤, 53⑥, 54③).
+8. **Only bills.** "기타의 의안" (51), budget bills, motions of consent and treaties are not `Bill`s. Budget procedure is reduced to two dates per year.
+9. **Qualifiers folded into names**: "지체없이" (53⑥), "기간과 집회요구의 이유" (47③), "국회나 그 위원회" (62), "직무상" (45), "미리" (58).
+10. **Outside the range**: 76, 77 (martial law and the Assembly's demand to lift it), 79, 82 (countersignature of promulgation), 84, 86–98 (consents to appointments), 104, 111, 113 (impeachment trial), 128–130. Their special majorities are `MotionKind.special`.
+
+## 4. Open questions
+
+1. Does a request under 53② that breaks 53③ count for nothing, or as a request on the whole bill?
+2. Does 51 단서 reach a bill that the Assembly passed, the President returned, and the outgoing Assembly did not vote on again? If so the veto is absolute at term end (`veto_at_end_of_term_is_final`).
+3. When must a passed bill be sent to the Government (53①)? The text sets no date, and the 15 days run from arrival.
+4. What if neither the President nor the Speaker promulgates (53⑥)? In the model the partly vetoed bill is a statute that is never in force.
+5. Is the day of promulgation counted in the 20 days (53⑦)? Can a clause put a statute in force before its promulgation?
+6. Is "재적의원" the statutory number or the members in office? Does "200인 이상" bind the latter?
+7. Does the closing vote of 50① need the quorum of 49?
+8. Is the ground of 65① a condition of the Assembly's resolution or only of the Court's decision? When does suspension begin (vote or service)?
+9. Is the Constitutional Court a "법원" in 64④?
+10. What is "차기국회" in 55②, and what follows if approval is refused?
+11. Is consent under 60 required before the act? 58 says "미리"; 60 does not.
+12. Is the list of 60① exhaustive, and how wide is "입법사항에 관한 조약"?
+13. Does 44 cover custody to enforce a final sentence?
+14. Is 45 without exception (knowingly false statements; insults unrelated to duty)?
+15. Are members "공무원" in 7①, 7②, 29, 33②?
+16. Who may be elected Speaker (48)?
+17. May a statute cap the number of sponsors needed to introduce a bill (52)?
+
+## 5. Points worth a second look
+
+These are review candidates, not errors.
+
+**Tensions with Arts. 1–39**
+
+- **21④ 2문 against 45.** A person injured by a member's speech in the Assembly holds the claim to redress of 21④ (Base: `art21_4b`), and no act that holds the member to account outside the Assembly conforms (`redress_claim_without_forum`). The claim has no forum.
+- **27① against 64④.** A disciplined or expelled member who is a citizen holds the right to a lawful judge, and no court decision on the disposition conforms (`trial_right_without_court`). The limit is set by the Constitution itself, not "법률로써" as 37② has it.
+- **25 and 37② against 64③ and 65③.** Base reads 37② as binding every conforming restriction of a citizen's right. Under `Links.expulsion_restricts_office`, an expulsion then also needs a statute in force, necessity and an intact essence (`expulsion_checklist`). If losing the seat is taken to touch the essence of 25, no expulsion conforms (`expulsion_impossible_if_it_touches_essence`). The suspension of 65③ restricts the same right with no statute at all.
+- **12③ with 44①.** The two rules are cumulative (`member_arrest_in_session`, `warrant_does_not_replace_consent`). "현행범인" lifts both; the second case of the proviso of 12③ (serious offence with risk of flight) lifts the warrant but not the consent. 12 says "구속", 44 says "구금".
+- **11①② with 44 and 45.** The two immunities treat members differently from everyone else by reason of office. Under Base's 11① every conforming differentiation needs a reasonable ground; here the Constitution itself differentiates.
+- **13① with 53⑦.** A statute is not in force before promulgation, so conduct that came before the promulgation of every statute criminalising it cannot be prosecuted (`no_prosecution_under_unpromulgated_statute`). "특별한 규정" in 53⑦ has no limit of its own; 13①② are the only bar to a backdated clause.
+- **37② (and 12①, 23③, 38) with 49.** "법률" in Chapter II now has a number: a conforming restriction of a right rests on a bill that carried (`restriction_traces_to_assembly_vote`), and under the general rule that means more than a quarter of the roll, no more (`restriction_has_a_quarter_behind_it`, `ordinary_passes_with_51`).
+- **38 with 59.** Under `Links.tax_rule_is_taxation` the reservation of 59 follows from 38 as Base reads it (`art59_reservation_follows_from_art38`).
+- **6① with 40 and 60①.** Treaties have "국내법과 같은 효력" without being statutes. Only the seven listed classes need consent (`unconsented_treaty_not_duly_concluded`); other treaties gain domestic effect with no vote of the Assembly. Base's 6① has no converse, so "no consent, no domestic effect" is not derivable.
+- **5① with 60②.** Consent does not make an aggressive war conform (`consent_does_not_cure_aggressive_war`).
+- **12② with 61①.** The power to demand testimony stops at self-incrimination (`inquiry_cannot_compel_self_incrimination`). Base states 12② for citizens only, so a foreign witness is not covered by this theorem.
+- **7 with 46.** If members are "공무원" (`Reading.MembersAreOfficials`), 7① and 46② add up (`member_duties`); but 7② then guarantees the "정치적 중립성" of persons who sit for parties, and 33② governs their labour rights. Base files 7② as the career civil service.
+- **19 with 46②.** "양심에 따라" is a duty here and a freedom there.
+- **8 with 41–42 and 46②.** Nothing says what becomes of the seats of a party dissolved under 8④ (헌재 2014. 12. 19. 2013헌다1 is said to have held that the seats are lost — unverified), nor how party discipline relates to 46②.
+- **24 with 41.** 41① makes "국민" the electors and adds four principles; 24 and 41③ each leave the franchise to statute. `Topic.electoralSystem` and Base's `Matter.suffrage` overlap.
+- **27④ with 65③.** The official is suspended on the Assembly's vote, before any finding.
+- **15, 25 with 43.** Incompatibility is left wholly to statute; the text does not say whether a member may be a minister.
+
+**Tensions and oddities inside the chapter**
+
+- 49 2문 adds nothing to 49 1문 (`tie_is_not_majority_of_present`, `Reading.art49_tie_rule_is_redundant`); a tie fails every other threshold as well.
+- 54③ regulates a situation that 54② forbids (`provisional_budget_presupposes_missed_deadline`).
+- A veto can be overridden by just over a third of all members (`override_needs_over_a_third`, `override_passes_with_68`); a non-binding dismissal recommendation needs a majority of all (`override_can_pass_below_majority_of_all`).
+- For the President's impeachment the mover threshold is numerically implied by the vote threshold (`two_thirds_is_a_majority`).
+- 53③ with 53⑤: a partial veto makes the whole bill a statute after 15 days (`partial_veto_is_no_veto`).
+- 51 with 53④: at the end of a term the suspensive veto is final. 53② covers "폐회 중" but not the end of the term.
+- 53④⑥: a statute can come about with no act of the President (`statute_without_the_president`).
+- 47: no yearly cap on sitting days (`sessions_can_cover_a_year`), and 50 members can convene a session (`self_convened_session_needs_50`). With 44, protection from arrest can be made continuous by a quarter of the members.
+- 65③: a majority of the roll suspends any listed official except the President, including the judges of the court that tries impeachments; the ground is not checked first. Members themselves are not impeachable (`membership_is_not_an_impeachable_office`).
+- 62②: 국무총리 and 국무위원 may send a substitute; 정부위원 may not; the President cannot be called.
+- 57 limits increases only; reductions and deletions are free.
+- 58 says "미리"; 55 and 60 do not.
+- 41② has a floor and no ceiling; 41① says "직접" while 41③ expects "비례대표제" (헌재 2001. 7. 19. 2000헌마91 is said to have tested a list system against direct election — unverified).
+- 48 fixes numbers, not terms or eligibility. 42 fixes the term, not its start.
+
+**Weight on statute and on the Assembly itself**
+
+- 8 topics are left to statute (`every_topic_by_law`); the statute is made by the body it governs (numbers, elections, incompatibility, inquiry, publication of closed sittings).
+- Of 22 powers, 13 belong to the Assembly; of 11 duties of organs, 6 fall on it (`competence_counts`, `obligation_counts`).
+
+**Limits of this formalisation**
+
+- Many fields are thin flags (`empowered`, `bound`, `bears`). They record the norm; they do not explain it.
+- The closure clauses in `art40`, the last clause of `art48`, the sufficiency clause in `art53_2`, the spending clause in `art54_1` and the act-level clause of `art64_3` are interpretation written into the field.
+- `Mark.bindsMemberVote` is used only by a reading; `Mark.assemblyDemand` only as a hypothesis.
+- The model has two acts; it cannot show an act that is forbidden by this chapter and by nothing in Arts. 1–39.
+
+**For whoever joins the modules**
+
+- `AssemblyPolity` is one extension of `Polity`; a joint polity must extend all of them. `Role.president`, `primeMinister`, `stateCouncillor`, `judge`, `constitutionalJustice` are likely to have twins in the other modules.
+- `art40` (every `Law` in force comes from a bill) will clash with any module that makes emergency orders (76) or pre-1988 statutes (부칙 5) a `Law`.
+- `signedAt` ignores countersignature (82) and an acting President (71); `suspended` is where 71 would attach.
+- Impeachment ends here with `adjudicated`; the trial (111, 113) should define it.
+
+## 6. The five readings I am least sure of
+
+1. **53③ → no request at all.** The field makes a partial or amending request void, so the whole bill becomes a statute on day 16. The text only says the President "cannot" ask in that form; it does not say what happens if he does. The other reading (the request stands, for the whole bill) reverses `partial_veto_is_no_veto`.
+2. **40 as a closure.** "입법권은 국회에 속한다" is turned into "every statute in force came from a bill under 53, and by one of three routes". This is what lets Chapter II's "법률" be traced to a vote, but it is stronger than the sentence and it ignores 부칙 제5조 and Art. 76.
+3. **65①③: the ground is not a condition of the resolution, and suspension starts with the vote.** A resolution carried without any violation still suspends the official until the trial ends. The text ties the power to "위배한 때" and suspension to "의결을 받은 자"; `Reading.Art65_1GroundRequired` is the stricter alternative, and service of the resolution is the other starting point.
+4. **45 as absolute and wide.** Every kind of liability outside the Assembly, with no exception for knowingly false statements, and with criminal process as the only kind that `Links` names. Courts are said to have drawn the line differently on both sides (wider for acts incidental to duty, narrower for known falsehoods); both cases are cited from memory.
+5. **51 단서 applied to a returned bill.** `veto_at_end_of_term_is_final` depends on it and on `Links.lapse_ends_revote`. If the new Assembly could take up the returned bill, the theorem would not describe the text.
+
+Close behind: the day count in 53⑦ and "never before promulgation"; no quorum in 50①; "법원" in 64④; 41② as a floor on the statutory number only; 55② (approval as a mere duty, "차기국회"); 48 (Speaker is a member); 47① ("매년 1회" as at most one); 63 as non-binding; 44① "구금" = Base's 구속.
+
+## 7. Case numbers
+
+Every case number in this file is cited from memory and is unverified: 대법원 2005다57752, 대법원 91도3317, 헌재 2002헌라1, 헌재 98헌마443, 헌재 2004헌나1, 헌재 2013헌다1, 헌재 2000헌마91. None was used as a premise in `Assembly.lean`; they informed the choice among readings only.

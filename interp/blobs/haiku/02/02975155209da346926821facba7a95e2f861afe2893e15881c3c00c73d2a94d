@@ -1,0 +1,2580 @@
+{
+ "law": "L001728",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "재평가세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A13.P1",
+   "gloss": "x 는 재평가세 (세금)"
+  },
+  {
+   "name": "재평가세과세표준",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A12",
+   "gloss": "c 는 재평가세의 과세표준이 되는 금액"
+  },
+  {
+   "name": "세율적용",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001728.A13.P1",
+   "gloss": "c 에 세율 r 을 적용하여 계산한 금액 값 e 의 관계"
+  },
+  {
+   "name": "재평가차액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A8",
+   "gloss": "c 는 재평가차액에 상당하는 과세표준"
+  },
+  {
+   "name": "구분계산사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "재평가차액 과세표준의 구분계산에 관한 필요 사항",
+   "src": "L001728.A13.P2"
+  },
+  {
+   "name": "토지재평가최초",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A13.P1.I1",
+   "gloss": "x 는 1984.1.1 이후 최초로 재평가되는 1983.12.31 이전 취득 토지"
+  },
+  {
+   "name": "세율1퍼센트",
+   "arity": 0,
+   "kind": "prim",
+   "src": "L001728.A13.P1.I1",
+   "gloss": "100분의 1 세율 적용 대상"
+  },
+  {
+   "name": "세율3퍼센트",
+   "arity": 0,
+   "kind": "prim",
+   "src": "L001728.A13.P1.I2",
+   "gloss": "100분의 3 세율 적용 대상"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지 및 그 정착물"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "감정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A333",
+   "gloss": "x 는 감정"
+  },
+  {
+   "name": "재평가액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A7.P1",
+   "gloss": "x 는 제5조제1항에 따라 재평가되는 자산의 재평가액"
+  },
+  {
+   "name": "재평가일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A4",
+   "gloss": "x 는 재평가의 기준일"
+  },
+  {
+   "name": "시가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A7.P1",
+   "gloss": "c 는 재평가일 e 현재의 시가"
+  },
+  {
+   "name": "시가평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A7.P2",
+   "gloss": "감정평가법인 x 가 작성한 감정평가서 e 에 의한 시가 확정"
+  },
+  {
+   "name": "감정평가법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012481.A2.I2",
+   "gloss": "x 는 감정평가법인"
+  },
+  {
+   "name": "감정평가서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A7.P2",
+   "gloss": "x 는 감정평가서"
+  },
+  {
+   "name": "개별공시지가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001827",
+   "gloss": "x 는 부동산 가격공시에 관한 법률에 의한 개별공시지가"
+  },
+  {
+   "name": "토지평가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A7.P2",
+   "gloss": "x 는 토지인 재평가 자산(토지의 경우)"
+  },
+  {
+   "name": "감정평가서작성가능",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001728.A7.P3",
+   "instrument": "대통령령",
+   "what": "제2항의 감정평가서를 작성할 수 있는 감정평가법인의 구분"
+  },
+  {
+   "name": "수입기계등",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001728.A7.P4",
+   "instrument": "대통령령",
+   "what": "제4조 외국환 기준환율 적용 대상 자산(수입기계등)"
+  },
+  {
+   "name": "기준환율평균",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A7.P4",
+   "gloss": "c 는 재평가일 전 1년간 외국환관리법 제4조의 기준환율 또는 재정환율의 평균치"
+  },
+  {
+   "name": "평가행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A7.P4",
+   "gloss": "감정평가법인 x 가 자산 i 의 시가를 평가하는 행위 e"
+  },
+  {
+   "name": "재평가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A1",
+   "gloss": "x 는 자산을 현실에 적합하도록 재평가하는 대상이다"
+  },
+  {
+   "name": "자산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A1",
+   "gloss": "x 는 법인 또는 개인의 자산이다"
+  },
+  {
+   "name": "감가상각가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A1",
+   "gloss": "x 는 재평가를 통해 적정한 감가상각이 가능하게 되는 상태다"
+  },
+  {
+   "name": "경영합리화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A1",
+   "gloss": "x 는 기업자본의 정확을 기함으로써 도모되는 경영의 합리화다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "자산재평가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A2.P1",
+   "gloss": "x 는 기업에 소속된 자산을 현실에 적합한 가액으로 재평가하는 행위(사건)"
+  },
+  {
+   "name": "평가액",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001728.A2.P2",
+   "params": [
+    "x"
+   ],
+   "def": "장부가액계상(x)",
+   "gloss": "x 는 대차대조표(또는 재산목록 등)에 계상된 자산의 장부가액"
+  },
+  {
+   "name": "장부가액계상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A2.P2",
+   "gloss": "x 는 대차대조표 등에 계상된 장부가액"
+  },
+  {
+   "name": "재평가증액후평가액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A2.P3",
+   "gloss": "x 는 재평가로 증액된 후의 평가액"
+  },
+  {
+   "name": "상각액직접감액아님",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A2.P2",
+   "gloss": "사건 e 에서 자산 i 의 상각액을 장부가액에서 직접 감액하지 않음"
+  },
+  {
+   "name": "감가상각누계액계상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A2.P2",
+   "gloss": "자산 i 의 상각액을 감가상각누계액으로 계상함"
+  },
+  {
+   "name": "감가상각누계액공제평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A2.P2",
+   "gloss": "감가상각누계액을 공제한 가액을 평가액으로 함"
+  },
+  {
+   "name": "손금필요경비산입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A2.P2",
+   "gloss": "개체 i 가 손금 또는 필요경비로 산입된 금액 c (법인세법 제36·37·38·44·46·50조, 소득세법 제31·32조, 조세특례제한법 제23조)"
+  },
+  {
+   "name": "장부가액합산평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A2.P2",
+   "gloss": "손금·필요경비 산입액을 장부가액에 합산한 가액을 평가액으로 함"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "매매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A563",
+   "gloss": "x 는 매매계약"
+  },
+  {
+   "name": "소속자산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A3",
+   "gloss": "x 는 국가 또는 지방자치단체에 소속된 자산"
+  },
+  {
+   "name": "적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A3",
+   "gloss": "x 에 이 법의 규정이 적용됨"
+  },
+  {
+   "name": "매매계약국공유재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A3",
+   "gloss": "x 는 매매계약이 체결된 국공유재산"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A5",
+   "gloss": "x 는 상인 y 의 영업"
+  },
+  {
+   "name": "본점",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A171",
+   "gloss": "x 는 회사 y 의 본점"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "자산소재지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A6",
+   "gloss": "c 는 자산 x 의 소재지"
+  },
+  {
+   "name": "동산부동산",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001706.A99",
+   "gloss": "x 는 동산 또는 부동산 또는 부동산상의 권리"
+  },
+  {
+   "name": "선적지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A6.I1",
+   "gloss": "c 는 선박 x 의 선적지"
+  },
+  {
+   "name": "광구소재지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A6.I2",
+   "gloss": "c 는 광업권 x 의 광구 소재지"
+  },
+  {
+   "name": "어장소재지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A6.I3",
+   "gloss": "c 는 어업권ㆍ양식업권 x 의 어장 소재지"
+  },
+  {
+   "name": "등록지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A6.I4",
+   "gloss": "c 는 특허권ㆍ실용신안권ㆍ의장권ㆍ상표권 x 의 등록지"
+  },
+  {
+   "name": "발행법인본점",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A6.I5",
+   "gloss": "c 는 주식 x 의 발행법인의 본점 또는 주사무소 소재지"
+  },
+  {
+   "name": "영업장소권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A6.I6",
+   "gloss": "x 는 제1호 내지 제5호 이외의 영업장소에 관계되는 권리"
+  },
+  {
+   "name": "기타자산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A6.I7",
+   "gloss": "x 는 제1호 내지 제6호 이외의 자산"
+  },
+  {
+   "name": "주소지거주지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A6.I7",
+   "gloss": "c 는 자산 x 의 소유자의 주소지 또는 거주지"
+  },
+  {
+   "name": "국내소재자산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A5.P1",
+   "gloss": "x 는 국내에 소재하는 재평가 대상 자산"
+  },
+  {
+   "name": "차감",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001728.A8.P1",
+   "gloss": "x 는 a 에서 b 를 공제한 잔액"
+  },
+  {
+   "name": "감가상각부인액",
+   "arity": 2,
+   "kind": "def",
+   "src": "L001728.A8.P2",
+   "params": [
+    "x",
+    "i"
+   ],
+   "def": "∃ e. 감가상각(e,i) ∧ 재평가일이전(e) ∧ 손금불산입(e,x)",
+   "gloss": "x 는 재평가일 이전 감가상각 또는 감액 중 법인세법·소득세법상 손금 또는 필요경비에 산입되지 아니한 금액"
+  },
+  {
+   "name": "감가상각",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A8.P2",
+   "gloss": "사건 e 로 자산 i 에 감가상각 또는 장부가액 감액이 있었다"
+  },
+  {
+   "name": "재평가일이전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A8.P2",
+   "gloss": "사건 e 가 재평가일 이전에 있었다"
+  },
+  {
+   "name": "손금불산입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A8.P2",
+   "gloss": "x 금액이 법인세법 또는 소득세법상 손금·필요경비에 산입되지 아니하였거나 산입되지 아니할 금액이다"
+  },
+  {
+   "name": "재평가액합산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A8.P2",
+   "gloss": "x 를 자산 i 의 제1항 평가액에 합산한다"
+  },
+  {
+   "name": "재평가세납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A9",
+   "gloss": "사건 e 는 개체 y 의 재평가세 납부 행위이다"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "재평가세부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A11",
+   "gloss": "재평가세 부과 행위: 사건 e 가 법인 x 의 재평가에 대해 재평가세를 부과하는 것"
+  },
+  {
+   "name": "법인세부과없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A11.I1",
+   "gloss": "x 는 법률의 규정에 의하여 법인세를 부과하지 아니하는 법인"
+  },
+  {
+   "name": "일정기간법인세면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A11.I1",
+   "gloss": "x 는 일정한 기간에 한하여 법인세를 부과하지 아니하는 법인"
+  },
+  {
+   "name": "민법32조설립법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A11.I2",
+   "gloss": "x 는 민법 제32조에 의하여 설립된 법인"
+  },
+  {
+   "name": "학교법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A11.I2",
+   "gloss": "x 는 사립학교법 제10조에 의하여 설립된 학교법인"
+  },
+  {
+   "name": "대통령령정자산",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001728.A11.I2",
+   "instrument": "대통령령",
+   "what": "재평가세 비과세 예외가 되는 자산의 범위"
+  },
+  {
+   "name": "이월결손금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A12",
+   "gloss": "x 는 법인세법 또는 소득세법상 이월결손금"
+  },
+  {
+   "name": "사업연도개시일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A12",
+   "gloss": "x 는 각 사업연도 개시일(법인의 재평가일 대체)"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "합병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A174",
+   "gloss": "x 는 회사의 합병"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "재평가신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A15.P1",
+   "gloss": "x 가 사건 e 로 재평가 신고서를 제출한다"
+  },
+  {
+   "name": "재평가자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A15.P1",
+   "gloss": "x 는 재평가를 한 자"
+  },
+  {
+   "name": "납세지관할세무서장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A15.P1",
+   "gloss": "x 는 납세지 관할세무서장"
+  },
+  {
+   "name": "신고기한연장승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A15.P1",
+   "gloss": "x 가 사건 e 로 신고기한 연장승인을 얻는다"
+  },
+  {
+   "name": "부득이한사유",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "부득이한 사유의 내용",
+   "src": "L001728.A15.P1"
+  },
+  {
+   "name": "제출명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A15.P2",
+   "gloss": "사건 e 로 y 의 제출을 명한다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "arity_check": 1,
+   "phrase": "필요하다고 인정할 때",
+   "src": "L001728.A15.P2"
+  },
+  {
+   "name": "합병소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A15.P3",
+   "gloss": "x 가 사건 e 로 합병으로 소멸된다"
+  },
+  {
+   "name": "합병법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A15.P3",
+   "gloss": "x 는 합병법인"
+  },
+  {
+   "name": "신고서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A15.P3",
+   "gloss": "x 가 사건 e 로 신고서를 제출한다"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "재평가액등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A17.P1",
+   "gloss": "x 는 재평가액ㆍ재평가차액ㆍ재평가세액 (재평가액등)"
+  },
+  {
+   "name": "재평가심의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A17.P2",
+   "gloss": "x 는 재평가심의회"
+  },
+  {
+   "name": "자문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A17.P2",
+   "gloss": "e 는 재평가심의회가 사건 k 에 대하여 하는 자문"
+  },
+  {
+   "name": "재평가부당",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부당하다고 인정되는",
+   "src": "L001728.A17.P4"
+  },
+  {
+   "name": "재평가신고자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A17.P5",
+   "gloss": "x 는 재평가신고자"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "재평가심의회의 구성 및 운영 등에 관하여 필요한 사항",
+   "src": "L001728.A17.P3"
+  },
+  {
+   "name": "지방국세청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A17.P2",
+   "gloss": "x 는 지방국세청장"
+  },
+  {
+   "name": "결정기한",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "재평가일이 속하는 과세기간 또는 사업연도 종료일까지",
+   "src": "L001728.A17.P1"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A17.P5",
+   "gloss": "e 는 결정 k 에 대한 통지"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "사원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사단·회사 y 의 사원"
+  },
+  {
+   "name": "사원총회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사원총회"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "주식회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A170",
+   "gloss": "x 는 주식회사"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "재평가실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A25",
+   "gloss": "e 는 법인 x 의 재평가 실시 사건"
+  },
+  {
+   "name": "재평가신고전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A15",
+   "gloss": "e 는 제15조의 재평가 신고 사건보다 앞선 시점의 사건"
+  },
+  {
+   "name": "의결승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A25",
+   "gloss": "e 는 법인 x 가 얻어야 하는 이사회 의결 또는 사원총회 승인 사건"
+  },
+  {
+   "name": "재평가자산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A26",
+   "gloss": "x 는 재평가를 한 자산이다"
+  },
+  {
+   "name": "상법452조적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A26",
+   "gloss": "x 에 「상법」 제452조의 규정이 적용된다 (삭제된 조문 참조)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "이익처분규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A27",
+   "gloss": "x 는 상법 기타 법령상 이익의 처분에 관한 규정"
+  },
+  {
+   "name": "이익으로보지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A27",
+   "gloss": "사건 e 에서 x 는 이익으로 보지 아니한다(적용 배제)"
+  },
+  {
+   "name": "재평가차액결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A29",
+   "gloss": "e 는 제17조제1항 또는 국세기본법 제65조의 규정에 의한 재평가차액 결정 사건, 대상(e,x)"
+  },
+  {
+   "name": "신고금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A29",
+   "gloss": "y 는 x 에 대해 신고한 금액"
+  },
+  {
+   "name": "신고금액과다름",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A29",
+   "gloss": "결정된 재평가차액 x 가 신고금액과 다르다"
+  },
+  {
+   "name": "재평가적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A29",
+   "gloss": "y 는 재평가적립금 계정"
+  },
+  {
+   "name": "증감처리",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001728.A29",
+   "gloss": "e 는 차액 x 를 재평가적립금 y 에서 증감처리하는 사건"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "질문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A31.P1",
+   "gloss": "c 는 사건 e 에서 질문의 대상이 되는 사항"
+  },
+  {
+   "name": "조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A31.P1",
+   "gloss": "c 는 사건 e 에서 조사되는 장부·서류·물건"
+  },
+  {
+   "name": "세무공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A31.P1",
+   "gloss": "x 는 세무에 종사하는 공무원"
+  },
+  {
+   "name": "재평가세조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A31.P1",
+   "gloss": "사건 a 가 재평가세에 관한 조사등 직무수행인 경우 그 사건"
+  },
+  {
+   "name": "납세의무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A31.P1.I1",
+   "gloss": "y 는 재평가세의 납세의무자 (x 가 대상이 되는 자)"
+  },
+  {
+   "name": "비과세법인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001728.A31.P1.I2",
+   "see": "L001728.A11",
+   "gloss": "x 는 제11조에 의하여 재평가세를 부과하지 아니하는 법인"
+  },
+  {
+   "name": "조사원증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A31.P2",
+   "gloss": "c 는 조사원증"
+  },
+  {
+   "name": "직무수행상필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001728.A31.P1",
+   "phrase": "그 직무수행상 필요한 경우",
+   "gloss": "사건 a 가 직무수행상 필요한 경우에 해당함"
+  },
+  {
+   "name": "관계자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A31.P2",
+   "gloss": "x 는 질문·조사의 관계자"
+  },
+  {
+   "name": "국내본점없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A32",
+   "gloss": "x 는 국내에 본점 또는 주된 사무소를 두지 아니한 법인"
+  },
+  {
+   "name": "제25조적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A32",
+   "gloss": "x 에 제25조가 적용된다"
+  },
+  {
+   "name": "제27조적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A32",
+   "gloss": "x 에 제27조가 적용된다"
+  },
+  {
+   "name": "손금산입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A33.P1",
+   "gloss": "e 는 금액 x 를 손금에 산입하는 행위"
+  },
+  {
+   "name": "익금산입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A33.P1",
+   "gloss": "e 는 재평가차액 x 를 익금에 산입하는 행위"
+  },
+  {
+   "name": "토지재평가차액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A33.P1",
+   "gloss": "x 는 제13조제1항제1호의 토지 재평가차액"
+  },
+  {
+   "name": "양도차손",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A33.P2",
+   "gloss": "x 는 토지 양도에 따라 발생한 양도차손"
+  },
+  {
+   "name": "취득토지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A33.P2",
+   "gloss": "법인 x 가 1983년 12월 31일 이전에 취득한 토지 y"
+  },
+  {
+   "name": "최초재평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A33.P2",
+   "gloss": "e 는 토지 x 의 최초 재평가 행위"
+  },
+  {
+   "name": "재평가적립금증감",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A33.P3",
+   "gloss": "e 는 재평가적립금 증감 행위 (제29조)"
+  },
+  {
+   "name": "증감액처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A33.P3",
+   "gloss": "e 는 증감액 x 의 처리 행위"
+  },
+  {
+   "name": "소득금액계산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A33.P2",
+   "gloss": "사업연도 y 의 소득금액계산 x"
+  },
+  {
+   "name": "납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A34",
+   "gloss": "x 가 y(재평가세)를 납부함"
+  },
+  {
+   "name": "소득계산상산입불가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A34",
+   "gloss": "x 의 소득계산에서 y 를 손금 또는 필요경비로 산입하지 않음 (법인세법·소득세법 규정에 따른 계산)"
+  },
+  {
+   "name": "재평가적립금전입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A35.P1",
+   "gloss": "e 는 개체 x 가 재평가적립금을 자본으로 전입한 사건"
+  },
+  {
+   "name": "법인세소득계산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A35.P1",
+   "gloss": "e 는 법인세법에 의한 소득계산 사건, x 는 그 대상 금액"
+  },
+  {
+   "name": "재평가일이후소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A36.P1",
+   "gloss": "x 는 재평가일 이후 소멸된 것으로 보는 감가상각부인액"
+  },
+  {
+   "name": "소득계산손금산입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A36.P1",
+   "gloss": "x 는 법인세법 또는 소득세법의 소득계산상 손금 또는 필요경비에 산입됨 (대상 y 에 대해)"
+  },
+  {
+   "name": "재평가차액이월결손금공제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A36.P2",
+   "gloss": "x 는 제12조에 따라 재평가차액에서 공제한 이월결손금"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "등록면허세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A37.P1",
+   "gloss": "x 는 등록면허세"
+  },
+  {
+   "name": "등기대상",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001728.A30.P3",
+   "gloss": "x 는 제30조제3항의 규정에 의한 등기 (자본전입 완료 후 등기)"
+  },
+  {
+   "name": "재평가세부가세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A37.P2",
+   "gloss": "x 는 재평가세의 부가세"
+  },
+  {
+   "name": "자본전입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A37.P2",
+   "gloss": "사건 e 는 x 의 자본전입 (재평가차액 또는 재평가적립금의 자본 전입)"
+  },
+  {
+   "name": "지방세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A37.P2",
+   "gloss": "x 는 지방세"
+  },
+  {
+   "name": "지방세부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A37.P2",
+   "gloss": "사건 e 는 지방세 부과 (대상 x)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "범칙행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A39",
+   "gloss": "x 는 재평가세에 관한 범칙행위이다"
+  },
+  {
+   "name": "조세범처벌법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A39",
+   "gloss": "x 에 대하여 법령 y(조세범처벌법)를 적용한다"
+  },
+  {
+   "name": "조세범처벌법",
+   "arity": 1,
+   "kind": "ext",
+   "see": "조세범처벌법",
+   "src": "L001728.A39",
+   "gloss": "y 는 조세범처벌법이다"
+  },
+  {
+   "name": "시행사항",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001728.A40",
+   "gloss": "x 는 이 법 시행에 관하여 필요한 사항"
+  },
+  {
+   "name": "위임",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001728.A40",
+   "instrument": "대통령령",
+   "what": "이 법 시행에 관하여 필요한 사항"
+  },
+  {
+   "name": "재평가기준일",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001728.A4.P1",
+   "params": [
+    "d"
+   ],
+   "def": "재평가기준일(d) ↔ (법인(x) ∧ 사업연도개시일(d)) ∨ (법인(x) ∧ 사업연도경과일(d)) ∨ (개인(x) ∧ 매년1일4월1일7월1일10월1일(d))",
+   "gloss": "이 법에 따른 재평가의 기준일(再評價日)"
+  },
+  {
+   "name": "사업연도경과일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A4.P1.I1",
+   "gloss": "d 는 사업연도개시일부터 3월·6월 또는 9월이 경과한 날"
+  },
+  {
+   "name": "매년1일4월1일7월1일10월1일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A4.P1.I2",
+   "gloss": "d 는 매년 1월 1일, 4월 1일, 7월 1일 또는 10월 1일 중 하나"
+  },
+  {
+   "name": "개인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A4.P1.I2",
+   "gloss": "x 는 개인(법인이 아닌 자연인)"
+  },
+  {
+   "name": "합병대상법인",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001728.A4.P2",
+   "instrument": "대통령령",
+   "what": "재평가일 특례를 받는 합병의 종류와 요건"
+  },
+  {
+   "name": "매월1일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A4.P2",
+   "gloss": "d 는 매월 1일"
+  },
+  {
+   "name": "상속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A997",
+   "gloss": "x 는 상속 (사망으로 개시)"
+  },
+  {
+   "name": "피상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A997",
+   "gloss": "x 는 상속 y 의 피상속인"
+  },
+  {
+   "name": "상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A1000",
+   "gloss": "x 는 상속 y 의 상속인"
+  },
+  {
+   "name": "상속분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A1009",
+   "gloss": "x 는 상속인 y 의 상속분"
+  },
+  {
+   "name": "상인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A4",
+   "gloss": "x 는 자기명의로 상행위를 하는 자 (당연상인)"
+  },
+  {
+   "name": "재평가세의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A10",
+   "gloss": "x 는 재평가세에 관한 의무"
+  },
+  {
+   "name": "승계",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001728.A10.P1",
+   "gloss": "사건 e: 행위자가 의무를 승계"
+  },
+  {
+   "name": "합병설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A10.P1",
+   "gloss": "x 는 y 의 합병으로 설립된 법인"
+  },
+  {
+   "name": "합병존속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A10.P1",
+   "gloss": "x 는 y 의 합병 후 존속하는 법인"
+  },
+  {
+   "name": "상속인계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A10.P2",
+   "gloss": "x 는 y 의 상속인"
+  },
+  {
+   "name": "상속분비례",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A10.P3",
+   "gloss": "x 가 상속분 비례로 y 의 의무를 짐"
+  },
+  {
+   "name": "공동상속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A10.P3",
+   "gloss": "상속인이 2인 이상인 상태"
+  },
+  {
+   "name": "연부연납허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A19.P1",
+   "gloss": "x 가 재평가세 c 를 연부연납할 수 있다"
+  },
+  {
+   "name": "재평가세액초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A19.P1",
+   "gloss": "재평가세액이 1천만원을 초과한다"
+  },
+  {
+   "name": "재평가세액결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A19.P2",
+   "gloss": "세무서장 x 가 재평가세액 d 를 결정한다"
+  },
+  {
+   "name": "미납또는미달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A19.P2",
+   "gloss": "사건 k 에서 납부할 세액이 미납되었거나 결정 세액과 차이가 있다"
+  },
+  {
+   "name": "차액징수환급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A19.P2",
+   "gloss": "세무서장 x 가 차액 d 를 징수하거나 환급한다"
+  },
+  {
+   "name": "차액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A19.P2",
+   "gloss": "d 는 결정세액과 납부세액의 차액"
+  },
+  {
+   "name": "국세징수환급예",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001728.A19.P2",
+   "gloss": "국세징수 또는 환급의 예 (국세기본법 적용)"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "연부연납 방법·절차"
+  },
+  {
+   "name": "차액처리기한",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001728.A19.P2",
+   "phrase": "30일내",
+   "gloss": "사건 e 의 차액 징수·환급은 30일 이내에 이루어져야 한다"
+  },
+  {
+   "name": "상계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A492",
+   "gloss": "x 는 상계"
+  },
+  {
+   "name": "잔액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A30.P1",
+   "gloss": "x 는 재평가적립금 계상액에서 제1항 각호 금액을 공제한 잔액"
+  },
+  {
+   "name": "자본전입금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A30.P1",
+   "gloss": "x 는 자본에 전입할 금액"
+  },
+  {
+   "name": "자본전입상당액증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A30.P3",
+   "gloss": "x 는 자본전입상당액증명서"
+  },
+  {
+   "name": "자본전입증명교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A30.P3",
+   "gloss": "e 는 증명서 c 를 교부받는 행위"
+  },
+  {
+   "name": "결정일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A30.P3",
+   "gloss": "x 는 제17조제1항 또는 국세기본법 제65조의 결정일"
+  },
+  {
+   "name": "3년이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001728.A30.P3",
+   "phrase": "결정일로부터 3년내에"
+  },
+  {
+   "name": "등기가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A30.P3",
+   "gloss": "x 는 자본전입 완료 후 등기할 수 있는 자"
+  },
+  {
+   "name": "전입미이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A30.P4",
+   "gloss": "x 는 제3항의 자본전입을 하지 못한 상태"
+  },
+  {
+   "name": "대통령령전입방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001728.A30.P4",
+   "instrument": "대통령령",
+   "what": "따로 정하는 자본전입 방법"
+  },
+  {
+   "name": "제37조제1항적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A30.P4",
+   "gloss": "x 는 제37조제1항이 적용되는 대상"
+  },
+  {
+   "name": "미전입적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A30.P5",
+   "gloss": "x 는 자본에 전입하지 못한 재평가적립금"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "재평가결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A17",
+   "gloss": "x 가 재평가액과 재평가차액을 결정 e 로 정함"
+  },
+  {
+   "name": "소급효",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A18.P1",
+   "gloss": "결정 e 가 재평가일 d 에 소급하여 효력을 발생함"
+  },
+  {
+   "name": "재평가불인정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A18.P1",
+   "gloss": "x 에 대해 이 법에 의한 재평가를 하지 아니한 것으로 본다"
+  },
+  {
+   "name": "해산이나폐업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A18.P1",
+   "gloss": "x 가 결정 e 전 또는 재평가일 후 1년 내에 해산하거나 폐업한다"
+  },
+  {
+   "name": "재평가자산양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A18.P1",
+   "gloss": "x 가 재평가자산 a 를 양도한다"
+  },
+  {
+   "name": "외국인투자기업현물출자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001728.A18.P2",
+   "gloss": "x 가 외국인투자기업 설립을 위하여 현물출자한다"
+  },
+  {
+   "name": "단서적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001728.A18.P2",
+   "gloss": "제1항 단서의 규정이 적용되는 상태"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "재평가세(x)",
+   "cond": "재평가세과세표준(c,x)",
+   "act": "∃ r. 세율적용(c,r,x)",
+   "tgt": "재평가세",
+   "tgt_class": "measure",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "합계액 계산 규칙; 세율 적용 세부는 I1·I2 호 참조",
+   "id": "A13.N1",
+   "src": "L001728.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "재평가자산(i) ∧ 재평가(x,i)",
+   "cond": "⊤",
+   "act": "∃ e. 시가(c,e) ∧ 재평가일(e) ∧ 대상(e,i)",
+   "tgt": "재평가액",
+   "tgt_class": "money",
+   "obj": "재평가액",
+   "obj_class": "money",
+   "note": "제5조제1항 재평가 자산의 재평가액은 재평가일 현재의 시가에 의한다",
+   "id": "A7.N1",
+   "src": "L001728.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "재평가액(x)",
+   "cond": "시가(c,x)",
+   "act": "∃ f. 감정평가서(f) ∧ 시가평가(f,c) ∧ 작성(f,x) ∧ 감정평가법인(x)",
+   "exempt": "토지평가(i) ∧ 개별공시지가(c)",
+   "tgt": "감정평가서",
+   "tgt_class": "record",
+   "obj": "시가",
+   "obj_class": "money",
+   "note": "단서: 토지의 경우 개별공시지가에 의할 수 있음",
+   "id": "A7.N2",
+   "src": "L001728.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "감정평가법인(x) ∧ 감정평가서작성가능(x)",
+   "cond": "재평가(g) ∧ 재평가대상기업(g)",
+   "act": "∃ c. 기준(c,g) ∧ 합계액(c) ∧ 대통령령구분(x)",
+   "tgt": "감정평가법인",
+   "tgt_class": "body",
+   "obj": "감정평가서",
+   "obj_class": "record",
+   "note": "대통령령으로 구분하여 정할 수 있음",
+   "id": "A7.N3",
+   "src": "L001728.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "감정평가법인(x)",
+   "cond": "수입기계등(i) ∧ 평가행위(e,x) ∧ 대상(e,i)",
+   "act": "∃ c. 기준환율평균(c,i) ∧ 기준(c,e)",
+   "tgt": "시가",
+   "tgt_class": "money",
+   "obj": "수입기계등",
+   "obj_class": "measure",
+   "note": "재평가일 전 1년간 기준환율 또는 재정환율 평균치 기준으로 평가하여야 함",
+   "id": "A7.N4",
+   "src": "L001728.A7.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "재평가(x) ↔ ∃ a. 자산재평가(a) ∧ 행위자(a,x)",
+   "tgt": "재평가",
+   "tgt_class": "act",
+   "obj": "재평가",
+   "obj_class": "act",
+   "note": "정의 규정. 정의식은 정의 어휘 재평가에 두고 이 규범은 선언만 함",
+   "id": "A2.N1",
+   "src": "L001728.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "평가액(x) ↔ 장부가액계상(x)",
+   "tgt": "평가액",
+   "tgt_class": "money",
+   "obj": "평가액",
+   "obj_class": "money",
+   "note": "정의 규정. 대차대조표 미비치 시 재산목록 등 준용은 원문 괄호 정의이며 정의식에 반영하지 않음",
+   "id": "A2.N2",
+   "src": "L001728.A2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "i",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "상각액직접감액아님(e,i) ∧ 감가상각누계액계상(e,i)",
+   "act": "감가상각누계액공제평가(e,i)",
+   "tgt": "평가액",
+   "tgt_class": "money",
+   "obj": "평가액",
+   "obj_class": "money",
+   "note": "병렬 1/2. 조건은 '이 경우' 즉 N2 의 장부 계상 경우 전제",
+   "id": "A2.N3",
+   "src": "L001728.A2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "i",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "손금필요경비산입(c,i) ∧ ¬ 장부가액계상(i)",
+   "act": "장부가액합산평가(c,i)",
+   "tgt": "평가액",
+   "tgt_class": "money",
+   "obj": "평가액",
+   "obj_class": "money",
+   "alt": "⊥",
+   "note": "병렬 2/2. 원문 '~에 계상하지 아니한 때' 를 장부 미계상 조건으로 옮김. 상당액 합산 가액이 평가액이 됨",
+   "id": "A2.N4",
+   "src": "L001728.A2.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "재평가액(x) ↔ 재평가증액후평가액(x)",
+   "tgt": "재평가액",
+   "tgt_class": "money",
+   "obj": "재평가액",
+   "obj_class": "money",
+   "note": "정의 규정",
+   "id": "A2.N5",
+   "src": "L001728.A2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "소속자산(x)",
+   "cond": "소속자산(x) ∧ ¬ 매매계약국공유재산(x)",
+   "act": "¬ 적용(x)",
+   "tgt": "이 법의 규정",
+   "tgt_class": "rule",
+   "obj": "자산",
+   "obj_class": "record",
+   "exempt": "매매계약국공유재산(x)",
+   "note": "국가 또는 지방자치단체 소속 자산에 대해 이 법 적용을 배제하되, 매매계약이 체결된 국공유재산은 제외",
+   "id": "A3.N1",
+   "src": "L001728.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국내소재자산(x)",
+   "cond": "⊤",
+   "act": "자산소재지(x,c) ↔ (동산부동산(x) ∧ 선박(x) ∧ 선적지(x,c)) ∨ (동산부동산(x) ∧ ¬선박(x) ∧ 광구소재지(x,c)) ∨ 영업장소권리(x) ∧ 자산소재지(x,c)",
+   "tgt": "자산의 소재지",
+   "tgt_class": "record",
+   "obj": "자산",
+   "obj_class": "measure",
+   "note": "슬롯 분해 한계로 act 는 조문 전체를 근사한 것; 위치별 규칙이 혼재하여 정확한 분배는 issues 참조",
+   "id": "A6.N1",
+   "src": "L001728.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "∃ a. 재평가액(a,x) ∧ 평가액(b,x)",
+   "act": "재평가차액(x)",
+   "tgt": "재평가차액",
+   "tgt_class": "measure",
+   "obj": "재평가차액",
+   "obj_class": "money",
+   "note": "재평가액은 제7조 산정, 평가액은 재평가일 1일전 평가액",
+   "id": "A8.N1",
+   "src": "L001728.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "i",
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "감가상각부인액(x,i)",
+   "act": "재평가액합산(x,i)",
+   "tgt": "평가액",
+   "tgt_class": "measure",
+   "obj": "감가상각부인액",
+   "obj_class": "measure",
+   "note": "제5조제1항 자산 i 에 한정, 목적·원칙 선언적 합산 규정",
+   "id": "A8.N2",
+   "src": "L001728.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "재평가(x)",
+   "cond": "재평가(x)",
+   "act": "∃ e y. 재평가세납부(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 재평가세(y)",
+   "tgt": "재평가세",
+   "tgt_class": "money",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "이 법이 정하는 바에 의하여: 납부 방법·기한은 법 내 다른 조문에 의하여 정해짐 (참조=이 법, 위임 아님)",
+   "id": "A9.N1",
+   "src": "L001728.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "법인(x) ∧ ∃ i. 재평가(x,i)",
+   "cond": "∃ i. 재평가(x,i) ∧ (법인세부과없음(x) ∨ 민법32조설립법인(x) ∨ 학교법인(x))",
+   "act": "¬ ∃ e. 재평가세부과(e) ∧ 행위자(e,x)",
+   "tgt": "재평가세",
+   "tgt_class": "money",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "exempt": "∃ i. 재평가(x,i) ∧ 학교법인(x) ∧ 대통령령정자산(x,i)",
+   "note": "'일정한 기간에 한하여' 면제(I1 단서)와 '대통령령이 정하는 자산' 예외(I2 단서)는 각각 exempt/조건 범위로 처리",
+   "id": "A11.N1",
+   "src": "L001728.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재평가세과세표준(x)",
+   "cond": "⊤",
+   "act": "재평가차액(x) ∧ 이월결손금(x)",
+   "tgt": "과세표준 금액",
+   "tgt_class": "money",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "공제 계산 구조를 선언적으로만 옮김; 재평가일 기준 시점은 사업연도개시일·1월 1일 대체 규정으로 별도 표현 필요",
+   "id": "A12.N1",
+   "src": "L001728.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "재평가자(x)",
+   "cond": "재평가신고(e) ∧ 행위자(e,x) ∧ 재평가일(x)",
+   "act": "⊤",
+   "tgt": "재평가신고서",
+   "tgt_class": "record",
+   "obj": "재평가신고",
+   "obj_class": "act",
+   "exempt": "∃ y. 부득이한사유(y) ∧ 신고기한연장승인(e,x)",
+   "note": "제1항 본문은 적용 요건을 선언하는 문장; 기한 90일 및 대통령령 위임은 vocab 으로 처리",
+   "id": "A15.N1",
+   "src": "L001728.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "납세지관할세무서장(x)",
+   "cond": "필요인정(x)",
+   "act": "∃ e. 제출명령(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 감정평가서(y) ∧ 감정평가법인(y)",
+   "tgt": "감정평가서",
+   "tgt_class": "record",
+   "obj": "감정평가서",
+   "obj_class": "record",
+   "note": "제1항 감정평가서를 작성한 법인 이외의 법인에 대한 명령; 상대방 특정은 약식",
+   "id": "A15.N2",
+   "src": "L001728.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "합병법인(x)",
+   "cond": "신고서제출(e) ∧ 합병소멸(e,x)",
+   "act": "∃ e. 신고서제출(e) ∧ 행위자(e,x)",
+   "tgt": "신고서",
+   "tgt_class": "record",
+   "obj": "재평가신고",
+   "obj_class": "act",
+   "note": "신고 의무 주체가 합병으로 소멸된 경우 합병법인",
+   "id": "A15.N3",
+   "src": "L001728.A15.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "r"
+   ],
+   "subject": "납세지관할세무서장(x)",
+   "cond": "재평가액등(k) ∧ ∃ e. 재평가신고(e) ∧ 대상(e,k)",
+   "act": "∃ d. 결정(d) ∧ 행위자(d,x) ∧ 대상(d,k) ∧ 결정기한(d,r)",
+   "tgt": "재평가액등",
+   "tgt_class": "money",
+   "obj": "재평가액등",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "alt": "⊥",
+   "note": "단서(개인 10월 1일 재평가일, 법인 9월 경과)의 경우 결정기한이 다음 날부터 1월 이내로 바뀜. 다만 기한 차이는 결정기한 술어에 흡수",
+   "id": "A17.N1",
+   "src": "L001728.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "지방국세청장(x)",
+   "cond": "필요인정(x) ∧ 재평가액등(k)",
+   "act": "∃ c. 자문(c) ∧ 행위자(c,e) ∧ 대상(c,k)",
+   "tgt": "재평가심의회 자문",
+   "tgt_class": "proceeding",
+   "obj": "재평가심의회",
+   "obj_class": "body",
+   "note": "지방국세청장이 자문을 거치게 할 수 있음 (권한)",
+   "id": "A17.N2",
+   "src": "L001728.A17.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "납세지관할세무서장(x)",
+   "cond": "∃ e. 재평가신고(e) ∧ 재평가부당(e)",
+   "act": "∃ s. 조사(s) ∧ 행위자(s,x) ∧ 대상(s,k) ∧ ∃ d. 결정(d) ∧ 행위자(d,x) ∧ 대상(d,재평가액등)",
+   "tgt": "재평가액등",
+   "tgt_class": "money",
+   "obj": "재평가액등",
+   "obj_class": "money",
+   "id": "A17.N4",
+   "src": "L001728.A17.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "y"
+   ],
+   "subject": "납세지관할세무서장(x)",
+   "cond": "∃ d. 결정(d) ∧ 행위자(d,x)",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 재평가신고자(y) ∧ 내용(e,c) ∧ 대상(e,d)",
+   "tgt": "결정 사실",
+   "tgt_class": "record",
+   "obj": "재평가액등",
+   "obj_class": "money",
+   "id": "A17.N5",
+   "src": "L001728.A17.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "법인(x) ∧ 재평가실시(e,x)",
+   "cond": "재평가실시(e,x) ∧ 재평가신고전(e,x)",
+   "act": "(회사(x) ∧ 주식회사(x) ∧ ∃ b. 이사회(b) ∧ 대상(e,b)) ∨ (법인(x) ∧ ¬ 주식회사(x) ∧ ∃ g. 사원총회(g) ∧ 대상(e,g))",
+   "tgt": "의결 또는 승인",
+   "tgt_class": "proceeding",
+   "obj": "재평가",
+   "obj_class": "act",
+   "note": "주식회사는 이사회 의결, 그 밖의 법인은 사원총회 또는 이에 준하는 의결기관 승인. 제15조 신고 전 시점을 cond 로 표현",
+   "id": "A25.N1",
+   "src": "L001728.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "재평가자산(x)",
+   "cond": "⊤",
+   "act": "¬ 상법452조적용(x)",
+   "tgt": "「상법」 제452조의 규정",
+   "tgt_class": "rule",
+   "obj": "재평가차액",
+   "obj_class": "money",
+   "note": "참조 L001702.A452 는 삭제 조문(2011.4.14) 이므로 적용 대상이 실질적으로 없음; 배제 효과만 선언",
+   "id": "A26.N1",
+   "src": "L001728.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "법인(x)",
+   "cond": "재평가차액(r) ∧ 귀속(r,x)",
+   "act": "∀ g. 이익처분규정(g) → ¬ 이익으로간주(r,g)",
+   "tgt": "재평가차액",
+   "tgt_class": "money",
+   "obj": "재평가차액",
+   "obj_class": "money",
+   "note": "상법 등 이익처분 규정 적용 시 재평가차액을 이익으로 보지 않는다는 효과 규정; 귀속(r,x) 는 암묵적 결속",
+   "id": "A27.N1",
+   "src": "L001728.A27"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "y"
+   ],
+   "subject": "재평가차액(d) ∧ 결정된(d) ∧ 신고금액과다름(d)",
+   "cond": "재평가차액결정(e,d) ∧ 재평가적립금(y)",
+   "act": "∃ e. 증감처리(e,d,y) ∧ 행위자(e,x)",
+   "tgt": "차액",
+   "tgt_class": "money",
+   "obj": "재평가적립금",
+   "obj_class": "record",
+   "note": "주체 x 는 조문에 명시되지 않은 처리 의무자(암묵적 결속); 처리 대상 차액 d 는 결정된 재평가차액",
+   "id": "A29.N1",
+   "src": "L001728.A29"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "세무공무원(x)",
+   "cond": "재평가세조사(a) ∧ 행위자(a,x) ∧ 직무수행상필요(a)",
+   "act": "∃ e. 질문(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ (납세의무자(y) ∨ 비과세법인(y))",
+   "tgt": "질문 상대",
+   "tgt_class": "person",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "질문·조사·제출명령 중 어느 하나를 할 수 있다는 선택 권한으로 읽음",
+   "id": "A31.N1",
+   "src": "L001728.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "세무공무원(x)",
+   "cond": "∃ e0. 질문(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,y)",
+   "act": "∃ e. 제시(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 조사원증(c) ∧ 관계자(y)",
+   "tgt": "조사원증",
+   "tgt_class": "record",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "제1항 질문·조사를 하는 공무원에 한정. 제시 행위는 '제시하다' 동사 기호 대신 ‘제시’ 사건으로 표기",
+   "id": "A31.N2",
+   "src": "L001728.A31.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "법인(x)",
+   "cond": "국내본점없음(x)",
+   "act": "¬ 제25조적용(x) ∧ ¬ 제27조적용(x)",
+   "tgt": "제25조와 제27조의 규정",
+   "tgt_class": "rule",
+   "obj": "제25조와 제27조의 규정",
+   "obj_class": "rule",
+   "note": "국내에 본점 또는 주된 사무소를 두지 아니하는 법인에 대한 적용 배제",
+   "id": "A32.N1",
+   "src": "L001728.A32"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "법인(x)",
+   "cond": "토지재평가차액(e)",
+   "act": "∃ f. 손금산입(f,e) ∧ 행위자(f,x)",
+   "tgt": "재평가차액에 상당하는 금액",
+   "tgt_class": "money",
+   "obj": "재평가차액",
+   "obj_class": "money",
+   "exempt": "¬ 토지재평가차액(e)",
+   "note": "익금산입 후 손금산입 허용; 법인세법 소득계산 특례",
+   "id": "A33.N1",
+   "src": "L001728.A33.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "법인(x)",
+   "cond": "양도차손(e) ∧ 취득토지(e,x)",
+   "act": "¬ ∃ f. 손금산입(f,e) ∧ 행위자(f,x)",
+   "tgt": "양도차손",
+   "tgt_class": "money",
+   "obj": "양도차손",
+   "obj_class": "money",
+   "note": "당해토지 양도 사업연도 소득금액계산에서 손금불산입",
+   "id": "A33.N2",
+   "src": "L001728.A33.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법인(x) ∨ 개인(x)",
+   "cond": "재평가세(y) ∧ (∃ e. 납부(e) ∧ 행위자(e,x) ∧ 대상(e,y)) ∨ 납부예정(x,y)",
+   "act": "소득계산상산입불가(x,y)",
+   "tgt": "재평가세",
+   "tgt_class": "money",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "주체는 법인 또는 개인 중 선택적(any_of)으로 해석; 소득계산 근거 법령(법인세법·소득세법)은 원문 그대로 두고 별도 정의 없음; 납부예정 술어는 원문 '납부할' 을 표현하기 위한 임시 기호로 vocab 에 선언되지 않음 — 확인 필요",
+   "id": "A34.N1",
+   "src": "L001728.A34"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "m"
+   ],
+   "subject": "법인(x)",
+   "cond": "재평가적립금(m) ∧ 재평가적립금전입(e,x) ∧ 대상(e,m)",
+   "act": "¬ ∃ s. 익금산입(s,x) ∧ 대상(s,m) ∧ 법인세소득계산(s,m)",
+   "tgt": "전입한 금액",
+   "tgt_class": "money",
+   "obj": "법인세 소득계산상 익금",
+   "obj_class": "money",
+   "note": "제30조제1항 전입 요건을 조건으로 둠; 법인세법 소득계산 자체는 외부 법령 정의어",
+   "id": "A35.N1",
+   "src": "L001728.A35.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "감가상각부인액(x)",
+   "cond": "감가상각부인액(x) ∧ 재평가일이후소멸(x)",
+   "act": "¬ ∃ y. 소득계산손금산입(x,y)",
+   "tgt": "소득계산상 손금 또는 필요경비",
+   "tgt_class": "money",
+   "obj": "감가상각부인액",
+   "obj_class": "record",
+   "note": "제36조제1항 본문: 재평가일 이후 소멸로 보고 손금·필요경비 산입을 배제하는 효과 규정",
+   "id": "A36.N1",
+   "src": "L001728.A36.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재평가차액이월결손금공제(x)",
+   "cond": "재평가차액이월결손금공제(x)",
+   "act": "∃ y. 소득계산손금산입(x,y)",
+   "tgt": "소득계산상 손금 또는 필요경비",
+   "tgt_class": "money",
+   "obj": "이월결손금",
+   "obj_class": "money",
+   "note": "제36조제2항: 제12조에 따라 공제한 이월결손금의 산입 허용·선언",
+   "id": "A36.N2",
+   "src": "L001728.A36.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "등기대상(x)",
+   "act": "¬ ∃ f. 등록면허세(f) ∧ 대상(f,x)",
+   "tgt": "등록면허세",
+   "tgt_class": "money",
+   "obj": "등록면허세",
+   "obj_class": "money",
+   "note": "등기에 대하여 등록면허세를 부과하지 않는다는 배제(부과배제) 규정; 주체는 특정되지 않음",
+   "id": "A37.N1",
+   "src": "L001728.A37.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "z",
+    "e",
+    "y"
+   ],
+   "subject": "지방자치단체(z)",
+   "cond": "(재평가세부가세(y) ∨ 재평가차액(y) ∨ 재평가적립금(y)) ∧ 자본전입(e,y)",
+   "act": "¬ ∃ e2 f. 지방세부과(e2,f) ∧ 행위자(e2,z) ∧ 대상(e2,f) ∧ 지방세(f)",
+   "tgt": "지방세",
+   "tgt_class": "money",
+   "obj": "지방세",
+   "obj_class": "money",
+   "note": "재평가세의 부가세와 재평가차액·재평가적립금의 자본전입에 관하여 지방세를 부과하지 못한다는 금지; 조건 내 '관하여'는 관계 결속으로 처리",
+   "id": "A37.N2",
+   "src": "L001728.A37.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "범칙행위(x)",
+   "cond": "범칙행위(x) ∧ 조세범처벌법(y)",
+   "act": "조세범처벌법적용(x,y)",
+   "tgt": "범칙행위에 대하여 조세범처벌법을 적용한다",
+   "tgt_class": "rule",
+   "obj": "조세범처벌법",
+   "obj_class": "rule",
+   "note": "재평가세에 관한 범칙행위를 조세범처벌법으로 처리하는 준용적 선언",
+   "id": "A39.N1",
+   "src": "L001728.A39"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "d"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ d. 재평가기준일(d) ↔ (법인(x) ∧ 사업연도개시일(d)) ∨ (법인(x) ∧ 사업연도경과일(d)) ∨ (개인(x) ∧ 매년1일4월1일7월1일10월1일(d))",
+   "tgt": "재평가의 기준일",
+   "tgt_class": "record",
+   "obj": "재평가일",
+   "obj_class": "record",
+   "note": "법인·개인에 따라 기준일이 달라지는 정의적 규정",
+   "id": "A4.N1",
+   "src": "L001728.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "법인(x) ∧ 합병대상법인(x)",
+   "cond": "합병대상법인(x) ∧ 매월1일(d)",
+   "act": "재평가(x,i) ∧ 재평가일(d)",
+   "tgt": "재평가",
+   "tgt_class": "act",
+   "obj": "재평가일",
+   "obj_class": "record",
+   "note": "대통령령이 정하는 합병을 하고자 하는 법인에 한해 매월 1일을 재평가일로 할 수 있음",
+   "id": "A4.N2",
+   "src": "L001728.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "합병설립(x,y) ∨ 합병존속(x,y)",
+   "cond": "∃ z. 합병소멸(z,y)",
+   "act": "∃ e. 승계(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "재평가세 의무",
+   "tgt_class": "record",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "합병소멸 법인의 의무 승계 선언",
+   "id": "A10.N1",
+   "src": "L001728.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "상속인계(x,y)",
+   "cond": "⊤",
+   "act": "∃ e. 승계(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "재평가세 의무",
+   "tgt_class": "record",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "피상속인의 재평가세 의무 승계 선언",
+   "id": "A10.N2",
+   "src": "L001728.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "상속인계(x,y)",
+   "cond": "공동상속(y)",
+   "act": "상속분비례(x,y)",
+   "tgt": "재평가세 의무",
+   "tgt_class": "record",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "제2항 경우 상속분 비례 분담 선언",
+   "id": "A10.N3",
+   "src": "L001728.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "재평가자(x)",
+   "cond": "재평가신고(a) ∧ 행위자(a,x) ∧ 재평가세(c) ∧ 신고동시(a,c)",
+   "act": "∃ e. 재평가세납부(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "exempt": "재평가세액초과(c) ∧ ∃ e. 연부연납허용(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "재평가세",
+   "tgt_class": "money",
+   "obj": "재평가세",
+   "obj_class": "money",
+   "note": "관할세무서·한국은행·체신관서 중 하나에 납부. 1천만원 초과 시 연부연납은 면제가 아니라 허용된 대체 이행으로 처리",
+   "id": "A19.N1",
+   "src": "L001728.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "d",
+    "e"
+   ],
+   "subject": "세무서장(x)",
+   "cond": "재평가세액결정(x,d) ∧ 미납또는미달(k,d) ∧ 차액(d)",
+   "act": "∃ e. 차액징수환급(e,d) ∧ 행위자(e,x) ∧ 차액처리기한(e,e)",
+   "tgt": "차액",
+   "tgt_class": "money",
+   "obj": "차액",
+   "obj_class": "money",
+   "note": "국세징수 또는 환급의 예에 의함 (ext)",
+   "id": "A19.N2",
+   "src": "L001728.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "자본전입금액(x)",
+   "cond": "⊤",
+   "act": "잔액(x)",
+   "tgt": "자본전입 금액",
+   "tgt_class": "money",
+   "obj": "자본전입금액",
+   "obj_class": "money",
+   "note": "재평가적립금 계상액에서 제1항 각호 금액 공제",
+   "id": "A30.N1",
+   "src": "L001728.A30.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "자본전입 기간",
+   "tgt_class": "act",
+   "obj": "자본전입",
+   "obj_class": "act",
+   "note": "병렬 1/2: 결정일 기준 3년 기한 선언",
+   "id": "A30.N2",
+   "src": "L001728.A30.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "자본전입하고자하는자(x)",
+   "cond": "결정일(k) ∧ 3년이내(k,a)",
+   "act": "∃ e c. 자본전입(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 등기가능(x)",
+   "tgt": "등기",
+   "tgt_class": "record",
+   "obj": "자본전입",
+   "obj_class": "act",
+   "note": "병렬 2/2: 대통령령에 따라 증명서 교부 후 3년 내 전입 완료 및 등기 가능",
+   "id": "A30.N3",
+   "src": "L001728.A30.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "전입미이행(x)",
+   "cond": "자본전입금액(i)",
+   "act": "∃ e. 자본전입(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 대통령령전입방법(e,x)",
+   "tgt": "자본전입",
+   "tgt_class": "act",
+   "obj": "자본전입",
+   "obj_class": "act",
+   "id": "A30.N4",
+   "src": "L001728.A30.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "∃ b. 전입미이행(b) ∧ 제37조제1항적용(x)",
+   "act": "¬ 제37조제1항적용(x)",
+   "tgt": "제37조제1항 규정",
+   "tgt_class": "rule",
+   "obj": "제37조제1항",
+   "obj_class": "rule",
+   "id": "A30.N5",
+   "src": "L001728.A30.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "j"
+   ],
+   "subject": "⊤",
+   "cond": "미전입적립금(x)",
+   "act": "∃ e. 상계(e) ∧ 대상(e,i) ∧ 내용(e,j) ∧ ∃ e2 c. 손금산입(e2) ∧ 행위자(e2,x) ∧ 내용(e2,c)",
+   "tgt": "상계 금액 및 손금산입",
+   "tgt_class": "money",
+   "obj": "재평가적립금",
+   "obj_class": "money",
+   "note": "법인세법 정하는 바에 의함",
+   "id": "A30.N6",
+   "src": "L001728.A30.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "d",
+    "a"
+   ],
+   "subject": "재평가결정(x,e)",
+   "cond": "재평가일(d)",
+   "act": "소급효(e,d)",
+   "tgt": "재평가액과 재평가차액의 결정",
+   "tgt_class": "measure",
+   "obj": "재평가액등의 결정의 효력",
+   "obj_class": "measure",
+   "exempt": "∃ f. 해산이나폐업(x,f) ∨ 재평가자산양도(x,a)",
+   "note": "단서가 성립하면 재평가불인정으로 처리됨",
+   "id": "A18.N1",
+   "src": "L001728.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "재평가결정(x,e)",
+   "cond": "합병설립(e,x) ∨ 외국인투자기업현물출자(e,x)",
+   "act": "¬ 단서적용(x)",
+   "tgt": "제1항 단서의 규정",
+   "tgt_class": "rule",
+   "obj": "재평가액등의 결정의 효력",
+   "obj_class": "measure",
+   "note": "제2항은 합병 또는 외국인투자기업 현물출자 경우 제1항 단서를 적용하지 않음",
+   "id": "A18.N2",
+   "src": "L001728.A18.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

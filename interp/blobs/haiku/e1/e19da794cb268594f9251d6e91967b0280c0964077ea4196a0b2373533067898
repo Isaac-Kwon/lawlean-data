@@ -1,0 +1,1453 @@
+{
+ "law": "L014570",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "해양경찰청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A3.P1",
+   "gloss": "x 는 해양경찰청장"
+  },
+  {
+   "name": "해양재난구조대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A3.P1",
+   "gloss": "x 는 해양재난구조대"
+  },
+  {
+   "name": "해양경찰업무지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A3.P1",
+   "gloss": "x 는 y 에 관한 해양경찰의 수난구호·조난사고 대응·예방 활동의 업무"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A3.P1",
+   "gloss": "사건 e 에서 행위자가 y 를 설치함"
+  },
+  {
+   "name": "광역시도특별자치도시읍면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A3.P2",
+   "gloss": "x 는 각 해양경찰서가 위치한 광역시·도·특별자치도, 시·읍 또는 면 중 하나"
+  },
+  {
+   "name": "소속기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A3.P3",
+   "gloss": "x 는 해양경찰청장의 소속기관의 장"
+  },
+  {
+   "name": "위임가능권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A3.P3",
+   "gloss": "x 는 해양경찰청장의 제1항 권한 중 y"
+  },
+  {
+   "name": "대통령령정바",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항 권한의 소속기관장 위임 방법",
+   "src": "L014570.A3.P3"
+  },
+  {
+   "name": "해양수산부령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "해양재난구조대의 설치 등에 필요한 사항",
+   "src": "L014570.A3.P4"
+  },
+  {
+   "name": "해양재난구조대설치사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A3.P4",
+   "gloss": "x 는 해양재난구조대의 설치 등에 필요한 사항"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "수색",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 수색"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "해양재난구조대원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6",
+   "gloss": "x 는 해양재난구조대원"
+  },
+  {
+   "name": "위촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A6.P1",
+   "gloss": "사건 e 로 해양경찰서장이 사람 y 를 해양재난구조대원으로 위촉"
+  },
+  {
+   "name": "해촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A6.P2",
+   "gloss": "사건 e 로 해양경찰서장이 해양재난구조대원 y 를 해촉"
+  },
+  {
+   "name": "거주또는상주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A6.P1",
+   "gloss": "사람 x 가 지역 y 에 거주 또는 상주한다"
+  },
+  {
+   "name": "희망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P1",
+   "gloss": "x 가 위촉을 희망한다"
+  },
+  {
+   "name": "해양재난구조대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P2",
+   "gloss": "x 는 해양재난구조대장"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A6.P2",
+   "gloss": "해양경찰서장 x 가 해양재난구조대장 y 의 의견을 들음"
+  },
+  {
+   "name": "소재불명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P2.I1",
+   "gloss": "해양재난구조대원 x 의 소재를 알 수 없다"
+  },
+  {
+   "name": "관할구역외이주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P2.I2",
+   "gloss": "해양재난구조대원 x 가 관할구역 외로 이주하였다"
+  },
+  {
+   "name": "활동지장없음",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "지장이 없다고 인정되는",
+   "src": "L014570.A6.P2.I2",
+   "gloss": "신속한 재난현장 도착 등 해양재난구조대원으로서 활동하는 데 지장이 없다고 인정됨"
+  },
+  {
+   "name": "심신장애",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P2.I3",
+   "gloss": "x 에게 심신장애가 있다"
+  },
+  {
+   "name": "직무수행불능",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "수행할 수 없다고 인정되는",
+   "src": "L014570.A6.P2.I3",
+   "gloss": "x 가 직무를 수행할 수 없다고 인정됨"
+  },
+  {
+   "name": "직무태만",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P2.I4",
+   "gloss": "해양재난구조대원 x 가 직무를 태만히 함"
+  },
+  {
+   "name": "직무의무불이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P2.I4",
+   "gloss": "해양재난구조대원 x 가 직무상의 의무를 이행하지 아니함"
+  },
+  {
+   "name": "행위금지위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P2.I5",
+   "gloss": "해양재난구조대원 x 가 제11조 행위금지 의무를 위반함"
+  },
+  {
+   "name": "해양수산부령사유",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "그 밖에 해양수산부령으로 정하는 해촉 사유",
+   "src": "L014570.A6.P2.I6"
+  },
+  {
+   "name": "학력경력요건",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "잠수ㆍ선박ㆍ해양 관련 분야의 학력 또는 경력 요건",
+   "src": "L014570.A6.P1.I4"
+  },
+  {
+   "name": "위촉해촉필요사항",
+   "arity": 0,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "해양재난구조대원의 위촉 및 해촉에 필요한 사항",
+   "src": "L014570.A6.P3"
+  },
+  {
+   "name": "수상구조사자격",
+   "arity": 1,
+   "kind": "ext",
+   "see": "수상에서의 수색ㆍ구조 등에 관한 법률 L000977.A30_2",
+   "src": "L014570.A6.P1.I2"
+  },
+  {
+   "name": "잠수자격",
+   "arity": 1,
+   "kind": "ext",
+   "see": "한국산업인력공단법 (잠수기능사·잠수산업기사 자격)",
+   "src": "L014570.A6.P1.I3"
+  },
+  {
+   "name": "의료자격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A6.P1.I5",
+   "gloss": "x 가 의사·간호사 또는 응급구조사 자격을 갖춤"
+  },
+  {
+   "name": "활동기술보유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 기술과 재능을 보유한",
+   "src": "L014570.A6.P1.I6",
+   "gloss": "x 가 해양재난구조대의 활동에 필요한 기술과 재능을 보유함"
+  },
+  {
+   "name": "평가관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A15.P1",
+   "gloss": "c 는 주체 x 가 대상 활동실적 및 해양재난구조대원별 활동실적을 평가하고 관리하는 행위"
+  },
+  {
+   "name": "포상실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A15.P1",
+   "gloss": "e 는 x 가 활동실적을 토대로 성과중심의 포상 등을 실시하는 사건"
+  },
+  {
+   "name": "활동실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A15.P1",
+   "gloss": "x 는 해양재난구조대 및 해양재난구조대원의 활동실적"
+  },
+  {
+   "name": "해양경찰청장등",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014570.A10.P1",
+   "see": "L014570.A10.P1",
+   "gloss": "해양경찰청장 및 그 밖에 이 법에서 정한 기관장"
+  },
+  {
+   "name": "성과중심포상",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "성과중심의 포상 등",
+   "gloss": "성과를 기준으로 한 포상 등 (불확정)"
+  },
+  {
+   "name": "방법사항위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "활동실적 평가ㆍ관리 방법 및 포상 등에 필요한 사항",
+   "src": "L014570.A15.P2"
+  },
+  {
+   "name": "해양재난구조대날",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A5.P1",
+   "gloss": "x 는 매년 12월 23일로 정해진 해양재난구조대의 날"
+  },
+  {
+   "name": "기념행사실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A5.P2",
+   "gloss": "x 가 사건 e 로 해양재난구조대의 날 기념행사를 실시하다"
+  },
+  {
+   "name": "해양수산부령바에따름",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "기념행사의 실시 방법",
+   "src": "L014570.A5.P2"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "소집",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A10.P1",
+   "gloss": "x 는 해양재난구조대원 소집 행위"
+  },
+  {
+   "name": "수난구호",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L014570.A2.I2",
+   "gloss": "x 는 수난구호"
+  },
+  {
+   "name": "조난사고예방대응",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A10.P3",
+   "gloss": "x 는 조난사고 예방ㆍ대응 업무"
+  },
+  {
+   "name": "소집명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A10.P1",
+   "gloss": "x 는 해양경찰청장등이 발하는 소집명령"
+  },
+  {
+   "name": "재난현장출동",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A10.P2",
+   "gloss": "e 는 사건 c 로서 재난현장 출동"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A10.P2",
+   "gloss": "e 는 해양경찰청장등의 지휘와 감독"
+  },
+  {
+   "name": "긴급or두절",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "긴급하거나 통신이 두절되는 등 특별한 경우",
+   "src": "L014570.A10.P3",
+   "gloss": "x 상황이 긴급하거나 통신 두절 등 특별한 경우에 해당"
+  },
+  {
+   "name": "자발수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A10.P3",
+   "gloss": "e 는 해양재난구조대원의 자발적 임무 수행"
+  },
+  {
+   "name": "임무보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A10.P3",
+   "gloss": "e 는 해양재난구조대장의 임무 관련 보고"
+  },
+  {
+   "name": "해양수산부령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "보고의 방법 및 절차",
+   "gloss": "보고 방법을 정하는 해양수산부령"
+  },
+  {
+   "name": "대원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A7.P1",
+   "gloss": "x 는 해양재난구조대에 속하는 대원"
+  },
+  {
+   "name": "대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A7.P1",
+   "gloss": "x 는 해양재난구조대의 대장"
+  },
+  {
+   "name": "부대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A7.P1",
+   "gloss": "x 는 해양재난구조대의 부대장"
+  },
+  {
+   "name": "부장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A7.P1",
+   "gloss": "x 는 해양재난구조대의 부장"
+  },
+  {
+   "name": "반장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A7.P1",
+   "gloss": "x 는 해양재난구조대의 반장"
+  },
+  {
+   "name": "관할구역",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L014570.A7.P2",
+   "phrase": "관할구역 내",
+   "gloss": "x 는 해양경찰서 y 의 관할구역 안에 있다"
+  },
+  {
+   "name": "추천",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014570.A7.P2",
+   "gloss": "사건 e 에서 x 가 y 를 위촉 대상으로 추천"
+  },
+  {
+   "name": "해양경찰서장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A7.P2",
+   "gloss": "x 는 해양경찰서장"
+  },
+  {
+   "name": "해양수산부령",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "해양재난구조대의 조직ㆍ운영 등에 필요한 사항",
+   "src": "L014570.A7.P3",
+   "gloss": "해양재난구조대의 조직·운영 등 사항을 정하는 부령"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A1",
+   "gloss": "x 는 이 법의 목적이다"
+  },
+  {
+   "name": "해양재난구조업무지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A1",
+   "gloss": "x 는 해수면에서 해양경찰의 수난구호·조난사고 대응과 예방 업무를 체계적으로 지원하는 것이다"
+  },
+  {
+   "name": "필요사항규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A1",
+   "gloss": "x 는 해양재난구조대의 설치 및 운영 등에 필요한 사항을 규정하는 것이다"
+  },
+  {
+   "name": "해수면",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014570.A2.I1",
+   "gloss": "x 는 「수상레저안전법」 제2조제7호에 따른 바다의 수류나 수면",
+   "params": [
+    "x"
+   ],
+   "def": "바다(x)"
+  },
+  {
+   "name": "바다",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001988.A2.I7",
+   "gloss": "x 는 바다",
+   "see": "수상레저안전법 제2조제7호"
+  },
+  {
+   "name": "조난사고",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014570.A2.I3",
+   "gloss": "x 는 수상에서의 수색·구조 등에 관한 법률 제2조제5호에 따른 조난사고",
+   "see": "수상에서의 수색ㆍ구조 등에 관한 법률 제2조제5호"
+  },
+  {
+   "name": "특별규정있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A4",
+   "gloss": "x 는 해양재난구조대의 설치 및 운영에 관하여 다른 법률에 특별한 규정이 있는 경우"
+  },
+  {
+   "name": "이법따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A4",
+   "gloss": "x 는 이 법에 따른다 (적용 관계)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "구조장비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A16.P1",
+   "gloss": "x 는 구조장비 등 필요한 물품"
+  },
+  {
+   "name": "무상대여",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014570.A16.P1",
+   "gloss": "e 는 x 가 y 에게 c 를 무상으로 대여하는 사건"
+  },
+  {
+   "name": "공유재산법특칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A16.P1",
+   "gloss": "e 는 「공유재산 및 물품 관리법」 규정의 적용을 배제하는 특칙"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "임무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A17.P1",
+   "gloss": "사건 e 는 x 가 제8조에 따른 임무를 수행하는 것"
+  },
+  {
+   "name": "교육훈련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A17.P1",
+   "gloss": "사건 e 는 x 가 제13조제1항에 따른 교육·훈련을 받는 것"
+  },
+  {
+   "name": "신체손상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A17.P1",
+   "gloss": "사건 k 로 개체 x 가 질병에 걸리거나 부상(장애 포함)을 입음"
+  },
+  {
+   "name": "유족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A17.P1",
+   "gloss": "x 는 유족"
+  },
+  {
+   "name": "치료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A17.P2",
+   "gloss": "사건 e 는 x 에 대한 치료 실시"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014570.A17.P2",
+   "instrument": "대통령령",
+   "what": "치료의 방법·절차"
+  },
+  {
+   "name": "보험가입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A17.P3",
+   "gloss": "사건 e 는 보상금·치료비 지급을 위해 x 가 보험에 가입하는 것"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A17.P4",
+   "gloss": "조문 a 의 보상금·치료 기준·절차에 수상법 제29조제3항~제6항을 준용"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A11",
+   "gloss": "x 가 사건 e 로 해양재난구조대의 명칭을 사용한다"
+  },
+  {
+   "name": "행위금지대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A11",
+   "gloss": "x 가 사건 e 로 대상행위 b 를 한다"
+  },
+  {
+   "name": "기부금품모집",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A11",
+   "gloss": "x 는 기부금품을 모집하는 행위"
+  },
+  {
+   "name": "영리명의사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A11",
+   "gloss": "x 는 영리목적으로 해양재난구조대의 명의를 사용하는 행위"
+  },
+  {
+   "name": "정치활동관여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A11",
+   "gloss": "x 는 정치활동에 관여하는 행위"
+  },
+  {
+   "name": "소송분쟁쟁의참여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A11",
+   "gloss": "x 는 소송ㆍ분쟁ㆍ쟁의에 참여하는 행위"
+  },
+  {
+   "name": "명예훼손행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A11",
+   "gloss": "x 는 해양재난구조대의 명예가 훼손되는 행위"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "착용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A9.P1",
+   "gloss": "x 가 복장 y 를 착용함"
+  },
+  {
+   "name": "복장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A9.P1",
+   "gloss": "x 는 해양재난구조대원의 복장"
+  },
+  {
+   "name": "소지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A9.P1",
+   "gloss": "x 가 신분증 y 를 소지함"
+  },
+  {
+   "name": "신분증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A9.P1",
+   "gloss": "x 는 해양재난구조대원의 신분증"
+  },
+  {
+   "name": "임무수행중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A9.P1",
+   "gloss": "x 가 제8조에 따른 임무를 수행하는 경우"
+  },
+  {
+   "name": "긴급곤란",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "조난자 구조 등 해양수산부령으로 정하는 긴급하거나 그 밖의 부득이한 사유로 복장 착용 및 신분증 소지가 곤란한 경우",
+   "src": "L014570.A9.P1"
+  },
+  {
+   "name": "발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A9.P2",
+   "gloss": "x 가 사람 y 에게 경력증명서를 발급함"
+  },
+  {
+   "name": "경력증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A9.P2",
+   "gloss": "x 는 경력증명서"
+  },
+  {
+   "name": "경력증명신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A9.P2",
+   "gloss": "사람 x 가 경력증명발급을 신청함 (해양재난구조대원 또는 그였던 자)"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A9.P2",
+   "gloss": "x 가 경력증명서 y 를 관리함"
+  },
+  {
+   "name": "해양재난구조대원이었던자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A9.P2",
+   "gloss": "x 는 해양재난구조대원이었던 자"
+  },
+  {
+   "name": "복장신분증필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "해양재난구조대원의 복장·신분증·경력증명서 등에 필요한 사항",
+   "src": "L014570.A9.P3"
+  },
+  {
+   "name": "경비지급가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A14.P1",
+   "gloss": "x 는 제8조 임무수행 또는 제13조제1항 교육·훈련 참여에 대해 지급되는 경비(수당·실비)"
+  },
+  {
+   "name": "제복지급가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A14.P2",
+   "gloss": "x 는 구조활동에 필요한 제복으로서 대여 또는 지급되는 물품"
+  },
+  {
+   "name": "장비무상대여가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014570.A14.P2",
+   "gloss": "x 는 무상으로 대여되는 장비"
+  },
+  {
+   "name": "지방자치단체경비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014570.A14.P3",
+   "gloss": "c 는 지방자치단체의 장이 관할구역에서 대원의 임무수행 경비의 전부 또는 일부를 지원하는 사건"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L014570.A14.P3",
+   "phrase": "필요한 경우"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "해양경찰업무지원(y,x)",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 해양재난구조대(z)",
+   "tgt": "해양재난구조대",
+   "tgt_class": "body",
+   "obj": "해양재난구조대",
+   "obj_class": "body",
+   "id": "A3.N1",
+   "src": "L014570.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "z",
+    "w"
+   ],
+   "subject": "해양재난구조대(z)",
+   "cond": "⊤",
+   "act": "위치(z,w) ∧ 광역시도특별자치도시읍면(w)",
+   "tgt": "해양재난구조대 소재지",
+   "tgt_class": "body",
+   "obj": "해양재난구조대",
+   "obj_class": "body",
+   "note": "제1항 참조는 N1 의 설치 대상",
+   "id": "A3.N2",
+   "src": "L014570.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "s"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "위임가능권한(y,x) ∧ 대통령령정바(x,s)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 상대방(e,s) ∧ 대상(e,y) ∧ 소속기관장(s)",
+   "tgt": "권한",
+   "tgt_class": "right",
+   "obj": "해양경찰청장의 권한",
+   "obj_class": "right",
+   "id": "A3.N3",
+   "src": "L014570.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "해양경찰서장(x)",
+   "cond": "∃ z. 주민(y) ∧ 거주또는상주(y,z) ∧ 희망(y) ∧ (해양재난구조대원요건(y))",
+   "act": "∃ e. 위촉(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "해양재난구조대원",
+   "obj_class": "body",
+   "note": "각 호 선택지는 해양재난구조대원요건(y) 의 가능한 원인들로 묶음; 단일 술어 처리는 근사",
+   "id": "A6.N1",
+   "src": "L014570.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "해양경찰서장(x)",
+   "cond": "해양재난구조대원(y) ∧ (소재불명(y) ∨ 관할구역외이주(y) ∨ 직무수행불능(y) ∨ 직무태만(y) ∨ 직무의무불이행(y) ∨ 행위금지위반(y) ∨ 해양수산부령사유(y))",
+   "exempt": "관할구역외이주(y) ∧ 활동지장없음(y)",
+   "act": "∃ e c. 의견청취(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 해양재난구조대장(c) ∧ ∃ f. 해촉(f) ∧ 행위자(f,x) ∧ 대상(f,y)",
+   "tgt": "해양재난구조대원",
+   "tgt_class": "person",
+   "obj": "해양재난구조대원",
+   "obj_class": "body",
+   "id": "A6.N2",
+   "src": "L014570.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "해양경찰청장등(x)",
+   "cond": "해양재난구조대(i) ∨ 해양재난구조대원(i)",
+   "act": "평가관리(x,i)",
+   "tgt": "활동실적",
+   "tgt_class": "record",
+   "obj": "해양재난구조대",
+   "obj_class": "body",
+   "note": "병렬 1/2: 평가·관리 행위 자체",
+   "id": "A15.N1",
+   "src": "L014570.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "해양경찰청장등(x)",
+   "cond": "활동실적(a) ∧ 평가관리(x,i) ∧ 토대(a,e)",
+   "act": "포상실시(e,x) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "성과중심 포상 등",
+   "tgt_class": "act",
+   "obj": "해양재난구조대",
+   "obj_class": "body",
+   "note": "병렬 2/2: 권한 규정. 토대 관계는 암묵적 결속",
+   "id": "A15.N2",
+   "src": "L014570.A15.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "해양수산부령(x)",
+   "cond": "⊤",
+   "act": "방법사항위임(x)",
+   "tgt": "활동실적 평가ㆍ관리 방법 및 포상 등 사항",
+   "tgt_class": "rule",
+   "obj": "해양수산부령",
+   "obj_class": "rule",
+   "note": "위임 조항",
+   "id": "A15.N3",
+   "src": "L014570.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ d. 해양재난구조대날(d)",
+   "tgt": "해양재난구조대의 날",
+   "tgt_class": "record",
+   "obj": "해양재난구조대의 날",
+   "obj_class": "act",
+   "note": "매년 12월 23일로 정한다는 선언. 정의 기능",
+   "id": "A5.N1",
+   "src": "L014570.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "d"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "해양재난구조대날(d)",
+   "act": "기념행사실시(e,x) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 해양수산부령바에따름(e)",
+   "tgt": "기념행사",
+   "tgt_class": "act",
+   "obj": "해양재난구조대의 날",
+   "obj_class": "act",
+   "note": "실시 방법은 해양수산부령에 위임",
+   "id": "A5.N2",
+   "src": "L014570.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양경찰청장등(x)",
+   "cond": "해수면수난구호필요(y) ∧ 지원필요(x,y)",
+   "act": "∃ e. 소집(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "해양재난구조대원",
+   "tgt_class": "body",
+   "obj": "해양재난구조대원",
+   "obj_class": "body",
+   "note": "필요한 때 재량적 소집",
+   "id": "A10.N1",
+   "src": "L014570.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "해양재난구조대원(x)",
+   "cond": "소집명령(c) ∧ 재난현장출동(e,c)",
+   "act": "∃ f. 지휘감독(f,x) ∧ 해양경찰업무지원(f,x)",
+   "tgt": "해양경찰 업무",
+   "tgt_class": "act",
+   "obj": "해양재난구조대원",
+   "obj_class": "body",
+   "id": "A10.N2",
+   "src": "L014570.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "해양재난구조대원(x)",
+   "cond": "긴급or두절(t) ∧ ¬소집명령(t)",
+   "act": "자발수행(t,x)",
+   "tgt": "조난사고예방대응",
+   "tgt_class": "act",
+   "obj": "해양재난구조대원",
+   "obj_class": "body",
+   "note": "제1항·제2항에도 불구하고 — 소집명령 없이도 자발 수행 가능",
+   "id": "A10.N3",
+   "src": "L014570.A10.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "해양재난구조대장(x)",
+   "cond": "자발수행(e,x) ∧ 임무보고(e,x)",
+   "act": "∃ f. 보고(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 내용(f,e) ∧ 대상(f,해양경찰청장등)",
+   "tgt": "임무 수행 사실",
+   "tgt_class": "record",
+   "obj": "해양재난구조대장",
+   "obj_class": "body",
+   "alt": "",
+   "note": "보고의 방법·절차는 해양수산부령으로 정함",
+   "id": "A10.N4",
+   "src": "L014570.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양재난구조대(x)",
+   "cond": "⊤",
+   "act": "∃ e. 대원(y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "대원",
+   "tgt_class": "body",
+   "obj": "해양재난구조대",
+   "obj_class": "body",
+   "note": "대장·부대장·부장·반장 또는 대원을 두는 구성 규정",
+   "id": "A7.N1",
+   "src": "L014570.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "해양경찰서장(x)",
+   "cond": "관할구역(y,x) ∧ 해양재난구조대원(z) ∧ 추천(e,x,z)",
+   "act": "∃ e2. 위촉(e2,해양경찰청장,z) ∧ 대장(z) ∨ 부대장(z)",
+   "tgt": "대장 및 부대장",
+   "tgt_class": "body",
+   "obj": "해양재난구조대",
+   "obj_class": "body",
+   "note": "대장·부대장 위촉 절차 (추천 후 해양경찰청장 위촉)",
+   "id": "A7.N2",
+   "src": "L014570.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양경찰서장(x)",
+   "cond": "관할구역(y,x)",
+   "act": "∃ e. 위촉(e,x,y) ∧ (부장(y) ∨ 반장(y))",
+   "tgt": "부장 및 반장",
+   "tgt_class": "body",
+   "obj": "해양재난구조대",
+   "obj_class": "body",
+   "note": "부장·반장은 관할 해양경찰서장이 위촉",
+   "id": "A7.N3",
+   "src": "L014570.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x) ∧ 해양재난구조업무지원(x) ∧ 필요사항규정(x)",
+   "tgt": "법의 목적",
+   "tgt_class": "act",
+   "obj": "해양재난구조대의 설치 및 운영",
+   "obj_class": "body",
+   "note": "목적 선언 조문이므로 규범 효과 없이 목적만 기술",
+   "id": "A1.N1",
+   "src": "L014570.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "¬ 특별규정있음(x)",
+   "act": "이법따름(x)",
+   "tgt": "이 법",
+   "tgt_class": "rule",
+   "obj": "해양재난구조대의 설치 및 운영",
+   "obj_class": "rule",
+   "note": "적용 관계 선언: 특별 규정이 없으면 이 법에 따른다",
+   "id": "A4.N1",
+   "src": "L014570.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "해양재난구조대(y) ∧ 구조장비(c)",
+   "act": "무상대여(e,x,c) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 공유재산법특칙(e)",
+   "tgt": "구조장비 등 필요한 물품",
+   "tgt_class": "act",
+   "obj": "공유재산",
+   "obj_class": "act",
+   "note": "「공유재산 및 물품 관리법」 적용 배제는 L010000 조문 참조로 해소 필요",
+   "id": "A16.N1",
+   "src": "L014570.A16.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "해양재난구조대원(i) ∧ (∃ e. 임무수행(e,i) ∨ 교육훈련(e,i)) ∧ (신체손상(k,i) ∨ 사망(k,i)) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e c. 보상금(c) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,c)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "사망의 경우 상대방은 유족이며 원문은 부상자 또는 유족에게 지급; 상대방 분기는 act 에서 생략",
+   "id": "A17.N1",
+   "src": "L014570.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "해양재난구조대원(i) ∧ (∃ e. 임무수행(e,i) ∨ 교육훈련(e,i)) ∧ 신체손상(k,i) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e. 치료(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 대통령령정함(e)",
+   "tgt": "치료",
+   "tgt_class": "act",
+   "obj": "치료",
+   "obj_class": "act",
+   "id": "A17.N2",
+   "src": "L014570.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "보험가입(e,x)",
+   "tgt": "보험",
+   "tgt_class": "act",
+   "obj": "보상금 및 치료비",
+   "obj_class": "money",
+   "note": "권한 규범; 보험 가입 목적은 보상금·치료비 지급으로 한정",
+   "id": "A17.N3",
+   "src": "L014570.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "해양재난구조대원(x)",
+   "cond": "명칭사용(e,x)",
+   "act": "행위금지대상(e,b) ∧ 행위자(e,x) ∧ (기부금품모집(b) ∨ 영리명의사용(b) ∨ 정치활동관여(b) ∨ 소송분쟁쟁의참여(b) ∨ 명예훼손행위(b))",
+   "tgt": "행위",
+   "tgt_class": "act",
+   "obj": "해양재난구조대의 명칭",
+   "obj_class": "act",
+   "note": "명칭사용 조건은 조문의 '명칭을 사용하여'를 옮긴 것이다.",
+   "id": "A11.N1",
+   "src": "L014570.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "해양재난구조대원(x)",
+   "cond": "임무수행중(x)",
+   "act": "⊤",
+   "tgt": "임무 수행",
+   "tgt_class": "act",
+   "obj": "해양재난구조대원",
+   "obj_class": "body",
+   "note": "병렬 1/2 로 N2 와 함께 하나의 의무 규범을 이룸; 선언적 연결만 표시",
+   "id": "A9.N1",
+   "src": "L014570.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해양재난구조대원(x)",
+   "cond": "임무수행중(x)",
+   "act": "착용(x,y) ∧ 복장(y) ∧ 소지(x,y2) ∧ 신분증(y2)",
+   "tgt": "복장 및 신분증",
+   "tgt_class": "record",
+   "obj": "해양재난구조대원",
+   "obj_class": "body",
+   "exempt": "긴급곤란(x)",
+   "note": "단서(긴급곤란) 는 exempt 로 처리; 착용·소지 두 행위를 act 에 연언으로 묶음",
+   "id": "A9.N2",
+   "src": "L014570.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "해양경찰서장(x)",
+   "cond": "∃ p. 경력증명신청(p,i) ∧ (해양재난구조대원(p) ∨ 해양재난구조대원이었던자(p))",
+   "act": "∃ e. 발급(e,y) ∧ 행위자(e,x) ∧ 상대방(e,p) ∧ 대상(e,y) ∧ 경력증명서(y) ∧ 관리(x,y)",
+   "tgt": "경력증명서",
+   "tgt_class": "record",
+   "obj": "경력증명서",
+   "obj_class": "record",
+   "note": "발급과 관리를 같은 규범의 연언으로 둠; 신청자 p 는 조건에서 도입",
+   "id": "A9.N3",
+   "src": "L014570.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "해양경찰청장등(x)",
+   "cond": "해양재난구조대원(c) ∧ (임무수행(e,c) ∨ 교육훈련(e,c))",
+   "act": "∃ g. 경비지급가능(g) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "경비",
+   "obj_class": "money",
+   "note": "해양수산부령 지급 방법은 위임 규칙판정 (delegation)",
+   "id": "A14.N1",
+   "src": "L014570.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "g"
+   ],
+   "subject": "해양경찰청장등(x)",
+   "cond": "해양재난구조대원(g)",
+   "act": "∃ p. 제복지급가능(p) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 내용(e,p)",
+   "tgt": "제복",
+   "tgt_class": "record",
+   "obj": "제복",
+   "obj_class": "act",
+   "alt": "∃ v. 장비무상대여가능(v) ∧ 행위자(e,x) ∧ 대상(e,v)",
+   "note": "제복 대여·지급 또는 장비 무상대여 중 하나 (선택)",
+   "id": "A14.N2",
+   "src": "L014570.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "z",
+    "e",
+    "c"
+   ],
+   "subject": "∃ b. 지방자치단체의(b) ∧ 장(z,b)",
+   "cond": "관할구역(c,z) ∧ 필요한경우(e) ∧ 해양재난구조대원(c) ∧ 임무수행(e,c)",
+   "act": "∃ f. 지방자치단체경비지원(f,e) ∧ 행위자(f,z) ∧ 대상(f,c)",
+   "tgt": "임무수행 경비",
+   "tgt_class": "money",
+   "obj": "경비",
+   "obj_class": "money",
+   "note": "관할구역 내 대원의 임무 수행 경비 지원 (권한)",
+   "id": "A14.N3",
+   "src": "L014570.A14.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

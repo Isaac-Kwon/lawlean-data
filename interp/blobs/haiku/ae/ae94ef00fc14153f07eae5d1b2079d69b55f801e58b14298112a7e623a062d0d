@@ -1,0 +1,1943 @@
+{
+ "law": "L000289",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "석유",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000289.A2.I1",
+   "params": [
+    "x"
+   ],
+   "def": "석유대체연료(x) ∧ ⊥",
+   "gloss": "x 는 석유 (정의는 원문 그대로 참조; 기호 정의는 보류)"
+  },
+  {
+   "name": "송유관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A2.I2",
+   "gloss": "x 는 석유를 수송하는 배관 및 공작물로서 대통령령으로 정하는 시설을 제외한 것"
+  },
+  {
+   "name": "송유관설치자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A2.I3",
+   "gloss": "x 는 제3조에 따라 공사계획의 인가를 받아 송유관을 설치하여 운영하는 자"
+  },
+  {
+   "name": "송유관관리자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A2.I4",
+   "gloss": "x 는 송유관설치자로부터 송유관의 관리를 위탁받아 이를 운영하는 자"
+  },
+  {
+   "name": "정밀안전진단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A2.I5",
+   "gloss": "x 는 송유관 사고를 방지하기 위하여 장비와 기술을 이용하여 송유관의 잠재된 위험요소와 원인을 찾아내는 행위"
+  },
+  {
+   "name": "대통령령으로정하는시설",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000289.A2.I2",
+   "instrument": "대통령령",
+   "what": "송유관에서 제외되는 시설"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "안전검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A8.P1",
+   "gloss": "c 는 사건 k 의 안전검사 대상이 되는 송유관 설비 또는 그 검사 절차"
+  },
+  {
+   "name": "산업통상부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A8.P1",
+   "gloss": "x 는 산업통상부장관"
+  },
+  {
+   "name": "안전검사대상기준방법기간",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "산업통상부령",
+   "what": "안전검사의 대상·기준·방법·기간 및 검사에 필요한 사항",
+   "src": "L000289.A8.P2"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "안전관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A7.P1",
+   "gloss": "x 는 송유관에 대한 안전관리 업무"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A7.P1",
+   "gloss": "사건 e: 행위자가 개체를 안전관리자로 선임함"
+  },
+  {
+   "name": "안전관리자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A7.P1",
+   "gloss": "x 는 송유관 안전관리자"
+  },
+  {
+   "name": "송유관설치자등",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000289.A6.P1",
+   "gloss": "x 는 송유관설치자등"
+  },
+  {
+   "name": "해임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A7.P2",
+   "gloss": "사건 e: 행위자가 안전관리자를 해임함"
+  },
+  {
+   "name": "퇴직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A7.P2",
+   "gloss": "x 가 안전관리자로서 퇴직함"
+  },
+  {
+   "name": "제1항선임",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "∃ e. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "src": "L000289.A7.P2",
+   "gloss": "x 가 제1항에 따라 안전관리자 y 를 선임함"
+  },
+  {
+   "name": "산업통상부령기간",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "산업통상부령",
+   "what": "다른 안전관리자 선임 기간",
+   "src": "L000289.A7.P2"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A7.P3",
+   "gloss": "사건 e: 행위자가 대상을 신고함"
+  },
+  {
+   "name": "신고기간",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "산업통상부령",
+   "what": "선임 후 신고 기간",
+   "src": "L000289.A7.P3"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A7.P4",
+   "gloss": "사건 e: 행위자가 대리자를 지정함"
+  },
+  {
+   "name": "대리자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A7.P4",
+   "gloss": "x 는 대리자"
+  },
+  {
+   "name": "대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A7.P4",
+   "gloss": "사건 e: 대리자가 안전관리자 직무를 일시 대행함"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A7.P4",
+   "gloss": "x 는 안전관리자의 직무"
+  },
+  {
+   "name": "직무수행불능",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "여행, 질병, 그 밖의 사유로 일시적으로 그 직무를 수행할 수 없는 경우",
+   "src": "L000289.A7.P4.I1"
+  },
+  {
+   "name": "후임미선임",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "후임자가 선임되지 아니한 경우",
+   "src": "L000289.A7.P4.I2"
+  },
+  {
+   "name": "안전관리자자격직무범위",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "안전관리자의 자격·직무범위 및 대리자의 대행 기간과 그 밖에 필요한 사항",
+   "src": "L000289.A7.P5"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "공사완성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A5.P1",
+   "gloss": "e 는 사건 k 에 관한 공사 완성 사실"
+  },
+  {
+   "name": "완성검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A5.P1",
+   "gloss": "x 는 산업통상부장관의 완성검사"
+  },
+  {
+   "name": "사용검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A5.P3",
+   "gloss": "x 는 산업통상부장관의 사용검사"
+  },
+  {
+   "name": "공사계획부합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A5.P2.I1",
+   "gloss": "k 가 공사계획(인가·변경인가 포함)에 부합함"
+  },
+  {
+   "name": "기술기준충족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A5.P2.I2",
+   "gloss": "k 가 기술기준에 맞게 완성됨"
+  },
+  {
+   "name": "합격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A5.P5",
+   "gloss": "x 가 검사 k 에 합격함"
+  },
+  {
+   "name": "공사계획인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A3.P1",
+   "gloss": "x 의 공사계획 i 가 인가됨"
+  },
+  {
+   "name": "일부완성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A5.P3",
+   "gloss": "인가된 공사계획 i 에 따라 송유관 일부 k 가 완성됨"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A5.P5",
+   "gloss": "x 가 송유관 k 를 사용함"
+  },
+  {
+   "name": "기준준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A5.P4",
+   "gloss": "사용검사 기준은 완성검사 기준(제2항)을 준용"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A8_2.P1",
+   "gloss": "x 는 한국가스안전공사(고압가스 안전관리법 제28조에 따라 설립, 이하 공사)"
+  },
+  {
+   "name": "정기적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A8_2.P1",
+   "gloss": "사건 e 가 개체 y 에 대해 정기적으로 실시됨을 나타낸다"
+  },
+  {
+   "name": "정밀안전진단대상",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "송유관(x) ∧ 산업통상부령(x)",
+   "src": "L000289.A8_2.P1"
+  },
+  {
+   "name": "산업통상부령",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "산업통상부령",
+   "what": "정밀안전진단 대상 송유관, 통보 방법, 조치 방법, 정밀안전진단의 시기·기준·방법 등",
+   "src": "L000289.A8_2.P1"
+  },
+  {
+   "name": "통보결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A8_2.P2",
+   "gloss": "사건 e 로 c 가 정밀안전진단을 받은 자에게 통보됨"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A8_2.P2",
+   "gloss": "사건 e 로 c 가 산업통상부장관에게 보고됨"
+  },
+  {
+   "name": "개선필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A8_2.P3",
+   "gloss": "정밀안전진단 실시 결과 개체 y 에 송유관 개선 등이 필요함"
+  },
+  {
+   "name": "보수보강조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A8_2.P3",
+   "gloss": "사건 e 의 내용 c 는 보수·보강 등 필요한 조치"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "특별시장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A11.P1",
+   "gloss": "x 는 특별시장·광역시장·도지사·특별자치도지사 중 하나"
+  },
+  {
+   "name": "권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A11.P1",
+   "gloss": "권한 x 가 기관 y 에 속한다"
+  },
+  {
+   "name": "일부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A11.P1",
+   "gloss": "x 는 권한의 일부"
+  },
+  {
+   "name": "위임가능업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A11.P2",
+   "gloss": "x 는 공사에 위탁할 수 있는 업무 (제11조제2항 각 호)"
+  },
+  {
+   "name": "안전관리규정준수확인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A6.P3",
+   "gloss": "x 는 안전관리규정 준수 여부 확인"
+  },
+  {
+   "name": "선임신고접수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A7.P3",
+   "gloss": "x 는 안전관리자 선임신고의 접수"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "산업통상부장관 권한의 위임 범위와 방법"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "허가등의제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A4.P1",
+   "gloss": "x 는 공사계획 인가 시 허가등이 의제되는 허가·인가·면허·지정"
+  },
+  {
+   "name": "사전협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A4.P1",
+   "gloss": "x 와 관계 행정기관 장이 허가등에 관해 미리 협의한 사항 i"
+  },
+  {
+   "name": "허가등수수료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A4.P2",
+   "gloss": "c 는 허가등과 관련된 수수료·점용료·사용료 등"
+  },
+  {
+   "name": "행정기본법인허가의제",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L014041.A24",
+   "gloss": "행정기본법 제24조~제26조의 인허가의제 기준·효과"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "출입가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A9.P1",
+   "gloss": "x 가 개체 i(타인의 토지)에 출입할 수 있는 허용 근거"
+  },
+  {
+   "name": "시공목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A9.P1",
+   "gloss": "행위 k 가 송유관공사의 실지조사·측량·시공을 위한 것"
+  },
+  {
+   "name": "필요성",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000289.A9.P1",
+   "phrase": "필요하면"
+  },
+  {
+   "name": "토지사용가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A9.P1",
+   "gloss": "x 가 타인의 토지 i 를 사용할 수 있는 허용 근거"
+  },
+  {
+   "name": "장애물변경가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A9.P1",
+   "gloss": "x 가 타인의 식물·장애물 i 를 변경 또는 제거할 수 있는 허용 근거"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000289.A9.P2",
+   "see": "L009295.A2.I2",
+   "gloss": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 중 해당 절차·보상 규정"
+  },
+  {
+   "name": "장애물지장",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000289.A10.P1",
+   "phrase": "송유관의 보존에 지장을 주거나 줄 우려가 있다고 인정하면",
+   "gloss": "x 는 송유관 보존에 지장을 주거나 줄 우려가 있다고 인정되는 타인의 식물이나 그 밖의 장애물이다"
+  },
+  {
+   "name": "장애물변경제거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A10.P1",
+   "gloss": "c 는 장애물 x 를 변경하거나 제거하는 행위이다"
+  },
+  {
+   "name": "장애물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A10.P1",
+   "gloss": "x 는 타인의 식물이나 그 밖의 장애물이다"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "검사거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A15.I1",
+   "gloss": "사건 e 에서 x 가 y 의 안전검사를 거부·방해·기피함"
+  },
+  {
+   "name": "진단거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A15.I2",
+   "gloss": "사건 e 에서 x 가 y 의 정밀안전진단을 거부·방해·기피함"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "법인대표자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A16.P1",
+   "gloss": "x 는 법인의 대표자"
+  },
+  {
+   "name": "법인사용인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A16.P1",
+   "gloss": "x 는 법인의 사용인 또는 종업원"
+  },
+  {
+   "name": "법인업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A16.P1",
+   "gloss": "행위 e 는 법인 x 의 업무에 관한 것이다"
+  },
+  {
+   "name": "위반행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A16.P1",
+   "gloss": "행위 e 는 제13조부터 제15조까지의 위반행위이다"
+  },
+  {
+   "name": "상당주의감독",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000289.A16.P1",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "gloss": "x 가 위반 방지를 위해 상당한 주의와 감독을 다했다"
+  },
+  {
+   "name": "개인대리인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A16.P2",
+   "gloss": "x 는 개인의 대리인, 사용인 또는 종업원"
+  },
+  {
+   "name": "개인업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A16.P2",
+   "gloss": "행위 e 는 개인 x 의 업무에 관한 것이다"
+  },
+  {
+   "name": "공사계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A3.P1",
+   "gloss": "x 는 공사계획"
+  },
+  {
+   "name": "설치공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A3.P1",
+   "gloss": "x 는 송유관의 설치공사"
+  },
+  {
+   "name": "경미공사",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000289.A3.P1",
+   "instrument": "산업통상부령",
+   "what": "산업통상부령으로 정하는 경미한 공사"
+  },
+  {
+   "name": "재해복구공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A3.P1",
+   "gloss": "x 는 재해복구공사"
+  },
+  {
+   "name": "긴급공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A3.P1",
+   "gloss": "x 는 그 밖의 긴급한 공사"
+  },
+  {
+   "name": "경미변경",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000289.A3.P3",
+   "instrument": "산업통상부령",
+   "what": "인가받은 공사계획의 경미한 변경 사항"
+  },
+  {
+   "name": "종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A6.P2",
+   "gloss": "x 는 송유관설치자등에 종사하는 자"
+  },
+  {
+   "name": "안전관리규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A6.P1",
+   "gloss": "x 는 안전관리규정"
+  },
+  {
+   "name": "산업통상부령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "산업통상부령",
+   "what": "안전관리규정에 포함할 사항",
+   "src": "L000289.A6.P1",
+   "gloss": "산업통상부령으로 정하는 사항"
+  },
+  {
+   "name": "송유관운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A6.P1",
+   "gloss": "x 가 송유관 i 를 운영함"
+  },
+  {
+   "name": "인가받다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000289.A6.P1",
+   "gloss": "사건 e: 행위자 x 가 기관 y 의 인가를 받음"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A6.P1",
+   "gloss": "사건 e: 행위자 x 가 규정 c 를 변경함"
+  },
+  {
+   "name": "준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A6.P2",
+   "gloss": "x 가 안전관리규정 c 를 지킴"
+  },
+  {
+   "name": "확인",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000289.A6.P3",
+   "gloss": "사건 e: 행위자 x 가 대상 y 의 규정 준수 여부를 확인함"
+  },
+  {
+   "name": "안전관리사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A1",
+   "gloss": "x 는 송유관의 안전관리에 관한 사항이다"
+  },
+  {
+   "name": "위해방지목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A1",
+   "gloss": "x 는 송유관으로 인한 위해를 방지하기 위한 목적이다"
+  },
+  {
+   "name": "공공안전목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A1",
+   "gloss": "x 는 공공의 안전을 확보하기 위한 목적이다"
+  },
+  {
+   "name": "절취석유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 는 송유관에서 절취된 석유이다"
+  },
+  {
+   "name": "인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 가 y 가 절취된 석유임을 안다"
+  },
+  {
+   "name": "취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 가 y 를 취득한다"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 가 y 를 양도한다"
+  },
+  {
+   "name": "운반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 가 y 를 운반한다"
+  },
+  {
+   "name": "보관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 가 y 를 보관한다"
+  },
+  {
+   "name": "알선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 가 y 행위를 알선한다"
+  },
+  {
+   "name": "자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 는 자 (사람)"
+  },
+  {
+   "name": "처하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A13_3",
+   "gloss": "x 에게 y 형벌을 처한다"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "인가받지아니하고설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A14.I1",
+   "gloss": "x 가 공사계획 인가를 받지 아니하고 송유관 k 를 설치함"
+  },
+  {
+   "name": "사용위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A14.I2",
+   "gloss": "x 가 송유관 k 를 제5조제5항(검사 합격 전 사용금지)을 위반하여 사용함"
+  },
+  {
+   "name": "규정인가미필운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A14.I3",
+   "gloss": "x 가 안전관리규정 인가를 받지 아니하고 송유관 k 를 운영함"
+  },
+  {
+   "name": "준수의무위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A14.I4",
+   "gloss": "x 가 안전관리규정 준수의무(제6조제2항)를 위반함 (y 는 규정 또는 위반 대상)"
+  },
+  {
+   "name": "선임미이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A14.I5",
+   "gloss": "x 가 제7조제1항·제2항에 따라 안전관리자를 선임하여야 함에도 선임하지 아니함 (y 는 해당 안전관리 대상)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "벌칙적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A12",
+   "gloss": "x 에 대해 형법 제129조부터 제132조까지의 벌칙을 적용함"
+  },
+  {
+   "name": "위탁업무종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000289.A12",
+   "gloss": "x 가 y 업무(제11조제2항 위탁업무)에 종사함"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "승낙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A528",
+   "gloss": "x 는 청약에 대한 승낙"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "유기징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A42",
+   "gloss": "x 는 유기징역"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "미수범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A25",
+   "gloss": "x 는 실행에 착수하여 결과가 발생하지 아니한 범죄"
+  },
+  {
+   "name": "손괴제거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13.P1.I1",
+   "gloss": "x 가 송유관을 손괴 또는 제거함"
+  },
+  {
+   "name": "기능장애수송방해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13.P1.I1",
+   "gloss": "x 가 송유관 기능에 장애를 일으켜 석유 수송을 방해함"
+  },
+  {
+   "name": "절취시설설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13.P1.I2",
+   "gloss": "x 가 송유관에 석유 절취 시설을 설치함"
+  },
+  {
+   "name": "업무상과실중과실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13.P2",
+   "gloss": "x 가 업무상 과실 또는 중대한 과실을 저지름"
+  },
+  {
+   "name": "승낙없이조작",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13.P3",
+   "gloss": "x 가 송유관설치자등의 승낙 없이 송유관을 조작함으로써 석유 수송을 방해함"
+  },
+  {
+   "name": "타인살상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13.P4",
+   "gloss": "x 가 타인을 죽게 하거나 다치게 함"
+  },
+  {
+   "name": "제1항제1호죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000289.A13.P2",
+   "gloss": "제1항제1호의 죄"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "i"
+   ],
+   "subject": "송유관설치자(x) ∧ 송유관(i) ∧ 소유(x,i)",
+   "cond": "송유관(i)",
+   "act": "∃ e c. 안전검사(e) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "안전검사",
+   "tgt_class": "measure",
+   "obj": "송유관",
+   "obj_class": "act",
+   "note": "산업통상부장관 상대방은 대상 개체로 처리, 소유 관계는 원문에 없는 결속",
+   "id": "A8.N1",
+   "src": "L000289.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "송유관설치자등(x)",
+   "cond": "송유관(y) ∧ 안전관리(y)",
+   "act": "∃ e. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 안전관리자(z)",
+   "tgt": "안전관리자",
+   "tgt_class": "body",
+   "obj": "송유관",
+   "obj_class": "act",
+   "id": "A7.N1",
+   "src": "L000289.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "a"
+   ],
+   "subject": "송유관설치자등(x)",
+   "cond": "안전관리자(z) ∧ 제1항선임(x,z) ∧ (해임(a) ∧ 행위자(a,x) ∧ 대상(a,z) ∨ 퇴직(z))",
+   "act": "∃ e w. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,w) ∧ 안전관리자(w) ∧ 산업통상부령기간(a,e)",
+   "tgt": "다른 안전관리자",
+   "tgt_class": "body",
+   "obj": "안전관리자",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L000289.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "e0"
+   ],
+   "subject": "송유관설치자등(x)",
+   "cond": "안전관리자(z) ∧ 제1항선임(x,z)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 산업통상부장관(y) ∧ 대상(e,z) ∧ 신고기간(e0,e)",
+   "tgt": "선임 사실",
+   "tgt_class": "record",
+   "obj": "안전관리자",
+   "obj_class": "body",
+   "id": "A7.N3",
+   "src": "L000289.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "k"
+   ],
+   "subject": "송유관설치자등(x)",
+   "cond": "안전관리자(z) ∧ (직무수행불능(k) ∧ 대상(k,z) ∨ 후임미선임(k))",
+   "act": "∃ e w. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,w) ∧ 대리자(w) ∧ ∃ f. 대행(f) ∧ 행위자(f,w) ∧ 대상(f,z) ∧ 직무(z)",
+   "tgt": "대리자",
+   "tgt_class": "body",
+   "obj": "안전관리자",
+   "obj_class": "body",
+   "id": "A7.N4",
+   "src": "L000289.A7.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "송유관설치자(x)",
+   "cond": "송유관(k) ∧ 공사완성(a,k) ∧ 소유(x,k)",
+   "act": "∃ e. 완성검사(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "완성검사",
+   "tgt_class": "measure",
+   "obj": "송유관",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L000289.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "송유관설치자(x)",
+   "cond": "공사계획인가(i,x) ∧ 일부완성(i,k)",
+   "act": "∃ e. 사용검사(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ ∃ f. 사용(f) ∧ 행위자(f,x) ∧ 대상(f,k)",
+   "tgt": "사용검사",
+   "tgt_class": "measure",
+   "obj": "송유관",
+   "obj_class": "act",
+   "id": "A5.N2",
+   "src": "L000289.A5.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "e1"
+   ],
+   "subject": "송유관설치자(x)",
+   "cond": "송유관(k) ∧ 소유(x,k) ∧ ¬(∃ e1. (완성검사(e1) ∧ 합격(e1,k)) ∨ (사용검사(e1) ∧ 합격(e1,k)))",
+   "act": "∃ f. 사용(f) ∧ 행위자(f,x) ∧ 대상(f,k)",
+   "tgt": "송유관",
+   "tgt_class": "act",
+   "obj": "송유관",
+   "obj_class": "act",
+   "id": "A5.N4",
+   "src": "L000289.A5.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "송유관설치자등(x)",
+   "cond": "정밀안전진단대상(y)",
+   "act": "∃ e. 정기적(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "정밀안전진단",
+   "tgt_class": "proceeding",
+   "obj": "송유관",
+   "obj_class": "act",
+   "note": "산업통상부령 위임 부분은 정밀안전진단대상 정의로 흡수; 실시 주체는 공사(위임 체계상)",
+   "id": "A8_2.N1",
+   "src": "L000289.A8_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "정밀안전진단(i,x)",
+   "act": "∃ c. 통보결과(e,c) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,c)",
+   "tgt": "정밀안전진단 결과",
+   "tgt_class": "record",
+   "obj": "정밀안전진단",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2: 통보 부분",
+   "id": "A8_2.N2",
+   "src": "L000289.A8_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "정밀안전진단(i,x)",
+   "act": "∃ c. 보고(e,c) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 내용(e,c)",
+   "tgt": "정밀안전진단 결과",
+   "tgt_class": "record",
+   "obj": "정밀안전진단",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2: 보고 부분, 의무",
+   "id": "A8_2.N3",
+   "src": "L000289.A8_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "정밀안전진단(i,y) ∧ 개선필요(i,y)",
+   "act": "∃ e c. 보수보강조치(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "보수·보강 등 조치",
+   "tgt_class": "measure",
+   "obj": "송유관",
+   "obj_class": "act",
+   "note": "명할 수 있다: 권한(power)",
+   "id": "A8_2.N4",
+   "src": "L000289.A8_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "권한(y,x) ∧ 일부(y) ∧ 대통령령정함(y)",
+   "act": "∃ b. (특별시장(b) ∨ 특별자치도지사(b)) ∧ 위임(y,b)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "산업통상부장관의 권한",
+   "obj_class": "rule",
+   "exempt": "⊥",
+   "note": "위임 수범자는 특별시장·광역시장·도지사·특별자치도지사, 위임 방법은 대통령령에 위임됨",
+   "id": "A11.N1",
+   "src": "L000289.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "권한(y,x) ∧ 위임가능업무(y) ∧ 완성검사(z) ∧ 대상(y,z)",
+   "act": "∃ b. 공사(b) ∧ 위탁(y,b)",
+   "tgt": "완성검사 업무",
+   "tgt_class": "measure",
+   "obj": "산업통상부장관의 권한",
+   "obj_class": "rule",
+   "id": "A11.N2",
+   "src": "L000289.A11.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "권한(y,x) ∧ 위임가능업무(y) ∧ 사용검사(z) ∧ 대상(y,z)",
+   "act": "∃ b. 공사(b) ∧ 위탁(y,b)",
+   "tgt": "사용검사 업무",
+   "tgt_class": "measure",
+   "obj": "산업통상부장관의 권한",
+   "obj_class": "rule",
+   "id": "A11.N3",
+   "src": "L000289.A11.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "권한(y,x) ∧ 위임가능업무(y) ∧ 안전관리규정준수확인(z) ∧ 대상(y,z)",
+   "act": "∃ b. 공사(b) ∧ 위탁(y,b)",
+   "tgt": "안전관리규정 준수 여부 확인",
+   "tgt_class": "measure",
+   "obj": "산업통상부장관의 권한",
+   "obj_class": "rule",
+   "id": "A11.N4",
+   "src": "L000289.A11.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "권한(y,x) ∧ 위임가능업무(y) ∧ 선임신고접수(z) ∧ 대상(y,z)",
+   "act": "∃ b. 공사(b) ∧ 위탁(y,b)",
+   "tgt": "안전관리자 선임신고 접수",
+   "tgt_class": "measure",
+   "obj": "산업통상부장관의 권한",
+   "obj_class": "rule",
+   "id": "A11.N5",
+   "src": "L000289.A11.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "권한(y,x) ∧ 위임가능업무(y) ∧ 안전검사(z) ∧ 대상(y,z)",
+   "act": "∃ b. 공사(b) ∧ 위탁(y,b)",
+   "tgt": "안전검사",
+   "tgt_class": "measure",
+   "obj": "산업통상부장관의 권한",
+   "obj_class": "rule",
+   "id": "A11.N6",
+   "src": "L000289.A11.P2.I5"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "송유관설치자(x)",
+   "cond": "공사계획인가(e,k) ∧ 행위자(e,x) ∧ 허가등수수료(c)",
+   "act": "∃ e2. 납부(e2) ∧ 행위자(e2,x) ∧ 대상(e2,c)",
+   "tgt": "수수료·점용료·사용료 등",
+   "tgt_class": "money",
+   "obj": "허가등 관련 수수료",
+   "obj_class": "money",
+   "note": "제3조제1항 인가 또는 변경인가를 받은 경우에 한함",
+   "id": "A4.N2",
+   "src": "L000289.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "행정기본법인허가의제(x)",
+   "tgt": "허가등 의제 기준 및 효과",
+   "tgt_class": "rule",
+   "obj": "허가등 의제",
+   "obj_class": "rule",
+   "note": "제1항·제2항 외의 사항에 한정, 행정기본법 제24조부터 제26조까지를 준용",
+   "id": "A4.N3",
+   "src": "L000289.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "송유관설치자(x)",
+   "cond": "타인토지(i) ∧ 시공목적(k,i) ∧ 필요성(x,k)",
+   "act": "출입가능(x,i) ∧ 토지사용가능(x,i) ∧ 장애물변경가능(x,i)",
+   "tgt": "타인의 토지",
+   "tgt_class": "right",
+   "obj": "송유관공사 실지조사·측량·시공",
+   "obj_class": "act",
+   "note": "출입·사용·장애물변경을 하나의 허용으로 묶음. 세 행위를 분리하려면 별도 norm 으로 쪼갤 수 있음",
+   "id": "A9.N1",
+   "src": "L000289.A9.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "o",
+    "c"
+   ],
+   "subject": "송유관설치자(x)",
+   "cond": "장애물(o) ∧ 장애물지장(o)",
+   "act": "∃ c. 장애물변경제거(c,o) ∧ 행위자(c,x) ∧ 대상(c,o)",
+   "tgt": "식물이나 그 밖의 장애물",
+   "tgt_class": "act",
+   "obj": "송유관",
+   "obj_class": "act",
+   "note": "장애물지장 의 인정 주체·기준은 원문에 없음(open texture)",
+   "id": "A10.N1",
+   "src": "L000289.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "송유관설치자등(x)",
+   "cond": "⊤",
+   "act": "∃ y. 안전검사(y) ∧ 검사거부(e,x) ∧ 대상(e,y)",
+   "tgt": "안전검사",
+   "tgt_class": "measure",
+   "obj": "송유관",
+   "obj_class": "measure",
+   "note": "sanction 항목이므로 처벌 규정으로 기록; subject 는 원문 '자' 를 그대로 둠",
+   "id": "A15.N1",
+   "src": "L000289.A15.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "정밀안전진단대상(y)",
+   "act": "∃ y. 정밀안전진단(y) ∧ 진단거부(e,x) ∧ 대상(e,y)",
+   "tgt": "정밀안전진단",
+   "tgt_class": "measure",
+   "obj": "송유관",
+   "obj_class": "measure",
+   "note": "정밀안전진단 정의어 적용; subject 는 원문 '자' (제한 없음)",
+   "id": "A15.N2",
+   "src": "L000289.A15.I2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "법인대표자(x) ∨ 법인사용인(x)",
+   "cond": "위반행위(e) ∧ 행위자(e,x) ∧ 법인업무(e,y)",
+   "act": "과벌(y)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "법인",
+   "obj_class": "body",
+   "exempt": "상당주의감독(y,e)",
+   "note": "행위자 벌은 별도; 법인에 벌금형 과함",
+   "id": "A16.N1",
+   "src": "L000289.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "개인대리인(x)",
+   "cond": "위반행위(e) ∧ 행위자(e,x) ∧ 개인업무(e,y)",
+   "act": "과벌(y)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "개인",
+   "obj_class": "body",
+   "exempt": "상당주의감독(y,e)",
+   "note": "행위자 벌은 별도; 개인에게 벌금형 과함",
+   "id": "A16.N2",
+   "src": "L000289.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "송유관설치자(x)",
+   "cond": "설치공사(i) ∧ 행위자(a,x) ∧ 공사계획(a) ∧ 대상(a,i)",
+   "act": "∃ e. 공사계획인가(x,a) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "공사계획",
+   "tgt_class": "record",
+   "obj": "송유관 설치공사",
+   "obj_class": "act",
+   "exempt": "경미공사(i) ∨ 재해복구공사(i) ∨ 긴급공사(i)",
+   "alt": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "note": "신고 대안은 경미·재해복구·긴급 공사에 한함",
+   "id": "A3.N1",
+   "src": "L000289.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "공사계획(a) ∧ 기술기준충족(a)",
+   "act": "∃ e. 공사계획인가(x,a) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "공사계획",
+   "tgt_class": "record",
+   "obj": "공사계획",
+   "obj_class": "record",
+   "note": "기술기준은 산업통상부령; 제1항 본문 공사계획 전제",
+   "id": "A3.N2",
+   "src": "L000289.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "b"
+   ],
+   "subject": "송유관설치자(x)",
+   "cond": "공사계획(a) ∧ 공사계획인가(x,a) ∧ 행위자(b,x) ∧ 대상(b,a)",
+   "act": "∃ e. 공사계획인가(x,a) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "공사계획 변경",
+   "tgt_class": "record",
+   "obj": "공사계획",
+   "obj_class": "record",
+   "exempt": "경미변경(x,a)",
+   "alt": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "note": "변경 인가 대상은 인가받은 공사계획",
+   "id": "A3.N3",
+   "src": "L000289.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "송유관설치자등(x)",
+   "cond": "송유관(i) ∧ 송유관운영(x,i) ∧ 산업통상부령사항(c)",
+   "act": "∃ b. 산업통상부장관(b) ∧ ∃ e. 인가받다(e,x,b) ∧ 대상(e,c)",
+   "tgt": "안전관리규정 인가",
+   "tgt_class": "measure",
+   "obj": "안전관리규정",
+   "obj_class": "record",
+   "note": "주체가 각자인지 한 명인지 원문 불명확",
+   "id": "A6.N1",
+   "src": "L000289.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "송유관설치자등(x)",
+   "cond": "송유관(i) ∧ 송유관운영(x,i) ∧ 안전관리규정(c)",
+   "act": "∃ b. 산업통상부장관(b) ∧ ∃ e. 인가받다(e,x,b) ∧ 대상(e,c)",
+   "tgt": "안전관리규정 변경 인가",
+   "tgt_class": "record",
+   "obj": "안전관리규정",
+   "obj_class": "record",
+   "note": "원문 '또한 같다' 로 N1 의 인가 의무를 변경의 경우에도 확장",
+   "id": "A6.N2",
+   "src": "L000289.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "송유관설치자등(x) ∨ 종사자(x)",
+   "cond": "안전관리규정(c)",
+   "act": "준수(x,c)",
+   "tgt": "안전관리규정",
+   "tgt_class": "record",
+   "obj": "안전관리규정",
+   "obj_class": "record",
+   "id": "A6.N3",
+   "src": "L000289.A6.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "(송유관설치자등(y) ∨ 종사자(y)) ∧ 안전관리규정(c)",
+   "act": "∃ e. 확인(e,x,y,c)",
+   "tgt": "안전관리규정 준수 여부",
+   "tgt_class": "record",
+   "obj": "안전관리규정",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L000289.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "안전관리사항(x) ∧ 위해방지목적(x) ∧ 공공안전목적(x)",
+   "tgt": "안전관리에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "송유관",
+   "obj_class": "act",
+   "note": "목적 선언: 이 법이 송유관 안전관리 사항을 정하고, 위해 방지와 공공 안전 확보를 목적으로 함",
+   "id": "A1.N1",
+   "src": "L000289.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "자(x)",
+   "cond": "절취석유(i) ∧ 인지(x,i)",
+   "act": "취득(x,i) ∨ 양도(x,i) ∨ 운반(x,i) ∨ 보관(x,i) ∨ ∃ h. 알선(x,h)",
+   "tgt": "절취된 석유",
+   "tgt_class": "measure",
+   "obj": "석유",
+   "obj_class": "act",
+   "note": "위 규범은 취득·양도·운반·보관·알선 행위의 금지 요약이며, 처벌은 sanctions 에서 다룬다",
+   "id": "A13_3.N1",
+   "src": "L000289.A13_3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "송유관관련행위자(x)",
+   "cond": "손괴제거(x) ∨ 기능장애수송방해(x) ∨ 절취시설설치(x)",
+   "act": "⊤",
+   "tgt": "형벌",
+   "tgt_class": "measure",
+   "obj": "벌칙",
+   "obj_class": "measure",
+   "note": "처하다·병과 (징역 3~10년 또는 벌금 1억5천만원 이하)",
+   "id": "A13.N1",
+   "src": "L000289.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "자(x)",
+   "cond": "업무상과실중과실(x) ∧ 제1항제1호죄(x)",
+   "act": "⊤",
+   "tgt": "형벌",
+   "tgt_class": "measure",
+   "obj": "벌칙",
+   "obj_class": "measure",
+   "note": "금고 5년 이하 또는 벌금 2천만원 이하",
+   "id": "A13.N2",
+   "src": "L000289.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "자(x)",
+   "cond": "승낙없이조작(x)",
+   "act": "⊤",
+   "tgt": "형벌",
+   "tgt_class": "measure",
+   "obj": "벌칙",
+   "obj_class": "measure",
+   "note": "징역 3~10년 또는 벌금 1억5천만원 이하, 병과 가능",
+   "id": "A13.N3",
+   "src": "L000289.A13.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "자(x)",
+   "cond": "∃ b. 제1항(b) ∧ 위반(x,b) ∧ 타인살상(x)",
+   "act": "⊤",
+   "tgt": "형벌",
+   "tgt_class": "measure",
+   "obj": "벌칙",
+   "obj_class": "measure",
+   "note": "5년 이상 유기징역 (처하다); 제3항 위반의 경우도 같은 구조이나 식은 제1항 기준으로 적음",
+   "id": "A13.N4",
+   "src": "L000289.A13.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "자(x)",
+   "cond": "제2항죄(x) ∧ 타인살상(x)",
+   "act": "⊤",
+   "tgt": "형벌",
+   "tgt_class": "measure",
+   "obj": "벌칙",
+   "obj_class": "measure",
+   "note": "금고 10년 이하 또는 벌금 1억원 이하",
+   "id": "A13.N5",
+   "src": "L000289.A13.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "미수범(x)",
+   "cond": "∃ b. (제1항(b) ∨ 제3항(b)) ∧ 미수범(x,b)",
+   "act": "처벌(x)",
+   "tgt": "미수범",
+   "tgt_class": "act",
+   "obj": "벌칙",
+   "obj_class": "measure",
+   "note": "미수범 처벌 선언",
+   "id": "A13.N6",
+   "src": "L000289.A13.P6"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A15.I1",
+   "src": "L000289.A15.I1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A15.N1](x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A15.I2",
+   "src": "L000289.A15.I2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A15.N2](x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A13_3",
+   "src": "L000289.A13_3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "@breach[N1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  },
+  {
+   "id": "A14.I1",
+   "src": "L000289.A14.I1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ k. 인가받지아니하고설치(x,k)",
+   "cap": []
+  },
+  {
+   "id": "A14.I2",
+   "src": "L000289.A14.I2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ k. 사용위반(x,k)",
+   "cap": []
+  },
+  {
+   "id": "A14.I3",
+   "src": "L000289.A14.I3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ k. 규정인가미필운영(x,k)",
+   "cap": []
+  },
+  {
+   "id": "A14.I4",
+   "src": "L000289.A14.I4",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ y. 준수의무위반(x,y)",
+   "cap": []
+  },
+  {
+   "id": "A14.I5",
+   "src": "L000289.A14.I5",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ y. 선임미이행(x,y)",
+   "cap": []
+  },
+  {
+   "id": "A13.P1",
+   "src": "L000289",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": false,
+   "subject": "송유관관련행위자(x)",
+   "trigger": "손괴제거(x) ∨ 기능장애수송방해(x) ∨ 절취시설설치(x)",
+   "cap": []
+  },
+  {
+   "id": "A13.P2",
+   "src": "L000289",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "업무상과실중과실(x) ∧ 제1항제1호죄(x)",
+   "cap": []
+  },
+  {
+   "id": "A13.P3",
+   "src": "L000289",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": false,
+   "subject": "자(x)",
+   "trigger": "승낙없이조작(x)",
+   "cap": []
+  },
+  {
+   "id": "A13.P4",
+   "src": "L000289",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "∃ b. (제1항(b) ∨ 제3항(b)) ∧ 위반(x,b) ∧ 타인살상(x)",
+   "cap": []
+  },
+  {
+   "id": "A13.P5",
+   "src": "L000289",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "제2항죄(x) ∧ 타인살상(x)",
+   "cap": []
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A4.P1",
+   "src": "L000289",
+   "as": "허가등을 받은 것",
+   "who": "허가등의제(x)",
+   "scope": {
+    "uids": [
+     "L000289.A4.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A12",
+   "src": "L000289.A12",
+   "as": "공무원",
+   "who": "∀ x. 공사(x) ∧ ∃ y. 위탁업무종사(x,y) → 벌칙적용(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

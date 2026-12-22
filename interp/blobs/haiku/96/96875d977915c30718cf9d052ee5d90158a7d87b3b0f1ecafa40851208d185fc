@@ -1,0 +1,2256 @@
+{
+ "law": "L009876",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "방사선등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P1",
+   "gloss": "x 는 방사선등(방사선 및 방사성동위원소 등) 이다"
+  },
+  {
+   "name": "방사선등이용주체",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009876.A14.P1",
+   "params": [
+    "x"
+   ],
+   "def": "허가받은자(x) ∨ 신고한자(x) ∨ 업무대행자(x) ∨ 승인받은자(x)",
+   "gloss": "x 는 방사선등 이용주체"
+  },
+  {
+   "name": "협회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A14.P1",
+   "gloss": "x 는 이 법에 따라 설립된 협회"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P1",
+   "gloss": "사건 e 에서 x 가 협회 y 를 설립한다"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P1",
+   "gloss": "사건 e 에서 장관 x 가 설립 y 에 인가한다"
+  },
+  {
+   "name": "수익사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P3",
+   "gloss": "사건 e 에서 협회 x 가 수익사업 y 를 한다"
+  },
+  {
+   "name": "사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2",
+   "gloss": "협회 x 가 사업 y 를 수행한다"
+  },
+  {
+   "name": "허가받은자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011435.A53.P1",
+   "see": "원자력안전법 제53조제1항",
+   "gloss": "x 는 방사성동위원소등을 생산·판매·사용 또는 이동사용하도록 위원회의 허가를 받은 자"
+  },
+  {
+   "name": "신고한자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011435.A53.P2",
+   "see": "원자력안전법 제53조제2항",
+   "gloss": "x 는 밀봉 방사성동위원소 등을 신고한 자"
+  },
+  {
+   "name": "업무대행자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011435.A54.P1",
+   "see": "원자력안전법 제54조제1항",
+   "gloss": "x 는 허가·신고사용자를 대행하여 등록한 자"
+  },
+  {
+   "name": "승인받은자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011435.A60.P1",
+   "see": "원자력안전법 제60조제1항",
+   "gloss": "x 는 방사선기기 설계에 대해 위원회의 승인을 받은 자"
+  },
+  {
+   "name": "과학기술정보통신부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A14.P1",
+   "gloss": "x 는 과학기술정보통신부장관"
+  },
+  {
+   "name": "정관으로정하는",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009876.A14.P2.I9",
+   "instrument": "정관",
+   "what": "사업 y 가 정관으로 정하는 사업인지",
+   "gloss": "x 사업이 정관 위임 사업"
+  },
+  {
+   "name": "통계조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I1",
+   "gloss": "협회 x 가 방사선등 이용주체 y 의 현황·통계를 조사한다"
+  },
+  {
+   "name": "기술진흥",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I2",
+   "gloss": "협회 x 가 기술 y 진흥을 위한 제도를 연구·개선한다"
+  },
+  {
+   "name": "교육훈련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I3",
+   "gloss": "협회 x 가 기술인력 y 에 교육훈련·지도를 한다"
+  },
+  {
+   "name": "기술정보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I4",
+   "gloss": "협회 x 가 기술정보 y 를 수집·분석·제공한다"
+  },
+  {
+   "name": "공동이용시설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I5",
+   "gloss": "협회 x 가 이용주체 y 를 위한 공동이용시설을 설치·운영한다"
+  },
+  {
+   "name": "연구개선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I6",
+   "gloss": "협회 x 가 방사선등 관련 사업 y 를 연구·개선한다"
+  },
+  {
+   "name": "국외진출지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I7",
+   "gloss": "협회 x 가 이용주체 y 의 국외 진출을 지원한다"
+  },
+  {
+   "name": "위탁사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I8",
+   "gloss": "정부·지방자치단체 등 x 가 협회에 위탁하는 사업 y"
+  },
+  {
+   "name": "부대사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A14.P2.I9",
+   "gloss": "사업 y 가 제1호~제7호 사업에 부대되는 사업인지"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "실태조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13.P1",
+   "gloss": "사건 e 로서 방사선등 이용 산업의 실태를 조사함"
+  },
+  {
+   "name": "방사선등이용산업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13.P1",
+   "gloss": "x 는 방사선등을 이용하는 산업"
+  },
+  {
+   "name": "실태조사요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13.P2",
+   "gloss": "사건 e 로서 자료 제출 또는 의견 진술 등을 요청함"
+  },
+  {
+   "name": "방사선등관련기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13.P2",
+   "gloss": "x 는 방사선등 관련 기업·교육기관·연구기관, 그 밖의 관련 법인 또는 단체"
+  },
+  {
+   "name": "실태조사필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13.P2",
+   "gloss": "x 가 제1항 실태조사를 위하여 필요한 경우 (조건)"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유",
+   "src": "L009876.A13.P3",
+   "gloss": "요청에 따르지 않아도 되는 특별한 사유 (불확정 개념)"
+  },
+  {
+   "name": "요청응답",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13.P3",
+   "gloss": "사건 e 로서 요청에 따름"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "진흥계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P1",
+   "gloss": "x 는 방사선등 이용진흥계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A3.P1",
+   "gloss": "행위자 x 가 대상 y 를 세움"
+  },
+  {
+   "name": "제출받음",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009876.A3.P2",
+   "gloss": "x 가 y 로부터 c 를 제출받음"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A3.P2",
+   "gloss": "x 가 y 에게 진흥계획을 통보"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A3.P3",
+   "gloss": "계획 y 에 항목 c 가 포함됨"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P2",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "정책목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P3.I1",
+   "gloss": "x 는 방사선등 연구개발 이용 산업육성 정책목표"
+  },
+  {
+   "name": "연구추진사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P3.I2",
+   "gloss": "x 는 연구추진 확산 실용화 촉진 사항"
+  },
+  {
+   "name": "투자계획재원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P3.I3",
+   "gloss": "x 는 투자계획 및 재원 확보방안"
+  },
+  {
+   "name": "전문인력사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P3.I4",
+   "gloss": "x 는 전문인력 양성 활용 교류 촉진 사항"
+  },
+  {
+   "name": "지식정보사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P3.I5",
+   "gloss": "x 는 지식 정보 확충 유통관리 체계 사항"
+  },
+  {
+   "name": "국제협력방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P3.I6",
+   "gloss": "x 는 국제협력 촉진 방안"
+  },
+  {
+   "name": "산업단지사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P3.I7",
+   "gloss": "x 는 산업단지 조성 사항"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P3.I8",
+   "gloss": "x 는 육성에 필요한 사항"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "계획 제출 및 수립의 방법",
+   "src": "L009876.A3.P2"
+  },
+  {
+   "name": "원자력진흥종합계획",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001603.A9",
+   "gloss": "원자력 진흥법 제9조에 따른 계획"
+  },
+  {
+   "name": "연도별시행계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A4.P1",
+   "gloss": "c 는 진흥계획 p 의 연도별 시행계획"
+  },
+  {
+   "name": "소관업무사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A4.P2",
+   "gloss": "c 는 관계 중앙행정기관의 장 x 의 소관 업무와 관련된 사항"
+  },
+  {
+   "name": "통보된시행계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A4.P2",
+   "gloss": "c 는 제1항에 따라 통보된 연도별 시행계획"
+  },
+  {
+   "name": "시행계획통보",
+   "arity": 0,
+   "kind": "prim",
+   "src": "L009876.A4.P1",
+   "gloss": "통보 사건 (placeholder)"
+  },
+  {
+   "name": "연도별시행계획수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A4.P1",
+   "gloss": "e 는 연도별 시행계획을 세우는 사건"
+  },
+  {
+   "name": "대통령령정바에따름",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "연도별 시행계획 수립 방법 (L009876.A4.P1 위임)"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A4.P1",
+   "gloss": "e 는 x 가 관계 중앙행정기관의 장과 협의하는 사건"
+  },
+  {
+   "name": "추진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A4.P2",
+   "gloss": "e 는 사항을 추진하는 사건"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "공제사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A16.P1",
+   "gloss": "x 는 제15조제3항제1호부터 제3호까지의 공제사업"
+  },
+  {
+   "name": "공제규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A16.P1",
+   "gloss": "x 는 공제규정"
+  },
+  {
+   "name": "정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A16.P1",
+   "gloss": "x 가 공제규정 y 를 정하다"
+  },
+  {
+   "name": "공제규정포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A16.P2",
+   "gloss": "사항 y 가 공제규정 x 에 포함되어야 할 사항"
+  },
+  {
+   "name": "공제규정변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A16.P3",
+   "gloss": "x 가 공제규정 y 를 변경하다"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A22",
+   "gloss": "x 는 이 법에 따른 업무"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A22",
+   "gloss": "x 가 기관 y 에 업무 일부를 위탁할 수 있는 상태"
+  },
+  {
+   "name": "의학원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009876.A13_2.P1",
+   "gloss": "x 는 이 법상 의학원"
+  },
+  {
+   "name": "위탁방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009876.A22",
+   "instrument": "대통령령",
+   "what": "업무 위탁의 방법과 절차"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A7.P1",
+   "gloss": "x 가 기술개발 활동 y 를 지원하는 것"
+  },
+  {
+   "name": "기술개발활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A7.P1",
+   "gloss": "x 는 대학·연구기관·산업체의 방사선등 기술개발 활동"
+  },
+  {
+   "name": "시책추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A7.P1",
+   "gloss": "x 가 시책 y 를 세우고 추진하는 것"
+  },
+  {
+   "name": "인적자원확보시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A7.P1",
+   "gloss": "x 는 인적자원 확보에 관한 지원 시책"
+  },
+  {
+   "name": "조세금융지원시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A7.P1",
+   "gloss": "x 는 조세상·금융상의 지원에 관한 시책"
+  },
+  {
+   "name": "협동연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A7.P1",
+   "gloss": "x 는 협동연구"
+  },
+  {
+   "name": "방사선등관련기업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A7.P2",
+   "gloss": "x 는 방사선등과 관련이 있는 기술집약형 중소기업 또는 신기술 이용 창업 기업"
+  },
+  {
+   "name": "제1항지원시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A7.P2",
+   "gloss": "x 는 제7조 제1항에 따른 지원시책"
+  },
+  {
+   "name": "우선추진",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009876.A7.P2",
+   "gloss": "x 가 y 에 대해 시책 z 를 우선적으로 추진하는 것"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "임상검정체제",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009876.A9.P1",
+   "gloss": "x 는 방사선등 제품에 대한 합리적인 임상 및 검정(檢定) 체제",
+   "phrase": "합리적인 임상 및 검정(檢定) 체제"
+  },
+  {
+   "name": "촉진",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009876.A9.P1",
+   "gloss": "정부 행위가 방사선등의 연구 및 산업화를 촉진하기 위한 것이다",
+   "phrase": "촉진하기 위하여"
+  },
+  {
+   "name": "마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A9.P1",
+   "gloss": "e 는 개체 y 에 대한 체제를 마련하는 사건"
+  },
+  {
+   "name": "방사선등제품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A3.P1",
+   "gloss": "y 는 방사선등과 관련된 제품"
+  },
+  {
+   "name": "임상검정세부사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009876.A9.P2",
+   "instrument": "과학기술정보통신부령",
+   "what": "임상 및 검정 체제 마련에 필요한 사항"
+  },
+  {
+   "name": "방사선등정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A10",
+   "gloss": "i 는 방사선등과 관련된 정보이다"
+  },
+  {
+   "name": "정보시책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A10",
+   "gloss": "e 는 정보 i 에 대한 시책 항목이다"
+  },
+  {
+   "name": "장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A10",
+   "gloss": "x 는 과학기술정보통신부장관이다"
+  },
+  {
+   "name": "시책수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A10",
+   "gloss": "e 는 시책의 수립·추진 행위이다"
+  },
+  {
+   "name": "촉진목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A10",
+   "gloss": "e 는 정보의 생산·유통·관리·활용 촉진 목적의 행위이다"
+  },
+  {
+   "name": "정보가공",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L009876.A10.I1",
+   "see": "L001706.A259",
+   "gloss": "c 는 정보 i 의 가공이다"
+  },
+  {
+   "name": "데이터베이스구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A10.I1",
+   "gloss": "e 는 정보에 관한 데이터베이스 구축 항목이다"
+  },
+  {
+   "name": "기술현황종합정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A10.I2",
+   "gloss": "e 는 방사선등 기술현황 및 향후 전망 등 종합정보 제공 항목이다"
+  },
+  {
+   "name": "정보관리유통기관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A10.I3",
+   "gloss": "e 는 정보의 관리·유통 기관 육성 등 항목이다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A1",
+   "gloss": "x 는 방사선 및 방사성동위원소의 연구·개발 및 이용을 증진하는 행위의 대상이다"
+  },
+  {
+   "name": "목적조문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A1",
+   "gloss": "x 는 이 법이 목적으로 하는 바를 선언하는 조문 항목이다"
+  },
+  {
+   "name": "국가경제발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A1",
+   "gloss": "x 는 국가경제의 발전이다"
+  },
+  {
+   "name": "국민삶질향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A1",
+   "gloss": "x 는 국민의 삶의 질 향상이다"
+  },
+  {
+   "name": "방사선",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009876.A2.I1",
+   "gloss": "x 는 방사선이다. 「원자력안전법」 제2조제7호에 따른다",
+   "params": [
+    "x"
+   ],
+   "def": "방사선원(x)"
+  },
+  {
+   "name": "방사선원",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011435.A2.I7",
+   "gloss": "원자력안전법상 방사선 정의에 의해 정해지는 대상"
+  },
+  {
+   "name": "방사성동위원소",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009876.A2.I2",
+   "gloss": "x 는 방사성동위원소이다. 「원자력안전법」 제2조제6호에 따른다",
+   "params": [
+    "x"
+   ],
+   "def": "방사성동위원소원(x)"
+  },
+  {
+   "name": "방사성동위원소원",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011435.A2.I6",
+   "gloss": "원자력안전법상 방사성동위원소 정의에 의해 정해지는 대상"
+  },
+  {
+   "name": "연구개발투자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A5",
+   "gloss": "x 는 방사선등의 연구ㆍ개발에 대한 투자"
+  },
+  {
+   "name": "재원확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A5",
+   "gloss": "행위자 x 가 투자 y 를 위한 재원을 확보하는 행위"
+  },
+  {
+   "name": "확대필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009876.A5",
+   "phrase": "필요한 재원",
+   "gloss": "투자 확대를 위하여 필요하다고 인정되는 재원 (불확정)"
+  },
+  {
+   "name": "연구시책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A6.P1",
+   "gloss": "시책 y 가 기관 x 에 대해 연구원·교원 확보, 연구시설 확충 등 필요한 시책으로 마련된다"
+  },
+  {
+   "name": "연구지원대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A6.P2",
+   "gloss": "x 는 방사선등의 연구를 위하여 설립된 법인 또는 단체"
+  },
+  {
+   "name": "방사선등연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A6.P1.I1",
+   "gloss": "x 는 「특정연구기관 육성법」을 적용받는 연구기관"
+  },
+  {
+   "name": "고등교육기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A6.P1.I2",
+   "gloss": "x 는 「고등교육법」에 따른 대학·산업대학·전문대학·기술대학"
+  },
+  {
+   "name": "국공립연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A6.P1.I3",
+   "gloss": "x 는 국공립 연구기관"
+  },
+  {
+   "name": "경비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A6.P2",
+   "gloss": "x 가 y 의 활동 경비 전부 또는 일부를 지원하는 행위 (지원 주체 x, 수혜 y)"
+  },
+  {
+   "name": "연구활성화목적",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009876.A6.P1",
+   "phrase": "연구를 활성화하기 위하여",
+   "gloss": "시책 마련의 목적 — 불확정 개념이므로 원문 표현 그대로 둔다"
+  },
+  {
+   "name": "분원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_3",
+   "gloss": "x 는 의학원의 분원"
+  },
+  {
+   "name": "부설기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_3",
+   "gloss": "x 는 의학원의 부설기관"
+  },
+  {
+   "name": "분원부설설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_3",
+   "gloss": "사건 e 로 의학원 x 가 분원 또는 부설기관 y 를 둔다"
+  },
+  {
+   "name": "정관정함",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L009876.A13_3",
+   "gloss": "정관(c) 이 설치 사항을 정함 (정관 L001706.A40 과 같은 정의 계열)"
+  },
+  {
+   "name": "선의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 사실 y 를 알지 못한다 (선의)"
+  },
+  {
+   "name": "방사선의학적이용사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I1",
+   "gloss": "x 는 방사선등의 의학적 이용에 관한 사업"
+  },
+  {
+   "name": "방사선의학연구개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I2",
+   "gloss": "x 는 방사선 의학에 관한 연구 및 기술개발"
+  },
+  {
+   "name": "방사선의학정책연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I3",
+   "gloss": "x 는 방사선 의학에 관한 정책 연구"
+  },
+  {
+   "name": "방사성동위원소생산분배연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I4",
+   "gloss": "x 는 방사성동위원소의 생산ㆍ분배 및 연구"
+  },
+  {
+   "name": "국가방사선비상진료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I5",
+   "gloss": "x 는 국가 방사선 비상진료와 이와 관련한 교육 및 연구ㆍ개발"
+  },
+  {
+   "name": "사업성과보급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I6",
+   "gloss": "x 는 제1호부터 제5호까지의 사업 성과 보급"
+  },
+  {
+   "name": "방사선의학전문인력양성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I7",
+   "gloss": "x 는 방사선 의학 연구 분야의 전문인력 양성"
+  },
+  {
+   "name": "국내외협력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I8",
+   "gloss": "x 는 방사선 의학 연구ㆍ개발 등의 국내외 협력"
+  },
+  {
+   "name": "원자력시설주변의료지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I9",
+   "gloss": "x 는 원자력시설 주변지역의 의료 지원사업"
+  },
+  {
+   "name": "방사선상해치료병원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I10",
+   "gloss": "x 는 방사선 상해자 또는 상해 우려자에 대한 전문적인 의료서비스를 제공하는 방사선상해 치료병원과 이와 관련한 연구ㆍ기술개발"
+  },
+  {
+   "name": "목적달성필요사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_4.I11",
+   "gloss": "x 는 그 밖에 암병원 등 의학원의 목적 달성을 위하여 필요한 사업"
+  },
+  {
+   "name": "법인격보유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A17",
+   "gloss": "x 는 법인격을 가진다"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "위탁받은자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A23",
+   "gloss": "x 는 제22조에 따라 위탁을 받아 업무에 종사하는 의학원·협회·조합의 임직원"
+  },
+  {
+   "name": "형법적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A23",
+   "gloss": "x 는 「형법」 제127조, 제129조부터 제132조까지의 규정이 적용되는 대상"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_2.P3",
+   "gloss": "x 가 설립등기로 성립함"
+  },
+  {
+   "name": "정관변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P4",
+   "gloss": "사건 e 에서 의학원 x 가 정관을 변경한다"
+  },
+  {
+   "name": "과기정통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A13_2.P4",
+   "gloss": "x 는 과학기술정보통신부장관"
+  },
+  {
+   "name": "임원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P5",
+   "gloss": "x 는 의학원 y 의 임원"
+  },
+  {
+   "name": "이사장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P5",
+   "gloss": "x 는 의학원 y 의 이사장"
+  },
+  {
+   "name": "원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P5",
+   "gloss": "x 는 의학원 y 의 원장"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P5",
+   "gloss": "사건 e 에서 장관 x 가 대상 y 를 승인한다"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P5",
+   "gloss": "사건 e 에서 이사회 x 가 임원 y 를 선임한다"
+  },
+  {
+   "name": "중요사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P6",
+   "gloss": "x 는 의학원 y 의 중요 사항"
+  },
+  {
+   "name": "심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P6",
+   "gloss": "사건 e 에서 이사회 x 가 사항 y 를 심의·의결한다"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P7",
+   "gloss": "사건 e 에서 원장 x 가 의학원 y 를 대표한다"
+  },
+  {
+   "name": "업무총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P7",
+   "gloss": "사건 e 에서 원장 x 가 의학원 y 의 업무를 총괄한다"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P7",
+   "gloss": "사건 e 에서 원장 x 가 직원 y 를 지휘·감독한다"
+  },
+  {
+   "name": "소속직원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P7",
+   "gloss": "x 는 의학원 y 의 소속 직원"
+  },
+  {
+   "name": "출연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P8",
+   "gloss": "사건 e 에서 정부 x 가 의학원 y 에 경비를 출연한다"
+  },
+  {
+   "name": "설립운영경비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A13_2.P8",
+   "gloss": "c 는 의학원 x 의 설립 및 운영에 필요한 경비"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009876.A13_2.P8",
+   "phrase": "예산의 범위에서",
+   "gloss": "사건 e 가 예산의 범위 안에서 이루어짐"
+  },
+  {
+   "name": "정관변경절차",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009876.A18",
+   "instrument": "대통령령",
+   "what": "정관 변경의 방식 및 절차"
+  },
+  {
+   "name": "과학기술정보통신부장관인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A18",
+   "gloss": "e 는 개체 y 의 정관 변경에 대해 과학기술정보통신부장관이 인가하는 사건"
+  },
+  {
+   "name": "방사성폐기물",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011435.A2.I18",
+   "gloss": "x 는 방사성폐기물 (원자력안전법 정의 차용)"
+  },
+  {
+   "name": "수거운반집하저장처리시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A8.P2",
+   "gloss": "x 는 방사성폐기물의 수거·운반·집하·저장 및 처리 시설"
+  },
+  {
+   "name": "설치운영자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A8.P2",
+   "gloss": "y 는 x 시설을 설치·운영하는 자"
+  },
+  {
+   "name": "생산자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A8.P3",
+   "gloss": "y 는 x 와 관련된 신기술 제품을 생산하는 자"
+  },
+  {
+   "name": "생산유통체계확립",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "방사선등의 생산ㆍ유통 체계 확립",
+   "src": "L009876.A8.P1"
+  },
+  {
+   "name": "이용확대",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "이용 확대",
+   "src": "L009876.A8.P1"
+  },
+  {
+   "name": "필요조치",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 조치",
+   "src": "L009876.A8.P1"
+  },
+  {
+   "name": "필요지원",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 지원",
+   "src": "L009876.A8.P2"
+  },
+  {
+   "name": "산업화촉진",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "산업화를 촉진하기 위하여",
+   "src": "L009876.A8.P3"
+  },
+  {
+   "name": "사단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 사단법인"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "주식회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A170",
+   "gloss": "x 는 주식회사"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "재단법인규정",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001706.A43",
+   "gloss": "x 는 민법 중 재단법인에 관한 규정"
+  },
+  {
+   "name": "사단법인규정",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001706.A40",
+   "gloss": "x 는 민법 중 사단법인에 관한 규정"
+  },
+  {
+   "name": "주식회사계산규정",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001702.A170",
+   "gloss": "x 는 상법 중 주식회사의 계산에 관한 규정"
+  },
+  {
+   "name": "이법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009876.A21.P1",
+   "gloss": "r 은 이 법에서 규정한 조항이다"
+  },
+  {
+   "name": "준용적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009876.A21.P1",
+   "gloss": "규정 r 이 기관 x 에 준용되어 적용된다 (필요한 읽기 변경)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "방사선등이용주체(x)",
+   "cond": "방사선등이용주체(x) ∧ 과학기술정보통신부장관(z) ∧ 인가(e,z)",
+   "act": "설립(e,y) ∧ 협회(y) ∧ 행위자(e,x)",
+   "tgt": "협회",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "인가는 설립의 전제. 조건 e 와 act e 가 같은 사건으로 묶인다는 해석 전제",
+   "id": "A14.N1",
+   "src": "L009876.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∀ y. 사업(x,y) → 사업(x,y)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A14.N2",
+   "src": "L009876.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "협회(x)",
+   "cond": "설립목적달성(x)",
+   "act": "수익사업(e,y) ∧ 행위자(e,x)",
+   "tgt": "수익사업",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "설립목적달성은 설립목적 개념 미정의 → open texture",
+   "id": "A14.N3",
+   "src": "L009876.A14.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "방사선등(i) ∧ 방사선등이용산업(i)",
+   "act": "∃ e. 실태조사(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "실태조사",
+   "tgt_class": "proceeding",
+   "obj": "방사선등이용산업",
+   "obj_class": "body",
+   "id": "A13.N1",
+   "src": "L009876.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "실태조사필요(x,y)",
+   "act": "∃ e. 실태조사요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,y)",
+   "tgt": "자료 제출 또는 의견 진술",
+   "tgt_class": "record",
+   "obj": "방사선등관련기관",
+   "obj_class": "body",
+   "note": "y 는 방사선등관련기관; 제1항 실태조사 맥락 결속은 암묵적",
+   "id": "A13.N2",
+   "src": "L009876.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "방사선등관련기관(y)",
+   "cond": "∃ e0. 실태조사요청(e0) ∧ 상대방(e0,y)",
+   "act": "⊤",
+   "exempt": "특별한사유(y)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "방사선등관련기관",
+   "obj_class": "body",
+   "note": "요청에 따르는 것이 의무, 특별한 사유 있으면 면제",
+   "id": "A13.N3",
+   "src": "L009876.A13.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 수립(e,c) ∧ 행위자(e,x) ∧ 진흥계획(c) ∧ 방사선등(c)",
+   "tgt": "진흥계획",
+   "tgt_class": "record",
+   "obj": "방사선등 이용진흥계획",
+   "obj_class": "record",
+   "note": "원자력진흥종합계획 중 방사선등 사항을 실천하기 위한 계획",
+   "id": "A3.N1",
+   "src": "L009876.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "관계중앙행정기관장(y) ∧ 제출받음(x,y,c) ∧ 방사선등(c)",
+   "act": "제출받음(x,y,c)",
+   "tgt": "계획과 시책",
+   "tgt_class": "record",
+   "obj": "방사선등 이용진흥계획",
+   "obj_class": "record",
+   "note": "5년마다, 대통령령으로 정하는 바에 따라",
+   "id": "A3.N2",
+   "src": "L009876.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "관계중앙행정기관장(y) ∧ 진흥계획(p)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,p)",
+   "tgt": "진흥계획",
+   "tgt_class": "record",
+   "obj": "방사선등 이용진흥계획",
+   "obj_class": "record",
+   "id": "A3.N3",
+   "src": "L009876.A3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "진흥계획(p)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(p,c) ∧ 정책목표(c)",
+   "tgt": "정책목표",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "id": "A3.N4",
+   "src": "L009876.A3.P3.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "진흥계획(p)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(p,c) ∧ 연구추진사항(c)",
+   "tgt": "연구추진 사항",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "id": "A3.N5",
+   "src": "L009876.A3.P3.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "진흥계획(p)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(p,c) ∧ 투자계획재원(c)",
+   "tgt": "투자계획 및 재원",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "id": "A3.N6",
+   "src": "L009876.A3.P3.I3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "진흥계획(p)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(p,c) ∧ 전문인력사항(c)",
+   "tgt": "전문인력 사항",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "id": "A3.N7",
+   "src": "L009876.A3.P3.I4"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "진흥계획(p)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(p,c) ∧ 지식정보사항(c)",
+   "tgt": "지식 정보 사항",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "id": "A3.N8",
+   "src": "L009876.A3.P3.I5"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "진흥계획(p)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(p,c) ∧ 국제협력방안(c)",
+   "tgt": "국제협력 방안",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "id": "A3.N9",
+   "src": "L009876.A3.P3.I6"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "진흥계획(p)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(p,c) ∧ 산업단지사항(c)",
+   "tgt": "산업단지 조성 사항",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "id": "A3.N10",
+   "src": "L009876.A3.P3.I7"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "진흥계획(p)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(p,c) ∧ 필요사항(c)",
+   "tgt": "필요한 사항",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "id": "A3.N11",
+   "src": "L009876.A3.P3.I8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "진흥계획(p) ∧ 대통령령정바에따름(e)",
+   "act": "∃ e2. 연도별시행계획수립(e2) ∧ 행위자(e2,x) ∧ 대상(e2,c) ∧ 연도별시행계획(c,p) ∧ ∃ y. 관계중앙행정기관장(y) ∧ 협의(e2,y) ∧ ∃ e3 z. 통보(e3) ∧ 행위자(e3,x) ∧ 상대방(e3,z) ∧ 관계중앙행정기관장(z) ∧ 대상(e3,c)",
+   "tgt": "시행계획",
+   "tgt_class": "record",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "note": "통보의 상대 장 z 는 관계 중앙행정기관의 장 전체",
+   "id": "A4.N1",
+   "src": "L009876.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "관계중앙행정기관장(y)",
+   "cond": "통보된시행계획(c,y) ∧ 소관업무사항(c,y)",
+   "act": "∃ e. 추진(e) ∧ 행위자(e,y) ∧ 대상(e,c)",
+   "tgt": "소관 업무 사항",
+   "tgt_class": "act",
+   "obj": "진흥계획",
+   "obj_class": "record",
+   "note": "제1항 통보 대상 연도별 시행계획에 한정",
+   "id": "A4.N2",
+   "src": "L009876.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "조합(x)",
+   "cond": "공제사업(d) ∧ 행위자(d,x)",
+   "act": "∃ e. 정함(x,e) ∧ 대상(e,d)",
+   "tgt": "공제규정",
+   "tgt_class": "record",
+   "obj": "공제사업",
+   "obj_class": "act",
+   "note": "제15조제3항제1호~제3호 공제사업을 하려면 공제규정을 정할 것",
+   "id": "A16.N1",
+   "src": "L009876.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "조합(x)",
+   "cond": "공제규정(g) ∧ 행위자(g,x)",
+   "act": "∀ s. 공제규정포함사항(g,s) → 포함(g,s)",
+   "tgt": "공제규정 사항",
+   "tgt_class": "record",
+   "obj": "공제규정",
+   "obj_class": "record",
+   "note": "공제사업 범위·공제계약 내용·공제료·공제금·책임준비금 등 포함",
+   "id": "A16.N2",
+   "src": "L009876.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g",
+    "s"
+   ],
+   "subject": "조합(x)",
+   "cond": "공제규정(g) ∧ 행위자(g,x)",
+   "act": "∃ e. 인가(e) ∧ 대상(e,g) ∧ 행위자(e,s)",
+   "tgt": "인가",
+   "tgt_class": "measure",
+   "obj": "공제규정",
+   "obj_class": "record",
+   "alt": "대통령령위임(x)",
+   "note": "변경도 포함. 대통령령 절차에 따라 과학기술정보통신부장관(s)의 인가 필요",
+   "id": "A16.N3",
+   "src": "L009876.A16.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "s",
+    "f",
+    "g"
+   ],
+   "subject": "과학기술정보통신부장관(s)",
+   "cond": "인가(e) ∧ 대상(e,g) ∧ 행위자(e,s)",
+   "act": "∃ e2. 협의(e2) ∧ 행위자(e2,s) ∧ 상대방(e2,f)",
+   "tgt": "금융위원회 협의",
+   "tgt_class": "proceeding",
+   "obj": "공제규정 인가",
+   "obj_class": "measure",
+   "note": "인가 전 금융위원회 f 와 미리 협의",
+   "id": "A16.N4",
+   "src": "L009876.A16.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "j"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "업무(j) ∧ 위탁가능(x,j) ∧ 위탁방법(j)",
+   "act": "∃ y. (의학원(y) ∨ 협회(y) ∨ 조합(y)) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,j)",
+   "tgt": "업무 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "위탁의 방법은 대통령령에 위임; 업무 위탁 권한은 허용(permission)",
+   "id": "A22.N1",
+   "src": "L009876.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "b"
+   ],
+   "subject": "정부(x)",
+   "cond": "기술개발활동(a) ∧ 협동연구(b)",
+   "act": "시책추진(x,a) ∧ 시책추진(x,b) ∧ 지원(x,a)",
+   "tgt": "기술개발 활동",
+   "tgt_class": "act",
+   "obj": "방사선등",
+   "obj_class": "act",
+   "note": "인적자원 확보와 조세상·금융상 지원 시책을 세우고 추진하는 의무; 원문 '지원'은 활동 지원을 포함",
+   "id": "A7.N1",
+   "src": "L009876.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "s"
+   ],
+   "subject": "정부(x)",
+   "cond": "방사선등관련기업(y) ∧ 제1항지원시책(s)",
+   "act": "우선추진(x,y,s)",
+   "tgt": "지원시책",
+   "tgt_class": "measure",
+   "obj": "방사선등",
+   "obj_class": "act",
+   "note": "제1항 지원시책을 해당 기업에 대해 우선적으로 추진",
+   "id": "A7.N2",
+   "src": "L009876.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 마련(e,임상검정체제) ∧ 행위자(e,x) ∧ 대상(e,방사선등제품) ∧ 촉진(e)",
+   "tgt": "임상 및 검정 체제",
+   "tgt_class": "record",
+   "obj": "방사선등",
+   "obj_class": "act",
+   "note": "촉진 목적은 act 의 목적절로 표현",
+   "id": "A9.N1",
+   "src": "L009876.A9.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "장관(x)",
+   "cond": "협의(e) ∧ 행위자(e,x) ∧ 촉진목적(e)",
+   "act": "∀ c. 정보시책(c,i) → ∃ f. 시책수립(f) ∧ 행위자(f,x) ∧ 내용(f,c)",
+   "tgt": "시책",
+   "tgt_class": "record",
+   "obj": "방사선등정보",
+   "obj_class": "personal_data",
+   "note": "각 호 항목은 N1 의 내용을 채우는 나열이며 별도 규범 슬롯을 만들지 않음; 정보 i 는 방사선등정보 전체를 가리키는 결속",
+   "id": "A10.N1",
+   "src": "L009876.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 방사선(y) ∨ 방사성동위원소(y) → 증진(y)",
+   "tgt": "방사선 및 방사성동위원소 이용",
+   "tgt_class": "act",
+   "obj": "방사선 및 방사성동위원소",
+   "obj_class": "act",
+   "note": "목적 선언 조문; 규범 효과 없음, 법령 목적 표지",
+   "id": "A1.N1",
+   "src": "L009876.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "정부(x)",
+   "cond": "방사선등(i) ∧ 연구개발투자(i)",
+   "act": "∃ e. 재원확보(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 확대필요(i)",
+   "tgt": "재원",
+   "tgt_class": "money",
+   "obj": "연구ㆍ개발 투자",
+   "obj_class": "act",
+   "note": "노력의무: 결과 보장이 아닌 노력 의무로 읽음 (open_texture)",
+   "id": "A5.N1",
+   "src": "L009876.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "정부(x)",
+   "cond": "∃ g. 연구시책목적(g) ∧ 연구활성화목적(x,g)",
+   "act": "∀ i. (방사선등연구기관(i) ∨ 고등교육기관(i) ∨ 국공립연구기관(i)) → ∃ e. 연구시책(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,c)",
+   "tgt": "연구원 및 교원 확보, 연구시설 확충 등 필요한 시책",
+   "tgt_class": "measure",
+   "obj": "기관",
+   "obj_class": "body",
+   "note": "'연구활성화목적' 은 불확정 개념 ot; '연구시책목적' 은 목적 술어의 대상 개체 역할을 위한 보조 표지",
+   "id": "A6.N1",
+   "src": "L009876.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "연구지원대상(y) ∧ 연구관련(c,y)",
+   "act": "경비지원(e,y)",
+   "tgt": "경비의 전부 또는 일부",
+   "tgt_class": "money",
+   "obj": "법인 및 단체",
+   "obj_class": "body",
+   "note": "경비지원 술어는 2항 — 행위자 x, 수혜 y 를 사건 없이 직접 가리킴; 연구관련 은 '연구를 위하여 설립된' 관계",
+   "id": "A6.N2",
+   "src": "L009876.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "의학원(x)",
+   "cond": "∃ c. 정관(c,x) ∧ 정관정함(c,e)",
+   "act": "∃ e y. 분원부설설치(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ (분원(y) ∨ 부설기관(y))",
+   "tgt": "분원 또는 부설기관",
+   "tgt_class": "body",
+   "obj": "의학원",
+   "obj_class": "body",
+   "note": "정관이 정하는 바에 따라 둘 수 있다 — 허용(may) 이며 정관 정함이 선행 조건",
+   "id": "A13_3.N1",
+   "src": "L009876.A13_3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "의학원(x)",
+   "cond": "⊤",
+   "act": "∃ a. 사업(a) ∧ 수행(x,a) ∧ (방사선의학적이용사업(a) ∨ 방사선의학연구개발(a) ∨ 방사선의학정책연구(a) ∨ 방사성동위원소생산분배연구(a) ∨ 국가방사선비상진료(a) ∨ 사업성과보급(a) ∨ 방사선의학전문인력양성(a) ∨ 국내외협력(a) ∨ 원자력시설주변의료지원(a) ∨ 방사선상해치료병원사업(a) ∨ 목적달성필요사업(a))",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "열거된 11개 사업 중 하나 이상을 수행하는 권한·기능 규정; 제1호·제5호 참조는 각 호 내용과 일치",
+   "id": "A13_4.N1",
+   "src": "L009876.A13_4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "협회(x) ∨ 조합(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "법인",
+   "tgt_class": "body",
+   "obj": "협회 및 조합",
+   "obj_class": "body",
+   "note": "각각 법인으로 한다 — 법인격 부여의 constitutive 규정. 법인(x)은 민법 제31조 법인 술어를 재사용",
+   "id": "A17.N1",
+   "src": "L009876.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "방사선등(방사선등) ∧ 업무(방사선등)",
+   "act": "∃ e. 설립(e) ∧ 행위자(e,x) ∧ 대상(e,의학원)",
+   "tgt": "한국원자력의학원",
+   "tgt_class": "body",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N1",
+   "src": "L009876.A13_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "의학원(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "의학원",
+   "tgt_class": "body",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N2",
+   "src": "L009876.A13_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "의학원(x)",
+   "cond": "∃ e. 설립등기(e) ∧ 행위자(e,x)",
+   "act": "성립(x)",
+   "tgt": "설립등기",
+   "tgt_class": "record",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N3",
+   "src": "L009876.A13_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "의학원(x)",
+   "cond": "정관변경(e) ∧ 행위자(e,x)",
+   "act": "∃ f. 인가(f) ∧ 과기정통부장관(f) ∧ 행위자(f,f) ∧ 대상(f,e)",
+   "tgt": "정관 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A13_2.N4",
+   "src": "L009876.A13_2.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "의학원(x)",
+   "cond": "⊤",
+   "act": "∃ y. 이사장(y,x) ∧ 임원(y,x) ∧ ∃ z. 원장(z,x) ∧ 임원(z,x) ∧ 임원(y,x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N5",
+   "src": "L009876.A13_2.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "의학원(x)",
+   "cond": "선임(e) ∧ 임원(e,x)",
+   "act": "∃ f. 승인(f) ∧ 과기정통부장관(f) ∧ 대상(f,e)",
+   "tgt": "임원 선임",
+   "tgt_class": "proceeding",
+   "obj": "임원",
+   "obj_class": "body",
+   "id": "A13_2.N6",
+   "src": "L009876.A13_2.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "의학원(x)",
+   "cond": "중요사항(x) ∧ 심의의결(x)",
+   "act": "∃ b. 이사회(b) ∧ 행위자(b,x)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N7",
+   "src": "L009876.A13_2.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 대표(e) ∧ 행위자(e,x) ∧ 대상(e,의학원)",
+   "tgt": "의학원",
+   "tgt_class": "body",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N8",
+   "src": "L009876.A13_2.P7"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 업무총괄(e) ∧ 행위자(e,x) ∧ 대상(e,의학원)",
+   "tgt": "의학원 업무",
+   "tgt_class": "act",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N9",
+   "src": "L009876.A13_2.P7"
+  },
+  {
+   "slot": "N10",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지휘감독(e) ∧ 행위자(e,x) ∧ 대상(e,직원)",
+   "tgt": "소속 직원",
+   "tgt_class": "person",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N10",
+   "src": "L009876.A13_2.P7"
+  },
+  {
+   "slot": "N11",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "예산범위(e) ∧ 설립운영경비(x)",
+   "act": "∃ e. 출연(e) ∧ 행위자(e,x) ∧ 대상(e,의학원)",
+   "tgt": "설립 및 운영 경비",
+   "tgt_class": "money",
+   "obj": "의학원",
+   "obj_class": "body",
+   "id": "A13_2.N11",
+   "src": "L009876.A13_2.P8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "f"
+   ],
+   "subject": "(협회(x) ∨ 조합(x))",
+   "cond": "정관변경(e,x)",
+   "act": "∃ f. 과학기술정보통신부장관인가(f,x) ∧ 대상(f,e)",
+   "tgt": "정관 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "주체 협회·조합의 선택 여부는 원문상 명확하지 않음(협회 또는 조합 각각 적용으로 읽음). 과학기술정보통신부장관 기관은 식 안에서 술어로 표현. 대통령령 위임 절차는 정관변경절차 기호로 분리.",
+   "id": "A18.N1",
+   "src": "L009876.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ c. 필요조치(c) ∧ 생산유통체계확립(c) ∧ 이용확대(c) ∧ 마련(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "조치",
+   "tgt_class": "measure",
+   "obj": "방사선등",
+   "obj_class": "act",
+   "id": "A8.N1",
+   "src": "L009876.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "방사성폐기물(i) ∧ 수거운반집하저장처리시설(i) ∧ 설치운영자(y,i)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 필요지원(e)",
+   "tgt": "지원",
+   "tgt_class": "money",
+   "obj": "방사성폐기물",
+   "obj_class": "act",
+   "id": "A8.N2",
+   "src": "L009876.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "j"
+   ],
+   "subject": "정부(x)",
+   "cond": "산업화촉진(j) ∧ 생산자(y,j)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,j) ∧ 필요지원(e)",
+   "tgt": "지원",
+   "tgt_class": "money",
+   "obj": "방사선등",
+   "obj_class": "act",
+   "id": "A8.N3",
+   "src": "L009876.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "의학원(x)",
+   "cond": "⊤",
+   "act": "∀ r. (재단법인규정(r) ∧ ¬ 이법규정(r)) → 준용적용(r,x)",
+   "tgt": "재단법인 규정",
+   "tgt_class": "rule",
+   "obj": "의학원",
+   "obj_class": "body",
+   "exempt": "∃ r. 이법규정(r) ∧ 준용적용(r,x)",
+   "note": "이 법에서 규정한 것은 준용에서 제외됨",
+   "id": "A21.N1",
+   "src": "L009876.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∀ r. (사단법인규정(r) ∧ ¬ 이법규정(r)) → 준용적용(r,x)",
+   "tgt": "사단법인 규정",
+   "tgt_class": "rule",
+   "obj": "협회",
+   "obj_class": "body",
+   "exempt": "∃ r. 이법규정(r) ∧ 준용적용(r,x)",
+   "note": "이 법에서 규정한 것은 준용에서 제외됨",
+   "id": "A21.N2",
+   "src": "L009876.A21.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "조합(x)",
+   "cond": "⊤",
+   "act": "∀ r. ((사단법인규정(r) ∨ 주식회사계산규정(r)) ∧ ¬ 이법규정(r)) → 준용적용(r,x)",
+   "tgt": "사단법인 및 주식회사 계산 규정",
+   "tgt_class": "rule",
+   "obj": "조합",
+   "obj_class": "body",
+   "exempt": "∃ r. 이법규정(r) ∧ 준용적용(r,x)",
+   "note": "민법 사단법인 규정과 상법 주식회사 계산 규정을 각각 준용",
+   "id": "A21.N3",
+   "src": "L009876.A21.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A23",
+   "src": "L009876.A23",
+   "as": "공무원",
+   "who": "위탁받은자(x)",
+   "scope": {
+    "uids": [
+     "L001692.A127",
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

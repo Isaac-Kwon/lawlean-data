@@ -1,0 +1,2433 @@
+{
+ "law": "L000918",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "영장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 법관이 발부한 영장"
+  },
+  {
+   "name": "점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 를 사실상 지배한다"
+  },
+  {
+   "name": "점유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 의 점유자"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "징발영장발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A7.P1",
+   "gloss": "x 가 징발영장 y 를 발행한다"
+  },
+  {
+   "name": "징발관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000918.A2.I1",
+   "gloss": "징발영장을 발부하여 이를 집행하게 할 수 있는 권한이 있는 사람",
+   "params": [
+    "x"
+   ],
+   "def": "권한있음(x)"
+  },
+  {
+   "name": "징발집행관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000918.A2.I2",
+   "gloss": "징발영장에 의하여 징발을 집행하는 사람",
+   "params": [
+    "x"
+   ],
+   "def": "집행자(x)"
+  },
+  {
+   "name": "징발대상자",
+   "arity": 2,
+   "kind": "def",
+   "src": "L000918.A7.P2",
+   "gloss": "x 는 물건 y 의 소유자ㆍ점유자 또는 관리자",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "소유자(x,y) ∨ 점유자(x,y) ∨ 관리자(x,y)"
+  },
+  {
+   "name": "관리자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A7.P2",
+   "gloss": "x 는 물건 y 의 관리자"
+  },
+  {
+   "name": "징발영장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A7.P1",
+   "gloss": "x 는 징발영장"
+  },
+  {
+   "name": "징발집행통지서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A7.P2",
+   "gloss": "x 는 징발집행통지서"
+  },
+  {
+   "name": "징발목적물",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A7.P3",
+   "gloss": "x 는 징발의 목적이 되는 물건 y"
+  },
+  {
+   "name": "징발목적물표시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A7.P3",
+   "gloss": "사건 e 에서 징발목적물의 표시가 사실과 다르다"
+  },
+  {
+   "name": "징발증교부전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A7.P3",
+   "gloss": "징발증이 교부되기 전이다 (c 는 징발목적물 y 에 대한 징발증)"
+  },
+  {
+   "name": "전신징발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A7.P2",
+   "gloss": "제8조에 따른 전신(電信)을 받았다"
+  },
+  {
+   "name": "징발영장집행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A13",
+   "gloss": "사건 e 로 징발영장이 집행되었다 (주체는 행위자 역할)"
+  },
+  {
+   "name": "집행결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A13",
+   "gloss": "c 는 사건 k 의 집행 결과에 관한 내용이다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "계엄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A77",
+   "gloss": "x 는 계엄"
+  },
+  {
+   "name": "상계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A492",
+   "gloss": "x 는 상계"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "국방부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A3.P1",
+   "gloss": "x 는 국방부장관"
+  },
+  {
+   "name": "비상계엄선포지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A3.P1",
+   "gloss": "x 는 비상계엄이 선포된 지역"
+  },
+  {
+   "name": "계엄사령관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A3.P1",
+   "gloss": "x 는 계엄사령관"
+  },
+  {
+   "name": "관할지역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A3.P1",
+   "gloss": "사령관 x 가 지역 y 를 관할한다"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A3.P2",
+   "gloss": "x 는 징발관의 권한"
+  },
+  {
+   "name": "대통령령위임대상",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000918.A3.P2",
+   "instrument": "대통령령",
+   "what": "징발관 권한을 위임받을 사람의 범위",
+   "gloss": "x 는 대통령령으로 정하는 사람"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지 및 그 정착물"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "기일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A165",
+   "gloss": "x 는 기일"
+  },
+  {
+   "name": "징발집행통지서받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A9.P1",
+   "gloss": "x 가 사건 e 에서 징발집행통지서를 받았다는 조건 (x 는 징발대상자)"
+  },
+  {
+   "name": "소유자또는점유자또는관리자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A7.P2",
+   "gloss": "x 가 목적물 i 의 소유자·점유자 또는 관리자"
+  },
+  {
+   "name": "지정기일",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "지정 기일",
+   "src": "L000918.A9.P1",
+   "gloss": "사건 e 의 지정 기일 (행정이 정한 기일)"
+  },
+  {
+   "name": "지정장소",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "지정 장소",
+   "src": "L000918.A9.P1",
+   "gloss": "사건 e 의 지정 장소"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A9.P1",
+   "gloss": "사건 e: 목적물 i 를 제출"
+  },
+  {
+   "name": "인계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A9.P1",
+   "gloss": "사건 e: 목적물 i 를 인계"
+  },
+  {
+   "name": "부동산또는권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A9.P1",
+   "gloss": "x 는 부동산이거나 권리"
+  },
+  {
+   "name": "비용부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A9.P2",
+   "gloss": "사건 e 의 비용을 개체 y 가 부담"
+  },
+  {
+   "name": "제출또는인계비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A9.P2",
+   "gloss": "사건 e 가 목적물 i 의 제출 또는 인계에 드는 비용"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "사용료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A21.P1",
+   "gloss": "x 는 징발물에 대한 사용료 등(보상 대상 금액)"
+  },
+  {
+   "name": "징발물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A21.P1",
+   "gloss": "x 는 징발된 물건"
+  },
+  {
+   "name": "적정가격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A21.P1",
+   "gloss": "c 는 개체 x 에 대해 평가한 적정 가격"
+  },
+  {
+   "name": "공시지가기준",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A21.P1",
+   "gloss": "사건 e 의 평가가 해당 사용연도나 징발 해제 당시의 표준지 공시지가 또는 실제 거래가격 등을 기준으로 함"
+  },
+  {
+   "name": "보상기준세부사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A21.P2",
+   "gloss": "x 는 제1항의 보상기준에 관한 세부사항"
+  },
+  {
+   "name": "세부사항규정",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000918.A21.P2",
+   "instrument": "대통령령",
+   "what": "제1항 보상기준의 세부사항",
+   "gloss": "대통령령이 제1항 보상기준의 세부사항을 정함"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "국무회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A88",
+   "gloss": "x 는 국무회의"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "징발재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A22_2.P1",
+   "gloss": "x 는 징발된 재산"
+  },
+  {
+   "name": "보상금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_2.P1",
+   "gloss": "x 는 재산 y 에 대한 보상금"
+  },
+  {
+   "name": "현금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_2.P1",
+   "gloss": "사건 e 는 보상금 c 를 현금으로 지급함"
+  },
+  {
+   "name": "증권지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_2.P1",
+   "gloss": "사건 e 는 보상금 c 를 증권으로 지급함"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_2.P1",
+   "gloss": "사건 e 는 기관 y 의 심의임"
+  },
+  {
+   "name": "재정부득이",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000918.A22_2.P1",
+   "phrase": "국가의 재정 형편상 부득이한 경우"
+  },
+  {
+   "name": "액면미만",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_2.P1",
+   "gloss": "보상금 c 의 금액 또는 끝수가 증권 s 의 액면가액 미만임"
+  },
+  {
+   "name": "증권",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000918.A22_2.P1",
+   "params": [
+    "x"
+   ],
+   "def": "징발보상증권(x)",
+   "gloss": "징발보상증권"
+  },
+  {
+   "name": "상환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_2.P2",
+   "gloss": "사건 e 는 증권 s 의 일시 또는 분할 상환임"
+  },
+  {
+   "name": "상환기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_2.P2",
+   "gloss": "증권 s 의 상환 기간이 기간 p 로 정해짐"
+  },
+  {
+   "name": "상환이율",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000918.A22_2.P2",
+   "instrument": "대통령령",
+   "what": "상환금에 대한 이율"
+  },
+  {
+   "name": "지급절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000918.A22_2.P2",
+   "instrument": "대통령령",
+   "what": "지급 절차"
+  },
+  {
+   "name": "액면가액",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000918.A22_2.P2",
+   "instrument": "대통령령",
+   "what": "증권의 액면가액"
+  },
+  {
+   "name": "법정이자율",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000918.A22_2.P2",
+   "see": "법정이자율"
+  },
+  {
+   "name": "10년범위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A22_2.P2",
+   "gloss": "기간 p 는 10년의 범위 안임"
+  },
+  {
+   "name": "공탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A487",
+   "gloss": "x 는 변제공탁 등 공탁"
+  },
+  {
+   "name": "공탁관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A22_4.P1",
+   "gloss": "x 는 공탁관"
+  },
+  {
+   "name": "현금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A22_4.P1",
+   "gloss": "c 는 현금"
+  },
+  {
+   "name": "현금보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_4.P1",
+   "gloss": "보상 b 는 현금으로 하는 보상"
+  },
+  {
+   "name": "증권보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_4.P1",
+   "gloss": "보상 b 는 증권으로 하는 보상"
+  },
+  {
+   "name": "지급불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_4.P1",
+   "gloss": "x 가 징발대상자 i 에게 c 를 지급 또는 교부할 수 없는 상태"
+  },
+  {
+   "name": "통지불제출",
+   "arity": 3,
+   "kind": "delegated",
+   "src": "L000918.A22_4.P1",
+   "instrument": "대통령령",
+   "what": "기간 내 징발보상금지급통지서 미제출 요건",
+   "gloss": "징발대상자 i 가 기간 내에 통지서를 제출하지 아니함"
+  },
+  {
+   "name": "상환금미지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A22_4.P2",
+   "gloss": "증권 c 의 상환금을 지급하지 못함"
+  },
+  {
+   "name": "공탁사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_4.P1",
+   "gloss": "e 는 대상 c 에 대한 공탁 사건"
+  },
+  {
+   "name": "권한있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A2.I1",
+   "gloss": "사람 x 가 영장 w 를 발부하여 집행하게 할 수 있는 권한이 있다"
+  },
+  {
+   "name": "집행자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A2.I2",
+   "gloss": "사람 x 가 징발영장 w 에 의하여 징발을 집행한다"
+  },
+  {
+   "name": "소모품동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A5.I1",
+   "gloss": "x 는 소모품인 동산"
+  },
+  {
+   "name": "비소모품동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A5.I2",
+   "gloss": "x 는 비소모품인 동산"
+  },
+  {
+   "name": "동산부동산권리구분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A5",
+   "gloss": "x 는 징발목적물 구분의 대상"
+  },
+  {
+   "name": "인공구조물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A5.I3.S3",
+   "gloss": "x 는 인공구조물"
+  },
+  {
+   "name": "군작전긴요특허권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A5.I4.S1",
+   "gloss": "x 는 군 작전상 긴요한 특허권"
+  },
+  {
+   "name": "대통령령재산권리",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000918.A5.I4.S2",
+   "instrument": "대통령령",
+   "what": "징발목적물인 재산에 관한 권리의 범위"
+  },
+  {
+   "name": "급박",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000918.A8.P1",
+   "phrase": "사태가 급박",
+   "gloss": "x 는 사태가 급박한 상황"
+  },
+  {
+   "name": "징발영장여유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000918.A8.P1",
+   "phrase": "징발영장을 발행할 여유가 없다",
+   "gloss": "x 는 징발영장을 발행할 여유가 없는 상태"
+  },
+  {
+   "name": "원격지",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000918.A8.P1",
+   "phrase": "원격지(遠隔地)여서 징발영장이 필요한 기일까지 도달하지 못할 것으로 인정될 때",
+   "gloss": "x 는 징발영장이 필요한 기일까지 도달하지 못할 것으로 인정되는 원격지 상황"
+  },
+  {
+   "name": "전신수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A8.P2",
+   "gloss": "x 는 징발집행관으로서 제1항에 따른 전신을 받은 상태"
+  },
+  {
+   "name": "즉시",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000918.A8.P2",
+   "phrase": "즉시"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000918.A8.P3",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "징발대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A8.P3",
+   "gloss": "i 는 징발 대상 목적물"
+  },
+  {
+   "name": "통지교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A10",
+   "gloss": "e 는 사건 k(징발집행통지서 교부) 가 있었던 시점 이후"
+  },
+  {
+   "name": "인계완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A10",
+   "gloss": "a 는 징발목적물 i 의 징발관 인계가 완료된 사건"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A10",
+   "gloss": "e 는 징발관 x 가 대여·양도·변경을 허가한 사건"
+  },
+  {
+   "name": "대여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A10",
+   "gloss": "e 는 물건 i 를 빌려주는 사건"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A10",
+   "gloss": "e 는 물건 i 를 넘겨주는 사건"
+  },
+  {
+   "name": "원상변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A10",
+   "gloss": "e 는 물건 i 의 원상(原狀)을 바꾸는 사건"
+  },
+  {
+   "name": "원상회복",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A548",
+   "gloss": "x 는 해제로 인한 원상회복"
+  },
+  {
+   "name": "소모품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A14",
+   "gloss": "x 는 소모품"
+  },
+  {
+   "name": "원상유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A14",
+   "gloss": "x 는 물건 i 의 원상을 유지한다"
+  },
+  {
+   "name": "징발해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A14",
+   "gloss": "징발 k 가 해제되었다"
+  },
+  {
+   "name": "반환",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000918.A14",
+   "gloss": "x 가 물건 i 를 y 에게 반환하는 사건 e"
+  },
+  {
+   "name": "원상회복희망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A14",
+   "gloss": "x 는 원상회복을 원한다"
+  },
+  {
+   "name": "원상회복불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A14",
+   "gloss": "사유 u 로 물건 i 의 원상회복이 불가능하다"
+  },
+  {
+   "name": "강제집행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A18",
+   "gloss": "e 는 개체 x 에 대한 강제집행 행위"
+  },
+  {
+   "name": "사용영향",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A18",
+   "gloss": "e 는 징발물 x 의 사용에 영향을 미치는 사건"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A20",
+   "gloss": "x 는 국유재산"
+  },
+  {
+   "name": "보상하지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A20",
+   "gloss": "행위자 x 가 개체 i 에 대해 보상을 하지 않는다"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "발행된증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A22_5",
+   "gloss": "x 는 이 법에 따라 발행된 증권"
+  },
+  {
+   "name": "교부됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_5",
+   "gloss": "증권 i 가 징발대상자 y 에게 교부됨"
+  },
+  {
+   "name": "지급확정미결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_5",
+   "gloss": "증권 i 에 해당하는 금액이 징발보상금으로 지급되지 아니하기로 확정됨"
+  },
+  {
+   "name": "금액증권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_5",
+   "gloss": "증권 i 가 금액 c 에 해당함"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A451",
+   "gloss": "x 는 재심"
+  },
+  {
+   "name": "징발보상금지급청구소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A24_2",
+   "gloss": "x 는 징발보상금지급청구의 소"
+  },
+  {
+   "name": "징발보상금지급결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A24_2",
+   "gloss": "x 는 징발보상금 지급 결정"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A24_2",
+   "gloss": "x 는 결정의 통지"
+  },
+  {
+   "name": "재심절차",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A24.P3",
+   "gloss": "x 는 y 에 따른 재심 절차 (제24조제3항)"
+  },
+  {
+   "name": "재심청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A24.P3",
+   "gloss": "c 는 재심 청구 (제24조제3항)"
+  },
+  {
+   "name": "재심청구일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A24.P3",
+   "gloss": "d 는 재심청구 c 가 이루어진 날"
+  },
+  {
+   "name": "기한내지급결정통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A19.P5",
+   "gloss": "x 의 결정 통지가 제19조제5항 본문의 기한 y 까지 이루어짐"
+  },
+  {
+   "name": "재심청구후60일경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A24_2",
+   "gloss": "재심청구 c 를 한 날부터 60일이 지남 (시점 d 기준)"
+  },
+  {
+   "name": "징발해제통지서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P1",
+   "gloss": "x 는 징발해제통지서"
+  },
+  {
+   "name": "징발해제증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P1",
+   "gloss": "x 는 징발해제증"
+  },
+  {
+   "name": "반환불능통지서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P1",
+   "gloss": "x 는 반환불능통지서"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하면",
+   "src": "L000918.A16.P3",
+   "gloss": "x 가 징발물 보호를 위해 필요하다고 인정"
+  },
+  {
+   "name": "보호필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "징발물을 보호하기 위하여 필요",
+   "src": "L000918.A16.P3",
+   "gloss": "징발물 보호에 필요한 상태"
+  },
+  {
+   "name": "통지불능사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A16.P1",
+   "gloss": "x 가 i 를 반환할 수 없는 사유"
+  },
+  {
+   "name": "통지갈음조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P1",
+   "gloss": "x 는 반환불능통지서 교부"
+  },
+  {
+   "name": "뜻통고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P3",
+   "gloss": "x 는 징발관의 직접교부 뜻 통고"
+  },
+  {
+   "name": "반환비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P4",
+   "gloss": "x 는 징발물 반환에 드는 비용"
+  },
+  {
+   "name": "교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P1",
+   "gloss": "사건 e 가 교부 행위"
+  },
+  {
+   "name": "발행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P1",
+   "gloss": "사건 e 가 발행 행위"
+  },
+  {
+   "name": "통고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P3",
+   "gloss": "사건 e 가 통고 행위"
+  },
+  {
+   "name": "부담",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P4",
+   "gloss": "사건 e 가 비용 부담 행위"
+  },
+  {
+   "name": "직접교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P3",
+   "gloss": "사건 e 가 징발관이 직접 교부한 행위"
+  },
+  {
+   "name": "해제사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A15",
+   "gloss": "x 에 대해 e 의 해제 사유가 성립"
+  },
+  {
+   "name": "징발해제절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P1",
+   "gloss": "사건 e 가 징발해제 절차 행위"
+  },
+  {
+   "name": "제1항에따른반환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A16.P2",
+   "gloss": "사건 e 가 제16조제1항에 따른 징발물 반환 행위"
+  },
+  {
+   "name": "징발보상심의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A24.P1",
+   "gloss": "x 는 징발보상심의회"
+  },
+  {
+   "name": "보상이의자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A24.P3",
+   "gloss": "x 는 보상에 관하여 이의가 있는 자"
+  },
+  {
+   "name": "재심결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A24.P3",
+   "gloss": "사건 e 는 사건 k 에 대한 재심 결정"
+  },
+  {
+   "name": "재심기한내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A24.P3",
+   "gloss": "사건 e 는 사건 a 로부터 60일 이내에 있음"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A24.P4",
+   "gloss": "조문 규정을 이 상황에 준용함"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22.P1",
+   "gloss": "사건 e 는 대상 c 를 미리 공고하는 행위"
+  },
+  {
+   "name": "보상사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A22.P1",
+   "gloss": "x 는 보상의 범위·일시·청구 절차 등 공고할 사항"
+  },
+  {
+   "name": "공고기간10일이상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22.P1",
+   "gloss": "사건 e 의 공고 기간이 10일 이상이다"
+  },
+  {
+   "name": "통지서발송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22.P2",
+   "gloss": "사건 e 는 징발보상금지급통지서 c 를 발송하는 행위"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000918.A22.P1",
+   "instrument": "대통령령",
+   "what": "공고의 범위·일시·청구 절차 등 세부 방식"
+  },
+  {
+   "name": "제출받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A11",
+   "gloss": "사건 e 에서 x 가 개체 y 를 제출받았다"
+  },
+  {
+   "name": "인계받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A11",
+   "gloss": "사건 e 에서 x 가 개체 y 를 인계받았다"
+  },
+  {
+   "name": "징발물인수증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A11",
+   "gloss": "x 는 징발물인수증이다"
+  },
+  {
+   "name": "징발보상금지급통지서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A22_3.P1",
+   "gloss": "x 는 징발보상금지급통지서이다"
+  },
+  {
+   "name": "통지서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_3.P1",
+   "gloss": "사건 e 는 통지서 i 를 제출하는 행위이다"
+  },
+  {
+   "name": "증권교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_3.P1",
+   "gloss": "사건 e 는 증권 c 를 교부하는 행위이다"
+  },
+  {
+   "name": "지급대장작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_3.P2",
+   "gloss": "사건 e 는 지급대장 c 를 작성하는 행위이다"
+  },
+  {
+   "name": "지급대장비치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_3.P2",
+   "gloss": "사건 e 는 지급대장 c 를 갖추어 두는 행위이다"
+  },
+  {
+   "name": "지급대장송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_3.P2",
+   "gloss": "사건 e 는 지급대장 c 를 보내는 행위이다"
+  },
+  {
+   "name": "교부또는지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A22_3.P2",
+   "gloss": "사건 e 는 증권 또는 현금을 교부 또는 지급하는 행위이다"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A17.P1",
+   "gloss": "사건 e 로 징발목적물 i 에 관한 조사가 행해진다"
+  },
+  {
+   "name": "조사필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000918.A17.P1",
+   "phrase": "필요한",
+   "gloss": "필요한 조사라고 국방부장관이 인정한다"
+  },
+  {
+   "name": "정당한이유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000918.A17.P2",
+   "phrase": "정당한 이유",
+   "gloss": "조사 거부·방해에 정당한 이유가 있다"
+  },
+  {
+   "name": "거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A17.P2",
+   "gloss": "사건 e 로 조사 k 를 거부한다"
+  },
+  {
+   "name": "방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A17.P2",
+   "gloss": "사건 e 로 조사 k 를 방해한다"
+  },
+  {
+   "name": "조사방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000918.A17.P1",
+   "instrument": "대통령령",
+   "what": "조사의 방법과 절차"
+  },
+  {
+   "name": "징발목적물소재지관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A4",
+   "gloss": "x 는 징발목적물 y 의 소재지를 관할하는 행정청이다"
+  },
+  {
+   "name": "소유자점유자거주지관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A4",
+   "gloss": "x 는 목적물 y 의 소유자·점유자 거주지를 관할하는 행정청이다"
+  },
+  {
+   "name": "군작전부득이",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000918.A4",
+   "phrase": "군 작전상 부득이한 경우",
+   "gloss": "군 작전상 부득이한 상황이다"
+  },
+  {
+   "name": "현역장교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A4",
+   "gloss": "x 는 현역 장교이다"
+  },
+  {
+   "name": "집행자지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A4",
+   "gloss": "x 가 y 를 징발집행관으로 임명한다"
+  },
+  {
+   "name": "대통령령조사사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "징발목적물 조사의 방법과 절차 및 그 밖에 필요한 사항",
+   "src": "L000918.A12.P1"
+  },
+  {
+   "name": "징발증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A12.P1",
+   "gloss": "x 는 징발관이 징발대상자에게 교부하는 징발증이다"
+  },
+  {
+   "name": "정정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A12.P2",
+   "gloss": "사건 e 는 징발목적물 표시를 정정하는 행위이다"
+  },
+  {
+   "name": "정정요구이유있음",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "이유 있다고 인정",
+   "src": "L000918.A12.P2"
+  },
+  {
+   "name": "징발된권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A19.P4",
+   "gloss": "x 는 징발된 권리이다"
+  },
+  {
+   "name": "손실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A19.P3",
+   "gloss": "사람 x 에게 손실 k 가 있다"
+  },
+  {
+   "name": "불가항력손실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A19.P3",
+   "gloss": "k 는 천재지변, 전쟁, 그 밖의 불가항력으로 인한 손실이다"
+  },
+  {
+   "name": "제14조단서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A19.P3",
+   "gloss": "i 는 제14조 단서의 경우에 해당한다"
+  },
+  {
+   "name": "정당한대가",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "정당한 대가",
+   "src": "L000918.A19.P1",
+   "gloss": "c 는 개체 i 에 대해 정당한 대가이다"
+  },
+  {
+   "name": "정당한사용료",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "정당한 사용료",
+   "src": "L000918.A19.P2",
+   "gloss": "c 는 개체 i 에 대해 정당한 사용료이다"
+  },
+  {
+   "name": "사용연도분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A19.P5",
+   "gloss": "사용료 c 는 사용연도 y 분이다"
+  },
+  {
+   "name": "다음해지급",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "그 다음 해에",
+   "src": "L000918.A19.P5",
+   "gloss": "사건 e 의 지급은 사용연도 y 의 다음 해에 이루어진다"
+  },
+  {
+   "name": "해제후2년이내",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "해제되는 날부터 2년 이내에",
+   "src": "L000918.A19.P5",
+   "gloss": "사건 e 의 지급은 징발해제 a 로부터 2년 이내에 이루어진다"
+  },
+  {
+   "name": "지급지연",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000918.A19.P5",
+   "gloss": "보상금 지급이 지연된다"
+  },
+  {
+   "name": "법정이자율이상",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "법정이자율 이상의 이율",
+   "src": "L000918.A19.P5"
+  },
+  {
+   "name": "이자가산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000918.A19.P5",
+   "gloss": "c 는 보상금 i 에 더하여 지급되는 이자이다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "징발관(x)",
+   "cond": "징발을_하려는_경우(x)",
+   "act": "징발영장발행(x,y) ∧ ∃ z. 징발집행관(z) ∧ 교부(x,y,z) ∧ 집행하게함(x,y,z)",
+   "tgt": "징발영장",
+   "tgt_class": "record",
+   "obj": "징발영장",
+   "obj_class": "record",
+   "id": "A7.N1",
+   "src": "L000918.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "i",
+    "y"
+   ],
+   "subject": "징발집행관(z)",
+   "cond": "징발영장(y) ∧ 징발집행관(z) ∧ 징발영장_받음(z,y)",
+   "act": "∀ w. 징발대상자(w,i) → ∃ e. 교부(e) ∧ 행위자(e,z) ∧ 상대방(e,w) ∧ 대상(e,i) ∧ 내용(e,징발집행통지서)",
+   "tgt": "징발집행통지서",
+   "tgt_class": "record",
+   "obj": "징발목적물",
+   "obj_class": "act",
+   "note": "징발목적물 i 의 징발대상자 w 에게 교부; 전신 수령 경우 동일 적용은 N3 에서 처리",
+   "alt": null,
+   "id": "A7.N2",
+   "src": "L000918.A7.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "w",
+    "i",
+    "z",
+    "x"
+   ],
+   "subject": "징발대상자(w,i)",
+   "cond": "징발집행통지서_받음(w) ∧ 징발목적물표시(i) ∧ 사실과다름(i) ∧ 징발증교부전(i)",
+   "act": "∃ e. 정정요구(e) ∧ 행위자(e,w) ∧ 경유(e,z) ∧ 상대방(e,x) ∧ 대상(e,i)",
+   "tgt": "징발목적물 표시 정정",
+   "tgt_class": "record",
+   "obj": "징발목적물",
+   "obj_class": "act",
+   "note": "정정 요구는 징발집행관을 거쳐 징발관에게; 제12조제1항 징발증 참조",
+   "id": "A7.N4",
+   "src": "L000918.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "징발집행관(x)",
+   "cond": "징발영장(k) ∧ ∃ f. 징발영장집행(f) ∧ 행위자(f,x) ∧ 대상(f,k)",
+   "act": "∃ c. 집행결과(c,f) ∧ 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "징발영장 집행 결과",
+   "tgt_class": "record",
+   "obj": "징발영장 집행 결과",
+   "obj_class": "record",
+   "note": "상대방 y 는 징발관 — 아래 act 에서 징발관(y) 를 함께 요구해야 하나 식 구성상 cond 에 둠",
+   "id": "A13.N1",
+   "src": "L000918.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "비상계엄선포지역(x) ∧ 관할지역(y,x) ∧ 계엄사령관(y)",
+   "act": "징발관(y)",
+   "tgt": "징발관 지위",
+   "tgt_class": "right",
+   "obj": "징발관",
+   "obj_class": "right",
+   "exempt": "¬ 비상계엄선포지역(x)",
+   "note": "단서 조건 외에는 국방부장관이 징발관(국방부장관(z) ∧ 징발관(z))",
+   "id": "A3.N1",
+   "src": "L000918.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "z",
+    "p"
+   ],
+   "subject": "징발관(x)",
+   "cond": "권한(z) ∧ 대통령령위임대상(p)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 상대방(e,p)",
+   "tgt": "권한",
+   "tgt_class": "right",
+   "obj": "징발관",
+   "obj_class": "right",
+   "id": "A3.N2",
+   "src": "L000918.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "징발목적물(i) ∧ 징발집행통지서받음(x,i) ∧ (부동산또는권리(i) → ⊥)",
+   "act": "∃ e2 y. 제출(e2,i) ∧ 행위자(e2,x) ∧ 대상(e2,i) ∧ 지정장소(e2,y) ∧ 지정기일(e2,y)",
+   "tgt": "징발목적물",
+   "tgt_class": "record",
+   "obj": "징발목적물",
+   "obj_class": "record",
+   "exempt": "부동산또는권리(i) ∧ ∃ e3 z. 인계(e3,i) ∧ 행위자(e3,x) ∧ 상대방(e3,z) ∧ 징발집행관(z) ∧ 지정기일(e3,z)",
+   "note": "단서: 부동산·권리인 경우 제출 대신 징발집행관에게 기일까지 인계 의무 (exempt 로 제출 의무 배제, 인계 의무는 별도 규범으로 읽을 수 있음); 징발집행통지서 조건은 제7조제2항 참조",
+   "id": "A9.N1",
+   "src": "L000918.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "∃ e0 i0. 제출또는인계비용(e0,i0) ∧ 대상(e0,i0) ∧ 내용(e0,e)",
+   "act": "비용부담(e,국가)",
+   "tgt": "제출 또는 인계 비용",
+   "tgt_class": "money",
+   "obj": "징발목적물 제출·인계",
+   "obj_class": "act",
+   "note": "제1항 제출 또는 인계에 드는 비용은 국가가 부담 (자동 효과 형식)",
+   "id": "A9.N2",
+   "src": "L000918.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "징발물(x)",
+   "cond": "사용료(x)",
+   "act": "∃ e. 정하다(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 적정가격(c,x) ∧ 공시지가기준(e,x)",
+   "tgt": "사용료 등",
+   "tgt_class": "money",
+   "obj": "징발물에 대한 사용료",
+   "obj_class": "money",
+   "note": "기준시점: 해당 사용연도나 징발 해제 당시; 기준 자료: 표준지 공시지가 또는 실제 거래가격 등",
+   "id": "A21.N1",
+   "src": "L000918.A21.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "징발재산(y) ∧ 보상금(c,y) ∧ ¬재정부득이(x)",
+   "act": "현금지급(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "징발재산",
+   "obj_class": "personal_data",
+   "alt": "∃ e s. 심의(e,국무회의) ∧ 행위자(e,x) ∧ 증권지급(e,c) ∧ 증권(s)",
+   "exempt": "액면미만(c,s)",
+   "note": "재정부득이 전제에서 증권 지급 허용; 현금 지급은 원칙 — 원문의 허용 구조를 대안으로 표현",
+   "id": "A22_2.N1",
+   "src": "L000918.A22_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "증권(s) ∧ 증권지급(e0,c0) ∧ 행위자(e0,x) ∧ 대상(e0,s)",
+   "act": "∃ e p. 상환(e,s) ∧ 행위자(e,x) ∧ 상환기간(s,p) ∧ 10년범위(p)",
+   "tgt": "증권 상환",
+   "tgt_class": "money",
+   "obj": "징발보상증권",
+   "obj_class": "money",
+   "id": "A22_2.N2",
+   "src": "L000918.A22_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "k"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "징발대상자(x) ∧ (거부(x,c) ∨ 통지불제출(x,i,k)) ∧ 지급불능(x,c)",
+   "act": "∃ e. 공탁사건(e,c) ∧ 행위자(e,공탁관) ∧ 대상(e,c)",
+   "tgt": "해당 현금이나 증권",
+   "tgt_class": "money",
+   "obj": "징발대상자 현금·증권",
+   "obj_class": "money",
+   "note": "주체 x 와 공탁 행위자 관계는 원문상 암묵적. 공탁관이 공탁 수령 행위자",
+   "id": "A22_4.N1",
+   "src": "L000918.A22_4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "b"
+   ],
+   "subject": "현금보상(b)",
+   "cond": "현금보상(b)",
+   "act": "∃ e. 공탁사건(e,b) ∧ 행위자(e,국방부장관)",
+   "tgt": "현금보상 공탁",
+   "tgt_class": "money",
+   "obj": "현금보상 공탁",
+   "obj_class": "money",
+   "id": "A22_4.N2",
+   "src": "L000918.A22_4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "b"
+   ],
+   "subject": "증권보상(b)",
+   "cond": "증권보상(b)",
+   "act": "∃ e. 공탁사건(e,b) ∧ 행위자(e,한국은행)",
+   "tgt": "증권보상 공탁",
+   "tgt_class": "money",
+   "obj": "증권보상 공탁",
+   "obj_class": "money",
+   "id": "A22_4.N3",
+   "src": "L000918.A22_4.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "상환금미지급(c)",
+   "cond": "상환금미지급(c)",
+   "act": "∃ e. 공탁사건(e,c) ∧ 행위자(e,공탁관)",
+   "tgt": "상환금",
+   "tgt_class": "money",
+   "obj": "상환금 공탁",
+   "obj_class": "money",
+   "id": "A22_4.N4",
+   "src": "L000918.A22_4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "징발목적물(x)",
+   "cond": "⊤",
+   "act": "동산부동산권리구분(x)",
+   "tgt": "징발목적물",
+   "tgt_class": "record",
+   "obj": "징발목적물",
+   "obj_class": "measure",
+   "note": "다음 각 호의 어느 하나에 해당하는 동산·부동산 및 권리로 구분",
+   "id": "A5.N1",
+   "src": "L000918.A5"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "동산(x)",
+   "cond": "동산(x)",
+   "act": "소모품동산(x) ∨ 비소모품동산(x)",
+   "tgt": "동산",
+   "tgt_class": "record",
+   "obj": "징발목적물",
+   "obj_class": "measure",
+   "note": "동산은 소모품인 동산과 비소모품인 동산으로 구분",
+   "id": "A5.N2",
+   "src": "L000918.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "징발관(x)",
+   "cond": "(급박(x) ∨ 원격지(x)) ∧ (징발영장여유(x) ∨ 원격지(x))",
+   "act": "∃ e. 전신징발(e,x) ∧ 대상(e,i)",
+   "tgt": "징발",
+   "tgt_class": "measure",
+   "obj": "징발",
+   "obj_class": "measure",
+   "exempt": "⊥",
+   "note": "제7조 적용 배제(에도 불구하고)는 deemings/override 로 처리",
+   "id": "A8.N1",
+   "src": "L000918.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "징발집행관(x)",
+   "cond": "∃ e. 전신수령(e,x)",
+   "act": "∃ e. 집행(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 즉시(e,e)",
+   "tgt": "징발",
+   "tgt_class": "measure",
+   "obj": "징발",
+   "obj_class": "measure",
+   "id": "A8.N2",
+   "src": "L000918.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "징발관(x)",
+   "cond": "징발대상(i) ∧ ∃ e. 집행(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ e p. 발행(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 지체없이(e,e) ∧ ∃ f. 교부(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 내용(f,p)",
+   "tgt": "징발영장",
+   "tgt_class": "record",
+   "obj": "징발",
+   "obj_class": "measure",
+   "id": "A8.N3",
+   "src": "L000918.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "징발관(x)",
+   "cond": "징발목적물(i) ∧ 통지교부(k,i) ∧ 징발관(x) ∧ ¬인계완료(a,i)",
+   "act": "∀ e. (대여(e) ∧ 대상(e,i)) ∨ (양도(e) ∧ 대상(e,i)) ∨ (원상변경(e) ∧ 대상(e,i)) → ¬∃ h. 허가(h) ∧ 행위자(h,x) ∧ 대상(h,e)",
+   "tgt": "징발목적물",
+   "tgt_class": "measure",
+   "obj": "징발목적물",
+   "obj_class": "measure",
+   "note": "주체는 원문상 징발목적물이나 규율 대상의 행위자는 징발목적물에 관하여 행위하는 자; 허가 주체는 징발관. 수범자를 징발관으로 두지 않고 행위 금지로 기술하였음. 제11조 인계 기간 경계는 ¬인계완료 로 처리",
+   "id": "A10.N1",
+   "src": "L000918.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "징발물(i) ∧ 징발대상자(x)",
+   "cond": "¬ 소모품(i)",
+   "act": "원상유지(x,i)",
+   "tgt": "징발물의 원상",
+   "tgt_class": "act",
+   "obj": "징발물",
+   "obj_class": "act",
+   "exempt": "소모품(i)",
+   "note": "주체는 징발청(관리자) 으로 볼 수 있으나 원문은 징발물 자체",
+   "id": "A14.N1",
+   "src": "L000918.A14"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "징발청(x)",
+   "cond": "징발물(i) ∧ 징발해제(k) ∧ 징발대상자(y)",
+   "act": "∃ e. 반환(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 내용(e,i)",
+   "tgt": "징발물",
+   "tgt_class": "act",
+   "obj": "징발물",
+   "obj_class": "act",
+   "exempt": "원상회복희망(y) ∨ 원상회복불능(z,i)",
+   "note": "주체 징발청은 원문 명시 없음; 반환 주체 암묵 결속",
+   "id": "A14.N2",
+   "src": "L000918.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "집행(x)",
+   "cond": "징발물(x) ∧ ¬ ∃ f. 사용영향(f) ∧ 대상(f,x)",
+   "act": "∃ e. 강제집행(e) ∧ 대상(e,x)",
+   "tgt": "징발물에 대한 강제집행",
+   "tgt_class": "measure",
+   "obj": "징발물",
+   "obj_class": "measure",
+   "note": "원문은 '영향을 미치지 아니하는 경우에만 할 수 있다'로, 허용 조건의 부정(사용에 영향이 없음)을 cond 에 둠. 수범자 x 는 집행 주체로 해석, 원문에 명시된 주체 없음",
+   "id": "A18.N1",
+   "src": "L000918.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "징발물(i) ∧ (국유재산(i) ∨ 공유(i))",
+   "act": "보상하지않음(x,i)",
+   "tgt": "보상",
+   "tgt_class": "money",
+   "obj": "징발물",
+   "obj_class": "measure",
+   "note": "제19조 보상 규정을 배제하는 특칙(overrides L000918.A19)",
+   "id": "A20.N1",
+   "src": "L000918.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "발행된증권(i) ∧ 지급확정미결(i,c) ∧ 금액증권(i,c)",
+   "act": "소각됨(i)",
+   "tgt": "증권",
+   "tgt_class": "record",
+   "obj": "증권",
+   "obj_class": "record",
+   "note": "교부 전 확정 경우의 소각 선언; 정부 주체",
+   "id": "A22_5.N1",
+   "src": "L000918.A22_5"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "g",
+    "c",
+    "d"
+   ],
+   "subject": "징발보상금지급청구소(x)",
+   "cond": "⊤",
+   "act": "¬ ∃ e. 제기(e) ∧ 행위자(e,x)",
+   "tgt": "징발보상금지급청구의 소",
+   "tgt_class": "proceeding",
+   "obj": "징발보상금지급청구의 소",
+   "obj_class": "proceeding",
+   "exempt": "(∃ y. 기한내지급결정통지(g,y) ∧ ¬ 통지(g)) ∨ 재심청구후60일경과(c,d)",
+   "note": "재심 거침 요건은 exempt 가 아닌 act 의 전제이므로 act 를 ¬(제기) 로 두고 면제 조건을 exempt 에 둔다; 재심절차(·,·) 전제는 note 에 기록",
+   "id": "A24_2.N1",
+   "src": "L000918.A24_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "e1",
+    "e2",
+    "e3"
+   ],
+   "subject": "징발관(x)",
+   "cond": "징발해제(k) ∧ 행위자(e1,x) ∧ 대상(e1,k)",
+   "act": "∃ c. 발행(e1) ∧ 징발해제통지서(c) ∧ 내용(e1,c) ∧ 교부(e2) ∧ 행위자(e2,x) ∧ 징발해제증(c) ∧ 반환(e3) ∧ 대상(e3,k)",
+   "tgt": "징발해제통지서와 징발해제증",
+   "tgt_class": "record",
+   "obj": "징발해제",
+   "obj_class": "act",
+   "exempt": "⊥",
+   "note": "반환 주체는 징발집행관으로 원문 표현 '반환하게 한다'를 declaration 으로 옮김",
+   "id": "A16.N1",
+   "src": "L000918.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "y"
+   ],
+   "subject": "징발집행관(x)",
+   "cond": "징발해제증(i) ∧ 제1항에따른반환(e) ∧ 행위자(e,x)",
+   "act": "∃ e2. 교부(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 징발해제증(i) ∧ 징발대상자(y)",
+   "tgt": "징발해제증",
+   "tgt_class": "record",
+   "obj": "징발물",
+   "obj_class": "measure",
+   "id": "A16.N2",
+   "src": "L000918.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "y"
+   ],
+   "subject": "징발관(x)",
+   "cond": "필요인정(x,k) ∧ 보호필요(k)",
+   "act": "∃ e2. 직접교부(e2) ∧ 행위자(e2,x) ∧ 대상(e2,징발해제증) ∧ 상대방(e2,y) ∧ 징발대상자(y) ∧ 반환(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "징발물",
+   "tgt_class": "act",
+   "obj": "징발물",
+   "obj_class": "measure",
+   "id": "A16.N3",
+   "src": "L000918.A16.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e",
+    "z"
+   ],
+   "subject": "징발관(x)",
+   "cond": "직접교부(a) ∧ 행위자(a,x)",
+   "act": "∃ e. 통고(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 징발집행관(z) ∧ 뜻통고(e) ∧ 지체없이(a,e)",
+   "tgt": "뜻",
+   "tgt_class": "act",
+   "obj": "징발집행관",
+   "obj_class": "body",
+   "id": "A16.N4",
+   "src": "L000918.A16.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "국가(x)",
+   "cond": "반환비용(k)",
+   "act": "부담(k) ∧ 행위자(k,x)",
+   "tgt": "반환비용",
+   "tgt_class": "money",
+   "obj": "징발물",
+   "obj_class": "measure",
+   "id": "A16.N5",
+   "src": "L000918.A16.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국방부(x)",
+   "cond": "⊤",
+   "act": "∃ c. 징발보상심의회(c) ∧ 두다(x,c)",
+   "tgt": "징발보상심의회",
+   "tgt_class": "body",
+   "obj": "징발보상심의회",
+   "obj_class": "body",
+   "id": "A24.N1",
+   "src": "L000918.A24.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "보상이의자(x)",
+   "cond": "∃ e. 재심청구(e,k) ∧ 행위자(e,x)",
+   "act": "∃ e. 재심청구(e,k) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 징발보상심의회(c)",
+   "tgt": "재심",
+   "tgt_class": "proceeding",
+   "obj": "징발보상심의회",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "단서 조항은 3항 본문의 기한 규정이므로 norms 에서 별도 처리",
+   "id": "A24.N3",
+   "src": "L000918.A24.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "징발물(c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "∃ e2 d. 공고(e2) ∧ 행위자(e2,x) ∧ 대상(e2,d) ∧ 보상사항(d) ∧ 대통령령위임사항(d) ∧ 공고기간10일이상(e2,e2)",
+   "tgt": "보상 사항",
+   "tgt_class": "record",
+   "obj": "징발물 보상",
+   "obj_class": "act",
+   "note": "단서(공고기간 10일 이상)는 act 의 연언으로 반영",
+   "id": "A22.N1",
+   "src": "L000918.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "징발보상금지급결정(e,x)",
+   "act": "∃ t. 통지서발송(t,c) ∧ 행위자(t,x) ∧ 상대방(t,y) ∧ 즉시(e,t)",
+   "tgt": "징발보상금지급통지서",
+   "tgt_class": "record",
+   "obj": "징발보상금",
+   "obj_class": "money",
+   "note": "상대방 y 는 징발대상자이나 추가 결속 필요",
+   "id": "A22.N2",
+   "src": "L000918.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e1"
+   ],
+   "subject": "징발집행관(x)",
+   "cond": "징발목적물(y) ∧ 제출받음(e1,x,y)",
+   "act": "∃ e c. 교부(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 징발물인수증(c)",
+   "tgt": "징발물인수증",
+   "tgt_class": "record",
+   "obj": "징발물인수증",
+   "obj_class": "record",
+   "id": "A11.N1",
+   "src": "L000918.A11"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e1"
+   ],
+   "subject": "징발집행관(x)",
+   "cond": "징발목적물(y) ∧ 인계받음(e1,x,y)",
+   "act": "∃ e z. 인계(e,x) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,y) ∧ 징발관(z)",
+   "tgt": "징발목적물",
+   "tgt_class": "body",
+   "obj": "징발목적물",
+   "obj_class": "measure",
+   "id": "A11.N2",
+   "src": "L000918.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "징발보상금지급통지서(i) ∧ 받음(x,i) ∧ 현금보상(e)",
+   "act": "∃ e2. 통지서제출(e2,i) ∧ 행위자(e2,x) ∧ 상대방(e2,국방부장관)",
+   "tgt": "통지서",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "병렬 1/3; 받음(x,i) 은 암묵적 결속",
+   "id": "A22_3.N1",
+   "src": "L000918.A22_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "징발보상금지급통지서(i) ∧ 받음(x,i) ∧ 증권보상(e)",
+   "act": "∃ e2. 통지서제출(e2,i) ∧ 행위자(e2,x) ∧ 상대방(e2,한국은행)",
+   "tgt": "통지서",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "병렬 2/3; 제22조의2제1항 단서 현금보상 포함; 받음(x,i) 은 암묵적 결속",
+   "id": "A22_3.N2",
+   "src": "L000918.A22_3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "징발보상금지급통지서(i) ∧ 받음(x,i)",
+   "act": "∃ e2 c. (증권교부(e2,c) ∨ 현금지급(e2,c)) ∧ 행위자(e2,한국은행) ∧ 상대방(e2,x)",
+   "tgt": "증권 또는 현금",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "병렬 3/3; 받음(x,i) 은 암묵적 결속",
+   "id": "A22_3.N3",
+   "src": "L000918.A22_3.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "한국은행(x)",
+   "cond": "∃ e0 c0. 교부또는지급(e0,c0) ∧ 행위자(e0,x) ∧ 상대방(e0,징발대상자)",
+   "act": "∃ e c. 지급대장작성(e,c) ∧ 행위자(e,x) ∧ 지체없이(e0,e) ∧ 지급대장비치(e,c) ∧ 지급대장송부(e,c) ∧ 상대방(e,국방부장관)",
+   "tgt": "지급대장",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "지급대장 2부 작성; 1부 한국은행 비치, 1부 국방부장관 송부",
+   "id": "A22_3.N4",
+   "src": "L000918.A22_3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "징발목적물(i) ∧ 조사필요(i)",
+   "act": "∃ e. 조사(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 조사방법(e)",
+   "tgt": "징발목적물 조사",
+   "tgt_class": "measure",
+   "obj": "징발목적물",
+   "obj_class": "record",
+   "note": "조사방법은 대통령령에 위임",
+   "id": "A17.N1",
+   "src": "L000918.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "y",
+    "k",
+    "i",
+    "e"
+   ],
+   "subject": "사람(y)",
+   "cond": "조사(k,i) ∧ 조사필요(i) ∧ ¬ 정당한이유(y)",
+   "act": "¬ ∃ e. (거부(e,k) ∨ 방해(e,k)) ∧ 행위자(e,y) ∧ 대상(e,k)",
+   "tgt": "징발목적물 조사",
+   "tgt_class": "measure",
+   "obj": "징발목적물",
+   "obj_class": "record",
+   "exempt": "정당한이유(y)",
+   "note": "제1항 조사를 가리킴 (N1의 k)",
+   "id": "A17.N2",
+   "src": "L000918.A17.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정청(x)",
+   "cond": "징발목적물(y) ∧ (징발목적물소재지관할(x,y) ∨ 소유자점유자거주지관할(x,y))",
+   "act": "징발집행관(x)",
+   "tgt": "징발집행관",
+   "tgt_class": "body",
+   "obj": "징발집행관",
+   "obj_class": "body",
+   "exempt": "군작전부득이(y)",
+   "note": "'관할' 은 행정절차법 L001362.A6 정의 후보; 미확정 시 issues 참조",
+   "id": "A4.N1",
+   "src": "L000918.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e0",
+    "e"
+   ],
+   "subject": "징발관(x)",
+   "cond": "징발목적물(c) ∧ 제출받음(e0,c) ∧ 행위자(e0,x) ∧ 인계받음(e0,c)",
+   "act": "∃ e. 조사(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 지체없이(e0,e) ∧ 대통령령조사사항(e)",
+   "tgt": "징발목적물 형상 과세기준 가격",
+   "tgt_class": "record",
+   "obj": "징발증",
+   "obj_class": "record",
+   "note": "조사 세부는 하위법령 위임",
+   "id": "A12.N1",
+   "src": "L000918.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "e"
+   ],
+   "subject": "징발관(x)",
+   "cond": "징발목적물(c) ∧ 제출받음(e0,c) ∧ 행위자(e0,x)",
+   "act": "∀ y. 징발대상자(y) → ∃ e. 교부(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 징발증(c)",
+   "tgt": "징발증",
+   "tgt_class": "record",
+   "obj": "징발증",
+   "obj_class": "record",
+   "note": "제11조에 따라 목적물을 받은 징발관의 교부 의무",
+   "id": "A12.N2",
+   "src": "L000918.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "소모품동산(i) ∧ 징발(x,i)",
+   "act": "∃ e c. 보상(e) ∧ 행위자(e,x) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 정당한대가(c,i)",
+   "tgt": "정당한 대가",
+   "tgt_class": "money",
+   "obj": "징발대상자",
+   "obj_class": "person",
+   "note": "행위 주체는 원문에 없어 암묵적 결속",
+   "id": "A19.N1",
+   "src": "L000918.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "(비소모품동산(i) ∨ 부동산(i)) ∧ 징발(x,i)",
+   "act": "∃ e c. 지급(e) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 정당한사용료(c,i)",
+   "tgt": "정당한 사용료",
+   "tgt_class": "money",
+   "obj": "사용료",
+   "obj_class": "money",
+   "note": "지급 주체는 원문에 명시되지 않음",
+   "id": "A19.N2",
+   "src": "L000918.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "제14조단서(i) ∧ 손실(x,k)",
+   "act": "∃ e c. 보상(e) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 대상(c,k)",
+   "exempt": "불가항력손실(k)",
+   "tgt": "손실",
+   "tgt_class": "money",
+   "obj": "징발대상자",
+   "obj_class": "person",
+   "note": "불가항력은 예외로 한다",
+   "id": "A19.N3",
+   "src": "L000918.A19.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "징발된권리(i)",
+   "act": "∃ e c. 지급(e) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 정당한사용료(c,i)",
+   "tgt": "정당한 사용료",
+   "tgt_class": "money",
+   "obj": "사용료",
+   "obj_class": "money",
+   "note": "지급 주체는 원문에 명시되지 않음",
+   "id": "A19.N4",
+   "src": "L000918.A19.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "사용료(c,i) ∧ 사용연도분(c,y)",
+   "act": "∃ e. 지급(e) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 다음해지급(e,y)",
+   "tgt": "사용료",
+   "tgt_class": "money",
+   "obj": "사용료",
+   "obj_class": "money",
+   "note": "병렬 1/2; 지급 주체 암묵",
+   "id": "A19.N5",
+   "src": "L000918.A19.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "징발대상자(x)",
+   "cond": "징발해제(a,i) ∧ 보상(i,x)",
+   "act": "∃ e c. 지급(e) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 해제후2년이내(e,a)",
+   "exempt": "지급지연(i) ∧ ∃ e c. 이자가산(c,i) ∧ 법정이자율이상(c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "보상",
+   "obj_class": "money",
+   "note": "병렬 2/2; 지연 시 법정이자율 이상 이자 가산 지급",
+   "id": "A19.N6",
+   "src": "L000918.A19.P5"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

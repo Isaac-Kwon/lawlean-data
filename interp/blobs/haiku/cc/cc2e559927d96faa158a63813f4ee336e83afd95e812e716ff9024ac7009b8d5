@@ -1,0 +1,1405 @@
+{
+ "law": "L010727",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "전통무예단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A8",
+   "gloss": "x 는 전통무예단체"
+  },
+  {
+   "name": "전통무예진흥",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A8",
+   "gloss": "x 는 전통무예의 진흥이라는 목적"
+  },
+  {
+   "name": "육성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A8",
+   "gloss": "사건 e 는 개체 y 를 육성·지원하는 행위"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A8",
+   "gloss": "사건 e 는 개체 y 에 지원을 제공하는 행위"
+  },
+  {
+   "name": "운영비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A8",
+   "gloss": "사건 e 는 전통무예단체 y 의 운영비 전부 또는 일부를 지원하는 행위"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "전통무예",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A2.I1",
+   "gloss": "x 는 국내에서 자생되거나 유입되어 체계화된 무적 공법·기법·격투체계로서 여러 세대에 걸쳐 전승되어 우리 문화의 고유성을 나타내는 것"
+  },
+  {
+   "name": "전통무예육성종목",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010727.A2.I3",
+   "params": [
+    "x"
+   ],
+   "def": "전통무예(x) ∧ ∃ y. 지정(y) ∧ 대상(y,x)",
+   "gloss": "x 는 제6조에 따라 문화체육관광부장관이 지정한 전통무예 종목"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A6.P1",
+   "gloss": "사건 e 로 개체 x 를 전통무예육성종목으로 지정함"
+  },
+  {
+   "name": "문화체육관광부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A6.P1",
+   "gloss": "x 는 문화체육관광부장관"
+  },
+  {
+   "name": "고시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A6.P3",
+   "gloss": "사건 e 는 고시 행위"
+  },
+  {
+   "name": "취지내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A6.P3",
+   "gloss": "c 는 사건 e 에서 고시되는 취지와 내용"
+  },
+  {
+   "name": "국가적진흥가치",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "국가적 차원에서 진흥할 전통적·문화적·스포츠적 가치가 있다고 인정되는 것",
+   "src": "L010727.A6.P1",
+   "gloss": "x 는 국가적 차원에서 진흥할 가치가 있다고 인정되는 것"
+  },
+  {
+   "name": "지정기준절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "문화체육관광부령",
+   "what": "전통무예육성종목의 지정 기준 및 절차 등에 필요한 사항",
+   "src": "L010727.A6.P2",
+   "gloss": "전통무예육성종목 지정의 기준 및 절차"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "거짓부정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A7.P1",
+   "gloss": "x 는 사건 i 의 지정 과정에서 거짓 또는 부정한 방법이 있다"
+  },
+  {
+   "name": "종목소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A7.P2.I1",
+   "gloss": "x 종목 및 단체가 소멸했다"
+  },
+  {
+   "name": "종목특성상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A7.P2.I2",
+   "gloss": "x 종목의 특성을 잃었다"
+  },
+  {
+   "name": "진흥필요성저하",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "국가적 차원의 진흥 필요성이 현저히 낮아졌을 경우",
+   "src": "L010727.A7.P2.I3",
+   "gloss": "x 종목의 국가적 진흥 필요성이 현저히 낮아졌다"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "의견을 들을 수 있다",
+   "src": "L010727.A7.P3",
+   "gloss": "x 가 사건 e 를 위해 관련 기관 및 단체의 의견을 들을 수 있다"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "문화체육관광부령",
+   "what": "취소·해제 등에 필요한 사항",
+   "src": "L010727.A7.P4",
+   "gloss": "취소·해제 등에 필요한 사항"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010727.A3.P1",
+   "params": [
+    "x"
+   ],
+   "def": "기본계획(x)",
+   "gloss": "x 는 전통무예에 관한 종합적인 기본계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A3.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 수립"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A3.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 시행"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A3.P2",
+   "gloss": "문서 y 에 항목 c 가 포함됨"
+  },
+  {
+   "name": "전통무예진흥사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A3.P2.I1",
+   "gloss": "x 는 전통무예진흥의 기본방향에 관한 사항"
+  },
+  {
+   "name": "조사연구사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A3.P2.I2",
+   "gloss": "x 는 전통무예진흥을 위한 조사ㆍ연구 등에 관한 사항"
+  },
+  {
+   "name": "육성종목사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A3.P2.I3",
+   "gloss": "x 는 전통무예육성종목 지정 및 지원에 관한 사항"
+  },
+  {
+   "name": "지도자교육사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A3.P2.I4",
+   "gloss": "x 는 전통무예지도자의 교육ㆍ양성에 관한 사항"
+  },
+  {
+   "name": "교류대회사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A3.P2.I5",
+   "gloss": "x 는 전통무예의 교류ㆍ협력 및 대회 개최 등에 관한 사항"
+  },
+  {
+   "name": "재원운용사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A3.P2.I6",
+   "gloss": "x 는 전통무예진흥에 필요한 재원의 확보 및 효율적인 운용방안에 관한 사항"
+  },
+  {
+   "name": "방역관리사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A3.P2.I7",
+   "gloss": "x 는 전통무예 시설의 감염병 등에 대한 안전ㆍ위생ㆍ방역 관리에 관한 사항"
+  },
+  {
+   "name": "그밖의필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010727.A3.P2.I8",
+   "instrument": "대통령령",
+   "what": "전통무예진흥을 위하여 필요한 사항",
+   "gloss": "x 는 대통령령으로 정하는 그 밖의 필요 사항"
+  },
+  {
+   "name": "5년마다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A3.P1",
+   "gloss": "사건 e 가 5년 주기로 반복됨"
+  },
+  {
+   "name": "실태조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A5.P1",
+   "gloss": "x 가 사건 e 로 전통무예 실태조사를 함"
+  },
+  {
+   "name": "진흥목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A5.P1",
+   "gloss": "a 는 전통무예 진흥을 위한 정책 수립 및 추진에 활용하기 위한 목적"
+  },
+  {
+   "name": "자료요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A5.P2",
+   "gloss": "x 가 사건 e 로 자료를 요청함"
+  },
+  {
+   "name": "필요시",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010727.A5.P2",
+   "phrase": "필요한 때에는"
+  },
+  {
+   "name": "특별사정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010727.A5.P2",
+   "phrase": "특별한 사정이 없으면"
+  },
+  {
+   "name": "자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A5.P2",
+   "gloss": "x 가 사건 e 로 요청받은 자료를 제출함"
+  },
+  {
+   "name": "요청대상기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A5.P2",
+   "gloss": "x 는 관계 중앙행정기관의 장, 지방자치단체의 장, 공공기관의 장 또는 전통무예단체"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A5.P2",
+   "gloss": "c 는 전통무예 실태조사에 관련된 자료"
+  },
+  {
+   "name": "실태조사범위방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010727.A5.P3",
+   "instrument": "대통령령",
+   "what": "실태조사의 범위와 방법 등에 필요한 사항"
+  },
+  {
+   "name": "전통무예가치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A12",
+   "gloss": "x 는 전통무예의 가치"
+  },
+  {
+   "name": "미래세대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A12",
+   "gloss": "x 는 미래세대"
+  },
+  {
+   "name": "교육사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A12",
+   "gloss": "e 는 x 를 위한 교육 사업"
+  },
+  {
+   "name": "전문인력양성사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A12",
+   "gloss": "e 는 x 를 위한 전문인력 양성 사업"
+  },
+  {
+   "name": "지원사업",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010727.A12",
+   "instrument": "대통령령",
+   "what": "전통무예 교육, 전문인력 양성 등 지원 사업의 종류와 내용"
+  },
+  {
+   "name": "계승발전목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A12",
+   "gloss": "e 가 x 의 계승ㆍ발전을 목적으로 함"
+  },
+  {
+   "name": "전통무예진흥사업추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A13.P1",
+   "gloss": "x 가 사건 e 로 진흥 사업을 추진할 권한이 있다(사업의 종류는 나열)"
+  },
+  {
+   "name": "대회개최",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A13.P1",
+   "gloss": "사업 e 가 국내·국제 대회 개최 사업이다"
+  },
+  {
+   "name": "지도자파견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A13.P1",
+   "gloss": "사업 e 가 전통무예지도자 파견 사업이다"
+  },
+  {
+   "name": "해외홍보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A13.P1",
+   "gloss": "사업 e 가 해외 홍보 사업이다"
+  },
+  {
+   "name": "사업위탁대행권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A13.P2",
+   "gloss": "x 가 사건 e 로 제1항 사업을 관련 기관·단체에 위탁 또는 대행하게 할 권한이 있다"
+  },
+  {
+   "name": "관련기관단체",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010727.A13.P2",
+   "instrument": "대통령령",
+   "what": "제1항 사업의 위탁·대행 대상이 되는 관련 기관이나 단체"
+  },
+  {
+   "name": "경비보조권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A13.P2",
+   "gloss": "x 가 사건 e 로 예산 범위에서 제1항 사업에 필요한 경비의 전부 또는 일부를 보조할 권한이 있다"
+  },
+  {
+   "name": "사업효율적추진",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "효율적으로",
+   "src": "L010727.A13.P2",
+   "gloss": "위탁·대행의 목적이 되는 효율성 (불확정)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A4.P1",
+   "gloss": "x 는 전통무예의 진흥을 위한 각종 시책"
+  },
+  {
+   "name": "시책수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A4.P1",
+   "gloss": "사건 e 에서 시책 c 를 수립ㆍ시행"
+  },
+  {
+   "name": "전통무예활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A4.P2",
+   "gloss": "x 는 국민의 자발적인 전통무예활동"
+  },
+  {
+   "name": "여건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A4.P2",
+   "gloss": "x 는 전통무예활동을 위한 여건(시설·인력·조직·예산 등)"
+  },
+  {
+   "name": "장려보호육성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A4.P2",
+   "gloss": "사건 e 에서 전통무예활동 c 를 장려ㆍ보호ㆍ육성"
+  },
+  {
+   "name": "여건조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A4.P2",
+   "gloss": "사건 e 에서 여건 c 를 조성"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한위임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A14.P1",
+   "gloss": "c 는 행위자 x 가 권한 일부를 위임한 사건"
+  },
+  {
+   "name": "권한일부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A14.P1",
+   "gloss": "x 는 이 법에 따른 권한의 일부"
+  },
+  {
+   "name": "특별시장광역시장도지사등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A14.P1",
+   "gloss": "x 는 특별시장·광역시장·도지사·특별자치시장·특별자치도지사 또는 시장·군수·구청장"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A14.P2",
+   "gloss": "c 는 행위자 x 가 업무 일부를 관계 기관이나 단체에 위탁한 사건"
+  },
+  {
+   "name": "전통무예진흥업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A14.P2",
+   "gloss": "x 는 문화체육관광부장관의 전통무예진흥 업무"
+  },
+  {
+   "name": "관계기관단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A14.P2",
+   "gloss": "x 는 관계 기관이나 단체"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010727.A14.P1",
+   "instrument": "대통령령",
+   "what": "위임 바에 관한 사항"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A11.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 실시함"
+  },
+  {
+   "name": "자격검정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A11.P1",
+   "gloss": "x 는 전통무예지도자의 자격 검정"
+  },
+  {
+   "name": "연수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A11.P1",
+   "gloss": "x 는 전통무예지도자의 연수"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A11.P2",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 승인함"
+  },
+  {
+   "name": "비용부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A11.P2",
+   "gloss": "사건 e 로 비용 일부를 사람에게 부담하게 함"
+  },
+  {
+   "name": "비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A11.P2",
+   "gloss": "x 는 자격 검정 및 연수에 필요한 비용"
+  },
+  {
+   "name": "수검수강자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A11.P2",
+   "gloss": "x 는 자격 검정 또는 연수를 받으려는 사람"
+  },
+  {
+   "name": "기관의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A11.P2",
+   "gloss": "x 는 자격 검정 및 연수를 실시하는 기관의 장"
+  },
+  {
+   "name": "고등교육학교",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000899.A2",
+   "gloss": "고등교육법 제2조에 따른 학교"
+  },
+  {
+   "name": "체육단체",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001605.A2.I9",
+   "gloss": "국민체육진흥법 제2조제9호에 따른 체육단체"
+  },
+  {
+   "name": "자격검정연수필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "문화체육관광부령",
+   "what": "자격 검정 및 연수와 자격증 발급 등에 필요한 사항"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "무예체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010727.A2.I1",
+   "gloss": "x 는 무(武)적 공법·기법·격투체계"
+  },
+  {
+   "name": "국내자생또는유입정형화",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010727.A2.I1",
+   "phrase": "국내에서 자생되어 체계화되었거나 외부에서 유입되어 독창적으로 정형화되고 체계화된"
+  },
+  {
+   "name": "전승되어고유성",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010727.A2.I1",
+   "phrase": "여러 세대에 걸쳐 전승되어 우리 문화의 고유성을 나타내는"
+  },
+  {
+   "name": "전통무예지도자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010727.A2.I2",
+   "gloss": "x 는 학교·직장·지역사회 등에서 전통무예를 가르치는 사람",
+   "params": [
+    "x"
+   ],
+   "def": "사람(x) ∧ ∃ m. 전통무예(m) ∧ 가르침(x,m)"
+  },
+  {
+   "name": "가르침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A2.I2",
+   "gloss": "x 가 y 를 가르친다"
+  },
+  {
+   "name": "진흥가치인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010727.A2.I3",
+   "phrase": "국가적 차원에서 진흥할 전통적·문화적·스포츠적 가치가 있다고 인정되는"
+  },
+  {
+   "name": "국가무형유산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010727.A2.I3",
+   "see": "무형유산의 보전 및 진흥에 관한 법률 L012265.A2.I1"
+  },
+  {
+   "name": "시책강구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A10.P1",
+   "gloss": "x 가 사건 e 에서 시책 c 를 강구한다"
+  },
+  {
+   "name": "육성자질향상목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010727.A10.P1",
+   "gloss": "시책 c 는 전통무예지도자의 육성과 자질향상을 목적으로 한다"
+  },
+  {
+   "name": "필요한시책",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한",
+   "src": "L010727.A10.P1",
+   "gloss": "시책이 위 목적에 필요하다는 판단"
+  },
+  {
+   "name": "종류등급자격",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "전통무예지도자의 종류, 등급, 자격기준 및 자격부여",
+   "src": "L010727.A10.P2"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "전통무예단체(y) ∧ 전통무예진흥(y)",
+   "act": "∃ e. (육성(e) ∨ 지원(e)) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "전통무예단체",
+   "tgt_class": "body",
+   "obj": "전통무예단체",
+   "obj_class": "body",
+   "note": "육성·지원 두 행위를 선택적 병렬로 읽음. 진흥 목적은 cond 에 둠",
+   "id": "A8.N1",
+   "src": "L010727.A8"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "전통무예단체(y)",
+   "act": "∃ e. 운영비지원(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "운영비",
+   "tgt_class": "money",
+   "obj": "전통무예단체",
+   "obj_class": "body",
+   "note": "운영비 전부 또는 일부 지원은 재량(허용)",
+   "id": "A8.N2",
+   "src": "L010727.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "전통무예(i) ∧ 국가적진흥가치(i)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "전통무예 종목",
+   "tgt_class": "rule",
+   "obj": "전통무예육성종목",
+   "obj_class": "rule",
+   "note": "권한 규범(may)으로 옮김",
+   "id": "A6.N1",
+   "src": "L010727.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ i. 전통무예육성종목(i) ∧ ∃ f. 지정(f) ∧ 행위자(f,x) ∧ 대상(f,i)",
+   "act": "∃ g. 고시(g) ∧ 행위자(g,x) ∧ 내용(g,c) ∧ 취지내용(c,i)",
+   "tgt": "지정 취지와 내용",
+   "tgt_class": "record",
+   "obj": "전통무예육성종목",
+   "obj_class": "rule",
+   "note": "조건의 지정 사건 f 는 존재 양화로 처리; 고시 대상 개체 i 는 조건 안에서 도입",
+   "id": "A6.N3",
+   "src": "L010727.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "지정(i) ∧ 거짓부정(x,i)",
+   "act": "∃ e. 취소(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지정",
+   "tgt_class": "measure",
+   "obj": "전통무예육성종목",
+   "obj_class": "act",
+   "note": "취소 대상 지정 i 는 제6조에 따른 지정",
+   "id": "A7.N1",
+   "src": "L010727.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "전통무예육성종목(i) ∧ (종목소멸(i) ∨ 종목특성상실(i) ∨ 진흥필요성저하(i))",
+   "act": "∃ e. 해제(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지정",
+   "tgt_class": "measure",
+   "obj": "전통무예육성종목",
+   "obj_class": "act",
+   "id": "A7.N2",
+   "src": "L010727.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ e0. (취소(e0) ∨ 해제(e0)) ∧ 대상(e0,i)",
+   "act": "∃ b. 의견청취(b,e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "전통무예육성종목",
+   "obj_class": "act",
+   "note": "사전 청취 목적은 제1항 취소 또는 제2항 해제",
+   "id": "A7.N3",
+   "src": "L010727.A7.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ e0. (취소(e0) ∨ 해제(e0)) ∧ 대상(e0,i)",
+   "act": "∃ e c. 고시(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 취지내용(c)",
+   "tgt": "취지와 내용",
+   "tgt_class": "record",
+   "obj": "전통무예육성종목",
+   "obj_class": "act",
+   "id": "A7.N5",
+   "src": "L010727.A7.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e",
+    "f"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "전통무예진흥(p)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 5년마다(e)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "수립·시행 두 술어를 하나의 의무 문장으로 묶음; 시행 의무는 별도 사건 f 로 아래 norm 에서 다룸",
+   "id": "A3.N1",
+   "src": "L010727.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "∀ c. 전통무예진흥사항(c) → 포함(d,c)",
+   "tgt": "기본방향 항목",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 I1: 기본계획에 포함되어야 하는 사항",
+   "id": "A3.N2",
+   "src": "L010727.A3.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "∀ c. 조사연구사항(c) → 포함(d,c)",
+   "tgt": "조사ㆍ연구 항목",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3.N3",
+   "src": "L010727.A3.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "∀ c. 육성종목사항(c) → 포함(d,c)",
+   "tgt": "육성종목 지정·지원 항목",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3.N4",
+   "src": "L010727.A3.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "∀ c. 지도자교육사항(c) → 포함(d,c)",
+   "tgt": "지도자 교육·양성 항목",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3.N5",
+   "src": "L010727.A3.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "∀ c. 교류대회사항(c) → 포함(d,c)",
+   "tgt": "교류·대회 항목",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3.N6",
+   "src": "L010727.A3.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "∀ c. 재원운용사항(c) → 포함(d,c)",
+   "tgt": "재원 확보·운용 항목",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3.N7",
+   "src": "L010727.A3.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "∀ c. 방역관리사항(c) → 포함(d,c)",
+   "tgt": "방역 관리 항목",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3.N8",
+   "src": "L010727.A3.P2.I7"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "∀ c. 그밖의필요사항(c) → 포함(d,c)",
+   "tgt": "그 밖의 필요 사항 항목",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "대통령령 위임 사항 포함; 규칙판정 delegation 이므로 내용은 vocab 의 delegated 로만 표시",
+   "id": "A3.N9",
+   "src": "L010727.A3.P2.I8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "진흥목적(e)",
+   "act": "∃ e. 실태조사(e,x) ∧ 행위자(e,x)",
+   "tgt": "전통무예 실태조사",
+   "tgt_class": "act",
+   "obj": "전통무예 실태조사",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L010727.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "필요시(x)",
+   "act": "∃ e c. 자료요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 자료(c) ∧ 요청대상기관(y)",
+   "tgt": "관련 자료",
+   "tgt_class": "record",
+   "obj": "관련 자료",
+   "obj_class": "record",
+   "id": "A5.N2",
+   "src": "L010727.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "요청대상기관(y)",
+   "cond": "∃ e c. 자료요청(e) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 자료(c)",
+   "act": "∃ e. 자료제출(e) ∧ 행위자(e,y) ∧ 내용(e,c)",
+   "exempt": "특별사정(y)",
+   "tgt": "요청받은 자료",
+   "tgt_class": "record",
+   "obj": "관련 자료",
+   "obj_class": "record",
+   "note": "[병렬 2/2] 요청에 따라야 함; 면제는 특별한 사정",
+   "id": "A5.N3",
+   "src": "L010727.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "전통무예가치(y) ∧ 미래세대(y) ∧ 계승발전목적(e,y)",
+   "act": "∃ f. 지원사업(f,e) ∧ 행위자(f,x) ∧ 대상(f,y)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "전통무예",
+   "obj_class": "act",
+   "note": "permission 형태 지원 가능성; 사업 내용은 대통령령 위임",
+   "id": "A12.N1",
+   "src": "L010727.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "전통무예(t)",
+   "act": "전통무예진흥사업추진(x,e) ∧ 행위자(e,x) ∧ (대회개최(e) ∨ 지도자파견(e) ∨ 해외홍보(e))",
+   "tgt": "진흥 사업",
+   "tgt_class": "act",
+   "obj": "전통무예",
+   "obj_class": "act",
+   "note": "목적절 '진흥을 위하여'는 조건으로 넣지 않고 기록만 함; 전통무예(t)는 정의어 조건 표기용 (vars 에 없으므로 실제 Lean 에서는 cond 에서 제외 권장)",
+   "id": "A13.N1",
+   "src": "L010727.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ j. 제1항사업(j) ∧ 대상(e,j)",
+   "act": "사업위탁대행권한(x,e) ∧ 행위자(e,x) ∧ ∃ y. 관련기관단체(y) ∧ 상대방(e,y) ∧ 사업효율적추진(e)",
+   "tgt": "제1항 사업",
+   "tgt_class": "act",
+   "obj": "제1항 사업",
+   "obj_class": "act",
+   "note": "'관련기관단체' 는 대통령령 위임 개념; 위탁·대행 동사 구분은 N2 와 N3 에서 공통 권한으로 표현",
+   "id": "A13.N2",
+   "src": "L010727.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ j. 제1항사업(j) ∧ 대상(e,j)",
+   "act": "경비보조권한(x,e) ∧ 행위자(e,x) ∧ ∃ c. 경비(c) ∧ 내용(e,c) ∧ 예산범위내(e)",
+   "tgt": "경비의 전부 또는 일부",
+   "tgt_class": "money",
+   "obj": "제1항 사업",
+   "obj_class": "act",
+   "note": "예산범위내 는 vocab 에 없는 기호이므로 추가 선언 필요하나 여기서는 생략; 경비(c) 도 미선언",
+   "id": "A13.N3",
+   "src": "L010727.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "기본계획(c)",
+   "act": "∃ e c2. 시책수립시행(e,c2) ∧ 행위자(e,x) ∧ 내용(e,c2) ∧ 시책(c2)",
+   "tgt": "진흥 시책",
+   "tgt_class": "measure",
+   "obj": "전통무예",
+   "obj_class": "act",
+   "note": "주체는 국가 및 지방자치단체, 시책 시행도 같은 의무로 함께 포함된 원문 구조 — 여기서는 수립 의무만 본 슬롯에 둠",
+   "id": "A4.N1",
+   "src": "L010727.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 장려보호육성(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 전통무예활동(c)",
+   "tgt": "전통무예활동",
+   "tgt_class": "act",
+   "obj": "전통무예",
+   "obj_class": "act",
+   "note": "병렬 1/2: 목적·원칙 선언 성격",
+   "id": "A4.N2",
+   "src": "L010727.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 여건조성(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 여건(c)",
+   "tgt": "여건",
+   "tgt_class": "measure",
+   "obj": "전통무예활동",
+   "obj_class": "act",
+   "note": "병렬 2/2: 시설 설치·인력·조직 확보·예산 지원 등 여건 조성 의무",
+   "id": "A4.N3",
+   "src": "L010727.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "권한일부(c)",
+   "act": "∃ e. 권한위임(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,c)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "exempt": "⊥",
+   "note": "위임 상대는 특별시장·광역시장·도지사·특별자치시장·특별자치도지사 또는 시장·군수·구청장; 대통령령 바에 따름",
+   "id": "A14.N1",
+   "src": "L010727.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "전통무예진흥업무(c)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,c)",
+   "tgt": "전통무예진흥 업무 일부",
+   "tgt_class": "proceeding",
+   "obj": "전통무예진흥 업무",
+   "obj_class": "proceeding",
+   "exempt": "⊥",
+   "note": "위탁 상대는 관계 기관이나 단체; 대통령령 바에 따름",
+   "id": "A14.N2",
+   "src": "L010727.A14.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 실시(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ (자격검정(y) ∨ 연수(y))",
+   "tgt": "자격 검정 및 연수",
+   "tgt_class": "proceeding",
+   "obj": "전통무예지도자",
+   "obj_class": "person",
+   "exempt": "∃ e u. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,u) ∧ (전통무예단체(u) ∨ 고등교육학교(u) ∨ 체육단체(u))",
+   "note": "단서가 성립하면 장관이 직접 실시하지 않고 지정 기관이 실시하게 할 수 있음",
+   "id": "A11.N1",
+   "src": "L010727.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "f",
+    "e",
+    "c"
+   ],
+   "subject": "기관의장(f)",
+   "cond": "∃ g. 지정(g) ∧ 행위자(g,x) ∧ 대상(g,f) ∧ ∃ d. 실시(d) ∧ 행위자(d,f)",
+   "act": "∃ e. 비용부담(e) ∧ 행위자(e,f) ∧ ∃ p. 수검수강자(p) ∧ 상대방(e,p) ∧ ∃ a. 승인(a) ∧ 행위자(a,x) ∧ 대상(a,e) ∧ 비용(c) ∧ 대상(e,c)",
+   "tgt": "비용 일부",
+   "tgt_class": "money",
+   "obj": "자격 검정 및 연수 비용",
+   "obj_class": "money",
+   "note": "제1항 단서에 따라 지정된 기관의 장에 한함; 문화체육관광부장관의 승인을 전제",
+   "id": "A11.N2",
+   "src": "L010727.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "무예체계(x)",
+   "cond": "⊤",
+   "act": "전통무예(x)",
+   "tgt": "전통무예",
+   "tgt_class": "rule",
+   "obj": "전통무예",
+   "obj_class": "act",
+   "note": "정의 규범; 규칙판정 definition",
+   "id": "A2.N1",
+   "src": "L010727.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "⊤",
+   "act": "전통무예지도자(x)",
+   "tgt": "전통무예지도자",
+   "tgt_class": "person",
+   "obj": "전통무예지도자",
+   "obj_class": "person",
+   "note": "정의 규범; 규칙판정 definition",
+   "id": "A2.N2",
+   "src": "L010727.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "무예체계(x)",
+   "cond": "⊤",
+   "act": "전통무예육성종목(x)",
+   "tgt": "전통무예육성종목",
+   "tgt_class": "rule",
+   "obj": "전통무예육성종목",
+   "obj_class": "rule",
+   "note": "정의 규범; 규칙판정 definition",
+   "id": "A2.N3",
+   "src": "L010727.A2.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "필요한시책(c)",
+   "act": "∃ e. 시책강구(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 육성자질향상목적(c,c)",
+   "tgt": "필요한 시책",
+   "tgt_class": "measure",
+   "obj": "전통무예지도자",
+   "obj_class": "person",
+   "note": "전통무예지도자 육성·자질향상 시책 강구 의무",
+   "id": "A10.N1",
+   "src": "L010727.A10.P1"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

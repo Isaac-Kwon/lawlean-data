@@ -1,0 +1,130 @@
+# Label guide: presumption (…(으)로 추정한다, …한 것으로 추정한다), v1.1
+
+Each line is a clause with 추정. Say what is presumed and for whom it works: an evidential weight of a document, a default
+for an unknown fact or an unstated intent, a fact against or for a party in a liability or sanction setting. A few lines
+are no presumption at all but an estimate of a figure. `attached` is the verb or noun inside the presumed proposition and
+decides little. Read `common.md` once before the first packet.
+`actor`: the person whose act, state of mind, status or right is presumed (the infringer, the holder, the taxpayer, the
+party to the contract). If the presumed fact is about a thing, document, amount, date or event (a defect exists, goods
+were delivered, a paper is genuine), it is `none_or_thing`, whoever benefits. For `estimate_quantity`: who estimates.
+
+## Senses
+**A. Not a presumption**
+- `estimate_quantity`: a body or operator works out an unknown figure (loss, output, pupils, revenue, a price, a value that
+  cannot be measured) and then acts on it. Add `wrong_modality` to `script_error`; `clause_function` follows the position
+  of the clause (mostly `adverbial`, `condition` inside a 경우 head).
+  Cues: a bare quantity object + 을/를 추정하여, with no …것으로 / …(으)로 complement; the next verb uses the figure (감액, 계상,
+  기록, 조절); 방법에 따라, 자료에 근거하여.
+  Ex: h91feb60e39 "다음 연도의 정부배당수입을 추정하여"; ha0b4f99b50 "예상 생산량을 추정하여".
+  Not this sense: …한 것으로 추정하여 + tax consequence (증여받은 것으로 추정하여) is a real presumption; the joiner 하여 alone decides nothing.
+
+**B. Liability, sanction and fisc**
+- `damages_amount`: in a damages claim the amount of loss is presumed to be the infringer's profit or the result of a
+  stated subtraction.
+  Cues: 손해배상을 청구하는 경우; 이익액을 … 손해액으로; 배상할 금액은 … 뺀 금액으로 / 차액으로.
+  Ex: h33c89cdc4d "침해행위로 인하여 얻은 이익액을 … 손해액으로 추정한다"; h77bc7f5e3e "…을 뺀 금액으로 추정한다".
+- `fiscal_and_forfeiture_attribution`: in favour of the tax authority or the State, property or a transaction is
+  recharacterised, or an unknown fact is resolved against the payer of a tax, toll or charge: funds presumed gifted or
+  inherited, assets presumed crime proceeds, a price presumed unreasonable, the worst case presumed for a charge.
+  Cues: 증여받은 / 상속받은 것으로 추정하여; 범죄수익등으로, 불법수익으로, 상당한 개연성; 과세당국, 세무서장; 실지거래가액으로;
+  가장 먼 거리를 통행한 것으로; 불분명한 경우 … 취득한 것으로; tax, charge and confiscation statutes.
+  A purpose presumed for a tax (조세 회피 목적이 있는 것으로) is this sense, not the mental-state sense.
+  Ex: h933f7b7353 "상환자금을 그 채무자가 증여받은 것으로 추정하여"; h8ec8a3dd61 "불법수익으로 형성되었다고 볼만한 … 추정한다".
+- `exculpation_safe_harbor`: a person who followed a prescribed course or meets listed conditions is presumed free of intent
+  or gross negligence, in good faith, justified, compliant, or within an exemption.
+  Cues: 면책 요건을 충족한 것으로; 고의 또는 중과실에 의하지 않은 / 없는 것으로; 정당한 사유가 있는 것으로; 다음 각 호에 모두 해당.
+  Ex: hce4226487b "사전컨설팅 의견대로 업무를 처리한 경우에는 … 면책 요건을 충족한 것으로 추정한다"; h0dac554fda "고의 또는 중과실에 의하지 않은 것으로".
+- `adverse_mental_state_or_participation`: fault, knowledge or ignorance, improper purpose, agreement or assent is presumed
+  of a person from an event (an infringement, a publication, parallel conduct, minutes without objection), mostly against
+  that person.
+  Cues: 침해한 자는 … 과실이 있는 것으로; 안 / 알았던 / 알지 못한 것으로 (공고 전ㆍ후); 부정한 목적으로; …와 관련하여 공여한 것으로;
+  합의한 것으로 (joint conduct of businesses); 의사록에 이의 … 찬성한 것으로.
+  Ex: ha012dacffe "침해한 자는 … 과실이 있는 것으로 추정한다"; h2b01c500bd "이의를 한 기재가 의사록에 없는 자는 … 찬성한 것으로".
+  Tie-break with `exculpation_safe_harbor`: the base is the person's own compliance with a prescribed course or listed
+  conditions = safe harbor; any other base (publication, registration, silence) = this sense, whichever way it cuts.
+- `liability_or_causation_fact`: an outer fact that grounds or excludes liability, compensation or a remedial duty is
+  presumed once base facts are shown: defect, causation of harm, work-related illness, retaliation, use of a patented
+  process, where a flaw lies, when or in what state goods were lost or delivered.
+  Cues: 다음 각 호의 사실을 증명한 경우; …로 인하여 … 발생한 것으로; 상당한 개연성; 결함, 공무상 재해, 흠; 동일한 방법에 의하여;
+  carriage: 운송 중에 생긴 것으로, 항공운송 중인 것으로, 훼손 없이 인도된 것으로.
+  Ex: h0a702b734c "그 시설로 인하여 환경오염피해가 발생한 것으로 추정한다"; h011c385aaf "그 흠은 공용부분에 존재하는 것으로".
+  Neighbour `adverse_mental_state_or_participation`: a state of mind (fault, knowledge, purpose) = mental; an outer fact = this sense.
+
+**C. Evidence and defaults**
+- `document_and_title_evidence`: an outward sign is given evidential weight: a document, register or list entry,
+  certificate, signature or possession. The paper is genuine or unchanged, its holder or the person named is the right
+  holder, the goods or contract are as written, the possessor possesses lawfully and in good faith.
+  Cues: subject is a document, register, certificate or 점유자; 기재된 대로, 적힌 대로; …에 기재된(한) N은 …(으)로 추정한다;
+  진정한 것으로, 적법한 소지인으로; 변경되지 아니하였다고; an unanswered written notice taken as the agreed content
+  (회신을 발송하지 아니한 경우 … 통지한 내용대로 … 있었던 것으로).
+  Ex: h64ee5ac39a "사문서는 … 서명이나 날인 … 이 있는 때에는 진정한 것으로 추정한다"; h8f9aafe66e "주권의 점유자는 이를 적법한 소지인으로".
+- `party_intent_default`: interpretive default for a contract, transfer, declaration, act or statement: what the parties or
+  a party are taken to have agreed, consented to, included or meant when nothing was said, and as what legal kind a term
+  or act is read (위약금의 약정은 손해배상액의 예정으로; 상인의 행위는 영업을 위하여 하는 것으로; …을 대신하여 작성한 것으로).
+  Cues: 특약이 없으면, 정하지 아니한 때; 동의한, 허락한, 포함되지 아니한, …으로 정한 것으로; 기한은 채무자의 이익을 위한 것으로.
+  Ex: hc3588a4dfd "지급지의 통화로 정한 것으로 추정한다"; hf517ddf78b "권리는 포함되지 아니한 것으로 추정한다".
+- `legal_qualification_threshold`: a legal status that switches on a regime is presumed from an indicator: market dominance
+  or restraint of competition from shares, inability to pay from suspension of payments or foreign proceedings, total
+  loss, agency authority, materiality of a fact, anonymised data after review.
+  Cues: the complement is a legal concept, not a raw fact (시장지배적사업자로, 경쟁을 실질적으로 제한하는 것으로, 전손으로, 중요한
+  사항으로); thresholds in 각 호. Not a contract term or act read as a legal kind (that is `party_intent_default`).
+  Ex: hbe73e103d8 "시장점유율이 … 해당하는 사업자 … 는 시장지배적사업자로 추정한다"; h539ca4438a "지급을 정지한 때에는 지급을 할 수 없는 것으로".
+- `default_fact_when_unknown`: where an objective fact cannot be established the law supplies one: equal shares,
+  co-ownership, date or order of an act, time of receipt, continuity, parentage, death and time of death. Residual sense.
+  Cues: 분명하지 아니하면, 알 수 없으면, 확인하기 곤란한; 균등한, 공유로, 동시에; 생사 … 사망한 것으로; no adverse party.
+  Ex: hfed7c0d272 "공유자의 지분은 균등한 것으로 추정한다"; h68555b6963 "동시에 사망한 것으로 추정한다".
+  Tie-break with `party_intent_default`: the content of an agreement or statement = intent; a date, order, share, identity or
+  survival = default fact.
+  Tie-break with `document_and_title_evidence`: the base fact is a paper, entry, signature or possession = document.
+
+**D. Rest**: `other` (seen: he3f4ca9af8, a substance must be treated as hazardous until shown otherwise: a precaution rule),
+`not_this_modality`, `unclear`.
+
+## Precedence (first that fits wins)
+1. `estimate_quantity`
+2. `damages_amount`
+3. `fiscal_and_forfeiture_attribution`
+4. `exculpation_safe_harbor`
+5. `adverse_mental_state_or_participation`
+6. `liability_or_causation_fact`
+7. `document_and_title_evidence`
+8. `party_intent_default`
+9. `legal_qualification_threshold`
+10. `default_fact_when_unknown`
+11. `other`, `not_this_modality`, `unclear`
+
+## Fields for every line (the same in all seven guides; full text in `common.md`)
+Judge from `sentence` and `clause`. Script fields are hints only: `role=condition/coordinated` is often wrong,
+`attached_quality` is unreliable, `subject` is often empty; noun + 하다 in `attached` (서면 하다, 3년 하다) is an artifact but a real cue.
+- `sense`: one name from this guide. `other` = readable, of this modality, fits nothing (say what in `note`);
+  `not_this_modality` = the ending is not this modality (name the true one in `note`); `unclear` = cannot be read.
+- `actor`: who the labelled predicate is about. No subject written: infer only when the sentence names the actor elsewhere
+  or the act belongs to one type only (허가, 부과, 재판); else `none_or_thing`. A thing as subject stays `none_or_thing`. One of
+  `state_or_public_body` (State, local government, agency or its head, committee, public corporation, school or its head) |
+  `official_or_office_holder` (공무원, 위원, 위원장, 검사, 교원, 임직원 of a public body) | `court` (법원, 재판장, 법원사무관등, 등기관) |
+  `regulated_status_holder` (licence, registration, designation, or body made by statute: …업자, 허가받은 자, 사업시행자, 보험회사, 조합, 협회) |
+  `private_person_or_business` (누구든지, applicant, owner, worker, 사업주, 수급인, 원사업자, 노동조합, company, …하려는 자) |
+  `none_or_thing` (a thing, amount, period, document, provision, right; no actor) | `mixed` (two or more types named together).
+- `clause_function`: `rule` (final operative clause, or a 하며/하고/하되 clause coordinated with another rule) |
+  `condition` (inside a 경우/때/자/것/면 head, a relative clause on any noun, or a ground item of a penalty list) |
+  `adverbial` ("without X", means or manner of the main predicate) | `embedded` (definition, quote, heading, content clause, descriptive list item).
+- `script_error`: list from `wrong_modality`; `wrong_role` (role assertion or coordinated on a clause that is not `rule`, or role
+  condition on a `rule`); `bad_attached` (`attached` is not the word the ending attaches to; noun + 하다 and short stems are no
+  errors); `bad_cut` (`clause` opens with a dangling fragment such as 있는, 되는, 자는, 또는, 및, 항, or inside a parenthesis or
+  quote, or spans two sentences; lost modifiers or a lost subject are no errors); `bad_proviso` (`proviso` is set but the
+  clause is not in a 다만 sentence, or the reverse). Nothing wrong: `["none"]`.
+- `note`: at most 15 words, only when useful; else `""`.
+
+## Output
+Write `labels/<packet>.labels.jsonl`: one JSON per input line, same order, nothing else:
+`{"pid":"<pid>","sense":"<sense>","actor":"<actor>","clause_function":"<function>","script_error":["none"],"note":""}`
+No web, no other files, no script that assigns labels; judge each line alone.
+Presumption packets: a real presumption joined by 하고 or 하여 to the next clause is `clause_function` = rule.
+
+## Changes
+From open coding (v2): the ten senses are kept, with a precedence order; `liability_fact_for_claimant` renamed
+`liability_or_causation_fact`; possession is a base fact of the document sense; `estimate_quantity` marked `wrong_modality`.
+v1.1 (after the pilot): actor rule; `party_intent_default` now precedes `legal_qualification_threshold` and takes a term or
+act read as a legal kind; favourable mental states without a prescribed course go to the mental-state sense (good faith
+of a possessor to the document sense); unknown facts resolved against a payer = fiscal; agreement between businesses =
+mental-state sense; carriage facts (when lost, delivered intact) = liability fact.

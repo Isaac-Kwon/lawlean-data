@@ -1,0 +1,3944 @@
+{
+ "law": "L001866",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "공사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001866.A29",
+   "gloss": "x 는 이 법에 따른 한국지역난방공사",
+   "params": [
+    "x"
+   ],
+   "def": "한국지역난방공사(x)"
+  },
+  {
+   "name": "한국지역난방공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A29",
+   "gloss": "x 는 한국지역난방공사"
+  },
+  {
+   "name": "명칭",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A34",
+   "gloss": "명칭 n 은 기관 x 가 쓰는 이름 또는 표지"
+  },
+  {
+   "name": "유사명칭",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A34",
+   "gloss": "명칭 n 은 한국지역난방공사 또는 그 이름과 유사하다"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "공급시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A2.I6",
+   "gloss": "x 는 집단에너지의 생산·수송·분배를 위한 사업자 관리 시설"
+  },
+  {
+   "name": "사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A2.I3",
+   "gloss": "x 는 제9조에 따라 사업 허가를 받은 자"
+  },
+  {
+   "name": "설치공사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A23.P1",
+   "gloss": "e 는 시설 x 의 설치공사 또는 변경공사"
+  },
+  {
+   "name": "공정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A23.P1",
+   "gloss": "c 는 공사 e 의 공정 단위"
+  },
+  {
+   "name": "검사합격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A23.P1",
+   "gloss": "e 는 공정 c 에 대한 장관의 검사 합격"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A23.P1",
+   "gloss": "e 는 시설 x 를 사용하는 행위"
+  },
+  {
+   "name": "자체검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A23.P1",
+   "gloss": "e 는 시설 x 에 대한 사업자의 자체검사"
+  },
+  {
+   "name": "자체검사대상",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001866.A23.P1",
+   "instrument": "기후에너지환경부령",
+   "what": "자체검사 후 사용할 수 있는 공급시설의 범위"
+  },
+  {
+   "name": "임시사용허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A23.P2",
+   "gloss": "e 는 시설 x 를 임시로 사용하게 하는 장관의 허용 행위"
+  },
+  {
+   "name": "안전지장없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001866.A23.P2",
+   "phrase": "안전에 지장이 없고"
+  },
+  {
+   "name": "임시사용필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001866.A23.P2",
+   "phrase": "공급시설을 임시로 사용할 필요가 있다고 인정할 때"
+  },
+  {
+   "name": "정기검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A23.P3",
+   "gloss": "e 는 공급시설 x 에 대한 정기 검사"
+  },
+  {
+   "name": "검사증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A23.P4",
+   "gloss": "x 는 검사 유효기간이 적힌 검사증"
+  },
+  {
+   "name": "검사증발급",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001866.A23.P4",
+   "gloss": "e 는 장관이 사업자 y 에게 검사증 c 를 발급하는 행위"
+  },
+  {
+   "name": "자체검사기록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A23.P5",
+   "gloss": "x 는 자체검사 기록"
+  },
+  {
+   "name": "기록제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A23.P5",
+   "gloss": "e 는 사업자가 장관에게 기록 c 를 제출하는 행위"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001866.A23.P4",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "제출기한부령",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001866.A23.P5",
+   "instrument": "기후에너지환경부령",
+   "what": "자체검사 기록 제출 방법·절차"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001866.A3.P1",
+   "gloss": "x 는 집단에너지공급기본계획",
+   "params": [
+    "x"
+   ],
+   "def": "문서(x)"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A3.P1",
+   "gloss": "x 는 문서로 된 계획 자료"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A3.P1",
+   "gloss": "사건 e 에서 x 가 y 를 세움"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A3.P1",
+   "gloss": "사건 e 에서 x 가 y 를 공개함"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A3.P1",
+   "gloss": "사건 e 에서 x 가 y 를 고침"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A3.P2",
+   "gloss": "x 에 y 항목이 들어 있음"
+  },
+  {
+   "name": "중장기계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A3.P2.I1",
+   "gloss": "x 는 집단에너지 공급에 관한 중장기계획"
+  },
+  {
+   "name": "공급대상기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A3.P2.I2",
+   "gloss": "x 는 집단에너지 공급의 대상 및 기준"
+  },
+  {
+   "name": "에너지절약목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A3.P2.I3",
+   "gloss": "x 는 에너지 절약목표"
+  },
+  {
+   "name": "감축목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A3.P2.I3",
+   "gloss": "x 는 대기오염물질 배출량 감소목표 또는 온실가스 감축목표"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A3.P2.I4",
+   "gloss": "x 는 집단에너지 공급에 필요하다고 인정하는 사항"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A3.P3",
+   "gloss": "사건 e 에서 x 가 y 와 미리 협의함"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001866.A3.P1",
+   "instrument": "대통령령",
+   "what": "기본계획 수립·공고의 방법과 절차"
+  },
+  {
+   "name": "5년마다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A3.P1",
+   "gloss": "기간 기준 5년 주기"
+  },
+  {
+   "name": "대기오염물질",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001866.A3.P2.I3",
+   "see": "대기환경보전법 L001773.A2.I1"
+  },
+  {
+   "name": "온실가스",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001866.A3.P2.I3",
+   "see": "대기환경보전법 L001773.A2.I3"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "사용자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용 y 의 사용자"
+  },
+  {
+   "name": "허가받은공급구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A16.P1",
+   "gloss": "x 는 사업자가 허가받은 공급구역"
+  },
+  {
+   "name": "공급구역내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A16.P1",
+   "gloss": "y 는 공급구역 x 안에 있다"
+  },
+  {
+   "name": "공급거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A16.P1",
+   "gloss": "사건 e 에서 공급을 거부한다"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001866.A16.P1",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "수급계약체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A16.P2",
+   "gloss": "열생산자 x 가 사업자 y 와 제19조 수급계약을 체결했다"
+  },
+  {
+   "name": "열공급거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A16.P2",
+   "gloss": "사건 e 에서 열 공급을 거부한다"
+  },
+  {
+   "name": "공급대상지역내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A16.P3",
+   "gloss": "y 는 공급대상지역 x 안에 있다"
+  },
+  {
+   "name": "직접열공급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A16.P3",
+   "gloss": "사건 e 에서 열을 직접 공급한다"
+  },
+  {
+   "name": "기술기준정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A21",
+   "gloss": "x 가 사건 e 로 기술기준을 정한다"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A21",
+   "gloss": "x 가 사건 e 로 고시한다"
+  },
+  {
+   "name": "집단에너지시설",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001866.A2.I5",
+   "gloss": "집단에너지의 생산ㆍ수송ㆍ분배 또는 사용을 위한 시설로서 공급시설과 사용시설"
+  },
+  {
+   "name": "기후에너지환경부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A21",
+   "gloss": "기후에너지환경부장관 직위"
+  },
+  {
+   "name": "기술기준",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001866.A21",
+   "gloss": "집단에너지시설의 설치 및 운용에 필요한 기술기준"
+  },
+  {
+   "name": "기술기준변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A21",
+   "gloss": "사건 e 로 기술기준을 변경한다"
+  },
+  {
+   "name": "설치운용필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한",
+   "src": "L001866.A21",
+   "gloss": "집단에너지시설의 설치 및 운용에 필요한 (불확정)"
+  },
+  {
+   "name": "검사요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A52",
+   "gloss": "x 는 제23조에 따라 검사를 받으려는 자"
+  },
+  {
+   "name": "수수료납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A52",
+   "gloss": "x 가 사건 e 로 수수료를 낸다"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "주주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A331",
+   "gloss": "x 는 회사 y 의 주주"
+  },
+  {
+   "name": "의결권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A369",
+   "gloss": "x 는 주주 y 의 의결권"
+  },
+  {
+   "name": "동일인",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001866.A32_2.P1",
+   "gloss": "x 는 주주 1명 및 대통령령으로 정하는 특수관계에 있는 자",
+   "params": [
+    "x"
+   ],
+   "def": "주주(x) ∨ ∃ y. 주주(y) ∧ 특수관계(x,y)"
+  },
+  {
+   "name": "특수관계",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001866.A32_2.P1",
+   "instrument": "대통령령",
+   "what": "주주 1명과 특수관계에 있는 자의 범위"
+  },
+  {
+   "name": "발행주식총수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A32_2.P1",
+   "gloss": "x 는 공사의 의결권 있는 발행주식 총수"
+  },
+  {
+   "name": "비율",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A32_2.P1",
+   "gloss": "c 는 정관으로 정한 의결권 있는 발행주식총수 대비 비율 한도"
+  },
+  {
+   "name": "한도초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A32_2.P2",
+   "gloss": "주식 s 는 제1항 한도를 초과하는 주식이다"
+  },
+  {
+   "name": "사실상지배",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A32_2.P1",
+   "gloss": "x 가 주식 s 를 사실상 지배한다"
+  },
+  {
+   "name": "처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A32_2.P2",
+   "gloss": "x 가 주식 s 를 처분한다"
+  },
+  {
+   "name": "의결권행사범위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A32_2.P2",
+   "gloss": "주식 s 의 의결권 행사 범위가 제1항 한도로 제한된다"
+  },
+  {
+   "name": "시정명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A32_2.P3",
+   "gloss": "e 는 기후에너지환경부장관이 동일인 x 에게 시정을 명하는 처분이다"
+  },
+  {
+   "name": "실질소유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A32_2.P4",
+   "gloss": "x 가 주식 s 를 명의와 무관하게 실질적으로 소유한다"
+  },
+  {
+   "name": "사업자체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A41.P1",
+   "gloss": "x 는 공사가 한다고 선언된 집단에너지 관련 사업 유형"
+  },
+  {
+   "name": "공사사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A41.P1",
+   "gloss": "e 는 공사 x 가 수행하는 사업"
+  },
+  {
+   "name": "국외사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A41.P2",
+   "gloss": "e 는 공사 x 가 국외에서 제1항 각 호 사업을 수행하는 사건"
+  },
+  {
+   "name": "하위법령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001866.A41.P3",
+   "instrument": "대통령령",
+   "what": "연구 및 기술개발에 대한 투자 또는 출연의 범위와 대상기관, 그 밖에 필요한 사항"
+  },
+  {
+   "name": "주주총회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A361",
+   "gloss": "x 는 회사 y 의 주주총회"
+  },
+  {
+   "name": "자본금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A451",
+   "gloss": "x 는 회사 y 의 자본금"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "사업연도결산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P1",
+   "gloss": "e 는 사업연도 a 의 결산"
+  },
+  {
+   "name": "이익발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A42.P1",
+   "gloss": "결산 e 에서 이익이 생김"
+  },
+  {
+   "name": "손실발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A42.P2",
+   "gloss": "결산 e 에서 손실이 생김"
+  },
+  {
+   "name": "처리순서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P1.I1",
+   "gloss": "처리 e 에서 항목 c 가 순서 n 에 해당"
+  },
+  {
+   "name": "이월손실보전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P1.I1",
+   "gloss": "사건 e 가 이월손실금의 보전"
+  },
+  {
+   "name": "이익준비금적립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P1.I2",
+   "gloss": "사건 e 가 이익준비금으로의 적립"
+  },
+  {
+   "name": "사업확장적립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P1.I3",
+   "gloss": "사건 e 가 사업확장 적립금으로의 적립"
+  },
+  {
+   "name": "주주배당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P1.I4",
+   "gloss": "사건 e 가 주주에 대한 배당"
+  },
+  {
+   "name": "이월이익잉여금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P1.I5",
+   "gloss": "사건 e 가 이월 이익잉여금"
+  },
+  {
+   "name": "보전",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001866.A42.P2",
+   "gloss": "사건 e 가 손실을 적립금·준비금으로 보전"
+  },
+  {
+   "name": "이월",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P2",
+   "gloss": "사건 e 가 남은 손실액을 다음 사업연도로 이월"
+  },
+  {
+   "name": "전입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P3",
+   "gloss": "사건 e 가 이익준비금을 자본금으로 전입"
+  },
+  {
+   "name": "이익준비금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A42.P1.I2",
+   "gloss": "x 는 이익준비금"
+  },
+  {
+   "name": "사업확장적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A42.P1.I3",
+   "gloss": "x 는 사업확장 적립금"
+  },
+  {
+   "name": "주주총회의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A42.P1",
+   "gloss": "사건 e 가 주주총회 의결을 거침"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "이익준비금의 자본금 전입 방법",
+   "src": "L001866.A42.P3"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "공공용토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A45",
+   "gloss": "x 는 도로·교량·하수구·하천·제방 등 공공용 토지"
+  },
+  {
+   "name": "공급시설설치필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A45.P1",
+   "gloss": "사업자 x 가 토지 i 의 지상·지하에 공급시설을 설치할 필요가 있다"
+  },
+  {
+   "name": "관리자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A45.P2",
+   "gloss": "x 는 토지 i 의 관리자"
+  },
+  {
+   "name": "효용방해안함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A45.P1",
+   "gloss": "사용 e 가 토지 i 의 효용을 방해하지 아니한다"
+  },
+  {
+   "name": "사용허가",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001866.A45.P1",
+   "gloss": "관리자 y 가 사업자 x 에게 토지 i 사용을 허가한다 (사건 a)"
+  },
+  {
+   "name": "사용거부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001866.A45.P2",
+   "gloss": "관리자 x 가 사업자 y 의 제1항 사용 요청을 거부하는 사건 e"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "분산형전원공급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A1",
+   "gloss": "x 는 분산형전원으로서의 집단에너지공급"
+  },
+  {
+   "name": "집단에너지사업운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A1",
+   "gloss": "x 는 합리적으로 운영되는 집단에너지사업"
+  },
+  {
+   "name": "집단에너지시설안전사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A1",
+   "gloss": "x 는 집단에너지시설의 설치·운용 및 안전에 관한 사항"
+  },
+  {
+   "name": "기후변화대응",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A1",
+   "gloss": "x 는 기후변화에 관한 국제연합 기본협약에 대한 능동적 대응"
+  },
+  {
+   "name": "에너지절약편익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A1",
+   "gloss": "x 는 에너지 절약과 국민생활의 편익증진"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A11.P1",
+   "gloss": "사건 e 로 설치 행위가 이루어짐, 대상은 공급시설"
+  },
+  {
+   "name": "개시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A11.P1",
+   "gloss": "사건 e 로 사업 개시 행위가 이루어짐"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A2.I2",
+   "gloss": "x 는 집단에너지 공급 사업"
+  },
+  {
+   "name": "정하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A11.P1",
+   "gloss": "사건 e 로 기간 등을 정함"
+  },
+  {
+   "name": "연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A11.P2",
+   "gloss": "사건 e 로 기간 연장이 이루어짐"
+  },
+  {
+   "name": "연장신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A11.P2",
+   "gloss": "사건 e 로 기간 연장 신청이 이루어짐"
+  },
+  {
+   "name": "구역별",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A11.P1",
+   "gloss": "x 는 공급구역별 또는 공급시설별 구분"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "주식회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A170",
+   "gloss": "x 는 주식회사"
+  },
+  {
+   "name": "사업연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A20_2.P1",
+   "gloss": "x 는 사업자의 사업연도(매년 1월 1일부터 12월 31일까지)"
+  },
+  {
+   "name": "회계처리기준적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A20_2.P2",
+   "gloss": "사업자 x 의 회계에 금융위원회가 정한 회계처리기준이 적용됨 (y 는 기준)"
+  },
+  {
+   "name": "회계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A20_2.P3",
+   "gloss": "c 는 사업자 x 의 회계 (사업 구분 대상)"
+  },
+  {
+   "name": "다른사업운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A20_2.P3",
+   "gloss": "x 가 제2조제2호에 따른 사업 외의 사업을 y 와 함께 운영함"
+  },
+  {
+   "name": "기술기준준수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A21",
+   "gloss": "x 는 집단에너지시설 i 를 기술기준에 맞도록 한 상태이다"
+  },
+  {
+   "name": "기술기준부적합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A26.P1",
+   "gloss": "i 는 기술기준에 맞지 아니하는 집단에너지시설이다"
+  },
+  {
+   "name": "개선교체",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A26.P1",
+   "gloss": "사건 e 는 시설 i 의 개선 또는 교체를 대상으로 한다"
+  },
+  {
+   "name": "공중위해",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공중의 위해",
+   "src": "L001866.A26.P2",
+   "gloss": "k 는 공중의 위해 상황이다"
+  },
+  {
+   "name": "긴급조치필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "긴급히 조치할 필요가 있다고 인정할 때",
+   "src": "L001866.A26.P2",
+   "gloss": "기관 x 가 상황 k 에 대해 긴급 조치 필요를 인정한다"
+  },
+  {
+   "name": "사용정지제한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A26.P2",
+   "gloss": "사건 e 는 시설 i 의 사용정지 또는 사용제한을 대상으로 한다"
+  },
+  {
+   "name": "공급중지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A26.P2",
+   "gloss": "사건 e 는 집단에너지 공급의 중지를 대상으로 한다"
+  },
+  {
+   "name": "명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A26.P2",
+   "gloss": "사건 e 는 명령 행위이다"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "사채",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A469",
+   "gloss": "x 는 회사 y 의 사채"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "정관기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A31",
+   "gloss": "c 는 법인 x 의 정관에 기재되어야 하는 사항"
+  },
+  {
+   "name": "인가",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001866.A31",
+   "gloss": "기관 b 가 사건 e 로 대상 c 를 인가함"
+  },
+  {
+   "name": "자본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A33.P1",
+   "gloss": "x 는 공사의 자본(주식으로 분할되는 자본)"
+  },
+  {
+   "name": "분할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A33.P1",
+   "gloss": "e 는 자본 x 를 주식 y 로 분할하는 사건"
+  },
+  {
+   "name": "정관으로정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001866.A33.P2",
+   "instrument": "정관",
+   "what": "발행 주식의 종류, 1주 금액, 발행 시기·총수, 주금 납입 등 기타 필요한 사항"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A35.P1",
+   "gloss": "x 는 공사의 임원이다"
+  },
+  {
+   "name": "사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A35.P1",
+   "gloss": "x 는 공사의 사장이다"
+  },
+  {
+   "name": "상임이사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A35.P2",
+   "gloss": "x 는 상임이사이다"
+  },
+  {
+   "name": "비상임이사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A35.P2",
+   "gloss": "x 는 비상임이사이다"
+  },
+  {
+   "name": "이사정수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A35.P2",
+   "gloss": "x 는 이사정수이다"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A35.P3",
+   "gloss": "x 의 임기는 y 이다"
+  },
+  {
+   "name": "연임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A35.P3",
+   "gloss": "x 는 y 를 단위로 연임할 수 있다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A39",
+   "gloss": "x 는 y 를 대리인으로 선임한다 (사건 아님, 개체 간 관계)"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A39",
+   "gloss": "x 는 공사의 직원"
+  },
+  {
+   "name": "업무행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A39",
+   "gloss": "x 는 공사의 업무에 관한 재판상 또는 재판 외의 행위"
+  },
+  {
+   "name": "행위권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A39",
+   "gloss": "x 는 y (업무행위) 를 할 수 있는 권한을 가진다"
+  },
+  {
+   "name": "정관정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001866.A39",
+   "instrument": "정관",
+   "what": "대리인 선임의 방법·절차"
+  },
+  {
+   "name": "지도감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A43",
+   "gloss": "x 가 대상 업무 y 를 지도ㆍ감독한다"
+  },
+  {
+   "name": "경영목표달성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A43",
+   "gloss": "사건 e 가 공사의 경영목표 달성을 위한 것이다"
+  },
+  {
+   "name": "감독업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A43.I1",
+   "gloss": "y 는 집단에너지의 생산ㆍ수송ㆍ분배 업무이다"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A44",
+   "gloss": "y 는 x 에 준용되는 규정이다"
+  },
+  {
+   "name": "주식회사규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A44",
+   "gloss": "x 는 상법 중 주식회사에 관한 규정이다"
+  },
+  {
+   "name": "제292조",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A44",
+   "gloss": "x 는 상법 제292조이다"
+  },
+  {
+   "name": "공사규정외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A44",
+   "gloss": "x 는 이 법 또는 공공기관의 운영에 관한 법률에서 규정한 사항이다"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 를 사실상 지배한다"
+  },
+  {
+   "name": "점유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 의 점유자"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "공급시설사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A46.P1",
+   "gloss": "x 는 집단에너지 공급시설"
+  },
+  {
+   "name": "토지등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A46.P1",
+   "gloss": "타인의 토지 또는 그에 정착한 건물이나 그 밖의 물건"
+  },
+  {
+   "name": "식물등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A46.P1",
+   "gloss": "타인의 식물이나 그 밖의 장애물"
+  },
+  {
+   "name": "수용사용가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A46.P1",
+   "gloss": "x 가 토지등 y 를 수용 또는 사용할 수 있음"
+  },
+  {
+   "name": "제거변경가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A46.P1",
+   "gloss": "x 가 식물등 y 를 변경 또는 제거할 수 있음"
+  },
+  {
+   "name": "일시사용가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A46.P3",
+   "gloss": "x 가 토지등 y 를 일시사용할 수 있음"
+  },
+  {
+   "name": "긴급사태",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001866.A46.P3.I1",
+   "phrase": "천재지변이나 그 밖의 긴급한 사태"
+  },
+  {
+   "name": "손괴우려",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001866.A46.P3.I1",
+   "phrase": "공급시설이 손괴되거나 손괴될 우려"
+  },
+  {
+   "name": "재해우려",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001866.A46.P3.I2",
+   "phrase": "누수 또는 그 밖의 재해가 일어날 우려가 있다고 인정"
+  },
+  {
+   "name": "주거용사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A46.P3",
+   "gloss": "토지등이 주거용으로 사용되고 있음"
+  },
+  {
+   "name": "사용협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A46.P3",
+   "gloss": "x 가 y 의 거주자와 사용일시 및 기간에 관해 미리 협의함"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A46.P4",
+   "gloss": "x 가 y 에게 사실을 알림"
+  },
+  {
+   "name": "손실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A46.P5",
+   "gloss": "사사업자 x 의 행위로 y 에게 손실이 발생"
+  },
+  {
+   "name": "공익사업준용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009295.A2.I2",
+   "see": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률"
+  },
+  {
+   "name": "공익사업보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A46.P5",
+   "gloss": "x 가 y 의 손실을 보상"
+  },
+  {
+   "name": "공사계획승인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A22",
+   "gloss": "x 는 제22조에 따라 승인된 공사계획"
+  },
+  {
+   "name": "협의성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A47",
+   "gloss": "x 는 수용·사용에 관해 협의가 성립된 상태"
+  },
+  {
+   "name": "재결신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A47",
+   "gloss": "사건 e 는 개체 x 에 관한 토지등의 수용·사용 재결신청"
+  },
+  {
+   "name": "사업개시기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A11",
+   "gloss": "x 는 y 에 대해 제11조에 따라 정해진 사업 개시기간"
+  },
+  {
+   "name": "사업인정고시",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009295.A23.P1",
+   "gloss": "사업인정의 고시(공익사업법 제22조제1항)"
+  },
+  {
+   "name": "재결신청기한",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L009295.A23.P1",
+   "gloss": "공익사업법 제23조제1항·제28조제1항에 따른 재결신청 기한"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "사업영위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A9.P1",
+   "gloss": "x 가 사업 i 를 영위한다"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A9.P1",
+   "gloss": "x 가 행위 i 에 대해 기후에너지환경부장관의 허가를 받았다"
+  },
+  {
+   "name": "변경허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A9.P1",
+   "gloss": "x 가 허가받은 사항 i 에 대해 변경허가를 받았다"
+  },
+  {
+   "name": "사업휴폐업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A14.P1",
+   "gloss": "x 가 사업 i 의 전부 또는 일부를 휴업하거나 폐업한다"
+  },
+  {
+   "name": "허가취소처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A15.P1",
+   "gloss": "장관이 x 의 허가를 취소하거나 사업정지를 명한 처분 i"
+  },
+  {
+   "name": "집단에너지명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A26.P2",
+   "gloss": "명령 i 가 x 에게 내려졌다(시설 개선·교체·사용정지·제한 또는 공급중지)"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A55",
+   "gloss": "x 가 처분·명령 i 를 위반했다"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "한국에너지공단임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A61",
+   "gloss": "x 는 제53조에 따라 위탁받은 업무에 종사하는 한국에너지공단의 임직원"
+  },
+  {
+   "name": "위탁업무종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A61",
+   "gloss": "x 가 기관 b 의 위탁업무(제53조)에 종사한다"
+  },
+  {
+   "name": "위탁기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A53",
+   "gloss": "b 는 「에너지이용 합리화법」에 따른 한국에너지공단 (제53조 위탁 대상)"
+  },
+  {
+   "name": "계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A4",
+   "gloss": "x 는 주택건설사업·택지개발사업·산업단지개발사업 등 개발사업에 관한 계획"
+  },
+  {
+   "name": "개발사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A4",
+   "gloss": "x 는 주택건설사업, 택지개발사업, 산업단지개발사업, 그 밖에 대통령령으로 정하는 사업"
+  },
+  {
+   "name": "공급타당성",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001866.A4",
+   "phrase": "집단에너지의 공급 타당성에 관한 협의"
+  },
+  {
+   "name": "중앙행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A4",
+   "gloss": "x 는 중앙행정기관"
+  },
+  {
+   "name": "공기업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001866.A4",
+   "see": "L010375.A5"
+  },
+  {
+   "name": "공공단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A4",
+   "gloss": "x 는 공공단체"
+  },
+  {
+   "name": "공공단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A4",
+   "gloss": "x 는 중앙행정기관·지방자치단체·공기업·공공단체의 장"
+  },
+  {
+   "name": "협의방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001866.A4",
+   "instrument": "기후에너지환경부령",
+   "what": "협의 방법·절차"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "승인받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A22.P1",
+   "gloss": "x 가 사건 e 로 y(공사계획)에 대해 기관의 승인을 받다"
+  },
+  {
+   "name": "공사계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A22.P1",
+   "gloss": "x 는 공급시설 설치·변경공사의 계획"
+  },
+  {
+   "name": "기간내",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001866.A22.P1",
+   "phrase": "기후에너지환경부장관이 정하는 기간 내에",
+   "gloss": "사건 e 가 기관이 정한 기간 안에 이루어짐"
+  },
+  {
+   "name": "산업안전보건법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A22.P1",
+   "gloss": "x 가 「산업안전보건법」 제42조·제43조가 정하는 경우에 해당함(예외)"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A22.P2",
+   "gloss": "x 가 사건 e 로 y 에게 신고하다"
+  },
+  {
+   "name": "경미공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A22.P2",
+   "gloss": "x 는 기후에너지환경부령으로 정한 경미한 공사"
+  },
+  {
+   "name": "재해복구공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A22.P2",
+   "gloss": "x 는 재해복구공사 또는 긴급하게 할 필요가 있는 공사"
+  },
+  {
+   "name": "허가내용부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A22.P3.I1",
+   "gloss": "공사계획 x 가 제9조에 따른 허가 또는 변경허가 내용에 부합한다"
+  },
+  {
+   "name": "기술기준부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A22.P3.I2",
+   "gloss": "공급시설 x 가 기술기준에 맞다"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A22.P4",
+   "gloss": "규정 y 를 제1항 기간 연장에 준용한다"
+  },
+  {
+   "name": "절차위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001866.A22.P5",
+   "instrument": "기후에너지환경부령",
+   "what": "승인·신고의 절차와 그 밖의 필요한 사항"
+  },
+  {
+   "name": "공사위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001866.A22.P1",
+   "instrument": "기후에너지환경부령",
+   "what": "승인 대상이 되는 공사의 범위"
+  },
+  {
+   "name": "신고위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001866.A22.P2",
+   "instrument": "기후에너지환경부령",
+   "what": "경미한 공사 범위 및 신고 방법"
+  },
+  {
+   "name": "집단에너지생산시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A2.I6",
+   "gloss": "x 는 집단에너지의 생산·수송·분배를 위한 시설"
+  },
+  {
+   "name": "사업자관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A2.I6",
+   "gloss": "x 는 사업자의 관리에 속한다"
+  },
+  {
+   "name": "사업허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A9.P1",
+   "gloss": "e 는 공급구역별 사업 허가"
+  },
+  {
+   "name": "허가받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A9.P1",
+   "gloss": "x 가 y 의 허가를 받다"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A2.I6",
+   "gloss": "x 가 y 를 관리한다"
+  },
+  {
+   "name": "검증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A364",
+   "gloss": "x 는 검증"
+  },
+  {
+   "name": "점검",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A25.P1",
+   "gloss": "x 가 사건 e 에서 사용시설 i 를 점검한다"
+  },
+  {
+   "name": "사용시설",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001866.A2.I7",
+   "params": [
+    "x"
+   ],
+   "def": "∃ b. 집단에너지(b) ∧ 사용을위한시설(x,b) ∧ 사용자관리(x)"
+  },
+  {
+   "name": "집단에너지",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001866.A2.I1",
+   "see": "L001866.A2.I1"
+  },
+  {
+   "name": "사용을위한시설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A2.I7",
+   "gloss": "x 는 집단에너지 b 의 사용을 위한 시설이다"
+  },
+  {
+   "name": "사용자관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A2.I7",
+   "gloss": "x 는 사용자의 관리에 속한다"
+  },
+  {
+   "name": "점검결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A25.P2",
+   "gloss": "c 는 사건 e 의 점검 결과"
+  },
+  {
+   "name": "점검증명서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A25.P2",
+   "gloss": "c 는 사건 e 에서 발급된 점검증명서"
+  },
+  {
+   "name": "기록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A25.P3",
+   "gloss": "c 는 사건 e 에서 작성·보존되는 점검 기록"
+  },
+  {
+   "name": "점검사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A25.P2",
+   "gloss": "사건 k 는 사용시설 i 에 대한 제1항의 점검이다"
+  },
+  {
+   "name": "허가받지않은생산시설신설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A56.I1",
+   "gloss": "x 가 허가·변경허가 없이 열 생산시설을 신설·개설·증설한 행위를 함"
+  },
+  {
+   "name": "승인없이공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A56.I5",
+   "gloss": "x 가 승인·변경승인 없이 공사를 함"
+  },
+  {
+   "name": "공급시설미설치또는미개시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A56.I2",
+   "gloss": "x 가 제11조제1항에 따라 공급시설을 설치하지 아니하거나 사업을 개시하지 아니함"
+  },
+  {
+   "name": "임시사용위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A56.I6",
+   "gloss": "x 가 제23조제1항 또는 제2항을 위반하여 공급시설을 사용함"
+  },
+  {
+   "name": "비밀누설또는도용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A56.I7",
+   "gloss": "x 가 제40조를 위반하여 비밀을 누설하거나 도용함"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "집단에너지공급확대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A8.P1",
+   "gloss": "x 가 집단에너지 공급을 확대한다"
+  },
+  {
+   "name": "자금지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001866.A8.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 자금 등을 지원한다"
+  },
+  {
+   "name": "부지확보지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001866.A8.P2",
+   "gloss": "사건 e 에서 x 가 사업자 y 에게 사업에 필요한 부지 확보 등의 지원을 한다"
+  },
+  {
+   "name": "우선지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001866.A8.P3",
+   "gloss": "사건 e 에서 x 가 y 에게 우선적으로 지원한다"
+  },
+  {
+   "name": "친환경연료사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A8.P3",
+   "gloss": "x 는 천연가스·재생에너지·연료전지등·수소에너지를 연료로 사용하는 사업자"
+  },
+  {
+   "name": "안전관리규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A27.P1",
+   "gloss": "x 는 공급시설 안전관리를 위한 안전관리규정"
+  },
+  {
+   "name": "사업개시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A27.P1",
+   "gloss": "사건 e 로 사업 x 를 개시함"
+  },
+  {
+   "name": "지킴",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A27.P2",
+   "gloss": "사건 e 로 y 가 안전관리규정 c 를 지킨다"
+  },
+  {
+   "name": "종사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A27.P2",
+   "gloss": "y 는 사업자 x 의 종사자"
+  },
+  {
+   "name": "기준부령",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "기후에너지환경부령",
+   "what": "안전관리규정의 기준",
+   "src": "L001866.A27.P1"
+  },
+  {
+   "name": "임면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A36.P1",
+   "gloss": "사건 e 에서 행위자가 개체 y 를 임명하거나 면직한다"
+  },
+  {
+   "name": "정관방식임면",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "정관",
+   "what": "직원 임면의 방식과 절차",
+   "src": "L001866.A36.P1"
+  },
+  {
+   "name": "임용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A36.P2",
+   "gloss": "사건 e 로 개체 y 를 직원으로 임용한다"
+  },
+  {
+   "name": "시험성적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A36.P2.I1",
+   "gloss": "c 는 임용 판단 기준인 시험성적"
+  },
+  {
+   "name": "근무성적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A36.P2.I2",
+   "gloss": "c 는 임용 판단 기준인 근무성적"
+  },
+  {
+   "name": "능력실증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A36.P2.I3",
+   "gloss": "c 는 임용 판단 기준인 그 밖의 능력의 실증"
+  },
+  {
+   "name": "판단기준",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A36.P2",
+   "gloss": "사건 e 의 판단에 기준 c 가 쓰인다"
+  },
+  {
+   "name": "영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A5",
+   "gloss": "x 는 상인 y 의 영업"
+  },
+  {
+   "name": "영업소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A12",
+   "gloss": "x 는 상인 y 의 영업소"
+  },
+  {
+   "name": "출입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A50.P1",
+   "gloss": "x 가 사업장 y 에 출입함"
+  },
+  {
+   "name": "사업장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A50.P1",
+   "gloss": "x 는 영업소·사업소 등 사업장"
+  },
+  {
+   "name": "수급계약체결자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A50.P1",
+   "gloss": "x 는 사업자와 수급계약을 체결한 열생산자"
+  },
+  {
+   "name": "장부서류물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A50.P1",
+   "gloss": "x 는 장부·서류나 그 밖의 물건"
+  },
+  {
+   "name": "집단에너지시행필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "이 법을 시행하기 위하여 필요한 범위에서",
+   "src": "L001866.A50.P1",
+   "gloss": "출입·검사의 필요 범위 판단 (불확정)"
+  },
+  {
+   "name": "권한증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A50.P2",
+   "gloss": "x 가 권한을 표시하는 증표 y 를 지님"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009295.A2.I5",
+   "gloss": "x 는 관계인 (다른 법령 정의 후보)"
+  },
+  {
+   "name": "내보임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A50.P2",
+   "gloss": "x 가 증표 y 를 y 의 상대에게 내보임"
+  },
+  {
+   "name": "원상회복",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A548",
+   "gloss": "x 는 해제로 인한 원상회복"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "원상회복명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A57.I1",
+   "gloss": "x 는 제6조제5항에 따른 열 생산시설 원상회복명령"
+  },
+  {
+   "name": "집단에너지공급위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A57.I2",
+   "gloss": "x 는 제17조제4항 또는 제19조제2항을 위반하여 집단에너지를 공급한 행위"
+  },
+  {
+   "name": "개선명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A57.I3",
+   "gloss": "x 는 제20조에 따른 업무방법 등의 개선명령"
+  },
+  {
+   "name": "건설비용적립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A57.I4",
+   "gloss": "x 는 제20조의3에 따라 공급시설 건설비용을 적립할 의무를 짐"
+  },
+  {
+   "name": "검사거부방해기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001866.A57.I5",
+   "gloss": "x 가 검사 c 를 거부·방해 또는 기피함"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "회계처리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A58.I1",
+   "gloss": "x 가 회계를 처리함"
+  },
+  {
+   "name": "회계구분위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A20_2.P3",
+   "gloss": "x 가 사업 외 사업을 운영하면서 회계를 구분하여 처리하지 아니함"
+  },
+  {
+   "name": "확인점검거부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A58.I2",
+   "gloss": "x 가 확인점검·점검·검사를 거부·방해·기피함"
+  },
+  {
+   "name": "안전관리규정미신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001866.A58.I3",
+   "gloss": "x 가 안전관리규정을 신고하지 아니함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "n"
+   ],
+   "subject": "¬ 공사(x)",
+   "cond": "명칭(n) ∧ 사용(x,n)",
+   "act": "⊥",
+   "tgt": "명칭",
+   "tgt_class": "record",
+   "obj": "한국지역난방공사",
+   "obj_class": "body",
+   "note": "금지 대상은 한국지역난방공사 또는 유사명칭을 쓰는 행위; 사용 자체를 act로 둠",
+   "id": "A29.N1",
+   "src": "L001866.A29"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "k"
+   ],
+   "subject": "사업자(x)",
+   "cond": "공급시설(k) ∧ 설치공사(e,k) ∧ 행위자(e,x) ∧ 공정(c,e)",
+   "act": "∃ f. 검사합격(f,c) ∧ 행위자(f,x) ∧ 사용(e,k)",
+   "tgt": "공급시설",
+   "tgt_class": "measure",
+   "obj": "공급시설",
+   "obj_class": "act",
+   "exempt": "자체검사대상(k) ∧ ∃ f. 자체검사(f,k) ∧ 행위자(f,x)",
+   "note": "기후에너지환경부령 위임 및 자체검사 단서 포함; 사용 주체 x 는 암묵적 결속",
+   "id": "A23.N1",
+   "src": "L001866.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "공급시설(k) ∧ 안전지장없음(k) ∧ 임시사용필요(k)",
+   "act": "∃ e. 임시사용허용(e,k) ∧ 행위자(e,x)",
+   "tgt": "공급시설",
+   "tgt_class": "measure",
+   "obj": "공급시설",
+   "obj_class": "act",
+   "note": "사용기간·방법을 정하여 임시사용 허용; 제1항 배제 특칙",
+   "id": "A23.N2",
+   "src": "L001866.A23.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "사업자(x)",
+   "cond": "공급시설(k) ∧ 행위자(e,x)",
+   "act": "∃ f. 정기검사(f,k) ∧ 행위자(f,x)",
+   "tgt": "공급시설",
+   "tgt_class": "measure",
+   "obj": "공급시설",
+   "obj_class": "act",
+   "note": "기후에너지환경부령 위임 포함; 정기적 검사 받을 의무",
+   "id": "A23.N3",
+   "src": "L001866.A23.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "검사합격(f,c) ∧ (행위자(f,y)) ∧ 사업자(y)",
+   "act": "∃ e. 검사증발급(e,c,y) ∧ 행위자(e,x) ∧ 지체없이(f,e)",
+   "tgt": "검사증",
+   "tgt_class": "record",
+   "obj": "검사증",
+   "obj_class": "record",
+   "note": "제1항 또는 제3항 검사 합격 필요; 제3항 참조 포함",
+   "id": "A23.N4",
+   "src": "L001866.A23.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "사업자(x)",
+   "cond": "자체검사기록(c) ∧ ∃ f. 자체검사(f,c) ∧ 행위자(f,x)",
+   "act": "∃ g. 기록제출(g,c) ∧ 행위자(g,x) ∧ 상대방(g,기후에너지환경부장관)",
+   "tgt": "자체검사 기록",
+   "tgt_class": "record",
+   "obj": "자체검사 기록",
+   "obj_class": "record",
+   "note": "기후에너지환경부령으로 정하는 방식·절차 위임 (제출기한부령)",
+   "id": "A23.N5",
+   "src": "L001866.A23.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "대통령령위임(x) ∧ 5년마다(x)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 기본계획(d)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "수립 사건과 기본계획(d) 을 같은 개체로 묶음",
+   "id": "A3.N1",
+   "src": "L001866.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "기본계획(d) ∧ (∃ e. 수립(e) ∧ 대상(e,d) ∧ 행위자(e,x)) ∨ (∃ e. 변경(e) ∧ 대상(e,d) ∧ 행위자(e,x))",
+   "act": "∃ e. 공고(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3.N2",
+   "src": "L001866.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "중장기계획(d)",
+   "tgt": "기본계획 내용",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 1호: 포함되어야 할 사항",
+   "id": "A3.N3",
+   "src": "L001866.A3.P2.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "공급대상기준(d)",
+   "tgt": "기본계획 내용",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 2호",
+   "id": "A3.N4",
+   "src": "L001866.A3.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "에너지절약목표(d) ∧ 감축목표(d)",
+   "tgt": "기본계획 내용",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 3호; 대기오염물질·온실가스 감축목표 포함",
+   "id": "A3.N5",
+   "src": "L001866.A3.P2.I3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "d"
+   ],
+   "subject": "기본계획(d)",
+   "cond": "⊤",
+   "act": "필요사항(d)",
+   "tgt": "기본계획 내용",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 4호: 필요하다고 인정하는 사항(불확정 개념 실질 판단 주체는 장관)",
+   "id": "A3.N6",
+   "src": "L001866.A3.P2.I4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "g"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "기본계획(d) ∧ (수립(d) ∨ 변경(d))",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,g) ∧ 대상(e,d) ∧ 미리(e)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "g 는 관계 중앙행정기관의 장; 미리는 협의 사건 e 의 선행성 조건",
+   "id": "A3.N7",
+   "src": "L001866.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "사업자(x)",
+   "cond": "허가받은공급구역(z) ∧ 공급구역내(y,z) ∧ 사용자(y) ∧ 정당한사유(x,y)",
+   "act": "¬ (공급거부(e) ∧ 행위자(e,x) ∧ 상대방(e,y))",
+   "tgt": "집단에너지 공급",
+   "tgt_class": "act",
+   "obj": "집단에너지",
+   "obj_class": "act",
+   "note": "정당한사유 는 불확정 개념이므로 조건 안에 ¬ 로 둔다",
+   "id": "A16.N1",
+   "src": "L001866.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "열생산자(x)",
+   "cond": "∃ z. 사업자(z) ∧ 수급계약체결(x,z) ∧ 사용자(y) ∧ 정당한사유(x,y)",
+   "act": "¬ (열공급거부(e) ∧ 행위자(e,x) ∧ 상대방(e,y))",
+   "tgt": "열 공급",
+   "tgt_class": "act",
+   "obj": "열",
+   "obj_class": "act",
+   "note": "제19조 수급계약 체결 여부는 조건에 반영",
+   "id": "A16.N2",
+   "src": "L001866.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "열생산자(x)",
+   "cond": "공급대상지역내(y,x) ∧ 사용자(y)",
+   "act": "¬ (직접열공급(e) ∧ 행위자(e,x) ∧ 상대방(e,y))",
+   "tgt": "열",
+   "tgt_class": "act",
+   "obj": "열",
+   "obj_class": "act",
+   "note": "공급대상지역 은 정의어 L001866.A5.P1 을 가리킴",
+   "id": "A16.N3",
+   "src": "L001866.A16.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 기술기준정함(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 기술기준(c) ∧ 설치운용필요(c,k) ∧ ∃ f. 고시(f) ∧ 행위자(f,x) ∧ 대상(f,c)",
+   "tgt": "기술기준",
+   "tgt_class": "rule",
+   "obj": "기술기준",
+   "obj_class": "rule",
+   "note": "정함과 고시가 한 의무 안에 묶여 있음",
+   "id": "A21.N1",
+   "src": "L001866.A21"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "∃ c. 기술기준(c) ∧ 기술기준변경(e,c) ∧ 행위자(e,x)",
+   "act": "⊤",
+   "tgt": "기술기준",
+   "tgt_class": "rule",
+   "obj": "기술기준",
+   "obj_class": "rule",
+   "note": "변경 시 고시 의무가 적용됨을 확인하는 선언, 고시 의무는 N1에 포함",
+   "id": "A21.N2",
+   "src": "L001866.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "검사요청(x)",
+   "cond": "⊤",
+   "act": "∃ f. 수수료납부(x,f) ∧ 행위자(f,x) ∧ 대상(f,e)",
+   "tgt": "수수료",
+   "tgt_class": "money",
+   "obj": "검사",
+   "obj_class": "proceeding",
+   "note": "납부 방법·금액은 기후에너지환경부령으로 위임됨",
+   "id": "A52.N1",
+   "src": "L001866.A52"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "동일인(x)",
+   "cond": "주식(s,공사) ∧ 비율(c,x)",
+   "act": "¬ (소유(x,s) ∨ 사실상지배(x,s))",
+   "tgt": "주식",
+   "tgt_class": "right",
+   "obj": "주식",
+   "obj_class": "right",
+   "exempt": "⊥",
+   "note": "초과 한정 금지; 정관 비율 c 를 넘는 경우만 적용",
+   "id": "A32_2.N1",
+   "src": "L001866.A32_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "a",
+    "e"
+   ],
+   "subject": "동일인(x)",
+   "cond": "한도초과(s) ∧ 소유(x,s)",
+   "act": "∃ e. 처분(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 지체없이(a,e)",
+   "tgt": "초과 주식",
+   "tgt_class": "right",
+   "obj": "주식",
+   "obj_class": "right",
+   "id": "A32_2.N2",
+   "src": "L001866.A32_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "동일인(x)",
+   "cond": "한도초과(s) ∧ 소유(x,s) ∧ ¬ 처분완료(s)",
+   "act": "의결권행사범위(s,한도)",
+   "tgt": "의결권 행사 범위",
+   "tgt_class": "right",
+   "obj": "주식",
+   "obj_class": "right",
+   "id": "A32_2.N3",
+   "src": "L001866.A32_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "m",
+    "x"
+   ],
+   "subject": "기후에너지환경부장관(m)",
+   "cond": "동일인(x) ∧ 초과(x)",
+   "act": "∃ e. 시정명령(e) ∧ 행위자(e,m) ∧ 상대방(e,x)",
+   "tgt": "시정 조치",
+   "tgt_class": "measure",
+   "obj": "주식",
+   "obj_class": "right",
+   "id": "A32_2.N4",
+   "src": "L001866.A32_2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "⊤",
+   "cond": "동일인(x) ∧ 주식(s,공사)",
+   "act": "실질소유(x,s)",
+   "tgt": "소유관계",
+   "tgt_class": "rule",
+   "obj": "주식",
+   "obj_class": "right",
+   "id": "A32_2.N5",
+   "src": "L001866.A32_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 공사사업(e,x)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "id": "A41.N1",
+   "src": "L001866.A41.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "국외사업수행(e,x)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "id": "A41.N2",
+   "src": "L001866.A41.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "사업연도결산(e,a) ∧ 이익발생(e) ∧ 행위자(e,x)",
+   "act": "∃ m. 주주총회의결(m,e) ∧ 처리순서(m,a)",
+   "tgt": "이익금 처리",
+   "tgt_class": "record",
+   "obj": "손익금",
+   "obj_class": "money",
+   "note": "'다음 각 호의 순서대로 처리'의 세부 순서는 처리순서 술어로 개별화; 처리 자체의 법적 양태는 원문상 의무",
+   "id": "A42.N1",
+   "src": "L001866.A42.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "사업연도결산(e,a) ∧ 손실발생(e) ∧ 행위자(e,x)",
+   "act": "∃ f. 보전(f,e,사업확장적립금) ∧ 행위자(f,x)",
+   "tgt": "결산 손실",
+   "tgt_class": "money",
+   "obj": "손익금",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "보전 순서: 먼저 사업확장 적립금, 부족 시 이익준비금(제1항제2호) — 순서 조건은 act 에 반영되지 않음",
+   "id": "A42.N2",
+   "src": "L001866.A42.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "사업연도결산(e,a) ∧ 손실발생(e) ∧ 행위자(e,x)",
+   "act": "∃ f. 이월(f,e) ∧ 행위자(f,x)",
+   "tgt": "남는 손실액",
+   "tgt_class": "money",
+   "obj": "손익금",
+   "obj_class": "money",
+   "id": "A42.N3",
+   "src": "L001866.A42.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "공사(x)",
+   "cond": "이익준비금(b) ∧ 대통령령정함(b)",
+   "act": "∃ f. 전입(f,b) ∧ 행위자(f,x)",
+   "tgt": "이익준비금",
+   "tgt_class": "money",
+   "obj": "자본금",
+   "obj_class": "money",
+   "note": "제1항제2호 이익준비금을 대상으로 하며 방법은 대통령령에 위임",
+   "id": "A42.N4",
+   "src": "L001866.A42.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "a"
+   ],
+   "subject": "사업자(x)",
+   "cond": "공공용토지(i) ∧ 공급시설설치필요(x,i)",
+   "act": "∃ a. 사용허가(a,x,i) ∧ 효용방해안함(e,i) ∧ 사용(e,x) ∧ 대상(e,i)",
+   "tgt": "공공용 토지",
+   "tgt_class": "right",
+   "obj": "공급시설",
+   "obj_class": "act",
+   "note": "허가 주체 관리자는 y 로 암묵 결속; 사건 a 의 행위자 관리자 y",
+   "id": "A45.N1",
+   "src": "L001866.A45.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "i"
+   ],
+   "subject": "관리자(x,i)",
+   "cond": "∃ a. 사용요청(a,y,i) ∧ ¬ 정당한사유(x,i)",
+   "act": "∃ e. 사용거부(e,x,y) ∧ 대상(e,i)",
+   "tgt": "사용 요청",
+   "tgt_class": "proceeding",
+   "obj": "공공용 토지",
+   "obj_class": "right",
+   "note": "사용요청(a,y,i) 는 제1항에 따른 사용 신청을 가리키는 암묵 사건",
+   "id": "A45.N2",
+   "src": "L001866.A45.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "분산형전원공급(x) ∧ 집단에너지사업운영(x) ∧ 집단에너지시설안전사항(x) ∧ 기후변화대응(x) ∧ 에너지절약편익(x)",
+   "tgt": "법 목적",
+   "tgt_class": "act",
+   "obj": "집단에너지",
+   "obj_class": "act",
+   "note": "목적 선언 조항으로 규범이 아님",
+   "id": "A1.N1",
+   "src": "L001866.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 정하다(e) ∧ 행위자(e,x) ∧ 대상(e,e)",
+   "tgt": "기간 내 설치",
+   "tgt_class": "act",
+   "obj": "공급시설",
+   "obj_class": "personal_data",
+   "note": "정한 기간의 존재만 전제, 해당 기간을 정하는 행위 자체는 N3 에서 다룸",
+   "id": "A11.N1",
+   "src": "L001866.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "사업자(x)",
+   "cond": "사업(e)",
+   "act": "∃ e. 개시(e) ∧ 행위자(e,x) ∧ 대상(e,e)",
+   "tgt": "사업 개시",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "id": "A11.N2",
+   "src": "L001866.A11.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "g",
+    "u"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "기간(g) ∧ 구역별(u)",
+   "act": "∃ e. 정하다(e) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "tgt": "기간",
+   "tgt_class": "rule",
+   "obj": "공급구역",
+   "obj_class": "rule",
+   "id": "A11.N3",
+   "src": "L001866.A11.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "g",
+    "r"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "기간(g) ∧ 정당한사유(r) ∧ ∃ e. 연장신청(e) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "act": "∃ e. 연장(e) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "tgt": "기간 연장",
+   "tgt_class": "proceeding",
+   "obj": "사업자의 기간",
+   "obj_class": "rule",
+   "id": "A11.N4",
+   "src": "L001866.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "사업자(x)",
+   "cond": "⊤",
+   "act": "사업연도(x)",
+   "tgt": "사업연도",
+   "tgt_class": "record",
+   "obj": "사업연도",
+   "obj_class": "record",
+   "id": "A20_2.N1",
+   "src": "L001866.A20_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사업자(x)",
+   "cond": "¬ 지방자치단체(x)",
+   "act": "∃ y. 회계처리기준(y) ∧ 회계처리기준적용(x,y)",
+   "tgt": "회계처리기준",
+   "tgt_class": "rule",
+   "obj": "회계",
+   "obj_class": "record",
+   "note": "주식회사 등의 외부감사에 관한 법률 제5조 참조; 금융위원회 정함",
+   "id": "A20_2.N2",
+   "src": "L001866.A20_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "사업자(x)",
+   "cond": "∃ y. 사업(y) ∧ 다른사업운영(x,y)",
+   "act": "∃ c. 회계(c,x) ∧ 구분처리(c)",
+   "tgt": "회계",
+   "tgt_class": "record",
+   "obj": "회계",
+   "obj_class": "record",
+   "id": "A20_2.N3",
+   "src": "L001866.A20_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사업자(x)",
+   "cond": "집단에너지시설(i)",
+   "act": "기술기준준수(x)",
+   "tgt": "집단에너지시설",
+   "tgt_class": "measure",
+   "obj": "집단에너지시설",
+   "obj_class": "measure",
+   "note": "사업자 x 가 시설 i 를 기술기준에 맞도록 유지",
+   "id": "A26.N1",
+   "src": "L001866.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "기후에너지환경부장관(x) ∧ 집단에너지시설(i) ∧ 기술기준부적합(i)",
+   "act": "∃ y. 사업자(y) ∧ ∃ e. 개선교체(e,i) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "집단에너지시설의 개선 또는 교체",
+   "tgt_class": "measure",
+   "obj": "집단에너지시설",
+   "obj_class": "measure",
+   "note": "권고 상대는 사업자 또는 사용자",
+   "id": "A26.N2",
+   "src": "L001866.A26.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "기후에너지환경부장관(x) ∧ 공중위해(k) ∧ 긴급조치필요(x,k)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 사용정지제한(e,k)",
+   "tgt": "사용정지 또는 사용제한",
+   "tgt_class": "measure",
+   "obj": "집단에너지시설",
+   "obj_class": "measure",
+   "alt": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 공급중지(e,k)",
+   "note": "개선·교체·사용정지·사용제한 명령 대상은 사업자 또는 사용자, 공급중지 명령 대상은 사업자",
+   "id": "A26.N3",
+   "src": "L001866.A26.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 목적(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "목적",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N1",
+   "src": "L001866.A31.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 명칭(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "명칭",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N2",
+   "src": "L001866.A31.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 주된사무소사업소(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "주된 사무소 및 사업소",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N3",
+   "src": "L001866.A31.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 자본금(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "자본금",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N4",
+   "src": "L001866.A31.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 주식(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "주식",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N5",
+   "src": "L001866.A31.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 임직원(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "임직원",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N6",
+   "src": "L001866.A31.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 주주총회(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "주주총회",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N7",
+   "src": "L001866.A31.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 이사회(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "이사회",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N8",
+   "src": "L001866.A31.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 업무집행(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "업무와 그 집행",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N9",
+   "src": "L001866.A31.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 회계(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "회계",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N10",
+   "src": "L001866.A31.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 공고방법(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "공고의 방법",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N11",
+   "src": "L001866.A31.P1.I11"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 사채발행(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "사채의 발행",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N12",
+   "src": "L001866.A31.P1.I12"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관기재(c,x) ∧ 정관변경(c)",
+   "act": "정관기재(c,x)",
+   "tgt": "정관의 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N13",
+   "src": "L001866.A31.P1.I13"
+  },
+  {
+   "slot": "N14",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "정관변경(c) ∧ 정관(c)",
+   "act": "∃ e b. 기후에너지환경부장관(b) ∧ 인가(e,b,c) ∧ 행위자(e,x)",
+   "tgt": "정관 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A31.N14",
+   "src": "L001866.A31.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "자본(x)",
+   "act": "∃ e. 분할(e,x) ∧ 대상(e,x)",
+   "tgt": "자본",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "id": "A33.N1",
+   "src": "L001866.A33.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ n. 임원(n) ∧ 대상(n,x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "사장 1명 포함, 이사·감사 총 9명 이내 규모 규정",
+   "id": "A35.N1",
+   "src": "L001866.A35.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "이사(x)",
+   "cond": "정관으로정함(x,상임이사구분)",
+   "act": "상임이사(x) ∨ 비상임이사(x)",
+   "tgt": "이사 구분",
+   "tgt_class": "body",
+   "obj": "이사",
+   "obj_class": "body",
+   "note": "구분 방식은 정관 위임",
+   "id": "A35.N2",
+   "src": "L001866.A35.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "이사정수(x) ∧ 상임이사(x)",
+   "act": "⊤",
+   "tgt": "상임이사 정수",
+   "tgt_class": "body",
+   "obj": "이사정수",
+   "obj_class": "body",
+   "note": "사장 포함 상임이사 정수는 이사정수의 100분의 50 미만",
+   "id": "A35.N3",
+   "src": "L001866.A35.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "사장(x)",
+   "cond": "임원(x)",
+   "act": "임기(x,삼년)",
+   "tgt": "사장 임기",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "id": "A35.N4",
+   "src": "L001866.A35.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "이사(x) ∨ 감사(x)",
+   "cond": "임기(x,이년)",
+   "act": "연임(x,일년)",
+   "tgt": "임기 연임",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "병렬 2/2; 1년 단위 연임 가능",
+   "id": "A35.N5",
+   "src": "L001866.A35.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사장(x)",
+   "cond": "직원(y) ∧ ∃ p. 업무행위(p) ∧ 행위권한(y,p) ∧ 정관정함(x,y)",
+   "act": "선임(x,y)",
+   "tgt": "대리인",
+   "tgt_class": "body",
+   "obj": "대리인",
+   "obj_class": "body",
+   "note": "재판상·재판 외 행위 권한을 가진 자를 선임하는 것으로 한정; 정관 위임 조건은 정관정함 으로 처리",
+   "id": "A39.N1",
+   "src": "L001866.A39"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "⊤",
+   "act": "∀ y. 공사업무(y) → 지도감독(x,y)",
+   "tgt": "공사 업무",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "경영목표 달성 목적 조항이며, 각 호 업무에 대한 지도ㆍ감독을 선언한 것으로 처리",
+   "id": "A43.N1",
+   "src": "L001866.A43"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "¬ 공사규정외(y)",
+   "act": "준용대상(y,x) ∧ 주식회사규정(y)",
+   "tgt": "상법 중 주식회사에 관한 규정",
+   "tgt_class": "rule",
+   "obj": "공사",
+   "obj_class": "body",
+   "exempt": "∃ z. 제292조(z) ∧ 준용대상(z,x)",
+   "note": "mutatis: 상법 주식회사 규정을 공사에 맞게 준용; 제292조 준용 제외는 exempt 로 표현",
+   "id": "A44.N1",
+   "src": "L001866.A44"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사업자(x)",
+   "cond": "공급시설사용(y) ∧ 필요(x)",
+   "act": "수용사용가능(x,y) ∧ 제거변경가능(x,y)",
+   "tgt": "타인의 토지등",
+   "tgt_class": "right",
+   "obj": "토지등",
+   "obj_class": "measure",
+   "note": "조건 필요(x) 는 원문 '필요할 때'의 불확정 표현",
+   "id": "A46.N1",
+   "src": "L001866.A46.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "사업자(x)",
+   "cond": "∃ i. 긴급사태(i) ∧ 손괴우려(i) ∨ 재해우려(i)",
+   "exempt": "¬(주거용사용(i) → ∃ y. 사용협의(x,y))",
+   "act": "일시사용가능(x,i) ∨ 제거변경가능(x,k)",
+   "tgt": "타인의 토지등",
+   "tgt_class": "right",
+   "obj": "토지등",
+   "obj_class": "measure",
+   "note": "단서는 주거용 토지등에 대해 거주자와 미리 협의하라는 추가 의무로 구현",
+   "id": "A46.N3",
+   "src": "L001866.A46.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "사업자(x)",
+   "cond": "∃ k. 일시사용가능(x,k) ∨ 제거변경가능(x,k)",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 소유자또는점유자(y,k)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "토지등",
+   "obj_class": "measure",
+   "note": "기한 '즉시'는 불확정 개념으로 처리 필요",
+   "id": "A46.N4",
+   "src": "L001866.A46.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사업자(x)",
+   "cond": "손실(x,y)",
+   "act": "∃ e. 공익사업보상(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "손실",
+   "tgt_class": "money",
+   "obj": "토지등",
+   "obj_class": "measure",
+   "note": "보상 방식은 공익사업법 준용",
+   "id": "A46.N5",
+   "src": "L001866.A46.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "사업자(x)",
+   "cond": "공사계획승인(i) ∧ 승인받다(x,i) ∧ 수용또는사용대상(i) ∧ (협의불능(x,i) ∨ 협의불성립(x,i))",
+   "act": "∃ e. 재결신청(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 사업개시기간내(e)",
+   "exempt": "¬ 승인받다(x,i)",
+   "tgt": "재결신청",
+   "tgt_class": "proceeding",
+   "obj": "토지등",
+   "obj_class": "proceeding",
+   "note": "공익사업법 제23조제1항·제28조제1항의 기한 규정을 배제하고 제11조 사업개시기간 내 신청 허용",
+   "id": "A47.N1",
+   "src": "L001866.A47"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "중앙행정기관(x) ∨ 지방자치단체(x) ∨ 공기업(x) ∨ 공공단체장(x)",
+   "cond": "계획(p) ∧ 개발사업(p)",
+   "act": "∃ e b. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 기후에너지환경부장관(b) ∧ 대상(e,p) ∧ 내용(e,공급타당성) ∧ 협의방법(e)",
+   "tgt": "집단에너지 공급 타당성 협의",
+   "tgt_class": "proceeding",
+   "obj": "계획",
+   "obj_class": "record",
+   "id": "A4.N1",
+   "src": "L001866.A4"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "중앙행정기관(x) ∨ 지방자치단체(x) ∨ 공기업(x) ∨ 공공단체장(x)",
+   "cond": "계획(p) ∧ 변경(x,p)",
+   "act": "∃ e b. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 기후에너지환경부장관(b) ∧ 대상(e,p) ∧ 내용(e,공급타당성)",
+   "tgt": "계획 변경 협의",
+   "tgt_class": "proceeding",
+   "obj": "계획",
+   "obj_class": "record",
+   "note": "'또한 같다' 는 N1 의 협의 의무를 변경 시에도 동일 적용한다는 준용 취지이므로 declaration 으로 표시",
+   "id": "A4.N2",
+   "src": "L001866.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k",
+    "a",
+    "b"
+   ],
+   "subject": "사업자(x)",
+   "cond": "공사(k) ∧ 공사계획(a) ∧ 대상(a,k) ∧ ¬산업안전보건법적용(k)",
+   "act": "∃ e b. 승인받다(e) ∧ 행위자(e,x) ∧ 대상(e,a) ∧ 상대방(e,b) ∧ 기간내(e,b)",
+   "tgt": "공사계획 승인",
+   "tgt_class": "measure",
+   "obj": "공사계획",
+   "obj_class": "record",
+   "exempt": "산업안전보건법적용(k)",
+   "note": "상대방 b 는 기후에너지환경부장관; 공사 범위는 기후에너지환경부령 위임",
+   "id": "A22.N1",
+   "src": "L001866.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "k",
+    "a"
+   ],
+   "subject": "사업자(x)",
+   "cond": "변경(e) ∧ 대상(e,a)",
+   "act": "∃ e b. 승인받다(e) ∧ 행위자(e,x) ∧ 대상(e,a) ∧ 상대방(e,b) ∧ 기간내(e,b)",
+   "tgt": "변경 공사계획 승인",
+   "tgt_class": "measure",
+   "obj": "공사계획",
+   "obj_class": "record",
+   "note": "제1항을 변경할 때에도 같다",
+   "id": "A22.N2",
+   "src": "L001866.A22.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k",
+    "b"
+   ],
+   "subject": "사업자(x)",
+   "cond": "공사(k) ∧ (경미공사(k) ∨ 재해복구공사(k))",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,b) ∧ 기후에너지환경부장관(b)",
+   "tgt": "공사 신고",
+   "tgt_class": "proceeding",
+   "obj": "공사",
+   "obj_class": "record",
+   "note": "기후에너지환경부령으로 정하는 바에 따라 신고",
+   "id": "A22.N3",
+   "src": "L001866.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사업자(x)",
+   "cond": "사용시설(i)",
+   "act": "∃ e. 점검(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,기술기준부합)",
+   "tgt": "사용시설",
+   "tgt_class": "measure",
+   "obj": "사용시설",
+   "obj_class": "measure",
+   "note": "점검 방법은 기후에너지환경부령에 위임(규칙판정=delegation)",
+   "id": "A25.N1",
+   "src": "L001866.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "u"
+   ],
+   "subject": "사업자(x)",
+   "cond": "사용시설(i) ∧ 점검사건(k,i) ∧ 행위자(k,x) ∧ 사용자(u,i)",
+   "act": "∃ e c. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,u) ∧ 내용(e,c) ∧ 점검결과(c,k) ∧ ∃ d. 점검증명서(d,k) ∧ 발급(d) ∧ 행위자(d,x)",
+   "tgt": "점검 결과",
+   "tgt_class": "record",
+   "obj": "점검증명서",
+   "obj_class": "record",
+   "note": "발급 형식은 기후에너지환경부령 위임(규칙판정=delegation)",
+   "id": "A25.N2",
+   "src": "L001866.A25.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "사업자(x)",
+   "cond": "사용시설(i) ∧ 점검사건(k,i) ∧ 행위자(k,x)",
+   "act": "∃ c. 기록(c,k) ∧ 작성(c) ∧ 보존(c) ∧ 행위자(k,x)",
+   "tgt": "기록",
+   "tgt_class": "record",
+   "obj": "점검기록",
+   "obj_class": "record",
+   "note": "작성·보존 방식은 기후에너지환경부령 위임(규칙판정=delegation)",
+   "id": "A25.N3",
+   "src": "L001866.A25.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "∃ b. (사업자(b) ∨ 사용자(b)) ∧ 대상관계(y,b)",
+   "act": "∃ e. 자금지원(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "자금 등",
+   "tgt_class": "money",
+   "obj": "집단에너지",
+   "obj_class": "act",
+   "note": "목적 조건(공급 확대, 효율 개선, 안전 확보 등)은 원문 유지; 주체 국가·지방자치단체 각자 가능 여부 불명확; 대상관계는 암묵 결속",
+   "id": "A8.N1",
+   "src": "L001866.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "∃ b. 개발사업을_시행(x,b)",
+   "cond": "∃ c. 사업자(c) ∧ 공급대상지역(y) ∧ 사업(c,y)",
+   "act": "∃ e. 부지확보지원(e,x,c) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 대상(e,y)",
+   "tgt": "부지 확보 등의 지원",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "대통령령으로 정하는 바에 따라 — 위임 내용은 별도 위임 사항으로 처리",
+   "id": "A8.N2",
+   "src": "L001866.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "∃ e0. 자금지원(e0,x,y) ∧ 친환경연료사용(y)",
+   "act": "∃ e. 우선지원(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "지원",
+   "tgt_class": "money",
+   "obj": "사업자",
+   "obj_class": "act",
+   "note": "제1항에 따른 지원을 할 때 — 제1항 지원 사건을 조건으로 연결; 참조 「재생에너지 개발ㆍ이용ㆍ보급 촉진법」 제2조제2호 미해소; 연료 종류는 친환경연료사용 술어로 표현",
+   "id": "A8.N3",
+   "src": "L001866.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "a"
+   ],
+   "subject": "사업자(x)",
+   "cond": "∃ b. 사업(b) ∧ 사업개시(a,x) ∧ 안전관리규정(c) ∧ 기준부령(c)",
+   "act": "∃ e. 정하다(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ ∃ f. 신고(f) ∧ 행위자(f,x) ∧ 내용(f,c) ∧ 전에(f,a)",
+   "tgt": "안전관리규정 신고",
+   "tgt_class": "record",
+   "obj": "안전관리규정",
+   "obj_class": "record",
+   "note": "기준의 세부 내용은 위임되어 cond 에 기호로만 둠",
+   "id": "A27.N1",
+   "src": "L001866.A27.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "사업자(x)",
+   "cond": "변경(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 안전관리규정(c)",
+   "act": "∃ f. 신고(f) ∧ 행위자(f,x) ∧ 내용(f,c)",
+   "tgt": "변경된 안전관리규정 신고",
+   "tgt_class": "record",
+   "obj": "안전관리규정",
+   "obj_class": "record",
+   "note": "'이를 변경한 경우에도 또한 같다' 는 제1항 신고 의무의 준용",
+   "id": "A27.N2",
+   "src": "L001866.A27.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "사업자(x) ∨ 종사자(y,x)",
+   "cond": "안전관리규정(c) ∧ 정하다(e,x) ∧ 내용(e,c)",
+   "act": "∃ e. 지킴(e,y) ∧ 행위자(e,y) ∧ 내용(e,c)",
+   "tgt": "안전관리규정",
+   "tgt_class": "record",
+   "obj": "안전관리규정",
+   "obj_class": "record",
+   "note": "사업자와 그 종사자 모두 수범자; 대상 규정은 제1항 규정",
+   "id": "A27.N3",
+   "src": "L001866.A27.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ y. 직원(y) → ∃ e. 임면(e) ∧ 행위자(e,사장) ∧ 대상(e,y) ∧ 정관방식임면(e)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "직원",
+   "obj_class": "person",
+   "note": "사장 및 소속 관계는 공사 내부 구조로 암묵적 결속",
+   "id": "A36.N1",
+   "src": "L001866.A36.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "∃ e. 임용(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "act": "∃ c. (시험성적(c) ∨ 근무성적(c) ∨ 능력실증(c)) ∧ 판단기준(e,c)",
+   "tgt": "임용 기준",
+   "tgt_class": "record",
+   "obj": "직원",
+   "obj_class": "person",
+   "note": "각 호는 나열된 기준 중 적용되는 것으로 읽었으나 원문 '따라'의 범위가 불분명하므로 판단 필요",
+   "id": "A36.N2",
+   "src": "L001866.A36.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "집단에너지시행필요(x) ∧ (수급계약체결자(y) ∨ 사업자(y))",
+   "act": "∃ z. 사업장(z) ∧ 출입(x,z) ∧ 검사(x,z)",
+   "tgt": "장부서류물건",
+   "tgt_class": "record",
+   "obj": "사업장",
+   "obj_class": "record",
+   "note": "주체인 소속 공무원은 위임된 자; 장관이 공무원에게 하게 하는 권한",
+   "id": "A50.N1",
+   "src": "L001866.A50.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "v",
+    "w"
+   ],
+   "subject": "출입검사공무원(x)",
+   "cond": "∃ z. 권한증표(z,x)",
+   "act": "∃ e. 내보임(e) ∧ 행위자(e,x) ∧ 상대방(e,w) ∧ 대상(e,v) ∧ 관계인(w)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "관계인",
+   "obj_class": "person",
+   "note": "관계인은 다른 법령 정의 후보(L009295), 본 법 정의 여부 불명",
+   "id": "A50.N2",
+   "src": "L001866.A50.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A55.I1",
+   "src": "L001866.A55.I1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 사업영위(x,i) ∧ ¬허가(x,i) ∧ ¬변경허가(x,i) → ⊤",
+   "trigger": "∀ x i. (사업영위(x,i) ∧ ¬허가(x,i) ∧ ¬변경허가(x,i)) → @unlicensed[A9.P1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A55.I2",
+   "src": "L001866.A55.I2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 사업휴폐업(x,i) ∧ ¬허가(x,i) → ⊤",
+   "trigger": "∀ x i. (사업휴폐업(x,i) ∧ ¬허가(x,i)) → @unlicensed[A14.P1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A55.I3",
+   "src": "L001866.A55.I3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 허가취소처분(x,i) → ⊤",
+   "trigger": "∀ x i. 허가취소처분(x,i) → @breach[A15.P1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A55.I4",
+   "src": "L001866.A55.I4",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 집단에너지명령(x,i) → ⊤",
+   "trigger": "∀ x i. 집단에너지명령(x,i) → @breach[A26.P2](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A55.I5",
+   "src": "L001866.A55.I5",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 시정명령(x,i) → ⊤",
+   "trigger": "∀ x i. 시정명령(x,i) → @breach[A32_2.P3](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A56.P1",
+   "src": "L001866.A56",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 사람(b) ∧ 허가받지않은생산시설신설(b)",
+   "trigger": "허가받지않은생산시설신설(x) ∨ 공급시설미설치또는미개시(x) ∨ 승인없이공사(x) ∨ 임시사용위반(x) ∨ 비밀누설또는도용(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  },
+  {
+   "id": "A57.I1",
+   "src": "L001866.A57.I1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ m. 원상회복명령(m) ∧ @breach[A6.P5](x,m)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A57.I2",
+   "src": "L001866.A57.I2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ i k. 집단에너지공급위반(x) ∧ @breach[A17.P4](x,i,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A57.I3",
+   "src": "L001866.A57.I3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ m. 개선명령(m) ∧ @breach[A20](x,m)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A57.I4",
+   "src": "L001866.A57.I4",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ i k. 건설비용적립(x) ∧ @breach[A20_3.P1](x,i,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A57.I5",
+   "src": "L001866.A57.I5",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ c. 검사(c) ∧ 검사거부방해기피(x,c)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A58.I1",
+   "src": "L001866.A58.I1",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 사업자(b) ∧ 처리(b)",
+   "trigger": "회계처리(x) ∧ 회계구분위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A58.I2",
+   "src": "L001866.A58.I2",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "확인점검거부(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A58.I3",
+   "src": "L001866.A58.I3",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "안전관리규정미신고(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A61",
+   "src": "L001866.A61",
+   "as": "공무원",
+   "who": "∃ b. 위탁기관(b) ∧ 위탁업무종사(x,b)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

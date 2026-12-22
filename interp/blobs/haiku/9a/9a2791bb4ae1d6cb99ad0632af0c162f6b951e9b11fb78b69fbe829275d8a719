@@ -1,0 +1,716 @@
+{
+ "law": "L001966",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "금융거래정보제출요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A6.P1",
+   "gloss": "c 는 행위자 x 가 금융회사 등에 요구하는 금융거래정보 제출 요구 사건"
+  },
+  {
+   "name": "조세탈루혐의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A6.P1",
+   "gloss": "x 는 조세탈루 혐의가 있다고 인정되는 자"
+  },
+  {
+   "name": "명백한조세탈루확인필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001966.A6.P1",
+   "phrase": "명백한 조세탈루 혐의를 확인하기 위하여 필요한 경우"
+  },
+  {
+   "name": "금융거래정보로만확인가능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001966.A6.P1",
+   "phrase": "금융거래정보에 의하지 아니하고는 조세탈루 사실을 확인할 수 없다고 인정되면"
+  },
+  {
+   "name": "최소한의범위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001966.A6.P1",
+   "phrase": "그 목적에 필요한 최소한의 범위에서"
+  },
+  {
+   "name": "금융회사등",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001966.A6.P1",
+   "see": "금융실명거래 및 비밀보장에 관한 법률 L000549.A2.I1"
+  },
+  {
+   "name": "금융거래정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A6.P1",
+   "gloss": "x 는 금융거래 관련 정보나 자료인 금융거래정보"
+  },
+  {
+   "name": "금융거래정보제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A6.P2",
+   "gloss": "c 는 금융회사등의 장 y 가 국세청장에게 제출한 자료 제출 사건"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001966.A6.P2",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "요구받은자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A6.P2",
+   "gloss": "c 는 요구받은 자료 y"
+  },
+  {
+   "name": "요구문서기재사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A6.P3",
+   "gloss": "c 는 요구 문서에 적어야 하는 사항 y"
+  },
+  {
+   "name": "거래자인적사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A6.P3.I1",
+   "gloss": "x 는 거래자의 인적사항"
+  },
+  {
+   "name": "사용목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A6.P3.I2",
+   "gloss": "x 는 금융거래정보 요구의 사용목적"
+  },
+  {
+   "name": "요구금융거래정보내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A6.P3.I3",
+   "gloss": "x 는 요구하는 금융거래정보의 내용"
+  },
+  {
+   "name": "주식대량보유보고위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A6.P4",
+   "gloss": "x 는 자본시장법 제147조 보고 의무 위반 사건"
+  },
+  {
+   "name": "불공정거래",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A6.P4",
+   "gloss": "x 는 자본시장법 제4편에 따른 불공정거래"
+  },
+  {
+   "name": "경미한조치",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001966.A6.P4",
+   "instrument": "대통령령",
+   "what": "제426조제5항에 따른 경미한 조치의 범위"
+  },
+  {
+   "name": "조사자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A6.P4",
+   "gloss": "c 는 금융거래정보가 포함된 조사 자료를 국세청장에게 제출한 사건"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "과세자료제출기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A4",
+   "gloss": "x 는 과세자료제출기관"
+  },
+  {
+   "name": "세무관서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A7.P1",
+   "gloss": "x 는 세무관서(세무서·지방국세청·국세청)"
+  },
+  {
+   "name": "과세자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A2.I2",
+   "gloss": "c 는 과세자료"
+  },
+  {
+   "name": "분기별제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A7.P1",
+   "gloss": "사건 e 가 분기만료일이 속하는 달의 다음 달 말일까지 이루어지는 분기별 제출"
+  },
+  {
+   "name": "목록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A7.P2",
+   "gloss": "c 는 접수하거나 작성한 과세자료의 목록"
+  },
+  {
+   "name": "제출받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A7.P3",
+   "gloss": "세무관서 x 가 목록을 제출받은 상태"
+  },
+  {
+   "name": "누락있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A7.P3",
+   "gloss": "제출받은 과세자료 c 에 누락이 있음"
+  },
+  {
+   "name": "보완필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001966.A7.P3",
+   "phrase": "보완이 필요하다고 인정하면"
+  },
+  {
+   "name": "요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A7.P3",
+   "gloss": "사건 e 는 세무관서 x 가 기관에 추가·보완 제출을 요구하는 것"
+  },
+  {
+   "name": "제출방법규정",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001966.A7.P4",
+   "instrument": "부령",
+   "what": "과세자료 제출서식 등 제출방법에 관한 사항"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A8",
+   "gloss": "x 는 자료"
+  },
+  {
+   "name": "자료수집협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A8",
+   "gloss": "사건 e 로 세무관서의 장 x 가 과세자료제출기관 y 에게 자료 수집 협조를 요청한다"
+  },
+  {
+   "name": "과세가치인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001966.A8",
+   "phrase": "과세자료로 활용할 가치가 있다고 인정되는",
+   "gloss": "과세자료로 활용할 가치가 있다고 인정되는 자료인지 여부"
+  },
+  {
+   "name": "보유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A8",
+   "gloss": "x 가 자료 i 를 보유하고 있다"
+  },
+  {
+   "name": "세무관서의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A8",
+   "gloss": "x 는 세무관서의 장"
+  },
+  {
+   "name": "과세자료제출기관의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A8",
+   "gloss": "x 는 과세자료제출기관의 장"
+  },
+  {
+   "name": "제5조과세자료",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001966.A8",
+   "see": "L001966.A5",
+   "gloss": "제5조에 따른 과세자료(제5조의 과세자료 범위에 속하는 자료)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "병과가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A15",
+   "gloss": "x 는 징역과 벌금을 병과할 수 있는 대상이다"
+  },
+  {
+   "name": "다른법률특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A3",
+   "gloss": "x 에 관하여 다른 법률에 특별한 규정이 있음"
+  },
+  {
+   "name": "이법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001966.A3",
+   "gloss": "x 에 관하여 이 법이 적용됨"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "점검",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A10.P1",
+   "gloss": "사건 e 로 x 가 y 의 과세자료 제출의무 이행 여부를 수시로 점검한다"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A10.P2",
+   "gloss": "사건 e 로 x 가 사실을 y 에게 알린다"
+  },
+  {
+   "name": "과세자료제출의무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A10.P1",
+   "gloss": "x 가 y 에 대해 과세자료 제출의무를 지는 관계이다"
+  },
+  {
+   "name": "소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A10.P1",
+   "gloss": "d 는 x 의 소속 공무원 또는 임직원이다"
+  },
+  {
+   "name": "성실이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A10.P2",
+   "gloss": "x 가 y 의 과세자료 제출의무를 성실하게 이행한다"
+  },
+  {
+   "name": "불성실이행사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A10.P2",
+   "gloss": "c 는 g 가 과세자료 제출의무를 성실하게 이행하지 아니한 사실이다"
+  },
+  {
+   "name": "감독기관등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001966.A10.P2",
+   "gloss": "h 는 기관 g 를 감독 또는 감사·검사하는 기관이다"
+  },
+  {
+   "name": "수시",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001966.A10.P1",
+   "phrase": "수시로",
+   "gloss": "수시로 (시간 불확정)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국세청장(x)",
+   "cond": "명백한조세탈루확인필요(x,i) ∧ 금융거래정보로만확인가능(x,i) ∧ 조세탈루혐의(y) ∧ 금융거래정보(i)",
+   "act": "∃ e c. 금융거래정보제출요구(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "금융거래정보",
+   "tgt_class": "record",
+   "obj": "금융거래정보",
+   "obj_class": "personal_data",
+   "note": "요구 상대 금융회사등의 장 및 조세탈루 혐의자(법인 포함)는 암묵적 결속으로 남김",
+   "id": "A6.N1",
+   "src": "L001966.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국세청장(x)",
+   "cond": "금융거래정보제출요구(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 최소한의범위(e,i)",
+   "act": "∃ e. 금융거래정보제출요구(e) ∧ 행위자(e,x) ∧ 최소한의범위(e,i)",
+   "tgt": "금융거래정보",
+   "tgt_class": "record",
+   "obj": "금융거래정보",
+   "obj_class": "personal_data",
+   "id": "A6.N2",
+   "src": "L001966.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "금융회사등의장(x)",
+   "cond": "금융거래정보제출요구(e) ∧ 상대방(e,x) ∧ 요구받은자료(i,e)",
+   "act": "∃ f. 금융거래정보제출(f) ∧ 행위자(f,x) ∧ 상대방(f,국세청장) ∧ 대상(f,i) ∧ 지체없이(e,f)",
+   "tgt": "요구받은 자료",
+   "tgt_class": "record",
+   "obj": "금융거래정보",
+   "obj_class": "personal_data",
+   "id": "A6.N3",
+   "src": "L001966.A6.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국세청장(x)",
+   "cond": "금융거래정보제출요구(e) ∧ 행위자(e,x)",
+   "act": "∃ d. 요구문서기재사항(d,e) ∧ 거래자인적사항(d)",
+   "tgt": "요구 문서 기재 사항",
+   "tgt_class": "record",
+   "obj": "개인정보",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L001966.A6.P3.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국세청장(x)",
+   "cond": "금융거래정보제출요구(e) ∧ 행위자(e,x)",
+   "act": "∃ d. 요구문서기재사항(d,e) ∧ 사용목적(d)",
+   "tgt": "요구 문서 기재 사항",
+   "tgt_class": "record",
+   "obj": "개인정보",
+   "obj_class": "record",
+   "id": "A6.N5",
+   "src": "L001966.A6.P3.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국세청장(x)",
+   "cond": "금융거래정보제출요구(e) ∧ 행위자(e,x)",
+   "act": "∃ d. 요구문서기재사항(d,e) ∧ 요구금융거래정보내용(d)",
+   "tgt": "요구 문서 기재 사항",
+   "tgt_class": "record",
+   "obj": "개인정보",
+   "obj_class": "record",
+   "id": "A6.N6",
+   "src": "L001966.A6.P3.I3"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "주식대량보유보고위반(e) ∧ 불공정거래(e) ∧ 조사자료제출(e,i) ∧ ¬경미한조치(e)",
+   "exempt": "경미한조치(e)",
+   "act": "∃ f. 조사자료제출(f,i) ∧ 행위자(f,x) ∧ 상대방(f,국세청장)",
+   "tgt": "금융거래정보가 포함된 조사 자료",
+   "tgt_class": "record",
+   "obj": "금융거래정보",
+   "obj_class": "personal_data",
+   "note": "금융실명법 제4조제4항 배제 효과는 참조 조문에 의존하며 ‘조사 대상자의 인적 사항과 사실관계에 관한 자료로 한정’ 제한 포함",
+   "id": "A6.N7",
+   "src": "L001966.A6.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "k"
+   ],
+   "subject": "과세자료제출기관(x)",
+   "cond": "과세자료(c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "∃ k. 세무관서(k) ∧ 분기별제출(e,k)",
+   "tgt": "과세자료",
+   "tgt_class": "record",
+   "obj": "과세자료",
+   "obj_class": "record",
+   "note": "제출 방식은 대통령령 위임; 시기 변경 특례는 N1 단서에 따름",
+   "id": "A7.N1",
+   "src": "L001966.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "k"
+   ],
+   "subject": "과세자료제출기관(x)",
+   "cond": "과세자료(c) ∧ 목록(c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "∃ k. 세무관서(k) ∧ 상대방(e,k) ∧ 제출(e)",
+   "tgt": "목록",
+   "tgt_class": "record",
+   "obj": "과세자료",
+   "obj_class": "record",
+   "note": "N1 의 제출과 함께 이루어짐",
+   "id": "A7.N2",
+   "src": "L001966.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "k",
+    "c",
+    "y"
+   ],
+   "subject": "세무관서(x)",
+   "cond": "제출받음(x,c) ∧ 누락있음(c) ∨ 보완필요인정(x,c)",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 과세자료추가보완(e,c)",
+   "tgt": "과세자료",
+   "tgt_class": "record",
+   "obj": "과세자료",
+   "obj_class": "record",
+   "id": "A7.N3",
+   "src": "L001966.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "세무관서의장(x)",
+   "cond": "자료(i) ∧ ¬ 제5조과세자료(i) ∧ 과세가치인정(i) ∧ 보유(y,i) ∧ 과세자료제출기관의장(y)",
+   "act": "∃ e. 자료수집협조요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "그 자료의 수집 협조",
+   "tgt_class": "act",
+   "obj": "과세자료",
+   "obj_class": "record",
+   "note": "허용(may) 규범. 보유자 y 는 조문의 과세자료제출기관의 장을 가리키는 것으로 해석",
+   "id": "A8.N1",
+   "src": "L001966.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "¬ 다른법률특별규정(x)",
+   "act": "이법적용(x)",
+   "tgt": "과세자료의 제출과 관리",
+   "tgt_class": "rule",
+   "obj": "과세자료",
+   "obj_class": "record",
+   "note": "다른 법률에 특별한 규정이 있는 경우 외에는 이 법에 따른다는 적용 관계 선언",
+   "id": "A3.N1",
+   "src": "L001966.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "과세자료제출기관의장(x)",
+   "cond": "소속(y,x) ∧ 과세자료제출의무(y,x)",
+   "act": "∃ e. 점검(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 수시(e)",
+   "tgt": "제출의무 이행 여부",
+   "tgt_class": "act",
+   "obj": "과세자료제출의무",
+   "obj_class": "right",
+   "note": "소속 공무원·임직원 y 의 이행 여부 점검",
+   "id": "A10.N1",
+   "src": "L001966.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "g",
+    "c"
+   ],
+   "subject": "국세청장(x)",
+   "cond": "불성실이행사실(c,g)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,g) ∧ 내용(e,c) ∧ ∀ h. 감독기관등(h,g) → ∃ f. 통보(f) ∧ 행위자(f,x) ∧ 상대방(f,h) ∧ 내용(f,c)",
+   "tgt": "불성실이행 사실",
+   "tgt_class": "record",
+   "obj": "과세자료제출기관",
+   "obj_class": "body",
+   "note": "감독기관등의 장에게 통보; 장 개념은 원문에서 해당 기관의 장으로 해석",
+   "id": "A10.N2",
+   "src": "L001966.A10.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

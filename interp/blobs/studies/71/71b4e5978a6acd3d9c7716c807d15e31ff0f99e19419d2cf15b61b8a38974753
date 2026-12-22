@@ -1,0 +1,89 @@
+"""HS5 modal_label step 2: input-problem tally.
+
+Reads R/merged/labels_all.jsonl (packet fields + l1_ labels) and writes R/merged/input_problems.md.
+"""
+import collections
+import json
+import sys
+from pathlib import Path
+
+RUN = Path(__file__).resolve().parent.parent
+SRC = RUN / "merged" / "labels_all.jsonl"
+OUT = RUN / "merged" / "input_problems.md"
+FLAGS = ["bad_proviso", "bad_cut", "wrong_role", "bad_attached", "wrong_modality"]
+TOP_N = 30
+
+
+def pct(n, d):
+    return f"{100.0 * n / d:.1f}%" if d else "n/a"
+
+
+def main():
+    rows = [json.loads(l) for l in SRC.read_text(encoding="utf-8").split("\n") if l.strip()]
+    mods = sorted({r["modality"] for r in rows})
+    by_mod = {m: [r for r in rows if r["modality"] == m] for m in mods}
+
+    out = ["# HS5 input-problem tally", ""]
+    out.append(f"Source: merged/labels_all.jsonl ({len(rows)} lines). Flags are l1_script_error values; "
+               "a line is counted once per flag it carries.")
+    out.append("")
+    out.append("## Flagged lines per modality")
+    out.append("")
+    out.append("| modality | lines | " + " | ".join(FLAGS) + " |")
+    out.append("|---|---:|" + "---:|" * len(FLAGS))
+    for m in mods:
+        rs = by_mod[m]
+        cells = [str(sum(1 for r in rs if f in r["l1_script_error"])) for f in FLAGS]
+        out.append(f"| {m} | {len(rs)} | " + " | ".join(cells) + " |")
+    tot = [str(sum(1 for r in rows if f in r["l1_script_error"])) for f in FLAGS]
+    out.append(f"| all | {len(rows)} | " + " | ".join(tot) + " |")
+    out.append("")
+    out.append("Shares of lines (flag / modality lines):")
+    out.append("")
+    out.append("| modality | " + " | ".join(FLAGS) + " |")
+    out.append("|---|" + "---:|" * len(FLAGS))
+    for m in mods:
+        rs = by_mod[m]
+        cells = [pct(sum(1 for r in rs if f in r["l1_script_error"]), len(rs)) for f in FLAGS]
+        out.append(f"| {m} | " + " | ".join(cells) + " |")
+    out.append("")
+
+    out.append("## Packet-field consistency checks (computed from packet fields)")
+    out.append("")
+    out.append("- A: `proviso` is true but `sentence` has no \"다만\".")
+    out.append("- B: `proviso` is false but `clause` contains \"다만\".")
+    out.append("")
+    out.append("| modality | lines | A: proviso=true, no 다만 in sentence | B: proviso=false, 다만 in clause |")
+    out.append("|---|---:|---:|---:|")
+    ta = tb = 0
+    for m in mods:
+        rs = by_mod[m]
+        a = sum(1 for r in rs if r["proviso"] is True and "다만" not in r["sentence"])
+        b = sum(1 for r in rs if r["proviso"] is False and "다만" in r["clause"])
+        ta += a
+        tb += b
+        out.append(f"| {m} | {len(rs)} | {a} | {b} |")
+    out.append(f"| all | {len(rows)} | {ta} | {tb} |")
+    out.append("")
+
+    out.append(f"## Top {TOP_N} `attached` values among lines labelled `unclear`")
+    out.append("")
+    unclear = [r for r in rows if r["l1_sense"] == "unclear"]
+    cnt = collections.Counter(r["attached"] for r in unclear)
+    out.append(f"Lines labelled unclear: {len(unclear)}. Distinct attached values: {len(cnt)}. "
+               "Empty string shown as (empty).")
+    out.append("")
+    out.append("| rank | attached | count | share of unclear |")
+    out.append("|---:|---|---:|---:|")
+    for i, (a, c) in enumerate(cnt.most_common(TOP_N), 1):
+        shown = a if a != "" else "(empty)"
+        out.append(f"| {i} | {shown} | {c} | {pct(c, len(unclear))} |")
+    out.append("")
+    OUT.write_text("\n".join(out), encoding="utf-8", newline="\n")
+    print(f"wrote {OUT}")
+    print(f"A total={ta} B total={tb} unclear={len(unclear)}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -1,0 +1,68 @@
+# Labelling the kinds of "other" among the 할 수 없다 sentences (HS2c)
+
+## Input
+You get JSONL packets of Korean statute sentences. In each sentence a "<verb> 수 없다" form was judged not to state a prohibition, a lack of power or a lack of right. In short, it was labelled `other`.
+
+Each line has these fields:
+- `pid`, `law`, `kind`, `article`, `sentence`;
+- `attached`: the verb in dictionary form that the phrase attaches to;
+- `object`, `subject`, `condition`: found by particles, so they may be wrong;
+- `proviso`;
+- `group`: a rough stem class, only a hint;
+- `role`: assertion = the sentence states it; modifier = 없는/없을 inside a clause; result = 없도록/없게;
+- `form`.
+
+Read every sentence yourself. Do not label by script or keyword rule; a script may only read and write the files. Decide what the phrase does in the sentence. Do not judge whether the rule is good or valid.
+
+## Kinds
+The kinds come from two independent open codings of a 681-line sample, merged into one set.
+
+### A. Trigger conditions
+The phrase states a fact that is the antecedent of another rule. In Lean it is a condition (a hypothesis), not a norm.
+
+- `fallback_inability`: a party or an authority cannot do the normal act or use the normal route, so a substitute applies. Examples of a substitute: a proxy, another channel, public notice instead of service, a measure instead of confiscation, or an authority's own decision. Set `actor` to `party` (a private person, a regulated party, an applicant) or `authority` (an agency, a court, a public body or its organ).
+- `officeholder_incapacity`: an office-holder cannot perform the duties (직무를 수행할 수 없을 때), so a deputy acts or the person is removed.
+- `personal_incapacity`: a person cannot act because of a cause in the person, such as illness, disability, death, hospitalisation or minority. The stated cause is what decides this kind.
+- `unknown_or_unascertainable`: a fact, person, address or value cannot be known, verified or computed. Examples of what follows: public notice, a default formula, an extra document.
+- `time_bound_inability`: an act cannot be done within a period or by a deadline, and the consequence is an extension, a deferral, a restarted period or a new deadline.
+- `payment_or_performance_default`: someone cannot pay, perform an obligation or collect, which leads to interest, a hardship deferral, a write-off, a guarantee call and similar.
+- `undertaking_failure`: a business, project, facility operation or designation cannot continue, or its purpose cannot be achieved. It is usually a ground for cancellation or closure.
+- `object_or_system_failure`: a thing, land, facility, network, system or market is unusable, unrepairable or down. This kind is about a thing, not a person.
+- `necessity_or_futility_test`: a counterfactual or necessity construct. Examples: "X하지 아니하고는 … 수 없는", "미리 알리면 목적을 달성할 수 없는", and the double negation "아니할 수 없는".
+- `excuse_for_inability`: inability lifts a duty, a sanction or a time bar, and nothing is put in its place. This includes proof of a past inability (부득이한 사유로 … 할 수 없었음을 증명). Typical wording: 그러하지 아니하다, 면제, 제외, 생략.
+
+### B. Bounds and targets
+The phrase is part of a rule, but not a prohibition, no_power or no_right in the plain sense.
+
+- `numeric_ceiling`: 초과할 수 없다 or a similar upper bound on an amount, period, ratio or count. Set `bound_on` to one of:
+  - `authority_act`: a cap on a sanction, an extension, a term of office, or an authority's measure;
+  - `private_conduct`: a cap on what a named private actor may do or charge;
+  - `quantity`: a bare bound with no actor.
+- `engineered_impossibility`: 없도록/없게 하다. A device, measure, permit condition or contract term must make something impossible; the rule is a duty or power to arrange that.
+
+### C. Descriptors and pointers
+- `class_or_definition_descriptor`: an attribute of a class of persons, things or amounts, or part of a definition. Examples: "…로 볼 수 없는", "피할 수 없는", "회수할 수 없는 채권".
+- `legal_bar_reference`: a pointer to a bar, prohibition or disqualification set by another provision or instrument. It is used as a condition or to pick out a class, for example "제5조에 따라 … 할 수 없는 자".
+
+### D. Mentioned text
+- `quoted_or_record_content`: amending-clause quotes ("…을 …로 한다"), "read as" clauses, captions or article titles, and the content of a notice, a registered annotation or a record entry.
+
+### E. Not other
+- `not_other:prohibition`, `not_other:no_power`, `not_other:no_right`: the sentence does state a rule of that kind. For example, it fixes the scope of a bar itself ("…할 수 없는 사업은 다음 각 호와 같다"). Use these only when clear.
+- `unreadable`: a fragment or a table cell you cannot read.
+
+## Deciding the close pairs
+1. **`fallback_inability` or `excuse_for_inability`:** use fallback if something happens instead, and excuse if the duty or sanction only drops.
+2. **`personal_incapacity` or `fallback_inability` or `officeholder_incapacity`:** a cause stated in the person gives incapacity. 직무 수행 by an office-holder, with a deputy or removal, gives officeholder. Otherwise use fallback.
+3. **`unknown_or_unascertainable` or `fallback_inability`:** for "주소를 알 수 없거나 … 통지할 수 없는", label by the attached verb of this hit. 알다/확인하다 gives unknown; 통지하다 gives fallback.
+4. **`time_bound_inability` or another kind:** use time-bound only if a period or deadline is named, or the consequence is an extension or deferral.
+5. **`payment_or_performance_default` or `time_bound_inability`:** a new date or an extension for paying by the due date gives time-bound; interest, hardship or write-off gives default.
+6. **`undertaking_failure` or `necessity_or_futility_test`:** a conditional antecedent before 목적을 달성할 수 없다 gives the test.
+7. **`class_or_definition_descriptor` or `legal_bar_reference`:** a factual attribute gives descriptor. An attribute that exists only because a norm forbids something gives reference.
+8. **`engineered_impossibility` or `legal_bar_reference`:** if this sentence orders the restriction to be created, it is engineered; if it points at one already made, it is reference.
+
+## Output
+For each packet `<name>.jsonl`, write `labels/<name>.labels.jsonl` in this run directory. Write one JSON line per input line, in the same order, and nothing else:
+`{"pid": "<pid>", "kind": "<kind>", "actor": "party|authority|", "bound_on": "authority_act|private_conduct|quantity|", "reason": "<at most 20 words>"}`
+
+Fill `actor` only for `fallback_inability` and `bound_on` only for `numeric_ceiling`; leave both as "" otherwise. Do not add lines and do not skip lines. Do not quote more than a few words of a sentence.

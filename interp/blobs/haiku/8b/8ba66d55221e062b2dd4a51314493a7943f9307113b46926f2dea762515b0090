@@ -1,0 +1,1609 @@
+{
+ "law": "L009543",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "감정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A333",
+   "gloss": "x 는 감정"
+  },
+  {
+   "name": "한의약",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009543.A2.I1",
+   "gloss": "x 는 한의약",
+   "params": [
+    "x"
+   ],
+   "def": "한방의료행위(x) ∨ 한약사(x)"
+  },
+  {
+   "name": "한방의료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A2.I1",
+   "gloss": "x 는 한방의료 (한의학 기초 한방의료행위)"
+  },
+  {
+   "name": "한약사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A2.I2",
+   "gloss": "x 는 한약사 (한약의 생산·가공·제조·조제·수입·판매·감정·보관 등 관련 사항)"
+  },
+  {
+   "name": "한의약기술",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009543.A2.I3",
+   "gloss": "x 는 한의약기술",
+   "instrument": "대통령령",
+   "what": "한의약기술의 범위"
+  },
+  {
+   "name": "한약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A2.I4",
+   "gloss": "x 는 한약 (동물·식물·광물 채취 생약)"
+  },
+  {
+   "name": "한약재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A2.I5",
+   "gloss": "x 는 한약재 (한약·한약제제 제조 원료 약재)"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A14.P1",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "한약관리기준마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A14.P1",
+   "gloss": "e 는 사건 c(우수 한약 관리기준)를 마련하는 행위이다"
+  },
+  {
+   "name": "한약관리기준시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A14.P1",
+   "gloss": "e 는 사건 c(우수 한약 관리기준)를 시행하는 행위이다"
+  },
+  {
+   "name": "우수한약관리기준",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "c"
+   ],
+   "def": "우수한약관리기준정의(c)",
+   "src": "L009543.A14.P1",
+   "gloss": "c 는 우수 한약 관리기준"
+  },
+  {
+   "name": "우수한약관리기준정의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A14.P1",
+   "gloss": "c 는 우수 한약재의 재배와 한약의 유통 및 제조관리에 관한 기준이다"
+  },
+  {
+   "name": "한약품질관리필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하면",
+   "src": "L009543.A14.P1",
+   "gloss": "x 에게 한약의 적정한 품질 관리를 위하여 필요하다고 인정되는 상태"
+  },
+  {
+   "name": "사용하게함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A14.P2",
+   "gloss": "e 는 주체가 대상에게 사용하게 하는 행위이다"
+  },
+  {
+   "name": "의약품제조업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A14.P2",
+   "gloss": "x 는 의약품제조업자"
+  },
+  {
+   "name": "한방의료기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A2.I1",
+   "gloss": "x 는 한방의료기관"
+  },
+  {
+   "name": "관리기준적합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A14.P2",
+   "gloss": "c 는 우수 한약 관리기준에 맞는 한약재 또는 한약 y 이다"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "종합계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P1",
+   "gloss": "x 는 한의약 육성·발전 종합계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A6.P1",
+   "gloss": "사건 e 에서 행위자가 대상(종합계획)을 수립한다"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A6.P1",
+   "gloss": "사건 e 에서 행위자가 대상을 심의한다"
+  },
+  {
+   "name": "한의약육성발전심의위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P3",
+   "gloss": "x 는 보건복지부장관 소속 한의약육성발전심의위원회"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A6.P2",
+   "gloss": "종합계획 내용에 항목이 포함된다"
+  },
+  {
+   "name": "기본목표방향",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P2.I1",
+   "gloss": "x 는 한의약 육성·발전의 기본목표와 방향"
+  },
+  {
+   "name": "연구기반지원제도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P2.I2",
+   "gloss": "x 는 한의약 연구 기반 조성 지원제도"
+  },
+  {
+   "name": "인력양성활용방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P2.I3",
+   "gloss": "x 는 한의약 인력 양성 및 활용 방안"
+  },
+  {
+   "name": "기술향상지원방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P2.I4",
+   "gloss": "x 는 한의약기술 향상과 지원 방안"
+  },
+  {
+   "name": "세계화방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P2.I5",
+   "gloss": "x 는 한의약 세계화를 위한 방안"
+  },
+  {
+   "name": "남북교류촉진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P2.I6",
+   "gloss": "x 는 한의약 분야 남북 교류협력 촉진 사항"
+  },
+  {
+   "name": "기타육성사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P2.I7",
+   "gloss": "x 는 그 밖에 한의약 육성·발전에 관한 사항"
+  },
+  {
+   "name": "두다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A6.P3",
+   "gloss": "주체가 기관(위원회)을 설치한다"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A6.P4",
+   "gloss": "위원회가 위원으로 구성된다"
+  },
+  {
+   "name": "공무원아닌위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P4",
+   "gloss": "x 는 공무원이 아닌 위원"
+  },
+  {
+   "name": "과반수확보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P4",
+   "gloss": "공무원 아닌 위원이 전체 위원의 과반수를 차지함"
+  },
+  {
+   "name": "필요사항정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "한의약육성발전심의위원회의 구성 및 운영에 관한 그 밖의 필요한 사항"
+  },
+  {
+   "name": "중앙행정기관직무관련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P6",
+   "gloss": "판단된 사항이 다른 중앙행정기관의 직무와 관련됨"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A6.P6",
+   "gloss": "사건 e 에서 행위자가 해당 중앙행정기관 장과 협의한다"
+  },
+  {
+   "name": "중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P6",
+   "gloss": "x 는 해당 중앙행정기관의 장"
+  },
+  {
+   "name": "종합계획확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P1",
+   "gloss": "x 는 종합계획이 확정된 상태 (보건복지부장관 기준 시점)"
+  },
+  {
+   "name": "주요시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A7",
+   "gloss": "x 는 소관 주요 시책"
+  },
+  {
+   "name": "추진방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A7",
+   "gloss": "x 는 주요 시책의 추진 방안"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A7",
+   "gloss": "사건 e 는 개체 y 를 시행하는 행위"
+  },
+  {
+   "name": "소관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A7",
+   "gloss": "개체 x 가 기관 y 의 소관 사무임"
+  },
+  {
+   "name": "매년",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "매년",
+   "src": "L009543.A7",
+   "gloss": "사건 e 가 매년 한 번 이상 이루어지는 시간 조건"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "지역계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A8.P1",
+   "gloss": "x 는 한의약 육성 지역계획"
+  },
+  {
+   "name": "관계법령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "관계 법령",
+   "what": "지역계획 수립·시행의 방법과 절차",
+   "src": "L009543.A8.P1"
+  },
+  {
+   "name": "실정고려",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "지방자치단체의 실정을 고려하여",
+   "src": "L009543.A8.P1"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A8.P2",
+   "gloss": "e 는 지역계획 c 의 제출 사건"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A8.P3",
+   "gloss": "e 는 기관 또는 단체 c 의 지정 사건"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A8.P3",
+   "gloss": "e 는 지역계획 c 의 수행 사건"
+  },
+  {
+   "name": "기관또는단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A8.P3",
+   "gloss": "x 는 기관 또는 단체"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A8.P1",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "장려",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A10.P1",
+   "gloss": "c 는 주체 x 가 대상 y 의 연구·개발을 장려하는 행위"
+  },
+  {
+   "name": "지원시책마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A10.P1",
+   "gloss": "x 가 y 를 위한 지원시책을 마련하는 것"
+  },
+  {
+   "name": "촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A10.P2",
+   "gloss": "x 가 공동·협동 연구를 촉진하는 것"
+  },
+  {
+   "name": "확립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A10.P3",
+   "gloss": "x 가 임상시험 및 검정체제를 확립하는 것"
+  },
+  {
+   "name": "수행위임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A10.P4",
+   "gloss": "x 가 y 로 하여금 연구·개발 등을 수행하게 하는 것"
+  },
+  {
+   "name": "보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A10.P5",
+   "gloss": "x 가 y 에게 그 사용 비용을 보조하는 것"
+  },
+  {
+   "name": "효율적추진필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009543.A10.P4",
+   "phrase": "필요하다고 인정하면"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "한방산업단지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A12.P1",
+   "gloss": "x 는 한방산업단지"
+  },
+  {
+   "name": "공동조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A12.P1",
+   "gloss": "e 는 민간인이 x 를 공동으로 조성하는 것"
+  },
+  {
+   "name": "시책마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A12.P1",
+   "gloss": "e 는 x 가 한방산업 기반 조성을 위한 시책을 마련하는 것"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A12.P1",
+   "gloss": "e 는 x 가 한방산업단지 조성에 행정적ㆍ재정적 지원을 하는 것"
+  },
+  {
+   "name": "심의거침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A12.P2",
+   "gloss": "e 는 x 에 관한 사항이 한의약육성발전심의위원회의 심의를 거치는 것"
+  },
+  {
+   "name": "심의위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A6.P3",
+   "gloss": "x 는 한의약육성발전심의위원회"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "한방산업단지의 지원 및 심의에 필요한 사항",
+   "src": "L009543.A12.P4"
+  },
+  {
+   "name": "지원대상사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A12.P1",
+   "gloss": "x 는 제1항 및 제2항에 따른 한방산업단지 지원 및 심의에 관한 사항"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "목적달성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A1",
+   "gloss": "x 는 이 법의 목적(국민건강 증진과 국가경제 발전에 이바지함)이 달성되는 상태에 있다"
+  },
+  {
+   "name": "육성사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A1",
+   "gloss": "x 는 한의약 육성의 기본방향·육성 기반 조성·한의약기술 연구개발 촉진에 필요한 사항이다"
+  },
+  {
+   "name": "시책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A3.P1",
+   "gloss": "c 는 주체 x 가 세우는 한의약기술 발전을 위한 종합적 시책"
+  },
+  {
+   "name": "진흥시책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A3.P2",
+   "gloss": "c 는 지방자치단체 x 가 세우는 한의약기술 진흥시책"
+  },
+  {
+   "name": "시책수립추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A3.P1",
+   "gloss": "x 가 시책 c 를 세우고 추진한다"
+  },
+  {
+   "name": "종합적",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009543.A3.P1",
+   "phrase": "종합적인",
+   "gloss": "시책의 포괄성 정도 (불확정)"
+  },
+  {
+   "name": "지역적특성고려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009543.A3.P2",
+   "phrase": "지역적 특성을 고려하여",
+   "gloss": "x 가 시책 c 를 세울 때 국가 시책과 지역적 특성을 고려함 (불확정)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "과학화정보화촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A4.P1",
+   "gloss": "c 는 행위 대상 과학화·정보화 촉진 시책"
+  },
+  {
+   "name": "필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009543.A4.P1",
+   "phrase": "필요한",
+   "gloss": "시책이 촉진에 필요하다는 판단"
+  },
+  {
+   "name": "정책참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A4.P2",
+   "gloss": "x 가 정책 개발·집행 과정에 참여하도록 하는 것"
+  },
+  {
+   "name": "민간전문가또는관련단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A4.P2",
+   "gloss": "x 는 민간전문가 또는 관련 단체"
+  },
+  {
+   "name": "폭넓게",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009543.A4.P2",
+   "phrase": "폭넓게",
+   "gloss": "참여가 폭넓게 이루어지는 정도"
+  },
+  {
+   "name": "투명성합리성",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L009543.A4.P2",
+   "see": "L001362.A5",
+   "gloss": "정책의 투명성과 합리성 (행정절차법 정의어 후보)"
+  },
+  {
+   "name": "한의약육성시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A5",
+   "gloss": "x 는 한의약 육성을 위한 시책"
+  },
+  {
+   "name": "기본방향",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A5",
+   "gloss": "x 는 한의약 육성의 기본방향 가운데 하나(각 호)"
+  },
+  {
+   "name": "시책관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A5",
+   "gloss": "사건 e: 행위자 x 가 시책 s 를 관리함"
+  },
+  {
+   "name": "시책운용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A5",
+   "gloss": "사건 e: 행위자 x 가 시책 s 를 운용함"
+  },
+  {
+   "name": "한방임상센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A11.P1",
+   "gloss": "x 는 한방임상센터"
+  },
+  {
+   "name": "임상시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A11.P1",
+   "gloss": "x 는 한방의료 및 한의약 관련 제품에 관한 임상시험"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A11.P1",
+   "gloss": "사건 e 로 개체 x 를 설치"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A11.P2",
+   "gloss": "사건 e 로 개체 x 를 운영"
+  },
+  {
+   "name": "한방의료기관또는단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A11.P2",
+   "gloss": "x 는 한방의료 기관 또는 단체"
+  },
+  {
+   "name": "효율적운영필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "arity_note": "1",
+   "src": "L009543.A11.P2",
+   "phrase": "효율적인 운영을 위하여 필요하다고 인정하면",
+   "gloss": "한방임상센터의 효율적 운영을 위하여 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "한약품질향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A15.P1",
+   "gloss": "x 는 한약 품질 향상의 대상(목적)이다"
+  },
+  {
+   "name": "각단계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A15.P1",
+   "gloss": "x 는 한약재 생산, 한약 제조, 유통 등 단계 중 하나이다"
+  },
+  {
+   "name": "조사연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A15.P2",
+   "gloss": "e 는 한약 품질 향상·유통·보관 선진화·국제통상 협력에 관한 정책·제도·현황 조사·연구이다"
+  },
+  {
+   "name": "국제통상협력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543.A15.P2",
+   "gloss": "x 는 한약의 국제통상 협력이다"
+  },
+  {
+   "name": "예산범위내",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009543.A16.P1",
+   "phrase": "예산의 범위에서",
+   "gloss": "x 는 예산의 범위 안에서 행해지는 지원 행위"
+  },
+  {
+   "name": "비용보조",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009543.A16.P1",
+   "gloss": "c 는 개체 k 가 시행하는 지역계획에 필요한 비용을 개체 y 에게 보조하는 사건"
+  },
+  {
+   "name": "지역계획시행비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A16.P1",
+   "gloss": "c 는 지역계획 p 의 시행에 필요한 비용"
+  },
+  {
+   "name": "일부또는전부",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009543.A16.P1",
+   "phrase": "전부나 일부",
+   "gloss": "x 는 비용의 전부 또는 일부"
+  },
+  {
+   "name": "지원사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A16.P2",
+   "gloss": "e 는 개체 y 에 대한 지원 사건"
+  },
+  {
+   "name": "지역계획수행기관단체",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A8.P3",
+   "gloss": "y 는 제8조제3항에 따라 지역계획을 수행하도록 지정된 기관 또는 단체 (x 의 지정 하에)"
+  },
+  {
+   "name": "지정수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A8.P3",
+   "gloss": "y 는 x 에 의해 지역계획 수행을 지정받은 기관 또는 단체"
+  },
+  {
+   "name": "보건의료기술진흥법적용",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L009543",
+   "gloss": "c 사항에 대하여 보건의료기술 진흥법이 적용됨 (표면 외부 법령 참조)"
+  },
+  {
+   "name": "이법규정사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543",
+   "gloss": "c 는 이 법에서 규정한 사항이다"
+  },
+  {
+   "name": "한의약육성사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009543",
+   "gloss": "c 는 한의약기술의 연구ㆍ개발 등 한의약 육성에 관한 사항이다"
+  },
+  {
+   "name": "협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A9.P1",
+   "gloss": "e 는 x 가 y 에게 자료 제공 등 협조를 요청하는 사건"
+  },
+  {
+   "name": "수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A9.P1",
+   "gloss": "e 는 종합계획·추진방안·지역계획을 수립·시행하는 사건"
+  },
+  {
+   "name": "협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A9.P2",
+   "gloss": "e 는 y 가 요청에 응하여 x 에게 협조하는 사건"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유",
+   "src": "L009543.A9.P2",
+   "gloss": "협조 의무를 면하게 하는 특별한 사유 (불확정)"
+  },
+  {
+   "name": "요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009543.A9.P2",
+   "gloss": "x 가 e 로 협조 요청을 받은 사건"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "한약품질관리필요(x)",
+   "act": "∃ e. 한약관리기준마련(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 우수한약관리기준(c)",
+   "tgt": "우수 한약 관리기준",
+   "tgt_class": "rule",
+   "obj": "한약",
+   "obj_class": "record",
+   "note": "마련하여 시행할 수 있다의 시행은 N1 내 별도 권한으로 보지 않고 N2 와 독립된 시행 권한으로 처리하지 않음; 시행 부분은 vocab 한약관리기준시행으로 두되 규범 표현은 마련 중심",
+   "id": "A14.N1",
+   "src": "L009543.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "우수한약관리기준(c) ∧ 관리기준적합(c,y)",
+   "act": "∃ e. 사용하게함(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,y) ∧ (의약품제조업자(z) ∨ 한방의료기관(z))",
+   "tgt": "한약재와 한약",
+   "tgt_class": "act",
+   "obj": "한약",
+   "obj_class": "record",
+   "id": "A14.N2",
+   "src": "L009543.A14.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "∃ k. 종합계획(k) ∧ ∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ ∃ s. 심의(s) ∧ 행위자(s,한의약육성발전심의위원회) ∧ 대상(s,k)",
+   "tgt": "종합계획",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "note": "5년마다 수립. 주기는 원문 '5년마다'로 별도 표시 필요",
+   "id": "A6.N1",
+   "src": "L009543.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "종합계획(k)",
+   "cond": "⊤",
+   "act": "포함(k,기본목표방향)",
+   "tgt": "기본목표와 방향",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A6.N2",
+   "src": "L009543.A6.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "종합계획(k)",
+   "cond": "⊤",
+   "act": "포함(k,연구기반지원제도)",
+   "tgt": "지원제도",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A6.N3",
+   "src": "L009543.A6.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "종합계획(k)",
+   "cond": "⊤",
+   "act": "포함(k,인력양성활용방안)",
+   "tgt": "인력 양성 및 활용 방안",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L009543.A6.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "종합계획(k)",
+   "cond": "⊤",
+   "act": "포함(k,기술향상지원방안)",
+   "tgt": "기술향상과 지원 방안",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A6.N5",
+   "src": "L009543.A6.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "종합계획(k)",
+   "cond": "⊤",
+   "act": "포함(k,세계화방안)",
+   "tgt": "세계화를 위한 방안",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A6.N6",
+   "src": "L009543.A6.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "종합계획(k)",
+   "cond": "⊤",
+   "act": "포함(k,남북교류촉진)",
+   "tgt": "남북 교류협력 촉진",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A6.N7",
+   "src": "L009543.A6.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "종합계획(k)",
+   "cond": "⊤",
+   "act": "포함(k,기타육성사항)",
+   "tgt": "그 밖의 육성·발전 사항",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "id": "A6.N8",
+   "src": "L009543.A6.P2.I7"
+  },
+  {
+   "slot": "N9",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "∃ c. 한의약육성발전심의위원회(c) ∧ ∃ e. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "한의약육성발전심의위원회",
+   "tgt_class": "body",
+   "obj": "한의약육성발전심의위원회",
+   "obj_class": "body",
+   "note": "목적절 '종합계획을 심의하게 하기 위하여'는 목적 조건으로 act 에 포함하지 않음",
+   "id": "A6.N9",
+   "src": "L009543.A6.P3"
+  },
+  {
+   "slot": "N10",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "한의약육성발전심의위원회(c)",
+   "cond": "⊤",
+   "act": "구성(c,위원장1명부위원장1명) ∧ 위원수(c,20명이내)",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "한의약육성발전심의위원회",
+   "obj_class": "body",
+   "id": "A6.N10",
+   "src": "L009543.A6.P4"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "x"
+   ],
+   "subject": "한의약육성발전심의위원회(c)",
+   "cond": "⊤",
+   "act": "과반수확보(공무원아닌위원)",
+   "tgt": "공무원 아닌 위원",
+   "tgt_class": "body",
+   "obj": "한의약육성발전심의위원회",
+   "obj_class": "body",
+   "note": "과반수 비율은 원문 '과반수'를 그대로 사용",
+   "id": "A6.N11",
+   "src": "L009543.A6.P4"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "∃ b. 기타중앙행정기관(b) ∧ 중앙행정기관직무관련(b) ∧ 중앙행정기관장(b)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ ∃ k. 종합계획(k) ∧ ∃ s. 수립(s) ∧ 행위자(s,x) ∧ 대상(s,k)",
+   "tgt": "종합계획",
+   "tgt_class": "record",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "note": "협의는 수립 이전에 이루어져야 함 (후행 조건)",
+   "id": "A6.N13",
+   "src": "L009543.A6.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "m",
+    "e1",
+    "e2"
+   ],
+   "subject": "보건복지부장관(x) ∨ 관계중앙행정기관장(x)",
+   "cond": "종합계획확정(m) ∧ 소관(m,x) ∧ 주요시책(m)",
+   "act": "∃ p. 추진방안(p) ∧ 소관(p,x) ∧ 수립(e1,p) ∧ 행위자(e1,x) ∧ 매년(e1) ∧ 수립(e2,p) ∧ 행위자(e2,x) ∧ 매년(e2)",
+   "tgt": "추진 방안",
+   "tgt_class": "record",
+   "obj": "주요 시책",
+   "obj_class": "measure",
+   "note": "수립·시행 두 행위를 묶은 의무. 시행 부분은 별도 슬롯으로 분리 가능하나 원문 한 문장이므로 N1 에 합침. 기초로 한다(기초) 는 cond 로 흡수.",
+   "id": "A7.N1",
+   "src": "L009543.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "종합계획(c) ∧ 종합계획확정(c) ∧ 관계법령정함(c) ∧ 실정고려(x,c)",
+   "act": "∃ e c2. 수립(e) ∧ 행위자(e,x) ∧ 내용(e,c2) ∧ 지역계획(c2)",
+   "tgt": "지역계획",
+   "tgt_class": "record",
+   "obj": "지역계획",
+   "obj_class": "record",
+   "note": "지역계획 정의 어구는 A8.P1 에서 도입됨",
+   "id": "A8.N1",
+   "src": "L009543.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "지역계획(c) ∧ 수립(c)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 보건복지부장관(y)",
+   "tgt": "지역계획",
+   "tgt_class": "record",
+   "obj": "지역계획",
+   "obj_class": "record",
+   "note": "제1항에 따라 수립한 지역계획 — 수립 사건 결속은 암묵적",
+   "id": "A8.N2",
+   "src": "L009543.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "기관또는단체(y)",
+   "act": "∃ e c2. 지정(e) ∧ 행위자(e,x) ∧ 내용(e,y) ∧ ∃ e2. 수행(e2) ∧ 행위자(e2,y) ∧ 내용(e2,c2) ∧ 지역계획(c2)",
+   "tgt": "기관 또는 단체",
+   "tgt_class": "body",
+   "obj": "지역계획",
+   "obj_class": "record",
+   "alt": "⊥",
+   "note": "지정하여 수행하게 할 수 있다 — 허용 규범",
+   "id": "A8.N3",
+   "src": "L009543.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "기관(x) ∨ 국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 장려(e,x) ∧ 지원시책마련(e,x)",
+   "tgt": "연구·개발 및 지원시책",
+   "tgt_class": "measure",
+   "obj": "한의약",
+   "obj_class": "act",
+   "id": "A10.N1",
+   "src": "L009543.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 촉진(e,x)",
+   "tgt": "공동·협동 연구",
+   "tgt_class": "act",
+   "obj": "한의약 연구 및 기술개발",
+   "obj_class": "act",
+   "id": "A10.N2",
+   "src": "L009543.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 확립(e,x)",
+   "tgt": "임상시험 및 검정체제",
+   "tgt_class": "measure",
+   "obj": "한방의료 및 한의약 관련 제품",
+   "obj_class": "act",
+   "id": "A10.N3",
+   "src": "L009543.A10.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "효율적추진필요인정(x)",
+   "act": "∃ e. 지정(e,x) ∧ 대상(e,y) ∧ 수행위임(e,y)",
+   "tgt": "기관 또는 단체",
+   "tgt_class": "body",
+   "obj": "연구·개발 등",
+   "obj_class": "act",
+   "id": "A10.N4",
+   "src": "L009543.A10.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "∃ e. 지정(e,x) ∧ 대상(e,y)",
+   "act": "∃ e. 보조(e,x) ∧ 상대방(e,y)",
+   "tgt": "사용 비용",
+   "tgt_class": "money",
+   "obj": "연구·개발 등을 수행하는 기관 또는 단체",
+   "obj_class": "body",
+   "id": "A10.N5",
+   "src": "L009543.A10.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ e. 시책마련(e,x)",
+   "tgt": "시책",
+   "tgt_class": "rule",
+   "obj": "한방산업단지",
+   "obj_class": "act",
+   "note": "목적 선언 성격; 한방산업 기반 조성 시책 마련",
+   "id": "A12.N1",
+   "src": "L009543.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "∃ y. 한방산업단지(y) ∧ 공동조성(e,y)",
+   "act": "∃ f. 지원(f,x) ∧ 대상(f,y)",
+   "tgt": "한방산업단지 조성",
+   "tgt_class": "measure",
+   "obj": "한방산업단지",
+   "obj_class": "act",
+   "note": "민간인 공동 조성 시 행정적ㆍ재정적 지원 가능; 주체 지방자치단체 포함 해석은 원문 '국가와 지방자치단체는' 에 근거",
+   "id": "A12.N2",
+   "src": "L009543.A12.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "지원대상사항(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의거침(e,x) ∧ 대상(e,x)",
+   "tgt": "심의",
+   "tgt_class": "proceeding",
+   "obj": "한방산업단지 지원",
+   "obj_class": "measure",
+   "note": "제6조제3항 심의위원회 심의 필요",
+   "id": "A12.N3",
+   "src": "L009543.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "육성사항(x)",
+   "act": "목적달성(x)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문으로 의무·권한을 부과하지 않음; 정함(규정)은 법 본문이 수행하는 기능이며 별도 규범 슬롯이 없다",
+   "id": "A1.N1",
+   "src": "L009543.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ e. 시책수립추진(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 시책(c,x)",
+   "tgt": "한의약기술 발전 시책",
+   "tgt_class": "measure",
+   "obj": "한의약기술",
+   "obj_class": "record",
+   "note": "대상 발전·시책 — 종합적은 ot 로 처리",
+   "id": "A3.N1",
+   "src": "L009543.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "∃ y. 국가(y) ∧ 지역적특성고려(x,c)",
+   "act": "∃ e. 시책수립추진(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 진흥시책(c,x)",
+   "tgt": "한의약기술 진흥시책",
+   "tgt_class": "measure",
+   "obj": "한의약기술",
+   "obj_class": "record",
+   "note": "국가의 시책을 고려한다는 조건은 존재 기술로 두었음; 지역적 특성 고려는 ot",
+   "id": "A3.N2",
+   "src": "L009543.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 시책수립추진(e,x) ∧ 행위자(e,x) ∧ 대상(e,과학화정보화촉진) ∧ 필요(e,시책)",
+   "tgt": "한의약기술 과학화·정보화 촉진 시책",
+   "tgt_class": "measure",
+   "obj": "한의약기술",
+   "obj_class": "act",
+   "note": "주체는 국가와 지방자치단체 모두",
+   "id": "A4.N1",
+   "src": "L009543.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 정책참여(e,x) ∧ 행위자(e,x) ∧ 상대방(e,민간전문가또는관련단체) ∧ 폭넓게(e,정책개발집행과정)",
+   "tgt": "정책 개발 및 집행 과정",
+   "tgt_class": "proceeding",
+   "obj": "한의약기술정책",
+   "obj_class": "record",
+   "note": "투명성·합리성 제고 목적은 act 의 목적 조건으로 추가 가능",
+   "id": "A4.N2",
+   "src": "L009543.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "b"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "한의약육성시책(s) ∧ 기본방향(b)",
+   "act": "∃ e. 시책마련(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 내용(e,b)",
+   "tgt": "한의약 육성을 위한 각종 시책",
+   "tgt_class": "measure",
+   "obj": "한의약 육성 시책",
+   "obj_class": "measure",
+   "note": "각 호 기본방향에 따른 마련·관리·운용을 하나의 슬롯으로 묶음; 관리·운용은 별도 규범으로 분해하지 않음",
+   "id": "A5.N1",
+   "src": "L009543.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "임상시험(e) ∧ 제10조제3항해당(e)",
+   "act": "∃ c. 한방임상센터(c) ∧ 설치(e,x) ∧ 대상(e,c)",
+   "tgt": "한방임상센터",
+   "tgt_class": "body",
+   "obj": "한방임상센터",
+   "obj_class": "body",
+   "note": "보건복지부장관(x) 은 행위자 외 개체 명사 미선언; 보건복지부장관 기호는 기관(x) 로 대체 가능",
+   "id": "A11.N1",
+   "src": "L009543.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "한방임상센터(i) ∧ 효율적운영필요인정(x)",
+   "act": "∃ g. 한방의료기관또는단체(g) ∧ 지정(e,x) ∧ 대상(e,g) ∧ 내용(e,i) ∧ 운영(e,g)",
+   "tgt": "한방의료 기관 또는 단체",
+   "tgt_class": "body",
+   "obj": "한방임상센터",
+   "obj_class": "body",
+   "note": "제1항 참조 한방임상센터 를 i 로 결속",
+   "id": "A11.N2",
+   "src": "L009543.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 시책(e) ∧ 행위자(e,x) ∧ 대상(e,e) ∧ 내용(e,e) ∧ 한약품질향상(e) ∧ 각단계(e)",
+   "tgt": "한약의 품질 향상 시책",
+   "tgt_class": "measure",
+   "obj": "한약",
+   "obj_class": "record",
+   "note": "마련 행위의 대상 개체 결속은 원문에서 암묵적",
+   "id": "A15.N1",
+   "src": "L009543.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 조사연구(e) ∧ 행위자(e,x) ∧ 대상(e,e) ∧ 내용(e,e) ∧ 국제통상협력(e)",
+   "tgt": "관련 정책·제도 및 현황",
+   "tgt_class": "record",
+   "obj": "한약",
+   "obj_class": "record",
+   "note": "조사·연구 대상 정책·제도·현황의 개체 결속은 원문에서 암묵적",
+   "id": "A15.N2",
+   "src": "L009543.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "p",
+    "c"
+   ],
+   "subject": "기관(x) ∧ 국가(x)",
+   "cond": "지방자치단체(y) ∧ 지역계획(p) ∧ 지역계획시행비용(c,p) ∧ 일부또는전부(c)",
+   "act": "∃ e. 비용보조(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "지역계획",
+   "obj_class": "proceeding",
+   "note": "예산범위내 는 act 의 부가 제약으로 보류",
+   "id": "A16.N1",
+   "src": "L009543.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "∃ z. 지역계획수행기관단체(y,z) ∧ 지정수행(y,x) ∧ 지역계획(p)",
+   "act": "∃ e. 지원사건(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,p)",
+   "tgt": "기관 또는 단체",
+   "tgt_class": "body",
+   "obj": "지역계획",
+   "obj_class": "proceeding",
+   "note": "제8조제3항 참조는 지방자치단체의 장의 지정을 전제로 함",
+   "id": "A16.N2",
+   "src": "L009543.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "¬ 이법규정사항(c) ∧ 한의약육성사항(c)",
+   "act": "보건의료기술진흥법적용(c,c)",
+   "tgt": "한의약 육성에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "보건의료기술 진흥법",
+   "obj_class": "rule",
+   "note": "'따른다'는 적용 관계를 나타내나, 원문상 의무·권한 주체가 없어 선언(declaration)으로 분류. 적용 대상 c 는 이 법 외에 규정된 한의약 육성 사항",
+   "id": "A18.N1",
+   "src": "L009543.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "기관(x)",
+   "cond": "필요(수립시행)",
+   "act": "∃ e. 협조요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,수립시행)",
+   "tgt": "자료 제공 등 협조",
+   "tgt_class": "act",
+   "obj": "종합계획",
+   "obj_class": "record",
+   "note": "보건복지부장관·중앙행정기관장·지방자치단체장만 수범자; 관계 기관·단체 등이 y",
+   "id": "A9.N1",
+   "src": "L009543.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "e"
+   ],
+   "subject": "기관(y)",
+   "cond": "∃ e0. 요청받음(e0,y) ∧ 행위자(e0,x) ∧ ¬ ∃ b. 특별사유(b)",
+   "act": "∃ e. 협조(e) ∧ 행위자(e,y) ∧ 상대방(e,x)",
+   "tgt": "협조 요청",
+   "tgt_class": "act",
+   "obj": "협조요청",
+   "obj_class": "act",
+   "exempt": "∃ b. 특별사유(b)",
+   "note": "협조 요청의 근거는 N1 의 요청 사건 e0",
+   "id": "A9.N2",
+   "src": "L009543.A9.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,1413 @@
+{
+ "law": "L001283",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "장기입원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A17.P1",
+   "gloss": "x 는 장기입원 또는 요양 등 직무 외의 사유로 1개월 이상 근무하지 못한 상태에 있다"
+  },
+  {
+   "name": "근무불능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001283.A17.P1",
+   "phrase": "직무 외의 사유로 1개월 이상 근무하지 못한 경우"
+  },
+  {
+   "name": "연장복무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A17.P1",
+   "gloss": "c 는 기간 e 에 해당하는 기간을 연장하여 복무하게 하는 조치"
+  },
+  {
+   "name": "신분박탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A16.I4",
+   "gloss": "x 가 제16조제4호 사유로 신분을 박탈당함"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A17.P2",
+   "gloss": "x 가 의무 i 를 위반하거나 게을리함"
+  },
+  {
+   "name": "사유상응",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001283.A17.P2",
+   "phrase": "그 사유에 상응하는 적절한 기간"
+  },
+  {
+   "name": "감액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A17.P2",
+   "gloss": "x 의 봉급을 3분의 1 이하 범위에서 감액함"
+  },
+  {
+   "name": "견책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A17.P2",
+   "gloss": "x 를 견책함"
+  },
+  {
+   "name": "직무외사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001283.A17.P1",
+   "phrase": "장기입원 또는 요양 등 직무 외의 사유"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "보수지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A14.P1",
+   "gloss": "c 는 개인 x 에게 지급된 보수 및 여비 등 이다"
+  },
+  {
+   "name": "공익법무관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A2.I1",
+   "gloss": "x 는 공익법무관이다"
+  },
+  {
+   "name": "군인보수한도",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001283.A14.P1",
+   "phrase": "군인 보수(報酬)의 한도에서"
+  },
+  {
+   "name": "보수기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001283.A14.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 보수의 기준 등"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A10",
+   "gloss": "x 는 공익법무관이 맡은 업무"
+  },
+  {
+   "name": "종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A10",
+   "gloss": "x 가 업무 e 에 종사한다"
+  },
+  {
+   "name": "성실",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001283.A10",
+   "phrase": "성실히"
+  },
+  {
+   "name": "직장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A10",
+   "gloss": "x 는 직장"
+  },
+  {
+   "name": "이탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A10",
+   "gloss": "x 가 직장을 이탈한다"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A10",
+   "gloss": "각급 기관의 장이 x 에게 직장 이탈을 허가한다"
+  },
+  {
+   "name": "정당사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001283.A10",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A1",
+   "gloss": "x 는 이 법이 정하는 목적 선언의 대상"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "결격사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A7",
+   "gloss": "x 는 국가공무원법 제33조 각 호의 어느 하나에 해당하는 사람"
+  },
+  {
+   "name": "공익법무관임용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A7",
+   "gloss": "사건 e 로 개체 x 를 공익법무관으로 임용"
+  },
+  {
+   "name": "신분박탈처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A18",
+   "gloss": "c 는 공익법무관 x 에 대한 신분 박탈 처분 사건"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A18",
+   "gloss": "e 는 사건 c 에 관한 청문 절차를 실시하는 행위"
+  },
+  {
+   "name": "법무부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A18",
+   "gloss": "x 는 법무부장관이다"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "변호사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A87",
+   "gloss": "x 는 변호사"
+  },
+  {
+   "name": "직권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법원의 직권 (당사자의 신청 없이)"
+  },
+  {
+   "name": "변호인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A30",
+   "gloss": "x 는 피의자·피고인 y 의 변호인"
+  },
+  {
+   "name": "자격등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A20.P1",
+   "gloss": "x 는 변호사 자격등록을 한 사람"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A20.P1",
+   "gloss": "x 가 이 법에서 정한 업무 y 를 수행하는 것"
+  },
+  {
+   "name": "법정업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A20.P1",
+   "gloss": "y 는 이 법에서 정한 업무"
+  },
+  {
+   "name": "선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A20.P2",
+   "gloss": "법원 x 가 공익법무관 y 를 변호인으로 선정하는 것"
+  },
+  {
+   "name": "직권선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A20.P2",
+   "gloss": "사건 e 가 법원의 직권(당사자 신청 없이)에 의한 선정임"
+  },
+  {
+   "name": "인원확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A4.P1",
+   "gloss": "사건 e 로 개체 x 를 매년도 공익법무관 필요 인원으로 미리 정함"
+  },
+  {
+   "name": "예산요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A4.P1",
+   "gloss": "사건 e 로 인원 x 에 따른 예산을 요구함"
+  },
+  {
+   "name": "명단통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A4.P2",
+   "gloss": "사건 e 로 편입자 명단 c 를 통보함"
+  },
+  {
+   "name": "편입자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A4.P2",
+   "gloss": "y 는 병역법 제34조의6제1항에 따라 공익법무관에 편입된 사람 (x 의 명단 대상)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "직무교육",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A5.P1",
+   "gloss": "c 는 사건 e 에서 제공되는 직무수행 교육"
+  },
+  {
+   "name": "교육성적양호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A5.P1",
+   "gloss": "x 의 교육 성적이 양호함"
+  },
+  {
+   "name": "임용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A5.P1",
+   "gloss": "사건 e 에서 x 를 공익법무관으로 임용"
+  },
+  {
+   "name": "종사명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A5.P1",
+   "gloss": "사건 e 에서 x 에게 법률구조업무 또는 국가소송 등 사무 종사를 명함"
+  },
+  {
+   "name": "연기원제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A5.P1",
+   "gloss": "x 가 직무교육 소집 연기원을 제출함"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001283.A5.P2",
+   "phrase": "정당한 사유",
+   "gloss": "x 가 직무교육을 받지 아니한 사유가 정당함"
+  },
+  {
+   "name": "직무교육미이수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A5.P2",
+   "gloss": "x 가 직무교육을 받지 아니함"
+  },
+  {
+   "name": "임용되지아니함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A5.P2",
+   "gloss": "x 가 공익법무관으로 임용되지 아니함"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001283.A5.P1",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 로부터 e 까지 지체 없이"
+  },
+  {
+   "name": "명단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A5.P2",
+   "gloss": "c 는 명단 기록(문서)"
+  },
+  {
+   "name": "각급기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A2.I4",
+   "gloss": "x 는 각급 기관의 장"
+  },
+  {
+   "name": "병무청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A4.P2",
+   "gloss": "x 는 병무청장"
+  },
+  {
+   "name": "통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A5.P2",
+   "gloss": "사건 e 가 통보 행위"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001283.A5.P3",
+   "instrument": "대통령령",
+   "what": "직무교육과 종사명령에 필요한 사항"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "위임가능권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A21.P1",
+   "gloss": "x 의 권한 e 를 다른 기관에 위임할 수 있다"
+  },
+  {
+   "name": "위탁가능권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A21.P1",
+   "gloss": "x 의 권한 e 를 다른 기관에 위탁할 수 있다"
+  },
+  {
+   "name": "법무부장관권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A21.P1",
+   "gloss": "e 는 이 법에 따른 법무부장관의 권한이며 x 가 그 주체"
+  },
+  {
+   "name": "법인대표권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A21.P2",
+   "gloss": "e 는 제2조제2호가목 법인 대표자의 권한이며 x 가 그 주체"
+  },
+  {
+   "name": "재위임가능권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A21.P3",
+   "gloss": "x 가 위탁받은 권한 e 를 법무부장관 승인을 받아 재위임할 수 있다"
+  },
+  {
+   "name": "재위탁가능권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A21.P3",
+   "gloss": "x 가 위탁받은 권한 e 를 법무부장관 승인을 받아 재위탁할 수 있다"
+  },
+  {
+   "name": "위탁받은권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A21.P3",
+   "gloss": "e 는 제1항에 따라 법무부장관으로부터 x 가 위탁받은 권한"
+  },
+  {
+   "name": "승인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A21.P3",
+   "gloss": "법무부장관이 e 를 승인함 (재위임·재위탁 요건)"
+  },
+  {
+   "name": "공익법무관근무기관장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A21.P2",
+   "gloss": "y 는 공익법무관이 근무하는 기관의 장"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "선고유예",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A59",
+   "gloss": "x 는 형의 선고유예"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "신분상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A15",
+   "gloss": "x 는 공익법무관 신분을 당연히 잃는다"
+  },
+  {
+   "name": "결격사유33",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001719.A33",
+   "see": "국가공무원법 제33조 각 호 결격사유",
+   "gloss": "x 는 「국가공무원법」 제33조 각 호의 어느 하나에 해당한다"
+  },
+  {
+   "name": "파산선고수령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A15",
+   "gloss": "x 는 파산선고를 받은 사람이다"
+  },
+  {
+   "name": "면책신청기한내미신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A15",
+   "gloss": "x 는 신청기한 내에 면책신청을 하지 아니하였다"
+  },
+  {
+   "name": "면책불허가확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A15",
+   "gloss": "x 에 대해 면책불허가 결정 또는 면책 취소가 확정되었다"
+  },
+  {
+   "name": "형선고유예수령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A15",
+   "gloss": "x 는 금고 이상의 형의 선고유예를 받았다"
+  },
+  {
+   "name": "직무관련범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A15",
+   "gloss": "x 는 직무와 관련하여 단서에 열거된 죄를 범하였다"
+  },
+  {
+   "name": "근무상황평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A13",
+   "gloss": "사건 e 는 개체 y 의 근무상황과 직무수행 실적을 평가하는 행위"
+  },
+  {
+   "name": "반기종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A13",
+   "gloss": "a 는 반기의 종료 시점"
+  },
+  {
+   "name": "반기보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A13",
+   "gloss": "사건 e 는 반기 종료 후 평가 결과를 보고하는 행위"
+  },
+  {
+   "name": "1개월이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001283.A13",
+   "phrase": "1개월 이내에",
+   "gloss": "사건 a 로부터 1개월 이내에 사건 e 가 이루어짐"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A12",
+   "gloss": "x 는 보고 대상이 되는 사유"
+  },
+  {
+   "name": "사유해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A12.I1",
+   "gloss": "x 가 사유 c 에 해당함"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A12",
+   "gloss": "사건 e 로 사유 c 를 법무부장관에게 보고함"
+  },
+  {
+   "name": "구체적",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "구체적으로 밝혀",
+   "src": "L001283.A12"
+  },
+  {
+   "name": "국가공무원법결격",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001719.A33",
+   "src": "L001283.A12.I1",
+   "gloss": "x 는 국가공무원법 제33조 각 호의 어느 하나에 해당한다"
+  },
+  {
+   "name": "자격상실정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A12.I2",
+   "gloss": "x 가 변호사 자격을 상실하거나 정지당함"
+  },
+  {
+   "name": "근무불능사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A12.I3",
+   "gloss": "x 가 신체적·정신적 장애 또는 생사·소재불명으로 근무하지 못함"
+  },
+  {
+   "name": "기소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A12.I4",
+   "gloss": "x 가 형사사건으로 기소됨"
+  },
+  {
+   "name": "의무위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A12.I5",
+   "gloss": "x 가 이 법 또는 명령 등 직무상 의무 i 를 위반하거나 게을리함"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A11",
+   "gloss": "x 가 y 에 대하여 지휘ㆍ감독한다"
+  },
+  {
+   "name": "복무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A11",
+   "gloss": "x 는 공익법무관의 복무"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001283.A6",
+   "phrase": "필요하다고 인정하면",
+   "gloss": "x 가 변경의 필요가 있다고 인정하는 상태"
+  },
+  {
+   "name": "각급기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A2.I4",
+   "gloss": "x 는 각급 기관"
+  },
+  {
+   "name": "근무지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A6",
+   "gloss": "x 는 근무 지역"
+  },
+  {
+   "name": "근무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A6",
+   "gloss": "x 가 기관 또는 지역 y 에서 근무한다"
+  },
+  {
+   "name": "근무변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A6",
+   "gloss": "사건 e 로 개체 x 의 근무 기관 또는 근무 지역을 변경함"
+  },
+  {
+   "name": "임기제공무원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001719.A26_5",
+   "see": "L001719.A26_5",
+   "gloss": "x 는 「국가공무원법」 제26조의5에 따른 임기제공무원이다"
+  },
+  {
+   "name": "법무부소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001283.A3",
+   "gloss": "x 는 기관 b 에 소속된다 (b 는 법무부)"
+  },
+  {
+   "name": "법무부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A3",
+   "gloss": "x 는 법무부"
+  },
+  {
+   "name": "법률에서정한업무",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "법률",
+   "what": "이 법 및 다른 법률에서 공익법무관의 업무로 정한 것",
+   "src": "L001283.A9"
+  },
+  {
+   "name": "직무교육불응",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유 없이 임용 후의 직무교육 소집명령에 응하지 아니하였을 때",
+   "src": "L001283.A16.I2",
+   "gloss": "x 가 정당한 사유 없이 직무교육 소집명령에 응하지 아니함"
+  },
+  {
+   "name": "직장이탈과다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A16.I3",
+   "gloss": "x 가 제10조를 위반하여 통산 8일 이상 직장을 이탈하거나 해당 분야 업무에 종사하지 아니함"
+  },
+  {
+   "name": "직무복귀불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A16.I4",
+   "gloss": "x 가 장애 등으로 1년 이내 또는 3개월 이내에 직무로 복귀할 수 없거나 직무를 감당할 수 없게 됨"
+  },
+  {
+   "name": "형사기소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A16.I5",
+   "gloss": "x 가 형사사건으로 기소됨"
+  },
+  {
+   "name": "의무위반근무불량",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001283.A16.I6",
+   "gloss": "x 가 이 법 또는 그에 따른 명령이나 직무상 의무를 위반하거나 근무성적이 매우 불량함"
+  },
+  {
+   "name": "신분유지부적절",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공익법무관의 신분을 유지하는 것이 부적절할 때",
+   "src": "L001283.A16.I5",
+   "gloss": "x 의 신분을 유지하는 것이 부적절함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "t"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "공익법무관(y) ∧ 근무불능(y,t)",
+   "act": "연장복무(x,y,t)",
+   "tgt": "기간",
+   "tgt_class": "proceeding",
+   "obj": "공익법무관",
+   "obj_class": "personal_data",
+   "exempt": "∃ s. 신분박탈(y,s) ∧ 제16조제4호(s)",
+   "note": "기간 연장 복무 재량 허용",
+   "id": "A17.N1",
+   "src": "L001283.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i",
+    "t"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "공익법무관(y) ∧ 위반(y,i) ∧ 사유상응(y,t)",
+   "act": "연장복무(x,y,t) ∨ (∃ w. 감액(x,y,w) ∧ 3분의1이하(w)) ∨ 견책(x,y)",
+   "tgt": "처분",
+   "tgt_class": "measure",
+   "obj": "공익법무관",
+   "obj_class": "personal_data",
+   "exempt": "신분박탈(y,i) ∨ 직장이탈(y,i) ∨ 병역연장(y,i)",
+   "note": "exempt 의 세부 사유는 제16조제2호·제3호·제5호·제6호 및 병역법 제35조의2제2항 참조",
+   "id": "A17.N2",
+   "src": "L001283.A17.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공익법무관(x)",
+   "cond": "군인보수한도(e)",
+   "act": "∃ c. 보수지급(c,x) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "보수 및 여비 등",
+   "tgt_class": "money",
+   "obj": "보수 및 여비 등",
+   "obj_class": "money",
+   "note": "주체 '공익법무관에 대하여'는 수혜자이므로 subject 로 두었고 지급 주체는 원문에 없어 행위자(e,x) 로 표기",
+   "id": "A14.N1",
+   "src": "L001283.A14.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공익법무관(x)",
+   "cond": "업무(e) ∧ 종사(x,e)",
+   "act": "성실(x,e)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "성실히 종사하여야 한다",
+   "id": "A10.N1",
+   "src": "L001283.A10"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "공익법무관(x)",
+   "cond": "직장(j) ∧ ¬ 허가(x,j) ∧ ¬ 정당사유(x,j)",
+   "act": "이탈(x,j)",
+   "tgt": "직장",
+   "tgt_class": "act",
+   "obj": "직장",
+   "obj_class": "act",
+   "note": "각급 기관의 장의 허가 또는 정당한 사유 없이 직장을 이탈하여서는 아니 된다",
+   "id": "A10.N2",
+   "src": "L001283.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x)",
+   "tgt": "법률구조 제공과 소송 사무 지원 및 인사·복무 특례",
+   "tgt_class": "rule",
+   "obj": "공익법무관에 관한 법률",
+   "obj_class": "rule",
+   "note": "목적 선언 조문으로 규범력 없음; 제공·지원 등은 목적 설명이며 의무 규범이 아님",
+   "id": "A1.N1",
+   "src": "L001283.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "결격사유(x)",
+   "act": "∀ e. 공익법무관임용(e,x) → ⊥",
+   "tgt": "공익법무관 임용",
+   "tgt_class": "body",
+   "obj": "공익법무관",
+   "obj_class": "body",
+   "note": "국가공무원법 제33조 각 호 내용은 외부 참조 L001719.A33 로 위임. 금지 표현은 임용 불가이므로 prohibition 으로 표기",
+   "id": "A7.N1",
+   "src": "L001283.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "신분박탈처분(c,x) ∧ 행위자(c,x) ∧ 처분예정(c)",
+   "act": "∃ e. 청문실시(e,c) ∧ 행위자(e,x)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "공익법무관 신분 박탈 처분",
+   "obj_class": "measure",
+   "note": "제16조 신분 박탈 처분을 하려는 경우에 한정; 처분예정(c) 은 '하려는 경우'를 옮긴 불확정 조건",
+   "id": "A18.N1",
+   "src": "L001283.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공익법무관(x)",
+   "cond": "법정업무(y)",
+   "act": "업무수행(x,y)",
+   "tgt": "법정업무",
+   "tgt_class": "act",
+   "obj": "공익법무관",
+   "obj_class": "body",
+   "exempt": "자격등록(x)",
+   "note": "변호사법 제7조 자격등록 의무에 대한 특칙: 등록 없이 수행 허용",
+   "id": "A20.N1",
+   "src": "L001283.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "법원(x)",
+   "cond": "공익법무관(y)",
+   "act": "∃ e. 선정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 직권선정(e)",
+   "tgt": "공익법무관",
+   "tgt_class": "body",
+   "obj": "변호인",
+   "obj_class": "body",
+   "id": "A20.N2",
+   "src": "L001283.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "∃ c. 기관(c) ∧ 협의(x,c)",
+   "act": "∃ e. 인원확정(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "공익법무관 필요 인원",
+   "tgt_class": "record",
+   "obj": "공익법무관",
+   "obj_class": "personal_data",
+   "note": "병무청장과 협의는 cond 에 근사 표현. 협의 술어는 목록에 없어 vocab 미선언 — 재확인 필요.",
+   "id": "A4.N1",
+   "src": "L001283.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "인원확정(i)",
+   "act": "∃ e. 예산요구(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "예산",
+   "tgt_class": "money",
+   "obj": "공익법무관",
+   "obj_class": "personal_data",
+   "note": "인원에 따라 예산을 요구하는 의무. cond 는 N1 의 인원 확정을 받음.",
+   "id": "A4.N2",
+   "src": "L001283.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "편입(i) ∧ 명단통보(i)",
+   "act": "∃ e. 소집(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 직무교육(e)",
+   "tgt": "편입된 사람",
+   "tgt_class": "person",
+   "obj": "공익법무관",
+   "obj_class": "body",
+   "note": "소집·교육 행위의 선언적 서술",
+   "id": "A5.N1",
+   "src": "L001283.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "편입(i) ∧ 명단통보(i) ∧ 교육성적양호(i)",
+   "act": "∃ e. 임용(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ f. 종사명령(f) ∧ 행위자(f,x) ∧ 대상(f,i)",
+   "exempt": "연기원제출(i) ∧ 임용(e) ∧ 행위자(e,x)",
+   "tgt": "종사명령",
+   "tgt_class": "act",
+   "obj": "공익법무관",
+   "obj_class": "body",
+   "alt": "∃ s. 대통령령위임사항(s)",
+   "note": "단서 예외는 임용 행위의 면제 취지로 표현",
+   "id": "A5.N2",
+   "src": "L001283.A5.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "편입(i) ∧ 직무교육미이수(i) ∧ ¬정당한사유(i)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 병무청장(y) ∧ 내용(e,c) ∧ 명단(c)",
+   "tgt": "명단",
+   "tgt_class": "record",
+   "obj": "공익법무관",
+   "obj_class": "body",
+   "note": "명단 통보 선언",
+   "id": "A5.N3",
+   "src": "L001283.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "편입(i) ∧ 임용되지아니함(i)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 각급기관장(y) ∧ 내용(e,c) ∧ 명단(c) ∧ 지체없이(a,e)",
+   "tgt": "명단",
+   "tgt_class": "record",
+   "obj": "공익법무관",
+   "obj_class": "body",
+   "note": "임용된 사람 명단 통보의무",
+   "id": "A5.N4",
+   "src": "L001283.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "법무부장관권한(e,x)",
+   "act": "위임가능권한(e,x) ∧ ∃ y. 각급기관장(y,e) ∧ 대통령령위임사항(e)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "법무부장관의 권한",
+   "obj_class": "right",
+   "alt": "위탁가능권한(e,x) ∧ ∃ y. 각급기관장(y,e)",
+   "note": "위임과 위탁이 선택적으로 허용됨; 일부 권한에 한정",
+   "id": "A21.N1",
+   "src": "L001283.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "∃ b. 법인(b) ∧ 대표자(x,b)",
+   "cond": "법인대표권한(e,x)",
+   "act": "위임가능권한(e,x) ∧ ∃ y. 공익법무관근무기관장(y,e) ∧ 대통령령위임사항(e)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "법인 대표자의 권한",
+   "obj_class": "right",
+   "alt": "위탁가능권한(e,x) ∧ ∃ y. 공익법무관근무기관장(y,e)",
+   "note": "제2조제2호가목 법인 대표자; 상대는 공익법무관이 근무하는 기관의 장",
+   "id": "A21.N2",
+   "src": "L001283.A21.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "∃ b. 법인(b) ∧ 대표자(x,b)",
+   "cond": "위탁받은권한(e,x) ∧ 승인(e)",
+   "act": "재위임가능권한(e,x) ∧ ∃ y. 공익법무관근무기관장(y,e)",
+   "tgt": "위탁받은 권한의 일부",
+   "tgt_class": "right",
+   "obj": "위탁받은 권한",
+   "obj_class": "right",
+   "alt": "재위탁가능권한(e,x) ∧ ∃ y. 공익법무관근무기관장(y,e)",
+   "note": "제1항에 따라 법무부장관으로부터 위탁받은 권한; 법무부장관 승인 필요",
+   "id": "A21.N3",
+   "src": "L001283.A21.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공익법무관(x)",
+   "cond": "결격사유33(x)",
+   "act": "신분상실(x)",
+   "tgt": "공익법무관의 신분",
+   "tgt_class": "right",
+   "obj": "공익법무관",
+   "obj_class": "body",
+   "exempt": "(파산선고수령(x) ∧ ¬(면책신청기한내미신청(x) ∨ 면책불허가확정(x))) ∨ (형선고유예수령(x) ∧ ¬직무관련범죄(x))",
+   "note": "당연히(자동효과) 신분상실; 단서로 예외 적용",
+   "id": "A15.N1",
+   "src": "L001283.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a",
+    "e",
+    "c"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "공익법무관(y) ∧ (∃ s. 신분상실(s,y) ∨ 신분박탈(s,y)) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,y)",
+   "act": "∃ z. 병무청장(z) ∧ 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,c) ∧ 대상(c,y) ∧ 지체없이(a,e)",
+   "tgt": "신분 상실·박탈 사실",
+   "tgt_class": "record",
+   "obj": "공익법무관",
+   "obj_class": "personal_data",
+   "note": "법무부장관이 임용권자이므로 수범자로 봄; 병무청장은 상대방 개체로 처리",
+   "id": "A19.N1",
+   "src": "L001283.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e1",
+    "e2",
+    "a"
+   ],
+   "subject": "각급기관의장(x)",
+   "cond": "공익법무관(y) ∧ 반기종료(a) ∧ 근무상황평가(e1) ∧ 행위자(e1,x) ∧ 대상(e1,y)",
+   "act": "∃ e2 b. 반기보고(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,b) ∧ 법무부장관(b) ∧ 내용(e2,e1) ∧ 1개월이내(a,e2)",
+   "tgt": "근무상황 평가 결과",
+   "tgt_class": "record",
+   "obj": "공익법무관",
+   "obj_class": "person",
+   "note": "평가 대상은 근무상황과 직무수행 실적 포함; 1개월 기한은 timely 술어로 처리",
+   "id": "A13.N1",
+   "src": "L001283.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "각급기관장(x)",
+   "cond": "공익법무관(y) ∧ (국가공무원법결격(y) ∨ 자격상실정지(y) ∨ 근무불능사유(y) ∨ 기소(y) ∨ ∃ i. 의무위반(y,i))",
+   "act": "∃ e c. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,c) ∧ 법무부장관(z) ∧ 대상(e,y) ∧ 구체적(e,c) ∧ 지체없이(a,e)",
+   "tgt": "사유",
+   "tgt_class": "record",
+   "obj": "공익법무관",
+   "obj_class": "personal_data",
+   "note": "보고 대상 사유 c 는 조건의 사유 개체와 결속; 대상 의무위반의 i 는 암묵적 결속",
+   "id": "A12.N1",
+   "src": "L001283.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "공익법무관(y) ∧ 복무(y)",
+   "act": "지휘감독(x,y)",
+   "tgt": "복무",
+   "tgt_class": "act",
+   "obj": "공익법무관",
+   "obj_class": "person",
+   "id": "A11.N1",
+   "src": "L001283.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "필요인정(x) ∧ 공익법무관(i) ∧ ∃ g. (각급기관(g) ∨ 근무지역(g)) ∧ 근무(i,g)",
+   "act": "∃ c. 근무변경(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "근무 기관 또는 근무 지역",
+   "tgt_class": "record",
+   "obj": "공익법무관",
+   "obj_class": "person",
+   "note": "cond 의 근무(i,g) 는 변경 전 근무처 결속을 암묵적으로 가정",
+   "id": "A6.N1",
+   "src": "L001283.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "공익법무관(x)",
+   "cond": "⊤",
+   "act": "∃ b. 법무부(b) ∧ 법무부소속(x,b) ∧ 임기제공무원(x)",
+   "tgt": "신분",
+   "tgt_class": "rule",
+   "obj": "공익법무관",
+   "obj_class": "person",
+   "note": "신분 부여 규정. 「국가공무원법」 제26조의5 의 임기제공무원 자격은 참조 조문 L001719.A26_5 로 연결되며, 임기 기간·임용요건 등 세부는 그 조문 및 대통령령에 위임됨",
+   "id": "A3.N1",
+   "src": "L001283.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공익법무관(x)",
+   "cond": "업무(e) ∧ 종사(x,e) ∧ ¬ (법률구조업무(e) ∨ 국가소송등사무(e) ∨ 법률에서정한업무(e))",
+   "act": "⊥",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "prohibition 은 종사 자체의 금지; 허용 범위 밖의 업무에 종사하는 것이 위반",
+   "id": "A9.N1",
+   "src": "L001283.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "공익법무관(y) ∧ (자격상실정지(y) ∨ 직무교육불응(y) ∨ 직장이탈과다(y) ∨ 직무복귀불능(y) ∨ 형사기소(y) ∨ 의무위반근무불량(y))",
+   "act": "신분박탈(x,y)",
+   "tgt": "신분",
+   "tgt_class": "right",
+   "obj": "공익법무관",
+   "obj_class": "person",
+   "note": "직권으로 박탈할 수 있음. 제1호~제3호 해당 시 의무로 바뀜 (단서)",
+   "id": "A16.N1",
+   "src": "L001283.A16"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

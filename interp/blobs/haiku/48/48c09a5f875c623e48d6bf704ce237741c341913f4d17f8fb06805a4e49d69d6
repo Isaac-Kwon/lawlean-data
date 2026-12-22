@@ -1,0 +1,460 @@
+{
+ "law": "L001147",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "적법절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 적법한 절차 (처벌·보안처분·강제노역의 요건)"
+  },
+  {
+   "name": "도항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A1",
+   "gloss": "x 가 y 지역으로 도항(대한민국 외 지역으로의 이동)하는 사건"
+  },
+  {
+   "name": "도항방지목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001147.A1",
+   "gloss": "x 는 이 법의 목적(도항 방지)을 가진다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "선장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A745",
+   "gloss": "x 는 선박 y 의 선장"
+  },
+  {
+   "name": "항공기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A896",
+   "gloss": "x 는 항공기 (상법상: 영리를 목적으로 운항에 사용하는 항공기)"
+  },
+  {
+   "name": "밀항",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001147.A2.I1",
+   "gloss": "x 는 관계 기관 발행 유효 증명 없이 대한민국 외 지역으로 도항하거나 국경을 넘은 행위",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 도항또는국경통과(e) ∧ 행위자(e,x)"
+  },
+  {
+   "name": "도항또는국경통과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001147.A2.I1",
+   "gloss": "e 는 대한민국 외 지역으로 도항하거나 국경을 넘는 사건"
+  },
+  {
+   "name": "출국증명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A2.I1",
+   "gloss": "c 는 관계 기관이 발행한 출국에 필요한 유효한 증명(여권, 선원수첩 등)"
+  },
+  {
+   "name": "이선이기",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001147.A2.I2",
+   "gloss": "x 는 대한민국 외 지역에서 승선·탑승 중 무단이탈하거나 지정 시간 내 귀환하지 않은 행위",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 무단이탈또는미귀환(e) ∧ 행위자(e,x)"
+  },
+  {
+   "name": "무단이탈또는미귀환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001147.A2.I2",
+   "gloss": "e 는 승선한 선박·탑승한 항공기로부터의 무단이탈 또는 지정 시간 내 미귀환 사건"
+  },
+  {
+   "name": "책임자지정시간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A2.I2",
+   "gloss": "t 는 선장 또는 기장 등 책임자가 지정한 귀환 시간"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "사법경찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관"
+  },
+  {
+   "name": "사법경찰관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관 또는 사법경찰리"
+  },
+  {
+   "name": "수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 수사기관 (검사·사법경찰관리)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "위반사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001147.A7.P1",
+   "gloss": "x 는 이 법을 위반한 사건"
+  },
+  {
+   "name": "위반수사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A7.P1",
+   "gloss": "사법경찰관리 x 가 사건 k 를 수사하였다"
+  },
+  {
+   "name": "관할외국인관서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A7.P1",
+   "gloss": "y 는 사건 k 를 관할하는 지방출입국ㆍ외국인관서의 장"
+  },
+  {
+   "name": "출입국자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A7.P2",
+   "gloss": "c 는 출입국관리사무 처리에 필요한 자료"
+  },
+  {
+   "name": "자료제출요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001147.A7.P2",
+   "gloss": "y 가 수사기관 장 x 에게 자료 c 의 제출을 요구한다 (사건 a)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "알선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A4.P1",
+   "gloss": "x 가 사건 e 에서 제3조제1항의 행위를 알선한다"
+  },
+  {
+   "name": "영리목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A4.P2",
+   "gloss": "사건 e 가 영리를 목적으로 한 것이다 (x 가 행위자)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "범인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A151",
+   "gloss": "x 는 범죄 y 의 범인"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "추징",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A48",
+   "gloss": "x 는 몰수할 수 없을 때의 추징"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "제공되었다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A4_2.P1",
+   "gloss": "c 는 범죄 y 에 제공되었거나 제공하려던 선박 등 도구"
+  },
+  {
+   "name": "도구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001147.A4_2.P1",
+   "gloss": "x 는 선박 등 도구"
+  },
+  {
+   "name": "범인이외소유아님",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A4_2.P1",
+   "gloss": "c 는 범인 이외의 자의 소유가 아님"
+  },
+  {
+   "name": "보수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001147.A4_2.P2",
+   "gloss": "x 는 받았거나 받기로 약속한 보수"
+  },
+  {
+   "name": "받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A4_2.P2",
+   "gloss": "x 를 사람 y 가 받았거나 받기로 약속함"
+  },
+  {
+   "name": "가액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001147.A4_2.P2",
+   "gloss": "v 는 보수 b 의 가액"
+  },
+  {
+   "name": "몰수불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001147.A4_2.P2",
+   "gloss": "x 를 몰수할 수 없음"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국민(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "도항",
+   "tgt_class": "act",
+   "obj": "도항",
+   "obj_class": "act",
+   "note": "목적 선언이므로 규범적 행위 없음. 적법절차 외 도항 방지가 목적이라는 선언만 담음",
+   "id": "A1.N1",
+   "src": "L001147.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "사법경찰관리(x)",
+   "cond": "위반사건(k) ∧ 위반수사(x,k)",
+   "act": "∃ y. 관할외국인관서(y,k) ∧ 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 지체없이(e)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "사건 통보",
+   "obj_class": "proceeding",
+   "id": "A7.N1",
+   "src": "L001147.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "수사기관(x)",
+   "cond": "∃ k. 위반사건(k) ∧ 위반수사(x,k) ∧ 관할외국인관서(y,k) ∧ 자료제출요구(e,y,c) ∧ 출입국자료(c,k)",
+   "act": "자료제출요구(e,y,c) → 따름(x,e)",
+   "tgt": "자료 제출요구",
+   "tgt_class": "act",
+   "obj": "출입국관리사무 자료",
+   "obj_class": "record",
+   "note": "제1항의 경우 조건을 제1항 사건과 결속",
+   "id": "A7.N2",
+   "src": "L001147.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "범인(x)",
+   "cond": "∃ y. 범죄(y) ∧ 제공되었다(c,y) ∧ 도구(c) ∧ 범인이외소유아님(c,x)",
+   "act": "몰수(c)",
+   "tgt": "선박 등 도구",
+   "tgt_class": "measure",
+   "obj": "몰수",
+   "obj_class": "measure",
+   "note": "범인 이외의 자 소유가 아닌 것에 한정",
+   "id": "A4_2.N1",
+   "src": "L001147.A4_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "범인(x)",
+   "cond": "보수(b) ∧ 받음(b,x)",
+   "act": "몰수(b)",
+   "tgt": "보수",
+   "tgt_class": "money",
+   "obj": "몰수",
+   "obj_class": "measure",
+   "note": "제4조제2항의 경우 한정",
+   "id": "A4_2.N2",
+   "src": "L001147.A4_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "b",
+    "v"
+   ],
+   "subject": "⊤",
+   "cond": "몰수불가(b) ∧ 가액(v,b)",
+   "act": "추징(v)",
+   "tgt": "가액",
+   "tgt_class": "money",
+   "obj": "추징",
+   "obj_class": "measure",
+   "note": "N2 에서 몰수할 수 없을 때에는 그 가액을 추징한다",
+   "id": "A4_2.N3",
+   "src": "L001147.A4_2.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A4.P1",
+   "src": "L001147.A4.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ a. 사람(a) ∧ 알선(a)",
+   "trigger": "∃ e a. 알선(e) ∧ 행위자(e,a) ∧ 대상(e,b) ∧ 행위(b)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000
+    }
+   ]
+  },
+  {
+   "id": "A4.P2",
+   "src": "L001147.A4.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ a. 사람(a) ∧ 영리목적(a)",
+   "trigger": "∃ e a. 알선(e) ∧ 행위자(e,a) ∧ 영리목적(e,a) ∧ 대상(e,b) ∧ 행위(b)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

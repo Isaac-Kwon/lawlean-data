@@ -1,0 +1,176 @@
+{
+ "schema": "lawlean.run/v1",
+ "run_id": "20261222-150659-modal_label-1d65",
+ "stage": "modal_label",
+ "status": "complete",
+ "purpose": "HS5: per-modality label sets from HS4 v2 open coding (c9a2, with v1 b563 where useful), then mass labelling of the 117 non-amendment c9a2 packets by Fable labellers and a second-labeller agreement check.",
+ "packets": "out/runs/20261222-144634-modal_study-c9a2/packets/ (amendment_* excluded)",
+ "inputs": [
+  {
+   "path": "out/runs/20261222-144634-modal_study-c9a2/opencode/declarative.senses.json",
+   "sha256": "6834047f60b50027ba881e48c6b0d1f1237c826d24d74ab1552c0fb77911f394"
+  },
+  {
+   "path": "out/runs/20261222-144634-modal_study-c9a2/opencode/deeming.senses.json",
+   "sha256": "345c862ee39b644c0af6be60e01fbc167439ddd080b384d2cbee0cc13cc53f12"
+  },
+  {
+   "path": "out/runs/20261222-144634-modal_study-c9a2/opencode/may.senses.json",
+   "sha256": "8a7761dd45789bac17c25b198380068c99815b036f6b4009b8c4e1f16bef2792"
+  },
+  {
+   "path": "out/runs/20261222-144634-modal_study-c9a2/opencode/negation.senses.json",
+   "sha256": "7dd7b386bdcaa6f650a05b36fcaf3f50fc56bf1dde37f8cfb6b50bbe442e557a"
+  },
+  {
+   "path": "out/runs/20261222-144634-modal_study-c9a2/opencode/obligation.senses.json",
+   "sha256": "089ad7e697860e5f67bc8d2c5954158f2fe8208af7dc433b15c4a051bb50b1fc"
+  },
+  {
+   "path": "out/runs/20261222-144634-modal_study-c9a2/opencode/presumption.senses.json",
+   "sha256": "a6a9c22872d75e43a4a937cba4e910e01e0a9fc2e7a0e7b4da5c321a6608fbe3"
+  },
+  {
+   "path": "out/runs/20261222-144634-modal_study-c9a2/opencode/prohibition.senses.json",
+   "sha256": "d95c6d330f7ecee473f32c1413e67cdb98170e26ba46511b592e4fb0d12971dd"
+  },
+  {
+   "path": "out/runs/20261222-142313-modal_study-b563/opencode/declarative.senses.json",
+   "sha256": "6cabb323254505d481c35a74c35d9155ea0f7f740298f8abbc77b902c8adcd90"
+  },
+  {
+   "path": "out/runs/20261222-142313-modal_study-b563/opencode/deeming.senses.json",
+   "sha256": "8e6f611833ea8c540274988220642ede7b47f435e373e91dd6c4e9c9f0c027d2"
+  },
+  {
+   "path": "out/runs/20261222-142313-modal_study-b563/opencode/may.senses.json",
+   "sha256": "8a139af500d2e66d16409977dda2c0ba862c5b4602f6aa68a9f239210352fa4a"
+  },
+  {
+   "path": "out/runs/20261222-142313-modal_study-b563/opencode/negation.senses.json",
+   "sha256": "dd88b48ee9b56d3c10efc804e0a2f8f561c7e20ce91d91633c6300607e9135dd"
+  },
+  {
+   "path": "out/runs/20261222-142313-modal_study-b563/opencode/obligation.senses.json",
+   "sha256": "1f49ac942e753ccbee386db44db261ab945450d98d6b7296b12d410ba7988ce3"
+  },
+  {
+   "path": "out/runs/20261222-142313-modal_study-b563/opencode/presumption.senses.json",
+   "sha256": "5a8b6a9a4c054337784de100b5f40d3fe9690af2472d82f0037ec69ca0a7752a"
+  },
+  {
+   "path": "out/runs/20261222-142313-modal_study-b563/opencode/prohibition.senses.json",
+   "sha256": "260625fac465905c6ae7c64a382349861e76254a578f9338c4e9d18489af5c0f"
+  }
+ ],
+ "model": "claude-fable-5-2 (Claude Code subagents)",
+ "corpus_pins": {
+  "legalize-kr": "430ea6e8",
+  "admrule-kr": "4ef02f33",
+  "ordinance-kr": "dfb6c48b"
+ },
+ "scripts": [
+  {
+   "file": "code/merge_labels.py",
+   "sha256": "587450387a3e4189fd105313111278f2416279482b07460f582b051feac74654"
+  },
+  {
+   "file": "code/input_problems.py",
+   "sha256": "71b4e5978a6acd3d9c7716c807d15e31ff0f99e19419d2cf15b61b8a38974753"
+  },
+  {
+   "file": "code/draw_sample.py",
+   "sha256": "4eb0d835f7587b435edae0e7061a8c8b323e8fbd2697af3e3478877bbad03a87"
+  }
+ ],
+ "outputs": [
+  {
+   "file": "merged/labels_all.jsonl",
+   "sha256": "183408111821e04eb71308f62b65fef8706100689d46e0cc17486b90975282c3"
+  },
+  {
+   "file": "merged/summary.md",
+   "sha256": "c63f7a51f390f9836937e9cf4b23f715965667a95bf764c182db0875ac34492d"
+  },
+  {
+   "file": "merged/input_problems.md",
+   "sha256": "0a5142ede3c444796d3f310751779d153bffbdf570bc3166f0f68800b145318d"
+  },
+  {
+   "file": "second/sample_key.tsv",
+   "sha256": "5f9e0ce4bff17c901f4fe0067e517e0ca4a98166fe92acc350da4589f713a48c"
+  },
+  {
+   "file": "second/packets/declarative_s2.jsonl",
+   "sha256": "6e2b14956c85b1b4caaac2b03d291cd59d0e194b0211ff43346bec97e74ff598"
+  },
+  {
+   "file": "second/packets/deeming_s2.jsonl",
+   "sha256": "542f2433a7c61bda408839ffb0adfa4a5f76ad502d2e0fc11d85e04f1ae8b2f4"
+  },
+  {
+   "file": "second/packets/may_s2.jsonl",
+   "sha256": "a609baea727bb858385da50b52b0ccc249b3d510e1be7c2defd0bb8e709f3f96"
+  },
+  {
+   "file": "second/packets/negation_s2.jsonl",
+   "sha256": "9fc0f884839c3d56826d986c3f8d0de502de46b7f566ba19ef3aa638b455d228"
+  },
+  {
+   "file": "second/packets/obligation_s2.jsonl",
+   "sha256": "7a1876668ad69aa3821e2c8e3406b40e2a449c08e27edeebe7f9ae7d7914b32c"
+  },
+  {
+   "file": "second/packets/presumption_s2.jsonl",
+   "sha256": "f918d0071ea3e2e833e675cca177a4929accff076cf9600089248541e4d372a8"
+  },
+  {
+   "file": "second/packets/prohibition_s2.jsonl",
+   "sha256": "b828e3bf28c59b5fd03f60f5afbb8f33965d19ecf9deb458ae8ce213a12494d2"
+  },
+  {
+   "file": "code/kappa.py",
+   "sha256": "6272f87738284e12cab97e26404882a80178ba4f75c0dd23f88b5201e3b9ef6b"
+  },
+  {
+   "file": "second/agreement/agreement.md",
+   "sha256": "dd8cc06e1aef0f2320ecb9c17091722250e57843374b90deb6235a061d9a2602"
+  },
+  {
+   "file": "second/agreement/disagreements.tsv",
+   "sha256": "92e6b071bb71e920e599434c71b88d22e7e20a12ecb1e2849acc6f670ca84001"
+  },
+  {
+   "file": "second/labels/declarative_s2.labels.jsonl",
+   "sha256": "03427424ffc0541c1286d5291e5a8f2ccc0368b9d44d6b816694278fcc06ac92"
+  },
+  {
+   "file": "second/labels/deeming_s2.labels.jsonl",
+   "sha256": "bfe44a50785b7ab8851debfe8408fc95e8fee0695aa5bfee846810fc4ff7b0e4"
+  },
+  {
+   "file": "second/labels/may_s2.labels.jsonl",
+   "sha256": "823d1f8b0765ab7732528db1a2fc715e6517408050333689b173b5e501a8b645"
+  },
+  {
+   "file": "second/labels/negation_s2.labels.jsonl",
+   "sha256": "b52b9197793a66d3121c9b80fdfca19ba83a6209acbca96c76f694852dd3dc2f"
+  },
+  {
+   "file": "second/labels/obligation_s2.labels.jsonl",
+   "sha256": "eb72ae59e1251ccd00423cce499ba01b0e6b20e9e23cadf92d54af95a39af23a"
+  },
+  {
+   "file": "second/labels/presumption_s2.labels.jsonl",
+   "sha256": "4b1d71d03a44d17d7194a5911557bfdf15d1569b7990f0e25024e54ba3314cac"
+  },
+  {
+   "file": "second/labels/prohibition_s2.labels.jsonl",
+   "sha256": "feadd9497f12f044fbcf2c67bc4e43d3824edb90000a2adfdf52fc4b681e29fd"
+  }
+ ],
+ "notes": [
+  "merge + second-labeller sample drawn 2026-12-22, seed 20261222",
+  "second labeller (Fable, blind, same guides v1.1) on 7x60 stratified sample; sense kappa 0.85-1.00 per modality, pooled 0.92; both labellers are the same model, so this measures guide consistency, not human agreement"
+ ]
+}

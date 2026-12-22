@@ -1,0 +1,461 @@
+{
+ "law": "L010878",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "목적선언",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A1",
+   "gloss": "x 는 이 법의 목적을 선언하는 조문이다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "교도작업",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010878.A2.I1",
+   "gloss": "x 는 교정시설 수용자에게 부과하는 작업",
+   "params": [
+    "x"
+   ],
+   "def": "작업(x) ∧ ∃ p. 수용자(p) ∧ 부과(x,p)"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010878.A2.I2",
+   "see": "공공기관의 운영에 관한 법률 L010375.A4 및 A6 에 따라 지정·고시된 기관",
+   "gloss": "x 는 공공기관의 운영에 관한 법률 제4조부터 제6조까지에 따라 지정·고시된 기관"
+  },
+  {
+   "name": "수용자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010878.A2.I1",
+   "see": "형의 집행 및 수용자의 처우에 관한 법률 L001668.A2.I1",
+   "gloss": "x 는 수형자·미결수용자·사형확정자 등 법률상 수용자"
+  },
+  {
+   "name": "부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A2.I1",
+   "gloss": "c 는 사람 p 에게 작업 x 를 부과함"
+  },
+  {
+   "name": "작업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A2.I1",
+   "gloss": "x 는 작업"
+  },
+  {
+   "name": "교정시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A2.I1",
+   "gloss": "x 는 교정시설"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "형집행법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A3",
+   "gloss": "x 는 형의 집행 및 수용자의 처우에 관한 법률이 적용되는 사항"
+  },
+  {
+   "name": "본법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A3",
+   "gloss": "x 는 이 법(교도작업의 운영 및 특별회계에 관한 법률)에 규정된 사항"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "필요물품",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A5",
+   "gloss": "c 는 주체 x 가 필요로 하는 물품"
+  },
+  {
+   "name": "공고제품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A4",
+   "gloss": "c 는 제4조에 따라 공고된 교도작업제품"
+  },
+  {
+   "name": "우선구매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A5",
+   "gloss": "주체 x 가 물품 c 를 우선적으로 구매함"
+  },
+  {
+   "name": "교도작업제품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A7",
+   "gloss": "교도작업으로 생산된 제품"
+  },
+  {
+   "name": "생산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A7",
+   "gloss": "c 는 작업 w 로 생산된 제품"
+  },
+  {
+   "name": "민간판매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A7",
+   "gloss": "판매 사건 e 의 상대방이 민간기업 등임"
+  },
+  {
+   "name": "민간기업등",
+   "arity": 1,
+   "kind": "ot",
+   "arity_check": 1,
+   "phrase": "민간기업 등",
+   "src": "L010878.A7",
+   "gloss": "민간기업 등"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "지출할자금부족",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010878.A11.P1",
+   "phrase": "지출할 자금이 부족할 경우",
+   "gloss": "x 는 지출할 자금이 부족한 경우"
+  },
+  {
+   "name": "특별회계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A8.P1",
+   "gloss": "x 는 특별회계"
+  },
+  {
+   "name": "일시차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A11.P1",
+   "gloss": "e 는 개체 x 의 일시 차입 행위"
+  },
+  {
+   "name": "우선사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A11.P1",
+   "gloss": "e 는 개체 x 가 수납 현금을 우선 사용하는 행위"
+  },
+  {
+   "name": "국회의결금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A11.P1",
+   "gloss": "x 는 국회의 의결을 받은 금액 범위 안의 금액"
+  },
+  {
+   "name": "수납현금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A11.P1",
+   "gloss": "x 는 수입금 출납공무원 등이 수납한 현금"
+  },
+  {
+   "name": "자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A11.P2",
+   "gloss": "x 는 일시 차입 또는 우선 사용된 자금"
+  },
+  {
+   "name": "상환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A11.P2",
+   "gloss": "e 는 자금 i 를 회계연도 내 상환하는 행위"
+  },
+  {
+   "name": "대체납입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A11.P2",
+   "gloss": "e 는 자금 i 를 지출금으로 대체납입하는 행위"
+  },
+  {
+   "name": "해당회계연도내",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010878.A11.P2",
+   "phrase": "해당 회계연도 내에",
+   "gloss": "사건 e 가 자금 i 의 회계연도 기간 안에 일어남"
+  },
+  {
+   "name": "결산잉여금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A11_2",
+   "gloss": "x 는 특별회계의 결산상 잉여금이다"
+  },
+  {
+   "name": "이입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A11_2",
+   "gloss": "e 는 잉여금 x 를 다음 연도 세입에 이입하는 사건이다"
+  },
+  {
+   "name": "다음연도세입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A11_2",
+   "gloss": "y 는 다음 연도의 세입이다"
+  },
+  {
+   "name": "예비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 예비"
+  },
+  {
+   "name": "예산외지출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A12",
+   "gloss": "x 는 예측할 수 없는 예산 외의 지출 또는 예산을 초과하는 지출"
+  },
+  {
+   "name": "계상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A12",
+   "gloss": "사건 e 로 세출예산에 예비비를 계상"
+  },
+  {
+   "name": "예비비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010878.A12",
+   "gloss": "x 는 세출예산에 계상되는 예비비"
+  },
+  {
+   "name": "충당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010878.A12",
+   "gloss": "예비비 c 가 지출 k 에 충당되는 목적"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적선언(x)",
+   "tgt": "교도작업 운영 도모",
+   "tgt_class": "act",
+   "obj": "교도작업",
+   "obj_class": "act",
+   "note": "목적 조항이므로 규범적 행위가 아니라 선언이다",
+   "id": "A1.N1",
+   "src": "L010878.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "교도작업(x) ∧ ¬ 본법규정(x)",
+   "act": "형집행법적용(x)",
+   "tgt": "형의 집행 및 수용자의 처우에 관한 법률",
+   "tgt_class": "rule",
+   "obj": "교도작업",
+   "obj_class": "act",
+   "note": "「형의 집행 및 수용자의 처우에 관한 법률」 적용 선언; 예외는 조건의 ¬ 본법규정(x)",
+   "id": "A3.N1",
+   "src": "L010878.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x) ∧ (국가(x) ∨ 지방자치단체(x) ∨ 공공기관(x))",
+   "cond": "필요물품(x,c) ∧ 공고제품(c)",
+   "act": "우선구매(x,c)",
+   "tgt": "공고된 제품",
+   "tgt_class": "record",
+   "obj": "교도작업제품",
+   "obj_class": "record",
+   "note": "우선적 구매는 공고된 제품 중에서 먼저 구매하는 것을 뜻하며, 공고 범위 밖 구매를 금지하는 문언은 없음",
+   "id": "A5.N1",
+   "src": "L010878.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "교도작업제품(c)",
+   "cond": "생산(c,w) ∧ 교도작업(w)",
+   "act": "∃ e. 판매(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 민간판매(e,y) ∧ 민간기업등(y)",
+   "tgt": "교도작업제품",
+   "tgt_class": "record",
+   "obj": "교도작업제품",
+   "obj_class": "record",
+   "note": "직접 판매 또는 위탁 판매 중 어느 하나가 허용됨",
+   "id": "A7.N1",
+   "src": "L010878.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "f"
+   ],
+   "subject": "특별회계(x)",
+   "cond": "지출할자금부족(x)",
+   "act": "∃ e. 일시차입(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 국회의결금액(i) ∨ ∃ e. 우선사용(e) ∧ 행위자(e,x) ∧ 대상(e,f) ∧ 수납현금(f)",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "특별회계",
+   "obj_class": "body",
+   "note": "차입과 우선 사용 중 택일의 허용(may)",
+   "id": "A11.N1",
+   "src": "L010878.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e1"
+   ],
+   "subject": "자금(i)",
+   "cond": "∃ e1. (일시차입(e1) ∨ 우선사용(e1)) ∧ 대상(e1,i)",
+   "act": "∃ e. 상환(e) ∧ 대상(e,i) ∧ 해당회계연도내(e,i) ∨ ∃ e. 대체납입(e) ∧ 대상(e,i)",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "자금",
+   "obj_class": "money",
+   "note": "상환 또는 지출금 대체납입 중 하나의 의무",
+   "id": "A11.N2",
+   "src": "L010878.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "특별회계(x)",
+   "cond": "결산잉여금(x)",
+   "act": "∃ y. 다음연도세입(y) ∧ 이입(e,x) ∧ 대상(e,y)",
+   "tgt": "잉여금",
+   "tgt_class": "money",
+   "obj": "특별회계",
+   "obj_class": "body",
+   "note": "주체는 특별회계의 결산상 잉여금; 사건 e 가 잉여금을 다음 연도 세입으로 이입",
+   "id": "A11_2.N1",
+   "src": "L010878.A11_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "k"
+   ],
+   "subject": "특별회계(x)",
+   "cond": "예산외지출(k) ∨ 예산초과지출(k)",
+   "act": "∃ e c. 계상(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 예비비(c) ∧ 충당(c,k)",
+   "tgt": "예비비",
+   "tgt_class": "measure",
+   "obj": "예산",
+   "obj_class": "money",
+   "note": "'예측할 수 없는' 은 불확정 개념이나 조건 원자에 원문 표현 유지 필요",
+   "id": "A12.N1",
+   "src": "L010878.A12"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

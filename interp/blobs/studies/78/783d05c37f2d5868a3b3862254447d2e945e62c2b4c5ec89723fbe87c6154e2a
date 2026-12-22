@@ -1,0 +1,108 @@
+{
+ "schema": "lawlean.run/v1",
+ "run_id": "20261222-174001-terms_lean-210d",
+ "stage": {
+  "id": "terms_lean",
+  "version": 1
+ },
+ "origin": "executed",
+ "status": "succeeded",
+ "created_at": "2026-12-22T17:40:01+09:00",
+ "inputs": [
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "terms.tsv",
+   "sha256": "7b641a85107e646021835046a234024133b5c349550f230e08a57b3f70cc86f2",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "relations.jsonl",
+   "sha256": "900f05e41340f3e11235412e0de90bf6d90fe4e268f621ca65f2f9f26a0ee959",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "treaty_units.tsv",
+   "sha256": "6139505673a060acc50976282f0405b4f38f1cce79e61b50b5f5ec250e17e4cc",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "policy.json",
+   "sha256": "a93d8cb8adf42b04034f6c24f79c77bd5920db9aa9f0e9eac8289cc011231843",
+   "artifact": "terms"
+  }
+ ],
+ "corpus": {
+  "lock_sha256": "b763725ac1c1446b7c6b1cdfc06644d1e05ed3855a86fabe164598a160fac218",
+  "pins": [
+   {
+    "name": "legalize-kr",
+    "commit": "430ea6e88c58155121b8e0ea48b900a0a425aac3"
+   }
+  ]
+ },
+ "params": {
+  "terms_run": "20261222-173952-terms_build-34f6",
+  "install": true,
+  "build": true
+ },
+ "code": {
+  "repo": "lawlean",
+  "commit": "e085b067ec24f3a8781c203823f57c395ece3c00",
+  "dirty": true
+ },
+ "model": null,
+ "outputs": [
+  {
+   "path": "lean/Lawlean/Terms/Gen/Predicates.lean",
+   "artifact": "lean",
+   "sha256": "8b560526fbfcbdaf4cc966c9b5f78ed2f176e6c5479c84fdc16baaa5a8962796",
+   "bytes": 20053
+  },
+  {
+   "path": "lean/Lawlean/Terms/Gen/Bundles.lean",
+   "artifact": "lean",
+   "sha256": "23986908e52ed433c2143d96db601c1d449841c4bb7a0ff7c9f27a0e059b764e",
+   "bytes": 47584
+  },
+  {
+   "path": "lean/Lawlean/Terms/Gen/Derived.lean",
+   "artifact": "lean",
+   "sha256": "d6ea3e25cbf934bc2c7d010282c4d6932ced002b22114ba8488cfa6efc5b1973",
+   "bytes": 80372
+  },
+  {
+   "path": "lean/Lawlean/Terms/Gen/Treaty.lean",
+   "artifact": "lean",
+   "sha256": "40a5a1b0efe5469c39d7daf8daa962e62ce9854115ffe38775b66b741af97392",
+   "bytes": 4097
+  },
+  {
+   "path": "lean/Lawlean/Terms/Reading.lean",
+   "artifact": "lean",
+   "sha256": "fea62b7e87508beafd98dcff8d90312aca28b25a316a6663e4a1c6269a1de38f",
+   "bytes": 2580
+  },
+  {
+   "path": "lean_result.json",
+   "artifact": "terms",
+   "sha256": "1cb28f9266a04bfe140934f55dda1dfa0cefe5ea3a00fa2d40a05bc4567f51d4",
+   "bytes": 121
+  }
+ ],
+ "parent_runs": [
+  "20261222-173952-terms_build-34f6"
+ ],
+ "started_at": "2026-12-22T17:40:01+09:00",
+ "counts": {
+  "unit": "row",
+  "total": 5
+ },
+ "ended_at": "2026-12-22T17:40:01+09:00"
+}

@@ -1,0 +1,1235 @@
+{
+ "law": "L001712",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "기금",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001712.A3.P1",
+   "gloss": "x 는 보훈기금법상 기금",
+   "params": [
+    "x"
+   ],
+   "def": "기금(x)"
+  },
+  {
+   "name": "구분회계처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A6",
+   "gloss": "c 는 기금 x 를 자금별로 구분하여 회계처리하는 행위 (자금 구분)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "인보험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A727",
+   "gloss": "x 는 인보험계약"
+  },
+  {
+   "name": "보훈기금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P1",
+   "gloss": "x 는 이 법에 따른 보훈기금(기금)"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A3.P1",
+   "gloss": "사건 e 로 개체 c 를 설치한다"
+  },
+  {
+   "name": "조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A3.P2",
+   "gloss": "사건 e 로 기금 f 를 재원 r 로 조성한다"
+  },
+  {
+   "name": "재원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A3.P2",
+   "gloss": "r 은 기금 f 의 재원이다 (각 호 중 하나)"
+  },
+  {
+   "name": "재원_군인보험잔여금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I1",
+   "gloss": "군인보험법폐지법률 부칙 제2조에 따라 지급하고 남은 금액"
+  },
+  {
+   "name": "재원_국가유공자성금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I2",
+   "gloss": "국가유공자등의 자립과 복지 증진을 위하여 기부된 성금"
+  },
+  {
+   "name": "재원_보상지원성금재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I3",
+   "gloss": "국가유공자등의 보상과 지원을 목적으로 기부된 성금 또는 재산"
+  },
+  {
+   "name": "재원_공단전입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I4",
+   "gloss": "한국보훈복지의료공단법 제23조에 따른 전입금"
+  },
+  {
+   "name": "재원_차입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I5",
+   "gloss": "제3조의2에 따른 차입금"
+  },
+  {
+   "name": "재원_예수금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I6",
+   "gloss": "공공자금관리기금법에 따른 공공자금관리기금으로부터 받은 예수금"
+  },
+  {
+   "name": "재원_재향군인회성금재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I7",
+   "gloss": "출자한 회사 등이 대한민국재향군인회의 사업을 지원하기 위하여 기부한 성금 또는 재산"
+  },
+  {
+   "name": "재원_정부출연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I8",
+   "gloss": "정부출연금"
+  },
+  {
+   "name": "재원_참전유공자성금재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I9",
+   "gloss": "참전유공자 예우 및 단체설립에 관한 법률 제4조에 따른 사업을 위하여 기부되는 성금 또는 재산"
+  },
+  {
+   "name": "재원_그밖의수입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I10",
+   "gloss": "그 밖의 수입금"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "심의회",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001712.A10.P1",
+   "gloss": "x 는 보훈기금운용심의회(심의회)",
+   "params": [
+    "x"
+   ],
+   "def": "보훈기금운용심의회(x)"
+  },
+  {
+   "name": "보훈기금운용심의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A10.P1",
+   "gloss": "x 는 순국선열ㆍ애국지사사업기금 및 보훈기금운용심의회"
+  },
+  {
+   "name": "국가보훈부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A10.P1",
+   "gloss": "x 는 국가보훈부"
+  },
+  {
+   "name": "심의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A10.P1",
+   "gloss": "c 는 기금 및 순국선열ㆍ애국지사사업기금의 운용ㆍ관리에 관한 사항으로서 심의회가 심의하는 사항"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001712.A10.P2",
+   "instrument": "대통령령",
+   "what": "심의회의 구성과 운영에 필요한 사항",
+   "gloss": "x 는 심의회의 구성과 운영에 필요한 사항"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "모집기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001712.A4_2.P1",
+   "gloss": "제3조제2항제2호 및 제3호에 따른 기부금품의 모집을 담당하는 기관으로 국가보훈부장관이 지정한 기관",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x) ∧ ∃ e. 지정(e) ∧ 행위자(e,국가보훈부장관) ∧ 대상(e,x)"
+  },
+  {
+   "name": "국가보훈부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A4_2.P1",
+   "gloss": "x 는 국가보훈부장관"
+  },
+  {
+   "name": "기부금품모집",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A3.P2.I2",
+   "gloss": "x 는 제3조제2항제2호·제3호에 따른 기부금품의 모집 행위"
+  },
+  {
+   "name": "지정요건",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001712.A4_2.P2",
+   "instrument": "대통령령",
+   "what": "모집기관의 지정 요건 및 모집 방법과 그 밖에 필요한 사항"
+  },
+  {
+   "name": "기부금품법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A4_2.P3",
+   "gloss": "x 에 「기부금품의 모집 및 사용에 관한 법률」이 적용되는 상태"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "유가증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A65",
+   "gloss": "x 는 유가증권"
+  },
+  {
+   "name": "자본금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A451",
+   "gloss": "x 는 회사 y 의 자본금"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "기금운용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A7.P1",
+   "gloss": "x 는 기금의 운용·관리 행위"
+  },
+  {
+   "name": "금융기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A7.P3",
+   "gloss": "x 는 대통령령으로 정하는 금융기관"
+  },
+  {
+   "name": "기금예탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A7.P3",
+   "gloss": "e 는 기금을 금융기관 y 에 예탁하는 사건"
+  },
+  {
+   "name": "유가증권매입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A7.P4",
+   "gloss": "e 는 기금으로 유가증권 y 를 매입하는 사건"
+  },
+  {
+   "name": "발행보증유가증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A7.P4.I1",
+   "gloss": "x 는 국가·지방자치단체 또는 금융기관이 직접 발행하거나 채무 이행을 보증하는 유가증권"
+  },
+  {
+   "name": "복지증진사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A7.P5",
+   "gloss": "x 는 기금증식사업 또는 국가유공자등 복지증진사업"
+  },
+  {
+   "name": "위탁사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A7.P6",
+   "gloss": "e 는 사업 y 를 공익법인 등에 위탁하는 사건"
+  },
+  {
+   "name": "법인설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A7.P6",
+   "gloss": "e 는 기금으로 법인 y 를 설립하는 사건"
+  },
+  {
+   "name": "현물출자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A7.P7",
+   "gloss": "e 는 기금재산 y 를 현물로 출자하거나 출연하는 사건"
+  },
+  {
+   "name": "출자가격결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A7.P7",
+   "gloss": "x 는 국유재산법 제44조에 따라 가격결정된 출자"
+  },
+  {
+   "name": "공단생산제품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A7.P8",
+   "gloss": "x 는 해당 법인이 생산하는 제품"
+  },
+  {
+   "name": "기금운용규정",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기금의 운용·관리에 필요한 사항"
+  },
+  {
+   "name": "한국은행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A13",
+   "gloss": "b 는 한국은행"
+  },
+  {
+   "name": "보훈기금계정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A13",
+   "gloss": "a 는 보훈기금계정(計定)"
+  },
+  {
+   "name": "기금대부금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A16",
+   "gloss": "x 는 기금에서 지출한 대부금"
+  },
+  {
+   "name": "원리금회수불가",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "원리금의 회수가 불가능하다고 인정되는 경우",
+   "src": "L001712.A16",
+   "gloss": "x 의 원리금 회수가 불가능하다고 인정됨"
+  },
+  {
+   "name": "결손처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A16",
+   "gloss": "c 는 대부금 x 에 대한 결손처분"
+  },
+  {
+   "name": "심의회심의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A16",
+   "gloss": "x 에 대해 심의회의 심의를 거침"
+  },
+  {
+   "name": "결손처분방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "결손처분의 방법과 절차",
+   "src": "L001712.A16"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "기금수입징수관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A12.P1",
+   "gloss": "x 는 기금수입징수관"
+  },
+  {
+   "name": "기금재무관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A12.P1",
+   "gloss": "x 는 기금재무관"
+  },
+  {
+   "name": "기금지출관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A12.P1",
+   "gloss": "x 는 기금지출관"
+  },
+  {
+   "name": "기금출납공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A12.P1",
+   "gloss": "x 는 기금출납 공무원"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A12.P1",
+   "gloss": "e 는 사람 y 를 회계직에 임명하는 행위"
+  },
+  {
+   "name": "사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A12.P1",
+   "gloss": "x 는 기금의 수입ㆍ지출에 관한 사무"
+  },
+  {
+   "name": "직위지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A12.P2",
+   "gloss": "e 는 소속 관서에 설치된 직위 y 를 지정하는 행위"
+  },
+  {
+   "name": "임명갈음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A12.P2",
+   "gloss": "e 는 임명을 갈음하는 행위"
+  },
+  {
+   "name": "적용대상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A1",
+   "gloss": "x 는 「독립유공자예우에 관한 법률」 등 열거된 법률의 적용대상자"
+  },
+  {
+   "name": "명예선양",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A1",
+   "gloss": "행위자 x 가 개체 y 의 명예를 선양하는 사건"
+  },
+  {
+   "name": "복지증진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A1",
+   "gloss": "행위자 x 가 개체 y 의 복지를 증진하는 사건"
+  },
+  {
+   "name": "사업지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A1",
+   "gloss": "행위자 x 가 대한민국재향군인회의 사업 y 를 지원하는 사건"
+  },
+  {
+   "name": "보훈기금설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A1",
+   "gloss": "e 는 보훈기금을 설치하는 사건"
+  },
+  {
+   "name": "운용관리규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A1",
+   "gloss": "e 는 보훈기금의 운용ㆍ관리에 관한 사항을 규정하는 사건"
+  },
+  {
+   "name": "기금운용필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001712",
+   "phrase": "기금운용에 필요한 경우에는",
+   "gloss": "x 는 기금운용에 필요한 경우"
+  },
+  {
+   "name": "차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712",
+   "gloss": "x 가 금융기관 또는 다른 기금 등으로부터 자금을 빌림"
+  },
+  {
+   "name": "다른기금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712",
+   "gloss": "x 는 다른 기금 등"
+  },
+  {
+   "name": "지출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A5",
+   "gloss": "x 가 사건 e 로 기금을 용도 c 에 지출한다"
+  },
+  {
+   "name": "용도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A5",
+   "gloss": "c 는 개체 y 의 지출 용도 항목에 해당한다"
+  },
+  {
+   "name": "기금조성경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A5.I4",
+   "gloss": "x 는 기금 조성경비이다"
+  },
+  {
+   "name": "기금운용부수경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A5.I4",
+   "gloss": "x 는 기금 운용에 필요한 부수경비이다"
+  },
+  {
+   "name": "참전유공자사업비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A5.I3",
+   "gloss": "x 는 참전유공자 예우 및 단체설립에 관한 법률 제4조 각 호에 따른 사업비이다"
+  },
+  {
+   "name": "예수금원리금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A5.I2",
+   "gloss": "x 는 공공자금관리기금으로부터 받은 예수금의 원리금이다"
+  },
+  {
+   "name": "기금회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A8",
+   "gloss": "x 는 기금의 회계연도"
+  },
+  {
+   "name": "정부회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A8",
+   "gloss": "x 는 정부의 회계연도"
+  },
+  {
+   "name": "따른다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A8",
+   "gloss": "x 는 y 에 따른다"
+  },
+  {
+   "name": "지원용도",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001712.A9",
+   "instrument": "대통령령",
+   "what": "기금의 자금별 지원 용도",
+   "gloss": "x 는 기금 자금 i 의 지원 용도를 정하는 사항"
+  },
+  {
+   "name": "기금이율",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001712.A17",
+   "instrument": "대통령령",
+   "what": "기금의 운용 이율",
+   "gloss": "x 는 기금의 운용 이율"
+  },
+  {
+   "name": "지급사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A18.P1",
+   "gloss": "x 는 기금의 지급사무 중 대부금 지급사무"
+  },
+  {
+   "name": "기금의지급사무중대부금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A18.P1",
+   "gloss": "x 는 기금의 지급사무 중 대부금 지급사무"
+  },
+  {
+   "name": "위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001712.A18.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 수탁자 z 에게 위탁함"
+  },
+  {
+   "name": "체신관서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A18.P1",
+   "gloss": "x 는 체신관서"
+  },
+  {
+   "name": "제7조제3항금융기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001712.A7.P3",
+   "gloss": "x 는 제7조제3항의 금융기관 (대통령령으로 정하는 금융기관)"
+  },
+  {
+   "name": "지급",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001712.A18.P2",
+   "gloss": "사건 e 에서 행위자 x 가 수단 y 로 자금 z 를 지급함"
+  },
+  {
+   "name": "필요한자금",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 자금",
+   "gloss": "x 는 필요한 자금 (불확정 개념)"
+  },
+  {
+   "name": "대부금지급위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001712.A18.P2",
+   "gloss": "국가보훈부장관 x 가 제1항에 따라 수탁자 y 에게 대부금 지급사무를 위탁함"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "대부금",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "독립유공자예우에관한법률등에따른대부금(x)",
+   "src": "L001712.A2.I1",
+   "gloss": "x 는 관련 법률에 따른 대부금"
+  },
+  {
+   "name": "대간첩작전보상대책지원금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A2.I2",
+   "gloss": "x 는 대간첩작전 수행에 따르는 제반 지원 및 보상을 위한 지원금"
+  },
+  {
+   "name": "국가유공자등복지지원비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A2.I3",
+   "gloss": "x 는 국가유공자등의 자립과 복지증진을 위한 제반 사업 지원금 및 모범국가유공자에 대한 상훈비·격려비"
+  },
+  {
+   "name": "국가유공자등",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "독립유공자예우에관한법률등의적용대상자(x)",
+   "src": "L001712.A2.I3",
+   "gloss": "국가유공자등 (이 조문에서 약칭 정의)"
+  },
+  {
+   "name": "의료시설등운영지원비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A2.I4",
+   "gloss": "x 는 보훈병원 등에서 의료·양로·양육지원을 받는 사람들의 복지향상지원금 및 보훈병원 등의 시설비·장비구입비·운영지원비"
+  },
+  {
+   "name": "재해위로금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001712.A2.I5",
+   "gloss": "x 는 천재지변이나 재해로 피해를 입은 적용대상자에 대한 지원금"
+  },
+  {
+   "name": "보훈공단복지사업비",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "한국보훈복지의료공단법제6조의사업비(x)",
+   "src": "L001712.A2.I6",
+   "gloss": "x 는 한국보훈복지의료공단법 제6조의 사업비"
+  },
+  {
+   "name": "재향군인회사업비",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "제3조제2항제7호의재원으로서대한민국재향군인회법제4조의2에따른사업비(x)",
+   "src": "L001712.A2.I7",
+   "gloss": "x 는 재향군인회법 제4조의2에 따른 사업비 (재원 제7호)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기금(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구분회계처리(e,x) ∧ 행위자(e,x)",
+   "tgt": "기금 회계",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "자금 네 가지 구분 목록(국가유공자지원자금·참전유공자ㆍ제대군인지원자금·5ㆍ18민주유공자지원자금·특수임무유공자지원자금)은 act 의 내용으로 구분회계처리 술어가 흡수함",
+   "id": "A6.N1",
+   "src": "L001712.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e f. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,f) ∧ 보훈기금(f)",
+   "tgt": "보훈기금",
+   "tgt_class": "body",
+   "obj": "보훈기금",
+   "obj_class": "body",
+   "note": "목적 달성 조건은 선언적 서술이므로 cond 에 두지 않음",
+   "id": "A3.N1",
+   "src": "L001712.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "f",
+    "r"
+   ],
+   "subject": "보훈기금(f)",
+   "cond": "⊤",
+   "act": "재원(f,r) ↔ (재원_군인보험잔여금(r) ∨ 재원_국가유공자성금(r) ∨ 재원_보상지원성금재산(r) ∨ 재원_공단전입금(r) ∨ 재원_차입금(r) ∨ 재원_예수금(r) ∨ 재원_재향군인회성금재산(r) ∨ 재원_정부출연금(r) ∨ 재원_참전유공자성금재산(r) ∨ 재원_그밖의수입금(r))",
+   "tgt": "재원",
+   "tgt_class": "money",
+   "obj": "보훈기금",
+   "obj_class": "body",
+   "note": "각 호 열거를 재원 술어의 완전 정의로 옮김; 원문 '다음 각 호의 재원으로 조성한다' 의 조성 행위는 ∃ e. 조성(e) ∧ 대상(e,f) 로 별도 표현 가능하나 열거 정의를 우선",
+   "id": "A3.N2",
+   "src": "L001712.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가보훈부(x)",
+   "cond": "⊤",
+   "act": "∃ y. 보훈기금운용심의회(y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "보훈기금운용심의회",
+   "tgt_class": "body",
+   "obj": "보훈기금운용심의회",
+   "obj_class": "body",
+   "note": "설치(둠)의 자동 효과; 심의사항 범위는 원문 '기금 … 운용ㆍ관리에 관한 사항'을 심의사항으로 둔다",
+   "id": "A10.N1",
+   "src": "L001712.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "기부금품모집(i) ∧ 기관(y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,i)",
+   "tgt": "모집기관",
+   "tgt_class": "body",
+   "obj": "모집기관",
+   "obj_class": "body",
+   "note": "모집하게 할 수 있다 부분은 모집기관을 통한 모집의 허용으로 별도 permission 으로 볼 수 있으나 슬롯 단위로 표현",
+   "id": "A4_2.N1",
+   "src": "L001712.A4_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "i",
+    "x"
+   ],
+   "subject": "기부금품모집(i)",
+   "cond": "제1항에따른(i)",
+   "act": "¬ 기부금품법적용(i)",
+   "tgt": "기부금품 모집 및 사용에 관한 법률",
+   "tgt_class": "rule",
+   "obj": "기부금품 모집 및 사용에 관한 법률",
+   "obj_class": "rule",
+   "note": "제1항의 기부금품 모집에 대해 해당 법률의 적용을 배제",
+   "id": "A4_2.N3",
+   "src": "L001712.A4_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "⊤",
+   "act": "기금운용(x)",
+   "tgt": "기금",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "personal_data",
+   "id": "A7.N1",
+   "src": "L001712.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "⊤",
+   "act": "기금운용(x)",
+   "tgt": "기금 회계처리",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "기업회계 원칙에 따름(open texture 아님, 표준 회계)",
+   "id": "A7.N2",
+   "src": "L001712.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "금융기관(y)",
+   "act": "기금예탁(e,y)",
+   "tgt": "기금",
+   "tgt_class": "money",
+   "obj": "기금",
+   "obj_class": "money",
+   "id": "A7.N3",
+   "src": "L001712.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "유가증권(y) ∧ (발행보증유가증권(y) ∨ 대통령령유가증권(y))",
+   "act": "유가증권매입(e,y)",
+   "tgt": "유가증권",
+   "tgt_class": "money",
+   "obj": "기금",
+   "obj_class": "money",
+   "id": "A7.N4",
+   "src": "L001712.A7.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "복지증진사업(y)",
+   "act": "사업수행(e,y)",
+   "tgt": "복지증진사업",
+   "tgt_class": "act",
+   "obj": "기금",
+   "obj_class": "money",
+   "id": "A7.N5",
+   "src": "L001712.A7.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "복지증진사업(y)",
+   "act": "위탁사업(e,y) ∨ 법인설립(e,y)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "기금",
+   "obj_class": "money",
+   "note": "공익법인·자본금 2분의 1 이상 출자 회사 한정 — 원문 상세 조건 open texture",
+   "id": "A7.N6",
+   "src": "L001712.A7.P6"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "복지증진사업(y)",
+   "act": "현물출자(e,y)",
+   "tgt": "기금재산",
+   "tgt_class": "money",
+   "obj": "기금",
+   "obj_class": "money",
+   "id": "A7.N7",
+   "src": "L001712.A7.P7"
+  },
+  {
+   "slot": "N8",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "출자가격결정(x)",
+   "act": "출자가격결정(x)",
+   "tgt": "가격결정",
+   "tgt_class": "rule",
+   "obj": "국유재산법",
+   "obj_class": "rule",
+   "note": "국유재산법 제44조 준용 적용 관계",
+   "id": "A7.N8",
+   "src": "L001712.A7.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "b",
+    "a",
+    "e"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e a. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,a) ∧ 보훈기금계정(a) ∧ 상대방(e,b) ∧ 한국은행(b)",
+   "tgt": "보훈기금계정",
+   "tgt_class": "act",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "설치는 한국은행에 대하여 행해짐; 보훈기금계정(計定) 은 기금의 회계 계정",
+   "id": "A13.N1",
+   "src": "L001712.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "d",
+    "i"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "기금대부금(d) ∧ 원리금회수불가(d) ∧ 심의회심의(d)",
+   "act": "결손처분(e,d) ∧ 방법(e,결손처분방법)",
+   "tgt": "대부금 결손처분",
+   "tgt_class": "measure",
+   "obj": "기금대부금",
+   "obj_class": "money",
+   "note": "대통령령 위임: 결손처분방법은 하위법령으로 정함",
+   "id": "A16.N1",
+   "src": "L001712.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "사무(y) ∧ 소속공무원(z) ∧ 기금수입징수관(z) ∨ 기금재무관(z) ∨ 기금지출관(z) ∨ 기금출납공무원(z)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,z)",
+   "tgt": "기금 회계직 공무원",
+   "tgt_class": "person",
+   "obj": "기금 회계기관",
+   "obj_class": "body",
+   "note": "사무 처리 목적의 임명 선언",
+   "id": "A12.N1",
+   "src": "L001712.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "z"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "기금수입징수관(z) ∨ 기금재무관(z) ∨ 기금지출관(z) ∨ 기금출납공무원(z)",
+   "act": "∃ e. 직위지정(e) ∧ 행위자(e,x) ∧ 대상(e,z)",
+   "exempt": "⊥",
+   "alt": "∃ e. 임명갈음(e) ∧ 행위자(e,x)",
+   "tgt": "회계직 임명",
+   "tgt_class": "body",
+   "obj": "소속 관서 직위",
+   "obj_class": "body",
+   "note": "제1항 임명을 직위 지정으로 갈음할 수 있음",
+   "id": "A12.N2",
+   "src": "L001712.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ b. 보훈기금(b) ∧ 보훈기금설치(e) ∧ 내용(e,b) ∧ ∃ f. 운용관리규정(f) ∧ 내용(f,b)",
+   "tgt": "보훈기금",
+   "tgt_class": "measure",
+   "obj": "보훈기금",
+   "obj_class": "money",
+   "note": "목적 조항 — 법의 목적과 설치 선언; 위임·제재 없음",
+   "id": "A1.N1",
+   "src": "L001712.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "기금(x)",
+   "cond": "기금운용필요(x)",
+   "act": "∃ e c. 차입(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ (금융기관(i) ∨ 다른기금(i))",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "기금",
+   "obj_class": "body",
+   "note": "부담: 기금의 부담으로 — 차입 비용·채무는 기금이 부담",
+   "id": "A3_2.N1",
+   "src": "L001712.A3_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기금(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지출(e) ∧ 행위자(e,x)",
+   "tgt": "기금",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "용도 목록은 다음 슬롯에서 분해",
+   "id": "A5.N1",
+   "src": "L001712.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "기금회계연도(x)",
+   "cond": "⊤",
+   "act": "∃ y. 정부회계연도(y) ∧ 따른다(x,y)",
+   "tgt": "기금의 회계연도",
+   "tgt_class": "record",
+   "obj": "기금",
+   "obj_class": "record",
+   "note": "선언적 규정: 기금 회계연도가 정부 회계연도를 따른다",
+   "id": "A8.N1",
+   "src": "L001712.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "z"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "지급사무(y) ∧ 기금의지급사무중대부금(y) ∧ (체신관서(z) ∨ 제7조제3항금융기관(z))",
+   "act": "위탁(e,x,y,z) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,z)",
+   "tgt": "지급사무",
+   "tgt_class": "act",
+   "obj": "기금",
+   "obj_class": "money",
+   "note": "대부금 지급사무에 한정; 수탁 기관은 체신관서 또는 제7조제3항 금융기관",
+   "id": "A18.N1",
+   "src": "L001712.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "z",
+    "c"
+   ],
+   "subject": "국가보훈부장관(x)",
+   "cond": "대부금지급위탁(x,z) ∧ 기금지출관(z)",
+   "act": "∃ e c. 지급(e,z,x,c) ∧ 행위자(e,z) ∧ 대상(e,c) ∧ 필요한자금(c)",
+   "tgt": "필요한 자금",
+   "tgt_class": "money",
+   "obj": "기금",
+   "obj_class": "money",
+   "note": "위탁받은 대부금 지급 시 기금지출관이 자금을 지급하도록 함",
+   "id": "A18.N2",
+   "src": "L001712.A18.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

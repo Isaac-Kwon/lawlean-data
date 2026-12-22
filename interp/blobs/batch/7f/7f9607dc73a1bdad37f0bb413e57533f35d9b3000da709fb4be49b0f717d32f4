@@ -1,0 +1,177 @@
+{
+ "law": "L001971",
+ "name": "sym run run6h",
+ "vocab": [
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "양자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A866",
+   "gloss": "x 는 y 의 양자"
+  },
+  {
+   "name": "부양",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A974",
+   "gloss": "x 는 부양의무"
+  },
+  {
+   "name": "가입자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001971.A4.P1.I5_2.S1",
+   "see": "L001971.A4.P1.I5_2.S1"
+  },
+  {
+   "name": "피부양자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001971.A41.P1",
+   "gloss": "x 는 피부양자"
+  },
+  {
+   "name": "질병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001971.A41.P1",
+   "gloss": "x 는 질병"
+  },
+  {
+   "name": "부상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001971.A41.P1",
+   "gloss": "x 는 부상"
+  },
+  {
+   "name": "출산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001971.A41.P1",
+   "gloss": "x 는 출산"
+  },
+  {
+   "name": "요양급여",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001971.A41.P2",
+   "see": "L001971.A41.P2"
+  },
+  {
+   "name": "요양급여대상",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001971.A41.P2",
+   "see": "L001971.A41.P2"
+  },
+  {
+   "name": "비급여대상",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001971.A41.P4",
+   "params": [
+    "x"
+   ],
+   "def": "비급여대상(x) ↔ 요양급여에서_제외된사항(x)"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001971.A41.P4",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "요양급여에서_제외된사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001971.A41.P4",
+   "gloss": "x 는 요양급여대상에서 제외되는 사항"
+  },
+  {
+   "name": "업무일상생활지장없는질환",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001971.A41.P4",
+   "phrase": "업무나 일상생활에 지장이 없는 질환"
+  },
+  {
+   "name": "요양급여기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001971.A41.P3",
+   "gloss": "x 는 요양급여의 기준"
+  },
+  {
+   "name": "실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001971.A41.P1",
+   "gloss": "x 가 d 를 실시한다"
+  },
+  {
+   "name": "delegation_요양급여기준",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L001971.A41.P3",
+   "instrument": "보건복지부령",
+   "what": "요양급여의 방법·절차·범위·상한 등의 기준"
+  },
+  {
+   "name": "delegation_비급여대상",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L001971.A41.P4",
+   "instrument": "보건복지부령",
+   "what": "비급여대상으로 정할 수 있는 사항의 범위"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "요양급여(x)",
+   "cond": "(가입자(x) ∨ 피부양자(x)) ∧ (질병(d) ∨ 부상(d) ∨ 출산(d))",
+   "act": "실시(x,d)",
+   "note": "실시 주체(국민건강보험공단 등)는 원문에 명시되지 않음. '등'으로 인한 미열거 사유는 open texture. 각 호(1~7)는 요양급여의 유형을 열거하는 것이지 독립 규범이 아님.",
+   "id": "A41.N1",
+   "src": "L001971.A41.P1",
+   "tgt": "요양급여",
+   "tgt_class": "act",
+   "obj": "질병, 부상, 출산 등",
+   "obj_class": "act"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "요양급여기준(x) ∧ 업무일상생활지장없는질환(d)",
+   "act": "∃ s. 비급여대상(s) ∧ 요양급여에서_제외된사항(s) ∧ 대상(s,d)",
+   "note": "제3항에 따라 요양급여의 기준을 정할 때라는 전제 조건은 N2 위임의 실행에 의존. '등 보건복지부령으로 정하는 사항'의 '등'은 미열거(open texture).",
+   "id": "A41.N3",
+   "src": "L001971.A41.P4",
+   "tgt": "비급여대상",
+   "tgt_class": "rule",
+   "obj": "요양급여",
+   "obj_class": "act"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

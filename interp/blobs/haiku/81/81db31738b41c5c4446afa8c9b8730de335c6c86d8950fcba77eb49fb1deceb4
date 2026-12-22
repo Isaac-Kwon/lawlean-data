@@ -1,0 +1,2905 @@
+{
+ "law": "L000004",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "공문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A225",
+   "gloss": "x 는 공무원 또는 공무소의 문서"
+  },
+  {
+   "name": "증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A303",
+   "gloss": "x 는 사건 y 의 증인"
+  },
+  {
+   "name": "발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30.P1",
+   "gloss": "x 가 문서 y 를 발행하였다"
+  },
+  {
+   "name": "주재국",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000004.A9.P1.I2",
+   "gloss": "x 는 주재국"
+  },
+  {
+   "name": "주재국공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A30.P1",
+   "gloss": "x 는 주재국 공무원"
+  },
+  {
+   "name": "주재국공증인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A30.P1",
+   "gloss": "x 는 주재국 공증인"
+  },
+  {
+   "name": "공증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30.P1",
+   "gloss": "x 가 문서 y 를 공증하였다"
+  },
+  {
+   "name": "도장서명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30.P1",
+   "gloss": "도장 또는 서명 c 가 문서 d 에 찍혀 있다"
+  },
+  {
+   "name": "진위확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30.P1",
+   "gloss": "x 가 도장·서명 c 의 진위 여부를 확인하다"
+  },
+  {
+   "name": "직위확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30.P1",
+   "gloss": "x 가 개체 y 의 직위를 확인하다"
+  },
+  {
+   "name": "아포스티유가입국",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A30.P1",
+   "gloss": "x 는 아포스티유 협약 가입국"
+  },
+  {
+   "name": "서명부대조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30.P2",
+   "gloss": "x 가 개체 y 의 도장·서명·직위를 서명부와 대조하다"
+  },
+  {
+   "name": "서명부",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "서명부의 형식과 내용",
+   "src": "L000004.A30.P2"
+  },
+  {
+   "name": "관계기관조회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30.P2",
+   "gloss": "x 가 주재국 관계 기관 y 에 직접 조회하다"
+  },
+  {
+   "name": "서명부부재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A30.P2",
+   "gloss": "개체 x 의 도장·서명·직위가 서명부에 없다"
+  },
+  {
+   "name": "국가기관조회요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30.P2",
+   "gloss": "대한민국 국가기관 x 가 주재국 관계 기관 조회를 요청하다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "재외공관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P1",
+   "gloss": "x 는 대한민국 재외공관(공관)이다"
+  },
+  {
+   "name": "공증담당영사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P1",
+   "gloss": "x 는 외교부장관이 재외공관에서 임명한 공증담당영사이다"
+  },
+  {
+   "name": "공증사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P1",
+   "gloss": "x 는 제1조에 따른 공증에 관한 사무이다"
+  },
+  {
+   "name": "담당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A2.P1",
+   "gloss": "x 가 사무 y 를 담당한다"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A2.P1",
+   "gloss": "외교부장관 x 가 사람 y 를 공증담당영사로 임명한다"
+  },
+  {
+   "name": "외교부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P1",
+   "gloss": "x 는 외교부장관이다"
+  },
+  {
+   "name": "법무부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P2",
+   "gloss": "x 는 법무부장관이다"
+  },
+  {
+   "name": "임명됨",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P2",
+   "gloss": "사람 x 가 공증담당영사로 임명되었다"
+  },
+  {
+   "name": "이동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P2",
+   "gloss": "사건 e 는 공증담당영사의 이동이다"
+  },
+  {
+   "name": "교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P3",
+   "gloss": "사건 e 는 공증사무에 관한 교육이다"
+  },
+  {
+   "name": "교육받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A2.P3",
+   "gloss": "사람 x 가 사건 e 를 받는다"
+  },
+  {
+   "name": "성명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A2.P2",
+   "gloss": "c 는 사람 y 의 성명이다"
+  },
+  {
+   "name": "통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P2",
+   "gloss": "사건 e 는 통보이다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "법률행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A103",
+   "gloss": "x 는 법률행위"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "서증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A343",
+   "gloss": "x 는 서증"
+  },
+  {
+   "name": "공관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A2.P1",
+   "gloss": "x 는 재외공관"
+  },
+  {
+   "name": "관할구역내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A3.P1",
+   "gloss": "사건 e 의 장소가 x 소속 공관의 관할구역 안"
+  },
+  {
+   "name": "촉탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A3.P1",
+   "gloss": "사건 e 에서 y 가 x 에게 촉탁함 (당사자나 관계인)"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A3.P1",
+   "gloss": "x 는 당사자 외의 관계인"
+  },
+  {
+   "name": "사무처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A3.P1",
+   "gloss": "사건 e 에서 x 가 사무 y 를 처리함"
+  },
+  {
+   "name": "공정증서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A3.P1.I1",
+   "gloss": "사건 e 에서 x 가 사건 y 에 대한 공정증서를 작성함"
+  },
+  {
+   "name": "법률행위사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A3.P1.I1",
+   "gloss": "x 는 법률행위나 그 밖의 사권에 관한 사실"
+  },
+  {
+   "name": "사서증서인증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A3.P1.I2",
+   "gloss": "사건 e 에서 x 가 사서증서 y 를 인증함"
+  },
+  {
+   "name": "사서증서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A3.P1.I2",
+   "gloss": "x 는 사서증서"
+  },
+  {
+   "name": "공증문서확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A3.P1.I3",
+   "gloss": "사건 e 에서 x 가 공증에 관계되는 문서 y 를 확인함"
+  },
+  {
+   "name": "공관처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A3.P2",
+   "gloss": "사건 e 에서 x 가 사무 y 를 공관에서 처리함"
+  },
+  {
+   "name": "처리부적절사유",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "공증사무의 성질상 공관에서 처리하기에 적절하지 아니한 경우",
+   "src": "L000004.A3.P2",
+   "gloss": "x 의 사무 y 가 공관 처리에 적절하지 않은 사유가 있음"
+  },
+  {
+   "name": "대통령령사유",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "공관에서 공증사무를 처리하지 않아도 되는 사유",
+   "src": "L000004.A3.P2"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "수수료징수가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A6.P1",
+   "gloss": "x 가 사건 e 의 대상인 수수료를 징수할 수 있는 허용 근거"
+  },
+  {
+   "name": "면제가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A6.P1",
+   "gloss": "공관의 장 x 가 수수료를 면제하거나 줄일 수 있는 권한, 단 필요하다고 인정하는 경우와 대통령령에 따름"
+  },
+  {
+   "name": "공관의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A6.P1",
+   "gloss": "x 는 공관의 장"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000004.A6.P1",
+   "phrase": "필요하다고 인정하는 경우"
+  },
+  {
+   "name": "수수료사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A6.P2",
+   "gloss": "x 는 제1항의 수수료에 관한 사항"
+  },
+  {
+   "name": "위임정하기",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000004.A6.P2",
+   "instrument": "대통령령",
+   "what": "수수료에 관한 사항"
+  },
+  {
+   "name": "현금납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A6.P3",
+   "gloss": "사건 e 로 수수료 x 를 현금으로 낸다"
+  },
+  {
+   "name": "증표납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A6.P3",
+   "gloss": "사건 e 로 수수료 x 를 현금 납입을 증명하는 증표로 낸다"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "이의신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9_2.P1",
+   "gloss": "c 는 사건 k 에 대해 신청인 x 가 재외동포청장에게 제기하는 이의"
+  },
+  {
+   "name": "공증거절",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P3",
+   "gloss": "k 는 공증담당영사가 촉탁인 x 의 촉탁을 거절한 사건"
+  },
+  {
+   "name": "거절통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P3",
+   "gloss": "e 는 공증담당영사가 촉탁인 x 에게 거절 사실을 알리는 사건"
+  },
+  {
+   "name": "촉탁인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9_2.P1",
+   "gloss": "x 는 공증을 촉탁한 사람"
+  },
+  {
+   "name": "이해관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9_2.P1",
+   "gloss": "x 는 거절된 촉탁과 이해관계가 있는 사람"
+  },
+  {
+   "name": "재외동포청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9_2.P1",
+   "gloss": "x 는 재외동포청장"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000004.A9_2.P1",
+   "phrase": "1개월 이내"
+  },
+  {
+   "name": "절차방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000004.A9_2.P2",
+   "instrument": "대통령령",
+   "what": "이의신청의 절차 및 방법 등에 필요한 사항"
+  },
+  {
+   "name": "진술청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A14.P1",
+   "gloss": "x 가 들은 진술 c 를 적음"
+  },
+  {
+   "name": "사실목격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A14.P1",
+   "gloss": "x 가 목격한 사실 c 를 적음"
+  },
+  {
+   "name": "사실경험",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A14.P1",
+   "gloss": "x 가 그 밖에 경험한 사실 c 를 적음"
+  },
+  {
+   "name": "경험방법",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A14.P1",
+   "gloss": "x 가 사실을 경험한 방법 c 를 적음"
+  },
+  {
+   "name": "공정증서서식기재",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000004.A14.P2",
+   "instrument": "대통령령",
+   "what": "공정증서의 서식 및 기재사항"
+  },
+  {
+   "name": "인증대상문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A26.P1",
+   "gloss": "x 는 공증담당영사가 인증하는 대상 문서"
+  },
+  {
+   "name": "여백",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A26.P1",
+   "gloss": "여백 e 가 문서 x 에 있다"
+  },
+  {
+   "name": "인증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25",
+   "gloss": "공증담당영사 x 가 문서 i 를 인증한다"
+  },
+  {
+   "name": "인증서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A26.P1",
+   "gloss": "x 는 별도로 작성된 인증서"
+  },
+  {
+   "name": "여백인증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A26.P1",
+   "gloss": "x 가 문서 i 의 여백에 인증 사실을 적는 행위 a"
+  },
+  {
+   "name": "묶음발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A26.P1",
+   "gloss": "x 가 인증서 c 를 문서 i 와 함께 묶어 발행한 사건 a"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A26.P1",
+   "gloss": "x 가 인증서 c 를 작성한 사건 a"
+  },
+  {
+   "name": "여백없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A26.P1",
+   "gloss": "문서 i 에 인증을 적을 여백이 없다"
+  },
+  {
+   "name": "세부사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "인증서 발행 등에 관한 세부사항",
+   "src": "L000004.A26.P2"
+  },
+  {
+   "name": "확인대상문서여백",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A31.P1",
+   "gloss": "x 는 공증담당영사의 확인 대상 문서에 여백이 있는 상태"
+  },
+  {
+   "name": "확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A31.P1",
+   "gloss": "x 가 확인 대상 문서 i 에 대해 확인을 하는 행위 (제30조·제30조의2에 따른)"
+  },
+  {
+   "name": "확인서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A31.P1",
+   "gloss": "x 는 확인서"
+  },
+  {
+   "name": "여백확인방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000004.A31.P2",
+   "instrument": "대통령령",
+   "what": "여백에 확인하는 방식과 확인서 서식"
+  },
+  {
+   "name": "확인부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A32_2",
+   "gloss": "x 는 대통령령으로 정하는 확인부(確認簿)"
+  },
+  {
+   "name": "영토밖공증사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A1",
+   "gloss": "x 는 대한민국 영토 밖에서의 공증에 관한 사무이다"
+  },
+  {
+   "name": "재외공관공증법따름",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A1",
+   "gloss": "x 는 재외공관 공증법에서 정하는 바에 따른다"
+  },
+  {
+   "name": "공증문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A4",
+   "gloss": "x 는 공증담당영사가 작성한 공증문서"
+  },
+  {
+   "name": "요건충족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A4",
+   "gloss": "x 는 이 법에서 정하는 요건을 갖춘 문서"
+  },
+  {
+   "name": "공증효력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A4",
+   "gloss": "x 는 공증의 효력을 가짐"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "촉탁사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A5",
+   "gloss": "c 는 공증담당영사가 촉탁받은 사건"
+  },
+  {
+   "name": "사건내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A5",
+   "gloss": "c 는 사건 k 의 내용"
+  },
+  {
+   "name": "촉탁인동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A5",
+   "gloss": "촉탁인 y 가 사건 k 의 누설에 동의함"
+  },
+  {
+   "name": "법률특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A5",
+   "gloss": "c 를 누설하는 것을 법률이 특별히 허용하는 경우 (단서 제외 조건)"
+  },
+  {
+   "name": "신고서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A7.P1",
+   "gloss": "c 는 소속·직위·성명을 자필로 적은 신고서이며 k 는 그 신고 사건"
+  },
+  {
+   "name": "도장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A7.P1",
+   "gloss": "c 는 공증사무를 위하여 사용할 도장"
+  },
+  {
+   "name": "서명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A7.P1",
+   "gloss": "c 는 공증담당영사가 신고서에 한 서명"
+  },
+  {
+   "name": "신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A7.P1",
+   "gloss": "e 는 재외동포청장에게 인감·서명을 신고하는 행위"
+  },
+  {
+   "name": "접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A7.P2",
+   "gloss": "e 는 재외동포청장이 신고서를 접수하는 사건"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000004.A7.P2",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 에서 e 까지 지체 없이 이루어짐"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "법정대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 y 의 법정대리인 (친권자·후견인 등 법률이 정한 대리인)"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "친족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 친족 (배우자·혈족·인척)"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A8",
+   "gloss": "x 가 직무 i 를 수행함"
+  },
+  {
+   "name": "촉탁사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A8",
+   "gloss": "k 는 촉탁받은 사항"
+  },
+  {
+   "name": "이해관계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A8.I1",
+   "gloss": "x 는 사항 k 와 이해관계가 있음"
+  },
+  {
+   "name": "보조인",
+   "arity": 2,
+   "kind": "ext",
+   "see": "형사소송법 L001671.A29",
+   "src": "L000004.A8.I3",
+   "gloss": "y 는 사항 k 의 보조인 (과거 포함)"
+  },
+  {
+   "name": "대외직명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A10",
+   "gloss": "n 은 x 에게 지정된 대외직명"
+  },
+  {
+   "name": "지정된대외직명사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A10",
+   "gloss": "x 가 문서 i 를 작성하면서 지정된 대외직명을 사용함"
+  },
+  {
+   "name": "소속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A11",
+   "gloss": "c 는 서명에 기재되는 소속"
+  },
+  {
+   "name": "기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A11",
+   "gloss": "e 는 내용 c 를 서명에 적는 사건"
+  },
+  {
+   "name": "공정증서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A12",
+   "gloss": "x 는 공정증서이다"
+  },
+  {
+   "name": "국어작성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A12",
+   "gloss": "x 는 국어로 작성된 것이다"
+  },
+  {
+   "name": "번역문첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A12",
+   "gloss": "x 에 번역문 y 를 첨부한 것이다"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우에는",
+   "src": "L000004.A12",
+   "gloss": "x 의 경우가 필요한 경우이다"
+  },
+  {
+   "name": "국어를알지못함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A15",
+   "gloss": "x 는 국어를 알지 못한다"
+  },
+  {
+   "name": "청각장애인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A15",
+   "gloss": "x 는 청각장애인"
+  },
+  {
+   "name": "언어장애인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A15",
+   "gloss": "x 는 언어장애인"
+  },
+  {
+   "name": "말글불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A15",
+   "gloss": "x 는 말을 하지 못하고 글자도 읽지 못한다"
+  },
+  {
+   "name": "통역인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A15",
+   "gloss": "x 는 통역인"
+  },
+  {
+   "name": "통역인사용",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000004.A15",
+   "gloss": "사건 e 에서 행위자 x 가 통역인 y 를 사용한다, 목적 c 는 공정증서 작성"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "시각장애인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A16",
+   "gloss": "x 는 시각장애인이다"
+  },
+  {
+   "name": "글자미독자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A16",
+   "gloss": "x 는 글자를 읽지 못한다"
+  },
+  {
+   "name": "참여인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A16",
+   "gloss": "y 는 참여인이다"
+  },
+  {
+   "name": "참여청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A16",
+   "gloss": "사건 e 는 촉탁인 x 가 참여인 y 의 참여를 청구한 것이다"
+  },
+  {
+   "name": "허락동의필요법률행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A18",
+   "gloss": "x 는 제3자의 허락이나 동의가 필요한 법률행위"
+  },
+  {
+   "name": "허락동의증명증서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A18",
+   "gloss": "c 는 사건 a 의 허락이나 동의가 있었음을 증명하는 증서"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A18",
+   "gloss": "e 는 증서 c 를 제출하게 하는 행위"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "미성년자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "피고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소송 y 의 피고"
+  },
+  {
+   "name": "선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A19.P1",
+   "gloss": "x 가 y 를 통역인 또는 참여인으로 선정함"
+  },
+  {
+   "name": "겸직가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A19.P2",
+   "gloss": "x 는 y 를 겸할 수 있음"
+  },
+  {
+   "name": "글자미독",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A19.P4.I6",
+   "gloss": "x 는 글자를 읽지 못하는 사람"
+  },
+  {
+   "name": "서명불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A19.P4.I2",
+   "gloss": "x 는 서명할 수 없는 사람"
+  },
+  {
+   "name": "대리보조이력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A19.P4.I4",
+   "gloss": "x 는 촉탁사항 y 의 대리인 또는 보조인이거나 이었던 사람"
+  },
+  {
+   "name": "피고용인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A19.P4.I5",
+   "gloss": "x 는 y 의 피고용인"
+  },
+  {
+   "name": "동거인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A19.P4.I5",
+   "gloss": "x 는 y 와 동거하는 사람"
+  },
+  {
+   "name": "제16조후단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A19.P4",
+   "gloss": "제16조 후단의 요건(시각장애·글자미독 촉탁인이 참여인 참여를 청구한 경우)이 x 에 대해 성립함"
+  },
+  {
+   "name": "공정증서원부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A21",
+   "gloss": "x 는 공정증서의 원부(原簿)이다"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "정본발급청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A22.P1",
+   "gloss": "x 가 사건 e 로 정본 발급을 청구할 수 있는 권능"
+  },
+  {
+   "name": "정본작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A22.P2",
+   "gloss": "x 가 공정증서 k 의 정본을 작성하는 행위"
+  },
+  {
+   "name": "정본기재사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A22.P2",
+   "gloss": "c 는 공정증서 정본에 적혀야 할 사항 (호 목록)"
+  },
+  {
+   "name": "정본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A22",
+   "gloss": "x 는 공정증서의 정본"
+  },
+  {
+   "name": "발급신청인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A22.P2.I3",
+   "gloss": "p 는 정본 발급을 신청한 사람"
+  },
+  {
+   "name": "신청인성명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A22.P2.I3",
+   "gloss": "c 는 발급신청인 p 의 성명"
+  },
+  {
+   "name": "작성일시장소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A22.P2.I4",
+   "gloss": "c 는 정본 작성의 연월일과 장소"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A22.P3",
+   "gloss": "규정 r 이 정본 작성 상황에 준용됨"
+  },
+  {
+   "name": "정본발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A23",
+   "gloss": "e 는 x 가 공정증서 d 의 정본을 발급하는 사건"
+  },
+  {
+   "name": "정본발급사실기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A23",
+   "gloss": "e 는 x 가 공정증서 d 의 끝 부분에 정본 발급 사실과 발급 연월일을 적는 사건"
+  },
+  {
+   "name": "서명날인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A23",
+   "gloss": "e 는 x 가 공정증서 d 에 서명날인하는 사건"
+  },
+  {
+   "name": "발급연월일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A23",
+   "gloss": "c 는 정본 발급의 연월일"
+  },
+  {
+   "name": "증명자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A24.P1",
+   "gloss": "x 는 촉탁인이거나 공정증서 내용과 관련하여 법률상 이해관계가 있음을 증명한 사람"
+  },
+  {
+   "name": "등본발급청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A24.P1",
+   "gloss": "사건 e 는 x 가 대상 c(공정증서 또는 부속서류의 등본)의 발급을 청구하는 행위"
+  },
+  {
+   "name": "부속서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A24.P1",
+   "gloss": "x 는 공정증서의 부속 서류"
+  },
+  {
+   "name": "등본",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A24.P2",
+   "gloss": "c 는 공정증서 k 의 등본"
+  },
+  {
+   "name": "등본기재사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A24.P2.I1",
+   "gloss": "항목 f 는 등본 c 에 적을 사항"
+  },
+  {
+   "name": "공정증서전문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A24.P2.I1",
+   "gloss": "f 는 공정증서 k 의 전문"
+  },
+  {
+   "name": "등본사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A24.P2.I2",
+   "gloss": "f 는 등본이라는 사실"
+  },
+  {
+   "name": "작성연월일장소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A24.P2.I3",
+   "gloss": "f 는 공정증서 k 의 작성 연월일과 장소"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "발기인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A288",
+   "gloss": "x 는 주식회사 y 의 발기인"
+  },
+  {
+   "name": "인증문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A25.P1",
+   "gloss": "x 는 인증문"
+  },
+  {
+   "name": "인증사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P1",
+   "gloss": "사건 e 는 인증문 y 에 적힌 사실의 기재"
+  },
+  {
+   "name": "서명날인확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P1.I2",
+   "gloss": "사건 e 는 문서 y 의 서명 또는 날인에 대한 확인"
+  },
+  {
+   "name": "원본대조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P2",
+   "gloss": "사건 e 는 등본 y 를 원본과 대조함"
+  },
+  {
+   "name": "일치인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P2",
+   "gloss": "사건 e 는 등본 y 가 원본과 일치함을 인정함"
+  },
+  {
+   "name": "법인의사록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A25.P3",
+   "gloss": "x 는 법인의사록"
+  },
+  {
+   "name": "의결자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P3",
+   "gloss": "x 는 의결 y 에 필요한 정족수 이상의 의결자"
+  },
+  {
+   "name": "진실부합진술",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P3",
+   "gloss": "사건 e 는 의사록 y 내용이 진실에 부합하는지에 관한 진술 청취"
+  },
+  {
+   "name": "발기인기명날인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P4",
+   "gloss": "정관 y 에 발기인이 서명 또는 기명날인함"
+  },
+  {
+   "name": "번역문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A25.P5",
+   "gloss": "x 는 번역문"
+  },
+  {
+   "name": "원문일치서약",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P5",
+   "gloss": "사건 e 는 번역문 y 가 원문과 다르지 아니함을 서약함"
+  },
+  {
+   "name": "글자변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A25.P6",
+   "gloss": "사서증서 x 에 글자의 삽입ㆍ삭제ㆍ변경이 있음"
+  },
+  {
+   "name": "의심사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P6",
+   "gloss": "사서증서 x 에 파손 등 겉보기에 현저히 의심할 만한 사유가 있음"
+  },
+  {
+   "name": "인증방법",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A25.P1",
+   "gloss": "사건 e 는 공증담당영사 x 가 사건 y 를 인증문에 적는 방법으로 함"
+  },
+  {
+   "name": "준용규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A27",
+   "gloss": "x 는 제12조·제13조·제15조~제19조의 규정으로서 준용되는 규정"
+  },
+  {
+   "name": "인증부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A28",
+   "gloss": "x 는 인증부(認證簿)이다"
+  },
+  {
+   "name": "이해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A29",
+   "gloss": "촉탁인 y 가 내용 i 를 이해"
+  },
+  {
+   "name": "글자판독불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A29",
+   "gloss": "촉탁인 y 가 글자를 읽을 수 없음"
+  },
+  {
+   "name": "오해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A29",
+   "gloss": "촉탁인 y 가 사서증서 i 의 내용과 법률상 효과를 오해"
+  },
+  {
+   "name": "설명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A29",
+   "gloss": "공증담당영사가 촉탁인 y 에게 사건 e 로 충분히 설명"
+  },
+  {
+   "name": "동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A29",
+   "gloss": "촉탁인 y 가 사건 e 로 동의"
+  },
+  {
+   "name": "충분히",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "충분히",
+   "src": "L000004.A29.P2",
+   "gloss": "설명의 정도 (불확정)"
+  },
+  {
+   "name": "규정없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A33",
+   "gloss": "x 는 이 법에 규정되지 아니한 사항이다"
+  },
+  {
+   "name": "공증인법적용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000004.A33",
+   "see": "L001275",
+   "gloss": "x 는 「공증인법」에 따라 처리되는 사항이다"
+  },
+  {
+   "name": "대리권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리권"
+  },
+  {
+   "name": "대리권증명증서",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000004.A17.P1",
+   "instrument": "대통령령",
+   "what": "제출할 대리권 증명 증서의 종류",
+   "gloss": "c 는 대리권을 증명할 증서"
+  },
+  {
+   "name": "제출요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000004.A17.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 c 의 제출을 요구함"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "대한민국행정기관제출용문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A30_2.P1",
+   "gloss": "x 는 대한민국 행정기관에 제출하기 위한 문서"
+  },
+  {
+   "name": "관할지역발행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A30_2.P1.I1",
+   "gloss": "x 는 공증담당영사의 관할지역에서 발행된 문서"
+  },
+  {
+   "name": "공관경유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A30_2.P1.I2",
+   "gloss": "x 는 관련 법령에 따라 공관을 거친 문서"
+  },
+  {
+   "name": "대통령령문서",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000004.A30_2.P1",
+   "instrument": "대통령령",
+   "what": "제30조의2제1항의 대상 문서 범위"
+  },
+  {
+   "name": "확인행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30_2.P1",
+   "gloss": "사건 e 에서 공증담당영사 x 가 사실을 확인함"
+  },
+  {
+   "name": "확인사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30_2.P1",
+   "gloss": "사건 e 의 내용 c 는 확인 대상 사실 (관할지역발행 또는 공관경유)"
+  },
+  {
+   "name": "증빙자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A30_2.P2",
+   "gloss": "x 는 관련 증빙자료"
+  },
+  {
+   "name": "주재국관계기관조회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30_2.P2",
+   "gloss": "사건 e 에서 x 가 주재국 관계 기관에 직접 조회함"
+  },
+  {
+   "name": "확인방법",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A30_2.P2",
+   "gloss": "사건 e 는 제1항 확인을 방법 c 로 함"
+  },
+  {
+   "name": "조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 헌법에 의해 체결·공포된 조약"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "거절",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P1",
+   "gloss": "사건 e 에서 행위자가 촉탁 u 를 거절함"
+  },
+  {
+   "name": "제1항사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P1",
+   "gloss": "사유 r 은 제9조제1항 각 호 중 하나에 해당함 (사건 e 의 거절 근거)"
+  },
+  {
+   "name": "위배",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I1",
+   "gloss": "사무 x 가 법령 y 에 위배됨"
+  },
+  {
+   "name": "금지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I1",
+   "gloss": "사무 x 가 법령 y 에서 금지됨"
+  },
+  {
+   "name": "대한민국법령",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000004.A9.P1.I1",
+   "see": "L001444",
+   "gloss": "x 는 대한민국의 법령"
+  },
+  {
+   "name": "주재국법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I2",
+   "gloss": "x 는 공관이 주재하는 국가의 법령"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I3",
+   "gloss": "문서 x 가 목적 y 에 사용됨"
+  },
+  {
+   "name": "불법목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I3",
+   "gloss": "x 는 불법의 목적"
+  },
+  {
+   "name": "이익해침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I3",
+   "gloss": "x 는 대한민국의 이익을 해치는 목적"
+  },
+  {
+   "name": "신원확인요구불응",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I4",
+   "gloss": "촉탁인 x 가 신원 확인에 필요한 요구에 따르지 아니함"
+  },
+  {
+   "name": "신원확인불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I4",
+   "gloss": "촉탁인 x 의 신원을 확인할 수 없음"
+  },
+  {
+   "name": "확인불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I5",
+   "gloss": "제30조제2항 및 제30조의2제2항에 따른 확인이 불가능함"
+  },
+  {
+   "name": "허위작성사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P1.I6",
+   "gloss": "공증사무 관련 서류의 허위작성 사실이 발견됨"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000004.A9.P1.I6",
+   "phrase": "정당한 사유",
+   "params": [
+    "x",
+    "k"
+   ]
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P2",
+   "gloss": "공관장 x 가 사유 y 에 대해 승인함"
+  },
+  {
+   "name": "공관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P2",
+   "gloss": "x 는 소속 공관의 장"
+  },
+  {
+   "name": "소속공관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A9.P2",
+   "gloss": "x 는 공증담당영사 y 의 소속 공관의 장"
+  },
+  {
+   "name": "거절사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P2",
+   "gloss": "x 는 제9조제1항 사유에 따른 촉탁 거절의 사실"
+  },
+  {
+   "name": "거절이유통지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000004.A9.P3",
+   "gloss": "사건 e 에서 행위자 x 가 거절 이유 c 를 상대 y 에게 알림"
+  },
+  {
+   "name": "거절이유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A9.P3",
+   "gloss": "x 는 제9조제1항 사유에 따른 거절의 이유"
+  },
+  {
+   "name": "신원확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000004.A13.P1",
+   "gloss": "x 가 사건 k 에서 촉탁인의 신원을 확인함"
+  },
+  {
+   "name": "사진첨부증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A13.P1",
+   "gloss": "c 는 대한민국 행정기관이 발행한 사진이 첨부된 증명서(여권 포함)"
+  },
+  {
+   "name": "신원확실증인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A13.P2.I1",
+   "gloss": "y 는 신원이 확실한 증인"
+  },
+  {
+   "name": "주재국신분증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000004.A13.P2.I2",
+   "gloss": "c 는 주재국의 신분증 등"
+  },
+  {
+   "name": "준하는확실방법",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "제1호 또는 제2호에 준하는 확실한 방법",
+   "src": "L000004.A13.P2.I3",
+   "gloss": "방법 m 이 제1호 또는 제2호에 준하는 확실한 방법인지 여부(불확정)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "주재국공무원(y) ∧ 발행(y,d) ∨ 주재국공증인(y) ∧ 공증(y,d) ∧ 도장서명(c,d) ∧ ¬아포스티유가입국(주재국)",
+   "act": "진위확인(x,c) ∧ 직위확인(x,y)",
+   "tgt": "도장 또는 서명의 진위 여부",
+   "tgt_class": "record",
+   "obj": "주재국 공문서",
+   "obj_class": "record",
+   "exempt": "아포스티유가입국(주재국)",
+   "note": "단서: 아포스티유 협약 가입국이면 협약에 따름",
+   "id": "A30.N1",
+   "src": "L000004.A30.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "∃ c. 확인(x,y,c) ∧ ¬서명부부재(y)",
+   "act": "서명부대조(x,y)",
+   "tgt": "도장·서명 및 직위",
+   "tgt_class": "record",
+   "obj": "주재국 공증인·공무원 확인",
+   "obj_class": "record",
+   "alt": "∃ b. 서명부부재(y) ∧ 관계기관조회(x,b) ∨ 국가기관조회요청(z,x)",
+   "note": "서명부는 대통령령 위임; 단서 각 호 조회 방법",
+   "id": "A30.N2",
+   "src": "L000004.A30.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공증사무(x)",
+   "cond": "⊤",
+   "act": "∃ y. 공증담당영사(y) ∧ 담당(y,x)",
+   "tgt": "공증사무",
+   "tgt_class": "proceeding",
+   "obj": "공증사무",
+   "obj_class": "proceeding",
+   "id": "A2.N1",
+   "src": "L000004.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "임명됨(y) ∧ 임명(x,y)",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,법무부장관) ∧ 내용(e,c) ∧ 성명(c,y)",
+   "tgt": "성명",
+   "tgt_class": "record",
+   "obj": "공증담당영사",
+   "obj_class": "body",
+   "id": "A2.N2",
+   "src": "L000004.A2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "∃ e. 이동(e) ∧ 대상(e,x)",
+   "act": "⊤",
+   "tgt": "공증담당영사",
+   "tgt_class": "body",
+   "obj": "공증담당영사",
+   "obj_class": "body",
+   "id": "A2.N3",
+   "src": "L000004.A2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 교육(e) ∧ 교육받음(x,e)",
+   "tgt": "교육",
+   "tgt_class": "act",
+   "obj": "공증사무",
+   "obj_class": "proceeding",
+   "exempt": "⊥",
+   "id": "A2.N4",
+   "src": "L000004.A2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "∃ y. 관할구역내(e,x) ∧ 촉탁(e,y) ∧ 관계인(y)",
+   "act": "∃ z. 사무처리(e,z) ∧ 공증사무(z)",
+   "tgt": "촉탁",
+   "tgt_class": "proceeding",
+   "obj": "공증사무",
+   "obj_class": "act",
+   "note": "촉탁 주체 y 는 당사자나 관계인, 처리 사무는 1~3호 열거 사무",
+   "id": "A3.N1",
+   "src": "L000004.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공증사무(k)",
+   "act": "공관처리(e,k)",
+   "tgt": "공증사무",
+   "tgt_class": "act",
+   "obj": "공증사무",
+   "obj_class": "act",
+   "exempt": "대통령령사유(x,k)",
+   "note": "단서는 대통령령으로 정하는 사유가 있는 경우 면제",
+   "id": "A3.N2",
+   "src": "L000004.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공증사무(i) ∧ 수수료(i) ∧ 촉탁인(i)",
+   "act": "∃ e. 징수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "exempt": "∃ y. 공관의장(y) ∧ 필요인정(y,i) ∧ 면제가능(y,i)",
+   "tgt": "수수료",
+   "tgt_class": "money",
+   "obj": "수수료",
+   "obj_class": "money",
+   "id": "A6.N1",
+   "src": "L000004.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "수수료(x)",
+   "cond": "⊤",
+   "act": "∃ e. 현금납부(e,x) ∨ 증표납부(e,x)",
+   "tgt": "수수료 납부 수단",
+   "tgt_class": "money",
+   "obj": "수수료",
+   "obj_class": "money",
+   "id": "A6.N3",
+   "src": "L000004.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e"
+   ],
+   "subject": "(촉탁인(x) ∨ 이해관계인(x))",
+   "cond": "공증거절(k,x) ∧ 거절통보(e,x) ∧ 기한내(e,a)",
+   "act": "∃ c. 이의신청(c,k) ∧ 행위자(c,x) ∧ 상대방(c,y) ∧ 재외동포청장(y)",
+   "tgt": "이의",
+   "tgt_class": "proceeding",
+   "obj": "공증거절",
+   "obj_class": "proceeding",
+   "note": "주체 촉탁인/이해관계인은 선택적(any_of): 각자 또는 한 명. 기한 기산점은 거절 사실 통보받은 날, 기한은 1개월 이내",
+   "id": "A9_2.N1",
+   "src": "L000004.A9_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공증담당영사(x) ∧ 공정증서작성(e,x)",
+   "act": "∃ c. 진술청취(c,x) ∧ 사실목격(c,x) ∧ 사실경험(c,x) ∧ 경험방법(c,x)",
+   "tgt": "진술, 목격한 사실, 그 밖에 경험한 사실과 그 경험한 방법",
+   "tgt_class": "record",
+   "obj": "공정증서",
+   "obj_class": "record",
+   "note": "사건 e 는 공정증서 작성 행위; 조건 절 '때에는' 을 cond 로",
+   "id": "A14.N1",
+   "src": "L000004.A14.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "인증대상문서(i) ∧ 인증(a,x,i) ∧ 여백있음(i)",
+   "act": "여백인증(a,x,i)",
+   "tgt": "인증 사실",
+   "tgt_class": "record",
+   "obj": "인증대상문서",
+   "obj_class": "record",
+   "note": "있으면 그 여백에 한다 — 여백 존재를 여백있음(i) 로 해석, 여백인증 사건 a 로 기록",
+   "id": "A26.N1",
+   "src": "L000004.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "a"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "인증대상문서(i) ∧ 인증(a,x,i) ∧ ¬여백있음(i)",
+   "act": "∃ c. 인증서(c) ∧ 작성(a,x,c) ∧ 묶음발행(a,x,c) ∧ 묶음발행(a,x,c)",
+   "tgt": "인증서",
+   "tgt_class": "record",
+   "obj": "인증대상문서",
+   "obj_class": "record",
+   "note": "여백이 없으면 별도 인증서를 작성하여 문서와 함께 묶어 발행 — 작성과 발행을 같은 사건 a 로 기록",
+   "id": "A26.N2",
+   "src": "L000004.A26.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "확인(x,i) ∧ 확인대상문서여백(i)",
+   "act": "∃ e. 확인(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "확인 대상 문서 여백",
+   "tgt_class": "record",
+   "obj": "확인",
+   "obj_class": "act",
+   "note": "여백이 있으면 그 여백에 확인하는 것을 기준으로 한 선언적 규정",
+   "id": "A31.N1",
+   "src": "L000004.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "s"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "확인(x,i) ∧ ¬확인대상문서여백(i) ∧ 확인서(s)",
+   "act": "∃ e. 묶음발행(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 내용(e,i)",
+   "tgt": "확인서",
+   "tgt_class": "record",
+   "obj": "확인",
+   "obj_class": "act",
+   "note": "여백이 없으면 별도 확인서를 작성하여 확인 대상 문서와 함께 묶어 발행",
+   "id": "A31.N2",
+   "src": "L000004.A31.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "영토밖공증사무(x)",
+   "cond": "⊤",
+   "act": "재외공관공증법따름(x)",
+   "tgt": "재외공관 공증법에서 정하는 바",
+   "tgt_class": "rule",
+   "obj": "대한민국 영토 밖에서의 공증에 관한 사무",
+   "obj_class": "act",
+   "note": "선언적 적용 범위 규정",
+   "id": "A1.N1",
+   "src": "L000004.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공증문서(x)",
+   "cond": "공증문서(x)",
+   "act": "요건충족(x) → 공증효력(x)",
+   "tgt": "공증의 효력",
+   "tgt_class": "right",
+   "obj": "공증문서",
+   "obj_class": "record",
+   "note": "원문은 요건 미비 시 효력 없음을 선언하는 형태이며, 요건충족→효력 방향으로 기록함. 요건 내용은 조문 밖(이 법 다른 조문)에서 정해짐.",
+   "id": "A4.N1",
+   "src": "L000004.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "촉탁사건(k) ∧ 사건내용(c,k) ∧ ¬법률특별규정(k)",
+   "act": "¬ ∃ e. 누설(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "exempt": "∃ y. 촉탁인동의(y,k)",
+   "tgt": "사건 내용",
+   "tgt_class": "record",
+   "obj": "촉탁사건",
+   "obj_class": "proceeding",
+   "note": "'법률에 특별한 규정이 있는 경우를 제외하고는'은 cond 의 법률특별규정 부정으로 옮김; 단서 '촉탁인의 동의' 는 exempt 로 옮김",
+   "id": "A5.N1",
+   "src": "L000004.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "신고서(c,k) ∧ 행위자(k,x)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "신고서",
+   "tgt_class": "record",
+   "obj": "인감·서명",
+   "obj_class": "record",
+   "note": "y 는 재외동포청장; 도장 찍기 또는 서명은 신고서 작성 수단",
+   "id": "A7.N1",
+   "src": "L000004.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e0",
+    "c"
+   ],
+   "subject": "재외동포청장(y)",
+   "cond": "접수(e0,c) ∧ 행위자(e0,y)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,y) ∧ 상대방(e,z) ∧ 대상(e,c) ∧ 지체없이(e0,e) ∧ 법무부장관(z)",
+   "tgt": "신고서",
+   "tgt_class": "record",
+   "obj": "신고서",
+   "obj_class": "record",
+   "id": "A7.N2",
+   "src": "L000004.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "∃ k. 촉탁사항(k) ∧ 직무수행(x,i)",
+   "act": "¬ 직무수행(x,i)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "exempt": "¬ ((∃ k. 촉탁사항(k) ∧ 이해관계(x,k)) ∨ (∃ k y. 촉탁사항(k) ∧ 촉탁인(y,k) ∧ 친족(x,y)) ∨ (∃ k y. 촉탁사항(k) ∧ 대리인(x,y) ∧ 촉탁인(y,k)) ∨ (∃ k y. 촉탁사항(k) ∧ 이해관계(y,k) ∧ 친족(x,y)) ∨ (∃ k y. 촉탁사항(k) ∧ 대리인(x,k) ∧ 대리인(k,y)) ∨ (∃ k y. 촉탁사항(k) ∧ 보조인(x,k)) ∨ (∃ k y. 촉탁사항(k) ∧ 보조인(x,k) ∧ 보조인(x,k)) ∨ (∃ k y. 촉탁사항(k) ∧ 촉탁인(y,k) ∧ 법정대리인(x,y)))",
+   "note": "본문은 호 나열 OR; 호별 조건은 exempt 의 ¬ 로 표현하지 않고 원문대로 직무 불수행 조건으로 기술. 과거형(이었던) 은 공통 술어에 과거 포함으로 처리",
+   "id": "A8.N1",
+   "src": "L000004.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "문서(i) ∧ 공증사무(a) ∧ 관하여(a,i) ∧ 작성(x,i)",
+   "act": "∃ n. 대외직명(n,x) ∧ 지정된대외직명사용(x,i)",
+   "tgt": "대외직명",
+   "tgt_class": "record",
+   "obj": "공증사무",
+   "obj_class": "act",
+   "note": "관하여(a,i) 는 공증사무가 문서에 관련됨을 나타내는 암묵적 결속",
+   "id": "A10.N1",
+   "src": "L000004.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "서명(e) ∧ 행위자(e,x) ∧ ∃ s. 공증사무(s) ∧ 관련(e,s)",
+   "act": "∃ c1 c2. 기재(e,c1) ∧ 대외직명(c1) ∧ 기재(e,c2) ∧ 소속(c2)",
+   "tgt": "대외직명과 소속",
+   "tgt_class": "record",
+   "obj": "서명",
+   "obj_class": "record",
+   "note": "‘반드시’는 의무의 강도 표지; 관련 는 원문 ‘관련하여’의 암묵적 결속으로 vocab 에 선언되지 않았음",
+   "id": "A11.N1",
+   "src": "L000004.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공정증서(x)",
+   "cond": "⊤",
+   "act": "국어작성(x)",
+   "tgt": "공정증서",
+   "tgt_class": "record",
+   "obj": "공정증서",
+   "obj_class": "record",
+   "exempt": "∃ y. 번역문첨부(x,y) ∧ 필요(x)",
+   "note": "단서는 번역문 첨부 허용을 정하는 예외 규정",
+   "id": "A12.N1",
+   "src": "L000004.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "u",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "촉탁인(u) ∧ (국어를알지못함(u) ∨ 청각장애인(u) ∨ 언어장애인(u) ∨ 말글불능(u)) ∧ 공정증서(c)",
+   "act": "∃ e. 통역인사용(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c)",
+   "tgt": "통역인",
+   "tgt_class": "body",
+   "obj": "공정증서",
+   "obj_class": "record",
+   "note": "촉탁인 u 는 조건에서 도입된 개체, 통역인 y 는 행위에서 도입된 개체",
+   "id": "A15.N1",
+   "src": "L000004.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "촉탁인(i) ∧ (시각장애인(i) ∨ 글자미독자(i)) ∧ 공정증서(c)",
+   "act": "∃ e p. 공정증서작성(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 참여인(p) ∧ 대상(e,p)",
+   "tgt": "참여인",
+   "tgt_class": "person",
+   "obj": "공정증서",
+   "obj_class": "record",
+   "note": "참여인 참여는 공정증서 작성 시점의 의무",
+   "id": "A16.N1",
+   "src": "L000004.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "∃ b. 허락동의필요법률행위(b) ∧ 공정증서작성(e,x)",
+   "act": "∃ c. 허락동의증명증서(c,b) ∧ 제출(e,c)",
+   "tgt": "허락이나 동의가 있었음을 증명하는 증서",
+   "tgt_class": "record",
+   "obj": "공정증서",
+   "obj_class": "record",
+   "note": "제출하게 하는 주체는 공증담당영사가 아니라 공정증서 작성을 신청하는 당사자로 볼 여지가 있음; 원문의 주어 생략",
+   "id": "A18.N1",
+   "src": "L000004.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "촉탁인(x)",
+   "cond": "통역인(i) ∨ 참여인(i)",
+   "act": "∃ e. 선정(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "통역인과 참여인",
+   "tgt_class": "body",
+   "obj": "통역인과 참여인",
+   "obj_class": "body",
+   "note": "수범자는 촉탁인 또는 그 대리인; 대리인 선정 경우는 note 에 기재",
+   "id": "A19.N1",
+   "src": "L000004.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "참여인(x)",
+   "cond": "통역인(i)",
+   "act": "겸직가능(x,i)",
+   "tgt": "통역인",
+   "tgt_class": "body",
+   "obj": "참여인",
+   "obj_class": "body",
+   "id": "A19.N2",
+   "src": "L000004.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "촉탁인(y)",
+   "act": "¬ 통역인(x)",
+   "tgt": "촉탁인의 통역인",
+   "tgt_class": "body",
+   "obj": "통역인",
+   "obj_class": "body",
+   "id": "A19.N3",
+   "src": "L000004.A19.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "미성년자(x) ∨ 서명불능(x) ∨ (∃ y. 이해관계(x,y)) ∨ (∃ y. 대리보조이력(x,y)) ∨ (∃ y. 공증담당영사(y) ∧ (친족(x,y) ∨ 법정대리인(x,y) ∨ 피고용인(x,y) ∨ 동거인(x,y))) ∨ 시각장애인(x) ∨ 글자미독(x)",
+   "act": "¬ 참여인(x)",
+   "tgt": "참여인",
+   "tgt_class": "body",
+   "obj": "참여인",
+   "obj_class": "body",
+   "exempt": "∃ y. 제16조후단(x,y) ∧ 참여청구(y,x)",
+   "note": "단서는 호 1·5·6 등 일부 사유에 대해 예외; 슬롯 전체 exempt 로 기록",
+   "id": "A19.N4",
+   "src": "L000004.A19.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공정증서원부(y)",
+   "act": "∃ e. 작성(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "공정증서의 원부(原簿)",
+   "tgt_class": "record",
+   "obj": "공정증서",
+   "obj_class": "record",
+   "note": "작성 행위를 사건 e 로 표현; 대상은 원부",
+   "id": "A21.N1",
+   "src": "L000004.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "촉탁인(x) ∨ 승계인(x)",
+   "cond": "공정증서(k)",
+   "act": "∃ e. 정본발급청구(e,x) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "정본 발급",
+   "tgt_class": "record",
+   "obj": "공정증서 정본",
+   "obj_class": "record",
+   "note": "촉탁인 또는 그 승계인이 발급을 청구할 수 있음",
+   "id": "A22.N1",
+   "src": "L000004.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공정증서(k) ∧ 정본(c) ∧ 정본작성(x,k)",
+   "act": "∃ e. 정본기재사항(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,k)",
+   "tgt": "공정증서 전문",
+   "tgt_class": "record",
+   "obj": "공정증서 정본",
+   "obj_class": "record",
+   "note": "정본에 전문을 적고 서명날인",
+   "id": "A22.N2",
+   "src": "L000004.A22.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공정증서(k) ∧ 정본(c) ∧ 정본작성(x,k)",
+   "act": "∃ e. 정본기재사항(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,k)",
+   "tgt": "정본이라는 사실",
+   "tgt_class": "record",
+   "obj": "공정증서 정본",
+   "obj_class": "record",
+   "note": "정본이라는 사실을 적고 서명날인",
+   "id": "A22.N3",
+   "src": "L000004.A22.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "p"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공정증서(k) ∧ 정본(c) ∧ 정본작성(x,k) ∧ 발급신청인(p,k)",
+   "act": "∃ e. 정본기재사항(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,k) ∧ 신청인성명(c,p)",
+   "tgt": "발급 신청인 성명",
+   "tgt_class": "record",
+   "obj": "공정증서 정본",
+   "obj_class": "record",
+   "note": "발급을 신청한 사람의 성명을 적고 서명날인",
+   "id": "A22.N4",
+   "src": "L000004.A22.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공정증서(k) ∧ 정본(c) ∧ 정본작성(x,k)",
+   "act": "∃ e. 정본기재사항(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,k) ∧ 작성일시장소(c,k)",
+   "tgt": "작성 연월일과 장소",
+   "tgt_class": "record",
+   "obj": "공정증서 정본",
+   "obj_class": "record",
+   "note": "작성 연월일과 장소를 적고 서명날인",
+   "id": "A22.N5",
+   "src": "L000004.A22.P2.I4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공정증서(d) ∧ ∃ p. 정본발급(p,x) ∧ 대상(p,d)",
+   "act": "∃ f c. 정본발급사실기재(f,x) ∧ 대상(f,d) ∧ 발급연월일(c,d) ∧ ∃ g. 서명날인(g,x) ∧ 대상(g,d) ∧ ∀ y. 촉탁인(y,d) → 상대방(f,y)",
+   "tgt": "정본 발급 사실과 발급 연월일",
+   "tgt_class": "record",
+   "obj": "공정증서",
+   "obj_class": "record",
+   "note": "촉탁인 또는 그 승계인을 상대방으로 함; 끝 부분 기재는 대상 공정증서 d 의 말미",
+   "id": "A23.N1",
+   "src": "L000004.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "증명자(x)",
+   "cond": "공정증서(k) ∨ 부속서류(k)",
+   "act": "∃ e. 등본발급청구(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 등본(c,k)",
+   "tgt": "등본 발급",
+   "tgt_class": "record",
+   "obj": "공정증서 등본",
+   "obj_class": "record",
+   "note": "촉탁인 또는 법률상 이해관계 증명을 하나의 증명자 술어로 묶음",
+   "id": "A24.N1",
+   "src": "L000004.A24.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k",
+    "f"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "등본(c,k) ∧ 등본기재사항(f,c)",
+   "act": "∃ e. 서명날인(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 공정증서전문(f,k)",
+   "tgt": "공정증서 전문",
+   "tgt_class": "record",
+   "obj": "공정증서 등본",
+   "obj_class": "record",
+   "id": "A24.N2",
+   "src": "L000004.A24.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k",
+    "f"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "등본(c,k) ∧ 등본기재사항(f,c)",
+   "act": "∃ e. 서명날인(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 등본사실(f)",
+   "tgt": "등본이라는 사실",
+   "tgt_class": "record",
+   "obj": "공정증서 등본",
+   "obj_class": "record",
+   "id": "A24.N3",
+   "src": "L000004.A24.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k",
+    "f"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "등본(c,k) ∧ 등본기재사항(f,c)",
+   "act": "∃ e. 서명날인(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 작성연월일장소(f,k)",
+   "tgt": "작성 연월일과 장소",
+   "tgt_class": "record",
+   "obj": "공정증서 등본",
+   "obj_class": "record",
+   "id": "A24.N4",
+   "src": "L000004.A24.P2.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "사서증서(d) ∧ 촉탁인(e)",
+   "act": "∃ f. 인증방법(f,x) ∧ 행위자(f,x) ∧ 대상(f,d)",
+   "tgt": "사서증서의 인증",
+   "tgt_class": "record",
+   "obj": "사서증서",
+   "obj_class": "record",
+   "note": "촉탁인 또는 그 대리인이 영사 앞에서 제1호 또는 제2호 중 하나를 하게 한 후 인증문에 기재하는 방법이라는 것을 act 로 축약함",
+   "id": "A25.N1",
+   "src": "L000004.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "사서증서(d) ∧ 등본(d)",
+   "act": "∃ e. 원본대조(e,d) ∧ 행위자(e,x) ∧ 일치인정(e,d)",
+   "tgt": "사서증서의 등본",
+   "tgt_class": "record",
+   "obj": "사서증서",
+   "obj_class": "record",
+   "id": "A25.N2",
+   "src": "L000004.A25.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "m",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "법인의사록(m) ∧ ∃ z. 의결자(z,m)",
+   "act": "∃ e. 진실부합진술(e,m) ∧ 행위자(e,x) ∧ 대상(e,m)",
+   "tgt": "법인의사록 내용의 진실 부합 여부",
+   "tgt_class": "record",
+   "obj": "법인의사록",
+   "obj_class": "record",
+   "id": "A25.N3",
+   "src": "L000004.A25.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "정관(c) ∧ ∃ p. 발기인기명날인(p,c)",
+   "act": "∃ f. 인증방법(f,x) ∧ 행위자(f,x) ∧ 대상(f,c)",
+   "tgt": "정관 발기인 서명 또는 기명날인",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A25.N4",
+   "src": "L000004.A25.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "t",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "번역문(t)",
+   "act": "∃ e. 원문일치서약(e,t) ∧ 행위자(e,x) ∧ 대상(e,t)",
+   "tgt": "번역문의 원문 일치 서약",
+   "tgt_class": "record",
+   "obj": "번역문",
+   "obj_class": "record",
+   "id": "A25.N5",
+   "src": "L000004.A25.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "번역문(t)",
+   "act": "∃ f. 인증방법(f,x) ∧ 행위자(f,x) ∧ 대상(f,t)",
+   "tgt": "번역문 인증 사실",
+   "tgt_class": "record",
+   "obj": "번역문",
+   "obj_class": "record",
+   "id": "A25.N6",
+   "src": "L000004.A25.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "사서증서(d) ∧ (글자변경(d) ∨ 의심사유(d,d))",
+   "act": "∃ e. 인증사실(e,d) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "사서증서의 글자 변경 또는 의심 사유 상황",
+   "tgt_class": "record",
+   "obj": "사서증서",
+   "obj_class": "record",
+   "id": "A25.N7",
+   "src": "L000004.A25.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 작성(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 인증부(b)",
+   "tgt": "인증부(認證簿)",
+   "tgt_class": "record",
+   "obj": "인증부(認證簿)",
+   "obj_class": "record",
+   "id": "A28.N1",
+   "src": "L000004.A28"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "사서증서(i) ∧ 작성(y,i) ∧ 촉탁인(y)",
+   "act": "∃ e. 확인(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 인증(e)",
+   "tgt": "사서증서 내용 이해 사실",
+   "tgt_class": "record",
+   "obj": "사서증서",
+   "obj_class": "record",
+   "note": "확인 후 인증. 이해 사실의 확인을 확인 사건으로 표시",
+   "id": "A29.N1",
+   "src": "L000004.A29.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "촉탁인(y) ∧ (글자판독불가(y) ∨ ∃ j. 오해(y,j) ∧ 사서증서(j))",
+   "act": "∃ e. 설명(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 충분히(e,e)",
+   "tgt": "촉탁인",
+   "tgt_class": "person",
+   "obj": "사서증서",
+   "obj_class": "record",
+   "note": "충분히 설명은 불확정 개념 ot",
+   "id": "A29.N2",
+   "src": "L000004.A29.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e0"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "촉탁인(y) ∧ ∃ d. 동의(d,y)",
+   "act": "∃ e. 인증(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "촉탁인 동의",
+   "tgt_class": "right",
+   "obj": "사서증서",
+   "obj_class": "record",
+   "note": "N2 의 설명 후 동의를 받은 뒤 인증. 설명 사건과 동의 사건의 순서는 기호에 쓰지 않음",
+   "id": "A29.N3",
+   "src": "L000004.A29.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "공증사무(x) ∧ 규정없음(x)",
+   "act": "공증인법적용(x)",
+   "tgt": "공증사무에 관한 미규정 사항",
+   "tgt_class": "act",
+   "obj": "공증사무",
+   "obj_class": "act",
+   "note": "공증사무에 관하여 이 법에 규정되지 아니한 것은 「공증인법」에 따른다는 준용형 선언",
+   "id": "A33.N1",
+   "src": "L000004.A33"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "∃ j. 대리인(y,j) ∧ 촉탁(y,x,k) ∧ 공정증서작성(x,k)",
+   "act": "∃ e. 제출요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 대리권증명증서(c,k)",
+   "tgt": "대리권을 증명할 증서",
+   "tgt_class": "record",
+   "obj": "대리권",
+   "obj_class": "right",
+   "note": "대리인의 촉탁으로 공정증서를 작성하는 경우에 한함; 촉탁 사건 k 는 암묵적 결속",
+   "id": "A17.N1",
+   "src": "L000004.A17.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d",
+    "e",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "대한민국행정기관제출용문서(d) ∧ 대통령령문서(d)",
+   "act": "∃ e. 확인행위(e,x) ∧ 대상(e,d) ∧ (∃ c. 확인사실(e,c) ∧ (관할지역발행(d) ∨ 공관경유(d)))",
+   "tgt": "사실",
+   "tgt_class": "record",
+   "obj": "문서",
+   "obj_class": "record",
+   "note": "다음 각 호 중 어느 하나의 사실을 확인할 수 있다",
+   "id": "A30_2.N1",
+   "src": "L000004.A30_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "∃ f. 확인행위(f,x) ∧ 대상(f,d)",
+   "act": "∃ e2 y z. 제출요구(e2,x,y,z) ∧ 증빙자료(z) ∧ 촉탁인(y) ∨ ∃ e3 y. 주재국관계기관조회(e3,x,y)",
+   "tgt": "확인 방법",
+   "tgt_class": "act",
+   "obj": "확인",
+   "obj_class": "act",
+   "note": "제1항에 따른 확인은 증빙자료 제출 요구 또는 주재국 관계기관 직접 조회 등의 방법으로 하여야 한다",
+   "id": "A30_2.N2",
+   "src": "L000004.A30_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "∃ b. 촉탁(u) ∧ 대상(b,u) ∧ ¬(∃ r. 제1항사유(r,u))",
+   "act": "거절(e,x) ∧ 대상(e,u)",
+   "tgt": "촉탁",
+   "tgt_class": "proceeding",
+   "obj": "촉탁",
+   "obj_class": "proceeding",
+   "exempt": "(∃ f. 위배(u,f) ∧ 대한민국법령(f)) ∨ (∃ f. 금지(u,f) ∧ 대한민국법령(f)) ∨ (∃ f. 위배(u,f) ∧ 조약(f)) ∨ (∃ f. 금지(u,f) ∧ 주재국법령(f)) ∨ 사용(u,불법목적) ∨ 사용(u,이익해침) ∨ 신원확인요구불응(u) ∨ 신원확인불가(u) ∨ 확인불가(u) ∨ 허위작성사실(u)",
+   "note": "제1항 본문의 거절 금지에 대한 예외 목록 (각 호)",
+   "id": "A9.N1",
+   "src": "L000004.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "r"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "거절(e,x) ∧ 제1항사유(r,e)",
+   "act": "∃ c. 승인(c,r) ∧ 공관장(c) ∧ 소속공관(c,x)",
+   "tgt": "거절 사유 승인",
+   "tgt_class": "measure",
+   "obj": "촉탁 거절",
+   "obj_class": "act",
+   "note": "병렬 1/2",
+   "id": "A9.N2",
+   "src": "L000004.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "r"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "거절(e,x) ∧ 제1항사유(r,e)",
+   "act": "∃ f. 통보(f,x,재외동포청장) ∧ 거절사실(f) ∧ 지체없이(e,f)",
+   "tgt": "거절 사실",
+   "tgt_class": "record",
+   "obj": "촉탁 거절",
+   "obj_class": "act",
+   "note": "병렬 2/2",
+   "id": "A9.N3",
+   "src": "L000004.A9.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "u",
+    "y"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "거절(e,x) ∧ 대상(e,u) ∧ (촉탁인(y) ∨ 대리인(y,u))",
+   "act": "∃ f. 거절이유통지(f,x,y) ∧ 거절이유(f)",
+   "tgt": "거절 이유",
+   "tgt_class": "record",
+   "obj": "촉탁 거절",
+   "obj_class": "act",
+   "note": "대리인 정의는 행정절차법 L001362.A12 차용 후보",
+   "id": "A9.N4",
+   "src": "L000004.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "공정증서작성(k) ∧ 행위자(k,x) ∧ 사진첨부증명서(c)",
+   "act": "제출(k,c) ∧ 신원확인(k,x)",
+   "tgt": "촉탁인의 신원",
+   "tgt_class": "person",
+   "obj": "공정증서",
+   "obj_class": "record",
+   "note": "제출하게 하는 방법으로 확인; 제출(k,c)은 원문의 '제출하게 하는 방법'을 옮긴 것",
+   "id": "A13.N1",
+   "src": "L000004.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "공증담당영사(x)",
+   "cond": "신원확인불가(x) ∧ 촉탁인(i) ∧ 대상(k,i)",
+   "act": "(∃ w. 신원확실증인(w) ∧ 증명(k,w,i)) ∨ (∃ c. 주재국신분증(c) ∧ 제출(k,c)) ∨ 준하는확실방법(m,k)",
+   "tgt": "촉탁인의 신원",
+   "tgt_class": "person",
+   "obj": "촉탁인 신원확인",
+   "obj_class": "proceeding",
+   "note": "제1호·제2호·제3호 중 하나의 방법으로 신원 확인; 제3호의 준하는확실방법은 불확정 개념",
+   "id": "A13.N2",
+   "src": "L000004.A13.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

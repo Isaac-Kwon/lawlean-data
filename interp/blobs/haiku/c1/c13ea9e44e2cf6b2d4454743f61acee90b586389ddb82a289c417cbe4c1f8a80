@@ -1,0 +1,1993 @@
+{
+ "law": "L011558",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "의료지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A8.P1",
+   "gloss": "c 는 사건 e 로 제공된 의료지원 (건강검진·정신건강검사·진료 등)"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A8.P1",
+   "gloss": "e 는 개체 x 에게 의료지원을 제공하는 사건"
+  },
+  {
+   "name": "경찰공무원",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011558.A2.I1",
+   "gloss": "x 는 경찰공무원법 제3조에 따른 경찰공무원"
+  },
+  {
+   "name": "의료기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001788.A3.P1",
+   "gloss": "x 는 의료법상 의료기관"
+  },
+  {
+   "name": "경찰병원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8.P2",
+   "gloss": "x 는 국립경찰병원 (정부조직법 제4조에 따라 경찰공무원의 의료기관으로 설립된 기관)"
+  },
+  {
+   "name": "의뢰",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A8.P2",
+   "gloss": "e 는 의료지원을 민간 의료기관에 의뢰하는 사건"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A8.P2",
+   "gloss": "e 는 의료지원을 민간 의료기관에 위탁하는 사건"
+  },
+  {
+   "name": "실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A8.P2",
+   "gloss": "e 는 의료지원을 실시하는 사건 (경찰병원 또는 대통령령으로 정한 의료기관에서)"
+  },
+  {
+   "name": "대통령령의료기관",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "의료지원을 실시할 수 있는 의료기관의 지정"
+  },
+  {
+   "name": "검진항목등사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "건강검진·정신건강검사의 검진항목·시기·주기, 진료의 대상·방법·절차, 의료지원 실시에 필요한 사항"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A5.P1",
+   "gloss": "x 가 사건 e 에서 대상 y 를 수립한다"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A5.P1",
+   "gloss": "정책심의위원회가 대상 y 를 심의한다"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A5.P2",
+   "gloss": "관계 중앙행정기관의 장과 기본계획을 협의한다"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A5.P2",
+   "gloss": "대통령이 기본계획을 승인한다"
+  },
+  {
+   "name": "확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A5.P2",
+   "gloss": "기본계획이 확정된다"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A5.P1",
+   "gloss": "x 는 경찰공무원 보건안전 및 복지증진 기본계획"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A5.P4",
+   "gloss": "x 는 연도별 시행계획"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A5.P4",
+   "gloss": "x 가 시행계획 y 를 시행한다"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A5.P3",
+   "gloss": "기본계획 x 에 사항 y 가 포함된다"
+  },
+  {
+   "name": "정하다",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L011558.A5.P5",
+   "instrument": "대통령령",
+   "what": "기본계획 수립절차 및 시행계획 수립·시행 등에 필요한 사항"
+  },
+  {
+   "name": "연도별계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A5.P4",
+   "gloss": "x 는 매년 연도별로 수립되는 계획"
+  },
+  {
+   "name": "퇴직경찰공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A11.P1",
+   "gloss": "x 는 퇴직경찰공무원(퇴직 예정자 포함)"
+  },
+  {
+   "name": "취업지원실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A11.P1",
+   "gloss": "사건 e 는 퇴직경찰공무원 y 에게 취업지원을 실시하는 것"
+  },
+  {
+   "name": "사회적응교육실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A11.P2",
+   "gloss": "사건 e 는 퇴직경찰공무원 y 에게 사회적응교육 및 직업교육훈련을 실시하는 것"
+  },
+  {
+   "name": "창업지원실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A11.P3",
+   "gloss": "사건 e 는 퇴직경찰공무원 y 의 창업을 위한 상담·교육 사업을 실시하는 것"
+  },
+  {
+   "name": "교육비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A11.P4",
+   "gloss": "사건 e 는 제2항 교육에 드는 비용의 일부 또는 전부를 지원하는 것"
+  },
+  {
+   "name": "경찰청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A11.P2",
+   "gloss": "x 는 경찰청장"
+  },
+  {
+   "name": "해양경찰청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A11.P2",
+   "gloss": "x 는 해양경찰청장"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A11.P3",
+   "gloss": "예산의 범위에서 (지원 방식 한정)"
+  },
+  {
+   "name": "제2항교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A11.P4",
+   "gloss": "c 는 제2항에 따른 사회적응교육 및 직업교육훈련"
+  },
+  {
+   "name": "취업지원방식",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "퇴직경찰공무원 취업지원의 방식과 절차"
+  },
+  {
+   "name": "사회적응교육방식",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사회적응교육 및 직업교육훈련의 방식"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "사기높임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A1",
+   "gloss": "x 의 위상과 사기를 높이는 목적 (추상적 목적 술어)"
+  },
+  {
+   "name": "치안업무전념가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A1",
+   "gloss": "경찰공무원이 치안업무에 전념할 수 있도록 함 (목적 술어)"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "배우자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 배우자"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "경찰공무원법대상",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011558.A2.I1",
+   "see": "경찰공무원법 제3조",
+   "gloss": "x 는 경찰공무원법 제3조에 따라 경찰공무원으로 정해진 자"
+  },
+  {
+   "name": "위험직무공상경찰공무원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011558.A2.I1_2",
+   "gloss": "x 는 고도의 위험을 무릅쓰고 공무원연금법 제3조제1항제2호 각 목의 위험직무를 수행하다가 질병에 걸리거나 부상을 입은 경찰공무원",
+   "params": [
+    "x"
+   ],
+   "def": "경찰공무원(x) ∧ ∃ e. 위험직무수행(e,x) ∧ (질병(x) ∨ 부상(x))"
+  },
+  {
+   "name": "위험직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A2.I1_2",
+   "gloss": "e 는 x 가 고도의 위험을 무릅쓰고 공무원연금법 제3조제1항제2호 각 목의 위험직무를 수행한 사건"
+  },
+  {
+   "name": "질병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I1_2",
+   "gloss": "x 가 질병에 걸림"
+  },
+  {
+   "name": "부상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I1_2",
+   "gloss": "x 가 부상을 입음"
+  },
+  {
+   "name": "경찰공무원가족",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011558.A2.I2",
+   "gloss": "x 는 경찰공무원 y 의 배우자 또는 y 의 직계존비속(본인 및 배우자의 직계존비속)",
+   "params": [
+    "x"
+   ],
+   "def": "∃ y. 경찰공무원(y) ∧ (배우자(x,y) ∨ 직계존비속(x,y))"
+  },
+  {
+   "name": "직계존비속",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L011558.A2.I2",
+   "see": "민법",
+   "gloss": "x 는 y 의 직계존속 또는 직계비속"
+  },
+  {
+   "name": "복지시설",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011558.A2.I3",
+   "gloss": "x 는 경찰공무원의 복지를 증진하기 위하여 운영되는 목 각목의 시설",
+   "params": [
+    "x"
+   ],
+   "def": "시설(x) ∧ 복지증진목적(x) ∧ (경찰관서부속시설(x) ∨ 보육주거시설(x) ∨ 수련연수시설(x) ∨ 여가문화시설(x) ∨ 기타복지시설(x))"
+  },
+  {
+   "name": "시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I3",
+   "gloss": "x 는 시설"
+  },
+  {
+   "name": "복지증진목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I3",
+   "gloss": "x 가 경찰공무원의 복지를 증진하기 위하여 운영됨"
+  },
+  {
+   "name": "경찰관서부속시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I3.S1",
+   "gloss": "x 는 경찰관서(해양경찰관서 포함)의 구내식당, 매점, 휴게실, 주유소"
+  },
+  {
+   "name": "보육주거시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I3.S2",
+   "gloss": "x 는 보육시설 또는 주거시설"
+  },
+  {
+   "name": "수련연수시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I3.S3",
+   "gloss": "x 는 수련원 또는 연수원"
+  },
+  {
+   "name": "여가문화시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I3.S4",
+   "gloss": "x 는 경찰공무원 및 그 가족의 여가나 문화활동을 위한 시설"
+  },
+  {
+   "name": "기타복지시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I3.S5",
+   "gloss": "x 는 그 밖에 경찰공무원의 복지를 위한 시설"
+  },
+  {
+   "name": "체육시설",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011558.A2.I4",
+   "gloss": "x 는 경찰공무원의 체력을 유지ㆍ향상시키기 위하여 운영되는 시설",
+   "params": [
+    "x"
+   ],
+   "def": "시설(x) ∧ 체력향상목적(x)"
+  },
+  {
+   "name": "체력향상목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A2.I4",
+   "gloss": "x 가 경찰공무원의 체력을 유지ㆍ향상시키기 위하여 운영됨"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "특별규정있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A4",
+   "gloss": "x 는 경찰공무원의 보건안전 및 복지에 관하여 다른 법률에 특별한 규정이 있는 경우"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "사전절차단축",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_3.P1",
+   "gloss": "x 는 경찰병원 건설사업에 필요한 사전절차를 단축하여 이행하는 행위"
+  },
+  {
+   "name": "신속설립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_3.P1",
+   "gloss": "x 는 신속한 경찰병원 설립을 위한 것"
+  },
+  {
+   "name": "구체화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_3.P2",
+   "gloss": "x 는 사업목표·규모·수요추정·추진체계·소요예산·운영주체·운영계획 등이 구체화된 상태"
+  },
+  {
+   "name": "사전용역간소화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A8_3.P2",
+   "gloss": "사건 e 는 개체 y 의 사전용역 등을 간소화하는 행위"
+  },
+  {
+   "name": "비수도권경찰병원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A8_3.P3",
+   "gloss": "사건 e 는 수도권 이외의 지역에 경찰병원을 설립하는 행위"
+  },
+  {
+   "name": "특수성감안",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011558.A8_3.P3",
+   "phrase": "특수성을 감안하여",
+   "gloss": "x 는 치안업무를 관장하는 경찰공무원의 보건안전을 전담하는 특수성을 감안한 상태"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A451",
+   "gloss": "x 는 재심"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A7.P1",
+   "gloss": "x 는 경찰공무원 보건안전 및 복지증진 정책심의위원회"
+  },
+  {
+   "name": "위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A7.P3",
+   "gloss": "y 는 위원회 x 의 위원"
+  },
+  {
+   "name": "위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A7.P3",
+   "gloss": "y 는 위원회 x 의 위원장"
+  },
+  {
+   "name": "분과위원회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A7.P5",
+   "gloss": "y 는 위원회 x 의 분과위원회"
+  },
+  {
+   "name": "심의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A7.P4",
+   "gloss": "c 는 위원회 x 가 심의하는 사항"
+  },
+  {
+   "name": "재심의필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011558.A7.P6",
+   "phrase": "재심의하여야 할 필요가 있다고 인정하는 경우",
+   "gloss": "위원장 x 가 사항 c 를 재심의할 필요가 있다고 인정하는 경우"
+  },
+  {
+   "name": "소관분야심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A7.P6",
+   "gloss": "분과위원회 x 가 소관 분야에서 사항 c 를 심의한 것"
+  },
+  {
+   "name": "고위공무원단",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011558.A7.P3.I2",
+   "see": "국가공무원법 L001719.A2_2.P2"
+  },
+  {
+   "name": "일반직공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A7.P3.I2",
+   "gloss": "x 는 일반직공무원"
+  },
+  {
+   "name": "관계중앙행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A7.P3.I2",
+   "gloss": "x 는 고위공무원단 소속 공무원이 속한 관계 중앙행정기관"
+  },
+  {
+   "name": "학식경험",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011558.A7.P3.I1",
+   "phrase": "학식과 경험이 풍부한",
+   "gloss": "x 가 경찰공무원 보건안전 및 복지에 관한 학식과 경험이 풍부함"
+  },
+  {
+   "name": "소속공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A7.P3.I3",
+   "gloss": "x 는 y 기관(경찰청 또는 해양경찰청)의 소속 공무원"
+  },
+  {
+   "name": "위촉임명",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011558.A7.P3",
+   "gloss": "경찰청장·해양경찰청장이 협의하여 사건 e 로 사람 y 를 위원으로 위촉 또는 임명한다"
+  },
+  {
+   "name": "분과구성운영",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011558.A7.P7",
+   "instrument": "대통령령",
+   "what": "위원의 임기, 위원회 및 분과위원회의 구성과 운영"
+  },
+  {
+   "name": "경찰청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A7.P1",
+   "gloss": "x 는 경찰청"
+  },
+  {
+   "name": "해양경찰청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A7.P1",
+   "gloss": "x 는 해양경찰청"
+  },
+  {
+   "name": "경찰청차장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A7.P3",
+   "gloss": "x 는 경찰청 차장"
+  },
+  {
+   "name": "해양경찰청차장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A7.P3",
+   "gloss": "x 는 해양경찰청 차장"
+  },
+  {
+   "name": "현황조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A7.P4.I4",
+   "gloss": "x 는 제6조에 따른 현황조사"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "복지시설설치운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A10.P1",
+   "gloss": "사건 e 로 x 가 복지시설등을 설치ㆍ운영하는 행위"
+  },
+  {
+   "name": "복지증진체력향상목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A10.P1",
+   "gloss": "사건 e 의 목적이 경찰공무원의 복지증진과 체력의 유지ㆍ향상인 것"
+  },
+  {
+   "name": "기본시행계획근거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A10.P1",
+   "gloss": "사건 e 가 기본계획과 시행계획에 따른 것임"
+  },
+  {
+   "name": "민간시설이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A10.P1",
+   "gloss": "사건 e 로 국가 또는 지방자치단체가 운영하는 시설이나 민간시설을 이용하게 하는 행위"
+  },
+  {
+   "name": "보육체육시설설치곤란",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011558.A10.P1",
+   "phrase": "보육시설 및 체육시설을 설치하기 어려운 경우"
+  },
+  {
+   "name": "소요비용지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A10.P1",
+   "gloss": "사건 e 로 해당 시설을 이용하는 경찰공무원에게 그 소요비용을 지원하는 행위"
+  },
+  {
+   "name": "복지시설이용허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A10.P2",
+   "gloss": "사건 e 로 복지시설등을 이용하게 하는 행위"
+  },
+  {
+   "name": "효율적운영필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011558.A10.P2",
+   "phrase": "복지시설등의 효율적인 운영을 위하여 필요한 경우"
+  },
+  {
+   "name": "민간업체위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A10.P3",
+   "gloss": "사건 e 로 복지시설등을 민간업체에 위탁하여 운영하는 행위"
+  },
+  {
+   "name": "위원회심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A10.P3",
+   "gloss": "사건 e 로 위원회의 심의를 거치는 것"
+  },
+  {
+   "name": "복지시설등설치운영위탁사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011558.A10.P4",
+   "instrument": "대통령령",
+   "what": "복지시설등의 설치ㆍ운영이나 위탁운영에 필요한 사항"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "특수건강진단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_2.P1",
+   "gloss": "x 는 경찰공무원에 대한 특수건강진단"
+  },
+  {
+   "name": "건강진단기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_2.P1",
+   "gloss": "x 는 제8조제2항 의료기관, 국민건강보험법상 건강검진기관 또는 의료법 제3조 의료기관"
+  },
+  {
+   "name": "정밀건강진단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_2.P2",
+   "gloss": "x 는 정밀건강진단"
+  },
+  {
+   "name": "특수건강진단결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A8_2.P2",
+   "gloss": "x 는 특정 경찰공무원 i 에 대한 특수건강진단 결과 k"
+  },
+  {
+   "name": "필요한명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_2.P2",
+   "gloss": "e 는 정밀건강진단 실시 등 필요한 명령"
+  },
+  {
+   "name": "건강보호필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "건강을 보호하기 위하여 필요한 경우",
+   "src": "L011558.A8_2.P2"
+  },
+  {
+   "name": "관리필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "특별히 관리를 필요로 하는",
+   "src": "L011558.A8_2.P3"
+  },
+  {
+   "name": "조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_2.P3",
+   "gloss": "e 는 보직변경, 질병치료를 위한 병가 명령 등의 조치"
+  },
+  {
+   "name": "사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_2.P4",
+   "gloss": "e 는 건강진단 결과를 사용하는 행위"
+  },
+  {
+   "name": "건강보호외목적",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "건강 보호ㆍ유지 외의 목적",
+   "src": "L011558.A8_2.P4"
+  },
+  {
+   "name": "건강진단결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_2.P4",
+   "gloss": "x 는 건강진단 결과"
+  },
+  {
+   "name": "근무환경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A8_2.P5",
+   "gloss": "x 는 교대·야간근무, 위해환경 노출 정도 등 근무환경"
+  },
+  {
+   "name": "현황조사실시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011558.A6.P1",
+   "gloss": "사건 e 로 기관 x 가 기간 c 마다 경찰공무원 보건안전 및 복지 현황에 관한 조사를 실시하는 것"
+  },
+  {
+   "name": "현황조사결과반영",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011558.A6.P1",
+   "gloss": "사건 e 로 기관 x 가 조사 결과 k 를 기본계획에 반영하는 것"
+  },
+  {
+   "name": "조사결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A6.P1",
+   "gloss": "k 는 현황조사의 결과"
+  },
+  {
+   "name": "현황조사사항방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "현황조사 사항 및 방법 등에 필요한 사항"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "직원숙소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A9.P1",
+   "gloss": "x 는 경찰공무원의 주거안정을 위하여 신축·매입·임차한 주거용 건물과 관사"
+  },
+  {
+   "name": "비연고지근무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A9.P1",
+   "gloss": "x 는 연고지가 아닌 곳에서 근무하는 경찰공무원"
+  },
+  {
+   "name": "주거안정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A9.P1",
+   "gloss": "x 가 안정된 주거생활을 함(목적 술어)"
+  },
+  {
+   "name": "입주자선정기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011558.A9.P2",
+   "instrument": "대통령령",
+   "what": "직원숙소의 입주자 선정기준 (함께 거주할 가족 수, 연고지와의 거리 등 고려)"
+  },
+  {
+   "name": "규모시설기준관리사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A9.P3",
+   "gloss": "x 는 직원숙소의 규모 및 시설기준과 그 관리 등에 관한 사항"
+  },
+  {
+   "name": "지원실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A12.P1",
+   "gloss": "e 는 사건, c 는 위험직무공상경찰공무원에 대한 지원 행위"
+  },
+  {
+   "name": "위험직무공상경찰공무원지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A12.P1",
+   "gloss": "x 는 원활한 직무복귀와 생활안정을 위한 지원 대상이 되는 자"
+  },
+  {
+   "name": "필요지원",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 지원",
+   "src": "L011558.A12.P1",
+   "gloss": "지원이 필요한지 판단하는 불확정 개념"
+  },
+  {
+   "name": "특별위로금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A12.P2",
+   "gloss": "e 는 사건, c 는 특별위로금 지급 행위"
+  },
+  {
+   "name": "요양",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A12.P2",
+   "gloss": "x 가 질병 또는 부상으로 치료 등의 요양을 하고 있음"
+  },
+  {
+   "name": "위로금지급기준방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "위로금의 지급 기준 및 방법 등 필요한 사항",
+   "src": "L011558.A12.P3"
+  },
+  {
+   "name": "경개",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A500",
+   "gloss": "x 는 경개"
+  },
+  {
+   "name": "조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A3.P1",
+   "gloss": "e 는 여건 y 를 조성하는 사건"
+  },
+  {
+   "name": "여건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P1",
+   "gloss": "x 는 경찰공무원의 보건안전 및 복지증진을 위한 여건"
+  },
+  {
+   "name": "직무수행전념가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P1",
+   "gloss": "재직 중 경찰공무원이 직무수행에 전념할 수 있음"
+  },
+  {
+   "name": "안정생활가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P1",
+   "gloss": "퇴직 후 경찰공무원이 안정된 생활을 할 수 있음"
+  },
+  {
+   "name": "시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P2",
+   "gloss": "x 는 경찰공무원의 보건안전 및 복지증진에 관한 필요한 시책"
+  },
+  {
+   "name": "근무환경개선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P3",
+   "gloss": "x 는 경찰공무원의 근무환경 개선"
+  },
+  {
+   "name": "건강장애예방치유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A3.P3",
+   "gloss": "사건 e 로 경찰공무원 y 의 건강장애를 예방 및 치유하는 행위"
+  },
+  {
+   "name": "노력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P3",
+   "gloss": "e 는 노력하는 사건"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011558.A3.P4",
+   "gloss": "e 는 부상 또는 질병을 입은 경찰공무원 y 에게 충분한 지원을 하는 사건"
+  },
+  {
+   "name": "충분",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "충분한",
+   "src": "L011558.A3.P4"
+  },
+  {
+   "name": "재원조성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P5",
+   "gloss": "x 는 보건안전 및 복지증진 정책에 소요되는 재원의 조성"
+  },
+  {
+   "name": "이법정책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P5",
+   "gloss": "x 는 이 법에 따른 경찰공무원의 보건안전 및 복지증진을 위한 정책"
+  },
+  {
+   "name": "적극",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "적극",
+   "src": "L011558.A3.P5"
+  },
+  {
+   "name": "걸리다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P4",
+   "gloss": "x 가 질병에 걸림"
+  },
+  {
+   "name": "입다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011558.A3.P4",
+   "gloss": "x 가 부상을 입음"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "경찰공무원(y)",
+   "act": "∃ e. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 의료지원(c)",
+   "tgt": "의료지원",
+   "tgt_class": "act",
+   "obj": "의료지원",
+   "obj_class": "act",
+   "note": "체력·건강관리 목적 조건은 open_texture 로 남김",
+   "id": "A8.N1",
+   "src": "L011558.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ c0. 의료지원(c0) ∧ 제공(e) ∧ 행위자(e,x) ∧ 내용(e,c0)",
+   "act": "∃ e2 z. (의뢰(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,z) ∧ 내용(e2,c) ∧ 의료기관(z)) ∨ (위탁(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,z) ∧ 내용(e2,c) ∧ 의료기관(z))",
+   "exempt": "¬(경찰병원(x) ∨ 대통령령의료기관(x))",
+   "tgt": "의료지원",
+   "tgt_class": "act",
+   "obj": "의료지원",
+   "obj_class": "act",
+   "note": "의뢰·위탁 가능 조건은 실시 장소 제한과 결합; 민간 의료기관 한정은 act 에 반영",
+   "id": "A8.N2",
+   "src": "L011558.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "경찰청장(x)",
+   "cond": "기본계획(p) ∧ 정책심의위원회(c)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 심의(c,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "5년마다 수립; 제7조 정책심의위원회 심의를 거침",
+   "id": "A5.N1",
+   "src": "L011558.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "해양경찰청장(x)",
+   "cond": "기본계획(p) ∧ 정책심의위원회(c)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 심의(c,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "5년마다 수립; 제7조 정책심의위원회 심의를 거침",
+   "id": "A5.N2",
+   "src": "L011558.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "p",
+    "m"
+   ],
+   "subject": "⊤",
+   "cond": "수립된(p) ∧ 기본계획(p)",
+   "act": "∃ e. 협의(e) ∧ 대상(e,p) ∧ ∃ e2. 승인(e2) ∧ 대상(e2,p) ∧ 확정(p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "관계 중앙행정기관의 장과 협의 후 대통령 승인으로 확정",
+   "id": "A5.N3",
+   "src": "L011558.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "p"
+   ],
+   "subject": "⊤",
+   "cond": "변경하고자할때(p)",
+   "act": "∃ e. 협의(e) ∧ 대상(e,p) ∧ ∃ e2. 승인(e2) ∧ 대상(e2,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "변경 시에도 동일 절차 준용",
+   "id": "A5.N4",
+   "src": "L011558.A5.P3.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "p"
+   ],
+   "subject": "⊤",
+   "cond": "기본계획(p)",
+   "act": "∃ e. 포함(e) ∧ 대상(e,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "다음 각 호의 사항이 포함되어야 함",
+   "id": "A5.N5",
+   "src": "L011558.A5.P3.I2"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "경찰청장(x)",
+   "cond": "기본계획(p) ∧ 연도별계획(s)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ ∃ e2. 시행(e2) ∧ 행위자(e2,x) ∧ 대상(e2,s)",
+   "tgt": "시행계획",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "note": "매년 기본계획에 따라 수립·시행",
+   "id": "A5.N11",
+   "src": "L011558.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "퇴직경찰공무원(y)",
+   "act": "취업지원실시(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 취업지원방식(e)",
+   "tgt": "퇴직경찰공무원",
+   "tgt_class": "person",
+   "obj": "취업지원",
+   "obj_class": "act",
+   "note": "대통령령 위임 사항이 방식을 정함",
+   "id": "A11.N1",
+   "src": "L011558.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "퇴직경찰공무원(y)",
+   "act": "사회적응교육실시(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 사회적응교육방식(e)",
+   "tgt": "퇴직경찰공무원",
+   "tgt_class": "person",
+   "obj": "사회적응교육",
+   "obj_class": "act",
+   "note": "주체는 경찰청장 또는 해양경찰청장 각각",
+   "id": "A11.N2",
+   "src": "L011558.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "퇴직경찰공무원(y) ∧ 예산범위(e)",
+   "act": "창업지원실시(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "퇴직경찰공무원",
+   "tgt_class": "person",
+   "obj": "창업지원",
+   "obj_class": "act",
+   "note": "창업상담·창업교육 등 필요한 사업",
+   "id": "A11.N3",
+   "src": "L011558.A11.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "제2항교육(c)",
+   "act": "교육비지원(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 예산범위(e)",
+   "tgt": "교육 비용",
+   "tgt_class": "money",
+   "obj": "교육비",
+   "obj_class": "money",
+   "note": "제2항 교육비의 전부 또는 일부",
+   "id": "A11.N4",
+   "src": "L011558.A11.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "경찰공무원 보건안전 및 복지 정책",
+   "tgt_class": "rule",
+   "obj": "경찰공무원 보건안전 및 복지 기본법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문으로 규범 효력이 없음; 목적 술어만 vocab 에 기록",
+   "id": "A1.N1",
+   "src": "L011558.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 경찰공무원(x) ↔ 경찰공무원법대상(x)",
+   "tgt": "경찰공무원",
+   "tgt_class": "rule",
+   "obj": "경찰공무원",
+   "obj_class": "rule",
+   "id": "A2.N1",
+   "src": "L011558.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 위험직무공상경찰공무원(x) ↔ 경찰공무원(x) ∧ ∃ e. 위험직무수행(e,x) ∧ (질병(x) ∨ 부상(x))",
+   "tgt": "위험직무공상경찰공무원",
+   "tgt_class": "rule",
+   "obj": "위험직무공상경찰공무원",
+   "obj_class": "rule",
+   "id": "A2.N2",
+   "src": "L011558.A2.I1_2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 경찰공무원가족(x) ↔ ∃ y. 경찰공무원(y) ∧ (배우자(x,y) ∨ 직계존비속(x,y))",
+   "tgt": "경찰공무원 가족",
+   "tgt_class": "rule",
+   "obj": "경찰공무원 가족",
+   "obj_class": "rule",
+   "id": "A2.N3",
+   "src": "L011558.A2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 복지시설(x) ↔ 시설(x) ∧ 복지증진목적(x) ∧ (경찰관서부속시설(x) ∨ 보육주거시설(x) ∨ 수련연수시설(x) ∨ 여가문화시설(x) ∨ 기타복지시설(x))",
+   "tgt": "복지시설",
+   "tgt_class": "rule",
+   "obj": "복지시설",
+   "obj_class": "rule",
+   "id": "A2.N4",
+   "src": "L011558.A2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 체육시설(x) ↔ 시설(x) ∧ 체력향상목적(x)",
+   "tgt": "체육시설",
+   "tgt_class": "rule",
+   "obj": "체육시설",
+   "obj_class": "rule",
+   "id": "A2.N5",
+   "src": "L011558.A2.I4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "경찰공무원(x)",
+   "cond": "⊤",
+   "act": "¬ 특별규정있음(x) → 따름(x)",
+   "tgt": "이 법에서 정하는 바",
+   "tgt_class": "rule",
+   "obj": "경찰공무원",
+   "obj_class": "personal_data",
+   "exempt": "특별규정있음(x)",
+   "note": "따름 은 이 법의 규정에 따른다는 뜻의 원시 술어로 취급해야 하나 vocab 에 선언되지 않음",
+   "id": "A4.N1",
+   "src": "L011558.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x)",
+   "cond": "신속설립(i)",
+   "act": "∃ e. 사전절차단축(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "사전절차",
+   "tgt_class": "proceeding",
+   "obj": "경찰병원 건설사업",
+   "obj_class": "act",
+   "id": "A8_3.N1",
+   "src": "L011558.A8_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "국가(x)",
+   "cond": "구체화(j)",
+   "act": "∃ e. 사전용역간소화(e,j) ∧ 행위자(e,x)",
+   "tgt": "사전용역 등",
+   "tgt_class": "record",
+   "obj": "사전용역",
+   "obj_class": "record",
+   "id": "A8_3.N2",
+   "src": "L011558.A8_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "국가(x)",
+   "cond": "특수성감안(x)",
+   "act": "∃ e. 비수도권경찰병원(e,k) ∧ 행위자(e,x)",
+   "tgt": "경찰병원",
+   "tgt_class": "body",
+   "obj": "경찰병원",
+   "obj_class": "body",
+   "id": "A8_3.N3",
+   "src": "L011558.A8_3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "경찰청(x) ∨ 해양경찰청(x)",
+   "cond": "⊤",
+   "act": "∃ e. 위원회(c) ∧ 행위자(e,x)",
+   "tgt": "위원회",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "경찰청·해양경찰청 공동 운영 위원회 설치",
+   "id": "A7.N1",
+   "src": "L011558.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L011558.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "위원회(x)",
+   "cond": "위원장(x,y)",
+   "act": "경찰청차장(y) ∨ 해양경찰청차장(y)",
+   "tgt": "위원장",
+   "tgt_class": "person",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "위원장은 경찰청 차장 및 해양경찰청 차장",
+   "id": "A7.N3",
+   "src": "L011558.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∧ 해양경찰청장(x)",
+   "cond": "학식경험(y) ∨ 고위공무원단(y) ∨ 소속공무원(y,경찰청) ∨ 소속공무원(y,해양경찰청)",
+   "act": "∃ e. 위촉임명(e,y,x)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "위원 선임은 협의하여 위촉 또는 임명",
+   "id": "A7.N4",
+   "src": "L011558.A7.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "심의사항(x,c)",
+   "act": "∃ e. 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "정책 목표 및 기본방향",
+   "tgt_class": "record",
+   "obj": "정책심의",
+   "obj_class": "record",
+   "id": "A7.N5",
+   "src": "L011558.A7.P4.I1"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "심의사항(x,c)",
+   "act": "∃ e. 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "법령·제도 개선 및 예산지원",
+   "tgt_class": "record",
+   "obj": "정책심의",
+   "obj_class": "record",
+   "id": "A7.N6",
+   "src": "L011558.A7.P4.I2"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "심의사항(x,c)",
+   "act": "∃ e. 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "기본계획 수립",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A7.N7",
+   "src": "L011558.A7.P4.I3"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "심의사항(x,c) ∧ 현황조사(c)",
+   "act": "∃ e. 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "현황조사",
+   "tgt_class": "record",
+   "obj": "현황조사",
+   "obj_class": "record",
+   "note": "참조 제6조 현황조사",
+   "id": "A7.N8",
+   "src": "L011558.A7.P4.I4"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "심의사항(x,c)",
+   "act": "∃ e. 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "위원장 제안 사항",
+   "tgt_class": "record",
+   "obj": "정책심의",
+   "obj_class": "record",
+   "id": "A7.N9",
+   "src": "L011558.A7.P4.I5"
+  },
+  {
+   "slot": "N10",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "∃ y. 분과위원회(x,y)",
+   "tgt": "분과위원회",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "경찰·해양경찰별 분과위원회 설치 가능",
+   "id": "A7.N10",
+   "src": "L011558.A7.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "기본시행계획근거(e,x) ∧ 복지증진체력향상목적(e,x)",
+   "act": "∃ e. 복지시설설치운영(e,x)",
+   "tgt": "복지시설등",
+   "tgt_class": "record",
+   "obj": "복지시설등",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "alt": "보육체육시설설치곤란(x) ∧ ∃ e. 민간시설이용(e,x)",
+   "id": "A10.N1",
+   "src": "L011558.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "효율적운영필요(x)",
+   "act": "∃ e. 복지시설이용허용(e,x) ∧ 상대방(e,y) ∧ ¬ 경찰공무원(y) ∧ ¬ 가족(y,경찰공무원)",
+   "tgt": "복지시설등",
+   "tgt_class": "record",
+   "obj": "복지시설등",
+   "obj_class": "record",
+   "id": "A10.N2",
+   "src": "L011558.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "f"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "효율적운영필요(x) ∧ 위원회심의(f,x)",
+   "act": "∃ e. 민간업체위탁(e,x)",
+   "tgt": "복지시설등",
+   "tgt_class": "record",
+   "obj": "복지시설등",
+   "obj_class": "record",
+   "id": "A10.N3",
+   "src": "L011558.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "경찰공무원(i) ∧ 건강진단기관(c) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ t. 특수건강진단(t) ∧ 실시(e,t) ∧ 대상(t,i) ∧ 상대방(e,i)",
+   "tgt": "경찰공무원에 대한 특수건강진단",
+   "tgt_class": "measure",
+   "obj": "경찰공무원",
+   "obj_class": "personal_data",
+   "note": "의료기관 지정 조건은 cond 의 건강진단기관 원자로 흡수",
+   "id": "A8_2.N1",
+   "src": "L011558.A8_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "경찰공무원(i) ∧ 특수건강진단결과(k,i) ∧ 건강보호필요(x,i)",
+   "act": "∃ e. 필요한명령(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,k)",
+   "tgt": "정밀건강진단 실시 등 필요한 명령",
+   "tgt_class": "measure",
+   "obj": "경찰공무원",
+   "obj_class": "personal_data",
+   "id": "A8_2.N2",
+   "src": "L011558.A8_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "경찰공무원(i) ∧ 관리필요(x,i)",
+   "act": "∃ e. 조치(e) ∧ 행위자(e,x) ∧ 상대방(e,i)",
+   "tgt": "보직변경·병가 명령 등 조치",
+   "tgt_class": "measure",
+   "obj": "경찰공무원",
+   "obj_class": "personal_data",
+   "id": "A8_2.N3",
+   "src": "L011558.A8_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "건강진단결과(k)",
+   "act": "∃ e. 사용(e) ∧ 행위자(e,x) ∧ 내용(e,k) ∧ 건강보호외목적(e)",
+   "tgt": "건강진단 결과",
+   "tgt_class": "record",
+   "obj": "경찰공무원",
+   "obj_class": "personal_data",
+   "id": "A8_2.N4",
+   "src": "L011558.A8_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "경찰청장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 현황조사실시(e,x,5년) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "tgt": "현황 조사",
+   "tgt_class": "act",
+   "obj": "경찰공무원 보건안전 및 복지 현황",
+   "obj_class": "record",
+   "note": "병렬 1/2; 주체 경찰청장 (해양경찰청장 동일 구조)",
+   "id": "A6.N1",
+   "src": "L011558.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "경찰청장(x)",
+   "cond": "조사결과(k)",
+   "act": "∃ e. 현황조사결과반영(e,x,k)",
+   "tgt": "조사 결과",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 2/2",
+   "id": "A6.N2",
+   "src": "L011558.A6.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "경찰공무원(y) ∧ 비연고지근무(y)",
+   "act": "∃ e. 제공(e,y) ∧ 행위자(e,x) ∧ 대상(e,직원숙소)",
+   "tgt": "직원숙소",
+   "tgt_class": "record",
+   "obj": "직원숙소",
+   "obj_class": "record",
+   "note": "목적 주거안정·근무 전념은 목적 술어로만 두고 조건에 넣지 않음; 제공할 수 있다 = 재량 권한",
+   "id": "A9.N1",
+   "src": "L011558.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 정하다(e,x) ∧ 대상(e,규모시설기준관리사항)",
+   "tgt": "규모 및 시설기준과 관리 사항",
+   "tgt_class": "rule",
+   "obj": "직원숙소",
+   "obj_class": "record",
+   "note": "각각 정한다: 청장별로 독립 정함",
+   "id": "A9.N3",
+   "src": "L011558.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "위험직무공상경찰공무원(y) ∧ 필요지원(c)",
+   "act": "∃ e c. 지원실시(e,c) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c)",
+   "tgt": "생활안정 지원",
+   "tgt_class": "measure",
+   "obj": "위험직무공상경찰공무원",
+   "obj_class": "personal_data",
+   "id": "A12.N1",
+   "src": "L011558.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "위험직무공상경찰공무원(y) ∧ 요양(y)",
+   "act": "∃ e c. 특별위로금지급(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "특별위로금",
+   "tgt_class": "money",
+   "obj": "위험직무공상경찰공무원",
+   "obj_class": "personal_data",
+   "id": "A12.N2",
+   "src": "L011558.A12.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "여건(e)",
+   "act": "∃ e. 조성(e,y) ∧ 행위자(e,x)",
+   "tgt": "보건안전 및 복지증진 여건",
+   "tgt_class": "record",
+   "obj": "여건",
+   "obj_class": "act",
+   "note": "여건의 대상 경찰공무원 암묵 결속",
+   "id": "A3.N2",
+   "src": "L011558.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수립(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 시책(y)",
+   "tgt": "시책",
+   "tgt_class": "rule",
+   "obj": "시책",
+   "obj_class": "rule",
+   "id": "A3.N3",
+   "src": "L011558.A3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "근무환경개선(e)",
+   "act": "∃ e. 노력(e) ∧ 행위자(e,x) ∧ 건강장애예방치유(e,y)",
+   "tgt": "건강장애 예방 및 치유",
+   "tgt_class": "act",
+   "obj": "건강장애",
+   "obj_class": "act",
+   "note": "근무환경 개선을 통한 수단 조건",
+   "id": "A3.N4",
+   "src": "L011558.A3.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "걸리다(y) ∨ 입다(y)",
+   "act": "∃ e. 노력(e) ∧ 행위자(e,x) ∧ 지원(e,y) ∧ 충분(e)",
+   "tgt": "충분한 지원",
+   "tgt_class": "act",
+   "obj": "지원",
+   "obj_class": "act",
+   "note": "부상 또는 질병을 입은 경찰공무원 y 에 대한 충분한 지원 노력",
+   "id": "A3.N5",
+   "src": "L011558.A3.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "이법정책(e)",
+   "act": "∃ e. 노력(e) ∧ 행위자(e,x) ∧ ∃ b. 재원조성(b) ∧ 대상(e,b) ∧ 적극(e)",
+   "tgt": "재원의 조성",
+   "tgt_class": "money",
+   "obj": "재원",
+   "obj_class": "money",
+   "id": "A3.N6",
+   "src": "L011558.A3.P5"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L011558.A7.P6",
+   "src": "L011558",
+   "as": "위원회에서 심의한 것",
+   "who": "분과위원회(x)",
+   "scope": {
+    "uids": [
+     "L011558.A7.P6"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

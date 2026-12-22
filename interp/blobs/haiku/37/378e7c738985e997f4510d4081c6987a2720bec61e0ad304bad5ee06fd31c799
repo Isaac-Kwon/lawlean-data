@@ -1,0 +1,2907 @@
+{
+ "law": "L000398",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "황폐지",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000398.A2.I1",
+   "gloss": "x 는 황폐지",
+   "params": [
+    "x"
+   ],
+   "def": "산지(x) ∧ 붕괴(x) ∨ 유출발생(x) ∨ 날림발생(x) ∧ 복구공사필요(x)"
+  },
+  {
+   "name": "산지",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000398.A2.I1",
+   "gloss": "산지 (정의 차용 후보)",
+   "see": "L009412.A2.I1"
+  },
+  {
+   "name": "사방사업",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000398.A2.I2",
+   "gloss": "x 는 사방사업",
+   "params": [
+    "x"
+   ],
+   "def": "황폐지복구사업(x) ∨ 방지예방사업(x) ∨ 부수사업(x)"
+  },
+  {
+   "name": "사방시설",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000398.A2.I3",
+   "gloss": "x 는 사방시설",
+   "params": [
+    "x"
+   ],
+   "def": "사방사업설치(x) ∧ (인공구조물(x) ∨ 식생(x))"
+  },
+  {
+   "name": "사방지",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000398.A2.I4",
+   "gloss": "x 는 사방지",
+   "params": [
+    "x"
+   ],
+   "def": "사방사업시행지역(x) ∧ 지정고시(x)"
+  },
+  {
+   "name": "산사태",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000398.A2.I5",
+   "gloss": "x 는 산사태",
+   "params": [
+    "x"
+   ],
+   "def": "산지붕괴(x) ∧ 일시적(x)"
+  },
+  {
+   "name": "토석류",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000398.A2.I6",
+   "gloss": "x 는 토석류",
+   "params": [
+    "x"
+   ],
+   "def": "토석유출(x) ∧ 물혼합(x) ∧ 빠른속도(x)"
+  },
+  {
+   "name": "복구공사필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A2.I1",
+   "gloss": "x 지역은 복구공사가 필요하다"
+  },
+  {
+   "name": "사방사업시행지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A2.I4",
+   "gloss": "x 는 사방사업을 시행하였거나 시행하기 위한 지역"
+  },
+  {
+   "name": "지정고시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A2.I4",
+   "gloss": "x 는 시ㆍ도지사 또는 지방산림청장이 지정ㆍ고시한 지역"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "구분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3",
+   "gloss": "x 를 대상지역에 따라 y 로 구분한다"
+  },
+  {
+   "name": "산지사방사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I1",
+   "gloss": "x 는 산지에 대하여 시행하는 사방사업"
+  },
+  {
+   "name": "해안사방사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I2",
+   "gloss": "x 는 해안과 연접한 지역에 대하여 시행하는 사방사업"
+  },
+  {
+   "name": "야계사방사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I3",
+   "gloss": "x 는 산지의 계곡·시내·하천에 대하여 시행하는 사방사업"
+  },
+  {
+   "name": "산사태예방사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I1.S1",
+   "gloss": "x 는 산사태 발생 방지를 위해 시행하는 사방사업"
+  },
+  {
+   "name": "산사태복구사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I1.S2",
+   "gloss": "x 는 산사태 발생지역 복구를 위해 시행하는 사방사업"
+  },
+  {
+   "name": "산지보전사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I1.S3",
+   "gloss": "x 는 산지 붕괴·침식·토석 유출 방지를 위해 시행하는 사방사업"
+  },
+  {
+   "name": "산지복원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I1.S4",
+   "gloss": "x 는 훼손된 산지 복원을 위해 시행하는 사방사업"
+  },
+  {
+   "name": "해안방재림조성사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I2.S1",
+   "gloss": "x 는 해일·풍랑·모래 날림·염분 피해 감소를 위해 시행하는 사방사업"
+  },
+  {
+   "name": "해안침식방지사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I2.S2",
+   "gloss": "x 는 해안침식 방지 또는 복구를 위해 시행하는 사방사업"
+  },
+  {
+   "name": "계류보전사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I3.S1",
+   "gloss": "x 는 계류 유속 감소와 침식·토석류 방지를 위해 시행하는 사방사업"
+  },
+  {
+   "name": "계류복원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I3.S2",
+   "gloss": "x 는 훼손된 계류 복원을 위해 시행하는 사방사업"
+  },
+  {
+   "name": "사방댐설치사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3.I3.S3",
+   "gloss": "x 는 계류를 횡단하는 소규모 댐 설치를 통한 사방사업"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "사방지지정해제신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A21",
+   "gloss": "x 는 제20조제1항제2호부터 제4호까지의 사업을 위해 사방지의 지정 해제를 받으려는 자"
+  },
+  {
+   "name": "사방사업비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A21",
+   "gloss": "c 는 사건 k 의 사방사업 시행에 든 비용"
+  },
+  {
+   "name": "위임비용",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000398.A21",
+   "instrument": "대통령령",
+   "what": "사방사업 시행 외에 변상해야 할 비용",
+   "gloss": "대통령령으로 정하는 그 밖의 비용"
+  },
+  {
+   "name": "사방시설관리자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A21",
+   "gloss": "x 는 사방시설의 관리자 (정의어 사방시설 관련)"
+  },
+  {
+   "name": "변상",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000398.A21",
+   "gloss": "e 는 사건: 행위자 x 가 상대방 y 에게 비용 c 를 변상함"
+  },
+  {
+   "name": "대통령령변상면제사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A21",
+   "instrument": "대통령령",
+   "what": "변상 의무를 면제하는 경우",
+   "gloss": "대통령령으로 정하는 경우"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 를 사실상 지배한다"
+  },
+  {
+   "name": "점유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 의 점유자"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "사방지지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A4.P1",
+   "gloss": "x 가 사방지 i 를 지정한다"
+  },
+  {
+   "name": "지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A2.I4",
+   "gloss": "지역"
+  },
+  {
+   "name": "사방지정고시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A2.I4",
+   "gloss": "i 가 지정·고시된 사방지다"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A2.I4",
+   "gloss": "x 는 시ㆍ도지사 또는 지방산림청장 중 하나"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A4.P1",
+   "gloss": "사건 e 에서 x 가 y 의 의견을 듣는다"
+  },
+  {
+   "name": "수용필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A4.P1",
+   "gloss": "제10조의2 에 따라 토지등 수용이 필요한 경우"
+  },
+  {
+   "name": "토지등이해관계자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A4.P1",
+   "gloss": "x 는 토지등의 소유자·점유자 또는 이해관계자"
+  },
+  {
+   "name": "하천관리청협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A4.P1",
+   "gloss": "사건 e 에서 x 가 하천관리청과 협의한다"
+  },
+  {
+   "name": "야계사방사업지정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A4.P1",
+   "gloss": "하천에 대해 야계사방사업을 시행할 사방지 지정"
+  },
+  {
+   "name": "사방지지정통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A4.P2",
+   "gloss": "사건 e 에서 x 가 y 에게 지정 내용을 통지한다"
+  },
+  {
+   "name": "사방지고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A4.P2",
+   "gloss": "사건 e 에서 x 가 사방지 i 를 고시한다"
+  },
+  {
+   "name": "사방지지정해제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A4.P2",
+   "gloss": "x 가 사방지 i 의 지정을 해제한다"
+  },
+  {
+   "name": "고시지역변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A4.P2",
+   "gloss": "x 가 고시한 지역 i 를 변경한다"
+  },
+  {
+   "name": "사방지대상지규모이하",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A4.P3",
+   "instrument": "대통령령",
+   "what": "사방지 지정 대상지의 규모 기준"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000398.A4.P2",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "시도지사또는지방산림청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A7_3.P1",
+   "gloss": "x 는 시ㆍ도지사 또는 지방산림청장"
+  },
+  {
+   "name": "사방사업시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A7_3.P1",
+   "gloss": "x 가 사방사업 i 를 시행하려는 경우"
+  },
+  {
+   "name": "타당성평가",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000398.A7_3.P1",
+   "gloss": "x 가 사방사업 i 에 대해 기본계획과 산사태취약지역을 고려하여 종합적 타당성을 평가한 사건 e"
+  },
+  {
+   "name": "자연재해복구사방",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A7_3.P1",
+   "gloss": "사방사업 i 가 산사태 등 자연재해를 복구하기 위한 것"
+  },
+  {
+   "name": "타당성평가기준방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A7_3.P2",
+   "instrument": "대통령령",
+   "what": "타당성평가의 기준, 방법, 대상 사업, 그 밖에 필요한 사항"
+  },
+  {
+   "name": "지방산림청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A7_2.P1",
+   "gloss": "x 는 지방산림청장"
+  },
+  {
+   "name": "사방사업설계시공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A7_2.P1",
+   "gloss": "e 는 사방사업 k 의 설계ㆍ시공 사건"
+  },
+  {
+   "name": "국토보존고려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000398.A7_2.P1",
+   "phrase": "국토의 보존, 재해의 방지, 경관의 조성 또는 수원의 함양을 고려",
+   "gloss": "e 가 위 공익 목적을 고려함"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "국가사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A5.P1",
+   "gloss": "사건 e 의 사업이 국가의 사업으로 한다는 것"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A5.P2",
+   "gloss": "x 가 사업 i 를 시행한다는 것"
+  },
+  {
+   "name": "국가사방사업",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000398.A5.P2",
+   "params": [
+    "i"
+   ],
+   "def": "사방사업(i) ∧ 국가사업(i)",
+   "gloss": "국가의 사업으로 시행하는 사방사업"
+  },
+  {
+   "name": "사방사업시행방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000398.A5.P2",
+   "instrument": "대통령령",
+   "what": "국가사방사업 시행의 방법·절차"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "산림청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3_2.P1",
+   "gloss": "x 는 산림청장"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3_2.P3",
+   "gloss": "x 는 관계 행정기관의 장"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3_2.P1",
+   "gloss": "x 는 사방사업 기본계획"
+  },
+  {
+   "name": "지역사방사업계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3_2.P4",
+   "gloss": "x 는 지역사방사업계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_2.P1",
+   "gloss": "사건 e 에서 x 가 y 를 수립한다"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_2.P2",
+   "gloss": "사건 e 에서 x 가 y 를 변경한다"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_2.P3",
+   "gloss": "사건 e 에서 x 가 y 에게 알린다"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_2.P3",
+   "gloss": "사건 e 에서 x 가 y 를 고시한다"
+  },
+  {
+   "name": "변경사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "현저한 변경사유가 있는 경우",
+   "src": "L000398.A3_2.P2",
+   "gloss": "x 는 사방사업의 여건 및 경제사정 등에 현저한 변경사유"
+  },
+  {
+   "name": "계획적체계적추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_2.P1",
+   "gloss": "사건 e 가 계획적ㆍ체계적으로 추진하기 위한 것"
+  },
+  {
+   "name": "주기5년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3_2.P1",
+   "gloss": "사건 e 가 5년마다 이루어짐"
+  },
+  {
+   "name": "관할지역특성고려",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "관할 지역의 특성을 고려하여",
+   "src": "L000398.A3_2.P4",
+   "gloss": "사건 e 가 관할 지역의 특성을 고려함"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "데이터베이스",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000398.A6_2.P1",
+   "gloss": "x 는 사방댐의 시공연도·규격·안전점검 여부 등이 포함된 데이터베이스",
+   "params": [
+    "x"
+   ],
+   "def": "사방댐정보모음(x)"
+  },
+  {
+   "name": "사방댐정보모음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A6_2.P1",
+   "gloss": "x 는 사방댐의 시공연도·규격·안전점검 여부 등을 담은 자료 모음"
+  },
+  {
+   "name": "구축운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A6_2.P1",
+   "gloss": "x 가 데이터베이스 y 를 구축·운영하는 행위"
+  },
+  {
+   "name": "자료제출요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000398.A6_2.P2",
+   "gloss": "사건 e 에서 x 가 y 에게 데이터베이스 구축·운영에 필요한 자료 c 의 제출을 요청함"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000398.A6_2.P2",
+   "phrase": "특별한 사유",
+   "gloss": "x 는 자료제출 요구를 거부할 특별한 사유"
+  },
+  {
+   "name": "전문기관위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A6_2.P3",
+   "gloss": "사건 e 에서 x 가 데이터베이스 구축·운영을 전문기관 y 에 위탁함"
+  },
+  {
+   "name": "전문기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A6_2.P3",
+   "gloss": "x 는 데이터베이스 구축·운영을 위탁받을 수 있는 전문기관"
+  },
+  {
+   "name": "효율필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000398.A6_2.P3",
+   "phrase": "효율적인 구축ㆍ운영을 위하여 필요한 경우",
+   "gloss": "데이터베이스의 효율적 구축·운영을 위해 위탁이 필요한 상황"
+  },
+  {
+   "name": "위탁사항정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000398.A6_2.P4",
+   "instrument": "농림축산식품부령",
+   "what": "데이터베이스 구축·운영 및 제3항 위탁에 필요한 사항"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "일정규모이상",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "농림축산식품부령",
+   "what": "일정 규모 이상의 사방사업 기준",
+   "src": "L000398.A8.P1"
+  },
+  {
+   "name": "사방계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A8.P1",
+   "gloss": "사방사업에 관한 계획 (작성·시행 업무의 대상)"
+  },
+  {
+   "name": "산림공학기술자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000398.A8.P1 (산림기술 진흥 및 관리에 관한 법률 제8조 산림기술자 중)",
+   "gloss": "산림기술자 중 산림공학기술자"
+  },
+  {
+   "name": "배치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A8.P1",
+   "gloss": "x 가 사람 y 를 사업에 배치함"
+  },
+  {
+   "name": "배치필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "농림축산식품부령",
+   "what": "산림공학기술자 배치 등에 필요한 사항",
+   "src": "L000398.A8.P2"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "사방기술시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A24_3.P1",
+   "gloss": "x 는 산사태·토석류 방지 등을 위한 사방사업 기술의 연구·개발 및 교육·홍보 등 시책"
+  },
+  {
+   "name": "사방기술연구개발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A24_3.P2",
+   "gloss": "c 는 사방사업 기술의 연구·개발 및 교육 등 사무"
+  },
+  {
+   "name": "사방기술위임기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A24_3.P2",
+   "instrument": "농림축산식품부령",
+   "what": "사방사업 기술의 연구·개발 및 교육 등을 위임·위탁받을 기관 또는 단체"
+  },
+  {
+   "name": "행정재정지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A24_3.P3",
+   "gloss": "x 가 y 에 대해 제공하는 필요한 행정적·재정적 지원"
+  },
+  {
+   "name": "위임위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000398.A24_3.P2",
+   "gloss": "사건 e: 행위자 x 가 대상 c 를 기관 y 에 위임·위탁"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "협의이루어짐",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A12",
+   "gloss": "x 는 제11조에 따른 협의가 이루어진 상태이다"
+  },
+  {
+   "name": "협의가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A12",
+   "gloss": "x 는 제11조에 따른 협의를 할 수 있는 상태이다"
+  },
+  {
+   "name": "재결신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A12",
+   "gloss": "사건 e 에서 x 가 관할 토지수용위원회에 재결을 신청한다"
+  },
+  {
+   "name": "관할토지수용위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009295.A51",
+   "gloss": "x 는 공익사업 재결을 관장하는 관할 토지수용위원회이다"
+  },
+  {
+   "name": "재결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009295.A51",
+   "gloss": "x 는 공익사업의 재결 절차 또는 결정이다"
+  },
+  {
+   "name": "사업시행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A12",
+   "gloss": "x 는 공익사업을 시행하는 자이다"
+  },
+  {
+   "name": "공익사업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000398.A12",
+   "see": "L009295.A2.I2",
+   "gloss": "x 는 「공익사업을 위한 토지 등의 취득 및 보상에 관한 법률」 제4조 각 호의 어느 하나에 해당하는 사업이다"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A12",
+   "instrument": "대통령령",
+   "what": "재결 신청의 절차 방법"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A15.P1",
+   "gloss": "x 가 사방시설 i 를 관리한다"
+  },
+  {
+   "name": "관할변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A15.P1",
+   "gloss": "사방사업 p 시행 후 관할 행정청이 변경되었다 (산림자원법 제5조)"
+  },
+  {
+   "name": "점검안전진단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A15.P2",
+   "gloss": "x 가 사방시설 i 에 대해 점검 및 안전진단을 한다"
+  },
+  {
+   "name": "안전조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A15.P2",
+   "gloss": "x 가 사방시설 i 에 대해 안전조치를 한다"
+  },
+  {
+   "name": "안전성확보필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "안전성 확보를 위하여 필요한 경우",
+   "src": "L000398.A15.P2"
+  },
+  {
+   "name": "관리자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A15.P2",
+   "gloss": "x 는 사방시설 i 의 관리자"
+  },
+  {
+   "name": "관리ㆍ점검ㆍ안전진단ㆍ안전조치사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사방시설의 관리ㆍ점검ㆍ안전진단과 안전조치에 필요한 사항",
+   "src": "L000398.A15.P3"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "위임권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A25.P1",
+   "gloss": "x 가 가진 권한의 일부 y 를 다른 기관에 위임할 수 있는 권한"
+  },
+  {
+   "name": "시장군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A25.P2",
+   "gloss": "x 는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "국유림관리소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A25.P2",
+   "gloss": "x 는 국유림관리소장"
+  },
+  {
+   "name": "사방권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A25.P1",
+   "gloss": "x 가 이 법에 따라 가진 권한 y"
+  },
+  {
+   "name": "위임대상일부",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "권한의 일부 범위",
+   "src": "L000398.A25.P1"
+  },
+  {
+   "name": "손실보상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A10",
+   "gloss": "x 는 제9조 행위로 인해 손실을 입은 자에 대한 보상의 대상이다"
+  },
+  {
+   "name": "손실보상대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A11",
+   "gloss": "x 는 제10조에 따른 손실보상의 대상자(손실을 입은 자)다"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A11",
+   "gloss": "사건 e 에서 행위자와 상대방이 손실보상에 관해 협의한다"
+  },
+  {
+   "name": "손실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A11",
+   "gloss": "x 는 제10조 손실보상의 대상이 되는 손실이다"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "황폐화방지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A1",
+   "gloss": "x 는 국토의 황폐화를 방지하는 목적의 대상"
+  },
+  {
+   "name": "재산보호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A1",
+   "gloss": "x 는 산사태 등으로부터 보호되는 국민의 재산"
+  },
+  {
+   "name": "국토보전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A1",
+   "gloss": "x 는 보전되어야 하는 국토"
+  },
+  {
+   "name": "공공이익증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A1",
+   "gloss": "x 는 사방사업 시행으로 증진되는 공공이익"
+  },
+  {
+   "name": "비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A7",
+   "gloss": "c 는 사방사업의 시행에 따른 비용 항목"
+  },
+  {
+   "name": "부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A7",
+   "gloss": "x 가 비용 c 를 부담한다"
+  },
+  {
+   "name": "제6조적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A7",
+   "gloss": "x 가 제6조에 따라 사방사업을 시행하는 자이다 (p 에 대해)"
+  },
+  {
+   "name": "거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A13",
+   "gloss": "사건 e 에서 x 가 사방사업 시행 또는 사방시설 관리를 거부함"
+  },
+  {
+   "name": "방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A13",
+   "gloss": "사건 e 에서 x 가 사방사업 시행 또는 사방시설 관리를 방해함"
+  },
+  {
+   "name": "관리비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398",
+   "gloss": "c 는 사방시설 x 의 관리에 필요한 비용"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "무료열람",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A22",
+   "gloss": "c 는 사건 k 로 무료로 열람·복사·발급되는 서류 및 도면"
+  },
+  {
+   "name": "관할등기소등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A22",
+   "gloss": "x 는 사방지 y 를 관할하는 등기소·세무관서·지자체·읍면 사무소"
+  },
+  {
+   "name": "사방지관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A22",
+   "gloss": "x 는 사방사업 시행에 필요한 관계 공무원"
+  },
+  {
+   "name": "사방시설관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A23",
+   "gloss": "x 가 사방시설 i 를 관리한다"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A23",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "국가외자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A24",
+   "gloss": "x 는 국가·지방자치단체 외의 자"
+  },
+  {
+   "name": "산지관리법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A24",
+   "gloss": "사업 p 에 산지관리법 조문 r 을 적용"
+  },
+  {
+   "name": "산림자원법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A24",
+   "gloss": "사업 p 에 산림자원법 조문 r 을 적용"
+  },
+  {
+   "name": "사업시행지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A24",
+   "gloss": "사업 p 가 시행되는 사방지 s"
+  },
+  {
+   "name": "국제협력강화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A24_2",
+   "gloss": "x 가 사방에 관한 국제적 협력을 강화하는 행위 e"
+  },
+  {
+   "name": "지정해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A20.P1",
+   "gloss": "e 는 사방지의 지정을 해제하는 행위"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000398.A20.P1.I1",
+   "phrase": "필요하다고 인정될 때",
+   "gloss": "사업 y 가 필요하다고 인정됨"
+  },
+  {
+   "name": "직접경영사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A20.P1.I1",
+   "gloss": "x 는 국가 또는 지방자치단체가 직접 경영하는 사업"
+  },
+  {
+   "name": "시책권장사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A20.P1.I2",
+   "gloss": "x 는 국가 또는 지방자치단체가 그 시책으로 권장하는 사업"
+  },
+  {
+   "name": "토석채취사업",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A20.P1.I4",
+   "instrument": "대통령령",
+   "what": "토석채취를 위하여 필요한 사업의 범위"
+  },
+  {
+   "name": "지정목적달성",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A20.P1.I5",
+   "instrument": "대통령령",
+   "what": "지정 목적이 달성된 사방지의 기준"
+  },
+  {
+   "name": "지정목적상실",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A20.P1.I6",
+   "instrument": "대통령령",
+   "what": "지정 목적이 상실된 사방지의 기준"
+  },
+  {
+   "name": "국가사방사업설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A20.P3",
+   "gloss": "x 는 국가사방사업으로 설치된 사방시설"
+  },
+  {
+   "name": "무상양여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A20.P3",
+   "gloss": "e 는 행위자 x 가 대상 y 를 상대방에게 무상으로 양여하는 행위"
+  },
+  {
+   "name": "토지소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A20.P3",
+   "gloss": "z 는 토지 y 의 소유자"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A26",
+   "gloss": "x 는 사방사업 i 의 시행을 산림조합 등에 위탁할 수 있는 권한 주체이다"
+  },
+  {
+   "name": "위탁대상기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A26",
+   "gloss": "y 는 산림조합 또는 산림조합중앙회이다"
+  },
+  {
+   "name": "산림조합",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001498",
+   "gloss": "「산림조합법」에 따른 산림조합"
+  },
+  {
+   "name": "산림조합중앙회",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001498",
+   "gloss": "「산림조합법」에 따른 산림조합중앙회"
+  },
+  {
+   "name": "위탁방법",
+   "arity": 3,
+   "kind": "delegated",
+   "src": "L000398.A26",
+   "instrument": "대통령령",
+   "what": "시행 위탁의 방법 (대통령령으로 정하는 바에 따라)"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "사업구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A10_2.P1",
+   "gloss": "x 는 사방사업의 사업구역 안에 있는 토지등"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L000398.A10_2.P1",
+   "gloss": "사방사업 시행을 위하여 필요한 경우"
+  },
+  {
+   "name": "수용가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A10_2.P1",
+   "gloss": "수용 주체 x 가 대상 y 를 수용(사용 포함)할 수 있다"
+  },
+  {
+   "name": "사업인정간주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A10_2.P2",
+   "gloss": "k 에 대하여 공익사업법상 사업인정 및 고시가 있는 것으로 본다"
+  },
+  {
+   "name": "특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A10_2.P3",
+   "gloss": "이 법에 수용에 관한 특별한 규정이 있다"
+  },
+  {
+   "name": "사방사업거부금지위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398",
+   "gloss": "x 는 제13조를 위반하여 사방사업 시행 또는 사방시설 관리를 거부하거나 방해한 자이다"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "사방사업계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A6.P1",
+   "gloss": "c 는 사방사업계획이다"
+  },
+  {
+   "name": "사업계획제출",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000398.A6.P1",
+   "gloss": "사건 e 에서 x 가 사업계획 c 를 기관 y 에게 제출한다"
+  },
+  {
+   "name": "사업계획타당인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A6.P2",
+   "gloss": "기관 x 가 사업계획 c 를 타당하다고 인정한다"
+  },
+  {
+   "name": "사방지지정고시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000398.A6.P2",
+   "gloss": "사건 e 에서 기관 x 가 사방지 y 를 지정·고시한다"
+  },
+  {
+   "name": "재해예방조건부여",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000398.A6.P3",
+   "gloss": "사건 e 에서 기관 x 가 사방지 y 에 조건 c 를 붙인다"
+  },
+  {
+   "name": "재해예방필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000398.A6.P3",
+   "phrase": "재해예방 등을 위하여 필요한",
+   "gloss": "재해예방 등을 위하여 필요하다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "출입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A9.P1",
+   "gloss": "x 가 개체 y(토지)에 출입한다"
+  },
+  {
+   "name": "변경가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A9.P1",
+   "gloss": "x 가 장애물 y 를 변경하거나 제거하게 할 수 있다"
+  },
+  {
+   "name": "장애물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A9.P1",
+   "gloss": "x 는 입목·죽·토석 등 장애물"
+  },
+  {
+   "name": "권한증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A9.P2",
+   "gloss": "c 는 x 의 권한을 표시하는 증표"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 L009295.A2.I5",
+   "gloss": "x 는 관계인"
+  },
+  {
+   "name": "행위가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A9.P3",
+   "gloss": "x 가 대상 y(토지)에 대하여 행위를 할 수 있다"
+  },
+  {
+   "name": "적용배제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A9.P3",
+   "gloss": "법 c 의 규정이 이 경우 적용되지 아니한다"
+  },
+  {
+   "name": "시행필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우에는",
+   "gloss": "조사·측량 또는 시행을 위하여 필요한 경우"
+  },
+  {
+   "name": "사방지인근토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A9.P3",
+   "gloss": "x 는 사방지 및 그 인근의 토지"
+  },
+  {
+   "name": "행위유형",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "다음 각 호의 행위 유형"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "손실입음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A10.P1",
+   "gloss": "y 가 사건 e 로 손실을 입음"
+  },
+  {
+   "name": "손실사유행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A10.P1",
+   "gloss": "x 의 제9조 제1항ㆍ제3항 행위로 y 가 손실을 입음"
+  },
+  {
+   "name": "인근토지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A10.P2",
+   "gloss": "y 는 사방지 z 의 인근 토지"
+  },
+  {
+   "name": "매수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A10.P2",
+   "gloss": "사건 e 로 토지 y 를 예산 범위에서 매수"
+  },
+  {
+   "name": "교환토지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A10.P2",
+   "gloss": "사건 e 로 토지 y 를 교환"
+  },
+  {
+   "name": "신청받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A10.P2",
+   "gloss": "사건 e 는 토지소유자의 신청을 받음"
+  },
+  {
+   "name": "기초조사실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_3.P1",
+   "gloss": "산림청장 x 가 사건 e 로 황폐지 실태 기초조사를 실시한다"
+  },
+  {
+   "name": "황폐지실태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A3_3.P1",
+   "gloss": "x 는 황폐지의 실태 (조사 대상)"
+  },
+  {
+   "name": "기본계획반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_3.P1",
+   "gloss": "사건 e 에서 x 가 조사 결과 c 를 기본계획에 반영한다"
+  },
+  {
+   "name": "정밀조사실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_3.P2",
+   "gloss": "x 가 지역 y 에 대해 정밀조사를 할 수 있다"
+  },
+  {
+   "name": "피해우려지역",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "집중호우 등으로 지형 변화·생태계·생활권 피해 발생 우려가 있는 지역",
+   "src": "L000398.A3_3.P2"
+  },
+  {
+   "name": "자료제공요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000398.A3_3.P3",
+   "gloss": "사건 e 에서 x 가 y 에게 자료 c 의 제공을 요청한다"
+  },
+  {
+   "name": "특별사유없음",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유가 없으면",
+   "src": "L000398.A3_3.P3"
+  },
+  {
+   "name": "자료제공따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A3_3.P3",
+   "gloss": "x 가 요청받은 자료 제공 요청에 따른다"
+  },
+  {
+   "name": "부령세부사항위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "농림축산식품부령",
+   "what": "기초조사·정밀조사의 내용·방법 및 그 밖의 필요한 사항",
+   "src": "L000398.A3_3.P4"
+  },
+  {
+   "name": "이익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A17",
+   "gloss": "x 는 국가사방사업으로 설치된 사방시설로부터 생기는 이익"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000398.A17",
+   "gloss": "사건 e 에서 x 가 y 에게 이익을 지급한다"
+  },
+  {
+   "name": "사방지소유자점유자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A17",
+   "gloss": "x 는 사방지의 소유자·점유자 또는 사방시설의 관리자"
+  },
+  {
+   "name": "대통령령지급방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000398.A17",
+   "instrument": "대통령령",
+   "what": "이익을 지급하는 바에 관한 사항"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A27",
+   "gloss": "x 는 제14조제1항을 위반한 자"
+  },
+  {
+   "name": "징역5년이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A27",
+   "gloss": "x 에게 5년 이하의 징역을 과함"
+  },
+  {
+   "name": "벌금5천만이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000398.A27",
+   "gloss": "x 에게 5천만원 이하의 벌금을 과함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "황폐지(x)",
+   "tgt": "황폐지",
+   "tgt_class": "act",
+   "obj": "황폐지",
+   "obj_class": "act",
+   "id": "A2.N1",
+   "src": "L000398.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "사방사업(x)",
+   "tgt": "사방사업",
+   "tgt_class": "act",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "id": "A2.N2",
+   "src": "L000398.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "사방시설(x)",
+   "tgt": "사방시설",
+   "tgt_class": "act",
+   "obj": "사방시설",
+   "obj_class": "act",
+   "id": "A2.N3",
+   "src": "L000398.A2.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "사방지(x)",
+   "tgt": "사방지",
+   "tgt_class": "act",
+   "obj": "사방지",
+   "obj_class": "act",
+   "id": "A2.N4",
+   "src": "L000398.A2.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "산사태(x)",
+   "tgt": "산사태",
+   "tgt_class": "act",
+   "obj": "산사태",
+   "obj_class": "act",
+   "id": "A2.N5",
+   "src": "L000398.A2.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "토석류(x)",
+   "tgt": "토석류",
+   "tgt_class": "act",
+   "obj": "토석류",
+   "obj_class": "act",
+   "id": "A2.N6",
+   "src": "L000398.A2.I6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "사방사업(x)",
+   "cond": "⊤",
+   "act": "∃ y. 구분(x,y)",
+   "tgt": "사방사업",
+   "tgt_class": "act",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "대상지역에 따른 구분 선언",
+   "id": "A3.N1",
+   "src": "L000398.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "사방지지정해제신청(x)",
+   "cond": "∃ j. 사방사업(j) ∧ 사방지지정해제신청(x)",
+   "act": "∃ c y. 변상(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 사방시설관리자(y) ∧ 내용(e,c) ∧ 사방사업비용(c,k) ∧ 위임비용(c,k)",
+   "exempt": "대통령령변상면제사유(x)",
+   "tgt": "사방사업 시행에 든 비용",
+   "tgt_class": "money",
+   "obj": "사방시설",
+   "obj_class": "measure",
+   "note": "제20조제1항제2호~제4호 사업 조건은 cond 에 단순화; 단서는 exempt",
+   "id": "A21.N1",
+   "src": "L000398.A21"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "사방지지정(x,i) ∧ 수용필요(i) ∧ 토지등이해관계자(y) ∧ 토지등소유자점유자(y,i)",
+   "act": "의견청취(x,y)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "사방지",
+   "obj_class": "act",
+   "note": "시장·군수·구청장 의견 청취 부분은 주체 결속 생략",
+   "id": "A4.N2",
+   "src": "L000398.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "야계사방사업지정(i)",
+   "act": "∃ e. 하천관리청협의(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 사전(e)",
+   "tgt": "하천관리청과 협의",
+   "tgt_class": "proceeding",
+   "obj": "사방지",
+   "obj_class": "act",
+   "id": "A4.N3",
+   "src": "L000398.A4.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "사방지지정(x,i)",
+   "act": "∃ e. 사방지고시(e,i) ∧ 행위자(e,x) ∧ 지체없이(a,e)",
+   "tgt": "사실",
+   "tgt_class": "record",
+   "obj": "사방지",
+   "obj_class": "act",
+   "id": "A4.N4",
+   "src": "L000398.A4.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "a"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "사방지지정(x,i)",
+   "act": "∀ y. 토지등이해관계자(y) → ∃ e. 사방지지정통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 지체없이(a,e)",
+   "tgt": "지정 내용",
+   "tgt_class": "record",
+   "obj": "사방지",
+   "obj_class": "act",
+   "id": "A4.N5",
+   "src": "L000398.A4.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "고시지역변경(x,i) ∨ 사방지지정해제(x,i)",
+   "act": "⊤",
+   "tgt": "고시 및 통지 준용",
+   "tgt_class": "act",
+   "obj": "사방지",
+   "obj_class": "act",
+   "id": "A4.N6",
+   "src": "L000398.A4.P2"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "사방지대상지규모이하(i)",
+   "act": "¬ 사방지지정(x,i)",
+   "tgt": "사방지 지정",
+   "tgt_class": "act",
+   "obj": "사방지",
+   "obj_class": "act",
+   "alt": "⊤",
+   "note": "지정하지 아니할 수 있다는 재량적 면제",
+   "id": "A4.N7",
+   "src": "L000398.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "시도지사또는지방산림청장(x)",
+   "cond": "사방사업(i) ∧ 사방사업시행(x,i)",
+   "act": "∃ e. 타당성평가(e,x,i)",
+   "tgt": "사방사업 타당성",
+   "tgt_class": "proceeding",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "exempt": "자연재해복구사방(i)",
+   "note": "단서는 타당성평가를 하지 아니할 수 있다는 면제로 처리",
+   "id": "A7_3.N1",
+   "src": "L000398.A7_3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "시도지사(x) ∨ 지방산림청장(x)",
+   "cond": "사방사업(k) ∧ 사방사업시행(e,k) ∧ 행위자(e,x)",
+   "act": "∃ f. 사방사업설계시공(f,k) ∧ 행위자(f,x) ∧ 국토보존고려(f,k)",
+   "tgt": "사방사업",
+   "tgt_class": "act",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "설계ㆍ시공은 같은 사건 안의 두 행위로 보아 하나의 사건 f 로 묶음; 사방사업 술어는 정의어 대응 명사로 선언 필요",
+   "id": "A7_2.N1",
+   "src": "L000398.A7_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "i"
+   ],
+   "subject": "사방사업(i)",
+   "cond": "⊤",
+   "act": "국가사업(i,국가)",
+   "tgt": "사방사업",
+   "tgt_class": "act",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L000398.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "⊤",
+   "act": "∃ e p. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 기본계획(p) ∧ 계획적체계적추진(e,p) ∧ 주기5년(e)",
+   "tgt": "사방사업 기본계획",
+   "tgt_class": "record",
+   "obj": "사방사업 기본계획",
+   "obj_class": "record",
+   "note": "다음 각 호 사항 포함 요건은 호 목록으로 별도 처리",
+   "id": "A3_2.N1",
+   "src": "L000398.A3_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "기본계획(p) ∧ 변경사유(p)",
+   "act": "∃ e. 변경(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "주체는 원문상 기본계획이 아닌 산림청장 관련 해석 필요 — 원문 '기본계획은 …변경할 수 있다'",
+   "id": "A3_2.N2",
+   "src": "L000398.A3_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "기본계획(p) ∧ (수립(e) ∨ 변경(e)) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "act": "∃ e2 y. 의견청취(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ (관계행정기관장(y) ∨ 시도지사(y))",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3_2.N3",
+   "src": "L000398.A3_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "기본계획(p) ∧ (수립(e) ∨ 변경(e)) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "act": "∃ e2 y c. 통지(e2) ∧ 행위자(e2,x) ∧ (시도지사(y) ∨ 지방산림청장(y)) ∧ 상대방(e2,y) ∧ 내용(e2,c) ∧ 지체없이(e,e2)",
+   "tgt": "그 내용",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3_2.N4",
+   "src": "L000398.A3_2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "기본계획(p) ∧ (수립(e) ∨ 변경(e)) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "act": "∃ e2 c. 고시(e2) ∧ 행위자(e2,x) ∧ 내용(e2,c) ∧ 대상(e2,p)",
+   "tgt": "그 개요",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A3_2.N5",
+   "src": "L000398.A3_2.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "시도지사(x) ∨ 지방산림청장(x)",
+   "cond": "기본계획(p) ∧ 관할지역특성고려(e)",
+   "act": "∃ e2 q. 수립(e2) ∧ 행위자(e2,x) ∧ 대상(e2,q) ∧ 지역사방사업계획(q) ∧ 주기5년(e2)",
+   "tgt": "지역사방사업계획",
+   "tgt_class": "record",
+   "obj": "지역사방사업계획",
+   "obj_class": "record",
+   "id": "A3_2.N6",
+   "src": "L000398.A3_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "사방댐정보모음(i)",
+   "act": "구축운영(x,i)",
+   "tgt": "데이터베이스",
+   "tgt_class": "record",
+   "obj": "데이터베이스",
+   "obj_class": "record",
+   "id": "A6_2.N1",
+   "src": "L000398.A6_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "관계행정기관장(y) ∨ 시도지사(y)",
+   "act": "∃ e. 자료제출요청(e,x,y,c)",
+   "tgt": "자료의 제출",
+   "tgt_class": "record",
+   "obj": "데이터베이스",
+   "obj_class": "record",
+   "note": "구축·운영에 필요한 자료 c",
+   "id": "A6_2.N2",
+   "src": "L000398.A6_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계행정기관장(y) ∨ 시도지사(y)",
+   "cond": "∃ x c. 자료제출요청(e,x,y,c) ∧ ¬ 특별사유(y)",
+   "act": "⊤",
+   "tgt": "자료제출 요청",
+   "tgt_class": "proceeding",
+   "obj": "데이터베이스",
+   "obj_class": "record",
+   "note": "자료제출 요청에 따를 의무",
+   "id": "A6_2.N3",
+   "src": "L000398.A6_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "효율필요(i) ∧ 구축운영(x,i)",
+   "act": "∃ e. 전문기관위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 전문기관(y)",
+   "tgt": "구축·운영",
+   "tgt_class": "act",
+   "obj": "데이터베이스",
+   "obj_class": "record",
+   "id": "A6_2.N4",
+   "src": "L000398.A6_2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "농림축산식품부령(x)",
+   "cond": "⊤",
+   "act": "위탁사항정함(x,x)",
+   "tgt": "위탁에 필요한 사항",
+   "tgt_class": "rule",
+   "obj": "데이터베이스",
+   "obj_class": "record",
+   "note": "위임 규칙; 정의상 delegation 슬롯",
+   "id": "A6_2.N5",
+   "src": "L000398.A6_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "사방사업시행자(x)",
+   "cond": "사방사업(i) ∧ 사방사업시행(x,i) ∧ 일정규모이상(i) ∧ 산림공학기술자(y)",
+   "act": "배치(x,y)",
+   "tgt": "산림공학기술자",
+   "tgt_class": "person",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "주체: 사업 시행자 (제26조 위탁 시행자 포함); 목적 조항 '사방계획 작성·시행 업무 지도·수행하게 하기 위하여'는 cond 에 함축됨",
+   "id": "A8.N1",
+   "src": "L000398.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ c. 사방기술시책(c) ∧ 수립(x,c) ∧ 시행(x,c)",
+   "tgt": "사방사업 기술 시책",
+   "tgt_class": "measure",
+   "obj": "사방사업 기술",
+   "obj_class": "act",
+   "note": "산사태·토석류 방지 등 시책의 수립·시행",
+   "id": "A24_3.N1",
+   "src": "L000398.A24_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "사방기술연구개발(c) ∧ 기관(y) ∧ 사방기술위임기관(y)",
+   "act": "∃ e. 위임위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "사방사업 기술 연구·개발 및 교육 사무",
+   "tgt_class": "act",
+   "obj": "사방사업 기술",
+   "obj_class": "act",
+   "note": "위임 상대는 농림축산식품부령으로 정하는 기관·단체",
+   "id": "A24_3.N2",
+   "src": "L000398.A24_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "∃ y e. 위임위탁(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 제2항에의함(y)",
+   "act": "∃ z. 행정재정지원(z,c) ∧ 제공(x,z)",
+   "tgt": "행정적·재정적 지원",
+   "tgt_class": "money",
+   "obj": "위임·위탁 사무",
+   "obj_class": "act",
+   "note": "위임·위탁하는 경우에 한함",
+   "id": "A24_3.N3",
+   "src": "L000398.A24_3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "사업시행자(x)",
+   "cond": "공익사업(i) ∧ 사업시행자(x) ∧ ¬협의이루어짐(i) ∨ 협의가능(i) ∧ ¬협의이루어짐(i) ∧ 대통령령정함(i)",
+   "act": "∃ e. 재결신청(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 상대방(e,관할토지수용위원회)",
+   "tgt": "재결",
+   "tgt_class": "proceeding",
+   "obj": "공익사업",
+   "obj_class": "act",
+   "note": "협의 불성립 또는 협의 불능 조건에서 대통령령 절차에 따라 관할 토지수용위원회에 재결 신청 권한. 협의 불성립 조건식은 협의이루어짐 부정으로 표현하고, '협의를 할 수 없는 경우'는 협의가능 부정으로 보완해야 하나 원문이 단일 '또는' 구조라 cond 를 협의이루어짐 부정 ∨ 협의가능 부정 으로 쓰는 것이 원문에 더 가깝다",
+   "id": "A12.N1",
+   "src": "L000398.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "p"
+   ],
+   "subject": "사방시설(i)",
+   "cond": "사방시설(i) ∧ 사방사업시행(x,p) ∧ 사방사업(p)",
+   "act": "관리(x,i)",
+   "tgt": "사방시설",
+   "tgt_class": "record",
+   "obj": "사방시설",
+   "obj_class": "record",
+   "exempt": "관할변경(p,x)",
+   "alt": "⊥",
+   "note": "단서: 관할 행정청 변경 시 변경된 관리 주체가 관리한다 (관리 주체 z 로 대체 — 별도 규범으로 보아야 하나 여기서는 예외로 표시)",
+   "id": "A15.N1",
+   "src": "L000398.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "관리자(x,i)",
+   "cond": "사방시설(i) ∧ 관리자(x,i) ∧ 안전성확보필요(i)",
+   "act": "∃ e. 점검안전진단(x,i) ∧ 안전조치(x,i) ∧ 그결과에따름(e,i)",
+   "tgt": "사방시설 안전진단 및 안전조치",
+   "tgt_class": "measure",
+   "obj": "사방시설",
+   "obj_class": "record",
+   "note": "제1항 관리자(x,i) 를 전제로 함; 점검·안전진단 결과에 따라 안전조치 (순서 관계 그결과에따름 으로 표현)",
+   "id": "A15.N2",
+   "src": "L000398.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "사방권한(x,y) ∧ 위임대상일부(y,z)",
+   "act": "∃ e. 위임권한(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,y)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "산림청장 권한",
+   "obj_class": "right",
+   "alt": "⊥",
+   "note": "대통령령으로 정하는 바에 따라; 상대는 시ㆍ도지사 또는 지방산림청장",
+   "id": "A25.N1",
+   "src": "L000398.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "시도지사(x) ∨ 지방산림청장(x)",
+   "cond": "사방권한(x,y) ∧ 위임대상일부(y,z)",
+   "act": "∃ e. 위임권한(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,y)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "시도지사 및 지방산림청장 권한",
+   "obj_class": "right",
+   "alt": "⊥",
+   "note": "대통령령으로 정하는 바에 따라; 상대는 시장ㆍ군수ㆍ구청장 또는 국유림관리소장",
+   "id": "A25.N2",
+   "src": "L000398.A25.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "(시도지사(x) ∨ 지방산림청장(x))",
+   "cond": "손실보상대상(y)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,손실)",
+   "tgt": "손실보상",
+   "tgt_class": "proceeding",
+   "obj": "손실보상",
+   "obj_class": "money",
+   "note": "제10조 참조 결속; 협의 주체 x 는 시도지사 또는 지방산림청장",
+   "id": "A11.N1",
+   "src": "L000398.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "황폐화방지(x) ∧ 재산보호(x) ∧ 국토보전(x) ∧ 공공이익증진(x)",
+   "tgt": "국토의 황폐화 등",
+   "tgt_class": "act",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "목적 선언 조항이므로 규범 효력 없음",
+   "id": "A1.N1",
+   "src": "L000398.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "비용(c)",
+   "act": "부담(x,c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "사방사업의 비용",
+   "obj_class": "money",
+   "exempt": "∃ p. 제6조적용(p,y) ∧ 시행(y,p) ∧ 부담(y,c)",
+   "note": "다만 단서: 제6조에 따라 국가 외의 자가 시행하는 경우 그 시행자가 부담하므로 국가 부담 규범이 적용되지 않음",
+   "id": "A7.N1",
+   "src": "L000398.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "⊤",
+   "act": "∃ i. (사방사업(i) ∧ 시행(x,i)) ∨ (사방시설(i) ∧ 관리(x,i))",
+   "tgt": "사방사업 시행 또는 사방시설 관리",
+   "tgt_class": "act",
+   "obj": "사방사업 또는 사방시설",
+   "obj_class": "act",
+   "note": "원문은 거부 또는 방해를 금지. 행위 e 가 거부 또는 방해에 해당하는 것으로 표현",
+   "id": "A13.N1",
+   "src": "L000398.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "b",
+    "x",
+    "c"
+   ],
+   "subject": "관리자(b,x)",
+   "cond": "사방시설(x) ∧ 관리비용(c,x)",
+   "act": "부담(b,c)",
+   "tgt": "관리비용",
+   "tgt_class": "money",
+   "obj": "사방시설",
+   "obj_class": "personal_data",
+   "note": "'부담한다'는 관리자가 비용을 부담하는 귀속 규정으로 보아 constitutive 로 분류. 비용 부담 방식(전액·일부)은 원문에 없음",
+   "id": "A16.N1",
+   "src": "L000398.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "사방지관계기관(x)",
+   "cond": "사방사업시행필요(x) ∧ 관할등기소등(y,sa)",
+   "act": "∃ e c. 열람(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c) ∧ 무료열람(c,e)",
+   "tgt": "서류 및 도면",
+   "tgt_class": "record",
+   "obj": "사방지",
+   "obj_class": "record",
+   "note": "열람 또는 복사 또는 등본 발급 청구 중 하나; 사방지 개체 sa 는 암묵 결속",
+   "id": "A22.N1",
+   "src": "L000398.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "사방사업시행(x)",
+   "act": "⊤",
+   "tgt": "사방사업 및 사방시설의 관리",
+   "tgt_class": "act",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "준용 조문 목록(제7조의3, 제9조, 제10조, 제10조의2, 제11조, 제12조, 제17조, 제20조제3항) 은 규칙판정 mutatis 로 처리, 여기서는 규범 본문 연결만 표시",
+   "id": "A23.N1",
+   "src": "L000398.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "p",
+    "s"
+   ],
+   "subject": "국가외자(x)",
+   "cond": "사방사업시행(x,p) ∧ 사업시행지(p,s) ∧ 사방지(s)",
+   "act": "¬ 산지관리법적용(p,제14조) ∧ ¬ 산지관리법적용(p,제15조) ∧ ¬ 산지관리법적용(p,제15조의2) ∧ ¬ 산지관리법적용(p,제25조제1항) ∧ ¬ 산림자원법적용(p,제36조제1항) ∧ ¬ 산림자원법적용(p,제36조제5항)",
+   "tgt": "산지관리법 및 산림자원법 적용",
+   "tgt_class": "rule",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "적용 배제(constitutive) 규정",
+   "id": "A24.N1",
+   "src": "L000398.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 국제협력강화(x,e)",
+   "tgt": "사방에 관한 국제적 협력",
+   "tgt_class": "act",
+   "obj": "사방에 관한 국제적 협력",
+   "obj_class": "act",
+   "note": "원문 '강화하고 이에 필요한 지원을 할 수 있다'의 허용 부분을 act 로 옮김; 지원 행위는 별도 술어로 보지 않고 같은 슬롯에 묶임",
+   "id": "A24_2.N1",
+   "src": "L000398.A24_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "(시도지사(x) ∨ 지방산림청장(x))",
+   "cond": "사방지(y) ∧ (직접경영사업(y) ∨ 시책권장사업(y) ∨ (∃ z. 공익사업(z) ∧ 필요인정(y,z)) ∨ 토석채취사업(y) ∨ 지정목적달성(y) ∨ 지정목적상실(y))",
+   "act": "∃ e. 지정해제(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "사방지 지정",
+   "tgt_class": "measure",
+   "obj": "사방지",
+   "obj_class": "measure",
+   "note": "대통령령으로 정하는 바에 따라; 시장·군수·구청장 의견청취는 N2 에서 규율; 주체 선택은 any_of 로 읽음",
+   "id": "A20.N1",
+   "src": "L000398.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e0"
+   ],
+   "subject": "(시도지사(x) ∨ 지방산림청장(x))",
+   "cond": "∃ e0. 지정해제(e0) ∧ 행위자(e0,x) ∧ 대상(e0,y)",
+   "act": "∃ e c. 의견청취(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 대상(e,y)",
+   "tgt": "시장·군수·구청장 의견",
+   "tgt_class": "body",
+   "obj": "사방지",
+   "obj_class": "measure",
+   "note": "이 경우 = 제1항 해제 경우; 의견 청취 시점은 해제 이전으로 읽는 것이 자연스럽지만 원문에 명시 없음",
+   "id": "A20.N2",
+   "src": "L000398.A20.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e0"
+   ],
+   "subject": "(시도지사(x) ∨ 지방산림청장(x))",
+   "cond": "∃ e0. 지정해제(e0) ∧ 행위자(e0,x) ∧ 대상(e0,y)",
+   "act": "∃ e c. 고시(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,y)",
+   "tgt": "지정 해제 사실",
+   "tgt_class": "record",
+   "obj": "사방지",
+   "obj_class": "measure",
+   "id": "A20.N3",
+   "src": "L000398.A20.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e0"
+   ],
+   "subject": "(시도지사(x) ∨ 지방산림청장(x))",
+   "cond": "∃ e0. 지정해제(e0) ∧ 행위자(e0,x) ∧ 대상(e0,y) ∧ 국가사방사업설치(y)",
+   "act": "∃ e. 무상양여(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,z) ∧ 토지소유자(z,y)",
+   "tgt": "사방시설",
+   "tgt_class": "measure",
+   "obj": "사방시설",
+   "obj_class": "measure",
+   "note": "대통령령으로 정하는 바에 따라; 토지 y 는 사방지 위치 토지로 암묵 결속; 주체 any_of 로 읽음",
+   "id": "A20.N4",
+   "src": "L000398.A20.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "시도지사또는지방산림청장(x)",
+   "cond": "사방사업시행(i) ∧ 위탁대상기관(y) ∧ 위탁방법(x,i,y)",
+   "act": "위탁가능(x,i,y)",
+   "tgt": "사방사업의 시행",
+   "tgt_class": "act",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "주체는 시ㆍ도지사 또는 지방산림청장 중 선택적(any_of). 위탁대상기관은 산림조합 또는 산림조합중앙회 중 선택. 위탁방법은 대통령령에 위임.",
+   "id": "A26.N1",
+   "src": "L000398.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시·도지사(x) ∨ 지방산림청장(x)",
+   "cond": "사업구역(y) ∧ 필요(x)",
+   "act": "수용가능(x,y)",
+   "tgt": "토지ㆍ물건 또는 권리",
+   "tgt_class": "right",
+   "obj": "토지등",
+   "obj_class": "right",
+   "note": "조건의 '제3조 사방사업 시행' 을 사방사업시행 사건으로 확장 가능",
+   "id": "A10_2.N1",
+   "src": "L000398.A10_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "∃ b. 지방자치단체(b) ∧ 공공단체(b) ∧ 국가외자(x)",
+   "cond": "사방사업(i) ∧ ¬ 국가사업(i)",
+   "act": "∃ e. 시행(e,x) ∧ 대상(e,i)",
+   "tgt": "사방사업",
+   "tgt_class": "act",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "제5조에도 불구하고 — 제5조 국가사업 원칙 배제",
+   "id": "A6.N1",
+   "src": "L000398.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "∃ e0. 시행(e0,x)",
+   "cond": "∃ e0. 사방사업시행방법(e0,x) ∧ 대통령령정함(c)",
+   "act": "∃ e. 사업계획제출(e,x,y) ∧ 대상(e,c) ∧ 사방사업계획(c) ∧ (∃ b. 지방산림청장(b) ∧ 대상(e,b)) ∨ (∃ b. 시도지사(b) ∧ 대상(e,b))",
+   "tgt": "사방사업계획",
+   "tgt_class": "record",
+   "obj": "사방사업",
+   "obj_class": "act",
+   "note": "제출 대상 기관 y 는 시·도지사 또는 지방산림청장 중 하나",
+   "id": "A6.N2",
+   "src": "L000398.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "∃ b. 시도지사또는지방산림청장(b) ∧ 행위자(x,b)",
+   "cond": "사업계획제출받음(x,c) ∧ 사업계획타당인정(x,c)",
+   "act": "∃ e. 사방지지정고시(e,x,y) ∧ 사방지(y)",
+   "tgt": "사방지",
+   "tgt_class": "measure",
+   "obj": "사방지",
+   "obj_class": "measure",
+   "exempt": "¬(∃ b. 야계사방사업(b) ∧ 사업계획타당인정(x,c))",
+   "note": "단서: 야계사방사업이면 지정·고시 전 하천관리청 협의 필요 — 예외가 아니라 선행 협의 조건",
+   "id": "A6.N3",
+   "src": "L000398.A6.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "∃ b. 시도지사또는지방산림청장(b) ∧ 행위자(x,b)",
+   "cond": "∃ e. 사방지지정고시(e,x,y) ∧ 사방지(y)",
+   "act": "∃ e2. 재해예방조건부여(e2,x,y) ∧ 대상(e2,c) ∧ 재해예방필요(c)",
+   "tgt": "조건",
+   "tgt_class": "measure",
+   "obj": "사방지",
+   "obj_class": "measure",
+   "id": "A6.N4",
+   "src": "L000398.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "시도지사또는지방산림청장(x)",
+   "cond": "시행필요(x) ∧ 소속공무원(z,x)",
+   "act": "∃ e. 출입(e) ∧ 행위자(e,z) ∧ 대상(e,y) ∧ 사방지인근토지(y)",
+   "tgt": "타인의 토지",
+   "tgt_class": "right",
+   "obj": "토지",
+   "obj_class": "record",
+   "note": "x 는 시·도지사 또는 지방산림청장; 공무원 z 로 하여금 출입하게 할 수 있다",
+   "id": "A9.N1",
+   "src": "L000398.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "x",
+    "c"
+   ],
+   "subject": "공무원(z)",
+   "cond": "출입(z,y) ∨ 변경가능(z,y)",
+   "act": "∃ e. 행위(e) ∧ 행위자(e,z) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 권한증표(c,z)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "관계인",
+   "obj_class": "body",
+   "note": "관계인에게 내보여야 한다",
+   "id": "A9.N2",
+   "src": "L000398.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "w"
+   ],
+   "subject": "시도지사또는지방산림청장(x)",
+   "cond": "시행필요(x) ∧ 사방지인근토지(y)",
+   "act": "∃ e. 행위가능(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "토지 행위",
+   "tgt_class": "act",
+   "obj": "토지",
+   "obj_class": "record",
+   "exempt": "∃ w. 적용배제(w) ∧ 행위자(e,w)",
+   "note": "대통령령에 따라 다음 각 호의 행위 유형 중 하나 (위임 세부 내용은 vocab delegated 참조)",
+   "id": "A9.N3",
+   "src": "L000398.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "∃ b. 시도지사또는지방산림청장(b) ∧ 행위자(e,b)",
+   "cond": "손실사유행위(x,y) ∧ 손실입음(y,e)",
+   "act": "∃ e2 c. 손실보상(e2) ∧ 행위자(e2,x) ∧ 내용(e2,c) ∧ 대통령령정함(c)",
+   "tgt": "손실",
+   "tgt_class": "money",
+   "obj": "손실보상",
+   "obj_class": "money",
+   "note": "'손실을 입은 자' 를 y 로 두어 조건과 행위가 같은 개체를 가리킴",
+   "id": "A10.N1",
+   "src": "L000398.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "∃ b. 시도지사또는지방산림청장(b) ∧ x = b",
+   "cond": "시행필요(x) ∧ 사방지(z) ∧ 인근토지(y,z)",
+   "act": "∃ e. (협의(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 토지소유자(y)) ∨ (신청받음(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 토지소유자(y)) ∧ (매수(e) ∧ 행위자(e,x) ∧ 대상(e,y)) ∨ (교환토지(e) ∧ 행위자(e,x) ∧ 대상(e,y))",
+   "tgt": "토지",
+   "tgt_class": "record",
+   "obj": "사방지 및 인근 토지",
+   "obj_class": "record",
+   "note": "「산림재난방지법」 제26조 준용: 매수ㆍ교환 조건을 준용 조문의 요건으로 대체; 협의·신청 선택 여부는 원문 'or'로 해석; 준용 세부는 issues 참조",
+   "alt": null,
+   "id": "A10.N2",
+   "src": "L000398.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "황폐지실태(k)",
+   "act": "∃ e. 기초조사실시(e,x,k) ∧ 사방사업추진효율(e) ∧ 주기5년(e)",
+   "tgt": "황폐지 실태",
+   "tgt_class": "record",
+   "obj": "황폐지",
+   "obj_class": "record",
+   "note": "병렬 1/2 — 실시는 주기 5년으로 반복되는 조사 의무",
+   "id": "A3_3.N1",
+   "src": "L000398.A3_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "∃ k. 기초조사실시(e,x,k)",
+   "act": "∃ f c. 기본계획반영(f,x,c) ∧ 조사결과(c,e)",
+   "tgt": "조사 결과",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 2/2",
+   "id": "A3_3.N2",
+   "src": "L000398.A3_3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "∃ e. 기초조사실시(e,x,k) ∧ 피해우려지역(k)",
+   "act": "∃ f. 정밀조사실시(f,x,k)",
+   "tgt": "정밀조사",
+   "tgt_class": "act",
+   "obj": "황폐지",
+   "obj_class": "record",
+   "id": "A3_3.N3",
+   "src": "L000398.A3_3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "산림청장(x)",
+   "cond": "효율적수행필요(x) ∧ (관계행정기관장(y) ∨ 시도지사(y) ∨ 시장군수구청장(y))",
+   "act": "∃ e. 자료제공요청(e,x,y,c)",
+   "tgt": "필요한 자료의 제공",
+   "tgt_class": "record",
+   "obj": "기초조사",
+   "obj_class": "act",
+   "note": "'효율적수행필요' 는 암묵 술어 — 원문 '효율적으로 수행하기 위하여' 의 결속",
+   "id": "A3_3.N4",
+   "src": "L000398.A3_3.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "자료의제공을요청받은자(y)",
+   "cond": "∃ x c. 자료제공요청(e,x,y,c) ∧ ¬특별사유없음(e)",
+   "act": "자료제공따름(y,e)",
+   "tgt": "자료 제공 요청",
+   "tgt_class": "proceeding",
+   "obj": "자료",
+   "obj_class": "record",
+   "exempt": "특별사유없음(e)",
+   "id": "A3_3.N5",
+   "src": "L000398.A3_3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "i"
+   ],
+   "subject": "시도지사또는지방산림청장(x)",
+   "cond": "이익(i) ∧ 사방시설관련(i) ∧ 국가사방사업설치(i)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 상대방(e,y) ∧ 사방지소유자점유자(y)",
+   "tgt": "이익",
+   "tgt_class": "money",
+   "obj": "사방시설 이익",
+   "obj_class": "money",
+   "note": "지급 상대는 소유자·점유자 또는 관리자 중 선택(any_of) — 어느 한 명 또는 여럿인지 원문으로 확정 불가; 지급 방법은 대통령령 위임",
+   "id": "A17.N1",
+   "src": "L000398.A17"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A28",
+   "src": "L000398",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사방사업거부금지위반(x)",
+   "trigger": "@breach[A13.N1](x,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A27.N1",
+   "src": "L000398.A27",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 위반(x)",
+   "trigger": "위반(x)",
+   "cap": [
+    {
+     "when": "징역5년이하(x)",
+     "won": 0
+    },
+    {
+     "when": "벌금5천만이하(x)",
+     "won": 50000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A23.DEEM",
+   "src": "L000398.A23",
+   "as": "지방자치단체의 장",
+   "who": "∀ x. 시도지사(x) ∨ 지방산림청장(x) → 지방자치단체장(x)",
+   "scope": {
+    "uids": [
+     "L000398.A7_3",
+     "L000398.A9",
+     "L000398.A10",
+     "L000398.A10_2",
+     "L000398.A11",
+     "L000398.A12",
+     "L000398.A17",
+     "L000398.A20.P3"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A10_2.P2",
+   "src": "L000398",
+   "as": "사업인정 및 고시가 있는 것",
+   "who": "사방지(k)",
+   "scope": {
+    "uids": [
+     "L009295.A20.P1",
+     "L009295.A22"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

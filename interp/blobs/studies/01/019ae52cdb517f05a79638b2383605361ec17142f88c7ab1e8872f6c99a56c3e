@@ -1,0 +1,37 @@
+# Labelling "할 수 없다" sentences (HS2)
+
+You get a JSONL packet. Every line is one sentence of Korean statute text that contains a "<verb> 수 없다" form (할 수 없다,
+청구할 수 없다, 받을 수 없다, 할 수 없는 경우, 할 수 없도록 ...). Fields: `pid`, `uid`, `law`, `kind` (법률/시행령/시행규칙/...),
+`article`, `sentence`, `attached` (the verb in dictionary form that the phrase attaches to), `object` and `subject` (found by
+particles: may be empty or wrong), `condition` (head condition, may be empty or wrong), `proviso` (the hit stands after 다만),
+`group` (a rough stem class made by a script: only a hint), `role` (assertion: the sentence states the rule; modifier: 없는/없을
+inside a clause or condition; result: 없도록/없게), `form`.
+
+Decide from the sentence what the phrase does in the rule. Do not decide whether the rule is good or valid. Findings are
+review candidates; when unsure use `mixed` or `other`.
+
+## Labels
+- `prohibition`: the actor must not do X; doing X is a breach of a duty and may be sanctioned. The phrase works like "~하여서는
+  아니 된다" aimed at a person or body. Invented example: "사업자는 허가 없이 영업을 할 수 없다." (read as: must not trade without permit).
+- `no_power`: the act is not legally possible or has no legal effect, or the body lacks the competence; no duty is addressed.
+  Invented examples: "위원회는 확정된 결정을 스스로 취소할 수 없다" (no competence to undo); "신고 전의 양도는 효력이 생기게 할 수 없다".
+- `no_right`: a claim, right or defence is barred against someone or in some situation. Invented example: "등기하지 아니하면
+  제3자에게 대항할 수 없다." Verbs such as 청구, 주장, 대항, 항변, 행사 usually, but decide by the sentence.
+- `mixed`: two readings are both plausible, or the sentence joins a prohibition with an effect ("할 수 없으며 한 행위는 무효이다").
+- `other`: the phrase is not a rule about the act at all: a factual impossibility inside a condition ("부득이한 사유로 직무를
+  수행할 수 없는 경우"), inability or a limit of a person or system ("전산장애로 전송할 수 없는 때"), a ceiling ("초과할 수 없다"
+  read only as a numeric bound, if you judge it neither of the above), a double negation, a quoted or defined phrase, or text you cannot read.
+  Give the kind of `other` in the reason.
+
+Notes: a `modifier` role is usually a condition ("할 수 없는 경우에는 ...") and then `other`, unless the clause itself states a
+rule. A `result` role ("할 수 없도록") states a purpose of a measure: usually `other`. Passive or 받다 verbs ("선정될 수 없다",
+"받을 수 없다") still get one of the five labels by meaning. A sentence with 준용 or inside 다만 is labelled as it reads.
+
+## Output
+One JSON line per input line, in the same order, nothing else:
+`{"pid": "<pid>", "label": "prohibition|no_power|no_right|mixed|other", "reason": "<at most 25 words>"}`
+Do not add lines, do not skip lines. Do not quote more than a few words of the sentence in the reason.
+
+## Per group
+After the labels of a packet, add one last line per `group` that occurs in the packet:
+`{"group": "<group>", "n": <lines of this group in the packet>, "counts": {"prohibition": 0, "no_power": 0, "no_right": 0, "mixed": 0, "other": 0}, "reading": "<proposed reading of the phrase for this group, at most 40 words>"}`

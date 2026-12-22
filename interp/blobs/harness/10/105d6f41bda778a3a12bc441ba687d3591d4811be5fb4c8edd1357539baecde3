@@ -1,0 +1,42 @@
+# Blind comparison of X and Y, 헌법 Arts. 1-39
+
+Scores per article: 2 = no issue, 1 = minor, 0 = substantive. Maximum per criterion is 78. Scores are my judgement, partly heuristic on thin articles: I read all of X's notes and the Lean skeleton, all of Y's review sheet for Arts. 1-8, 12, 29 and 33, and Y's Lean structure. I did not compile Y. Y imports a library that is not in the judged folder, so its hand-written records could not be checked.
+
+## Totals per criterion (X / Y)
+| Criterion | X | Y |
+|---|---|---|
+| fidelity | 73 | 78 |
+| completeness | 78 | 71 |
+| precision | 73 | 75 |
+| transparency | 68 | 78 |
+| formal usefulness | 68 | 33 |
+
+## Wins, ties, losses (X's view)
+X better in 22 articles, tie in 7 (1, 3, 4, 5, 7, 9, 26), Y better in 10 (14, 15, 17, 18, 19, 22, 24, 25, 30, 38). X: 22 wins, 7 ties, 10 losses.
+
+## X: ten most important issues
+1. 16 2문 adds a `dwellingUrgency` exception that is not in the text (disclosed as an assumption).
+2. 29① is carved out for the class of 29②, which is interpretation written into the field (disclosed, and shown necessary by a theorem).
+3. 33③ is modelled as "the worker does not hold the right", which takes it outside 37②. Disclosed as one of its least certain readings.
+4. 12③ proviso lifts the prior-warrant rule without requiring a later request.
+5. 11① "차별" is read as unjustified differentiation, and the three grounds as examples. The absolute reading is kept only as an alternative.
+6. 13① second half is narrowed to a second criminal punishment, and 13② is read as absolute.
+7. 1①/1② are thin: two bare properties, plus a legitimation feature on every act that the text does not state.
+8. Many simple rights (14, 15, 17-19, 22, 30, 38) are one bare predicate, with no scope or open-question notes.
+9. Most predicates are constant in the toy model, so the model shows consistency only (admitted).
+10. 32⑥ "유가족" is narrowed to 전몰군경, with the wide reading as an alternative.
+
+## Y: ten most important issues
+1. The Lean layer is mostly metadata. It records a form tag, a holder and a reservation, plus assumptions as opaque `Prop` claims. Almost no theorems or predicates state the norm.
+2. Key conditions of 12③, 12⑦, 27②, 29 and 33 appear only in prose. For some of them the Lean refers to hand-written records outside the judged files, so I could not check them.
+3. Y cannot be built without the project library (`Lawlean.Codes.Framework`, `Lawlean.Constitution.*`).
+4. Vocabulary words are `opaque Pred`, with no constraints between them.
+5. Arts. 1, 3, 4, 5, 7 and 9 have no checkable content beyond classification.
+6. 12③ is assumed to require a later warrant. This is stated, and it is the opposite choice from X.
+7. The assumptions pull in case-law widenings (counsel beyond custody, due process as a general principle). They are stated, but the base record becomes doctrine-laden.
+8. There are no consequence theorems and no satisfiability model, so nothing shows the reading is consistent.
+9. Cross-references to other statutes are marked "pending" in places.
+10. The review sheet is long (about 93 KB), and the Lean files repeat the same text as doc-comments.
+
+## Which side to trust as a base
+I would take X as the base for a statute-wide formalisation. It is self-contained and compiles per its notes. It states each paragraph as a proposition, proves consequences and builds a model. It also encodes alternative readings as Lean objects with proved relations, and it discloses its riskiest choices. Its weakness is that thin articles get little commentary, and some carve-outs are heavy interpretation. Y is the better source for review material. Its notes carry per-article assumptions with alternatives, open questions, precedent hooks and cross-references, and its fidelity is slightly higher. I would merge Y's notes into X's formal core.

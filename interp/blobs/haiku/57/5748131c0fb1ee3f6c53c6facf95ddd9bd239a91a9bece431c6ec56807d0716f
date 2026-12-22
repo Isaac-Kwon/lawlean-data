@@ -1,0 +1,419 @@
+{
+ "law": "L001131",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "양벌",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001131.A6",
+   "gloss": "x 가 법인의 업무 관련 위반행위의 행위자를 벌하는 외에 그 법인에도 벌금형을 과하는 관계",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 행위(e) ∧ 행위자(e,x)"
+  },
+  {
+   "name": "위반행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A6",
+   "gloss": "e 는 사건 k 에 관한 위반행위 (제5조)"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A6",
+   "gloss": "사건 e 가 법인 b 의 업무에 관하여 이루어짐"
+  },
+  {
+   "name": "상당한주의감독",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001131.A6",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "gloss": "법인 b 가 위반행위 방지를 위해 상당한 주의와 감독을 게을리하지 않음"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A1",
+   "gloss": "x 는 y 를 목적으로 한다"
+  },
+  {
+   "name": "촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A1",
+   "gloss": "x 는 y 의 회복을 촉진한다"
+  },
+  {
+   "name": "신속회복",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001131.A1",
+   "gloss": "x 는 교통사고로 인한 피해의 신속한 회복"
+  },
+  {
+   "name": "편익증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001131.A1",
+   "gloss": "x 는 국민생활의 편익 증진"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "손해배상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 손해 y 의 배상 (배상 행위·채무)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "조합원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 y 의 조합원"
+  },
+  {
+   "name": "피해자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A24",
+   "gloss": "x 는 범죄·불법행위 y 의 피해자"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "보험자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험자"
+  },
+  {
+   "name": "피보험자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A639",
+   "gloss": "x 는 보험계약 y 의 피보험자"
+  },
+  {
+   "name": "보험금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험금"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "x 는 공소를 제기하는 행위"
+  },
+  {
+   "name": "운전자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "x 는 차 y 의 운전자"
+  },
+  {
+   "name": "교통사고차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "x 는 교통사고를 일으킨 차"
+  },
+  {
+   "name": "보험가입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "차 x 가 보험 또는 공제 y 에 가입됨"
+  },
+  {
+   "name": "죄범함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "x 는 제3조제2항 본문의 죄 y 를 범함"
+  },
+  {
+   "name": "면책사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "계약 x 가 무효·해지되거나 면책규정 등으로 y 의 보험금·공제금 지급의무가 없어짐"
+  },
+  {
+   "name": "생명위험",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "상해 x 로 피해자 y 에게 생명에 대한 위험이 발생함"
+  },
+  {
+   "name": "중상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "상해 x 로 피해자 y 에게 불구·불치·난치 질병이 생김"
+  },
+  {
+   "name": "단서해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001131.A4.P1",
+   "gloss": "x 는 제3조제2항 단서에 해당하는 경우"
+  },
+  {
+   "name": "보험또는공제",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001131.A4.P2",
+   "params": [
+    "x"
+   ],
+   "def": "∃ b. 보험회사(b) ∧ 인가보험약관하에운영(b,x) ∧ 피해자보상(x)",
+   "gloss": "제1항의 '보험 또는 공제' 정의"
+  },
+  {
+   "name": "피해자보상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001131.A4.P2",
+   "gloss": "x 는 피보험자·공제조합원을 갈음하여 피해자에게 우선 지급하고 종국적으로 손해배상금 전액을 보상하는 제도"
+  },
+  {
+   "name": "인가보험약관하에운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A4.P2",
+   "gloss": "기관 x 가 인가된 보험약관 또는 승인된 공제약관에 따라 y 를 운영함"
+  },
+  {
+   "name": "우선지급",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001131.A4.P2",
+   "instrument": "대통령령",
+   "what": "보험 또는 공제의 우선 지급 방법"
+  },
+  {
+   "name": "지급기준금액",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001131.A4.P2",
+   "instrument": "보험약관·공제약관",
+   "what": "치료비 외 손해에 대한 지급기준금액"
+  },
+  {
+   "name": "서면증명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001131.A4.P3",
+   "gloss": "보험 또는 공제 x 의 가입 사실이 서면 y 로 증명됨"
+  },
+  {
+   "name": "고지취지서면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001131.A4.P3",
+   "gloss": "x 는 보험회사·공제조합·공제사업자가 제2항의 취지를 적은 서면"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "b",
+    "x",
+    "k"
+   ],
+   "subject": "법인(b)",
+   "cond": "법인(b) ∧ 위반행위(k) ∧ 업무관련(k,b) ∧ 행위자(k,x)",
+   "act": "∃ e. 벌금형(e) ∧ 대상(e,b) ∧ 위반행위(k)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "법인",
+   "obj_class": "body",
+   "exempt": "상당한주의감독(b,k)",
+   "note": "행위자 x 의 처벌은 별도 규범, 여기서는 법인 측 벌금형만",
+   "id": "A6.N1",
+   "src": "L001131.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x,신속회복) ∧ 목적(x,편익증진)",
+   "tgt": "피해 회복 촉진",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 규정으로 집행 의무를 직접 부과하지 않음",
+   "id": "A1.N1",
+   "src": "L001131.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "운전자(x,y)",
+   "cond": "교통사고차(y) ∧ 보험가입(y,z) ∧ 죄범함(x,y)",
+   "act": "¬ 공소제기(x)",
+   "exempt": "단서해당(y) ∨ (∃ p. 피해자(p) ∧ 생명위험(p,x)) ∨ (∃ p. 피해자(p) ∧ 중상(p,x)) ∨ 면책사유(z,y)",
+   "tgt": "공소",
+   "tgt_class": "proceeding",
+   "obj": "공소",
+   "obj_class": "proceeding",
+   "note": "피해자 p 는 존재 양화로 처리한 암묵 결속; 죄범함 술어 추가 선언",
+   "id": "A4.N1",
+   "src": "L001131.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "w"
+   ],
+   "subject": "보험회사또는공제자(x)",
+   "cond": "보험가입(y,z) ∧ 고지취지서면(w)",
+   "act": "서면증명(y,w)",
+   "tgt": "가입 사실",
+   "tgt_class": "record",
+   "obj": "보험 또는 공제",
+   "obj_class": "rule",
+   "note": "증명 방식 요건(서면)",
+   "id": "A4.N3",
+   "src": "L001131.A4.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

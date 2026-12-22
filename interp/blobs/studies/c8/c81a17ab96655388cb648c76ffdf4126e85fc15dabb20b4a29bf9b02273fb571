@@ -1,0 +1,87 @@
+{
+  "judge_model": "claude-fable-5-2",
+  "date": "2026-12-22",
+  "inputs": [
+    "<workspace>/data/collection/inforce-20261209/kr/소득세법/법률.md",
+    "<workspace>/data/legalize-kr/kr/소득세법/법률.md",
+    "<workspace>/data/legalize-kr/kr/소득세법/시행령.md",
+    "<workspace>/data/legalize-kr/kr/소득세법/시행규칙.md",
+    "<workspace>/data/legalize-kr/kr/국세기본법/법률.md",
+    "<workspace>/data/legalize-kr/kr/조세특례제한법/법률.md",
+    "<workspace>/data/collection/inforce-20261209/kr/조세특례제한법/법률.md",
+    "<workspace>/data/legalize-kr/kr/지방세법/법률.md",
+    "<workspace>/data/collection/inforce-20261209/kr/지방세법/법률.md"
+  ],
+  "blind": true,
+  "inputs_detail": [
+    {
+      "path": "data/collection/inforce-20261209/kr/소득세법/법률.md",
+      "role": "primary Act text; every '법' unit in gold_fable.tsv was checked against this file",
+      "version": "공포 2025-12-23 제21221호, 시행 2026-07-01 (in force at 2026-12-09; includes 부칙 제21548호 of 2026.4.21)",
+      "sha256": "d013deb6feb38780b510a6f375b0716e405d1b1490859f9fcead9e62c0b7131f"
+    },
+    {
+      "path": "data/legalize-kr/kr/소득세법/법률.md",
+      "role": "pinned Act text; read first, then compared article by article with the in-force file; used only for version notes",
+      "version": "공포 2026-09-08 제21901호, 시행 2027-09-09",
+      "sha256": "21b9462090b0f3033d4b86941cae721ab11f573236144f622d18bc4c6b761906"
+    },
+    {
+      "path": "data/legalize-kr/kr/소득세법/시행령.md",
+      "role": "decree, pinned",
+      "version": "공포 2026-12-01, 시행 2026-12-03",
+      "sha256": "b4a8d7a23726bc7e94cd5b3295695298e2de3e04c07fe99f9883f8bcdd9919cf"
+    },
+    {
+      "path": "data/legalize-kr/kr/소득세법/시행규칙.md",
+      "role": "rule, pinned",
+      "version": "공포 2026-05-22, 시행 2026-05-22",
+      "sha256": "b2705d56e91f4f2c9c18e01eec8c4d052a3a21838e7ee000b2fb4f30cf90d066"
+    },
+    {
+      "path": "data/legalize-kr/kr/국세기본법/법률.md",
+      "role": "penalty articles named by 소득세법 제15조제3호 (제47조, 제47조의2~제47조의5, 제49조); pinned, no in-force copy supplied",
+      "version": "공포 2026-09-29, 시행 2026-10-02",
+      "sha256": "5c85f8664bef8cddbaa1098b019f9111206773280719d9187ce56db8e2d80a82"
+    },
+    {
+      "path": "data/legalize-kr/kr/조세특례제한법/법률.md",
+      "role": "제132조 read in full; other articles by heading only",
+      "version": "공포 2026-09-15 제21927호, 시행 2027-03-16",
+      "sha256": "c916e88796342a952ddd57e9246e856ff6776b0bce12458087fc1851dd2b6fe1"
+    },
+    {
+      "path": "data/collection/inforce-20261209/kr/조세특례제한법/법률.md",
+      "role": "compared with the pinned file by article; the articles cited in the table do not differ, except 제106조의2 and 제144조, which are cited by number only",
+      "version": "공포 2026-03-17, 시행 2026-09-18",
+      "sha256": "3e552af2307159e56b21b7b4e0533c1cf16c25eda59dff886b77863057781656"
+    },
+    {
+      "path": "data/legalize-kr/kr/지방세법/법률.md",
+      "role": "outside the stated scope; read only to locate 개인지방소득세 (제85조, 제91조~제95조, 제103조의13)",
+      "version": "공포 2026-09-08, 시행 2027-09-09",
+      "sha256": "9de62b22b9b7f910dba86217e8d87a6fbcb5236559fb893e832c3ecca98558aa"
+    },
+    {
+      "path": "data/collection/inforce-20261209/kr/지방세법/법률.md",
+      "role": "used to confirm that the cited 지방세법 articles exist at 2026-12-09; of the cited articles only 제93조 differs (a 가상자산 paragraph)",
+      "version": "공포 2025-12-31, 시행 2026-07-01",
+      "sha256": "968b3021b5f8d5513199d91d89cffdfd5850e7838386b6703e1a4bfb6c462a8e"
+    }
+  ],
+  "not_read": [
+    "any tax_chain run output (nodes.jsonl, edges.jsonl, gold_template.tsv, summary files)",
+    "code under lawlean/lawlean/tax/",
+    "inputs.sha256 in this run directory"
+  ],
+  "outputs": [
+    "gold_fable.tsv",
+    "notes.md",
+    "judge_meta.json"
+  ],
+  "rows": {
+    "total": 68,
+    "listed": 30,
+    "added": 38
+  }
+}

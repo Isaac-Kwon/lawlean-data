@@ -1,0 +1,97 @@
+{
+ "stage": "f6_noharness",
+ "purpose": "Owner 2026-12-22 \"하네스 없는걸로 다시 하고\": continue 헌법 without the harness, Arts. 40-130 + 부칙, 4 Fable agents by chapter building on the Arts. 1-39 file of run f6_noharness-6d71.",
+ "inputs": [
+  {
+   "path": "data/legalize-kr/kr/대한민국헌법/헌법.md",
+   "pin": "430ea6e8",
+   "sha256": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb"
+  },
+  {
+   "path": "out/runs/20261222-134814-f6_noharness-6d71/Constitution.lean",
+   "as": "KRConst/Base.lean",
+   "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114"
+  },
+  {
+   "path": "out/runs/20261222-134814-f6_noharness-6d71/NOTES.md",
+   "as": "NOTES_Base.md",
+   "sha256": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe"
+  }
+ ],
+ "shares": {
+  "Assembly": "제3장 국회 (제40-65조)",
+  "Government": "제4장 정부 (제66-100조)",
+  "Courts": "제5-7장 법원, 헌법재판소, 선거관리 (제101-116조)",
+  "Economy": "제8-10장 지방자치, 경제, 헌법개정 (제117-130조) + 부칙",
+  "Integration": "joint polity, tensions as theorems, joint model (KRConst/Integration.lean, NOTES_Integration.md); Assembly.lean art40 closure moved to AssemblyPolity.StatutesFromBills"
+ },
+ "model": "claude-fable-5-2 (Claude Code subagents)",
+ "prompt": "prompt.md",
+ "lean_toolchain": "leanprover/lean4:v4.36.0, core only",
+ "status": "complete",
+ "finished": "2026-12-22T16:08:47",
+ "outputs": [
+  {
+   "file": "KRConst.lean",
+   "sha256": "f408f049e837bfb45c3ab3330a1c6173d4c6101bc2c3f2549c4c8e58c697f4cd"
+  },
+  {
+   "file": "KRConst/Assembly.lean",
+   "sha256": "da0e47497ca0fb0760b13efd749f2cab2c30e84c28320766109ab288a59809c1"
+  },
+  {
+   "file": "KRConst/Base.lean",
+   "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114"
+  },
+  {
+   "file": "KRConst/Courts.lean",
+   "sha256": "f11474c9d2616f74082d8298bf8c40e889ac2304f64e785282a585a72b987c8b"
+  },
+  {
+   "file": "KRConst/Economy.lean",
+   "sha256": "bf646890d93c92a36f77ee319fe3f4191242a0c8dcef4e0ffc0f0a0874e7b41c"
+  },
+  {
+   "file": "KRConst/Government.lean",
+   "sha256": "88521361ef9d99cce0b027dc51d1bd8b8fda984547bde60fefb1ec6d4c367b7a"
+  },
+  {
+   "file": "KRConst/Integration.lean",
+   "sha256": "10f9c8669d96718b0cd20a7a6df332dd1b0038b83914d1bd6c5a1fd589f994ab"
+  },
+  {
+   "file": "NOTES_Assembly.md",
+   "sha256": "46d30998719a8ca147998d0a0296713e56e3becb055dc11dbeed93c8bac57eb4"
+  },
+  {
+   "file": "NOTES_Base.md",
+   "sha256": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe"
+  },
+  {
+   "file": "NOTES_Courts.md",
+   "sha256": "5d7225290eff367cb3aaa9111e2a610f6953f8583593aa117fecad5d51fd367e"
+  },
+  {
+   "file": "NOTES_Economy.md",
+   "sha256": "7cd621d9d0ee1969516f58790701ad7653726af0173a40809baecdfd7d7721c8"
+  },
+  {
+   "file": "NOTES_Government.md",
+   "sha256": "b8b2b44da9b6d49611476adce80c44651a46245e459e1c8f9ae4c99b9bc137c5"
+  },
+  {
+   "file": "NOTES_Integration.md",
+   "sha256": "bcc09b38273e4d9ba47cdae5422fdf78d3f7c5f0b85f10ec52e7bcb67e1ace58"
+  }
+ ],
+ "build": {
+  "command": "lake build",
+  "result": "Build completed successfully (16 jobs)",
+  "sorry": 0,
+  "axiom_decls": 0,
+  "satisfiable_axioms": [
+   "propext",
+   "Quot.sound"
+  ]
+ }
+}

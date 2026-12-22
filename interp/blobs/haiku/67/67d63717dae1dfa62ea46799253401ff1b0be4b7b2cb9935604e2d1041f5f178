@@ -1,0 +1,178 @@
+{
+ "law": "L014112",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "공휴일",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014112.A2",
+   "see": "L014112.A2",
+   "gloss": "x 는 공휴일이다 (공휴일에 관한 법률 제2조)"
+  },
+  {
+   "name": "토요일일요일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014112.A3.P1",
+   "gloss": "x 는 토요일 또는 일요일이다"
+  },
+  {
+   "name": "다른공휴일과겹침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014112.A3.P1",
+   "gloss": "공휴일 e 가 다른 공휴일과 겹친다"
+  },
+  {
+   "name": "대체공휴일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014112.A3.P1",
+   "gloss": "x 는 대체공휴일로 지정된 날이다"
+  },
+  {
+   "name": "대체공휴일지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014112.A3.P1",
+   "gloss": "사건 e 로 날 d 를 대체공휴일로 지정한다"
+  },
+  {
+   "name": "대체공휴일운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "대체공휴일의 지정 및 운영에 관한 사항",
+   "src": "L014112.A3.P2"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014112.A1",
+   "gloss": "x 는 법 y 의 목적이다"
+  },
+  {
+   "name": "공휴일지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014112.A1",
+   "gloss": "e 는 국가가 공휴일을 지정하는 사건이다"
+  },
+  {
+   "name": "공휴일운영통일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014112.A1",
+   "gloss": "x 는 사회 각 분야 공휴일 운영의 통일성이다"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "공휴일적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014112.A4",
+   "gloss": "x 는 제2조 공휴일 또는 제3조 대체공휴일의 적용 대상이다"
+  },
+  {
+   "name": "관계법령정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L014112.A4",
+   "instrument": "관계 법령",
+   "what": "공휴일·대체공휴일 적용의 구체 내용(「국가공무원법」, 「근로기준법」 등)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "행정청(x)",
+   "cond": "공휴일(d) ∧ (토요일일요일(d) ∨ ∃ f. 공휴일(f) ∧ 다른공휴일과겹침(d,f))",
+   "act": "∃ e. 대체공휴일지정(e,d) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "대체공휴일",
+   "tgt_class": "record",
+   "obj": "공휴일",
+   "obj_class": "record",
+   "note": "주체 x 는 원문에 명시되지 않음; 지정 권한자는 하위법령 위임 사항. 운영 가능성(may)은 지정 행위와 함께 규율",
+   "id": "A3.N1",
+   "src": "L014112.A3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x,공휴일지정) ∧ 공휴일운영통일(x)",
+   "tgt": "공휴일 운영 통일성",
+   "tgt_class": "act",
+   "obj": "공휴일",
+   "obj_class": "act",
+   "note": "목적 선언 조항으로 규범적 의무·권리를 직접 만들지 않음; 수단은 지정함을 통해 달성",
+   "id": "A1.N1",
+   "src": "L014112.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "공휴일적용(x)",
+   "act": "관계법령정함(x,x)",
+   "tgt": "공휴일 적용",
+   "tgt_class": "rule",
+   "obj": "공휴일",
+   "obj_class": "rule",
+   "note": "「국가공무원법」·「근로기준법」 등은 외부 법령 참조(L001719, L001872)로 기술. 적용 범위는 해당 법령 소관이라 내용을 보충하지 않음.",
+   "id": "A4.N1",
+   "src": "L014112.A4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

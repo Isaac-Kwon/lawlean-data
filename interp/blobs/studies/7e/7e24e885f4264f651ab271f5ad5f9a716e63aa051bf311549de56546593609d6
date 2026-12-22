@@ -1,0 +1,218 @@
+# -*- coding: utf-8 -*-
+"""Build treaties.tsv, rights.tsv, extension.jsonl for run treaty_ext.
+Usage: python build.py <constitution.md> <trty_sel.json> <out_dir>
+Treaty texts come from the cached lawgo-api trty records (trty_sel.json = selected records pulled
+from the main host with their sha256). Every text_ko is a verbatim cut of the cached Korean text
+after whitespace normalisation (HTML entities and tags removed, tabs and runs of spaces -> one space)."""
+import sys, json, re, html, os, csv, collections
+
+CONST, SEL, OUT = sys.argv[1], sys.argv[2], sys.argv[3]
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import tdata, tverdicts
+
+D = json.load(open(SEL, encoding="utf-8"))
+
+# ------------------------------------------------------------------ treaty text
+def clean(t):
+    t = html.unescape(t)
+    t = re.sub(r"<[^>]{1,200}>", "", t)
+    return t.replace("\xa0", " ")
+
+def norm(t):
+    return re.sub(r" {2,}", " ", clean(t).replace("\t", " ").replace("\r", " ").replace("\n", " ")).strip()
+
+def rec_text(s):
+    return D[s]["조약내용"].get("조약내용") or ""
+
+def body(s):
+    t = rec_text(s)
+    m = re.search(r"\[본문\](.*?)(\[/본문\]|$)", t, re.S)
+    return m.group(1) if m else t
+
+_cache = {}
+def split_articles(s):
+    """Sequential split. Heading n is the first 'article n' token after heading n-1 that does not look
+    like a cross-reference (references follow a space or bracket and are followed by a particle)."""
+    if s in _cache: return _cache[s]
+    b = clean(body(s))
+    pos = 0; heads = []; n = 1
+    while True:
+        pat = re.compile(r"제\s*%d\s*조(?!\s*제?\d+\s*항)(?!의\s*\d)" % n)
+        m = None
+        for mm in pat.finditer(b, pos):
+            pre = b[max(0, mm.start() - 1):mm.start()]
+            if mm.start() == 0 or not re.match(r"[\s(「『,ㆍ·\"'“‘및]", pre):
+                m = mm; break
+            post = b[mm.end():mm.end() + 12]
+            if pre == " " and not re.match(r"\s*(의|에|와|과|및|,|제|부터|를|을|은|는|가 |이 |상|내지|까지|로 |에서|규정|\.|\)|또는|나 |하의|ㆍ|·|도 |만 )", post):
+                m = mm; break
+        if not m: break
+        heads.append((n, m.start(), m.end())); pos = m.end(); n += 1
+    arts = {}
+    for i, (n, st, en) in enumerate(heads):
+        end = heads[i + 1][1] if i + 1 < len(heads) else len(b)
+        arts[n] = b[en:end].strip()
+    _cache[s] = arts
+    return arts
+
+errors = []
+def cut(serial, art, start, end):
+    src = norm(rec_text(serial)) if art == "전문" else norm(split_articles(serial).get(art, ""))
+    i = src.find(start)
+    if i < 0:
+        errors.append(f"start not found: {serial} art {art}: {start!r}"); return ""
+    if end is None:
+        out = start
+    else:
+        j = src.find(end, i + (0 if end != start else 0))
+        if j < 0:
+            errors.append(f"end not found: {serial} art {art}: {end!r} after {start!r}"); return ""
+        out = src[i:j + len(end)]
+    assert out in norm(rec_text(serial)), (serial, art, start)
+    if len(out) > 700:
+        errors.append(f"cut too long ({len(out)}): {serial} art {art}: {start!r}")
+    return out
+
+# ------------------------------------------------------------------ constitution
+def parse_constitution(path):
+    arts = collections.OrderedDict(); cur = None; chapter = None
+    for line in open(path, encoding="utf-8"):
+        line = line.rstrip("\n")
+        m = re.match(r"^## (제\d+장 .*)$", line)
+        if m: chapter = m.group(1); continue
+        m = re.match(r"^##### 제(\d+)조\s*$", line)
+        if m:
+            cur = int(m.group(1))
+            if chapter and chapter.startswith("제2장"): arts[cur] = collections.OrderedDict()
+            else: cur = None
+            continue
+        if cur is None or not line.strip() or line.startswith("#"): continue
+        m = re.match(r"^\*\*([①-⑳])\*\*\s*(.*)$", line)
+        if m: arts[cur][m.group(1)] = m.group(2).strip()
+        else: arts[cur][""] = (arts[cur].get("", "") + " " + line.strip()).strip()
+    return arts
+
+CA = parse_constitution(CONST)
+assert list(CA.keys()) == list(range(10, 40)), list(CA.keys())
+
+def sentences(t):
+    return [x.strip() for x in re.split(r"(?<=다\.)\s+", t) if x.strip()]
+
+def unit_text(art, para, sel):
+    t = CA[art][para]
+    if sel is None: return t
+    if isinstance(sel, int):
+        ss = sentences(t); return ss[sel - 1]
+    start, end = sel
+    assert start in t, (art, para, start)
+    return start if end is None else t[t.index(start):t.index(end) + len(end)]
+
+# coverage check: every paragraph of arts. 10-39 has at least one row
+covered = collections.defaultdict(list)
+for (unit, art, para, part, sel, *_rest) in tdata.R:
+    covered[(art, para)].append(sel)
+for art, paras in CA.items():
+    for para, t in paras.items():
+        assert (art, para) in covered, f"paragraph without a row: {art} {para}"
+        sels = covered[(art, para)]
+        if all(isinstance(s, int) for s in sels):
+            assert sorted(sels) == list(range(1, len(sentences(t)) + 1)), f"sentence rows do not cover {art}{para}: {sels} vs {len(sentences(t))}"
+for (unit, art, para, *_r) in tdata.R:
+    assert para in CA[art], (unit, art, para)
+assert set(tverdicts.V) == {r[0] for r in tdata.R}, set(tverdicts.V) ^ {r[0] for r in tdata.R}
+
+# ------------------------------------------------------------------ outputs
+os.makedirs(OUT, exist_ok=True)
+INFORCE = {t[0]: t[3] for t in tdata.TREATIES}
+used_serials = collections.Counter()
+
+def reservation_for(key, label):
+    for (k, a), txt in tdata.RES.items():
+        if k == key and (label == a or label.startswith(a + "(") or label.startswith(a + " ")):
+            return txt
+    return None
+
+VALID = {"treaty_extends", "treaty_same_class", "no_counterpart", "treaty_narrower", "unclear", "not_applicable"}
+records = []
+for (unit, art, para, part, sel, holder, hclass, kind, summary) in tdata.R:
+    v = tverdicts.V[unit]
+    assert v["verdict"] in VALID
+    provs = []
+    for p in v.get("provs", []):
+        serial, short = tdata.T[p["key"]]
+        txt = cut(serial, p["art"], p["start"], p["end"])
+        used_serials[serial] += 1
+        provs.append({
+            "treaty": short,
+            "treaty_ko": D[serial]["조약기본정보"]["조약명_한글"].strip(),
+            "serial": serial,
+            "article": p["label"],
+            "role": p["role"],
+            "holder": p["holder"],
+            "text_ko": txt,
+            "reservation": reservation_for(p["key"], p["label"]),
+            "in_force_for_korea_from": INFORCE.get(serial) or None,
+        })
+    rec = {
+        "unit": unit,
+        "article": f"제{art}조",
+        "paragraph": para or None,
+        "part": part or None,
+        "text": unit_text(art, para, sel),
+        "holder": holder,
+        "holder_class": hclass,
+        "kind": kind,
+        "verdict": v["verdict"],
+        "partial": bool(v.get("partial", False)),
+        "extends_to": v.get("extends_to"),
+        "nationality_tied": v.get("tied"),
+        "treaty_provisions": provs,
+        "reason": v["reason"],
+        "content_note": v.get("content_note"),
+    }
+    records.append(rec)
+
+if errors:
+    print("\n".join(errors)); sys.exit(1)
+
+with open(os.path.join(OUT, "extension.jsonl"), "w", encoding="utf-8", newline="\n") as f:
+    for r in records: f.write(json.dumps(r, ensure_ascii=False) + "\n")
+
+with open(os.path.join(OUT, "rights.tsv"), "w", encoding="utf-8", newline="") as f:
+    w = csv.writer(f, delimiter="\t", lineterminator="\n")
+    w.writerow(["unit", "article", "paragraph", "part", "written_holder", "holder_class", "kind", "right_summary", "text", "verdict", "partial"])
+    for r in records:
+        w.writerow([r["unit"], r["article"], r["paragraph"] or "", r["part"] or "", r["holder"], r["holder_class"], r["kind"],
+                    next(x[8] for x in tdata.R if x[0] == r["unit"]), r["text"], r["verdict"], "partial" if r["partial"] else ""])
+
+def ymd(s):
+    return f"{s[:4]}-{s[4:6]}-{s[6:]}" if s and len(s) == 8 and s.isdigit() else (s or "")
+
+with open(os.path.join(OUT, "treaties.tsv"), "w", encoding="utf-8", newline="") as f:
+    w = csv.writer(f, delimiter="\t", lineterminator="\n")
+    w.writerow(["serial", "treaty_no", "name_ko", "name_en", "group", "role", "cached", "korean_text", "korean_text_chars", "articles_parsed",
+                "in_force_for_korea_from", "date_basis", "record_field_발효일자", "record_field_관보게재일자", "reservations_in_cache", "note",
+                "provisions_cited", "record_sha256"])
+    for (serial, group, role, inforce, basis, res, note) in tdata.TREATIES:
+        r = D[serial]; b = r["조약기본정보"]; t = rec_text(serial)
+        # 16653: correction notice cached as <img> references; 2795: pointer to an attachment
+        has_text = serial not in ("16653", "2795") and len(norm(t)) > 0
+        w.writerow([serial, b["조약번호"], b["조약명_한글"].strip(), (b["조약명_영문"] or "").strip(), group, role, "yes",
+                    "yes" if has_text else "no", len(t), len(split_articles(serial)) if has_text else 0,
+                    inforce, basis, ymd(b["발효일자"]), ymd(b["관보게재일자"]), res, note, used_serials.get(serial, 0), r["sha256"]])
+    for (name, kw) in tdata.MISSING:
+        w.writerow(["-", "", "", name, "missing", "not in the cache list (searched: " + kw + ")", "no", "no", 0, 0, "", "", "", "", "", "No list row among the 3,619 treaty records; consistent with Korea not being a party, but the cache cannot confirm that.", 0, ""])
+
+# ------------------------------------------------------------------ summary for the review
+cnt = collections.Counter((r["verdict"], r["partial"]) for r in records)
+by_class = collections.Counter((r["holder_class"], r["verdict"]) for r in records)
+summary = {
+    "units": len(records),
+    "paragraphs": sum(len(p) for p in CA.values()),
+    "verdicts": {f"{k[0]}{' (partial)' if k[1] else ''}": n for k, n in sorted(cnt.items())},
+    "by_holder_class": {f"{k[0]} / {k[1]}": n for k, n in sorted(by_class.items())},
+    "provisions_cited": sum(len(r["treaty_provisions"]) for r in records),
+    "records_cited": dict(sorted(used_serials.items(), key=lambda x: -x[1])),
+}
+json.dump(summary, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "summary.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+print(json.dumps(summary, ensure_ascii=False, indent=1))

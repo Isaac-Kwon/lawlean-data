@@ -1,0 +1,261 @@
+# -*- coding: utf-8 -*-
+"""Write REVIEW.md from extension.jsonl + treaties.tsv (tables generated, prose fixed).
+Usage: python mkreview.py <run_dir>"""
+import sys, json, csv, os, collections
+
+RUN = sys.argv[1]
+recs = [json.loads(l) for l in open(os.path.join(RUN, "extension.jsonl"), encoding="utf-8")]
+treaties = list(csv.DictReader(open(os.path.join(RUN, "treaties.tsv"), encoding="utf-8"), delimiter="\t"))
+
+def label(r):
+    a = r["article"].replace("제", "").replace("조", "")
+    return a + (r["paragraph"] or "") + ((" " + r["part"]) if r["part"] else "")
+
+def vname(r):
+    return r["verdict"] + (" (partial)" if r["partial"] else "")
+
+def main_provs(r, n=4):
+    seen = []; out = []
+    for p in r["treaty_provisions"]:
+        if p["role"] not in ("counterpart",): continue
+        k = p["treaty"].split(" (")[0] + " " + p["article"].split(" ")[0]
+        if k not in seen: seen.append(k)
+    return ", ".join(seen[:n]) + (" …" if len(seen) > n else "")
+
+NAT = ("all_nationals", "nationals_qualified", "state_task_nationals")
+cnt = collections.Counter(vname(r) for r in recs)
+cnt_nat = collections.Counter(vname(r) for r in recs if r["holder_class"] in NAT)
+cnt_oth = collections.Counter(vname(r) for r in recs if r["holder_class"] in ("everyone", "status"))
+order = ["treaty_extends", "treaty_extends (partial)", "treaty_same_class", "treaty_narrower", "no_counterpart", "unclear", "not_applicable"]
+
+def count_table():
+    rows = ["| Verdict | All units | Written for 국민 | Written for 누구든지 or a status class |", "|---|---:|---:|---:|"]
+    for k in order:
+        rows.append(f"| `{k}` | {cnt.get(k, 0)} | {cnt_nat.get(k, 0)} | {cnt_oth.get(k, 0)} |")
+    rows.append(f"| total | {sum(cnt.values())} | {sum(cnt_nat.values())} | {sum(cnt_oth.values())} |")
+    return "\n".join(rows)
+
+def verdict_table():
+    rows = ["| Unit | Written holder | Kind | Verdict | Treaty provisions (counterparts) | Reason (short) |", "|---|---|---|---|---|---|"]
+    for r in recs:
+        if r["verdict"] == "not_applicable": continue
+        reason = r["extends_to"] or r["reason"].split(". ")[0] + "."
+        rows.append(f"| {label(r)} | {r['holder']} | {r['kind']} | `{vname(r)}` | {main_provs(r) or '-'} | {reason} |")
+    return "\n".join(rows)
+
+def na_list():
+    return ", ".join(label(r) for r in recs if r["verdict"] == "not_applicable")
+
+def treaty_table():
+    rows = ["| Serial | Treaty (record name) | Korean text | In force for Korea from | Reservations recorded in the cache | Cited |", "|---|---|---|---|---|---:|"]
+    for t in treaties:
+        if t["cached"] != "yes": continue
+        if t["role"].startswith(("reservation withdrawal", "correction", "declaration")): continue
+        rows.append(f"| {t['serial']} | {t['name_ko']} | {t['korean_text']} ({t['korean_text_chars']} chars, {t['articles_parsed']} arts.) | {t['in_force_for_korea_from'] or 'not in the record'} | {t['reservations_in_cache'] or '-'} | {t['provisions_cited']} |")
+    return "\n".join(rows)
+
+def missing_list():
+    return "\n".join(f"- {t['name_en']}" for t in treaties if t["cached"] == "no")
+
+ext_full = [label(r) for r in recs if r["verdict"] == "treaty_extends" and not r["partial"] and r["holder_class"] in NAT]
+ext_part = [label(r) for r in recs if r["verdict"] == "treaty_extends" and r["partial"] and r["holder_class"] in NAT]
+ext_status = [label(r) + (" (partial)" if r["partial"] else "") for r in recs if r["verdict"] == "treaty_extends" and r["holder_class"] == "status"]
+
+n_units = len(recs); n_cited = sum(len(r["treaty_provisions"]) for r in recs)
+n_records = len({p["serial"] for r in recs for p in r["treaty_provisions"]})
+
+TEXT = f"""# Treaty extension review: holders of the rights in 헌법 제2장 (제10조-제39조)
+
+Run `20261222-154944-treaty_ext-e87b`, stage `treaty_ext`. Reviewer: claude-fable-5-2 (Claude Code subagent). No web access, no API calls, no downloads; the sources are the pinned Constitution text and the cached treaty records. Two statutes of the pinned corpus (국가배상법, 범죄피해자 보호법) are named as context, and the Lean file of Arts. 1-39 was read for section 8 only.
+
+Findings are review candidates, not errors. A verdict says what the cached treaty text contains next to the Constitution's wording. It does not decide who holds a right under Korean law.
+
+## 1. Question and method
+
+The Constitution writes most rights of 제2장 for "모든 국민", some for "누구든지", some for a status class (형사피고인, 근로자). The direction for this run: read the Constitution as written, and ask separately whether a treaty in force for Korea has a similar provision with a wider holder. Where it has, the treaty is treated as extending the concept. The hook in the text is 제6조① (a treaty duly concluded and promulgated has the same effect as domestic law) and 제6조② (the status of foreigners is guaranteed as international law and treaties provide).
+
+Steps:
+
+1. **Units.** 제10조-제39조 has 76 paragraphs. A paragraph is split where the holder changes inside it (11① 1문/2문, 12① 1문/2문, 12④ 본문/단서, 27③ 1문/2문, 35① 전단/후단 and others), which gives {n_units} units. `rights.tsv` lists them with the written holder.
+2. **Treaties.** The treaty list of the cache (37 list pages, 3,619 rows) was searched by name, and the 761 multilateral records among the 3,619 were listed by their subject field (인권 32, 노동 34, 난민/국적 5, 전쟁/인도법 14, 외교/영사관계 9, 이민 3, 국제범죄 31, 국제사법 7, 교육/문화 13, 국제연합및전문기구 11). `treaties.tsv` records what exists, whether the record carries the Korean text, the date for Korea and the reservations the cache shows.
+3. **Counterparts.** For each unit the similar treaty provisions were collected with their holder words. Each `text_ko` in `extension.jsonl` is cut by script from the cached record ({n_cited} cuts from {n_records} records) and checked to be a verbatim substring after whitespace normalisation (HTML entities and tags removed, tabs and runs of spaces to one space). Nothing was typed from memory.
+4. **Verdict.** One verdict per unit, from the treaty text only. Case law and committee views were not used for any verdict; section 9 lists the ones remembered, all marked unverified.
+
+Verdict values:
+
+| Value | Meaning |
+|---|---|
+| `treaty_extends` | A similar provision of a treaty in force for Korea names a holder class that contains the written class and is wider along the line the Constitution draws (nationality for 국민; procedural or occupational status for 형사피고인, 공무원인 근로자). `partial` = only part of the content, or only a sub-class such as children, is covered; `extends_to` says which. |
+| `treaty_same_class` | The treaty holder is the class the Constitution wrote (both everyone, both citizens, both workers). |
+| `treaty_narrower` | The treaties give the right to a narrower class than the Constitution wrote. |
+| `no_counterpart` | No similar provision in the cached treaties. |
+| `unclear` | The treaty text does not settle the comparison. |
+| `not_applicable` | The unit has no personal holder (state task, institution, mandate to legislate, procedural condition). Not one of the five values of the brief; added so that every paragraph has a record. |
+
+Provision roles in `extension.jsonl`: `counterpart` (basis of the verdict), `narrower_class` (a treaty that grants the right to a named class at a graded level), `limit` (a treaty clause that itself limits the holder or the right), `adds_right_for_foreigners` (a right only foreigners have, 제6조②), `analogue` (near but not similar enough), `context`.
+
+## 2. Treaties in the cache
+
+Present, with Korean text:
+
+{treaty_table()}
+
+Not in the list of 3,619 records (consistent with Korea not being a party; the cache cannot confirm that):
+
+{missing_list()}
+
+Notes on the records:
+
+- **ICCPR (serial 231).** The cached Korean text is the corrected translation of 2023-06-09. The correction notice (serial 16653) is cached as images only, so the 1990 wording cannot be compared. Holder words such as "형사피의자 및 형사피고인" (art. 14(2)) come from this corrected text.
+- **Reservations.** For the ICCPR the cache shows the reservations at accession (arts. 14(5), 14(7), 22, 23(4)) and three withdrawals; art. 22 has no withdrawal record, and the wording of that reservation is not in the cache. For the CRC and CEDAW the cache shows only withdrawals; the original reservation instruments are not cached, so the cache cannot show which reservations remain.
+- **CAT (serial 2288).** The record has no promulgation notice. Its 발효일자 field (1987-06-26) is the Convention's general entry into force; the gazette date is 1995-02-08. The date for Korea is not in the record.
+- **Date quirks.** In the withdrawal records 122, 121 and 2103 the 발효일자 field is the general entry into force of the parent treaty, not the withdrawal date. The notice in record 2180 (ILO C26) names a different convention.
+- **UDHR (serial 2795).** The record exists but holds no article text, and the Declaration is not a treaty under 제6조①. Not used.
+- **Present, not used.** The UN Charter (serial 190), the Vienna Convention on Diplomatic Relations (15961), the Convention on the Transfer of Sentenced Persons (2138), the Hostages Convention (311) and the UN Convention against Transnational Organized Crime (18047) carry no holder clause used here.
+- **Not read.** 2,858 bilateral records, among them 136 with 투자, 133 with 이중과세 and 43 with 사회보장 in the name. They give rights to nationals of one other State (see open question 9).
+- The Korean text is a translation. The authentic texts (for the ICCPR: Chinese, English, French, Russian, Spanish) are not in the cache.
+
+## 3. Verdict counts
+
+{count_table()}
+
+"Written for 국민" = 모든 국민, a qualified 국민 class (27②, 29①, 30, 34⑤), and the two state tasks whose written beneficiaries are 국민 (34⑥, 35③).
+
+- Treaty extends the holder of a 국민 unit in full: {", ".join(ext_full)}.
+- In part: {", ".join(ext_part)}.
+- Treaty widens a status class: {", ".join(ext_status)}.
+
+## 4. Verdict table
+
+Units with a personal holder. `not_applicable` units are listed below the table. Full provisions, holder words, Korean text and reservations are in `extension.jsonl`.
+
+{verdict_table()}
+
+`not_applicable` ({cnt.get("not_applicable", 0)}): {na_list()}.
+
+## 5. The cases that matter most
+
+### 5.1 Holder findings already reviewed
+
+**11① (equality).** 1문 "모든 국민은 법 앞에 평등하다" and 2문 "누구든지 … 차별을 받지 아니한다" use two holders in one paragraph. ICCPR 26 has both halves in one article with one holder: "모든 사람은 법 앞에 평등하고 … 법률은 모든 차별을 금지하고 … 모든 사람에게 보장한다". Verdicts: 1문 `treaty_extends`, 2문 `treaty_same_class`. Read as written, the Constitution gives a non-national the discrimination ban of the 2문 but not the equality clause of the 1문; ICCPR 26 gives both. CERD 1(2) leaves citizen / non-citizen distinctions outside that convention, so the extension rests on ICCPR 26 and 2(1).
+
+**12① (bodily liberty).** 1문 모든 국민, 2문 누구든지. ICCPR 9(1) is "모든 사람은 신체의 자유와 안전에 대한 권리를 가진다. 누구든지 자의적으로 체포되거나 구금되지 않는다. 어느 누구도 …": one class throughout. 1문 `treaty_extends`, 2문 `treaty_same_class`.
+
+**12② (torture, self-incrimination).** Written for 모든 국민, between 12① 2문 and 12④ which say 누구든지. Both limbs have a universal twin: ICCPR 7 "어느 누구도 고문 … 받지 않는다" (non-derogable, art. 4(2)), CAT 2(1) for any territory under jurisdiction, ICCPR 14(3)(g) for everyone facing a criminal charge. `treaty_extends`. No reservation touches these articles. This is the clearest case in the chapter.
+
+**12④ (counsel).** 본문 is for 누구든지 arrested or detained; `treaty_same_class` on nationality. The text of the Constitution is earlier in time than ICCPR 14(3), which ties counsel to the criminal charge; CPED 17(2)(d) and CRC 37(d) cover every deprivation of liberty. 단서 (state-assigned counsel) is written for 형사피고인. The treaty holders are wider along that line: CRC 40(2)(b)(ii) names "형사피의자 또는 형사피고인인 모든 아동", ICCPR 14(3)(d) names everyone facing a criminal charge, with free counsel where justice requires and means are lacking. `treaty_extends (partial)`: certain for children, open for adults before indictment. As directed, the 형사피고인 / arrested-or-detained suspect alignment is left to the term-relation layer; this run only records the treaty wording.
+
+**27④ against 28 (presumption of innocence).** 27④ names 형사피고인; 28 of the same text names 형사피의자 또는 형사피고인. The cached Korean text of ICCPR 14(2) reads "모든 형사피의자 및 형사피고인은 법률에 따라 유죄가 입증될 때까지 무죄로 추정받을 권리를 가진다", and CRC 40(2)(b)(i) reads "형사피의자 또는 형사피고인인 모든 아동 … 무죄로 추정받는다". `treaty_extends`: the treaty wording carries the wider of the two classes the Constitution itself uses. This rests on the corrected Korean translation (see section 2); the end point also differs (확정 against 입증).
+
+**39 (defence duty against protection).** 39① lays the duty on 모든 국민, 39② protects 누구든지. No treaty lays a defence duty on anyone; the treaties only bound it (ICCPR 8(3)(c)(ii), ILO C29 2(2)(a), CRC-OPAC 2). Both `no_counterpart`. The pair needs no treaty to be read: the duty is tied to nationality, the protection follows whoever performed the service.
+
+### 5.2 Further cases
+
+**29① with 국가배상법 제7조.** The right to state compensation is written for 국민. The treaties give everyone a remedy for specific wrongs (ICCPR 2(3)(a), 9(5); CAT 14; CERD 6; CPED 24(4)) with no reciprocity condition. In the pinned corpus 국가배상법 제7조 applies the Act to a foreign victim only under a mutual guarantee, and 범죄피해자 보호법 제23조 has a similar rule for 제30조. Where the harm is torture or unlawful detention, the treaty clause and the reciprocity clause point in different directions. A candidate for the conflict review, not a finding of error.
+
+**21① and 33 (association) with the art. 22 reservation.** Expression and assembly extend through ICCPR 19 and 21. The general association clause, ICCPR 22, is reserved, and the cache shows no withdrawal. Trade-union association is carried without reservation by ICESCR 8(1)(a) and by ILO C87 (in force 2022-04-20). 33② gives the three labour rights only to officials named by statute; C87 arts. 2 and 9 leave only the armed forces and the police to national law. `treaty_extends (partial)` for 33②: the line there is public-official status, not nationality.
+
+**14 (residence and movement).** The treaty holder is wider than 국민 but is not everyone: "합법적으로 … 영역 내에 있는 모든 사람" for movement inside the country, everyone for leaving, and only one's own country for entry (ICCPR 12(1), (2), (4)). An extension module needs a lawful-presence status.
+
+**15 and 32① (occupation, work).** ICESCR 6(1) names 모든 사람. The duty is to recognise and take steps (art. 2(1)); art. 2(3) lets developing countries limit economic rights of non-nationals; Refugee Convention 17 grants wage-earning employment only at the level of the most favoured foreigners. The treaties extend the holder in words and at the same time accept work-permit rules for aliens.
+
+**23① (property).** No Covenant guarantees property. The cached treaties protect it for named classes only (CRPD 12(5), CERD 5(d)(v), Refugee Convention 13). `treaty_extends (partial)` is the weakest of the partial verdicts.
+
+**27⑤ and 28: the Constitution is the wider text.** 27⑤ gives every crime victim a voice at trial; the treaties give it to trafficking victims and child victims only (`treaty_narrower`). 28 compensates lawful detention that ends in acquittal; ICCPR 9(5) requires unlawfulness.
+
+## 6. Rights tied to nationality
+
+| Unit | Written holder | Treaty | Result |
+|---|---|---|---|
+| 24 선거권 | 모든 국민 | ICCPR 25 "모든 시민" | Same class. Art. 25 is the only ICCPR article written for citizens. |
+| 25 공무담임권 | 모든 국민 | ICCPR 25(c) "자국의 공직" | Same class. |
+| 13② (참정권 limb) | 모든 국민 | none | No counterpart; the rights it protects are citizens' rights. |
+| 14 (entry) | 모든 국민 | ICCPR 12(4) "자국" | Entry is tied to one's own country; the rest of art. 12 is not tied to nationality. |
+| 39① 국방의 의무 | 모든 국민 | none; limits only | A duty. No treaty widens the class that owes it. |
+| 32⑥ | 국가유공자 등 | none | Tied to service to the State, not to nationality as such. |
+| 26① 청원권 | 모든 국민 | none; ICCPR 25(a) for public affairs | No counterpart. Not tied to nationality by nature. |
+| 38 납세의 의무 | 모든 국민 | none; Refugee Convention 29 as a cap | A duty. Tax follows residence or source; the text still says 국민. |
+
+Other treaty-internal limits on the holder: ICCPR 13 (only aliens lawfully present), ICESCR 2(3) (developing countries), CERD 1(2) (citizen / non-citizen distinctions), the graded standards of the Refugee and Stateless Persons Conventions (as nationals; as the most favoured foreigners; as aliens generally).
+
+## 7. Open questions
+
+1. **Mechanism and rank.** 제6조① gives a treaty "국내법과 같은 효력". If that is the rank of a statute, a treaty cannot widen a constitutional right as such; the wider holder then exists at the level of statute. 제6조② is a constitutional hook, but only for 외국인. The extension module has to state which of the two it uses.
+2. **Who is 외국인.** Stateless persons and persons with several nationalities are not placed by the text of 제6조②.
+3. **Translation.** The verdicts rest on the Korean text, which is not authentic. Should holder words be checked against an authentic text before a clause enters the module? The cache has none.
+4. **Art. 22 reservation.** Its wording and scope are not in the cache, so the extension of association (21①, 33) cannot be closed.
+5. **Missing instruments.** The original CRC and CEDAW reservations and the CAT date for Korea are not in the cache.
+6. **Strength of the treaty clause.** "Everyone has the right" (ICCPR) and "States recognise the right of everyone and take steps" (ICESCR) are both recorded as `treaty_extends`. Should the module keep two strengths, as the base file does for State tasks?
+7. **Partial classes.** Children (CRC), persons with disabilities (CRPD), refugees and stateless persons each get rights regardless of nationality. Are these extensions of the holder, or separate status rights?
+8. **Duties.** 31②, 32②, 38, 39① are duties of 모든 국민. The treaties bound duties but lay none on persons. Proposed rule: a treaty never extends a duty.
+9. **Bilateral treaties.** Investment, tax, social-security and establishment treaties extend property, work and welfare rights to nationals of one State. They need a holder class "national of the other party", which this run did not build.
+10. **General international law.** 제6조① also names "일반적으로 승인된 국제법규". Customary rules are not in the cache and were not reviewed.
+11. **Status alignment.** 형사피고인 / 형사피의자 / 체포 또는 구속을 당한 자 / "범죄 혐의를 받는 사람" are four cuts of one procedure. They are to be aligned in the term-relation layer; 12④ 단서, 27③ 2문, 27④ and 28 depend on it.
+12. **Domestic reciprocity clauses.** 국가배상법 제7조 and 범죄피해자 보호법 제23조 against CAT 14 and ICCPR 2(3), 9(5): route to the candidate list.
+13. **37①.** Does "헌법에 열거되지 아니한" let a treaty right enter the catalogue, and for whom? Recorded as `unclear`.
+
+## 8. What a Lean extension module would assert (sketch, no file in this run)
+
+The base file (`KRConst/Base.lean`) keeps the literal reading: `art12_2 : ∀ a p, P.Citizen p → …`. It already has `IntlNorm`, `dulyConcludedTreaty`, `domesticEffect`, `art6_1`, and `art6_2 : ∀ a p, P.is p .foreigner → P.against a p → P.act a .belowInternationalStatus → ¬ P.conforms a`. An extension module would import it and change nothing in it.
+
+```lean
+-- KRConst/TreatyExtension.lean (sketch)
+/-- One reviewed treaty clause, as data. Generated from extension.jsonl
+    (verdict = treaty_extends, role = counterpart); serial and article in the doc comment. -/
+structure TreatyClause (P : Polity) where
+  norm     : P.IntlNorm                  -- the treaty
+  right    : Right P.Unenumerated        -- the right of the Constitution it is similar to
+  holder   : P.Person → Prop             -- everyone / lawfully present / child / suspect or defendant
+  reserved : Prop                        -- a reservation by Korea is in force for the clause
+  binding  : Bool                        -- "has the right" (true) or "recognise and take steps" (false)
+
+structure TreatyLayer (P : Polity) where
+  clause       : TreatyClause P → Prop                 -- the reviewed clauses
+  holdsByTreaty : P.Person → Right P.Unenumerated → Prop
+  grants : ∀ c, clause c → P.dulyConcludedTreaty c.norm → ¬ c.reserved →
+             ∀ p, c.holder p → holdsByTreaty p c.right
+  /-- bridge to 6②: denying a foreigner a right he holds by treaty is treatment below
+      the international status -/
+  below : ∀ a p r, P.is p .foreigner → holdsByTreaty p r → P.denies a p r →
+             P.act a .belowInternationalStatus
+```
+
+Assertions, each a theorem with `Constitution P` and `TreatyLayer P` as hypotheses:
+
+1. **The literal text stays as it is.** `HoldsExt p r := P.holds p r ∨ T.holdsByTreaty p r`. Every base theorem remains true; the source of a right stays visible.
+2. **The gap is real.** A model of `Constitution` in which a conforming act tortures a non-citizen exists (the base model can be extended by one foreign person). This proves that `art12_2` as written does not protect a non-national.
+3. **The treaty closes it.** With the ICCPR 7 clause in the layer and `below`, `art6_2` gives `¬ P.conforms a` for that act. No assumption on the rank of treaties is needed for foreigners; for stateless persons an extra premise is needed (open question 2).
+4. **No extension of political rights.** `∀ c, T.clause c → c.right = .vote ∨ c.right = .publicOffice → ∀ p, c.holder p → P.Citizen p` (ICCPR 25).
+5. **Reservations block.** The ICCPR 22 clause has `reserved`; nothing follows from it. `.organise` still follows from the ICESCR 8 and ILO C87 clauses.
+6. **Conditional holders.** `.residenceAndMovement` only under a lawful-presence premise; clauses of the CRC, CRPD and Refugee Convention only under `child`, `personWithDisability`, `refugee`. These predicates are parameters of the layer, since `Status` in the base file is a closed enumeration.
+7. **Status classes.** `art27_4` restated for a suspect or a defendant. The base file has no suspect status apart from `heldAsSuspectOrDefendant` (28); the alignment of open question 11 decides its form.
+8. **Duties are not extended.** The layer has no map into `Duty`.
+9. **Where the Constitution is wider** (27⑤, 28, 12④ 본문) the layer adds nothing; ICCPR 5(2) is the treaty-side statement that it also takes nothing away.
+
+## 9. Notes from memory (unverified; not used for any verdict)
+
+- The Constitutional Court is remembered as accepting foreigners as holders of rights that are "rights of the human being" and denying them "rights of the citizen" (for example 헌재 2001. 11. 29. 99헌마494; 헌재 2011. 9. 29. 2007헌마1083; 헌재 2012. 8. 23. 2008헌마430) - unverified.
+- 헌재 2018. 5. 31. 2014헌마346 is remembered as applying the right to counsel of 12④ 본문 to a person held in an airport waiting room under immigration law - unverified.
+- Treaties approved by the National Assembly are remembered as having the rank of statute in the Court's case law (for example 헌재 2001. 4. 26. 99헌가13) - unverified.
+- Korea's ICCPR art. 22 reservation is remembered as saying that the article applies in conformity with domestic laws including the Constitution - unverified.
+- Korea is remembered as still holding reservations to CRC 40(2)(b)(v) and CEDAW 16(1)(g) - unverified.
+- CAT is remembered as acceded to on 1995-01-09 and in force for Korea from 1995-02-08 - unverified (the cache has the gazette date 1995-02-08 only).
+- The English text of ICCPR 14(2) is remembered as "Everyone charged with a criminal offence", and of ILO C122 1(2)(c) as "national extraction" where the cached Korean says 국적 - unverified.
+- Human Rights Committee General Comments 15 (aliens), 27 (art. 12, "own country"), 32 (art. 14, military courts) and 35 (art. 9) are remembered as bearing on 14, 27② and 12 - unverified.
+
+## 10. Files and reproduction
+
+| File | Content |
+|---|---|
+| `treaties.tsv` | One row per cached treaty record used or checked ({sum(1 for t in treaties if t['cached'] == 'yes')} rows) and one per expected instrument not found ({sum(1 for t in treaties if t['cached'] == 'no')} rows). |
+| `rights.tsv` | {n_units} units of 제10조-제39조 with written holder, kind, summary, text and verdict. |
+| `extension.jsonl` | One record per unit: holder, verdict, `partial`, `extends_to`, `nationality_tied`, treaty provisions (treaty, serial, article, role, holder, `text_ko`, reservation, date for Korea), reason, `content_note`. |
+| `REVIEW.md` | This file. |
+| `manifest.json` | Inputs with sha256 (remote hashes computed on the main host), parameters, outputs. |
+| `code/` | `pull.py` (reads the selected records on the main host), `tdata.py` and `tverdicts.py` (the hand-written review data: rows, verdicts, cut markers), `build.py`, `mkreview.py`, `mkmanifest.py`. |
+
+To rebuild: run `pull.py <serials>` on the main host and save its output as `trty_sel.json`; then `python build.py <헌법.md> trty_sel.json <run dir>` and `python mkreview.py <run dir>`. `mkmanifest.py` also needs the two sha256 listings of the cache directories named in `manifest.json`. `build.py` stops if a cut marker is not found in the cached text, if a paragraph of 제10조-제39조 has no row, or if a unit has no verdict.
+"""
+
+open(os.path.join(RUN, "REVIEW.md"), "w", encoding="utf-8", newline="\n").write(TEXT)
+print("REVIEW.md", len(TEXT), "chars")

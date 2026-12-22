@@ -1,0 +1,947 @@
+{
+ "law": "L011434",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "정규과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A6.P1",
+   "gloss": "x 는 국립외교원의 외교관후보자 교육을 위한 정규과정"
+  },
+  {
+   "name": "둔다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A6.P1",
+   "gloss": "기관 x 가 과정 c 를 설치한다"
+  },
+  {
+   "name": "직무과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A6.P2",
+   "gloss": "x 는 공무원·주재관 등을 교육하기 위한 직무과정"
+  },
+  {
+   "name": "교육과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A6.P3",
+   "gloss": "x 는 외교 분야 교육을 위한 교육과정"
+  },
+  {
+   "name": "교육기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A6.P4",
+   "gloss": "과정 c 의 교육기간을 정한다"
+  },
+  {
+   "name": "종류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A6.P4",
+   "gloss": "과정 c 의 종류를 정한다"
+  },
+  {
+   "name": "정하다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011434.A6.P4",
+   "gloss": "주체 x 가 과정 c 의 사항 s 를 정한다"
+  },
+  {
+   "name": "위임정하다",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "정규과정의 교육기간",
+   "src": "L011434.A6.P4"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "교수요원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A5.P1",
+   "gloss": "x 는 교수요원"
+  },
+  {
+   "name": "전임교수요원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011434.A5.P1",
+   "gloss": "전임교수요원 (교수·부교수·조교수·경력교수)",
+   "params": [
+    "x"
+   ],
+   "def": "교수요원(x) ∧ 전임(x)"
+  },
+  {
+   "name": "비전임교수요원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011434.A5.P1",
+   "gloss": "전임교수요원이 아닌 교수요원",
+   "params": [
+    "x"
+   ],
+   "def": "교수요원(x) ∧ ¬전임(x)"
+  },
+  {
+   "name": "전임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A5.P1",
+   "gloss": "x 는 전임교수요원 지위에 있음"
+  },
+  {
+   "name": "경력교수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A5.P2",
+   "gloss": "x 는 경력교수"
+  },
+  {
+   "name": "외무공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A5.P2",
+   "gloss": "x 는 외무공무원"
+  },
+  {
+   "name": "전문성인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011434.A5.P2",
+   "phrase": "전문성이 인정되고",
+   "gloss": "x 의 전문성이 인정됨"
+  },
+  {
+   "name": "자질경력구비",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011434.A5.P2",
+   "phrase": "교수요원으로서의 자질과 경력을 갖춘",
+   "gloss": "x 가 교수요원으로서의 자질과 경력을 갖춤"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A5.P2",
+   "gloss": "사건 e: 행위자가 x 를 경력교수로 임명"
+  },
+  {
+   "name": "특정직공무원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011434.A5.P4",
+   "see": "L001719.A2.P2.I2",
+   "gloss": "국가공무원법 제2조제2항제2호 특정직공무원"
+  },
+  {
+   "name": "정년65세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A5.P4",
+   "gloss": "x 의 정년은 65세"
+  },
+  {
+   "name": "당연퇴직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A5.P5",
+   "gloss": "x 가 날짜 d 에 당연히 퇴직"
+  },
+  {
+   "name": "정년도달일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A5.P5",
+   "gloss": "x 의 정년에 이른 날 d"
+  },
+  {
+   "name": "교수요원자격기준",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L011434.A5.P6",
+   "instrument": "대통령령",
+   "what": "전임·비전임교수요원의 자격기준 및 전임교수요원 정원"
+  },
+  {
+   "name": "준용보수신분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A5.P7",
+   "gloss": "x 의 보수·연수·신분보장·징계·소청에 교육공무원법 및 교원지위법 준용"
+  },
+  {
+   "name": "임용절차",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L011434.A5.P7",
+   "instrument": "대통령령",
+   "what": "임용방법 및 임용절차"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A3.P1",
+   "gloss": "x 는 국립외교원이 수행하는 직무"
+  },
+  {
+   "name": "교육훈련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A3.P1.I1",
+   "gloss": "사건 e 에서 대상 y 에게 교육 및 훈련을 실시한다"
+  },
+  {
+   "name": "외교부소속공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A3.P1.I1",
+   "gloss": "x 는 외교부 소속 공무원(외교관후보자 포함)"
+  },
+  {
+   "name": "외교정책연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A3.P1.I2",
+   "gloss": "x 는 국가 외교정책 및 전략에 관한 연구·분석·개발 과제"
+  },
+  {
+   "name": "공공기관임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A3.P1.I3",
+   "gloss": "x 는 공공기관의 임직원"
+  },
+  {
+   "name": "일반인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A3.P1.I3",
+   "gloss": "x 는 일반인"
+  },
+  {
+   "name": "외교부장관필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011434.A3.P1.I4",
+   "phrase": "필요하다고 인정하는",
+   "gloss": "외교부장관이 필요하다고 인정하는 사항"
+  },
+  {
+   "name": "자율성보장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A3.P2",
+   "gloss": "x 는 직무 수행에서 자율성이 보장되는 상태"
+  },
+  {
+   "name": "공동수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A3.P3",
+   "gloss": "사건 e 는 국내외 연구기관과 공동으로 수행하는 외교 분야 연구·개발이다"
+  },
+  {
+   "name": "국내외연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A3.P3",
+   "gloss": "x 는 국내외 연구기관"
+  },
+  {
+   "name": "외교분야연구개발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A3.P3",
+   "gloss": "x 는 외교 분야에 관한 연구 및 개발"
+  },
+  {
+   "name": "목적규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A1",
+   "gloss": "x 는 이 법의 목적을 선언하는 조문"
+  },
+  {
+   "name": "국립외교원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434",
+   "gloss": "x 는 국립외교원이다"
+  },
+  {
+   "name": "외교부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434",
+   "gloss": "x 는 외교부장관이다"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434",
+   "gloss": "e 는 기관 x 를 설치하는 사건이다"
+  },
+  {
+   "name": "하부조직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A9.P1",
+   "gloss": "x 는 국립외교원에 둘 하부조직"
+  },
+  {
+   "name": "하부조직설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A9.P1",
+   "gloss": "사건 e 는 기관 x 가 하부조직을 두는 설치 행위"
+  },
+  {
+   "name": "하부조직사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011434.A9.P2",
+   "instrument": "대통령령",
+   "what": "하부조직의 설치·업무 및 운영 등에 필요한 사항"
+  },
+  {
+   "name": "부속기관설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A10.P1",
+   "gloss": "x 는 기관 e 에 부속기관 y 를 둘 수 있는 권한이 있다"
+  },
+  {
+   "name": "부속기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A10.P1",
+   "gloss": "x 는 국립외교원의 부속기관"
+  },
+  {
+   "name": "부속기관명칭조직위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "부속기관의 명칭과 조직, 그 밖에 필요한 사항",
+   "src": "L011434.A10.P2"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "직무수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A11.P1",
+   "gloss": "x 가 이 법에 따른 직무를 수행하는 상태"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434.A11.P1",
+   "gloss": "x 가 직무 수행을 위하여 필요한 경우에 해당하는 상황"
+  },
+  {
+   "name": "협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A11.P1",
+   "gloss": "e 는 관계 기관의 장에게 교육 및 훈련 등에 필요한 자료 제공 등의 협조를 요청하는 사건"
+  },
+  {
+   "name": "협조요청수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A11.P2",
+   "gloss": "y 가 사건 e 의 협조 요청을 받음"
+  },
+  {
+   "name": "정당사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L011434.A11.P2",
+   "gloss": "정당한 사유가 존재함"
+  },
+  {
+   "name": "응함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434.A11.P2",
+   "gloss": "y 가 사건 e 의 요청에 응하는 사건"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "교육부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011434",
+   "gloss": "x 는 교육부장관"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434",
+   "gloss": "사건 e 가 인가 행위이고 대상이 개체 y"
+  },
+  {
+   "name": "대학원대학",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000899.A30",
+   "see": "L000899.A30",
+   "gloss": "x 는 고등교육법 제30조의 대학원대학"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011434",
+   "gloss": "사건 s 가 설립 행위이고 대상이 개체 y"
+  },
+  {
+   "name": "고등교육법규율",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "고등교육법 및 부속법령",
+   "what": "대학원대학의 입학자격·교원·이수과정·학위수여",
+   "src": "L011434.A8.P2"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "⊤",
+   "act": "정규과정(c) ∧ 둔다(x,c)",
+   "tgt": "정규과정",
+   "tgt_class": "act",
+   "obj": "정규과정",
+   "obj_class": "act",
+   "note": "외교관후보자 교육 목적 정규과정 설치",
+   "id": "A6.N1",
+   "src": "L011434.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "⊤",
+   "act": "직무과정(c) ∧ 둔다(x,c)",
+   "tgt": "직무과정",
+   "tgt_class": "act",
+   "obj": "직무과정",
+   "obj_class": "act",
+   "id": "A6.N2",
+   "src": "L011434.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "⊤",
+   "act": "교육과정(c) ∧ 둔다(x,c)",
+   "tgt": "교육과정",
+   "tgt_class": "act",
+   "obj": "교육과정",
+   "obj_class": "act",
+   "id": "A6.N3",
+   "src": "L011434.A6.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "정규과정(c)",
+   "act": "∃ p. 교육기간(c,p) ∧ 위임정하다(p,c)",
+   "tgt": "교육기간",
+   "tgt_class": "record",
+   "obj": "정규과정",
+   "obj_class": "act",
+   "note": "대통령령으로 정하는 기간",
+   "id": "A6.N4",
+   "src": "L011434.A6.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "직무과정(c)",
+   "act": "정하다(x,c,종류) ∧ 정하다(x,c,교육기간)",
+   "tgt": "교육기간",
+   "tgt_class": "record",
+   "obj": "직무과정",
+   "obj_class": "act",
+   "note": "병렬 2/2: 제3항 교육과정은 원장이 정함 (별도 norm으로 처리 가능)",
+   "id": "A6.N5",
+   "src": "L011434.A6.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 교수요원(y) ∧ 전임교수요원(y)",
+   "tgt": "교수요원",
+   "tgt_class": "body",
+   "obj": "교수요원",
+   "obj_class": "body",
+   "alt": "∃ e y. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 비전임교수요원(y)",
+   "note": "대통령령에 따른 두기; 비전임은 필요한 경우 둘 수 있음",
+   "id": "A5.N1",
+   "src": "L011434.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "전문성인정(y) ∧ 자질경력구비(y) ∧ 외무공무원(y)",
+   "act": "임명(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 경력교수(y)",
+   "tgt": "외무공무원",
+   "tgt_class": "person",
+   "obj": "경력교수",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "대통령령으로 정하는 바에 따라",
+   "id": "A5.N2",
+   "src": "L011434.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 노력(e) ∧ 행위자(e,x) ∧ 대상(e,교수요원)",
+   "tgt": "교수요원 지위 향상 및 처우 개선",
+   "tgt_class": "person",
+   "obj": "교수요원",
+   "obj_class": "body",
+   "note": "우수한 교수요원 확보 목적",
+   "id": "A5.N3",
+   "src": "L011434.A5.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "전임교수요원(x) ∧ ¬경력교수(x)",
+   "cond": "⊤",
+   "act": "특정직공무원(x)",
+   "tgt": "특정직공무원",
+   "tgt_class": "person",
+   "obj": "전임교수요원",
+   "obj_class": "body",
+   "id": "A5.N4",
+   "src": "L011434.A5.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "전임교수요원(x) ∧ ¬경력교수(x)",
+   "cond": "⊤",
+   "act": "정년65세(x)",
+   "tgt": "정년",
+   "tgt_class": "right",
+   "obj": "전임교수요원",
+   "obj_class": "body",
+   "id": "A5.N5",
+   "src": "L011434.A5.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "전임교수요원(x) ∧ ¬경력교수(x)",
+   "cond": "정년도달일(x,d)",
+   "act": "당연퇴직(x,d)",
+   "tgt": "퇴직",
+   "tgt_class": "act",
+   "obj": "전임교수요원",
+   "obj_class": "body",
+   "note": "1~6월 도달→6월 30일, 7~12월 도달→12월 31일",
+   "id": "A5.N6",
+   "src": "L011434.A5.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "외교부소속공무원(y)",
+   "act": "∃ e. 교육훈련(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,y)",
+   "tgt": "외교부 소속 공무원에 대한 교육 및 훈련",
+   "tgt_class": "person",
+   "obj": "직무",
+   "obj_class": "act",
+   "note": "직무 수행 권한(직무 목록 근거)",
+   "id": "A3.N1",
+   "src": "L011434.A3.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "외교정책연구(e)",
+   "act": "∃ e. 행위자(e,x) ∧ 대상(e,외교정책연구)",
+   "tgt": "국가 외교정책 및 전략 연구·분석·개발",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "id": "A3.N2",
+   "src": "L011434.A3.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "공공기관임직원(y) ∨ 일반인(y)",
+   "act": "∃ e. 교육훈련(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,y)",
+   "tgt": "공무원·공공기관 임직원·일반인·외국인에 대한 교육 및 훈련",
+   "tgt_class": "person",
+   "obj": "직무",
+   "obj_class": "act",
+   "id": "A3.N3",
+   "src": "L011434.A3.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "외교부장관필요인정(e)",
+   "act": "∃ e. 행위자(e,x) ∧ 대상(e,e)",
+   "tgt": "외교부장관이 필요하다고 인정하는 사항",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "id": "A3.N4",
+   "src": "L011434.A3.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "직무(x)",
+   "act": "자율성보장(x)",
+   "tgt": "직무 수행의 자율성",
+   "tgt_class": "right",
+   "obj": "직무",
+   "obj_class": "act",
+   "note": "제1항제1호부터 제3호까지의 직무에 한정",
+   "id": "A3.N5",
+   "src": "L011434.A3.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "외교분야연구개발(e)",
+   "act": "∃ e. 공동수행(e) ∧ 행위자(e,x) ∧ 상대방(e,국내외연구기관) ∧ 대상(e,외교분야연구개발)",
+   "tgt": "외교 분야 연구 및 개발",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "국내외 연구기관과의 공동 수행",
+   "id": "A3.N6",
+   "src": "L011434.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적규정(x)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "국립외교원",
+   "obj_class": "body",
+   "note": "목적 선언이므로 규범이 아니라 declaration 으로만 표시한다",
+   "id": "A1.N1",
+   "src": "L011434.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e y. 설치(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 국립외교원(y)",
+   "tgt": "국립외교원",
+   "tgt_class": "body",
+   "obj": "국립외교원",
+   "obj_class": "body",
+   "note": "소속 관계는 act 에 별도 술어로 쓰지 않음",
+   "id": "A2.N1",
+   "src": "L011434.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 하부조직설치(e) ∧ 행위자(e,x) ∧ 대상(e,h)",
+   "tgt": "하부조직",
+   "tgt_class": "body",
+   "obj": "국립외교원",
+   "obj_class": "body",
+   "note": "대통령령으로 정하는 바에 따라 — 설치 방식은 위임되어 있음",
+   "id": "A9.N1",
+   "src": "L011434.A9.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "⊤",
+   "act": "부속기관(y) ∧ 부속기관설치(x,y)",
+   "tgt": "부속기관",
+   "tgt_class": "body",
+   "obj": "부속기관",
+   "obj_class": "body",
+   "note": "필요 시 — 필요성 판단 불확정",
+   "id": "A10.N1",
+   "src": "L011434.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "원장(x)",
+   "cond": "직무수행(x) ∧ 필요(x)",
+   "act": "∃ e c. 협조요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "관계 기관의 장",
+   "obj_class": "body",
+   "note": "상대방 y 는 관계 기관의 장으로 암묵적으로 한정됨; 원장 정의는 L011434.A4.P1 참조",
+   "id": "A11.N1",
+   "src": "L011434.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "기관(y)",
+   "cond": "∃ x. 협조요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 협조요청수령(e,y) ∧ ¬ 정당사유(y)",
+   "act": "∃ f. 응함(f,y) ∧ 대상(f,e)",
+   "tgt": "협조 요청",
+   "tgt_class": "proceeding",
+   "obj": "관계 기관의 장",
+   "obj_class": "body",
+   "note": "제1항 요청을 받은 관계 기관의 장으로 한정; 기관(y) 은 관계 기관의 장을 기관 술어로 근사",
+   "id": "A11.N2",
+   "src": "L011434.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국립외교원(x)",
+   "cond": "∃ g. 교육부장관(g) ∧ 인가(e,y) ∧ 행위자(e,g) ∧ 상대방(e,x)",
+   "act": "∃ s. 설립(s,y) ∧ 행위자(s,x) ∧ 대상(s,y) ∧ 대학원대학(y)",
+   "tgt": "대학원대학",
+   "tgt_class": "body",
+   "obj": "대학원대학",
+   "obj_class": "body",
+   "note": "교육부장관의 인가를 받아 설립할 수 있음",
+   "id": "A8.N1",
+   "src": "L011434.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "l"
+   ],
+   "subject": "대학원대학(y)",
+   "cond": "∃ s. 설립(s,y)",
+   "act": "고등교육법규율(y,l)",
+   "tgt": "입학자격·교원·이수과정·학위수여",
+   "tgt_class": "rule",
+   "obj": "고등교육법",
+   "obj_class": "rule",
+   "note": "고등교육법 및 그 부속법령에 따름",
+   "id": "A8.N2",
+   "src": "L011434.A8.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L011434.A8.P2",
+   "src": "L011434.A8.P2",
+   "as": "원장",
+   "who": "∃ b. 총장(b) ∧ 행위자(b,b)",
+   "scope": {
+    "uids": [
+     "L011434.A8.P2"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

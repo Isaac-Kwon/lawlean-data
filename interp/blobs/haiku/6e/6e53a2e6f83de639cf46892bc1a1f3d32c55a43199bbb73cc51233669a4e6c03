@@ -1,0 +1,2302 @@
+{
+ "law": "L013720",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "한국고용노동교육원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A2",
+   "gloss": "x 는 한국고용노동교육원(이하 교육원)"
+  },
+  {
+   "name": "법인격부여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A2",
+   "gloss": "x 는 법인격을 가지도록 정해진 대상"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "출연",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L013720.A14.P1",
+   "gloss": "사건 e 로 개체 x 가 개체 y 를 위하여 재원을 출연한다 (출연: 예산에서 교부)"
+  },
+  {
+   "name": "경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A14.P1",
+   "gloss": "x 는 교육원의 설립ㆍ운영에 드는 경비이다"
+  },
+  {
+   "name": "교육원운영경비",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "교육원(y) ∧ 경비(x) ∧ 설립운영비용(x,y)",
+   "src": "L013720.A14.P1",
+   "gloss": "x 는 교육원 y 의 설립ㆍ운영에 드는 경비"
+  },
+  {
+   "name": "설립운영비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A14.P1",
+   "gloss": "x 는 교육원 y 의 설립ㆍ운영에 드는 비용"
+  },
+  {
+   "name": "교육원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L013720.A2",
+   "see": "L013720.A2",
+   "gloss": "교육원 (한국고용노동교육원)"
+  },
+  {
+   "name": "예산범위",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "예산의 범위에서",
+   "src": "L013720.A14.P1",
+   "gloss": "사건 e 의 금액이 예산의 범위 안에 있다는 불확정 제약"
+  },
+  {
+   "name": "출연금지급사용",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "출연금의 지급ㆍ사용 등에 필요한 사항",
+   "src": "L013720.A14.P2",
+   "gloss": "출연금의 지급ㆍ사용 등에 필요한 사항 (대통령령 위임)"
+  },
+  {
+   "name": "출연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A14.P1",
+   "gloss": "x 는 정부가 교육원에 출연하는 금전"
+  },
+  {
+   "name": "감사원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A97",
+   "gloss": "x 는 감사원"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "사원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사단·회사 y 의 사원"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A17.P1",
+   "gloss": "x 는 사업계획서"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A17.P1",
+   "gloss": "x 는 예산서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A17.P1",
+   "gloss": "사건 e 에서 행위자가 대상을 작성"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A17.P1",
+   "gloss": "사건 e 에서 대상(사업계획서·예산서·변경)을 승인"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A17.P1",
+   "gloss": "사건 e 에서 사업계획서·예산서를 변경"
+  },
+  {
+   "name": "사업연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A17.P1",
+   "gloss": "x 는 매 사업연도(사업연도 단위)"
+  },
+  {
+   "name": "고용노동부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A17.P1",
+   "gloss": "x 는 고용노동부장관"
+  },
+  {
+   "name": "결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A17.P2",
+   "gloss": "x 는 세입·세출 결산서"
+  },
+  {
+   "name": "회계감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A17.P2",
+   "gloss": "사건 e 에서 대상(결산서)에 대해 회계감사를 받음"
+  },
+  {
+   "name": "회계법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A17.P2",
+   "gloss": "x 는 「공인회계사법」 제23조에 따라 설립된 회계법인"
+  },
+  {
+   "name": "공인회계사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A17.P2",
+   "gloss": "x 는 공인회계사"
+  },
+  {
+   "name": "선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A17.P2",
+   "gloss": "사건 e 에서 행위자가 회계감사인(공인회계사·회계법인)을 선정"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A17.P2",
+   "gloss": "사건 e 에서 대상(결산서·회계감사 결과)을 상대방에게 제출"
+  },
+  {
+   "name": "회계연도종료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A17.P2",
+   "gloss": "사건 a 가 회계연도 종료"
+  },
+  {
+   "name": "이내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "2개월 이내에",
+   "src": "L013720.A17.P2",
+   "gloss": "사건 a 로부터 사건 e 까지 2개월 이내"
+  },
+  {
+   "name": "사업연도마다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A17.P2",
+   "gloss": "x 는 사업연도마다 (주기)"
+  },
+  {
+   "name": "감사원규칙",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "감사원규칙",
+   "what": "회계감사인 선정 방법",
+   "src": "L013720.A17.P2"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A1",
+   "gloss": "c 는 개체 y 를 설립하는 행위 사건 e 의 대상"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A3.P1",
+   "gloss": "x 는 교육원으로 성립한다"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "주된사무소소재지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A4.P1",
+   "gloss": "x 는 교육원의 주된 사무소의 소재지"
+  },
+  {
+   "name": "정관정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A4.P1",
+   "gloss": "x 는 정관으로 정해진 것"
+  },
+  {
+   "name": "분사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A4.P2",
+   "gloss": "x 는 분사무소"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L013720.A4.P2",
+   "gloss": "x 에 대해 분사무소 설치가 필요한 경우"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "정관포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A5.P1",
+   "gloss": "c 는 교육원 x 의 정관에 포함되어야 하는 사항"
+  },
+  {
+   "name": "정관변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A5.P2",
+   "gloss": "e 는 교육원 x 가 정관을 변경하려는 경우의 사건"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A5.P2",
+   "gloss": "e 는 고용노동부장관 y 의 인가 사건"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1",
+   "gloss": "x 는 교육원이 수행하는 사업"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A6.P1",
+   "gloss": "e 는 주체 x 가 사업을 수행하는 행위"
+  },
+  {
+   "name": "고용노동교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I1",
+   "gloss": "x 는 고용노동교육"
+  },
+  {
+   "name": "직무교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I2",
+   "gloss": "x 는 고용노동 관련업무 종사자에 대한 직무교육"
+  },
+  {
+   "name": "노동인권교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I3",
+   "gloss": "x 는 노동인권 및 노동자 권리보호 관련 교육"
+  },
+  {
+   "name": "사업지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I4",
+   "gloss": "x 는 교육원 외의 자가 수행하는 고용노동교육 사업에 대한 지원"
+  },
+  {
+   "name": "프로그램연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I5",
+   "gloss": "x 는 고용노동교육 프로그램 연구개발·보급 및 관리"
+  },
+  {
+   "name": "전문가양성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I6",
+   "gloss": "x 는 고용노동 분야 전문가의 양성 및 관리"
+  },
+  {
+   "name": "홍보상담",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I7",
+   "gloss": "x 는 고용노동교육 관련 홍보 및 상담"
+  },
+  {
+   "name": "자료발간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I8",
+   "gloss": "x 는 국내외 고용노동교육 관련 자료수집·통계작성 및 간행물 발간"
+  },
+  {
+   "name": "국제협력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I9",
+   "gloss": "x 는 고용노동교육 관련 국제협력"
+  },
+  {
+   "name": "부대사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I10",
+   "gloss": "x 는 제1호부터 제9호까지의 사업 관련 부대사업"
+  },
+  {
+   "name": "위탁사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P1.I11",
+   "gloss": "x 는 고용노동부장관 등이 필요하다고 인정하여 위탁하는 사업"
+  },
+  {
+   "name": "실비부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A6.P2",
+   "gloss": "e 는 수혜자에게 실비를 부담하게 하는 행위"
+  },
+  {
+   "name": "수혜자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A6.P2",
+   "gloss": "x 는 교육원 사업의 수혜자"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A7.P1",
+   "gloss": "x 는 교육원의 임원"
+  },
+  {
+   "name": "원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A7.P1",
+   "gloss": "x 는 교육원의 원장"
+  },
+  {
+   "name": "부원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A7.P1",
+   "gloss": "x 는 교육원의 부원장"
+  },
+  {
+   "name": "비상임임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A7.P2",
+   "gloss": "x 는 비상임으로 하는 임원"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A7.P3",
+   "gloss": "사건 e 에서 행위자가 상대방을 임명한다"
+  },
+  {
+   "name": "복수추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A7.P3",
+   "gloss": "x 를 임원추천위원회가 복수로 추천한 사실"
+  },
+  {
+   "name": "임면절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "법률",
+   "what": "공공기관의 운영에 관한 법률 제26조제2항부터 제4항까지의 임면 절차",
+   "src": "L013720.A7.P4"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A7.P5",
+   "gloss": "사람 x 의 임기가 y 년이다"
+  },
+  {
+   "name": "연임가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A7.P5",
+   "gloss": "x 는 1년 단위로 연임할 수 있다"
+  },
+  {
+   "name": "공공기관임원추천위원회",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010375.A29",
+   "src": "L013720.A7.P3",
+   "gloss": "x 는 공공기관의 운영에 관한 법률 제29조의 임원추천위원회"
+  },
+  {
+   "name": "교육원임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A9",
+   "gloss": "x 는 한국고용노동교육원의 임원"
+  },
+  {
+   "name": "공공기관임원결격",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L013720.A9",
+   "see": "L010375.A34.P1",
+   "gloss": "x 는 공공기관의 운영에 관한 법률 제34조제1항 각 호에 해당하는 사람"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A10.P1",
+   "gloss": "x 는 교육원의 직원"
+  },
+  {
+   "name": "직무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A10.P1",
+   "gloss": "x 의 직무가 사건/업무 e 에 해당"
+  },
+  {
+   "name": "영리업무",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "영리를 목적으로 하는 업무",
+   "src": "L013720.A10.P1",
+   "gloss": "x 는 영리를 목적으로 하는 업무"
+  },
+  {
+   "name": "종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A10.P1",
+   "gloss": "x 가 업무 y 에 종사한다"
+  },
+  {
+   "name": "비영리업무",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "비영리 목적의 업무",
+   "src": "L013720.A10.P2",
+   "gloss": "x 는 비영리 목적의 업무"
+  },
+  {
+   "name": "임명권자허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A10.P2",
+   "gloss": "x 가 임명권자로부터 허가를 받았다"
+  },
+  {
+   "name": "원장허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A10.P2",
+   "gloss": "x 가 원장의 허가를 받았다"
+  },
+  {
+   "name": "겸직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A10.P2",
+   "gloss": "x 가 업무 y 를 겸한다"
+  },
+  {
+   "name": "임면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A11",
+   "gloss": "x 가 y 를 임면(임명 또는 면직)한다"
+  },
+  {
+   "name": "교육원원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A11",
+   "gloss": "x 는 교육원의 원장이다"
+  },
+  {
+   "name": "정관방식",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L013720.A11",
+   "instrument": "정관",
+   "what": "직원 임면의 구체적 방식 (정관으로 정하는 바)"
+  },
+  {
+   "name": "이사회두다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A12.P1",
+   "gloss": "x 는 교육원이 두는 이사회"
+  },
+  {
+   "name": "심의의결사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A12.P1",
+   "gloss": "c 는 이사회가 심의·의결하는 공공기관운영법 제17조제1항 각 호의 사항"
+  },
+  {
+   "name": "이사회구성원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A12.P2",
+   "gloss": "y 는 이사회 x 의 구성원인 이사 (원장·부원장 포함)"
+  },
+  {
+   "name": "이사회의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A12.P3",
+   "gloss": "y 는 이사회 x 의 의장"
+  },
+  {
+   "name": "재적이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A12.P4",
+   "gloss": "y 는 이사회 x 의 재적이사"
+  },
+  {
+   "name": "소집요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A12.P4",
+   "gloss": "y 가 이사회 x 의 소집을 요구함"
+  },
+  {
+   "name": "찬성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A12.P4",
+   "gloss": "y 가 이사회 x 의 의결 안건에 찬성함"
+  },
+  {
+   "name": "출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A12.P5",
+   "gloss": "y 가 이사회 x 에 출석함"
+  },
+  {
+   "name": "의견진술",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A12.P5",
+   "gloss": "c 는 감사 x 가 이사회에서 진술하는 의견"
+  },
+  {
+   "name": "재적이사3분의1이상",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "재적이사 3분의 1 이상",
+   "src": "L013720.A12.P4",
+   "gloss": "y 가 재적이사 3분의 1 이상의 요구 집단인지"
+  },
+  {
+   "name": "재적이사과반수",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "재적이사 과반수",
+   "src": "L013720.A12.P4",
+   "gloss": "y 가 재적이사 과반수 찬성 집단인지"
+  },
+  {
+   "name": "설립운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720",
+   "gloss": "c 는 교육원 x 의 설립ㆍ운영 재원 수단을 나타내는 사건"
+  },
+  {
+   "name": "수입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720",
+   "gloss": "x 는 그 밖의 수입금이다"
+  },
+  {
+   "name": "교육원설립운영필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013720.A15",
+   "gloss": "x 는 교육원의 설립ㆍ운영을 위하여 필요한 때에 해당한다",
+   "phrase": "필요할 때에는"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011361",
+   "gloss": "x 는 국유재산 (국유재산특례제한법상 정의)",
+   "see": "L011361"
+  },
+  {
+   "name": "무상양여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A15",
+   "gloss": "e 는 국유재산 c 를 무상으로 양여하는 행위"
+  },
+  {
+   "name": "무상대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A15",
+   "gloss": "e 는 국유재산 c 를 무상으로 대부하는 행위"
+  },
+  {
+   "name": "사용수익허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A15",
+   "gloss": "e 는 국유재산 c 를 사용ㆍ수익하게 하는 행위"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A16",
+   "gloss": "x 는 정부의 회계연도"
+  },
+  {
+   "name": "따르다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A16",
+   "gloss": "x 는 y 에 따른다"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "지도감독",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A18.P1",
+   "gloss": "x 는 교육원을 지도·감독하는 대상(고용노동부장관)"
+  },
+  {
+   "name": "보고대상사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A18.P2",
+   "gloss": "c 는 교육원이 보고해야 할 업무·회계·재산에 관한 사항"
+  },
+  {
+   "name": "장부서류물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A18.P2",
+   "gloss": "x 는 교육원의 장부·서류 또는 그 밖의 물건"
+  },
+  {
+   "name": "검사권한공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A18.P2",
+   "gloss": "y 는 x 가 검사하게 한 소속 공무원"
+  },
+  {
+   "name": "권한증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A18.P3",
+   "gloss": "x 는 검사 공무원의 권한을 표시하는 증표"
+  },
+  {
+   "name": "위법부당사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A18.P4",
+   "gloss": "x 는 보고·검사에서 확인된 위법 또는 부당한 사실"
+  },
+  {
+   "name": "시정요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A18.P4",
+   "gloss": "e 는 교육원에 대한 시정 요구 사건"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A18.P4",
+   "gloss": "e 는 필요한 조치를 명하는 사건"
+  },
+  {
+   "name": "임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A20",
+   "gloss": "x 는 교육원의 임직원 또는 임직원이었던 사람"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A20",
+   "gloss": "정보 i 를 사람 x 가 직무상 알게 됨"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A20",
+   "gloss": "i 는 비밀 (직무상 알게 된 정보)"
+  },
+  {
+   "name": "누설",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L013720.A20",
+   "gloss": "사건 e 에서 x 가 비밀 i 를 제3자 y 에게 누설함"
+  },
+  {
+   "name": "유사명칭",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013720.A21",
+   "gloss": "c 는 한국고용노동교육원 명칭과 유사한 명칭이다",
+   "phrase": "이와 유사한 명칭"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A21",
+   "gloss": "x 가 명칭 c 를 사용하는 사건이 있다"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "재단법인규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 민법 중 재단법인에 관한 규정"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A22",
+   "gloss": "규정 r 을 교육원 x 에 관하여 필요한 읽기 변경을 붙여 적용한다"
+  },
+  {
+   "name": "다른규정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A22",
+   "gloss": "y 는 이 법과 「공공기관의 운영에 관한 법률」에서 정하는 사항(예외 근거)"
+  },
+  {
+   "name": "교육원임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A23",
+   "gloss": "x 는 한국고용노동교육원의 임직원"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P1",
+   "gloss": "x 가 교육원 y 를 대표한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P1",
+   "gloss": "x 가 교육원의 업무 y 를 총괄한다"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P1",
+   "gloss": "x 가 소속 직원 y 를 지휘ㆍ감독한다"
+  },
+  {
+   "name": "부득이부재",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013720.A8.P2",
+   "phrase": "부득이한 사유로 그 직무를 수행할 수 없을 때"
+  },
+  {
+   "name": "대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P2",
+   "gloss": "x 가 직무 y 를 대행한다"
+  },
+  {
+   "name": "정관임원",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013720.A8.P2",
+   "instrument": "정관",
+   "what": "정관으로 정하는 임원"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P3",
+   "gloss": "x 가 안건 y 를 심의한다"
+  },
+  {
+   "name": "의결참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P3",
+   "gloss": "x 가 안건 y 의 의결에 참여한다"
+  },
+  {
+   "name": "사무집행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P3",
+   "gloss": "x 가 교육원의 사무 y 를 집행한다"
+  },
+  {
+   "name": "감사기준",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A32.P5",
+   "gloss": "운영위원회가 정한 감사기준"
+  },
+  {
+   "name": "감사업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P4",
+   "gloss": "x 가 교육원의 업무와 회계 y 를 감사한다"
+  },
+  {
+   "name": "의견제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A8.P4",
+   "gloss": "x 가 의견 y 를 이사회에 제출한다"
+  },
+  {
+   "name": "정관으로정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013720.A8.P2",
+   "instrument": "정관",
+   "what": "직무 대행 방법 및 대행자"
+  },
+  {
+   "name": "유사명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A21",
+   "gloss": "x 가 사건 a 로 한국고용노동교육원 또는 이와 유사한 명칭을 사용함"
+  },
+  {
+   "name": "교육원아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A21",
+   "gloss": "x 는 이 법에 따른 교육원이 아님"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A25.P1",
+   "gloss": "사건 e 로 x 에게 과태료를 부과함"
+  },
+  {
+   "name": "부과징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A25.P2",
+   "gloss": "사건 e 로 과태료를 부과ㆍ징수함"
+  },
+  {
+   "name": "과태료대통령령",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L013720.A25.P2",
+   "instrument": "대통령령",
+   "what": "과태료 부과ㆍ징수의 절차 등"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "비밀누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A24",
+   "gloss": "x 가 직무상 알게 된 비밀 i 를 누설한 사건이 있다"
+  },
+  {
+   "name": "징역2년이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A24",
+   "gloss": "x 에게 2년 이하의 징역을 부과하는 형벌 처분"
+  },
+  {
+   "name": "벌금2천만원이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A24",
+   "gloss": "x 에게 2천만원 이하의 벌금을 부과하는 형벌 처분"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "목적달성필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013720.A19.P1",
+   "phrase": "목적의 달성을 위하여 필요한 경우",
+   "gloss": "x 가 교육원 목적 달성을 위하여 필요한 경우"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A19.P1",
+   "gloss": "사건 e 에서 행위자가 대상 파견을 요청함"
+  },
+  {
+   "name": "파견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A19.P2",
+   "gloss": "사건 e 에서 행위자가 대상 직원을 파견함"
+  },
+  {
+   "name": "파견요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013720.A19.P2",
+   "gloss": "사건 e 가 기관 x 가 파견 요청을 받은 사건"
+  },
+  {
+   "name": "국가기관등의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A19.P1",
+   "gloss": "x 는 국가기관·지방자치단체·연구기관·공공단체 중 하나"
+  },
+  {
+   "name": "국가기관등의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013720.A19.P2",
+   "gloss": "x 는 국가기관 등의 장"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "한국고용노동교육원(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "법인격",
+   "tgt_class": "act",
+   "obj": "한국고용노동교육원",
+   "obj_class": "body",
+   "note": "법인 은 민법 제31조 정의어(L001706.A31)를 따른다; 법인이 되는 것 자체가 효력이므로 constitutive",
+   "id": "A2.N1",
+   "src": "L013720.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "교육원(y) ∧ 교육원운영경비(c,y)",
+   "act": "∃ e. 출연(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 예산범위(e,e)",
+   "tgt": "교육원 운영경비",
+   "tgt_class": "money",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "예산범위 는 사건 e 에 대한 불확정 제약; 출연 행위 자체의 허용 여부 규율",
+   "id": "A14.N1",
+   "src": "L013720.A14.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "교육원(x)",
+   "cond": "사업연도마다(i) ∧ 사업계획서(i) ∧ 예산서(i)",
+   "act": "∃ e2 b. 작성(e2,x) ∧ 대상(e2,b) ∧ 예산서(b) ∧ ∃ e. 승인(e,x) ∧ 행위자(e,고용노동부장관) ∧ 대상(e,i)",
+   "tgt": "사업계획서 및 예산서",
+   "tgt_class": "record",
+   "obj": "사업계획서",
+   "obj_class": "record",
+   "note": "대통령령 위임 부분은 skip 불가 — N1 의 작성 방식은 delegated 대통령령에 위임",
+   "id": "A17.N1",
+   "src": "L013720.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "교육원(x)",
+   "cond": "사업계획서(i) ∧ ∃ e0. 변경(e0,x) ∧ 대상(e0,i)",
+   "act": "∃ e. 승인(e) ∧ 행위자(e,고용노동부장관) ∧ 대상(e,i)",
+   "tgt": "변경된 사업계획서·예산서",
+   "tgt_class": "record",
+   "obj": "사업계획서",
+   "obj_class": "record",
+   "note": "변경하려는 경우에도 승인 — 원문 '또한 같다'",
+   "id": "A17.N2",
+   "src": "L013720.A17.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "교육원(x)",
+   "cond": "사업연도마다(i) ∧ 결산서(k)",
+   "act": "∃ a. 회계연도종료(a,i) ∧ ∃ e. 제출(e,x) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,고용노동부장관) ∧ 이내(a,e)",
+   "tgt": "세입·세출 결산서 및 회계감사 결과",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "alt": null,
+   "note": "회계감사 대상 결산서 작성 및 회계감사 받음 — 별도 norm 으로 분해하지 않고 slot 범위 내 제출 의무로 한정",
+   "id": "A17.N4",
+   "src": "L013720.A17.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "∃ b. 한국고용노동교육원(y) ∧ 대상(e,y)",
+   "act": "설립(e,y)",
+   "tgt": "한국고용노동교육원",
+   "tgt_class": "body",
+   "obj": "한국고용노동교육원",
+   "obj_class": "body",
+   "note": "목적 조항이므로 선언적 규정이며, 설립의 주체와 방식은 원문에 없음",
+   "id": "A1.N1",
+   "src": "L013720.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "설립등기(x) → 성립(x)",
+   "tgt": "설립등기",
+   "tgt_class": "record",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "성립은 설립등기를 함으로써 생긴다는 효력 요건",
+   "id": "A3.N1",
+   "src": "L013720.A3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 정관정함(x) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "tgt": "주된 사무소 소재지",
+   "tgt_class": "record",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A4.N1",
+   "src": "L013720.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "교육원(x)",
+   "cond": "필요한경우(x)",
+   "act": "∃ e. 승인(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,x) ∧ 분사무소(y)",
+   "tgt": "분사무소",
+   "tgt_class": "body",
+   "obj": "교육원",
+   "obj_class": "body",
+   "alt": "⊥",
+   "note": "승인 주체 고용노동부장관(y)은 암묵적 결속; 분사무소 설치는 승인을 받아 가능",
+   "id": "A4.N2",
+   "src": "L013720.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "목적",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N1",
+   "src": "L013720.A5.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "명칭",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N2",
+   "src": "L013720.A5.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "주된 사무소와 분사무소에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N3",
+   "src": "L013720.A5.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "사업 및 그 집행에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N4",
+   "src": "L013720.A5.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "재산 및 회계에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N5",
+   "src": "L013720.A5.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "임직원에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N6",
+   "src": "L013720.A5.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "이사회에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N7",
+   "src": "L013720.A5.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "정관의 변경에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N8",
+   "src": "L013720.A5.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "내부규정의 제정ㆍ개정 및 폐지에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N9",
+   "src": "L013720.A5.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "정관포함(x,c)",
+   "tgt": "공고에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N10",
+   "src": "L013720.A5.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "교육원(x)",
+   "cond": "∃ c. 정관변경(e,x)",
+   "act": "∃ y. 고용노동부장관(y) ∧ 인가(e,y)",
+   "tgt": "정관 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A5.N11",
+   "src": "L013720.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ (사업(e) ∨ 고용노동교육(e) ∨ 직무교육(e) ∨ 노동인권교육(e) ∨ 사업지원(e) ∨ 프로그램연구(e) ∨ 전문가양성(e) ∨ 홍보상담(e) ∨ 자료발간(e) ∨ 국제협력(e) ∨ 부대사업(e) ∨ 위탁사업(e))",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "제1호부터 제11호까지 각 호의 사업을 열거",
+   "id": "A6.N1",
+   "src": "L013720.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "교육원(x)",
+   "cond": "사업(i) ∧ 수행(e0,x) ∧ 대상(e0,i)",
+   "act": "∃ e. 실비부담(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 수혜자(y)",
+   "tgt": "실비",
+   "tgt_class": "money",
+   "obj": "실비",
+   "obj_class": "money",
+   "alt": "∃ e. 승인(e) ∧ 행위자(e,x) ∧ 상대방(e,고용노동부장관)",
+   "note": "고용노동부장관의 승인을 받아야 실비 부담 가능; 승인은 전제조건으로 처리",
+   "id": "A6.N2",
+   "src": "L013720.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "∃ a. 임원(a) ∧ 원장(a) ∧ 대상(a,x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "15명 이내의 이사·감사 1명 구성 부분은 vocab 상 임원 기호로 포괄",
+   "id": "A7.N1",
+   "src": "L013720.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육원(x)",
+   "cond": "임원(x) ∧ ¬원장(x) ∧ ¬부원장(x)",
+   "act": "비상임임원(x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L013720.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "고용노동부장관(x)",
+   "cond": "원장(y) ∧ 복수추천(y) ∧ 공공기관임원추천위원회(z)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "원장",
+   "tgt_class": "person",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A7.N3",
+   "src": "L013720.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육원(x)",
+   "cond": "부원장(y) ∨ 비상임이사(y) ∨ 감사(y)",
+   "act": "임면절차(y)",
+   "tgt": "임면",
+   "tgt_class": "proceeding",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "준용 대상은 공공기관의 운영에 관한 법률 제26조제2항~제4항",
+   "id": "A7.N4",
+   "src": "L013720.A7.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "임기(x,3)",
+   "tgt": "임기",
+   "tgt_class": "act",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A7.N5",
+   "src": "L013720.A7.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "부원장(x) ∨ 이사(x) ∨ 감사(x)",
+   "cond": "임기(x,2)",
+   "act": "연임가능(x)",
+   "tgt": "연임",
+   "tgt_class": "right",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "1년 단위 연임, 임기 2년",
+   "id": "A7.N6",
+   "src": "L013720.A7.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "공공기관임원결격(x)",
+   "act": "교육원임원(x)",
+   "tgt": "교육원 임원",
+   "tgt_class": "body",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "임원 취임(교육원임원(x)) 을 금지하는 결격 규정; 금지 대상은 임용 행위",
+   "id": "A9.N1",
+   "src": "L013720.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "교육원(x) ∧ (원장(x) ∨ 부원장(x) ∨ 직원(x))",
+   "cond": "⊤",
+   "act": "∃ u. 영리업무(u) ∧ 종사(x,u) ∧ ¬ 직무(x,u)",
+   "tgt": "영리 목적 업무",
+   "tgt_class": "act",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "subject 는 교육원 임직원 전체를 원장·부원장·직원으로 확장해 적음",
+   "id": "A10.N1",
+   "src": "L013720.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "원장(x) ∨ 부원장(x) ∨ 직원(x)",
+   "cond": "(원장(x) ∨ 부원장(x)) ∧ ∃ b. 임명권자허가(b,x) ∨ 직원(x) ∧ 원장허가(x)",
+   "act": "∃ u. 비영리업무(u) ∧ 겸직(x,u)",
+   "tgt": "비영리 목적 업무",
+   "tgt_class": "act",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "허가 조건 cond 는 원장·부원장 및 직원 각각의 허가 경로를 구분해 적음",
+   "id": "A10.N2",
+   "src": "L013720.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육원원장(x)",
+   "cond": "직원(y)",
+   "act": "임면(x,y) ∧ 정관방식(x,y)",
+   "tgt": "직원",
+   "tgt_class": "body",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "원장이 정관으로 정하는 바에 따라 직원을 임면함을 선언하는 규정; 임면의 구체 절차는 정관에 위임",
+   "id": "A11.N1",
+   "src": "L013720.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 이사회두다(b) ∧ 대상(b,x) ∧ ∀ c. 심의의결사항(c,b) → 내용(b,c)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "심의·의결 사항은 공공기관운영법 제17조제1항 각 호; 참조 확인 필요",
+   "id": "A12.N1",
+   "src": "L013720.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "이사회(b)",
+   "cond": "이사회두다(b)",
+   "act": "∀ y. 이사회구성원(y,b) ↔ (이사(y) ∧ (원장(y) ∨ 부원장(y)))",
+   "tgt": "이사",
+   "tgt_class": "person",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "부원장 술어 미선언; 이사 정의는 민법 L001706.A57 차용 후보",
+   "id": "A12.N2",
+   "src": "L013720.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "이사회(b)",
+   "cond": "이사회두다(b)",
+   "act": "∃ y. 이사회의장(y,b) ∧ 원장(y)",
+   "tgt": "의장",
+   "tgt_class": "person",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A12.N3",
+   "src": "L013720.A12.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "b",
+    "e"
+   ],
+   "subject": "이사회(b)",
+   "cond": "이사회두다(b)",
+   "act": "∃ z. (이사회의장(z,b) ∨ (재적이사3분의1이상(z,b) ∧ 소집요구(z,b))) ∧ 대상(e,b) ∧ 행위자(e,z)",
+   "tgt": "회의 소집",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "[병렬 1/2] 소집 요건",
+   "id": "A12.N4",
+   "src": "L013720.A12.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "b",
+    "d"
+   ],
+   "subject": "이사회(b)",
+   "cond": "이사회두다(b) ∧ 회의(d,b)",
+   "act": "∃ c. 의결(c) ∧ 대상(c,d) ∧ ∀ y. 재적이사과반수(y,b) → 찬성(y,b)",
+   "tgt": "의결",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "[병렬 2/2] 의결 요건; 회의·의결 술어 보충 필요",
+   "id": "A12.N5",
+   "src": "L013720.A12.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "감사(x)",
+   "cond": "감사(x) ∧ 이사회두다(b)",
+   "act": "∃ e. 출석(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ ∃ c. 의견진술(c,x) ∧ 내용(e,c)",
+   "tgt": "의견 진술",
+   "tgt_class": "act",
+   "obj": "감사",
+   "obj_class": "body",
+   "note": "민법 감사 정의 차용 후보 (L001706.A66)",
+   "id": "A12.N6",
+   "src": "L013720.A12.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육원(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 설립운영(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ (∃ s. 출연금(s) ∧ 대상(e,s)) ∧ (∃ r. 수입금(r) ∧ 대상(e,r))",
+   "tgt": "운영재원",
+   "tgt_class": "money",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "제14조 출연금 참조; 출연금 자체의 요건은 A14 에서 규율",
+   "id": "A13.N1",
+   "src": "L013720.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "교육원설립운영필요(x) ∧ 국유재산(c) ∧ 행위자(e,x)",
+   "act": "무상양여(e,c) ∨ 무상대부(e,c) ∨ 사용수익허용(e,c)",
+   "tgt": "국유재산",
+   "tgt_class": "record",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "「국유재산특례제한법」에 따라 수행. 양여·대부·사용수익 중 하나 이상을 허용하는 선택적 권한",
+   "id": "A15.N1",
+   "src": "L013720.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육원(x)",
+   "cond": "사업연도(y) ∧ 소속(y,x)",
+   "act": "∃ z. 회계연도(z) ∧ 정부(z) ∧ 따르다(y,z)",
+   "tgt": "사업연도",
+   "tgt_class": "record",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "교육원 약칭 정의 적용; 사업연도 소속 관계는 원문 주어를 옮긴 것",
+   "id": "A16.N1",
+   "src": "L013720.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "고용노동부장관(x)",
+   "cond": "⊤",
+   "act": "∃ y. 교육원(y) ∧ 지도감독(x)",
+   "tgt": "교육원",
+   "tgt_class": "body",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "선언적 권한 규정",
+   "id": "A18.N1",
+   "src": "L013720.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "고용노동부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e y. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 교육원(y) ∧ 내용(e,c) ∧ 보고대상사항(c,y)",
+   "tgt": "업무·회계·재산 사항",
+   "tgt_class": "record",
+   "obj": "교육원",
+   "obj_class": "body",
+   "alt": "∃ d. 검사(d) ∧ 행위자(d,x) ∧ 장부서류물건(d)",
+   "note": "보고 명령 또는 소속 공무원에 의한 검사를 할 수 있음 (선택적 권한)",
+   "id": "A18.N2",
+   "src": "L013720.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "r"
+   ],
+   "subject": "검사권한공무원(x,d)",
+   "cond": "검사권한공무원(x,d) ∧ 권한증표(r) ∧ 소유(x,r)",
+   "act": "∀ w. 관계인(w) → ∃ e. 제시(e) ∧ 행위자(e,x) ∧ 상대방(e,w) ∧ 대상(e,r)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "검사 공무원",
+   "obj_class": "body",
+   "note": "관계인(w) 는 원문 미정의 — 암묵 결속으로 note에 기록",
+   "id": "A18.N3",
+   "src": "L013720.A18.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "f"
+   ],
+   "subject": "고용노동부장관(x)",
+   "cond": "∃ f. 위법부당사실(f) ∧ 확인(f,x)",
+   "act": "∃ e y. 시정요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 교육원(y) ∧ 대상(e,f)",
+   "tgt": "교육원 시정",
+   "tgt_class": "measure",
+   "obj": "교육원",
+   "obj_class": "body",
+   "alt": "∃ g. 필요조치(g) ∧ 행위자(g,x) ∧ 상대방(g,y) ∧ 대상(g,f)",
+   "note": "시정 요구 또는 그 밖의 필요 조치 명령 권한",
+   "id": "A18.N4",
+   "src": "L013720.A18.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "임직원(x)",
+   "cond": "사람(x) ∧ 비밀(i) ∧ 직무상알게됨(x,i)",
+   "act": "누설(e,x,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "id": "A20.N1",
+   "src": "L013720.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "¬ 교육원(x)",
+   "cond": "유사명칭(c,c) ∨ 명칭사용(e,c)",
+   "act": "∃ e c. 명칭사용(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 유사명칭(c,c)",
+   "tgt": "한국고용노동교육원 또는 이와 유사한 명칭",
+   "tgt_class": "record",
+   "obj": "교육원",
+   "obj_class": "body",
+   "note": "명칭사용 사건 e 의 행위자 x 가 교육원이 아닌 자",
+   "id": "A21.N1",
+   "src": "L013720.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "교육원(x)",
+   "cond": "재단법인규정(r) ∧ ¬ 다른규정(x,r)",
+   "act": "준용(r,x)",
+   "tgt": "재단법인에 관한 민법 규정",
+   "tgt_class": "rule",
+   "obj": "민법",
+   "obj_class": "rule",
+   "exempt": "다른규정(x,r)",
+   "note": "준용의 필요한 읽기 변경 내용은 원문에 없음",
+   "id": "A22.N1",
+   "src": "L013720.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 대표(x,교육원) ∧ 행위자(e,x)",
+   "tgt": "교육원",
+   "tgt_class": "body",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A8.N1",
+   "src": "L013720.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 총괄(x,업무) ∧ 행위자(e,x)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A8.N2",
+   "src": "L013720.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지휘감독(x,직원) ∧ 행위자(e,x)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A8.N3",
+   "src": "L013720.A8.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "부원장(y)",
+   "cond": "원장(x) ∧ 부득이부재(x)",
+   "act": "∃ e. 대행(y,직무) ∧ 행위자(e,y)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "부원장",
+   "obj_class": "body",
+   "note": "정관으로 정하는 바에 따라",
+   "id": "A8.N4",
+   "src": "L013720.A8.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "z"
+   ],
+   "subject": "정관임원(z)",
+   "cond": "원장(x) ∧ 부득이부재(x) ∧ (¬∃ y. 부원장(y) ∨ ¬가능(y))",
+   "act": "∃ e. 대행(z,직무) ∧ 행위자(e,z)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "정관임원",
+   "obj_class": "body",
+   "id": "A8.N5",
+   "src": "L013720.A8.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "이사(x)",
+   "cond": "이사회안건(a)",
+   "act": "∃ e. 심의(x,a) ∧ 행위자(e,x)",
+   "tgt": "안건",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A8.N6",
+   "src": "L013720.A8.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "이사(x)",
+   "cond": "이사회안건(a)",
+   "act": "∃ e. 의결참여(x,a) ∧ 행위자(e,x)",
+   "tgt": "안건",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A8.N7",
+   "src": "L013720.A8.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "부원장(x)",
+   "cond": "정관으로정함(x)",
+   "act": "∃ e. 사무집행(x,y) ∧ 행위자(e,x)",
+   "tgt": "사무",
+   "tgt_class": "act",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A8.N8",
+   "src": "L013720.A8.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "감사(x)",
+   "cond": "감사기준(k)",
+   "act": "∃ e. 감사업무(x,k) ∧ 행위자(e,x)",
+   "tgt": "업무와 회계",
+   "tgt_class": "act",
+   "obj": "교육원",
+   "obj_class": "body",
+   "id": "A8.N9",
+   "src": "L013720.A8.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "교육원(x)",
+   "cond": "목적달성필요(x)",
+   "act": "∃ g. 고용노동부장관(g) ∧ 승인(e,g) ∧ 행위자(e,x) ∧ 상대방(e,g) ∧ 내용(e,파견요청)",
+   "tgt": "직원 파견",
+   "tgt_class": "proceeding",
+   "obj": "직원",
+   "obj_class": "body",
+   "note": "승인을 받은 뒤 요청할 수 있다는 허용; 대상 기관은 국가기관·지방자치단체·연구기관·공공단체",
+   "id": "A19.N1",
+   "src": "L013720.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "국가기관등의장(x)",
+   "cond": "∃ r. 교육원(r) ∧ 파견요청받음(e,x) ∧ 행위자(e,r) ∧ 상대방(e,x) ∧ 내용(e,c)",
+   "act": "∃ p. 교육원(p) ∧ 파견(e,x,c,p) ∧ 행위자(e,x) ∧ 상대방(e,p)",
+   "tgt": "소속 직원",
+   "tgt_class": "person",
+   "obj": "직원",
+   "obj_class": "body",
+   "note": "제1항 참조 해소: L013720.A19.P2 → L013720.A19.P1",
+   "id": "A19.N2",
+   "src": "L013720.A19.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A25.P1",
+   "src": "L013720.A25.P1",
+   "sort": "과태료",
+   "imposer": "고용노동부장관",
+   "mandatory": true,
+   "subject": "∃ b. 교육원아님(b)",
+   "trigger": "@breach[L013720.A21.N1](x,a,b)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  },
+  {
+   "id": "A24.P1",
+   "src": "L013720.A24",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ i. 비밀(i) → ∀ x. 임직원(x) → 징역2년이하(x) ∧ 벌금2천만원이하(x)",
+   "trigger": "@breach[A20.N1](x,i,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A23",
+   "src": "L013720.A23",
+   "as": "공무원",
+   "who": "∀ x. 교육원임직원(x) → 공무원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

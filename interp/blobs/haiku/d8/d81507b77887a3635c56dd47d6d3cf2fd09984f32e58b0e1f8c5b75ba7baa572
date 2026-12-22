@@ -1,0 +1,108 @@
+{
+ "law": "L001284",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "정원배정",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001284.A2",
+   "instrument": "대통령령",
+   "what": "제1조의 검사 정원의 공소청별 배정",
+   "gloss": "c 는 공소청 k 에 배정되는 검사 정원 사항"
+  },
+  {
+   "name": "검사정원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001284.A1",
+   "gloss": "x 는 「공소청법」 제44조제1항에 따른 검사의 정원"
+  },
+  {
+   "name": "검사정원수",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001284.A1",
+   "gloss": "x 는 검사 정원으로 정해진 수량 2,292명"
+  },
+  {
+   "name": "정원확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001284.A1",
+   "gloss": "사건 e 가 검사 정원 사항 c 를 확정한다 (constitutive 선언)"
+  },
+  {
+   "name": "공소청법제44조1항",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001284.A1",
+   "see": "L015092.A44.P1",
+   "gloss": "x 는 「공소청법」 제44조제1항에 따른 검사 정원·보수 근거 사항"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "공소청법제44조1항(c)",
+   "act": "∃ e. 정원확정(e,c) ∧ 내용(e,c) ∧ 대상(e,c)",
+   "tgt": "검사의 정원",
+   "tgt_class": "body",
+   "obj": "검사정원",
+   "obj_class": "body",
+   "note": "수량 2,292명은 검사정원수 측정값으로 별도 기록; 「공소청법」 제44조제1항은 근거 참조",
+   "id": "A1.N1",
+   "src": "L001284.A1"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

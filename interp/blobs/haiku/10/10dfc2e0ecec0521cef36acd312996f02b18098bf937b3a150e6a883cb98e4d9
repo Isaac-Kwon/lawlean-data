@@ -1,0 +1,1932 @@
+{
+ "law": "L001786",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "의료행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A19",
+   "gloss": "x 가 사건 e 로 의료행위를 함"
+  },
+  {
+   "name": "보건진료전담공무원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001786.A2.I3",
+   "params": [
+    "x"
+   ],
+   "def": "보건진료소근무(x)",
+   "gloss": "제19조에 따른 의료행위를 하기 위하여 보건진료소에 근무하는 사람"
+  },
+  {
+   "name": "보건진료소근무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A2.I3",
+   "gloss": "x 가 보건진료소에 근무함"
+  },
+  {
+   "name": "근무지역지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A19",
+   "gloss": "x 가 지역 l 로 근무지역으로 지정받음"
+  },
+  {
+   "name": "의료취약지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A19",
+   "gloss": "l 은 의료 취약지역임"
+  },
+  {
+   "name": "경미한의료행위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001786.A19",
+   "instrument": "대통령령",
+   "what": "경미한 의료행위의 범위"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "명단통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A4",
+   "gloss": "x 는 제4조에 따른 공중보건의사 명단 통보"
+  },
+  {
+   "name": "개인의사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "x 는 명단 통보 대상인 의사·치과의사·한의사"
+  },
+  {
+   "name": "근무지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "사건 e 는 개체 y 에 대한 근무할 지역·기관·시설 지정"
+  },
+  {
+   "name": "종사명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "사건 e 는 개인에게 공중보건업무 종사를 명하는 것"
+  },
+  {
+   "name": "명단통보사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A4",
+   "gloss": "사건 e 는 명단을 보건복지부장관에게 통보함"
+  },
+  {
+   "name": "통보받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "x 가 사건 e 로 명단 통보를 받음"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "x 는 광역시장·특별자치시장·도지사·특별자치도지사"
+  },
+  {
+   "name": "배치기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "x 는 배치기관의 장 (보건복지부장관이 직접 배치한 기관의 장 포함)"
+  },
+  {
+   "name": "병무청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "x 는 병무청장"
+  },
+  {
+   "name": "공중보건의사",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001786.A2.I1",
+   "gloss": "x 는 공중보건의사 (정의어)"
+  },
+  {
+   "name": "직무교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P2",
+   "gloss": "x 는 공중보건업무 수행에 필요한 직무교육"
+  },
+  {
+   "name": "소집",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L001622.A2.P1.I2",
+   "gloss": "사건 e 는 개체 y 에 대한 소집 (병역법 정의 차용)"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A5.P2",
+   "gloss": "사건 e 는 개체 y 에 대한 근무할 지역·기관·시설 지정"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L001786.A5.P1",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이"
+  },
+  {
+   "name": "시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "x 는 근무 지역·기관 또는 시설"
+  },
+  {
+   "name": "군보건소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P5",
+   "gloss": "x 는 군 보건소"
+  },
+  {
+   "name": "읍면보건지소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P5",
+   "gloss": "x 는 읍·면의 보건지소"
+  },
+  {
+   "name": "우선배치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A5.P5",
+   "gloss": "사건 e 는 개체 y 에 공중보건의사를 우선 배치함"
+  },
+  {
+   "name": "의무복무기간산입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P4",
+   "gloss": "x 는 제7조제1항 의무복무기간에 산입되는 직무교육 기간"
+  },
+  {
+   "name": "보건복지부령",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "종사명령과 직무교육에 필요한 사항",
+   "src": "L001786.A5.P6"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5.P1",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "국민보건의료",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "국민보건의료를 위하여 특히 필요하다고 인정할 때",
+   "src": "L001786.A5.P3"
+  },
+  {
+   "name": "보수교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A18.P1",
+   "gloss": "x 는 보건진료 전담공무원이 받는 보수교육"
+  },
+  {
+   "name": "자질향상필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하면",
+   "src": "L001786.A18.P1",
+   "gloss": "보건진료 전담공무원의 자질 향상을 위하여 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "보수교육기간내용사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "보수교육의 기간ㆍ내용과 그 밖에 필요한 사항",
+   "src": "L001786.A18.P2",
+   "gloss": "보수교육의 기간ㆍ내용과 그 밖에 필요한 사항"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "배치가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A5_2.P1",
+   "gloss": "x 는 기관 y 에 공중보건의사를 배치할 수 있다 (배치 근거는 제5조 1·2항)"
+  },
+  {
+   "name": "보건소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5_2.P1.I1",
+   "gloss": "x 는 보건소 또는 보건지소"
+  },
+  {
+   "name": "공공병원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001786.A5_2.P1.I2",
+   "params": [
+    "x"
+   ],
+   "def": "국가_지방자치단체_공공단체_설립운영(x) ∧ 병원(x) ∧ 복지부장관지정(x)",
+   "gloss": "국가·지방자치단체 또는 공공단체가 설립·운영하는 병원으로서 보건복지부장관이 정하는 병원"
+  },
+  {
+   "name": "공공보건의료연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5_2.P1.I3",
+   "gloss": "x 는 공공보건의료연구기관"
+  },
+  {
+   "name": "공중보건사업위탁수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5_2.P1.I4",
+   "gloss": "x 는 공중보건사업의 위탁사업을 수행하는 기관 또는 단체"
+  },
+  {
+   "name": "보건의료정책배치필요",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001786.A5_2.P1.I5",
+   "instrument": "대통령령",
+   "what": "보건의료정책을 수행할 때 공중보건의사의 배치가 필요한 기관 또는 시설"
+  },
+  {
+   "name": "특별시광역시외지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A5_2.P2",
+   "gloss": "x 는 특별시·광역시(광역시 관할 군 지역 제외) 외의 지역에 있다"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A11.P1",
+   "gloss": "x 가 y 에게 보수·수당 등을 지급함 (주체 x, 상대 y, 대상은 별도 개체)"
+  },
+  {
+   "name": "보수등",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "c"
+   ],
+   "def": "∃ e. 지급(e) ∧ 대상(e,c) ∧ 행위자(e,x)",
+   "src": "L001786.A11.P3",
+   "gloss": "c 는 보수·수당·여비 등 (정의어 보수등)"
+  },
+  {
+   "name": "배치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A11.P1",
+   "gloss": "x 에 y 를 배치함 (공중보건의사를 기관·시설에 배치)"
+  },
+  {
+   "name": "현황조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A11.P3",
+   "gloss": "x 가 y 에 관하여 현황조사를 실시함"
+  },
+  {
+   "name": "자료요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A11.P4",
+   "gloss": "x 가 y 에게 필요한 자료의 제출을 요청함"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L001786.A11.P4",
+   "gloss": "x 에 정당한 사유가 있음"
+  },
+  {
+   "name": "조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A11.P5",
+   "gloss": "x 가 y 에 대하여 배치 취소·감축 등 필요한 조치를 함"
+  },
+  {
+   "name": "보수기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 보수의 기준",
+   "src": "L001786.A11.P6",
+   "gloss": "x 는 대통령령으로 정하는 보수 기준"
+  },
+  {
+   "name": "불성실근무",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "불성실 근무자",
+   "src": "L001786.A11.P2",
+   "gloss": "x 는 불성실 근무자"
+  },
+  {
+   "name": "제한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A11.P2",
+   "gloss": "x 가 y(수당)를 제한함"
+  },
+  {
+   "name": "요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A11.P4",
+   "gloss": "x 가 y 의 요청을 받음"
+  },
+  {
+   "name": "신분상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A9_2",
+   "gloss": "사건 e 로 개체 x 가 공중보건의사 신분을 상실한다 (제9조의2)"
+  },
+  {
+   "name": "신분박탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A9_2",
+   "gloss": "사건 e 로 개체 x 가 공중보건의사 신분을 박탈당한다 (제9조의2)"
+  },
+  {
+   "name": "명단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A10",
+   "gloss": "x 는 신분을 상실하거나 박탈당한 공중보건의사의 명단이다"
+  },
+  {
+   "name": "통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A10",
+   "gloss": "e 는 명단을 병무청장에게 알리는 통보 사건이다"
+  },
+  {
+   "name": "보건진료소",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001786",
+   "see": "L001786.A2.I4",
+   "gloss": "x 는 보건진료소 (정의어)"
+  },
+  {
+   "name": "보건진료소운영협의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786",
+   "gloss": "x 는 보건진료소운영협의회"
+  },
+  {
+   "name": "설치되어있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786",
+   "gloss": "보건진료소 b 가 지역 r 에 설치되어 있다"
+  },
+  {
+   "name": "주민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786",
+   "gloss": "x 는 주민"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786",
+   "gloss": "협의회 c 가 주민 v 로 구성된다"
+  },
+  {
+   "name": "지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786",
+   "gloss": "x 는 지역"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786",
+   "gloss": "x 는 협의회가 수행하는 업무"
+  },
+  {
+   "name": "운영지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786",
+   "gloss": "x 는 보건진료소의 운영 지원 업무"
+  },
+  {
+   "name": "운영건의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786",
+   "gloss": "x 는 보건진료소 운영에 관한 건의 업무"
+  },
+  {
+   "name": "조직운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "보건진료소운영협의회의 조직과 운영에 필요한 사항",
+   "src": "L001786.A21.P3"
+  },
+  {
+   "name": "보건의료취약지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A1",
+   "gloss": "x 는 농어촌 등 보건의료 취약지역이다"
+  },
+  {
+   "name": "보건의료제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A1",
+   "gloss": "사건 e 는 보건의료를 제공하는 행위이다"
+  },
+  {
+   "name": "효율적제공",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001786.A1",
+   "phrase": "효율적으로"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "지도감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A23",
+   "gloss": "x 가 y 를 지도ㆍ감독한다 (업무 대상)"
+  },
+  {
+   "name": "보건진료업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A23",
+   "gloss": "x 는 보건진료소의 업무"
+  },
+  {
+   "name": "보건진료의료행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A23",
+   "gloss": "x 는 보건진료 전담공무원의 의료행위"
+  },
+  {
+   "name": "보건소장보건지소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A23",
+   "gloss": "x 는 해당 보건소장 또는 보건지소장"
+  },
+  {
+   "name": "시장군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A23",
+   "gloss": "x 는 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수 또는 구청장"
+  },
+  {
+   "name": "진료수가기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A25",
+   "gloss": "x 는 보건진료소의 진료수가기준(診療酬價基準)"
+  },
+  {
+   "name": "정함",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001786.A25",
+   "gloss": "행위자 x 가 대상 y 에 관하여 기준(c)을 정함"
+  },
+  {
+   "name": "진료수가기준 결정방식",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001786.A25",
+   "see": "보건복지부장관이 정하는 바에 따른다",
+   "gloss": "c 는 진료수가기준을 정하는 절차·방법을 정하는 하위 규정"
+  },
+  {
+   "name": "평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A14_3.P1",
+   "gloss": "사건 e 로 개체 x 가 대상 y 를 평가한다"
+  },
+  {
+   "name": "반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A14_3.P1",
+   "gloss": "사건 e 로 결과 c 를 다음 연도의 배치에 반영한다"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A14_3.P2",
+   "gloss": "사건 e 로 평가를 관계 전문기관에 위탁한다"
+  },
+  {
+   "name": "관계전문기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A14_3.P2",
+   "gloss": "제1항 평가의 관계 전문기관"
+  },
+  {
+   "name": "효율적활용",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "효율적으로 활용하기 위하여",
+   "src": "L001786.A14_3.P1",
+   "gloss": "공중보건의사를 효율적으로 활용하는 목적"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L001786.A14_3.P3",
+   "gloss": "배치 적정성 평가를 위하여 필요한 경우"
+  },
+  {
+   "name": "현장조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A14_3.P3",
+   "gloss": "사건 e 로 개체 x 가 현장조사를 한다"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A14_3.P3",
+   "gloss": "사건 e 로 개체 x 가 관계자의 의견을 듣는다"
+  },
+  {
+   "name": "관계자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A14_3.P3",
+   "gloss": "배치 적정성 평가와 관련된 관계자"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A26.P1",
+   "gloss": "x 는 이 법에 따른 보건복지부장관·시도지사·시장군수구청장의 권한"
+  },
+  {
+   "name": "권한위임",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001786.A26.P1",
+   "gloss": "사건 e 에서 주체 x 가 권한의 일부를 상대방에게 위임한다"
+  },
+  {
+   "name": "권한위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001786.A26.P1",
+   "gloss": "사건 e 에서 주체 x 가 권한·업무의 일부를 상대방에게 위탁한다"
+  },
+  {
+   "name": "시군구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A26.P1",
+   "gloss": "x 는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "보건소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A26.P1",
+   "gloss": "x 는 보건소장"
+  },
+  {
+   "name": "일부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A26.P1",
+   "gloss": "c 는 권한 k 의 일부"
+  },
+  {
+   "name": "공중보건업무일부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A26.P2",
+   "gloss": "c 는 공중보건업무 k 의 일부"
+  },
+  {
+   "name": "민간보건의료시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A26.P2",
+   "gloss": "x 는 민간 보건의료시설"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "위임·위탁의 바에 따른 방식 (L001786.A26 위임)",
+   "src": "L001786.A26.P1",
+   "gloss": "대통령령으로 정하는 바에 따라"
+  },
+  {
+   "name": "근무지역변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A6.P1",
+   "gloss": "사건 e 는 개체 y 의 근무지역 또는 근무기관ㆍ근무시설을 변경하는 행위이다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001786.A6.P1",
+   "phrase": "필요하다고 인정하면"
+  },
+  {
+   "name": "관할내변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A6.P1",
+   "gloss": "사건 e 는 같은 시ㆍ도 또는 같은 시ㆍ군ㆍ구 내의 변경이다"
+  },
+  {
+   "name": "통보사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A6.P2",
+   "gloss": "사건 e 는 변경 결과를 보건복지부장관에게 통보하는 행위이다"
+  },
+  {
+   "name": "직장이탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A8.P1",
+   "gloss": "사건 e 에서 x 가 직장을 이탈하는 행위"
+  },
+  {
+   "name": "근무시간중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A8.P1",
+   "gloss": "사건 e 가 x 의 근무시간 중에 일어남"
+  },
+  {
+   "name": "허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A8.P1",
+   "gloss": "사건 e 에 대해 허가가 있음"
+  },
+  {
+   "name": "허가권자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A8.P1",
+   "gloss": "y 는 x 에 대해 허가 권한을 가진 기관장(특별자치시장·특별자치도지사·시장·군수·구청장 또는 배치기관의 장)"
+  },
+  {
+   "name": "관할구역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A8.P2",
+   "gloss": "x 의 관할구역 안에 y 가 있음"
+  },
+  {
+   "name": "이탈금지명령",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001786.A8.P2",
+   "gloss": "사건 e 에서 명령자 x 가 y 에게 근무지역 이탈 금지를 명함"
+  },
+  {
+   "name": "응급환자진료필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "해당 관할구역의 응급환자 진료를 위하여 필요할 때",
+   "src": "L001786.A8.P2.I1",
+   "gloss": "관할구역 응급환자 진료를 위해 필요함"
+  },
+  {
+   "name": "의료기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001788.A3",
+   "gloss": "x 는 의료법 제3조의 의료기관"
+  },
+  {
+   "name": "의료기관부재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A8.P2.I2",
+   "gloss": "지역 y 에 의료기관이 없거나 야간·공휴일 진료 의료기관이 없음"
+  },
+  {
+   "name": "도서",
+   "arity": 1,
+   "kind": "ext",
+   "see": "도서개발 촉진법 제2조",
+   "gloss": "x 는 도서개발 촉진법 제2조의 도서"
+  },
+  {
+   "name": "접경지역",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L002038.A2.I1",
+   "gloss": "x 는 접경지역 지원 특별법 제2조제1호의 접경지역"
+  },
+  {
+   "name": "주민건강보호필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "주민들의 건강보호를 위하여 필요할 때",
+   "gloss": "지역 y 의 주민 건강보호에 필요함"
+  },
+  {
+   "name": "대규모환자발생",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "많은 환자가 발생하거나 그 밖에 이에 준하는 사유가 발생한 경우",
+   "src": "L001786.A8.P2.I3",
+   "gloss": "감염병·재해 등으로 다수 환자 또는 이에 준하는 사유가 발생함"
+  },
+  {
+   "name": "근무지역범위",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "제2항에 따른 근무지역의 범위"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A8.P4",
+   "gloss": "사건 e 에서 x 가 이탈금지명령 사실을 보건복지부장관에게 통보함"
+  },
+  {
+   "name": "명령발령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A8.P4",
+   "gloss": "사건 e 에서 명령자 x 가 공중보건의사에 대해 이탈금지명령을 발령함"
+  },
+  {
+   "name": "시군구장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A8.P4",
+   "gloss": "x 는 시장·군수·구청장"
+  },
+  {
+   "name": "수련허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A12.P1",
+   "gloss": "x 가 사건 e 로 y 에게 전공의 수련을 허가한다"
+  },
+  {
+   "name": "수련기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A12.P2",
+   "gloss": "기간 t 는 사람 y 의 전공의 수련기간이다"
+  },
+  {
+   "name": "의무복무기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A7.P1",
+   "gloss": "기간 d 는 사람 y 의 의무복무기간이다"
+  },
+  {
+   "name": "산입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A12.P2",
+   "gloss": "기간 t 가 기간 d 에 산입된다"
+  },
+  {
+   "name": "수련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A12.P1",
+   "gloss": "x 는 전공의 수련 행위이다"
+  },
+  {
+   "name": "관할구역이탈금지명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A20.P1",
+   "gloss": "x 가 사건 e 로 y(보건진료 전담공무원)에게 관할구역 이탈금지를 명한다"
+  },
+  {
+   "name": "응급환자처치필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001786.A20.P1.I1",
+   "phrase": "해당 관할구역의 응급환자 처치를 위하여 필요한 때"
+  },
+  {
+   "name": "건강보호필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001786.A20.P1.I2",
+   "phrase": "주민들의 건강보호를 위하여 필요한 때"
+  },
+  {
+   "name": "의료기관없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001786.A20.P1.I2",
+   "phrase": "해당 관할구역에 의료기관이 없는 다음 각 목의 지역"
+  },
+  {
+   "name": "다수환자사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001786.A20.P1.I3",
+   "phrase": "감염병 및 재해 등으로 많은 환자가 발생하거나 그 밖에 이에 준하는 사유가 발생한 경우"
+  },
+  {
+   "name": "관할구역범위",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001786.A20.P2",
+   "instrument": "조례",
+   "what": "제1항에 따른 관할구역의 범위"
+  },
+  {
+   "name": "이탈금지세부사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001786.A20.P2",
+   "instrument": "보건복지부령",
+   "what": "관할구역 이탈금지에 관한 세부적인 사항"
+  },
+  {
+   "name": "관사운영비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A20.P3",
+   "gloss": "x 가 사건 e 로 관사운영비를 예산 범위에서 지원한다"
+  },
+  {
+   "name": "관사거주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A20.P3",
+   "gloss": "보건진료 전담공무원 y 가 보건진료소 관사에 거주한다"
+  },
+  {
+   "name": "군사교육소집기간",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001622.A55",
+   "see": "L001622.A55",
+   "gloss": "x 는 병역법 제55조에 따라 받는 군사교육소집기간"
+  },
+  {
+   "name": "마침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A7.P2",
+   "gloss": "사람 x 가 기간 c 를 마친다"
+  },
+  {
+   "name": "사회복무요원복무",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001622.A34.P2",
+   "see": "L001622.A34.P2",
+   "gloss": "x 는 사회복무요원 복무"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A7.P3",
+   "gloss": "명단 c 에 공중보건의사 y 가 포함된다"
+  },
+  {
+   "name": "관할지역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A14",
+   "gloss": "x 는 지역 z 를 관할한다"
+  },
+  {
+   "name": "배치기관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A14",
+   "gloss": "b 는 공중보건의사 y 가 배치된 기관이다"
+  },
+  {
+   "name": "신분박탈처분하려함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A9_3",
+   "gloss": "x 가 개인 y 에 대하여 공중보건의사 신분 박탈의 처분을 하려고 한다"
+  },
+  {
+   "name": "청문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A9_3",
+   "gloss": "사건 e 는 처분 a 에 대하여 행하는 청문이다"
+  },
+  {
+   "name": "처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001786.A9_3",
+   "gloss": "사건 a 는 x 가 y 에 대하여 하는 처분이다"
+  },
+  {
+   "name": "복무사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A24",
+   "gloss": "x 는 보건진료 전담공무원의 복무에 관한 사항"
+  },
+  {
+   "name": "이법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001786.A24",
+   "gloss": "x 는 이 법에서 규정한 사항"
+  },
+  {
+   "name": "지방공무원법준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001653",
+   "gloss": "x 는 「지방공무원법」에 따라 규율되는 사항"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "l",
+    "e"
+   ],
+   "subject": "보건진료전담공무원(x)",
+   "cond": "근무지역지정(x,l) ∧ 의료취약지역(l) ∧ ∃ c. 경미한의료행위(c)",
+   "act": "∃ c. 경미한의료행위(c) ∧ 의료행위(e,x,c) ∧ 대상(e,c) ∧ 행위자(e,x)",
+   "tgt": "경미한 의료행위",
+   "tgt_class": "act",
+   "obj": "의료행위",
+   "obj_class": "act",
+   "exempt": "의료법제27조적용배제(x)",
+   "note": "「의료법」 제27조의 무면허 의료행위 금지에 대한 특칙; 범위는 대통령령 위임",
+   "id": "A19.N1",
+   "src": "L001786.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "명단통보(y)",
+   "act": "∃ e. 근무지정(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "근무 지역·기관·시설",
+   "tgt_class": "record",
+   "obj": "공중보건의사",
+   "obj_class": "personal_data",
+   "note": "정하여 명하는 선언적 부분",
+   "id": "A5.N1",
+   "src": "L001786.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "명단통보(y) ∧ 통보받음(e,x)",
+   "act": "∃ f. 통보(f) ∧ 행위자(f,x) ∧ 상대방(f,병무청장) ∧ 대상(f,y) ∧ 지체없이(e,f)",
+   "tgt": "명단 통보",
+   "tgt_class": "record",
+   "obj": "공중보건의사",
+   "obj_class": "personal_data",
+   "id": "A5.N2",
+   "src": "L001786.A5.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "통보받음(k,x)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "근무 지역·기관·시설",
+   "tgt_class": "record",
+   "obj": "공중보건의사",
+   "obj_class": "personal_data",
+   "id": "A5.N3",
+   "src": "L001786.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "통보받음(a,x)",
+   "act": "∃ f. 통보(f) ∧ 행위자(f,x) ∧ 상대방(f,보건복지부장관) ∧ 내용(f,i) ∧ 지체없이(a,f)",
+   "tgt": "지정 결과",
+   "tgt_class": "record",
+   "obj": "공중보건의사",
+   "obj_class": "personal_data",
+   "id": "A5.N4",
+   "src": "L001786.A5.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "국민보건의료(i)",
+   "act": "∃ e. 직무교육(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "직무교육",
+   "tgt_class": "act",
+   "obj": "공중보건의사",
+   "obj_class": "personal_data",
+   "id": "A5.N5",
+   "src": "L001786.A5.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "직무교육(x)",
+   "cond": "⊤",
+   "act": "의무복무기간산입(x)",
+   "tgt": "의무복무기간",
+   "tgt_class": "rule",
+   "obj": "직무교육",
+   "obj_class": "act",
+   "note": "제7조제1항 의무복무기간 참조",
+   "id": "A5.N6",
+   "src": "L001786.A5.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "지정(e,i) ∧ 행위자(e,x)",
+   "act": "∃ f. 우선배치(f) ∧ 행위자(f,x) ∧ 대상(f,군보건소) ∧ 대상(f,읍면보건지소)",
+   "tgt": "군 보건소·읍면 보건지소 배치",
+   "tgt_class": "act",
+   "obj": "공중보건의사",
+   "obj_class": "personal_data",
+   "id": "A5.N7",
+   "src": "L001786.A5.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "보건진료전담공무원(y) ∧ 자질향상필요인정(y)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,보수교육(y))",
+   "tgt": "보건진료 전담공무원",
+   "tgt_class": "person",
+   "obj": "보수교육",
+   "obj_class": "act",
+   "note": "보수교육을 받을 것을 명할 수 있다 — 허용은 명령 행위에 대한 권한(power)으로 읽음",
+   "id": "A18.N1",
+   "src": "L001786.A18.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x) ∨ 시도지사(x)",
+   "cond": "⊤",
+   "act": "배치가능(x,y) → (보건소(y) ∨ 공공병원(y) ∨ 공공보건의료연구기관(y) ∨ 공중보건사업위탁수행(y) ∨ 보건의료정책배치필요(y))",
+   "tgt": "기관 또는 시설",
+   "tgt_class": "body",
+   "obj": "공중보건의사",
+   "obj_class": "act",
+   "note": "제5조 1·2항 배치권한을 전제로 한 배치대상 한정열거",
+   "id": "A5_2.N1",
+   "src": "L001786.A5_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "공중보건의사(y) ∧ 배치(x,y)",
+   "act": "∃ e c. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 군인보수한도(c)",
+   "tgt": "보수",
+   "tgt_class": "record",
+   "obj": "보수",
+   "obj_class": "money",
+   "exempt": "∃ z. 민간의료기관(z) ∧ 배치(z,y) ∧ 제5조의2제1항제5호기관(y)",
+   "note": "단서: 민간 의료기관 배치 보수는 그 기관장이 지급 — 면제로 처리",
+   "id": "A11.N1",
+   "src": "L001786.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "배치받은기관장(x)",
+   "cond": "공중보건의사(y) ∧ 배치받음(x,y)",
+   "act": "∃ e c. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 수당여비(c)",
+   "tgt": "수당 및 여비",
+   "tgt_class": "money",
+   "obj": "수당여비",
+   "obj_class": "money",
+   "note": "보건복지부장관이 정하는 바에 따라",
+   "id": "A11.N2",
+   "src": "L001786.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "보수등(c) ∧ 지급(c,y)",
+   "act": "∃ e. 현황조사(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "보수등",
+   "tgt_class": "money",
+   "obj": "보수등",
+   "obj_class": "money",
+   "id": "A11.N3",
+   "src": "L001786.A11.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "현황조사(a) ∧ 행위자(a,x)",
+   "act": "∃ e c. 자료요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 필요자료(c)",
+   "tgt": "자료",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "id": "A11.N4",
+   "src": "L001786.A11.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "요청받은기관장(x)",
+   "cond": "자료요청(e) ∧ 상대방(e,x) ∧ ¬ 정당한사유(x)",
+   "act": "∃ e2 c. 자료요청에따름(e2) ∧ 행위자(e2,x) ∧ 대상(e2,c)",
+   "tgt": "자료요청",
+   "tgt_class": "proceeding",
+   "obj": "자료",
+   "obj_class": "record",
+   "exempt": "정당한사유(x)",
+   "id": "A11.N5",
+   "src": "L001786.A11.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "현황조사결과(a) ∧ 배치받은기관장(y) ∧ ¬ 정당한사유(y) ∧ 보수등미지급(y,z)",
+   "act": "∃ e. 조치(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,z)",
+   "tgt": "배치 취소·감축",
+   "tgt_class": "measure",
+   "obj": "공중보건의사 배치",
+   "obj_class": "measure",
+   "id": "A11.N6",
+   "src": "L001786.A11.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "m",
+    "a",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "∃ p. 공중보건의사(p) ∧ (신분상실(a,p) ∨ 신분박탈(a,p)) ∧ 명단(m) ∧ 행위자(a,x) ∧ 대상(a,p)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,병무청장) ∧ 대상(e,m) ∧ 지체없이(a,e)",
+   "tgt": "공중보건의사 명단",
+   "tgt_class": "record",
+   "obj": "신분 상실·박탈 통보",
+   "obj_class": "proceeding",
+   "note": "신분상실·박탈 사건 a 는 제9조의2 에 따른 것",
+   "id": "A10.N1",
+   "src": "L001786.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "r"
+   ],
+   "subject": "지방자치단체(r)",
+   "cond": "∃ b. 보건진료소(b) ∧ 설치되어있음(b,r) ∧ 지역(r)",
+   "act": "∃ c. 보건진료소운영협의회(c) ∧ 구성(c,r)",
+   "tgt": "보건진료소운영협의회",
+   "tgt_class": "body",
+   "obj": "보건진료소운영협의회",
+   "obj_class": "body",
+   "note": "둔다는 자동 설치 효과; 주체는 지방자치단체로 추정",
+   "id": "A21.N1",
+   "src": "L001786.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "c"
+   ],
+   "subject": "보건진료소운영협의회(c)",
+   "cond": "⊤",
+   "act": "∃ u. 업무(u) ∧ 행위자(u,c)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "보건진료소운영협의회",
+   "obj_class": "body",
+   "note": "열거 업무 운영지원·운영건의를 하위 술어로 한정 가능",
+   "id": "A21.N2",
+   "src": "L001786.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ c. 보건의료제공(e) ∧ 대상(e,c) ∧ 효율적제공(e) ∧ 보건의료취약지역(c)",
+   "tgt": "농어촌 등 보건의료 취약지역의 주민",
+   "tgt_class": "person",
+   "obj": "보건의료",
+   "obj_class": "act",
+   "note": "목적 선언 조항이며 규범 효력은 없음",
+   "id": "A1.N1",
+   "src": "L001786.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "보건진료소(y)",
+   "act": "지도감독(x,y)",
+   "tgt": "보건진료소의 업무",
+   "tgt_class": "act",
+   "obj": "보건진료소",
+   "obj_class": "body",
+   "id": "A23.N1",
+   "src": "L001786.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d",
+    "m"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "보건소장보건지소장(d) ∧ 보건진료의료행위(m)",
+   "act": "∃ e. 지도(e) ∧ 행위자(e,x) ∧ 상대방(e,d) ∧ 대상(e,m)",
+   "tgt": "보건진료 전담공무원의 의료행위",
+   "tgt_class": "act",
+   "obj": "보건진료 전담공무원",
+   "obj_class": "body",
+   "note": "원문 '지도ㆍ감독하게 할 수 있다'를 지도(e)와 감독(e) 두 기호의 선택으로 옮겨야 하나, 원문 구조상 '지도ㆍ감독하게'로 묶여 있어 지도(e)로 표기하고 감독 병렬 해석은 note 로 남김",
+   "id": "A23.N2",
+   "src": "L001786.A23.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "진료수가기준(y)",
+   "act": "∃ e c. 정함(e,x,y) ∧ 내용(e,c)",
+   "tgt": "진료수가기준",
+   "tgt_class": "measure",
+   "obj": "보건진료소 진료수가기준",
+   "obj_class": "money",
+   "note": "'정하는 바에 따른다'는 보건복지부장관에게 정할 권한을 부여하고 그 정함에 따르라는 선언으로 해석; 구체적 기준 내용은 원문에 없음",
+   "id": "A25.N1",
+   "src": "L001786.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "공중보건의사(k) ∧ 효율적활용(x,k)",
+   "act": "∃ e. 평가(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ ∃ e2 c. 반영(e2) ∧ 행위자(e2,x) ∧ 내용(e2,c)",
+   "tgt": "배치 적정성",
+   "tgt_class": "measure",
+   "obj": "공중보건의사",
+   "obj_class": "personal_data",
+   "note": "평가 결과 반영의 시점(다음 연도)은 act 에 포함하지 않음",
+   "id": "A14_3.N1",
+   "src": "L001786.A14_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e1"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "∃ e1. 평가(e1) ∧ 행위자(e1,x)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,e1) ∧ ∃ b. 관계전문기관(b) ∧ 상대방(e,b)",
+   "tgt": "평가",
+   "tgt_class": "proceeding",
+   "obj": "평가",
+   "obj_class": "proceeding",
+   "id": "A14_3.N2",
+   "src": "L001786.A14_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "필요(x) ∧ 평가(k) ∧ 행위자(k,x)",
+   "act": "∃ e. 현장조사(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∨ ∃ e2 y. 의견청취(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 관계자(y)",
+   "tgt": "현장조사 또는 관계자 의견",
+   "tgt_class": "proceeding",
+   "obj": "배치 적정성 평가",
+   "obj_class": "proceeding",
+   "id": "A14_3.N3",
+   "src": "L001786.A14_3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "c"
+   ],
+   "subject": "보건복지부장관(x) ∨ 시도지사(x) ∨ 시군구청장(x)",
+   "cond": "권한(k) ∧ 일부(c,k) ∧ ∃ b. 대통령령정함(b)",
+   "act": "∃ e. 권한위임(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ (시도지사(y) ∨ 시군구청장(y) ∨ 배치기관장(y) ∨ 보건소장(y))",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "주체는 보건복지부장관·시도지사·시장군수구청장 중 누구든 가능하며 원문상 x 는 세 기관 모두를 포괄; 상대방 목록은 원문 열거 그대로",
+   "id": "A26.N1",
+   "src": "L001786.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "공중보건업무(k) ∧ 공중보건업무일부(c,k) ∧ ∃ b. 대통령령정함(b)",
+   "act": "∃ e. 권한위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 민간보건의료시설(y)",
+   "tgt": "공중보건업무의 일부",
+   "tgt_class": "proceeding",
+   "obj": "공중보건업무",
+   "obj_class": "act",
+   "note": "대상 c 는 공중보건업무의 일부(공중보건업무일부(c,k))로 읽는 것이 원문에 부합",
+   "id": "A26.N2",
+   "src": "L001786.A26.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "필요인정(x) ∧ 공중보건의사(y)",
+   "act": "∃ e. 근무지역변경(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "exempt": "∃ f. 관할내변경(f) ∧ 행위자(f,z) ∧ (시도지사(z) ∨ 시장군수구청장(z))",
+   "tgt": "근무기관ㆍ근무시설",
+   "tgt_class": "record",
+   "obj": "공중보건의사",
+   "obj_class": "person",
+   "note": "단서의 관할내 변경은 시ㆍ도지사 또는 시장ㆍ군수ㆍ구청장이 하므로 exempt 로 표시",
+   "id": "A6.N1",
+   "src": "L001786.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "e",
+    "c"
+   ],
+   "subject": "시도지사(z) ∨ 시장군수구청장(z)",
+   "cond": "∃ c0. 근무지역변경(c0,y) ∧ 행위자(c0,z) ∧ 관할내변경(c0)",
+   "act": "∃ e. 통보사건(e) ∧ 행위자(e,z) ∧ 상대방(e,w) ∧ 보건복지부장관(w) ∧ 내용(e,c) ∧ 지체없이(c0,e)",
+   "tgt": "변경 결과",
+   "tgt_class": "record",
+   "obj": "근무지역 변경",
+   "obj_class": "act",
+   "note": "제1항 단서에 따른 변경 주체를 조건으로 함",
+   "id": "A6.N2",
+   "src": "L001786.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공중보건의사(x)",
+   "cond": "근무시간중(e,x) ∧ ¬허가(e)",
+   "act": "직장이탈(e,x)",
+   "tgt": "직장",
+   "tgt_class": "record",
+   "obj": "근무시간",
+   "obj_class": "act",
+   "exempt": "∃ y. 허가권자(y,x) ∧ 허가(e) ∧ 행위자(e,y)",
+   "note": "허가 주체 목록은 허가권자 술어로 표현",
+   "id": "A8.N1",
+   "src": "L001786.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "보건복지부장관(x) ∨ 시도지사(x) ∨ 시군구장(x)",
+   "cond": "관할구역(x,y) ∧ 공중보건의사(y) ∧ (응급환자진료필요(c,x) ∨ (의료기관부재(c,x) ∧ (도서(c) ∨ 접경지역(c)) ∧ 주민건강보호필요(c,x)) ∨ 대규모환자발생(c))",
+   "act": "∃ e2. 이탈금지명령(e2,x,y) ∧ 행위자(e2,x) ∧ 상대방(e2,y)",
+   "tgt": "근무지역 이탈 금지",
+   "tgt_class": "measure",
+   "obj": "공중보건의사",
+   "obj_class": "person",
+   "note": "제2항 각 호 조건을 cond 에 전개. 의료법 제3조 의료기관 개념은 ext 로 처리",
+   "id": "A8.N2",
+   "src": "L001786.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "a"
+   ],
+   "subject": "시도지사(x) ∨ 시군구장(x)",
+   "cond": "∃ e0. 이탈금지명령(e0,x,y) ∧ 행위자(e0,x) ∧ 명령발령(e0,x)",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,보건복지부장관) ∧ 대상(e,e0)",
+   "tgt": "이탈금지명령 사실",
+   "tgt_class": "record",
+   "obj": "보건복지부장관",
+   "obj_class": "body",
+   "note": "지체 없이는 시각기한 조건으로 처리 필요; 보건복지부장관은 상대방 역할로 기록",
+   "id": "A8.N4",
+   "src": "L001786.A8.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "공중보건의사(y)",
+   "act": "∃ e. 허가(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,수련)",
+   "tgt": "전공의 수련",
+   "tgt_class": "act",
+   "obj": "공중보건의사",
+   "obj_class": "person",
+   "note": "1년의 범위 제한은 원문 수치 제한이라 조건 식에 넣지 않음",
+   "id": "A12.N1",
+   "src": "L001786.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "t",
+    "y",
+    "d"
+   ],
+   "subject": "⊤",
+   "cond": "수련기간(t,y) ∧ 의무복무기간(d,y)",
+   "act": "¬ 산입(t,d)",
+   "tgt": "의무복무기간",
+   "tgt_class": "record",
+   "obj": "수련기간",
+   "obj_class": "record",
+   "id": "A12.N2",
+   "src": "L001786.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "기관(x) ∧ 관할자(x)",
+   "cond": "∃ k. 관할구역(k) ∧ 관할(x,k) ∧ 보건진료전담공무원(y) ∧ 소속(y,k) ∧ (응급환자처치필요(k) ∨ (의료기관없음(k) ∧ 건강보호필요(k)) ∨ 다수환자사유(k))",
+   "act": "∃ e. 관할구역이탈금지명령(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "관할구역 이탈금지",
+   "tgt_class": "measure",
+   "obj": "보건진료 전담공무원",
+   "obj_class": "person",
+   "note": "x 는 특별자치시장·도지사·시장·군수·구청장; 관할 관계는 암묵적 결속",
+   "id": "A20.N1",
+   "src": "L001786.A20.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기관(x) ∧ 관할자(x)",
+   "cond": "보건진료전담공무원(y) ∧ 관사거주(y,y)",
+   "act": "∃ e. 관사운영비지원(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "관사운영비",
+   "tgt_class": "money",
+   "obj": "보건진료 전담공무원",
+   "obj_class": "person",
+   "exempt": "¬ 예산범위(x)",
+   "note": "예산의 범위에서 지원; 예산범위 판단은 암묵적 결속",
+   "id": "A20.N4",
+   "src": "L001786.A20.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "공중보건의사(x)",
+   "cond": "⊤",
+   "act": "의무복무기간(x) ↔ ∃ c. 군사교육소집기간(c) ∧ 마침(x,c)",
+   "tgt": "의무복무기간",
+   "tgt_class": "right",
+   "obj": "의무복무기간",
+   "obj_class": "right",
+   "note": "기간 3년은 군사교육소집기간을 제외하고 산정",
+   "id": "A7.N1",
+   "src": "L001786.A7.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "∃ y. 의무복무기간(y) ∧ 마침(y,x) ∧ 명단(c) ∧ 포함(c,y)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,병무청장) ∧ 내용(e,c)",
+   "tgt": "명단",
+   "tgt_class": "record",
+   "obj": "명단",
+   "obj_class": "record",
+   "note": "명단 포함 대상자 결속은 암묵적",
+   "id": "A7.N3",
+   "src": "L001786.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "(특별자치시장(x) ∨ 특별자치도지사(x) ∨ 시장(x) ∨ 군수(x) ∨ 구청장(x) ∨ 배치기관장(x)) ∧ 공중보건의사(y)",
+   "cond": "(∃ z. 관할지역(x,z) ∧ 근무(y,z)) ∨ (∃ b. 배치기관(x,b) ∧ 근무(y,b))",
+   "act": "∃ e. 지도감독(e,x,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "공중보건의사의 복무",
+   "tgt_class": "person",
+   "obj": "공중보건의사",
+   "obj_class": "person",
+   "note": "지도·감독의 구체적 방법은 조문에 없음; 선언적 권한 규정",
+   "id": "A14.N1",
+   "src": "L001786.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "공중보건의사(i) ∧ 신분박탈처분하려함(x,i) ∧ 처분(a,x,i)",
+   "act": "∃ e. 청문(e,a) ∧ 행위자(e,x)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "공중보건의사",
+   "obj_class": "person",
+   "note": "처분의 근거는 제9조의2제2항(규칙 참조). 사건 e 는 청문 행위",
+   "id": "A9_3.N1",
+   "src": "L001786.A9_3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "보건진료전담공무원(x)",
+   "cond": "복무사항(x)",
+   "act": "¬ 이법규정(x) → 지방공무원법준용(x)",
+   "tgt": "복무에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "지방공무원법",
+   "obj_class": "rule",
+   "exempt": "이법규정(x)",
+   "note": "「지방공무원법」 준용을 선언하는 조문. 행위자·상대방이 없으며, 예외는 이 법에서 규정한 사항.",
+   "id": "A24.N1",
+   "src": "L001786.A24"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L001786.A7.P2",
+   "src": "L001786",
+   "as": "사회복무요원",
+   "who": "공중보건의사(x) ∧ 의무복무기간(x)",
+   "scope": {
+    "uids": [
+     "L001622.A34.P2"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

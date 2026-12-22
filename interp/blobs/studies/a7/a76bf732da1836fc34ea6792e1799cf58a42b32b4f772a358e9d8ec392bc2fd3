@@ -1,0 +1,175 @@
+"""HS5 modal_label step 1: merge labels onto packet lines, validate, write summary.
+
+Usage: <venv python> merge_labels.py   (env PYTHONUTF8=1)
+Writes R/merged/labels_all.jsonl and R/merged/summary.md.
+On any validation failure, prints the problems and writes nothing.
+"""
+import collections
+import json
+import sys
+from pathlib import Path
+
+RUN = Path(__file__).resolve().parent.parent
+PACKETS = Path("<workspace>/out/runs/20261222-144634-modal_study-c9a2/packets")
+LABELS = RUN / "labels"
+OUT = RUN / "merged"
+EXPECTED_PACKETS = 117
+L1_FIELDS = ["sense", "actor", "clause_function", "script_error", "note"]
+NON_THIS = ["other", "not_this_modality", "unclear"]
+
+
+def read_lines(path):
+    text = Path(path).read_text(encoding="utf-8")
+    lines = text.split("\n")
+    if lines and lines[-1] == "":
+        lines.pop()
+    return [l[:-1] if l.endswith("\r") else l for l in lines]
+
+
+def collect():
+    problems = []
+    rows = []
+    packet_files = sorted(p for p in PACKETS.glob("*.jsonl") if not p.name.startswith("amendment_"))
+    if len(packet_files) != EXPECTED_PACKETS:
+        problems.append(f"expected {EXPECTED_PACKETS} non-amendment packets, found {len(packet_files)}")
+    for pf in packet_files:
+        stem = pf.stem
+        modality = stem.rsplit("_", 1)[0]
+        lf = LABELS / f"{stem}.labels.jsonl"
+        if not lf.exists():
+            problems.append(f"missing label file: {lf.name}")
+            continue
+        praw = read_lines(pf)
+        lraw = read_lines(lf)
+        if len(praw) != len(lraw):
+            problems.append(f"{stem}: packet has {len(praw)} lines, labels have {len(lraw)}")
+            continue
+        for i, (pr, lr) in enumerate(zip(praw, lraw)):
+            try:
+                p = json.loads(pr)
+            except json.JSONDecodeError as e:
+                problems.append(f"{stem} line {i}: packet JSON error {e}")
+                continue
+            try:
+                l = json.loads(lr)
+            except json.JSONDecodeError as e:
+                problems.append(f"{stem} line {i}: label JSON error {e}")
+                continue
+            if p.get("pid") != l.get("pid"):
+                problems.append(f"{stem} line {i}: pid mismatch packet={p.get('pid')} label={l.get('pid')}")
+                continue
+            if p.get("modality") != modality:
+                problems.append(f"{stem} line {i}: packet modality {p.get('modality')} != file modality {modality}")
+            missing = [k for k in ["pid", "sense", "actor", "clause_function", "script_error", "note"] if k not in l]
+            if missing:
+                problems.append(f"{stem} line {i}: label missing keys {missing}")
+                continue
+            if not isinstance(l["script_error"], list) or not all(isinstance(s, str) for s in l["script_error"]):
+                problems.append(f"{stem} line {i}: script_error is not a list of strings")
+                continue
+            if not isinstance(l["note"], str) or not isinstance(l["sense"], str):
+                problems.append(f"{stem} line {i}: note/sense not strings")
+                continue
+            row = {"modality": modality, "packet": stem, "line_no": i}
+            row.update(p)
+            for k in L1_FIELDS:
+                row["l1_" + k] = l[k]
+            rows.append(row)
+    return rows, problems
+
+
+def pct(n, d):
+    return f"{100.0 * n / d:.1f}%" if d else "n/a"
+
+
+def write_summary(rows, path):
+    mods = sorted({r["modality"] for r in rows})
+    by_mod = {m: [r for r in rows if r["modality"] == m] for m in mods}
+    packets_per = collections.Counter((r["modality"], r["packet"]) for r in rows)
+    out = []
+    out.append("# HS5 modal_label merge summary")
+    out.append("")
+    out.append(f"Total labelled lines: {len(rows)}. Packets: {len({r['packet'] for r in rows})} (amendment_* excluded). Validation: all pids in order, all line counts equal, no failures.")
+    out.append("")
+    out.append("## Lines per modality")
+    out.append("")
+    out.append("| modality | packets | lines |")
+    out.append("|---|---:|---:|")
+    for m in mods:
+        npk = len({p for (mm, p) in packets_per if mm == m})
+        out.append(f"| {m} | {npk} | {len(by_mod[m])} |")
+    out.append("")
+    out.append("## Sense counts and shares (per modality)")
+    for m in mods:
+        rs = by_mod[m]
+        cnt = collections.Counter(r["l1_sense"] for r in rs)
+        out.append("")
+        out.append(f"### {m} (n={len(rs)})")
+        out.append("")
+        out.append("| l1_sense | count | share |")
+        out.append("|---|---:|---:|")
+        for s, c in cnt.most_common():
+            out.append(f"| {s} | {c} | {pct(c, len(rs))} |")
+    out.append("")
+    out.append("## other / not_this_modality / unclear per modality")
+    out.append("")
+    out.append("| modality | other | not_this_modality | unclear | any of the three | share of any |")
+    out.append("|---|---:|---:|---:|---:|---:|")
+    for m in mods:
+        rs = by_mod[m]
+        c = {k: sum(1 for r in rs if r["l1_sense"] == k) for k in NON_THIS}
+        anyc = sum(1 for r in rs if r["l1_sense"] in NON_THIS)
+        out.append(f"| {m} | {c['other']} | {c['not_this_modality']} | {c['unclear']} | {anyc} | {pct(anyc, len(rs))} |")
+    out.append("")
+    out.append("## l1_script_error counts per value per modality")
+    out.append("")
+    out.append("A line counts once per value it carries (script_error is a list; multi-valued lines are counted under each value).")
+    out.append("")
+    values = sorted({s for r in rows for s in r["l1_script_error"]})
+    out.append("| value | " + " | ".join(mods) + " | total |")
+    out.append("|---|" + "---:|" * len(mods) + "---:|")
+    for v in values:
+        cells = []
+        tot = 0
+        for m in mods:
+            c = sum(1 for r in by_mod[m] if v in r["l1_script_error"])
+            tot += c
+            cells.append(str(c))
+        out.append(f"| {v} | " + " | ".join(cells) + f" | {tot} |")
+    multi = collections.Counter(len(r["l1_script_error"]) for r in rows)
+    out.append("")
+    out.append("Number of script_error values per line: " + ", ".join(f"{k}: {multi[k]}" for k in sorted(multi)) + ".")
+    out.append("")
+    out.append("## Share of lines with a non-empty note")
+    out.append("")
+    out.append("| modality | lines with note | share |")
+    out.append("|---|---:|---:|")
+    tot_note = 0
+    for m in mods:
+        rs = by_mod[m]
+        n = sum(1 for r in rs if r["l1_note"].strip() != "")
+        tot_note += n
+        out.append(f"| {m} | {n} | {pct(n, len(rs))} |")
+    out.append(f"| all | {tot_note} | {pct(tot_note, len(rows))} |")
+    out.append("")
+    path.write_text("\n".join(out), encoding="utf-8", newline="\n")
+
+
+def main():
+    rows, problems = collect()
+    if problems:
+        print(f"VALIDATION FAILED: {len(problems)} problem(s). Nothing written.")
+        for p in problems[:100]:
+            print("  " + p)
+        return 1
+    OUT.mkdir(parents=True, exist_ok=True)
+    with open(OUT / "labels_all.jsonl", "w", encoding="utf-8", newline="\n") as f:
+        for r in rows:
+            f.write(json.dumps(r, ensure_ascii=False) + "\n")
+    write_summary(rows, OUT / "summary.md")
+    print(f"OK: {len(rows)} lines merged; wrote merged/labels_all.jsonl and merged/summary.md")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

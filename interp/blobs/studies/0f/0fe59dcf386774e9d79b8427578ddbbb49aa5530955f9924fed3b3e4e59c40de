@@ -1,0 +1,135 @@
+# Label guide: obligation (…하여야 한다, …해야 한다), v1.1
+
+Each line is a clause ending in "must". Say which legal act the "must" performs. First ask who or what the subject is
+(a thing, a private party, a public body), then what frame the clause stands in. The attached verb alone does not decide:
+제출, 통보, 수립, 받다, 포함되다 each occur in several senses. Read `common.md` once before the first packet.
+- Label the last verb (the one the ending attaches to); verbs joined before it by 하여/하고 are context. If the last verb is
+  an empty carrier (하다, 조치하다, 처리하다), its noun or the verb before it decides.
+- "…하지 아니하여야 한다" stays in this modality: label by the actor sense, note "negative duty". Actor type not in the
+  sentence: 자 = private senses, 기관 or 장 = public senses.
+
+## Senses
+**A. No actor addressed**
+- `required_contents`: a plan, notice or document must contain the items named, usually a list that follows.
+  Cues: N에는 다음 각 호의 사항이 포함되어야 한다; subject 사항이; topic is a document or plan.
+  Ex: hdc25850d62 "기본계획에는 다음 각 호의 사항이 포함되어야 한다"; h78b3b9e8e8 "서면에는 … 사항이 포함되어야 한다".
+  Neighbour `status_or_standard_requirement`: 포함되어야 said of members of a body (…자가 1명 이상 포함되어야) is the requirement.
+- `status_or_standard_requirement`: a thing, facility, plan, body or person must have a property: a qualification, a technical
+  standard, conformity, a quota or quorum, a right or value that must stay in place. A condition of validity or conformity.
+  Cues: non-agent topic + stative, passive or copular predicate (…이어야, 적합하여야, 이상이 되어야, 지나지 않아야); a right or
+  value in the passive with no addressee (보장ㆍ보호ㆍ존중되어야); a technical or facility standard with no written actor
+  (…에는 …을 설치하여야 한다); eligibility of a "wants to" subject (등록하려는 자는 … 요건을 갖추어야, …법인이어야): no step is named.
+  Ex: h44cc5d5514 "관세법인의 사원은 관세사이어야 한다"; h5e8037dcbe "사외이사의 수는 이사 총수의 과반수가 되어야 한다".
+  Neighbour `regulated_party_duty`: if a person is told to do something (교육을 받아야, 설치하여야), it is a duty.
+  Neighbour `form_or_manner_of_act`: an act or activity as subject + when, how long or how (교육은 2시간 이상 실시되어야, 7일 전에 송달되어야) = manner.
+- `form_or_manner_of_act`: the act is required or allowed elsewhere; this clause fixes only its form, method, time, place,
+  order or basis, including how an amount is computed or settled, or adds a care or quality constraint to it.
+  Cues: N(으)로 하여야 한다 (서면, 방법, 방식), …에 의하여야 한다; the subject is an act noun (신청은, 통지는); 이 경우 or 다만
+  sentence that refines the sentence before; 고려하여/준하여/기준에 따라 + 정하다, 산정하다; …되도록 / 가능하도록 하여야 한다;
+  …할 때에는 … 주의ㆍ고려ㆍ존중하여야, 공정성을 유지하여야.
+  Ex: hec2abbe606 "…사항을 분명하게 밝힌 서면으로 하여야 한다"; heeee66c436 "환지신청은 … 협의기간에 하여야 한다".
+  Neighbour: any actor sense. If this clause is the place that imposes the act, label by actor even when it also names a
+  deadline or a form ("30일 이내에 제출하여야 한다" is not manner). A deadline or priority for a decision of a body (N일 이내에
+  결정ㆍ의결하여야, 우선하여 처리하여야) is `authority_procedure_step`.
+  "…와 협의하여 / 의견을 들어 / 심의를 거쳐 + V하여야 한다": if this clause imposes V, label by V (협의하여 표준을 제정ㆍ시행 =
+  policy). If V is given elsewhere (…할 때에는 … 협의하여야, 거쳐야, 들어야), the step is the news: toward another public body =
+  `inter_agency_duty`; hearing parties, experts or a committee = `authority_procedure_step`.
+
+**B. Private or regulated actor**
+- `prerequisite_or_clearance`: someone who wants to do or get something must first take the step named: apply, file, obtain
+  an approval, permit, certificate or training, pay, prove. Not taking the step means not getting or not being allowed.
+  Cues: …하려는 자는, …하려면, …받으려는, …되려는, …하고자 하는 경우; 미리, …전에; 변경인가ㆍ허가ㆍ승인을 받아야;
+  이의가 있는 자 + period. Also an official who needs a permit for his own conduct.
+  An approving act of an authority that the party must obtain (인가, 허가, 승인, 검사, 인증, 확인, 재발급을 받아야) is this sense
+  also when an event triggers it (공사를 완료한 때 준공검사, 증축한 경우 인증을 다시). Training or a health check (교육, 건강진단을
+  받아야) is this sense only with a "before" frame; else `regulated_party_duty`.
+  Ex: h4156989f5d "변경하려면 … 변경인가를 받아야 한다"; he7c82e0b17 "이의가 있는 자는 … 30일 이내에 … 제출해야 한다".
+  Neighbour `report_or_filing_to_authority`: obtaining an authority's act = clearance; telling or handing in (신고, 보고, 제출,
+  등기, also 제출하여 검토를 받아야) after an event or periodically = report; a filing due before the person may start
+  (착공일까지, 사용개시 전에) = prerequisite.
+- `report_or_filing_to_authority`: a private or regulated party must report, notify, register or hand in records to an
+  authority or registry, on an event or periodically, whether it wants anything or not.
+  Cues: private subject + agency addressee (장관에게, 시장ㆍ군수ㆍ구청장에게); …한 경우, …한 후, 매년 + N일 이내; 신고, 보고, 등기.
+  Ex: h97c1b54bdf "장관에게 축산물 판매가격을 보고하여야 한다"; hc6372ac9fe "이행했을 때에는 지체 없이 … 보고해야 한다".
+  Neighbour `inter_agency_duty`: the reporting side is a public body or public corporation = inter-agency.
+- `regulated_party_duty`: a private person, business, employer or association must do a substantive act or keep a conduct:
+  install, stockpile, keep records, pay, compensate, appoint, undergo an examination or training, make someone do something,
+  follow an order, make an effort. Residual sense for private actors.
+  Cues: subject 사업자, 사업주, 회사, 운전자, 조합; 받아야 한다 without a "wants to" frame; duty owed to another private party.
+  Ex: h5584251772 "가스도매사업자는 … 천연가스를 비축하여야 한다"; hdf596c570d "회사는 … 새로운 감사인을 선임하여야 한다".
+
+**C. Public actor**
+- `inter_agency_duty`: a public body must report, notify, submit, reply, consult, send staff, or obtain an approval, consent
+  or resolution, toward another public body or the National Assembly. Both sides are public.
+  Cues: 장관에게, 국회에, 관계 기관에, 지방자치단체에 as addressee; 요청을 받은 … 장은; 승인ㆍ동의ㆍ의결을 받아야, 승인을 요청하여야;
+  calendar dates (매년 3월 31일까지).
+  Ex: h6f777fc3b1 "법원은 … 그 취지를 특허심판원장에게 통보하여야 한다"; ha98ee7a119 "종합계획을 국회에 보고하여야 한다".
+- `policy_or_plan_mandate`: the State, the Government, a local government or a minister must make or carry out a plan,
+  policy, measure package or system, set up and run a standing body, or foster, expand, minimise.
+  Cues: object 계획, 시책, 대책, 체계, 시스템, 인력, 표준; 수립ㆍ시행, 구축ㆍ운영, 양성, 확대, 참여하도록; 위원회ㆍ협의회ㆍ센터를
+  설치ㆍ운영; …을 위하여; N년마다. Also the review clause "…의 타당성을 N년마다 검토하여 개선 등의 조치를 하여야 한다", and
+  standing measures or services for a goal with no triggering case; measures triggered by an event in a case are a bound act.
+  Ex: hf17013a888 "인력을 양성하여야 한다"; h546c55b902 "3년마다 국가공간정보센터 운영에 관한 계획 … 을 수립해야 한다".
+  Neighbour `regulated_party_duty`: a private party that must draw up a plan (h6de5aa7dbc 장기추적조사계획) has a party duty.
+- `authority_bound_act`: a body, court or official must perform an act that settles or changes someone's legal position or
+  gives them something, once the conditions hold: issue, grant, admit, revoke, dismiss, appoint or designate an outside
+  person or body, end a measure, take protective measures in a case, enforce; levy, collect, claw back or give a payment
+  notice (부과, 징수, 환수, 납부고지: they fix what a person owes); pay or subsidise named recipients (지급, 보조).
+  Ex: h1f4e9b0a17 "허가를 취소하여야 한다"; hd001c56869 "합격한 사람에 대하여 … 인증서 … 를 발급하여야 한다".
+- `authority_procedure_step`: a body, court or official must take a step that handles a matter without fixing its outcome:
+  notify or inform a party, publish, hear, verify, record, file, store, forward, convene, decide within a period or with
+  priority, supervise staff, name own staff for a task (담당공무원 지정), keep facilities, have a subordinate do such a step;
+  also a conduct rule for officials. Residual sense for public actors.
+  Cues: addressee is the applicant, party or public (신청인에게, 관계인에게); 통지, 알리다, 공고, 확인, 편철, 제출받다, 의견 수렴.
+  Ex: he89c92a9ed "3일 이내에 신고수리 여부를 신고인에게 통지하여야 한다"; hf98cbfcbe9 "사본을 수사기록에 편철하여야 한다".
+  Tie-break: does the act, with its outcome fixed by the clause, change someone's legal position or give them something? Yes = bound act.
+
+**D. Rest**: `other` (seen: a subordinate must take instructions from a superior), `not_this_modality`, `unclear`.
+
+## Precedence (first that fits wins)
+1. `required_contents`
+2. `status_or_standard_requirement` (the subject is not an act or activity)
+3. `form_or_manner_of_act` (only when the act is given elsewhere)
+4. `prerequisite_or_clearance` (a "wants to" or "before" frame, or an approving act to obtain)
+5. `report_or_filing_to_authority`
+6. `regulated_party_duty`
+7. `inter_agency_duty`
+8. `policy_or_plan_mandate`
+9. `authority_bound_act`
+10. `authority_procedure_step`
+11. `other`, `not_this_modality`, `unclear`
+Senses 4 to 6 need a private or regulated actor (4 also an official seeking a permit for himself); 7 to 10 a public actor.
+
+## Fields for every line (the same in all seven guides; full text in `common.md`)
+Judge from `sentence` and `clause`. Script fields are hints only: `role=condition/coordinated` is often wrong,
+`attached_quality` is unreliable, `subject` is often empty; noun + 하다 in `attached` (서면 하다, 3년 하다) is an artifact but a real cue.
+- `sense`: one name from this guide. `other` = readable, of this modality, fits nothing (say what in `note`);
+  `not_this_modality` = the ending is not this modality (name the true one in `note`); `unclear` = cannot be read.
+- `actor`: who the labelled predicate is about. No subject written: infer only when the sentence names the actor elsewhere
+  or the act belongs to one type only (허가, 부과, 재판); else `none_or_thing`. A thing as subject stays `none_or_thing`. One of
+  `state_or_public_body` (State, local government, agency or its head, committee, public corporation, school or its head) |
+  `official_or_office_holder` (공무원, 위원, 위원장, 검사, 교원, 임직원 of a public body) | `court` (법원, 재판장, 법원사무관등, 등기관) |
+  `regulated_status_holder` (licence, registration, designation, or body made by statute: …업자, 허가받은 자, 사업시행자, 보험회사, 조합, 협회) |
+  `private_person_or_business` (누구든지, applicant, owner, worker, 사업주, 수급인, 원사업자, 노동조합, company, …하려는 자) |
+  `none_or_thing` (a thing, amount, period, document, provision, right; no actor) | `mixed` (two or more types named together).
+- `clause_function`: `rule` (final operative clause, or a 하며/하고/하되 clause coordinated with another rule) |
+  `condition` (inside a 경우/때/자/것/면 head, a relative clause on any noun, or a ground item of a penalty list) |
+  `adverbial` ("without X", means or manner of the main predicate) | `embedded` (definition, quote, heading, content clause, descriptive list item).
+- `script_error`: list from `wrong_modality`; `wrong_role` (role assertion or coordinated on a clause that is not `rule`, or role
+  condition on a `rule`); `bad_attached` (`attached` is not the word the ending attaches to; noun + 하다 and short stems are no
+  errors); `bad_cut` (`clause` opens with a dangling fragment such as 있는, 되는, 자는, 또는, 및, 항, or inside a parenthesis or
+  quote, or spans two sentences; lost modifiers or a lost subject are no errors); `bad_proviso` (`proviso` is set but the
+  clause is not in a 다만 sentence, or the reverse). Nothing wrong: `["none"]`.
+- `note`: at most 15 words, only when useful; else `""`.
+
+## Output
+Write `labels/<packet>.labels.jsonl`: one JSON per input line, same order, nothing else:
+`{"pid":"<pid>","sense":"<sense>","actor":"<actor>","clause_function":"<function>","script_error":["none"],"note":""}`
+No web, no other files, no script that assigns labels; judge each line alone.
+
+## Changes
+From open coding (v2): `applicant_prerequisite` renamed `prerequisite_or_clearance`, `programmatic_mandate` renamed
+`policy_or_plan_mandate`; `authority_bound_act` limited to acts that change a legal position, `authority_procedure_step` is
+the public residual; v1 `duty_to_ensure_or_cause` not adopted. v1.1 (after the pilot): last-verb rule; negative duties stay;
+decision deadlines = step; payment notices = bound act; event-triggered clearances; eligibility = status; passive of an
+activity = manner; consultation + V labelled by V; a public body needing another's approval = inter-agency.

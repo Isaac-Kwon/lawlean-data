@@ -1,0 +1,1510 @@
+{
+ "law": "L011370",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "지식서비스거래",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A9.P1",
+   "gloss": "x 는 1인 창조기업의 지식 서비스 거래"
+  },
+  {
+   "name": "지식서비스제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A9.P1",
+   "gloss": "x 가 지식서비스를 제공하는 1인 창조기업 또는 그로부터 지식서비스를 제공받는 자"
+  },
+  {
+   "name": "지원사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A9.P1",
+   "gloss": "사건 e 는 주체 x 가 개체 y 에 대하여 하는 지원사업"
+  },
+  {
+   "name": "지원사업대상방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011370.A9.P2",
+   "instrument": "대통령령",
+   "what": "지원사업의 대상 및 방법 등에 필요한 사항"
+  },
+  {
+   "name": "관련정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A7",
+   "gloss": "i 는 개체 x 와 관련된 1인 창조기업 정보"
+  },
+  {
+   "name": "종합관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A7",
+   "gloss": "x 가 정보 i 를 종합적으로 관리하는 행위"
+  },
+  {
+   "name": "협력기반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A7",
+   "gloss": "기반 g 는 1인 창조기업 간의 협력을 위한 기반"
+  },
+  {
+   "name": "유용정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A7",
+   "gloss": "i 는 1인 창조기업 활동에 유용한 정보"
+  },
+  {
+   "name": "종합관리시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A7",
+   "gloss": "s 는 종합관리시스템"
+  },
+  {
+   "name": "1인창조기업",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011370.A2.I1",
+   "src": "L011370.A7",
+   "gloss": "정의어 1인 창조기업"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "교육훈련지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A10.P1",
+   "gloss": "c 는 정부 x 가 지원하는 교육훈련 사건 e 의 내용"
+  },
+  {
+   "name": "교육훈련업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A10.P2",
+   "gloss": "x 는 교육훈련에 관한 업무"
+  },
+  {
+   "name": "교육기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011370.A10.P2",
+   "params": [
+    "x"
+   ],
+   "def": "법인(x) ∧ ∃ g. 정부지정(g,x) ∧ 인력시설충족(x)",
+   "gloss": "대통령령으로 정하는 인력 및 시설 등을 갖춘 법인으로서 정부가 지정하는 기관 또는 단체"
+  },
+  {
+   "name": "인력시설충족",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011370.A10.P2",
+   "instrument": "대통령령",
+   "what": "교육기관 인력 및 시설 기준"
+  },
+  {
+   "name": "정부지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A10.P2",
+   "gloss": "g 는 정부가 x 를 교육기관으로 지정한 행위"
+  },
+  {
+   "name": "경비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A10.P3",
+   "gloss": "c 는 교육기관 x 에 대한 업무 수행 경비 지원 내용"
+  },
+  {
+   "name": "경비지원방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011370.A10.P3",
+   "instrument": "대통령령",
+   "what": "경비 지원의 방법"
+  },
+  {
+   "name": "지정취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A10.P4",
+   "gloss": "e 는 정부가 교육기관 x 의 지정을 취소한 처분"
+  },
+  {
+   "name": "업무정지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011370.A10.P4",
+   "gloss": "e 는 정부가 교육기관 x 의 업무 일부 또는 전부를 기간 g 동안 정지한 처분"
+  },
+  {
+   "name": "지정기준미달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A10.P4",
+   "gloss": "x 가 제5항의 지정기준에 미치지 못함"
+  },
+  {
+   "name": "업무불충실",
+   "arity": 1,
+   "kind": "ot",
+   "arity_check": 1,
+   "src": "L011370.A10.P4",
+   "phrase": "충실히 수행하지 못하거나"
+  },
+  {
+   "name": "지정절차",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L011370.A10.P5",
+   "instrument": "대통령령",
+   "what": "교육기관 지정 및 지정 취소의 기준·절차 등"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A11.P1",
+   "gloss": "x 가 개체 y 에 지원을 제공하는 행위의 주체 관계 (x 는 중소벤처기업부장관, y 는 1인 창조기업)"
+  },
+  {
+   "name": "기술개발지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A11.P1.I1",
+   "gloss": "c 는 개체 y 의 기술개발을 위한 지원 내용"
+  },
+  {
+   "name": "공동기술개발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A11.P1.I2",
+   "gloss": "c 는 1인 창조기업과 중소기업 간 공동 기술개발 지원 내용"
+  },
+  {
+   "name": "촉진지원",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011370.A11.P1.I3",
+   "phrase": "기술개발을 촉진하기 위하여 필요한 사항"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "위임권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A21.P1",
+   "gloss": "x 는 이 법에 따른 중앙행정기관의 장의 권한"
+  },
+  {
+   "name": "중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A21.P1",
+   "gloss": "x 는 중앙행정기관의 장"
+  },
+  {
+   "name": "하위지자체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A21.P1",
+   "gloss": "x 는 특별시장·광역시장·특별자치시장·도지사·특별자치도지사 또는 시장·군수·구청장"
+  },
+  {
+   "name": "권한일부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A21.P1",
+   "gloss": "c 는 권한 k 의 일부"
+  },
+  {
+   "name": "위탁업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A21.P2",
+   "gloss": "c 는 이 법에 따른 업무 k 의 일부"
+  },
+  {
+   "name": "전담기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011370.A16.P1",
+   "see": "L011370.A16.P1",
+   "gloss": "x 는 전담기관 등"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L011370.A21.P1",
+   "instrument": "대통령령",
+   "what": "권한 일부 위임의 바에 관한 사항"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "전통식품",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010607.A2.I4",
+   "see": "식품산업진흥법 제2조제4호",
+   "gloss": "x 는 국산 농수산물을 주원료로 예로부터 전승되는 원리로 제조한 식품"
+  },
+  {
+   "name": "수산전통식품",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L013683.A2.I7",
+   "see": "수산식품산업의 육성 및 지원에 관한 법률 제2조제7호",
+   "gloss": "x 는 국산 수산물을 주원료로 예로부터 전승되는 원리로 제조한 수산식품"
+  },
+  {
+   "name": "품질인증기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A18",
+   "gloss": "x 는 전통식품 및 수산전통식품의 품질인증 기준"
+  },
+  {
+   "name": "완화된품질인증기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011370.A18",
+   "instrument": "대통령령",
+   "what": "전통식품 및 수산전통식품의 품질인증 기준 완화 방법과 범위",
+   "gloss": "완화된 품질인증 기준의 구체적 내용"
+  },
+  {
+   "name": "해외시장진출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A13",
+   "gloss": "x 는 1인 창조기업의 해외시장 진출"
+  },
+  {
+   "name": "촉진목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A13",
+   "gloss": "사업 k 는 해외시장 진출을 촉진하기 위한 것"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "국민인식",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A14",
+   "gloss": "x 는 1인 창조기업에 대한 국민의 인식"
+  },
+  {
+   "name": "창조기업",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011370.A2.I1",
+   "gloss": "1인 창조기업",
+   "params": [
+    "x"
+   ],
+   "def": "1인창조기업(x)"
+  },
+  {
+   "name": "육성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A14",
+   "gloss": "x 는 1인 창조기업의 육성 목적 사업"
+  },
+  {
+   "name": "성공사례",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A14.I1",
+   "gloss": "x 는 1인 창조기업의 성공사례"
+  },
+  {
+   "name": "발굴포상홍보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A14.I1",
+   "gloss": "사건 e 는 사례 c 의 발굴ㆍ포상 및 홍보"
+  },
+  {
+   "name": "포럼세미나",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A14.I2",
+   "gloss": "x 는 1인 창조기업 활성화를 위한 포럼 및 세미나"
+  },
+  {
+   "name": "개최",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A14.I2",
+   "gloss": "사건 e 는 x 의 개최"
+  },
+  {
+   "name": "고시사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A14.I3",
+   "gloss": "x 는 중소벤처기업부장관이 필요하다고 인정하여 공고하는 사업"
+  },
+  {
+   "name": "중소벤처기업부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A14.I3",
+   "gloss": "x 는 중소벤처기업부장관"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011370.A14.I3",
+   "phrase": "필요하다고 인정하여",
+   "gloss": "x 가 사업 y 를 필요하다고 인정하는 것 (불확정)"
+  },
+  {
+   "name": "창의성전문성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A1",
+   "gloss": "x 는 창의성과 전문성을 갖춘 자"
+  },
+  {
+   "name": "창조기업설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A1",
+   "gloss": "e 는 개체 x 의 1인 창조기업 설립 사건"
+  },
+  {
+   "name": "설립촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A1",
+   "gloss": "e 는 이 법이 창조기업 설립을 촉진하는 사건"
+  },
+  {
+   "name": "성장기반조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A1",
+   "gloss": "e 는 이 법이 성장기반을 조성하는 사건"
+  },
+  {
+   "name": "국민경제발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A1",
+   "gloss": "x 는 국민경제 발전 상태"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A1",
+   "gloss": "x 를 e 의 목적으로 한다"
+  },
+  {
+   "name": "육성계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A5.P1",
+   "gloss": "x 는 1인 창조기업 육성계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A5.P1",
+   "gloss": "사건 e 는 주체가 육성계획을 3년마다 협의를 거쳐 세우는 행위"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A5.P1",
+   "gloss": "사건 e 는 육성계획을 시행하는 행위"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A5.P1",
+   "gloss": "사건 e 는 관계 중앙행정기관의 장과 협의하는 행위"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A5.P2",
+   "gloss": "육성계획 x 에 사항 y 가 포함됨"
+  },
+  {
+   "name": "기본방향",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A5.P2.I1",
+   "gloss": "x 는 육성 정책의 기본방향 사항"
+  },
+  {
+   "name": "창업지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A5.P2.I2",
+   "gloss": "x 는 1인 창조기업 창업지원 사항"
+  },
+  {
+   "name": "기반조성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A5.P2.I3",
+   "gloss": "x 는 대상별 기반조성 사항"
+  },
+  {
+   "name": "통계조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A5.P2.I4",
+   "gloss": "x 는 1인 창조기업 관련 통계 조사ㆍ관리 사항"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A5.P2.I5",
+   "gloss": "x 는 육성을 위하여 필요한 사항"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A5.P3",
+   "gloss": "사건 e 는 자료 제출이나 의견 진술을 요청하는 행위"
+  },
+  {
+   "name": "따르다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A5.P3",
+   "gloss": "사건 e 는 요청에 따르는 행위"
+  },
+  {
+   "name": "특별한사정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011370.A5.P3",
+   "phrase": "특별한 사정이 없으면"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011370.A5.P3",
+   "phrase": "필요한 경우"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A5.P1",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A15",
+   "gloss": "x 는 1인 창조기업에 필요한 자금"
+  },
+  {
+   "name": "융자투자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A15.P1",
+   "gloss": "행위 e 는 정부가 1인 창조기업에 자금을 융자ㆍ투자하는 행위"
+  },
+  {
+   "name": "보증제도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A15.P2",
+   "gloss": "x 는 1인 창조기업을 대상으로 하는 보증제도"
+  },
+  {
+   "name": "수립운용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A15.P2",
+   "gloss": "행위 e 는 정부가 보증제도를 수립ㆍ운용하도록 하는 행위(신용보증기금 등에 대해)"
+  },
+  {
+   "name": "신용보증재단",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L002005.A9",
+   "gloss": "x 는 지역신용보증재단법에 따라 설립한 신용보증재단"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "감독필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011370.A19.P1",
+   "gloss": "x 는 감독에 필요하다고 인정하는 경우의 상황",
+   "phrase": "감독에 필요하다고 인정하는 경우"
+  },
+  {
+   "name": "지원센터",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011370.A8.P1",
+   "gloss": "x 는 지원센터",
+   "see": "L011370.A8.P1"
+  },
+  {
+   "name": "업무재산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A19.P1",
+   "gloss": "c 는 기관 x 의 업무 및 재산에 관한 사항"
+  },
+  {
+   "name": "보고자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A19.P1",
+   "gloss": "사건 e 는 보고 또는 자료 제출을 명하는 행위"
+  },
+  {
+   "name": "현장출입서류검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A19.P1",
+   "gloss": "사건 e 는 소속 공무원으로 하여금 현장출입 또는 서류검사를 하게 하는 행위"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A19.P1",
+   "gloss": "사건 e 는 감독에 필요한 조치"
+  },
+  {
+   "name": "출입검사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A19.P3",
+   "gloss": "x 는 제1항 및 제2항에 따라 출입·검사를 하는 사람"
+  },
+  {
+   "name": "권한증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A19.P3",
+   "gloss": "c 는 출입검사자 x 의 권한을 표시하는 증표"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A19.P3",
+   "gloss": "x 는 관계인"
+  },
+  {
+   "name": "내보임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A19.P3",
+   "gloss": "사건 e 는 증표를 관계인에게 내보이는 행위"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A20",
+   "gloss": "e 는 처분 p 에 앞서 청문을 실시하는 사건"
+  },
+  {
+   "name": "처분대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A20",
+   "gloss": "p 는 청문을 거쳐야 하는 처분으로 e 가 규율하는 개체"
+  },
+  {
+   "name": "지정취소처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A20",
+   "gloss": "p 는 지원센터·교육기관·전담기관의 지정을 취소하는 처분"
+  },
+  {
+   "name": "업무정지처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A20",
+   "gloss": "p 는 업무의 전부 또는 일부를 정지하는 처분"
+  },
+  {
+   "name": "선정취소처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A20",
+   "gloss": "p 는 1인 창조기업의 사업화 지원 대상 선정을 취소하는 처분"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌칙적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A22",
+   "gloss": "x 는 「형법」 제129조부터 제132조까지의 벌칙이 적용되는 대상"
+  },
+  {
+   "name": "전담기관임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A22",
+   "gloss": "x 는 제21조에 따라 위탁받은 업무에 종사하는 전담기관 등의 임직원"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "조세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A17",
+   "gloss": "x 는 소득세·법인세·취득세·재산세·등록면허세 등 조세"
+  },
+  {
+   "name": "조세감면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A17",
+   "gloss": "사건 e 에서 x 가 y 에 대한 조세를 감면하는 행위"
+  },
+  {
+   "name": "조세관계법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A17",
+   "gloss": "x 는 조세특례제한법·지방세특례제한법 등 조세 관계 법률에서 정하는 기준"
+  },
+  {
+   "name": "선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A12.P1",
+   "gloss": "사건 e 에서 행위자 x 가 개체 y 를 사업화 지원 대상으로 선정함"
+  },
+  {
+   "name": "사업화지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A12.P1",
+   "gloss": "사건 e 에서 행위자 x 가 아이디어 y 의 사업화를 지원함"
+  },
+  {
+   "name": "사업성공가능성",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011370.A12.P1",
+   "phrase": "사업 성공 가능성이 높은",
+   "gloss": "x 는 사업 성공 가능성이 높은 아이디어를 가짐 (불확정)"
+  },
+  {
+   "name": "선정취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A12.P2",
+   "gloss": "사건 e 에서 행위자 x 가 선정 y 를 취소함"
+  },
+  {
+   "name": "선정취소사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A12.P2.I1",
+   "gloss": "개체 y 에 대해 호 k 의 선정취소 사유가 성립함"
+  },
+  {
+   "name": "도용부정선정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A12.P2.I1",
+   "gloss": "x 는 아이디어 도용 등 거짓이나 부정한 방법으로 선정됨"
+  },
+  {
+   "name": "사업화포기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A12.P2.I2",
+   "gloss": "x 는 사업화를 포기함"
+  },
+  {
+   "name": "책임사업화지연",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011370.A12.P2.I3",
+   "phrase": "책임 있는 사유로 사업화가 지연되어 성과를 거두기 곤란하거나 완수 능력이 없다고 인정되는 경우",
+   "gloss": "x 의 책임 있는 사유로 사업화가 지연됨 (불확정)"
+  },
+  {
+   "name": "사업화계속불가",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011370.A12.P2.I4",
+   "phrase": "부도·폐업 등의 사유로 사업화를 계속 수행하는 것이 불가능하거나 계속 수행할 필요가 없다고 인정되는 경우",
+   "gloss": "x 가 부도·폐업 등으로 사업화를 계속 수행할 수 없음 (불확정)"
+  },
+  {
+   "name": "선정기준절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011370.A12.P3",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 선정의 기준·절차, 제2항에 따른 선정취소의 절차, 지원의 범위 등 필요한 사항"
+  },
+  {
+   "name": "비슷한명칭사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A16.P3",
+   "gloss": "x 가 제1항에 따라 지정된 전담기관이 아니면서 이와 비슷한 명칭을 사용함"
+  },
+  {
+   "name": "과태료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011370.A23.P1",
+   "gloss": "c 는 사건 k 에 대해 부과되는 과태료"
+  },
+  {
+   "name": "부과징수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011370.A23.P2",
+   "gloss": "사건 e 는 과태료를 부과ㆍ징수하는 행위"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "중소벤처기업부장관(x)",
+   "cond": "지식서비스거래(y) ∧ 지식서비스제공(y,z)",
+   "act": "∃ e. 지원사업(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "지식서비스 거래 지원사업",
+   "tgt_class": "act",
+   "obj": "1인 창조기업",
+   "obj_class": "body",
+   "note": "활성화 목적 조건은 open_texture 로 남김",
+   "id": "A9.N1",
+   "src": "L011370.A9.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "g",
+    "s"
+   ],
+   "subject": "중소벤처기업부장관(x)",
+   "cond": "관련정보(i,x) ∧ 1인창조기업(x) ∨ 협력기반(g) ∨ 유용정보(i)",
+   "act": "∃ e. 종합관리(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 종합관리시스템(s) ∧ 내용(e,s)",
+   "tgt": "1인 창조기업 관련 정보",
+   "tgt_class": "record",
+   "obj": "종합관리시스템",
+   "obj_class": "act",
+   "note": "원문은 구축ㆍ운영할 수 있다 — 권한(power). 목적 조건(협력기반 구축, 유용한 정보 제공)을 cond 에 두었다.",
+   "id": "A7.N1",
+   "src": "L011370.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 교육훈련지원(e,c) ∧ 행위자(e,x)",
+   "tgt": "교육훈련",
+   "tgt_class": "act",
+   "obj": "1인 창조기업",
+   "obj_class": "act",
+   "note": "대상은 1인 창조기업 및 창업 예정자의 전문성·역량 강화",
+   "id": "A10.N1",
+   "src": "L011370.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "정부(x)",
+   "cond": "교육훈련업무(f)",
+   "act": "∃ e y. 위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,f) ∧ 교육기관(y)",
+   "tgt": "교육훈련 업무",
+   "tgt_class": "act",
+   "obj": "교육기관",
+   "obj_class": "body",
+   "id": "A10.N2",
+   "src": "L011370.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "교육기관(y) ∧ ∃ e0. 위탁(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,y)",
+   "act": "∃ e. 경비지원(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "업무 수행 경비",
+   "tgt_class": "money",
+   "obj": "교육기관",
+   "obj_class": "body",
+   "note": "지원 방식은 경비지원방식에 위임",
+   "id": "A10.N3",
+   "src": "L011370.A10.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "정부(x)",
+   "cond": "교육기관(y) ∧ (업무불충실(y) ∨ 지정기준미달(y))",
+   "act": "(∃ e. 지정취소(e) ∧ 행위자(e,x) ∧ 대상(e,y)) ∨ (∃ e g. 업무정지(e,y,g) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 기간(g) ∧ 6개월이내(g))",
+   "tgt": "교육기관 지정 또는 업무",
+   "tgt_class": "body",
+   "obj": "교육기관",
+   "obj_class": "body",
+   "id": "A10.N4",
+   "src": "L011370.A10.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "중소벤처기업부장관(x)",
+   "cond": "우수한아이디어기술보유(y) ∧ 창조기업(y)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ (기술개발지원(c,y) ∨ 공동기술개발(c,y) ∨ 촉진지원(c,y))",
+   "tgt": "지원",
+   "tgt_class": "measure",
+   "obj": "1인 창조기업",
+   "obj_class": "body",
+   "note": "각 호는 선택지이므로 act 는 호들의 선언 (OR)",
+   "id": "A11.N1",
+   "src": "L011370.A11.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "d"
+   ],
+   "subject": "중앙행정기관장(x)",
+   "cond": "위임권한(k) ∧ 권한소유(x,k)",
+   "act": "∃ e c. 위임(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,d) ∧ 내용(e,c) ∧ 권한일부(c,k) ∧ 하위지자체장(d) ∧ 대통령령정함(c,k)",
+   "tgt": "권한 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "위임 상대는 지자체장으로 한정; 자치구 구청장 포함",
+   "id": "A21.N1",
+   "src": "L011370.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "b",
+    "k"
+   ],
+   "subject": "중앙행정기관장(x)",
+   "cond": "업무(k) ∧ 소관업무(x,k)",
+   "act": "∃ e c. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,b) ∧ 내용(e,c) ∧ 위탁업무(c,k) ∧ 전담기관(b) ∧ 대통령령정함(c,k)",
+   "tgt": "업무 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "위탁 상대는 전담기관 등; '등'의 범위는 전담기관 정의 및 하위법령에 의존",
+   "id": "A21.N2",
+   "src": "L011370.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "1인창조기업(x) ∧ (전통식품(i) ∨ 수산전통식품(i)) ∧ 제조(x,i)",
+   "cond": "⊤",
+   "act": "∃ e. 정함(e) ∧ 행위자(e,x) ∧ 대상(e,품질인증기준) ∧ 내용(e,완화된품질인증기준)",
+   "tgt": "품질인증 기준",
+   "tgt_class": "rule",
+   "obj": "품질인증 기준",
+   "obj_class": "rule",
+   "note": "식품산업진흥법 제22조 및 수산식품산업법 제29조의 적용을 배제(overrides); 대통령령에 따른 방법으로 완화 가능",
+   "id": "A18.N1",
+   "src": "L011370.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "정부(x)",
+   "cond": "∃ c. 1인창조기업(c) ∧ 촉진목적(k,c)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "해외진출 지원 사업",
+   "tgt_class": "act",
+   "obj": "1인 창조기업",
+   "obj_class": "personal_data",
+   "note": "정부 주체의 재량 권한(may). 1인창조기업(c) 술어는 정의어 목록에 있는 것으로 가정",
+   "id": "A13.N1",
+   "src": "L011370.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "창조기업(y) ∧ 국민인식(y)",
+   "act": "∃ e c. 추진(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 육성(c)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "1인 창조기업 육성 사업",
+   "obj_class": "act",
+   "note": "각 호의 사업 중 하나 이상을 추진할 수 있음 (호는 아래 N1 의 선택지로 취급)",
+   "id": "A14.N1",
+   "src": "L011370.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e1 e2 e3 g. 설립촉진(e1) ∧ 성장기반조성(e2) ∧ 육성(e3) ∧ 목적(g,e1) ∧ 목적(g,e2) ∧ 목적(g,e3) ∧ 국민경제발전(g)",
+   "tgt": "1인 창조기업 설립 촉진",
+   "tgt_class": "act",
+   "obj": "1인 창조기업",
+   "obj_class": "body",
+   "note": "목적 선언; 육성은 수단(육성함으로써)으로 이바지함을 목적으로 함",
+   "id": "A1.N1",
+   "src": "L011370.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "중소벤처기업부장관(x)",
+   "cond": "1인창조기업(x)",
+   "act": "∃ c. 육성계획(c) ∧ 수립(e,x) ∧ 대상(e,c) ∧ 협의(e,x)",
+   "tgt": "육성계획",
+   "tgt_class": "record",
+   "obj": "육성계획",
+   "obj_class": "record",
+   "note": "3년마다 수립·시행, 협의 상대 관계 중앙행정기관의 장",
+   "id": "A5.N1",
+   "src": "L011370.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "육성계획(c)",
+   "cond": "⊤",
+   "act": "∃ y. 기본방향(y) ∧ 포함(c,y)",
+   "tgt": "육성계획 사항",
+   "tgt_class": "record",
+   "obj": "육성계획",
+   "obj_class": "record",
+   "id": "A5.N2",
+   "src": "L011370.A5.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "육성계획(c)",
+   "cond": "⊤",
+   "act": "∃ y. 창업지원(y) ∧ 포함(c,y)",
+   "tgt": "육성계획 사항",
+   "tgt_class": "record",
+   "obj": "육성계획",
+   "obj_class": "record",
+   "id": "A5.N3",
+   "src": "L011370.A5.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "육성계획(c)",
+   "cond": "⊤",
+   "act": "∃ y. 기반조성(y) ∧ 포함(c,y)",
+   "tgt": "육성계획 사항",
+   "tgt_class": "record",
+   "obj": "육성계획",
+   "obj_class": "record",
+   "id": "A5.N4",
+   "src": "L011370.A5.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "육성계획(c)",
+   "cond": "⊤",
+   "act": "∃ y. 통계조사(y) ∧ 포함(c,y)",
+   "tgt": "육성계획 사항",
+   "tgt_class": "record",
+   "obj": "육성계획",
+   "obj_class": "record",
+   "id": "A5.N5",
+   "src": "L011370.A5.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "육성계획(c)",
+   "cond": "⊤",
+   "act": "∃ y. 필요사항(y) ∧ 포함(c,y)",
+   "tgt": "육성계획 사항",
+   "tgt_class": "record",
+   "obj": "육성계획",
+   "obj_class": "record",
+   "id": "A5.N6",
+   "src": "L011370.A5.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "z"
+   ],
+   "subject": "중소벤처기업부장관(x)",
+   "cond": "필요한경우(x) ∧ 관계중앙행정기관장(z)",
+   "act": "∃ e. 요청(e,x) ∧ 상대방(e,z)",
+   "tgt": "자료 제출 또는 의견 진술",
+   "tgt_class": "act",
+   "obj": "육성계획",
+   "obj_class": "record",
+   "note": "상대방은 관계 중앙행정기관의 장과 1인 창조기업 육성 관련 기관·단체",
+   "id": "A5.N7",
+   "src": "L011370.A5.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "관계중앙행정기관장(x)",
+   "cond": "¬특별한사정(x)",
+   "act": "∃ e. 따르다(e,x) ∧ 대상(e,e)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "요청",
+   "obj_class": "proceeding",
+   "id": "A5.N8",
+   "src": "L011370.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "∃ c. 자금(c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "act": "융자투자(e,x) ∧ 상대방(e,y)",
+   "tgt": "1인 창조기업",
+   "tgt_class": "body",
+   "obj": "1인 창조기업",
+   "obj_class": "body",
+   "note": "융자ㆍ투자 또는 그 밖의 지원 중 택일 가능한 권능",
+   "id": "A15.N1",
+   "src": "L011370.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "신용보증기금(y) ∨ 기술보증기금(y) ∨ 신용보증재단(y)",
+   "act": "수립운용(e,y) ∧ 행위자(e,x) ∧ 대상(e,보증제도)",
+   "tgt": "보증제도",
+   "tgt_class": "measure",
+   "obj": "1인 창조기업",
+   "obj_class": "body",
+   "note": "정부가 기관으로 하여금 수립ㆍ운용하도록 하는 권능; 보증제도 자체를 정부가 직접 수립하는 것이 아님",
+   "id": "A15.N2",
+   "src": "L011370.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "감독필요(x)",
+   "act": "∃ e. (보고자료(e) ∨ 현장출입서류검사(e)) ∧ 행위자(e,x) ∧ 상대방(e,지원센터)",
+   "tgt": "지원센터의 업무 및 재산 보고·자료 제출",
+   "tgt_class": "record",
+   "obj": "지원센터",
+   "obj_class": "body",
+   "note": "감독 필요 판단은 정부의 재량; 필요 조치의 구체 내용은 열거되지 않음 (필요한 조치 포괄)",
+   "id": "A19.N1",
+   "src": "L011370.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "중소벤처기업부장관(x)",
+   "cond": "감독필요(x)",
+   "act": "∃ e. (보고자료(e) ∨ 현장출입서류검사(e)) ∧ 행위자(e,x) ∧ 상대방(e,전담기관)",
+   "tgt": "전담기관의 업무 및 재산 보고·자료 제출",
+   "tgt_class": "record",
+   "obj": "전담기관",
+   "obj_class": "body",
+   "note": "감독 필요 판단은 장관의 재량; 필요 조치의 구체 내용은 열거되지 않음",
+   "id": "A19.N2",
+   "src": "L011370.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "출입검사자(x)",
+   "cond": "∃ y. (현장출입서류검사(y) ∧ 행위자(y,x))",
+   "act": "∃ e c. 내보임(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 권한증표(c,x) ∧ 관계인(y)",
+   "tgt": "권한 표시 증표",
+   "tgt_class": "record",
+   "obj": "출입검사자의 권한 증표 제시",
+   "obj_class": "act",
+   "note": "관계인 y 는 현장출입·서류검사의 상대방; 제1항·제2항의 출입·검사 행위를 조건으로 함",
+   "id": "A19.N3",
+   "src": "L011370.A19.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "처분대상(e,p) ∧ (지정취소처분(p) ∨ 업무정지처분(p) ∨ 선정취소처분(p))",
+   "act": "∃ c. 청문실시(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "처분 청문",
+   "tgt_class": "proceeding",
+   "obj": "처분",
+   "obj_class": "measure",
+   "note": "처분 p 의 구체적 유형은 다음 세 항의 각 호로 한정; 세부 조건(①~④)은 N1 의 cond 를 호 단위로 나누어 해석",
+   "id": "A20.N1",
+   "src": "L011370.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "t"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "1인창조기업(y) ∧ 육성목적(x,y) ∧ 조세관계법률(t)",
+   "act": "∃ c. 조세(c) ∧ 조세감면(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,y) ∧ 근거(e,t)",
+   "tgt": "조세",
+   "tgt_class": "money",
+   "obj": "1인 창조기업",
+   "obj_class": "body",
+   "note": "주체가 국가 또는 지방자치단체 (선택적 주체); 감면 근거 법률에 따른다",
+   "id": "A17.N1",
+   "src": "L011370.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "1인창조기업(y) ∧ 사업성공가능성(y)",
+   "act": "∃ e. 선정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 사업화지원(e,y)",
+   "tgt": "아이디어 사업화 지원",
+   "tgt_class": "proceeding",
+   "obj": "1인 창조기업",
+   "obj_class": "person",
+   "note": "사업 성공 가능성이 높다는 판단은 원문 불확정 표현을 술어화한 것",
+   "id": "A12.N1",
+   "src": "L011370.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "사업화지원대상선정(y) ∧ 1인창조기업(y) ∧ 선정취소사유(k,y)",
+   "act": "∃ e. 선정취소(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "exempt": "⊥",
+   "tgt": "선정",
+   "tgt_class": "proceeding",
+   "obj": "1인 창조기업",
+   "obj_class": "person",
+   "note": "제1호 해당 시 취소하여야 하는 의무 부분은 별도 규범으로 분리되어야 하나 현재 슬롯 구조상 표현하지 않음",
+   "id": "A12.N2",
+   "src": "L011370.A12.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "중소벤처기업부장관(x)",
+   "cond": "∃ k. 과태료(c,k)",
+   "act": "∃ e. 부과징수(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "id": "A23.N2",
+   "src": "L011370.A23.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A23.P1",
+   "src": "L011370.A23.P1",
+   "sort": "과태료",
+   "imposer": "중소벤처기업부장관",
+   "mandatory": true,
+   "subject": "∃ b. 비슷한명칭사용(b)",
+   "trigger": "@breach[A16.N3](x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 1000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A22",
+   "src": "L011370.A22",
+   "as": "공무원",
+   "who": "∀ x. 전담기관임직원(x) ∧ 벌칙적용(x) → 공무원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

@@ -1,0 +1,516 @@
+{
+ "law": "L000984",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "파견경찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A2",
+   "gloss": "x 는 제1조에 따라 파견된 경찰관이다"
+  },
+  {
+   "name": "파견받은경찰청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A2",
+   "gloss": "b 는 x 가 파견받은 시ㆍ도경찰청 또는 지방해양경찰관서이다"
+  },
+  {
+   "name": "소속경찰관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A2",
+   "gloss": "x 는 b 의 경찰관이다"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A2",
+   "gloss": "x 는 b 의 경찰관으로서 직무를 수행한다"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A5",
+   "gloss": "e 는 주체 x 가 기동대 편성·파견·주둔·해체 사항을 공고하는 사건"
+  },
+  {
+   "name": "기동대편성사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A5",
+   "gloss": "c 는 기동대의 편성·파견 목적·주둔지역·해체에 관한 사항"
+  },
+  {
+   "name": "기동대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A4",
+   "gloss": "x 는 기동대이다"
+  },
+  {
+   "name": "대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A6",
+   "gloss": "x 는 기동대의 대장이다"
+  },
+  {
+   "name": "경무관총경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A6",
+   "gloss": "x 는 경무관 또는 총경이다"
+  },
+  {
+   "name": "경찰청장해양경찰청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A6",
+   "gloss": "x 는 경찰청장 또는 해양경찰청장이다"
+  },
+  {
+   "name": "임명",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000984.A6",
+   "gloss": "사건 e 에서 x 가 y 를 z 의 직에 임명한다"
+  },
+  {
+   "name": "과장총경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A6",
+   "gloss": "x 는 과장인 총경이다"
+  },
+  {
+   "name": "겸직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A6",
+   "gloss": "x 가 y 의 직을 겸하도록 허용된다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "기동대업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A7",
+   "gloss": "x 는 기동대의 업무"
+  },
+  {
+   "name": "명받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A7",
+   "gloss": "대장 x 가 경찰청장 또는 해양경찰청장 e 의 명을 받는다"
+  },
+  {
+   "name": "업무처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A7",
+   "gloss": "대장 x 가 기동대 업무 y 를 맡아 처리한다"
+  },
+  {
+   "name": "대원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000984.A7",
+   "params": [
+    "y"
+   ],
+   "def": "소속경찰관(y)",
+   "gloss": "y 는 대장 소속 경찰관으로서 대원이라 한다"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A7",
+   "gloss": "대장 x 가 대원 y 를 지휘ㆍ감독한다"
+  },
+  {
+   "name": "파견목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A8",
+   "gloss": "직무 j 는 사건 k 의 파견 목적에 속한다"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "상벌승진복무특별수당사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "대원에 대한 상벌, 승진, 복무 및 특별수당에 관한 사항",
+   "src": "L000984.A9"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "돌발사태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A1.P1",
+   "gloss": "k 는 돌발사태이다"
+  },
+  {
+   "name": "교란지역",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공공질서가 교란되었거나 교란될 우려가 현저한 지역",
+   "src": "L000984.A1.P1",
+   "gloss": "k 는 공공질서가 교란되었거나 교란될 우려가 현저한 지역이다"
+  },
+  {
+   "name": "특수지구",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "k"
+   ],
+   "def": "교란지역(k)",
+   "src": "L000984.A1.P1",
+   "gloss": "정의어 특수지구: 공공질서가 교란되었거나 교란될 우려가 현저한 지역"
+  },
+  {
+   "name": "진압",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A1.P1",
+   "gloss": "x 가 돌발사태 k 를 진압한다"
+  },
+  {
+   "name": "경비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A1.P1",
+   "gloss": "x 가 특수지구 k 를 경비한다"
+  },
+  {
+   "name": "소관경찰력부족",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "소관 경찰력으로는 이를 감당하기 곤란하다고 인정할 때",
+   "src": "L000984.A1.P1",
+   "gloss": "x 가 k 를 소관 경찰력으로 감당하기 곤란하다고 인정한다"
+  },
+  {
+   "name": "시도경찰청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A1.P1",
+   "gloss": "x 는 시ㆍ도경찰청장이다"
+  },
+  {
+   "name": "지방해양경찰관서장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A1.P1",
+   "gloss": "x 는 지방해양경찰관서의 장이다"
+  },
+  {
+   "name": "응원요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A1.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 응원을 위한 경찰관 파견을 요구한다"
+  },
+  {
+   "name": "다른시도경찰청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A1.P1",
+   "gloss": "x 는 다른 시ㆍ도경찰청장 또는 지방해양경찰관서의 장 또는 자치경찰단을 설치한 제주특별자치도지사이다"
+  },
+  {
+   "name": "긴급",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "긴급한 경우",
+   "src": "L000984.A1.P2",
+   "gloss": "k 의 상황이 긴급하다"
+  },
+  {
+   "name": "경찰청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000984.A1.P2",
+   "gloss": "x 는 경찰청장 또는 해양경찰청장이다"
+  },
+  {
+   "name": "파견명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A1.P2",
+   "gloss": "사건 e 에서 x 가 y 에게 소속 경찰관의 파견을 명한다"
+  },
+  {
+   "name": "응원대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A1.P2",
+   "gloss": "y 는 k 에 대해 응원하는 다른 시ㆍ도경찰청 또는 지방해양경찰관서의 경찰관이다"
+  },
+  {
+   "name": "기동대편성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A4",
+   "gloss": "x 가 기동대 k 를 편성한다"
+  },
+  {
+   "name": "돌발사태진압목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A4",
+   "gloss": "기동대 k 의 편성 목적이 돌발사태 j 의 진압이다"
+  },
+  {
+   "name": "특수지구경비목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A4",
+   "gloss": "기동대 k 의 편성 목적이 특수지구 j 의 경비이다"
+  },
+  {
+   "name": "특별히필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특히 필요할 때",
+   "src": "L000984.A4",
+   "gloss": "편성이 특히 필요한 상황 e 이다"
+  },
+  {
+   "name": "파견지역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A4",
+   "gloss": "기동대 k 가 필요한 지역 z 에 파견된다"
+  },
+  {
+   "name": "이동근무필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000984.A3",
+   "phrase": "경호, 이동 승무, 물품 호송 등에 특히 필요한 경우",
+   "gloss": "k 는 경호, 이동 승무, 물품 호송 등에 특히 필요한 경우이다"
+  },
+  {
+   "name": "타구역직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000984.A3",
+   "gloss": "y 가 다른 시ㆍ도경찰청 또는 지방해양경찰관서의 구역에서 직무를 수행한다"
+  },
+  {
+   "name": "타구역수행명령",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000984.A3",
+   "gloss": "사건 e 에서 x 가 y 로 하여금 다른 시ㆍ도경찰청 또는 지방해양경찰관서의 구역에서 직무를 수행하게 한다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "파견경찰관(x)",
+   "cond": "파견받은경찰청(b,x)",
+   "act": "소속경찰관(x,b) ∧ 직무수행(x,b)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "파견경찰관",
+   "obj_class": "body",
+   "note": "법적 효과: 파견받은 기관의 경찰관으로 취급되어 직무 수행",
+   "id": "A2.N1",
+   "src": "L000984.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "경찰청장(x) ∨ 해양경찰청장(x)",
+   "cond": "기동대(g) ∧ 기동대편성사항(c)",
+   "act": "∃ e. 공고(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "기동대 편성 사항",
+   "tgt_class": "record",
+   "obj": "기동대",
+   "obj_class": "body",
+   "note": "그때마다 공고하는 선언적 규정; 공고 주기·형식은 원문에 없음",
+   "id": "A5.N1",
+   "src": "L000984.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e x y. 임명(e,x,y,기동대) ∧ 대장(y) ∧ 경무관총경(y) ∧ 경찰청장해양경찰청장(x)",
+   "tgt": "대장",
+   "tgt_class": "body",
+   "obj": "기동대",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "단서(다만, …겸하게 할 수 있다)는 별도 권한 규범 N2 로 분리해야 하나 슬롯 목록에 없어 본 규범의 alt 로 두지 않음",
+   "id": "A6.N1",
+   "src": "L000984.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "대장(x)",
+   "cond": "⊤",
+   "act": "∃ e b. 명받다(x,b) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,b)",
+   "tgt": "명",
+   "tgt_class": "body",
+   "obj": "대장",
+   "obj_class": "body",
+   "id": "A7.N1",
+   "src": "L000984.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "파견경찰관(x) ∨ 기동대(x)",
+   "cond": "∃ j. 직무(j) ∧ ¬ 파견목적(k,j)",
+   "act": "직무수행(x,j)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "파견경찰관",
+   "obj_class": "act",
+   "note": "제1조·제3조 파견 목적을 k 로 가리킴; 기동대는 제4조 기동대로 정의어 기동대 사용",
+   "id": "A8.N1",
+   "src": "L000984.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "y"
+   ],
+   "subject": "(시도경찰청장(x) ∨ 지방해양경찰관서장(x))",
+   "cond": "(돌발사태(k) ∨ 특수지구(k)) ∧ 소관경찰력부족(x,k)",
+   "act": "∃ e. 응원요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 다른시도경찰청장(y)",
+   "tgt": "경찰관 파견",
+   "tgt_class": "act",
+   "obj": "경찰관",
+   "obj_class": "body",
+   "note": "상대방 y 는 다른 시ㆍ도경찰청장 등 선택적",
+   "id": "A1.N1",
+   "src": "L000984.A1.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "y"
+   ],
+   "subject": "경찰청장(x)",
+   "cond": "(돌발사태(k) ∨ 특수지구(k)) ∧ 긴급(k)",
+   "act": "∃ e. 파견명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 응원대상(y,k)",
+   "tgt": "소속 경찰관 파견",
+   "tgt_class": "act",
+   "obj": "경찰관",
+   "obj_class": "body",
+   "note": "주체 경찰청장/해양경찰청장 중 하나; 상대방은 시ㆍ도경찰청장·소속 경찰기관장·지방해양경찰관서장 중 하나",
+   "id": "A1.N2",
+   "src": "L000984.A1.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "z"
+   ],
+   "subject": "경찰청장또는해양경찰청장(x)",
+   "cond": "기동대(k) ∧ 특별히필요(e) ∧ (∃ j. 돌발사태(j) ∧ 돌발사태진압목적(k,j)) ∨ (∃ j. 특수지구(j) ∧ 특수지구경비목적(k,j))",
+   "act": "∃ e2 c. 기동대편성(e2) ∧ 행위자(e2,x) ∧ 대상(e2,k) ∧ 내용(e2,c) ∧ 파견지역(k,z)",
+   "tgt": "기동대",
+   "tgt_class": "body",
+   "obj": "기동대",
+   "obj_class": "body",
+   "note": "편성 대상은 소속 경찰관으로 구성된 기동대이며, 편성 후 필요한 지역에 파견할 수 있다. 행위 주체는 경찰청장 또는 해양경찰청장 중 누구든지(any_of)로 해석함.",
+   "id": "A4.N1",
+   "src": "L000984.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "(시ㆍ도경찰청장(x) ∨ 지방해양경찰관서장(x))",
+   "cond": "이동근무필요(k) ∧ 소속경찰관(y,x)",
+   "act": "∃ e. 타구역수행명령(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "직무 수행",
+   "tgt_class": "act",
+   "obj": "소속 경찰관",
+   "obj_class": "person",
+   "note": "타 구역 직무 수행을 명할 수 있는 권한 규정",
+   "id": "A3.N1",
+   "src": "L000984.A3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

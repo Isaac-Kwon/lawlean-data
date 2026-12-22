@@ -1,0 +1,4278 @@
+{
+ "law": "L001595",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "유가증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A65",
+   "gloss": "x 는 유가증권"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "물품",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001595.A2.P1",
+   "gloss": "x 는 국가가 소유하는 동산 또는 국가가 사용하기 위하여 보관하는 동산(개별 분리된 국유재산 동산 포함)으로서 제외 대상이 아닌 것",
+   "params": [
+    "x"
+   ],
+   "def": "(동산(x) ∧ 국가소유(x)) ∨ (동산(x) ∧ 국가보관(x)) ∧ ¬ 제외동산(x)"
+  },
+  {
+   "name": "국가소유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A2.P1",
+   "gloss": "x 는 국가가 소유하는 것"
+  },
+  {
+   "name": "국가보관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A2.P1",
+   "gloss": "x 는 국가가 사용하기 위하여 보관하는 것"
+  },
+  {
+   "name": "제외동산",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001595.A2.P1.I1",
+   "gloss": "x 는 제외되는 동산 (현금·한국은행 기탁 유가증권·국유재산법상 국유재산)",
+   "params": [
+    "x"
+   ],
+   "def": "현금(x) ∨ 기탁유가증권(x) ∨ 제외국유재산(x)"
+  },
+  {
+   "name": "현금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A2.P1.I1",
+   "gloss": "x 는 현금"
+  },
+  {
+   "name": "기탁유가증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A2.P1.I2",
+   "gloss": "x 는 법령에 따라 한국은행에 기탁하여야 할 유가증권"
+  },
+  {
+   "name": "제외국유재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A2.P1.I3",
+   "gloss": "x 는 국유재산법 제5조제1항제1호부터 제3호 및 같은 조 제2항에 따른 국유재산"
+  },
+  {
+   "name": "중앙관서의장",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001595.A2.P2",
+   "gloss": "x 는 국가재정법 제6조에 따른 중앙관서의 장",
+   "params": [
+    "x"
+   ],
+   "def": "중앙관서의장후보(x)"
+  },
+  {
+   "name": "중앙관서의장후보",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010301.A6",
+   "gloss": "국가재정법 제6조에 따른 중앙관서 (외부 정의 참조)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "분장공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A12.P1",
+   "gloss": "x 는 사무의 일부를 분장하는 공무원"
+  },
+  {
+   "name": "대리공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A12.P2",
+   "gloss": "x 는 직무 수행 불능 시 사무를 대리하는 공무원"
+  },
+  {
+   "name": "직위지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A12.P3",
+   "gloss": "사건 e 는 특정한 직위를 지정하여 공무원을 두거나 지정하는 행위"
+  },
+  {
+   "name": "사무일부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A12.P1",
+   "gloss": "x 는 관리관 사무의 일부"
+  },
+  {
+   "name": "직무불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A12.P2",
+   "gloss": "x 가 부득이한 사유로 직무를 수행할 수 없는 상태"
+  },
+  {
+   "name": "물품관리관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A12.P1",
+   "gloss": "x 는 물품관리관"
+  },
+  {
+   "name": "물품출납공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A12.P1",
+   "gloss": "x 는 물품출납공무원"
+  },
+  {
+   "name": "물품운용관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A12.P2",
+   "gloss": "x 는 물품운용관"
+  },
+  {
+   "name": "중앙관서장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001595.A2.P2",
+   "see": "L001595.A2.P2",
+   "gloss": "중앙관서의 장"
+  },
+  {
+   "name": "분장대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A12.P1",
+   "gloss": "분장공무원을 둘 수 있는 사무의 일부"
+  },
+  {
+   "name": "둘수있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A12.P1",
+   "gloss": "사건 e 는 공무원을 두는 행위"
+  },
+  {
+   "name": "지정행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A12.P2",
+   "gloss": "사건 e 는 대리공무원을 지정하는 행위"
+  },
+  {
+   "name": "사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부득이한 사유"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A9.P1",
+   "gloss": "x 는 사건 e(위임)의 주체, 사무에 관한 위임을 할 수 있는 권한 행사"
+  },
+  {
+   "name": "사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A9.P1",
+   "gloss": "x 는 소관 물품관리에 관한 사무"
+  },
+  {
+   "name": "직위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A9.P3",
+   "gloss": "x 는 특정 직위"
+  },
+  {
+   "name": "위임자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A9.P2",
+   "gloss": "사건 e 의 위임자가 개체 y"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A9.P1",
+   "instrument": "대통령령",
+   "what": "위임 방식"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "매각목적물품",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001595.A36.P1",
+   "params": [
+    "x"
+   ],
+   "def": "물품(x) ∧ 매각목적(x)",
+   "gloss": "매각을 목적으로 한 물품"
+  },
+  {
+   "name": "불용품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A35.P2",
+   "gloss": "x 는 불용품 (L001595.A35.P2 정의어)"
+  },
+  {
+   "name": "물품수급관리계획정물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A15.P2",
+   "gloss": "x 는 물품수급관리계획에 정하여진 물품"
+  },
+  {
+   "name": "매각",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A36.P1",
+   "gloss": "x 는 매각 행위 대상"
+  },
+  {
+   "name": "매각목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A36.P1",
+   "gloss": "x 는 매각을 목적으로 한 것"
+  },
+  {
+   "name": "매각에필요한조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A36.P2",
+   "gloss": "e 는 매각에 관한 필요한 조치의 청구"
+  },
+  {
+   "name": "계획범위내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A36.P2",
+   "gloss": "x 는 그 계획의 범위 안에 있다"
+  },
+  {
+   "name": "필요시",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요할 때마다",
+   "src": "L001595.A36.P2",
+   "gloss": "청구 시점이 필요할 때마다라는 불확정 조건"
+  },
+  {
+   "name": "청구사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A36.P2",
+   "gloss": "e 는 청구 행위"
+  },
+  {
+   "name": "활용가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A37.P1",
+   "gloss": "x 는 활용이 가능한 불용품이다"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A37.P1",
+   "gloss": "사건 e 는 대상 c 를 요청하는 것이다"
+  },
+  {
+   "name": "무상관리전환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A37.P2",
+   "gloss": "사건 e 는 대상 c 를 무상으로 관리전환하는 것이다"
+  },
+  {
+   "name": "처분불성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A37.P2",
+   "gloss": "x 는 관리전환ㆍ매각 등을 통하여 처분되지 아니한 불용품이다"
+  },
+  {
+   "name": "무상관리전환받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A37.P3",
+   "gloss": "x 가 불용품 c 를 제2항에 따라 무상으로 관리전환받았다"
+  },
+  {
+   "name": "조달청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A37.P1",
+   "gloss": "x 는 조달청장이다"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "출납보관사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A10.P1",
+   "gloss": "사무 e 는 물품 관리 대상 개체 x 에 관한 출납과 보관 사무 (출납명령 사무 제외)"
+  },
+  {
+   "name": "출납명령사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A10.P1",
+   "gloss": "사무 e 는 출납명령에 관한 사무"
+  },
+  {
+   "name": "소속관서공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A10.P1",
+   "gloss": "y 는 x 가 소속된 관서의 공무원"
+  },
+  {
+   "name": "위임사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A10.P1",
+   "gloss": "사무 e 는 위임 대상이 된 사무"
+  },
+  {
+   "name": "위임방식",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "물품관리관이 소속 공무원에게 출납·보관 사무를 위임하는 방법"
+  },
+  {
+   "name": "사용중물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A34.P1",
+   "gloss": "x 는 사용 중인 물품이다"
+  },
+  {
+   "name": "사용불필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A34.P1",
+   "gloss": "i 는 사용할 필요가 없거나 사용할 수 없는 물품이다"
+  },
+  {
+   "name": "수선개조필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A34.P1",
+   "gloss": "i 는 수선이나 개조가 필요한 물품이다"
+  },
+  {
+   "name": "인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A34.P1",
+   "gloss": "주체 x 가 사실 c 를 인정한다"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A34.P1",
+   "gloss": "사건 e 는 사실 c 의 보고이다"
+  },
+  {
+   "name": "보고받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A34.P2",
+   "gloss": "y 가 사건 e 의 보고를 받았다"
+  },
+  {
+   "name": "사실확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A34.P2",
+   "gloss": "y 가 사실 c 여부를 확인하였다"
+  },
+  {
+   "name": "해당물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A34.P2",
+   "gloss": "i 는 해당되는 물품이라고 인정된다"
+  },
+  {
+   "name": "반납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A34.P2",
+   "gloss": "사건 e 는 물품 i 의 반납이다"
+  },
+  {
+   "name": "반납명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A34.P2",
+   "gloss": "사건 e 는 물품 i 의 반납을 명하는 것이다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "내용연수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A16_2.P1",
+   "gloss": "x 는 물품의 내용연수(耐用年數)"
+  },
+  {
+   "name": "중앙관서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A2.P2",
+   "gloss": "x 는 「국가재정법」 제6조의 중앙관서"
+  },
+  {
+   "name": "공통사용물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A16_2.P1",
+   "gloss": "x 는 각 중앙관서에서 공통적으로 사용하며 관리가 필요한 물품"
+  },
+  {
+   "name": "내용연수정하기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16_2.P1",
+   "gloss": "c 는 물품 i 의 내용연수를 정한 사건"
+  },
+  {
+   "name": "내용연수미정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A16_2.P2",
+   "gloss": "x 는 제1항에 따라 내용연수가 정하여지지 아니한 물품"
+  },
+  {
+   "name": "내용연수운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16_2.P2",
+   "gloss": "사건 e 는 중앙관서장이 물품 i 의 내용연수를 정하여 운영한 것"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16_2.P1",
+   "gloss": "사건 e 는 내용연수 정함을 상대방에게 알린 것"
+  },
+  {
+   "name": "특수사정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A16_2.P3",
+   "gloss": "x 는 관서의 특수한 사정"
+  },
+  {
+   "name": "내용연수적용곤란",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16_2.P3",
+   "gloss": "x 가 제1항의 내용연수를 적용하기 곤란한 상태"
+  },
+  {
+   "name": "내용연수조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16_2.P3",
+   "gloss": "사건 e 는 조달청장과 협의하여 내용연수를 조정한 것"
+  },
+  {
+   "name": "곤란",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "곤란한 경우",
+   "src": "L001595.A16_2.P3"
+  },
+  {
+   "name": "공통적",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공통적으로 사용하며",
+   "src": "L001595.A16_2.P1"
+  },
+  {
+   "name": "출납명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A31.P1",
+   "gloss": "e 는 사건 i 에 대한 출납 명령"
+  },
+  {
+   "name": "출납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A31.P2",
+   "gloss": "x 가 물품 i 를 출납함"
+  },
+  {
+   "name": "명령존재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A31.P2",
+   "gloss": "x 에 대해 물품 i 의 출납을 명한 명령 e 가 있음"
+  },
+  {
+   "name": "물품관리운용보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A21",
+   "gloss": "x 는 물품관리운용보고서"
+  },
+  {
+   "name": "소관물품",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A21",
+   "gloss": "물품 i 는 중앙관서의 장 x 의 소관 물품"
+  },
+  {
+   "name": "재정경제부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A21",
+   "gloss": "x 는 재정경제부장관"
+  },
+  {
+   "name": "통합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A21.P1",
+   "gloss": "사건 e 에서 보고서들을 통합 (조달청장이 수행)"
+  },
+  {
+   "name": "보고서포함내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A21.P2",
+   "gloss": "c 는 물품관리운용보고서에 포함될 내용"
+  },
+  {
+   "name": "계약담당공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A28.P2",
+   "gloss": "x 는 계약담당공무원"
+  },
+  {
+   "name": "물품수급관리계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A15.P2",
+   "gloss": "계획 p 가 물품 i 를 정한다"
+  },
+  {
+   "name": "취득조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A28.P1",
+   "gloss": "조치 e 는 물품 i 의 취득에 관한 조치"
+  },
+  {
+   "name": "청구가있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A28.P2",
+   "gloss": "사건 e 로 청구가 있었다"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "청구에 따른 취득 조치의 방법",
+   "src": "L001595.A28.P2"
+  },
+  {
+   "name": "검수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A28.P3",
+   "gloss": "사건 e 로 물품 i 에 대한 검수가 이루어졌다"
+  },
+  {
+   "name": "지명관계공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A28.P3",
+   "gloss": "y 는 x 가 지명한 관계 공무원이나 기술자"
+  },
+  {
+   "name": "위임받은공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A28.P3",
+   "gloss": "y 는 x 의 위임을 받은 공무원"
+  },
+  {
+   "name": "보관중물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A32.P1",
+   "gloss": "x 는 물품출납공무원이 보관 중인 물품"
+  },
+  {
+   "name": "사용불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A32.P1",
+   "gloss": "x 는 사용할 수 없는 물품"
+  },
+  {
+   "name": "사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A32.P1",
+   "gloss": "c 는 보고 대상이 된 사실"
+  },
+  {
+   "name": "반납명령물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A34.P2",
+   "gloss": "x 는 제34조제2항 명령에 따라 반납된 물품"
+  },
+  {
+   "name": "조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A32.P2",
+   "gloss": "c 는 수선·개조를 위한 필요한 조치"
+  },
+  {
+   "name": "관계공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A32.P2",
+   "gloss": "x 는 계약담당공무원 또는 그 밖의 관계 공무원"
+  },
+  {
+   "name": "보고근거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A32.P2",
+   "gloss": "사건 e 가 제1항 또는 제34조제1항에 따른 보고에 해당한다"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "관리전환가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A22.P1",
+   "gloss": "사건 e 가 물품 c 의 효율적 사용·처분을 위해 필요함"
+  },
+  {
+   "name": "중앙관서소관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A22.P1",
+   "gloss": "c 는 다른 중앙관서 소관 물품"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A22.P1",
+   "gloss": "사건 e 는 소속 중앙관서의 장의 승인"
+  },
+  {
+   "name": "유상정리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A22.P2",
+   "gloss": "사건 e 는 관리전환 c 를 유상으로 정리함"
+  },
+  {
+   "name": "회계상호관리전환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A22.P2",
+   "gloss": "c 는 회계 상호 간의 관리전환"
+  },
+  {
+   "name": "대통령령관리전환",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "무상으로 할 수 있는 회계 상호 간 관리전환의 경우",
+   "src": "L001595.A22.P2"
+  },
+  {
+   "name": "대통령령승인절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "다른 중앙관서 소관 물품 관리전환의 승인 방법",
+   "src": "L001595.A22.P1"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "사용필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A35.P1",
+   "gloss": "x 는 사용할 필요가 있는 물품"
+  },
+  {
+   "name": "사용가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A35.P1",
+   "gloss": "x 는 사용할 수 있는 물품"
+  },
+  {
+   "name": "불용결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A35.P1",
+   "gloss": "사건 e 는 주체 x 가 물품 i 에 대해 불용의 결정을 하는 행위"
+  },
+  {
+   "name": "매각부적당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A35.P2",
+   "gloss": "x 는 매각하기에 부적당한 물품"
+  },
+  {
+   "name": "매각불리",
+   "arity": 1,
+   "kind": "ot",
+   "arity_check": 1,
+   "phrase": "매각하면 국가에 불리하다고 인정될 경우",
+   "src": "L001595.A35.P2",
+   "gloss": "매각하면 국가에 불리하다고 인정되는 물품"
+  },
+  {
+   "name": "매각불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A35.P2",
+   "gloss": "x 는 매각할 수 없는 물품"
+  },
+  {
+   "name": "폐기결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A35.P2",
+   "gloss": "사건 e 는 주체 x 가 물품 i 를 폐기하는 행위"
+  },
+  {
+   "name": "대통령령물품",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "불용의 결정 및 폐기에 소속 중앙관서의 장의 승인을 받아야 하는 물품의 범위",
+   "src": "L001595.A35.P1",
+   "gloss": "대통령령으로 정하는 물품"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A41.P1",
+   "gloss": "x 가 물품 i 를 대부(빌려줌)하는 행위"
+  },
+  {
+   "name": "대부목적물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A41.P1",
+   "gloss": "x 는 대부를 목적으로 한 물품"
+  },
+  {
+   "name": "사업사무지장",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001595.A41.P1",
+   "phrase": "국가의 사업 또는 사무에 지장이 없다고 인정되는",
+   "gloss": "대부해도 국가의 사업 또는 사무에 지장이 없다고 인정되는 물품 i"
+  },
+  {
+   "name": "대부료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A41.P2",
+   "gloss": "x 는 물품 대부에 따른 대부료"
+  },
+  {
+   "name": "요율",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A41.P2",
+   "instrument": "대통령령",
+   "what": "대부료 요율"
+  },
+  {
+   "name": "대부료면제기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A41.P2",
+   "instrument": "대통령령",
+   "what": "대부료를 면제할 수 있는 기관ㆍ단체"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "법률에따른",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률 (L001444.A52 로 가리키는 법률 개념)"
+  },
+  {
+   "name": "출자목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A42",
+   "gloss": "x 가 출자를 목적으로 하는 행위 (c 는 그 대상 개체)"
+  },
+  {
+   "name": "사권설정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A42",
+   "gloss": "x 가 사권(私權)을 설정하는 행위 (c 는 그 대상 권리)"
+  },
+  {
+   "name": "관급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A44",
+   "gloss": "x 는 물품 e 를 계약자 y 에게 관급한다"
+  },
+  {
+   "name": "법률에따른계약",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A44",
+   "gloss": "c 는 법률에 따른 계약이다"
+  },
+  {
+   "name": "계약자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A44",
+   "gloss": "y 는 계약자이다"
+  },
+  {
+   "name": "사용빈도높은물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A18",
+   "gloss": "x 는 사용빈도가 높거나 재고를 유지할 필요가 있는 물품"
+  },
+  {
+   "name": "재고관리기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A18",
+   "gloss": "x 는 재고관리기준"
+  },
+  {
+   "name": "정하다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A18",
+   "gloss": "사건 e 로 x 가 재고관리기준 c 를 정함"
+  },
+  {
+   "name": "재고적정유지",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "재고를 적정하게 유지할 수 있도록",
+   "src": "L001595.A18",
+   "gloss": "기준 c 가 물품 i 의 재고를 적정하게 유지할 수 있도록 함"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A18",
+   "gloss": "x 가 재고관리기준 c 에 따라 물품 i 를 관리함"
+  },
+  {
+   "name": "착오",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A109",
+   "gloss": "x 는 의사표시 y 에 관한 착오 (법률행위 내용의 중요부분)"
+  },
+  {
+   "name": "재물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A346",
+   "gloss": "x 는 재물 (관리할 수 있는 동력은 재물로 본다: 형법 제346조)"
+  },
+  {
+   "name": "재물조사결과증감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A20",
+   "gloss": "x 는 제19조 재물조사 결과 물품의 증감이 발견된 경우"
+  },
+  {
+   "name": "사무상착오명백",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001595.A20",
+   "phrase": "그 원인이 사무상 착오라는 것이 명백하면",
+   "gloss": "c 는 증감의 원인이 사무상 착오임이 명백한 것"
+  },
+  {
+   "name": "조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A20",
+   "gloss": "x 가 증감 c 를 조정함"
+  },
+  {
+   "name": "증감",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A20",
+   "gloss": "c 는 물품 i 의 증감(增減)"
+  },
+  {
+   "name": "조정방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001595.A20",
+   "instrument": "대통령령",
+   "what": "조정의 방법과 절차"
+  },
+  {
+   "name": "감사원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A97",
+   "gloss": "x 는 감사원"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "사원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사단·회사 y 의 사원"
+  },
+  {
+   "name": "자연감모",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A43.P1",
+   "gloss": "x 는 장기보관·운송 등 불가피한 사유로 생긴 감모"
+  },
+  {
+   "name": "정리가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A43.P1",
+   "gloss": "사건 e 로 개체 x 를 자연감모로 정리할 수 있는 상태"
+  },
+  {
+   "name": "감모발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A43.P3",
+   "gloss": "개체 i 에 감모가 생긴 사실"
+  },
+  {
+   "name": "자연감모율기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "자연감모로 정리할 수 있는 물품의 종류·품명 및 자연감모율",
+   "src": "L001595.A43.P2"
+  },
+  {
+   "name": "통보의무사유",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "감사원 통보의 방법 및 절차",
+   "src": "L001595.A43.P3"
+  },
+  {
+   "name": "양여가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A38.P1",
+   "gloss": "사건 e 는 x 의 활용을 위해 중앙관서의 장이 물품을 무상 양여하는 행위"
+  },
+  {
+   "name": "활용필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001595.A38.P1",
+   "phrase": "필요하면",
+   "gloss": "x 의 활용을 위해 필요함 (불확정 개념)"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375",
+   "see": "공공기관의 운영에 관한 법률",
+   "gloss": "x 는 공공기관"
+  },
+  {
+   "name": "교육연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A38.P1",
+   "gloss": "x 는 교육ㆍ연구기관"
+  },
+  {
+   "name": "국가보훈단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A38.P1",
+   "gloss": "x 는 국가보훈단체"
+  },
+  {
+   "name": "비영리단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A38.P1",
+   "gloss": "x 는 그 밖의 비영리단체"
+  },
+  {
+   "name": "양여범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A38.P2",
+   "instrument": "대통령령",
+   "what": "교육ㆍ연구기관, 국가보훈단체, 비영리단체의 범위"
+  },
+  {
+   "name": "압수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 압수"
+  },
+  {
+   "name": "증거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A288",
+   "gloss": "x 는 증거"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "준용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A47",
+   "gloss": "x 는 제47조 각 호 동산 중 준용 규정이 적용되는 동산"
+  },
+  {
+   "name": "물품외동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A47",
+   "gloss": "x 는 이 법에 따른 물품이 아닌 동산"
+  },
+  {
+   "name": "기탁동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A47.I1",
+   "gloss": "x 는 국가가 국가 외의 자로부터 기탁받은 동산(통상우편물 제외)"
+  },
+  {
+   "name": "증거물동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A47.I2",
+   "gloss": "x 는 법령에 따라 수사 등을 위하여 증거물로 보관된 동산"
+  },
+  {
+   "name": "압수압류동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A47.I3",
+   "gloss": "x 는 법령에 따라 통고처분·체납처분 등을 위하여 압수하거나 압류한 동산"
+  },
+  {
+   "name": "중앙관서장지정동산",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "각 중앙관서의 장",
+   "what": "그 밖에 각 중앙관서의 장이 지정하는 동산"
+  },
+  {
+   "name": "군수품관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A3",
+   "gloss": "x 는 군수품의 관리에 관한 사항"
+  },
+  {
+   "name": "법률정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A3",
+   "instrument": "법률",
+   "what": "군수품 관리에 관한 사항을 따로 법률로 정함"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "소관사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A13",
+   "gloss": "c 는 개체 x 의 소관 물품관리에 관한 사무다"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "물품수급관리계획작성지침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A15.P1",
+   "gloss": "x 는 매년 조달청장이 정하는 물품수급관리계획 작성지침"
+  },
+  {
+   "name": "중앙관서별지침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A15.P1",
+   "gloss": "x 는 특정 중앙관서별로 따로 정한 지침"
+  },
+  {
+   "name": "정부종합물품수급관리계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A15.P3",
+   "gloss": "c 는 조달청장이 물품수급관리계획을 종합하여 작성한 계획"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A15.P1",
+   "gloss": "e 는 작성지침을 중앙관서의 장에게 알리는 통보 사건"
+  },
+  {
+   "name": "수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A15.P2",
+   "gloss": "e 는 물품수급관리계획을 세우는 사건"
+  },
+  {
+   "name": "제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A15.P2",
+   "gloss": "e 는 계획·계획서를 상대에게 내놓는 사건"
+  },
+  {
+   "name": "작성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A15.P3",
+   "gloss": "e 는 정부종합물품수급관리계획을 만드는 사건"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001595.A15.P1",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "정기재물조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A19.P1",
+   "gloss": "x 는 정기재물조사 (연 1회, 대통령령으로 정하는 바에 따라 실시)"
+  },
+  {
+   "name": "수시재물조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A19.P1",
+   "gloss": "x 는 정기재물조사 외의 수시 재물조사"
+  },
+  {
+   "name": "특별재물조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A19.P2",
+   "gloss": "x 는 조달청장이 실시하는 특별재물조사"
+  },
+  {
+   "name": "재물조사보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A19.P3",
+   "gloss": "x 는 정기재물조사의 보고서"
+  },
+  {
+   "name": "재물조사실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A19.P1",
+   "gloss": "사건 e 는 개체 y 에 대한 재물조사 실시"
+  },
+  {
+   "name": "보고서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A19.P3",
+   "gloss": "사건 e 는 보고서 y 의 제출"
+  },
+  {
+   "name": "정기재물조사방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A19.P1",
+   "instrument": "대통령령",
+   "what": "정기재물조사를 실시하는 바에 관한 사항"
+  },
+  {
+   "name": "특별재물조사방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A19.P2",
+   "instrument": "대통령령",
+   "what": "특별재물조사를 실시하는 바에 관한 사항"
+  },
+  {
+   "name": "표준서식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A24",
+   "instrument": "대통령령",
+   "what": "물품관리에 필요한 사항을 기록·유지하는 표준서식(전산처리 입출력자료서식 포함)"
+  },
+  {
+   "name": "물품관리사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A24",
+   "gloss": "c 는 물품관리에 필요한 사항"
+  },
+  {
+   "name": "기록유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A24",
+   "gloss": "사건 e 에서 물품관리사항 c 를 표준서식에 기록·유지함"
+  },
+  {
+   "name": "표준서식기록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A24",
+   "gloss": "표준서식 f 에 물품관리사항 c 가 기록·유지되어 있음"
+  },
+  {
+   "name": "물품관리사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A25",
+   "gloss": "x 는 물품관리에 관한 사무"
+  },
+  {
+   "name": "전산화된",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A25",
+   "gloss": "c 는 사무 x 가 전산화되어 있음"
+  },
+  {
+   "name": "효율적관리",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001595.A25",
+   "phrase": "물품을 효율적으로",
+   "gloss": "사건 e 가 물품 y 를 효율적으로 관리함"
+  },
+  {
+   "name": "전산화방식",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001595.A25",
+   "instrument": "대통령령",
+   "what": "전산화의 바에 따른 방식"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "양수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A27.P1",
+   "gloss": "x 가 물품 i 를 국가로부터 양수한다"
+  },
+  {
+   "name": "물품관리사무종사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A27.P1",
+   "gloss": "x 는 물품관리에 관한 사무에 종사하는 공무원"
+  },
+  {
+   "name": "대통령령정물품",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A27.P1",
+   "instrument": "대통령령",
+   "what": "제1항 단서에 따라 양수가 허용되는 물품의 범위"
+  },
+  {
+   "name": "무효행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A27.P2",
+   "gloss": "행위 e 는 효력이 없다"
+  },
+  {
+   "name": "사용하게하기위함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A33",
+   "gloss": "출납명령 k 의 목적이 물품 i 를 사용하게 하는 것이다"
+  },
+  {
+   "name": "사용목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A33",
+   "gloss": "c 는 물품 i 의 사용 목적이다"
+  },
+  {
+   "name": "명백함",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "명백히",
+   "src": "L001595.A33",
+   "gloss": "사용 목적이 명백히 드러난 상태 (불확정 개념)"
+  },
+  {
+   "name": "요청에따른명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A33",
+   "gloss": "출납명령 k 가 물품운용관 y 의 요청에 따라 이루어졌다"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "효율적관리필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001595.A35_2",
+   "gloss": "x 는 물품을 효율적으로 관리하기 위하여 필요한 경우",
+   "phrase": "효율적으로 관리하기 위하여 필요하면"
+  },
+  {
+   "name": "국가외소유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A35_2",
+   "gloss": "c 는 국가 외의 자가 소유하고 있는 물품"
+  },
+  {
+   "name": "교환가능물품",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A35_2",
+   "gloss": "c 는 물품관리관이 교환할 수 있는 다른 물품"
+  },
+  {
+   "name": "교환방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A35_2",
+   "instrument": "대통령령",
+   "what": "교환의 방법과 절차"
+  },
+  {
+   "name": "매각요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A37.P1",
+   "gloss": "x 가 y 를 매각해 줄 것을 조달청장에게 요청한 사건, 요청 대상은 불용품"
+  },
+  {
+   "name": "매각대금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A40.P1",
+   "gloss": "m 은 사건 e 의 매각대금"
+  },
+  {
+   "name": "세입납부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A40.P1",
+   "gloss": "e 는 금액 m 을 중앙관서 b 의 세입으로 납부하는 행위"
+  },
+  {
+   "name": "수수료지급",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A40.P2",
+   "gloss": "e 는 불용품 i 의 매각에 드는 수수료를 지급하는 행위"
+  },
+  {
+   "name": "수수료",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "불용품 매각에 드는 수수료의 지급 방법"
+  },
+  {
+   "name": "관리전환무상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A37.P2",
+   "gloss": "x 가 불용품 y 를 무상으로 관리전환받은 사건"
+  },
+  {
+   "name": "비용공제",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "무상 관리전환 불용품 매각대금에서 공제되는 비용"
+  },
+  {
+   "name": "조달특별회계",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001601.A3.I4",
+   "gloss": "「정부기업예산법」 제3조제4호의 조달특별회계"
+  },
+  {
+   "name": "조달특별회계세입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A40.P3",
+   "gloss": "금액 m 이 조달특별회계의 세입으로 귀속됨"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "물품관리관교체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A48",
+   "gloss": "x 는 물품관리관·물품운용관·물품출납공무원이 교체된 경우"
+  },
+  {
+   "name": "정기검사대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A48",
+   "gloss": "e 는 대통령령에 따라 정기적으로 이루어지는 물품관리 검사 사건"
+  },
+  {
+   "name": "수시검사필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001595.A48",
+   "phrase": "그 밖에 필요한 경우"
+  },
+  {
+   "name": "물품관리검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A48",
+   "gloss": "e 는 물품관리에 관한 검사 사건"
+  },
+  {
+   "name": "관서운영경비물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A49",
+   "gloss": "x 는 「국고금관리법」 제24조에 따른 관서운영경비로써 취득한 물품"
+  },
+  {
+   "name": "적용배제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A49",
+   "gloss": "e 는 물품 x 의 관리에 관하여 이 법의 일부를 적용하지 않는 행위"
+  },
+  {
+   "name": "일부적용배제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A49",
+   "gloss": "대통령령으로 정하는 바에 따라 이 법의 일부를 적용하지 않는 대상 조항"
+  },
+  {
+   "name": "분류",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A5.P1",
+   "gloss": "e 는 주체 x 가 물품 i 를 기관별·사업별·성질별로 분류하는 사건"
+  },
+  {
+   "name": "분류기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A5.P3",
+   "gloss": "c 는 물품 분류의 기준"
+  },
+  {
+   "name": "소속분류전환",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A5.P2",
+   "gloss": "e 는 주체 x 가 물품 i 의 소속 분류를 전환하는 사건"
+  },
+  {
+   "name": "효율적사용처분필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001595.A5.P2",
+   "phrase": "필요하면",
+   "gloss": "주체 x 가 물품 i 의 효율적인 사용과 처분을 위해 필요하다고 인정되는 상태"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A5.P3",
+   "gloss": "e 는 조달청장 x 가 c 를 정하여 고시하는 사건"
+  },
+  {
+   "name": "물품분류필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A5.P3",
+   "instrument": "고시",
+   "what": "물품 분류에 필요한 사항"
+  },
+  {
+   "name": "물품관리목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A1",
+   "gloss": "x 는 이 법의 목적이다"
+  },
+  {
+   "name": "물품관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A4",
+   "gloss": "x 는 물품관리 사무의 대상이 되는 사건 또는 사항"
+  },
+  {
+   "name": "특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A4",
+   "gloss": "x 는 다른 법률에 있는 특별한 규정"
+  },
+  {
+   "name": "본법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A4",
+   "gloss": "x 는 이 법에서 정하는 바(이 법의 규정)"
+  },
+  {
+   "name": "다른법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A4",
+   "gloss": "x 는 이 법이 아닌 다른 법률"
+  },
+  {
+   "name": "소관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595",
+   "gloss": "중앙관서의 장 a 의 소관으로 속하는 물품 x"
+  },
+  {
+   "name": "정비대상물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A23.P1",
+   "gloss": "x 는 주요 정비대상물품이다"
+  },
+  {
+   "name": "선정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A23.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 i 를 주요 정비대상물품으로 선정한다"
+  },
+  {
+   "name": "정비기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A23.P1",
+   "gloss": "c 는 주요 정비대상물품의 정비기준이다"
+  },
+  {
+   "name": "정비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A23.P2",
+   "gloss": "사건 e 에서 행위자 x 가 정비대상물품 i 를 정비한다"
+  },
+  {
+   "name": "정비기준정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A23.P1",
+   "gloss": "사건 e 에서 행위자 x 가 정비기준 c 를 정한다"
+  },
+  {
+   "name": "조달청정비기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A23.P1",
+   "gloss": "c 는 조달청장이 정한 정비기준이다"
+  },
+  {
+   "name": "조달청에서정비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A23.P3",
+   "gloss": "사건 e 에서 행위자 x 가 조달청에서 대상 i 를 정비한다"
+  },
+  {
+   "name": "각중앙관서장",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001595.A2.P2",
+   "gloss": "중앙관서의 장"
+  },
+  {
+   "name": "선정된정비대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A23.P3",
+   "gloss": "정비대상물품 i 가 행위자 x 에 의해 제1항에 따라 선정되었다"
+  },
+  {
+   "name": "조회중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A29",
+   "gloss": "c 는 기관 y 가 물품 k 에 대해 취득의사를 조회하고 있는 상태"
+  },
+  {
+   "name": "취득의사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A29",
+   "gloss": "c 는 기관 y 의 동일 품명 물품 k 에 대한 취득의사"
+  },
+  {
+   "name": "사업목적달성가능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001595.A29",
+   "phrase": "사업목적을 달성할 수 있을 것으로 판단되는",
+   "gloss": "물품 k 로 사업목적을 달성할 수 있다고 판단되는 상태"
+  },
+  {
+   "name": "관리전환받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A29",
+   "gloss": "x 가 물품 k 를 관리전환받는 행위"
+  },
+  {
+   "name": "품명동일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A29",
+   "gloss": "물품 k 와 물품 j 의 품명이 같다"
+  },
+  {
+   "name": "책임관계법정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A45",
+   "gloss": "x 의 책임에 관하여는 따로 법률로 정한다는 선언"
+  },
+  {
+   "name": "물품관리정책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A7.P1",
+   "gloss": "x 는 물품관리의 제도와 정책에 관한 사항"
+  },
+  {
+   "name": "관장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P1",
+   "gloss": "사건 e 에서 행위자 x 가 사항 y 를 관장한다"
+  },
+  {
+   "name": "보고요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 물품관리 상황에 관한 보고를 하게 한다"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P1",
+   "gloss": "사건 e 에서 x 가 y 에 대해 필요한 조치를 한다"
+  },
+  {
+   "name": "필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요하면",
+   "src": "L001595.A7.P1",
+   "gloss": "x 가 사항 k 에 대해 필요하다고 판단되는 상태"
+  },
+  {
+   "name": "총괄조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P2",
+   "gloss": "사건 e 에서 x 가 y 의 물품관리 업무를 총괄·조정한다"
+  },
+  {
+   "name": "물품관리업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A7.P2",
+   "gloss": "x 는 각 중앙관서의 장이 수행하는 물품관리에 관한 업무"
+  },
+  {
+   "name": "자료요구감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P3.I1",
+   "gloss": "사건 e 에서 x 가 y 에 관한 자료 요구 또는 감사를 실시한다"
+  },
+  {
+   "name": "모범사례게재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P3.I2",
+   "gloss": "사건 e 에서 x 가 y 의 모범사례 등 주요 사항을 관보에 게재한다"
+  },
+  {
+   "name": "재활용촉진조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P3.I3",
+   "gloss": "사건 e 에서 x 가 제35조제1항에 따라 불용 결정된 물품 y 의 재활용촉진에 관한 조치를 한다"
+  },
+  {
+   "name": "불용결정물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A35.P1",
+   "gloss": "x 는 제35조제1항에 따라 불용 결정된 물품"
+  },
+  {
+   "name": "물품관리필요조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P3.I4",
+   "gloss": "사건 e 에서 x 가 y 에 대해 물품관리에 필요한 조치를 한다"
+  },
+  {
+   "name": "대통령령위임조치",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "물품관리에 필요한 사항으로서 정하는 조치의 내용",
+   "src": "L001595.A7.P3.I4"
+  },
+  {
+   "name": "감사방법",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P4",
+   "gloss": "사건 e 에서 x 가 실시하는 감사가 y 의 방법(실지감사 또는 서면감사)으로 이루어진다"
+  },
+  {
+   "name": "부당위법사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P5",
+   "gloss": "감사 결과 k 에 부당하거나 위법한 사실 y 가 있다"
+  },
+  {
+   "name": "시정요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A7.P5",
+   "gloss": "사건 e 에서 x 가 상대방 y 에게 사실 k 에 관하여 시정 요구 등의 조치를 한다"
+  },
+  {
+   "name": "시정방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "시정 요구 등의 조치 방법",
+   "src": "L001595.A7.P5"
+  },
+  {
+   "name": "재발방지처분요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A7.P6",
+   "gloss": "사건 e 에서 x 가 재발 방지를 위하여 z 에게 사실 k 와 관련한 주의 또는 징계 처분을 요구한다"
+  },
+  {
+   "name": "책임관계공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A7.P6",
+   "gloss": "x 는 부당하거나 위법한 사실에 책임 있는 관계 공무원"
+  },
+  {
+   "name": "재발방지필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하는 경우",
+   "src": "L001595.A7.P6",
+   "gloss": "x 가 사실 k 의 재발 방지를 위하여 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "요구접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P7",
+   "gloss": "사건 e 에서 x 가 제5항 또는 제6항에 따른 요구를 받는다"
+  },
+  {
+   "name": "시정처분등조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A7.P7",
+   "gloss": "사건 e 에서 x 가 시정·주의·징계 처분 등 필요한 조치를 한다"
+  },
+  {
+   "name": "결과통지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A7.P7",
+   "gloss": "사건 e 에서 x 가 조치의 결과 c 를 y 에게 알린다"
+  },
+  {
+   "name": "보관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A30",
+   "gloss": "x 가 물품 i 를 장소 y 에 보관한다"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A30",
+   "gloss": "x 가 물품 i 를 사용한다"
+  },
+  {
+   "name": "처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A30",
+   "gloss": "x 가 물품 i 를 처분한다"
+  },
+  {
+   "name": "국가시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A30",
+   "gloss": "x 는 국가의 시설"
+  },
+  {
+   "name": "부적당",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001595.A30",
+   "phrase": "사용이나 처분에 부적당하다고 인정",
+   "gloss": "장소 y 에 보관하는 것이 물품 i 의 사용이나 처분에 부적당함"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001595.A30",
+   "phrase": "그 밖에 특별한 사유",
+   "gloss": "사건 k 에 특별한 사유가 있음"
+  },
+  {
+   "name": "물품의사용에관한사무",
+   "arity": 2,
+   "kind": "def",
+   "src": "L001595.A11.P1",
+   "gloss": "c 는 사건 k 에서 물품을 사용하게 하거나 사용 중인 물품을 관리하는 사무",
+   "params": [
+    "x",
+    "c"
+   ],
+   "def": "사무(c) ∧ 물품관리관(x)"
+  },
+  {
+   "name": "사용위임",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001595.A11.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 물품의 사용에 관한 사무 c 를 위임한다"
+  },
+  {
+   "name": "사용위임관서공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A11.P1",
+   "gloss": "y 는 x 가 소속된 관서의 공무원"
+  },
+  {
+   "name": "사용위임방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "물품관리관이 그가 소속된 관서의 공무원에게 물품의 사용에 관한 사무를 위임하는 방법"
+  },
+  {
+   "name": "위임직위지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A11.P3",
+   "gloss": "사건 e 에서 x 가 사무 c 의 위임 대상 직위를 지정한다"
+  },
+  {
+   "name": "사용사무위임받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A11.P2",
+   "gloss": "y 는 물품의 사용에 관한 사무를 위임받은 자"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "대법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 대법원"
+  },
+  {
+   "name": "헌법재판소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A111",
+   "gloss": "x 는 헌법재판소"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "정수책정기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A16.P1",
+   "gloss": "x 는 주요 물품의 정수책정기준(定數策定基準)"
+  },
+  {
+   "name": "주요물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A16.P1",
+   "gloss": "x 는 주요 물품"
+  },
+  {
+   "name": "필요물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A16.P2",
+   "gloss": "x 는 주요 물품 외에 필요한 물품"
+  },
+  {
+   "name": "국회소관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A16.P1",
+   "gloss": "x 는 국회ㆍ대법원 및 헌법재판소 소관 주요 물품"
+  },
+  {
+   "name": "정수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16.P2",
+   "gloss": "c 는 물품 i 에 대하여 정한 정수"
+  },
+  {
+   "name": "정수기준따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16.P2",
+   "gloss": "정수 c 는 정수책정기준 k 에 따라 정해짐"
+  },
+  {
+   "name": "정수책정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16.P1",
+   "gloss": "사건 e 는 주체 x 가 정수책정기준 c 를 정하는 행위"
+  },
+  {
+   "name": "소속중앙관서장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A16.P2",
+   "gloss": "x 는 y 가 소속된 중앙관서의 장"
+  },
+  {
+   "name": "대통령령위임정수기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "주요 물품 정수책정기준을 정하는 바"
+  },
+  {
+   "name": "표준정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A6",
+   "gloss": "사건 e 로 표준을 정함, 대상 개체는 물품 또는 물품군"
+  },
+  {
+   "name": "관서소속기관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A6",
+   "gloss": "y 는 x 관서와 그 소속 기관에 속함"
+  },
+  {
+   "name": "공통사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A6",
+   "gloss": "물품 y 는 정부 각 기관에서 공통적으로 사용됨"
+  },
+  {
+   "name": "주요사용범위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A6",
+   "gloss": "물품 i 의 사용 범위는 관서 x 와 그 소속 기관에 한정됨"
+  },
+  {
+   "name": "표준사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 표준을 정할 때 필요한 사항"
+  },
+  {
+   "name": "재물조사결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A46",
+   "gloss": "x 는 제19조 재물조사의 결과"
+  },
+  {
+   "name": "물품소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A46",
+   "gloss": "k 는 재물조사에서 확인된 물품이 없어진 사건"
+  },
+  {
+   "name": "물품훼손",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A46",
+   "gloss": "k 는 재물조사에서 확인된 물품이 훼손된 사건"
+  },
+  {
+   "name": "변상명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A46",
+   "gloss": "e 는 회계관계직원에 대한 변상명령 사건, c 는 그 대상 회계관계직원"
+  },
+  {
+   "name": "회계관계직원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001595.A46",
+   "see": "L000696.A2",
+   "gloss": "회계관계직원 등의 책임에 관한 법률의 정의어"
+  },
+  {
+   "name": "사무종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A26",
+   "gloss": "사건 e 에서 x 가 물품관리 사무에 종사"
+  },
+  {
+   "name": "준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A26",
+   "gloss": "x 가 법령 y 를 준수"
+  },
+  {
+   "name": "이법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595",
+   "gloss": "x 는 이 법(물품관리법)"
+  },
+  {
+   "name": "물품관리법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A26",
+   "gloss": "x 는 물품관리에 관한 법령"
+  },
+  {
+   "name": "선량한관리자주의",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001595.A26",
+   "phrase": "선량한 관리자의 주의",
+   "gloss": "사건 e 가 선량한 관리자의 주의로 이루어짐"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "매각목적물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A39",
+   "gloss": "x 는 매각을 목적으로 한 물품 또는 불용품"
+  },
+  {
+   "name": "경매수의계약매각",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001595.A39",
+   "gloss": "사건 e 는 대상 개체 i 를 경매 또는 수의계약의 방법으로 매각하는 행위"
+  },
+  {
+   "name": "계약법특례",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001595.A39",
+   "gloss": "x 는 「국가를 당사자로 하는 계약에 관한 법률」의 적용이 배제되는 특례 사항"
+  },
+  {
+   "name": "시행방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001595.A39",
+   "instrument": "대통령령",
+   "what": "경매 또는 수의계약 매각의 구체적 방법"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 물품(x) ↔ (동산(x) ∧ 국가소유(x)) ∨ (동산(x) ∧ 국가보관(x)) ∧ ¬ 제외동산(x)",
+   "tgt": "물품",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "act",
+   "exempt": "현금(x) ∨ 기탁유가증권(x) ∨ 제외국유재산(x)",
+   "note": "정의 조문: 단서가 제외 범위를 정함",
+   "id": "A2.N1",
+   "src": "L001595.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 중앙관서의장(x) ↔ 중앙관서의장후보(x)",
+   "tgt": "중앙관서의 장",
+   "tgt_class": "body",
+   "obj": "중앙관서의 장",
+   "obj_class": "body",
+   "note": "정의 조문; 외부 정의 L010301.A6 참조",
+   "id": "A2.N2",
+   "src": "L001595.A2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "분장대상(y)",
+   "act": "∃ e. 둘수있음(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "분장공무원",
+   "tgt_class": "body",
+   "obj": "공무원",
+   "obj_class": "body",
+   "note": "물품관리관이 물품출납공무원 사무 분장 공무원을 두는 경우도 동일 구조; 대통령령 위임 조건 포함",
+   "id": "A12.N1",
+   "src": "L001595.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "중앙관서장(x) ∨ 물품관리관(x)",
+   "cond": "직무불능(x,y) ∧ 사유(y)",
+   "act": "∃ e. 지정행위(e,x) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "대리공무원",
+   "tgt_class": "body",
+   "obj": "공무원",
+   "obj_class": "body",
+   "note": "부득이한 사유 는 불확정 개념; 대통령령 위임",
+   "id": "A12.N2",
+   "src": "L001595.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "사무(k) ∧ 대통령령위임(x)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,y) ∧ 공무원(y)",
+   "tgt": "물품관리 사무",
+   "tgt_class": "proceeding",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "소속 공무원에게 위임 가능",
+   "id": "A9.N1",
+   "src": "L001595.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "사무(k)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,y) ∧ 공무원(y) ∧ 다른중앙관서소속(y)",
+   "tgt": "물품관리 사무",
+   "tgt_class": "proceeding",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "필요시 다른 중앙관서 소속 공무원에게 위임 가능",
+   "id": "A9.N2",
+   "src": "L001595.A9.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "d"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "사무(k) ∧ 위임(k)",
+   "act": "∃ e. 직위지정(e,d) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 직위(d)",
+   "tgt": "특정 직위",
+   "tgt_class": "body",
+   "obj": "물품관리 사무 위임",
+   "obj_class": "act",
+   "note": "특정 직위를 지정하여 위임 가능",
+   "id": "A9.N4",
+   "src": "L001595.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "물품(i) ∧ ¬ 매각목적(i) ∧ ¬ 불용품(i)",
+   "act": "∃ e. 매각행위(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "물품",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "주체는 원문상 물품 자체이나 매각 행위 주체는 매각 권한 행정청으로 해석, 원문 주체 'x' 를 물품관리관 로 둠",
+   "id": "A36.N1",
+   "src": "L001595.A36.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "물품(i) ∧ 매각목적(i) ∧ (물품수급관리계획정물품(i) ∨ ¬ 물품수급관리계획정물품(i))",
+   "act": "∃ e c. 청구사건(e) ∧ 행위자(e,x) ∧ 상대방(e,계약담당공무원) ∧ 내용(e,c) ∧ 매각에필요한조치(c) ∧ (계획범위내(i) → 계획범위내(i)) ∧ (¬ 물품수급관리계획정물품(i) → 필요시(e))",
+   "tgt": "매각에 관한 필요한 조치",
+   "tgt_class": "measure",
+   "obj": "계약담당공무원",
+   "obj_class": "body",
+   "note": "제1항의 물품 중 매각목적 물품에 한정 적용, 계획 범위 분기 포함",
+   "id": "A36.N2",
+   "src": "L001595.A36.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "불용품(c) ∧ 활용가능(c)",
+   "act": "∃ b. 조달청장(b) ∧ ∃ e. 매각(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,c)",
+   "tgt": "불용품",
+   "tgt_class": "measure",
+   "obj": "불용품",
+   "obj_class": "measure",
+   "note": "매각 요청의 요청 사건 포함 여부는 원문 단서 없음",
+   "id": "A37.N1",
+   "src": "L001595.A37.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "불용품(c) ∧ 처분불성립(c)",
+   "act": "∃ b. 조달청장(b) ∧ ∃ e. 무상관리전환(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,c)",
+   "tgt": "불용품",
+   "tgt_class": "measure",
+   "obj": "불용품",
+   "obj_class": "measure",
+   "id": "A37.N2",
+   "src": "L001595.A37.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "무상관리전환받음(x,c)",
+   "act": "대통령령위임(c)",
+   "tgt": "불용품",
+   "tgt_class": "measure",
+   "obj": "불용품",
+   "obj_class": "measure",
+   "id": "A37.N3",
+   "src": "L001595.A37.P3"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "∃ z. 소속관서공무원(y,x) ∧ 출납보관사무(e,z)",
+   "act": "∃ f. 위임사무(e,f) ∧ 위임방식(f) ∧ 행위자(f,x) ∧ 상대방(f,y)",
+   "tgt": "출납과 보관 사무",
+   "tgt_class": "proceeding",
+   "obj": "물품",
+   "obj_class": "record",
+   "note": "출납명령 사무는 제외되므로 cond 에 ¬출납명령사무(e) 를 암묵적으로 포함",
+   "id": "A10.N2",
+   "src": "L001595.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "공무원(y)",
+   "cond": "∃ f. 위임사무(f,e) ∧ 행위자(f,y)",
+   "act": "물품출납공무원(y)",
+   "tgt": "출납·보관 사무를 위임받은 공무원",
+   "tgt_class": "body",
+   "obj": "물품출납공무원",
+   "obj_class": "body",
+   "id": "A10.N3",
+   "src": "L001595.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "j"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "∃ f. 위임사무(f,e) ∧ 행위자(f,x)",
+   "act": "∃ j. 직위지정(e,j)",
+   "tgt": "특정한 직위",
+   "tgt_class": "body",
+   "obj": "위임사무",
+   "obj_class": "proceeding",
+   "alt": "⊤",
+   "id": "A10.N4",
+   "src": "L001595.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "물품운용관(x)",
+   "cond": "사용중물품(i) ∧ (사용불필요(i) ∨ 수선개조필요(i)) ∧ 인정(x,i)",
+   "act": "∃ y c. 물품관리관(y) ∧ 보고(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "사실",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "act",
+   "id": "A34.N1",
+   "src": "L001595.A34.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "물품관리관(y)",
+   "cond": "∃ f. 보고받음(y,f) ∧ 사실확인(y,f) ∧ 해당물품(i) ∧ 대상(f,i)",
+   "act": "∃ e. 반납명령(e,i) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,i)",
+   "tgt": "반납",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "act",
+   "id": "A34.N2",
+   "src": "L001595.A34.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "공통사용물품(i) ∧ 물품(i) ∧ 중앙관서(z) ∧ 대통령령위임(x)",
+   "act": "∃ e c. 내용연수정하기(c,i) ∧ 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,c)",
+   "tgt": "내용연수",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "각 중앙관서 소속 기관 포함은 z 에 포함",
+   "id": "A16_2.N1",
+   "src": "L001595.A16_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "물품(i) ∧ 내용연수미정(i)",
+   "act": "∃ e c. 내용연수운영(e,i) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 내용연수정하기(c,i)",
+   "tgt": "내용연수",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "id": "A16_2.N2",
+   "src": "L001595.A16_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e0"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "내용연수운영(e0,i) ∧ 행위자(e0,x)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,조달청장) ∧ 대상(e,e0)",
+   "tgt": "내용연수 운영 사실",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "id": "A16_2.N3",
+   "src": "L001595.A16_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "물품(i) ∧ 특수사정(k) ∧ 내용연수적용곤란(k,i) ∧ 곤란(k)",
+   "act": "∃ e. 내용연수조정(e,i) ∧ 행위자(e,x) ∧ 상대방(e,조달청장)",
+   "tgt": "내용연수",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "id": "A16_2.N4",
+   "src": "L001595.A16_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "물품(i) ∧ 출납예정(x,i)",
+   "act": "∃ y. 물품출납공무원(y) ∧ ∃ c. 분류명백(c) ∧ 내용(c,i) ∧ ∃ e2. 출납명령(e2,i) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 내용(e2,c)",
+   "tgt": "출납 명령",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "record",
+   "note": "분류명백 은 물품 분류를 명백히 하는 행위로 보아 불확정 여지 없이 기술",
+   "id": "A31.N1",
+   "src": "L001595.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "물품출납공무원(x)",
+   "cond": "물품(i)",
+   "act": "¬ 출납(x,i)",
+   "tgt": "물품",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "record",
+   "exempt": "∃ e. 출납명령(e,i) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 명령존재(x,i)",
+   "note": "제1항 명령이 있으면 금지 면제 (예외 구조를 exempt 로 표현)",
+   "id": "A31.N2",
+   "src": "L001595.A31.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "물품관리운용보고서(r) ∧ 소관물품(r,x)",
+   "act": "∃ e. 작성(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "물품관리운용보고서",
+   "tgt_class": "record",
+   "obj": "물품관리운용보고서",
+   "obj_class": "record",
+   "note": "대통령령 위임 부분은 delegated 로 별도 처리",
+   "id": "A21.N1",
+   "src": "L001595.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "e"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "물품관리운용보고서(r) ∧ 소관물품(r,x)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,조달청장) ∧ 대상(e,r) ∧ 기한(e,2월20일)",
+   "tgt": "물품관리운용보고서",
+   "tgt_class": "record",
+   "obj": "물품관리운용보고서",
+   "obj_class": "record",
+   "id": "A21.N2",
+   "src": "L001595.A21.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "e"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "∃ r. 물품관리운용보고서(r) ∧ 제출(e0,r)",
+   "act": "∃ e. 통합(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 기한(e,3월10일)",
+   "tgt": "보고서",
+   "tgt_class": "record",
+   "obj": "물품관리운용보고서",
+   "obj_class": "record",
+   "id": "A21.N3",
+   "src": "L001595.A21.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "물품관리운용보고서(r)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,재정경제부장관) ∧ 대상(e,r) ∧ 기한(e,3월10일)",
+   "tgt": "물품관리운용보고서",
+   "tgt_class": "record",
+   "obj": "물품관리운용보고서",
+   "obj_class": "record",
+   "id": "A21.N4",
+   "src": "L001595.A21.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "i",
+    "e"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "물품(i) ∧ (물품수급관리계획(p,i) ∨ ¬물품수급관리계획(p,i))",
+   "act": "∃ c. 청구(e,i,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "취득 조치 청구",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "수급관리계획 범위 여부에 따른 조건 구분은 cond 에 두지 않고 원문 그대로 둠",
+   "id": "A28.N1",
+   "src": "L001595.A28.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "i",
+    "e"
+   ],
+   "subject": "계약담당공무원(x)",
+   "cond": "∃ e0. 청구가있음(e0,i) ∧ 행위자(e0,x) ∧ 물품(i)",
+   "act": "∃ e. 취득조치(e,i) ∧ 행위자(e,x) ∧ 대통령령정함(e,i)",
+   "tgt": "취득 조치",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "exempt": "⊥",
+   "id": "A28.N2",
+   "src": "L001595.A28.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "i",
+    "e"
+   ],
+   "subject": "물품(x)",
+   "cond": "중앙관서의장(y) ∨ (∃ z. 위임받은공무원(z,y) ∧ 지명관계공무원(z,x))",
+   "act": "¬(∃ e. 검수(e,i) ∧ 행위자(e,y) ∧ 대상(e,x))",
+   "tgt": "검수",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "id": "A28.N3",
+   "src": "L001595.A28.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "물품출납공무원(x)",
+   "cond": "보관중물품(i) ∧ ¬ 반납명령물품(i) ∧ (사용불가(i) ∨ 수선개조필요(i)) ∧ 인정(x,c) ∧ 사실(c)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "사실",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "대상 y 는 물품관리관으로 한정, 원문 상대 표시 누락 여부 확인 필요",
+   "id": "A32.N1",
+   "src": "L001595.A32.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e0",
+    "c"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "수선개조필요(i) ∧ (∃ e0. 보고근거(e0,x) ∧ 행위자(e0,x)) ∧ 인정(x,c)",
+   "act": "∃ e. 청구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 조치(c) ∧ 관계공무원(y)",
+   "tgt": "조치",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "보고근거 의 e0 는 제1항 또는 제34조제1항 보고 사건",
+   "id": "A32.N2",
+   "src": "L001595.A32.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "e"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "소관물품(c,x) ∧ 관리전환가능(e,c)",
+   "act": "∃ z. 전환(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,z)",
+   "tgt": "소관 물품",
+   "tgt_class": "record",
+   "obj": "관리전환",
+   "obj_class": "act",
+   "exempt": "중앙관서소관(c) → ∃ s. 승인(s,c) ∧ 대통령령승인절차(c)",
+   "note": "단서 승인 요건은 exempt 가 아니라 act 에 대한 선행 조건으로 봄",
+   "id": "A22.N1",
+   "src": "L001595.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "회계상호관리전환(c) ∧ ¬ 대통령령관리전환(c)",
+   "act": "∃ e. 유상정리(e,c) ∧ 행위자(e,x)",
+   "tgt": "관리전환",
+   "tgt_class": "act",
+   "obj": "관리전환",
+   "obj_class": "act",
+   "note": "대통령령 예외는 cond 의 부정으로 처리",
+   "id": "A22.N2",
+   "src": "L001595.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "소관물품(i) ∧ 소속(i,x) ∧ (¬사용필요(i) ∨ ¬사용가능(i))",
+   "act": "∃ e. 불용결정(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "불용의 결정",
+   "tgt_class": "measure",
+   "obj": "물품",
+   "obj_class": "act",
+   "exempt": "대통령령물품(i) ∧ ¬∃ e j. 승인(e) ∧ 행위자(e,j) ∧ 대상(e,i)",
+   "note": "단서는 대통령령물품인 경우 승인을 전제로 함; 승인 전에는 의무 미발생으로 해석 가능",
+   "id": "A35.N1",
+   "src": "L001595.A35.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "불용품(i) ∧ (매각부적당(i) ∨ 매각불리(i) ∨ 매각불가(i))",
+   "act": "∃ e. 폐기결정(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "폐기",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "act",
+   "exempt": "대통령령물품(i) ∧ ¬∃ e j. 승인(e) ∧ 행위자(e,j) ∧ 대상(e,i)",
+   "alt": "",
+   "note": "단서는 대통령령물품인 경우 소속 중앙관서의 장 승인 필요",
+   "id": "A35.N2",
+   "src": "L001595.A35.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "물품(x)",
+   "cond": "물품(i) ∧ 대부목적물품(i) ∨ ¬ 사업사무지장(i)",
+   "act": "∃ e. 대부(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "대부",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "record",
+   "id": "A41.N1",
+   "src": "L001595.A41.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x)",
+   "cond": "물품(i) ∧ 대부(x,i)",
+   "act": "∃ e r. 징수(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 대부료(r) ∧ 요율(r)",
+   "tgt": "대부료",
+   "tgt_class": "money",
+   "obj": "대부료",
+   "obj_class": "money",
+   "exempt": "∃ g. 대부료면제기관(g) ∧ 대상(e,g)",
+   "note": "면제는 임의(may): 대통령령으로 정하는 기관ㆍ단체에 대해서만 면제할 수 있음",
+   "id": "A41.N2",
+   "src": "L001595.A41.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "물품(x)",
+   "cond": "⊤",
+   "act": "¬ 법률에따른(c) → (출자목적(x,c) ∨ ¬ ∃ r. 사권(r) ∧ 사권설정(x,r))",
+   "tgt": "출자",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "원문은 두 금지를 한 문장에 묶음: 법률 없이 출자 목적 행위 금지 및 법률 없이 사권 설정 금지. 두 번째 절의 객체는 사권(私權)으로 보고 권리 개체 r 로 표현함.",
+   "id": "A42.N1",
+   "src": "L001595.A42"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "물품(i) ∧ 계약자(y)",
+   "act": "관급(x,i,y)",
+   "tgt": "물품",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "record",
+   "exempt": "∃ c. 법률에따른계약(c) ∧ 행위자(c,x) ∧ 상대방(c,y) ∧ 대상(c,i)",
+   "note": "공사·제조 등 계약자에게 관급하는 행위를 금지; 법률에 따른 계약은 예외",
+   "id": "A44.N1",
+   "src": "L001595.A44"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "e"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "물품(i) ∧ 사용빈도높은물품(i)",
+   "act": "∃ e c. 정하다(e,x,c) ∧ 재고관리기준(c) ∧ 재고적정유지(c,i) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 관리(x,c)",
+   "tgt": "재고관리기준",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "measure",
+   "note": "분해 힌트 두 절을 한 규범으로 병합; 관리 대상은 재고관리기준",
+   "id": "A18.N1",
+   "src": "L001595.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "재물조사결과증감(x) ∧ 증감(c,x) ∧ 사무상착오명백(c,x)",
+   "act": "조정(x,c)",
+   "tgt": "물품 증감",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "방법·절차는 대통령령(조정방법)으로 위임",
+   "id": "A20.N1",
+   "src": "L001595.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "물품(i) ∧ 감모발생(i) ∧ 불가피사유(i)",
+   "act": "∃ e. 정리가능(e,i) ∧ 행위자(e,x)",
+   "tgt": "감모",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "자연감모 정리는 허용 규범(power 성격)으로 옮김",
+   "id": "A43.N1",
+   "src": "L001595.A43.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "소관물품(i,x) ∧ 감모발생(i)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,감사원) ∧ 대상(e,i)",
+   "tgt": "자연감모 사실",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "exempt": "⊥",
+   "id": "A43.N3",
+   "src": "L001595.A43.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "불용품(i) ∧ 활용필요(x,i)",
+   "act": "∃ e. 양여가능(e,i) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ (기관(y) ∨ 공공기관(y) ∨ 교육연구기관(y) ∨ 국가보훈단체(y) ∨ 비영리단체(y))",
+   "tgt": "불용품",
+   "tgt_class": "measure",
+   "obj": "물품",
+   "obj_class": "measure",
+   "note": "무상 양여; 방식은 대통령령에 위임 (위임 조항 A38.P1 과 연결)",
+   "id": "A38.N1",
+   "src": "L001595.A38.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "준용대상(x)",
+   "cond": "물품외동산(x) ∧ (기탁동산(x) ∨ 증거물동산(x) ∨ 압수압류동산(x) ∨ 중앙관서장지정동산(x))",
+   "act": "준용(x,제7조) ∧ 준용(x,제8조) ∧ 준용(x,제9조) ∧ 준용(x,제10조) ∧ 준용(x,제12조) ∧ 준용(x,제13조) ∧ 준용(x,제24조) ∧ 준용(x,제26조) ∧ 준용(x,제27조) ∧ 준용(x,제30조) ∧ 준용(x,제31조) ∧ 준용(x,제42조) ∧ 준용(x,제45조) ∧ 준용(x,제48조) ∧ 준용(x,제49조)",
+   "tgt": "준용 규정",
+   "tgt_class": "rule",
+   "obj": "물품외동산",
+   "obj_class": "act",
+   "note": "준용은 물품 규정을 이 동산에 맞게 바꿔 적용하는 것(mutatis). 제2조제1항 각 호 동산 제외 및 기탁동산의 통상우편물 제외는 조건 밖의 한정으로 처리. 준용 대상 조문 나열의 '제7조부터 제10조까지'는 제7·8·9·10조로 풀어 씀; 개별 준용 읽기 변경 내용은 원문에 없어 미정",
+   "id": "A47.N1",
+   "src": "L001595.A47"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "군수품관리(x)",
+   "cond": "⊤",
+   "act": "법률정함(x)",
+   "tgt": "군수품의 관리",
+   "tgt_class": "rule",
+   "obj": "군수품 관리",
+   "obj_class": "rule",
+   "note": "목적·원칙 선언이며 실질 규율은 별도 법률에 위임",
+   "id": "A3.N1",
+   "src": "L001595.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "소관사무(c,x) ∧ 위임방식(e)",
+   "act": "∃ e. 위임가능(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,y) ∧ (지방자치단체장(y) ∨ 소속공무원(y))",
+   "tgt": "사무",
+   "tgt_class": "act",
+   "obj": "물품관리 사무",
+   "obj_class": "act",
+   "note": "위임 상대 y 는 지방자치단체의 장 또는 그 소속 공무원; 위임방식은 대통령령에 위임된 기호",
+   "id": "A13.N1",
+   "src": "L001595.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 물품수급관리계획작성지침(c)",
+   "tgt": "작성지침",
+   "tgt_class": "record",
+   "obj": "물품수급관리계획작성지침",
+   "obj_class": "record",
+   "note": "대통령령위임 조건 하에서 매년 정하여 각 중앙관서의 장에게 통보",
+   "id": "A15.N1",
+   "src": "L001595.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "물품수급관리계획작성지침(c)",
+   "act": "중앙관서별지침(c)",
+   "tgt": "작성지침",
+   "tgt_class": "record",
+   "obj": "물품수급관리계획작성지침",
+   "obj_class": "record",
+   "note": "이 경우 중앙관서별 지침을 따로 정할 수 있다",
+   "id": "A15.N2",
+   "src": "L001595.A15.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "i"
+   ],
+   "subject": "각중앙관서의장(x)",
+   "cond": "물품수급관리계획작성지침(c)",
+   "act": "∃ e c. 수립(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 물품수급관리계획(c,x) ∧ ∃ e2. 제출(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,조달청장) ∧ 내용(e2,c)",
+   "tgt": "물품수급관리계획",
+   "tgt_class": "record",
+   "obj": "물품수급관리계획",
+   "obj_class": "record",
+   "note": "제1항 작성지침에 따라 매년 수립하여 조달청장에게 제출",
+   "id": "A15.N3",
+   "src": "L001595.A15.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "∃ c. 물품수급관리계획(c,y)",
+   "act": "∃ e c2. 작성(e) ∧ 행위자(e,x) ∧ 내용(e,c2) ∧ 정부종합물품수급관리계획(c2,x) ∧ ∃ e2. 제출(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,재정경제부장관) ∧ 내용(e2,c2)",
+   "tgt": "정부종합물품수급관리계획",
+   "tgt_class": "record",
+   "obj": "정부종합물품수급관리계획",
+   "obj_class": "record",
+   "note": "제2항 계획을 종합하여 재정경제부장관에게 제출",
+   "id": "A15.N4",
+   "src": "L001595.A15.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "각중앙관서의장(x)",
+   "cond": "물품수급관리계획(c,x) ∧ 소관물품(i,x)",
+   "act": "∃ e. 관리(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "소관 물품",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "물품수급관리계획에 따라 소관 물품을 관리",
+   "id": "A15.N5",
+   "src": "L001595.A15.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "소관물품(i,x) ∧ 정기재물조사방법(x)",
+   "act": "∃ e. 재물조사실시(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 정기재물조사(e)",
+   "tgt": "정기재물조사",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "연 1회 실시, 대통령령 위임",
+   "id": "A19.N1",
+   "src": "L001595.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "필요인정(x)",
+   "act": "∃ e. 재물조사실시(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 수시재물조사(e)",
+   "tgt": "수시 재물조사",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "필요하다고 인정하면 — 불확정 개념 '필요'",
+   "id": "A19.N2",
+   "src": "L001595.A19.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "i",
+    "e"
+   ],
+   "subject": "조달청장(y)",
+   "cond": "특별재물조사방법(y)",
+   "act": "∃ e. 재물조사실시(e) ∧ 행위자(e,y) ∧ 대상(e,i) ∧ 특별재물조사(e)",
+   "tgt": "특별재물조사",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "각 중앙관서의 장의 소관 물품 대상",
+   "id": "A19.N3",
+   "src": "L001595.A19.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "r"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "재물조사보고서(r) ∧ 정기재물조사(r)",
+   "act": "∃ e. 보고서제출(e) ∧ 행위자(e,x) ∧ 상대방(e,조달청장) ∧ 대상(e,r)",
+   "tgt": "재물조사 보고서",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "id": "A19.N4",
+   "src": "L001595.A19.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "f"
+   ],
+   "subject": "물품관리관(x) ∨ 물품운용관(x) ∨ 물품출납공무원(x)",
+   "cond": "물품관리사항(c) ∧ 표준서식(f)",
+   "act": "∃ e. 기록유지(e) ∧ 행위자(e,x) ∧ 대상(e,f) ∧ 내용(e,c)",
+   "tgt": "물품관리에 필요한 사항",
+   "tgt_class": "record",
+   "obj": "표준서식",
+   "obj_class": "record",
+   "note": "제12조제1항에 따라 사무 일부를 분장하는 공무원 포함은 subject 에 포함된다고 보나 암묵적 결속 — 추가 확인 필요",
+   "id": "A24.N1",
+   "src": "L001595.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "e",
+    "y"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "물품관리사무(s) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "act": "∃ c. 전산화된(c,s) ∧ 전산화방식(e,c) ∧ ∀ y. 물품(y) → 효율적관리(e,y)",
+   "tgt": "물품관리 사무",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "대통령령으로 정하는 바에 따라 전산화하는 부분은 위임 대상으로 표기",
+   "id": "A25.N1",
+   "src": "L001595.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "물품관리사무종사(x)",
+   "cond": "물품(i) ∧ 취급(x,i)",
+   "act": "∃ e. 양수(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,i)",
+   "tgt": "물품 양수",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "act",
+   "exempt": "대통령령정물품(i)",
+   "note": "취급 관계는 원문의 '그 취급하는'을 그대로 쓴 암묵적 결속",
+   "id": "A27.N1",
+   "src": "L001595.A27.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "∃ x i. 위반(e,x,i)",
+   "act": "무효행위(e)",
+   "tgt": "행위 효력",
+   "tgt_class": "act",
+   "obj": "행위",
+   "obj_class": "act",
+   "note": "제1항 위반 행위의 효력 상실을 선언하는 조문",
+   "id": "A27.N2",
+   "src": "L001595.A27.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a",
+    "e"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "물품(i) ∧ 출납명령(k,i) ∧ 사용하게하기위함(k,i) ∧ 행위자(k,x)",
+   "act": "∃ c. 사용목적(c,i) ∧ 명백함(c,i) ∧ ∃ y. 물품운용관(y) ∧ ∃ e c2. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c2)",
+   "tgt": "사용 목적 및 사실",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "act",
+   "exempt": "∃ y. 물품운용관(y) ∧ 요청에따른명령(k,y)",
+   "note": "단서는 물품운용관 요청에 따른 출납명령일 때 사용 목적 명백화 및 통지 의무를 면제한다",
+   "id": "A33.N1",
+   "src": "L001595.A33"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "물품(i) ∧ 효율적관리필요(x) ∧ 국가외소유(c) ∧ 교환가능물품(c)",
+   "act": "∃ e. 교환(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "다른 물품",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "record",
+   "note": "교환 방법은 대통령령 위임(L003517)",
+   "id": "A35_2.N1",
+   "src": "L001595.A35_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a",
+    "m",
+    "b"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "매각요청(a,i) ∧ 불용품(i) ∧ 행위자(a,b) ∧ 중앙관서장(b) ∧ 매각(k,i) ∧ 행위자(k,x) ∧ 매각대금(m,k)",
+   "act": "∃ e. 세입납부(e,m,b) ∧ 행위자(e,x) ∧ 대상(e,m)",
+   "tgt": "매각대금",
+   "tgt_class": "money",
+   "obj": "불용품",
+   "obj_class": "measure",
+   "note": "제37조제1항 매각 요청에 의한 매각에 한정",
+   "id": "A40.N1",
+   "src": "L001595.A40.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "b"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "중앙관서장(x) ∧ 불용품(i) ∧ 매각요청(b,i) ∧ 행위자(b,x) ∧ 매각(k,i) ∧ 조달청장(c) ∧ 행위자(k,c)",
+   "act": "∃ e. 수수료지급(e,i,x) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,수수료)",
+   "tgt": "수수료",
+   "tgt_class": "money",
+   "obj": "불용품",
+   "obj_class": "measure",
+   "exempt": "¬ 수수료(x)",
+   "note": "지급 방법은 대통령령으로 정함, 수수료 내용은 위임 대상",
+   "id": "A40.N2",
+   "src": "L001595.A40.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "m"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "관리전환무상(k,i) ∧ 행위자(k,x) ∧ 매각(e,i) ∧ 행위자(e,x) ∧ 매각대금(m,e)",
+   "act": "∃ c. 조달특별회계세입(c,m) ∧ 대상(c,m) ∧ 비용공제(c,m)",
+   "tgt": "매각대금",
+   "tgt_class": "money",
+   "obj": "조달특별회계",
+   "obj_class": "money",
+   "id": "A40.N3",
+   "src": "L001595.A40.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 물품관리검사(e) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "tgt": "물품관리 검사",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "대통령령으로 정하는 바에 따라 정기적으로 — 위임 및 수단 조건은 vocab 'delegated' 로 처리",
+   "id": "A48.N1",
+   "src": "L001595.A48"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "물품관리관교체(x) ∨ 수시검사필요(x) ∧ 소관물품(x,i)",
+   "act": "∃ e. 물품관리검사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 수시(e)",
+   "tgt": "소관 물품의 관리",
+   "tgt_class": "act",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "id": "A48.N2",
+   "src": "L001595.A48"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "대통령(x)",
+   "cond": "관서운영경비물품(i) ∨ 대통령령물품(i)",
+   "act": "∃ e. 적용배제(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "이 법의 일부",
+   "tgt_class": "rule",
+   "obj": "물품",
+   "obj_class": "record",
+   "note": "수범자는 원문상 대통령령에 따라 행위하는 행정기관이나 관서운영경비 관할 공무원일 수 있으나 원문에 주체가 명시되지 않아 대통령으로 임시 설정함. 행위는 대통령령 위임에 따름",
+   "id": "A49.N1",
+   "src": "L001595.A49"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "소관물품(i) ∧ 소관(x,i)",
+   "act": "∃ e. 분류(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,분류기준) ∧ 효율적관리(e)",
+   "tgt": "소관 물품",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "기관별·사업별·성질별 분류와 효율적·적정 관리를 하나의 의무로 묶음; 세부는 분류 사건으로 표현",
+   "id": "A5.N1",
+   "src": "L001595.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "소관물품(i) ∧ 소관(x,i) ∧ 효율적사용처분필요(x,i)",
+   "act": "∃ e. 소속분류전환(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "소속 분류",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "필요하면 — 불확정 개념",
+   "id": "A5.N2",
+   "src": "L001595.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "물품관리목적(x)",
+   "tgt": "국가 물품 관리",
+   "tgt_class": "act",
+   "obj": "국가 물품",
+   "obj_class": "personal_data",
+   "note": "목적 선언이므로 규범 효과 없음",
+   "id": "A1.N1",
+   "src": "L001595.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "물품관리(x)",
+   "act": "(∃ y. 특별규정(y) ∧ 다른법률(y) ∧ 적용(y,x)) ∨ 본법규정(x)",
+   "tgt": "물품관리 사항",
+   "tgt_class": "act",
+   "obj": "물품관리",
+   "obj_class": "act",
+   "note": "원문은 '다른 법률에 특별한 규정이 있는 경우 외에는 이 법에 따른다'는 적용 우선순위 선언으로, 조건 명제 '특별규정 존재'를 예외(exempt)로 두는 것이 원문 구조에 더 가깝다. 'act' 식은 특별규정 있으면 그것이 적용되고, 없으면 본법이 적용된다는 선택적 관계를 근사한 것이다.",
+   "id": "A4.N1",
+   "src": "L001595.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "a",
+    "i"
+   ],
+   "subject": "중앙관서장(a)",
+   "cond": "소관(i,a)",
+   "act": "관리(a,i)",
+   "tgt": "소관 물품",
+   "tgt_class": "personal_data",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "선언적 규정으로 의무·권한의 구체 내용이 없고, 관리 방법은 하위법령 등에 위임된 것으로 보임 (위임 문구 없음)",
+   "id": "A8.N1",
+   "src": "L001595.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "각중앙관서장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 선정(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 정비대상물품(i)",
+   "tgt": "주요 정비대상물품",
+   "tgt_class": "personal_data",
+   "obj": "정비대상물품",
+   "obj_class": "measure",
+   "note": "병렬 1/2; 선정 자체는 원문상 의무 표현 없이 기술됨",
+   "id": "A23.N1",
+   "src": "L001595.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "각중앙관서장(x)",
+   "cond": "∃ i. 정비대상물품(i) ∧ 선정(e,i) ∧ 행위자(e,x)",
+   "act": "∃ e. 정비기준정함(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 정비기준(c)",
+   "tgt": "정비기준",
+   "tgt_class": "rule",
+   "obj": "정비기준",
+   "obj_class": "rule",
+   "note": "병렬 2/2",
+   "id": "A23.N2",
+   "src": "L001595.A23.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "조달청정비기준(c) ∧ 정비기준(c)",
+   "act": "∃ e. 정비기준정함(e,c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "정비기준",
+   "tgt_class": "rule",
+   "obj": "정비기준",
+   "obj_class": "rule",
+   "note": "'이 경우' 를 조달청장이 정한 정비기준이 있는 경우로 해석; 주체 기재 불일치(규칙힌트는 조달청장, 원문은 각 중앙관서의 장 조문 맥락) — 원문 주체는 조달청장이 정한 기준 적용 주체로 읽음",
+   "id": "A23.N3",
+   "src": "L001595.A23.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "각중앙관서장(x)",
+   "cond": "정비기준(c) ∧ 정비대상물품(i)",
+   "act": "∃ e. 정비(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 정비기준적용(e,c)",
+   "tgt": "주요 정비대상물품",
+   "tgt_class": "personal_data",
+   "obj": "정비대상물품",
+   "obj_class": "measure",
+   "note": "정비기준적용 술어 미선언 — 위 vocab 에 없으므로 추가 필요: 정비기준적용(2) prim",
+   "id": "A23.N4",
+   "src": "L001595.A23.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "∃ e. 선정(e,i) ∧ 선정된정비대상(i,x)",
+   "act": "∃ e. 조달청에서정비(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "주요 정비대상물품",
+   "tgt_class": "personal_data",
+   "obj": "정비대상물품",
+   "obj_class": "measure",
+   "id": "A23.N5",
+   "src": "L001595.A23.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "c"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "물품(k) ∧ 구매희망(x,k) ∧ ∃ j. 관리전환(j) ∧ 품명동일(j,k) ∧ 조회중(c,y,k) ∧ 사업목적달성가능(c,k)",
+   "act": "관리전환받다(x,k)",
+   "tgt": "조회 중인 물품",
+   "tgt_class": "measure",
+   "obj": "물품",
+   "obj_class": "personal_data",
+   "note": "구매희망(x,k) 와 관리전환(j) 은 원문 조건에서 도입된 개체 결속; 관리전환 대상은 조회 중인 물품 k",
+   "id": "A29.N1",
+   "src": "L001595.A29"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "물품관리관(x) ∨ 물품운용관(x) ∨ 물품출납공무원(x) ∨ 대리공무원(x) ∨ 물품사용공무원(x)",
+   "cond": "⊤",
+   "act": "책임관계법정(x)",
+   "tgt": "책임",
+   "tgt_class": "rule",
+   "obj": "물품관리종사공무원",
+   "obj_class": "body",
+   "note": "책임의 내용은 본조가 정하지 않고 별도 법률에 위임; 대리공무원은 제12조제2항을 가리킴",
+   "id": "A45.N1",
+   "src": "L001595.A45"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "물품관리정책(s)",
+   "act": "∃ e. 관장(e,x,s)",
+   "tgt": "물품관리의 제도와 정책에 관한 사항",
+   "tgt_class": "act",
+   "obj": "물품관리정책",
+   "obj_class": "act",
+   "id": "A7.N1",
+   "src": "L001595.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "물품관리정책(k) ∧ 필요(x,k)",
+   "act": "∃ e. 보고요구(e,x,y) ∧ 필요조치(e,x,y)",
+   "tgt": "물품관리 상황에 관한 보고",
+   "tgt_class": "record",
+   "obj": "물품관리정책",
+   "obj_class": "act",
+   "id": "A7.N2",
+   "src": "L001595.A7.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "물품관리업무(y)",
+   "act": "∃ e. 총괄조정(e,x,y)",
+   "tgt": "물품관리에 관한 업무",
+   "tgt_class": "act",
+   "obj": "물품관리업무",
+   "obj_class": "act",
+   "id": "A7.N3",
+   "src": "L001595.A7.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "물품관리업무(y)",
+   "act": "∃ e. 자료요구감사(e,x,y)",
+   "tgt": "물품관리 상황에 관한 자료 및 감사",
+   "tgt_class": "record",
+   "obj": "물품관리업무",
+   "obj_class": "act",
+   "id": "A7.N4",
+   "src": "L001595.A7.P3.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "물품관리업무(y)",
+   "act": "∃ e. 모범사례게재(e,x,y)",
+   "tgt": "모범사례 등 주요 사항",
+   "tgt_class": "record",
+   "obj": "물품관리업무",
+   "obj_class": "act",
+   "id": "A7.N5",
+   "src": "L001595.A7.P3.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "불용결정물품(y)",
+   "act": "∃ e. 재활용촉진조치(e,x,y)",
+   "tgt": "재활용촉진에 관한 조치",
+   "tgt_class": "measure",
+   "obj": "불용결정물품",
+   "obj_class": "act",
+   "id": "A7.N6",
+   "src": "L001595.A7.P3.I3"
+  },
+  {
+   "slot": "N8",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "m"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "감사방법(e,x,m)",
+   "act": "⊤",
+   "tgt": "감사의 방법",
+   "tgt_class": "act",
+   "obj": "감사",
+   "obj_class": "act",
+   "id": "A7.N8",
+   "src": "L001595.A7.P4"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "z"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "부당위법사실(k,z) ∧ 재발방지필요(x,k)",
+   "act": "∃ e. 재발방지처분요구(e,x,z,k) ∧ 책임관계공무원(z)",
+   "tgt": "공무원 주의 또는 징계 처분",
+   "tgt_class": "measure",
+   "obj": "책임관계공무원",
+   "obj_class": "body",
+   "id": "A7.N10",
+   "src": "L001595.A7.P6"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "중앙관서의장(x)",
+   "cond": "요구접수(a,x)",
+   "act": "∃ e c. 시정처분등조치(e,x) ∧ 결과통지(e,x,조달청장,c) ∧ 지체없이(a,e)",
+   "tgt": "시정·주의·징계 처분 등 필요 조치 및 결과 통지",
+   "tgt_class": "record",
+   "obj": "요구",
+   "obj_class": "proceeding",
+   "id": "A7.N11",
+   "src": "L001595.A7.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "물품(i)",
+   "cond": "물품(i) ∧ 국가시설(y)",
+   "act": "보관(x,i) ∧ 사용(x,i)",
+   "tgt": "물품",
+   "tgt_class": "record",
+   "obj": "물품",
+   "obj_class": "record",
+   "exempt": "∃ z. 물품관리관(z) ∧ 부적당(i,y) ∧ ¬국가시설(y)",
+   "note": "단서 조건을 exempt 로 옮김; 선량한 관리자 주의는 수단 조건으로 원문 그대로 둠",
+   "id": "A30.N1",
+   "src": "L001595.A30"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "사무(c) ∧ 물품의사용에관한사무(x,c)",
+   "act": "∃ e. 사용위임(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 사용위임관서공무원(x,y) ∧ 사용위임방법(e)",
+   "tgt": "물품의 사용에 관한 사무",
+   "tgt_class": "act",
+   "obj": "물품의 사용에 관한 사무",
+   "obj_class": "act",
+   "note": "대통령령 위임 규칙판정 skip 대상이나 의무 자체는 본 규범에 포함",
+   "id": "A11.N1",
+   "src": "L001595.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "x",
+    "c"
+   ],
+   "subject": "공무원(y)",
+   "cond": "∃ e. 사용위임(e,x,y) ∧ 사무(c) ∧ 물품의사용에관한사무(x,c)",
+   "act": "물품운용관(y)",
+   "tgt": "공무원",
+   "tgt_class": "body",
+   "obj": "물품운용관",
+   "obj_class": "body",
+   "note": "정의 선언 슬롯",
+   "id": "A11.N2",
+   "src": "L001595.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "p"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "∃ e. 사용위임(e,x,p) ∧ 사무(c) ∧ 물품의사용에관한사무(x,c)",
+   "act": "∃ e. 위임직위지정(e,x,p) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "특정한 직위",
+   "tgt_class": "body",
+   "obj": "물품의 사용에 관한 사무",
+   "obj_class": "act",
+   "alt": "⊤",
+   "id": "A11.N3",
+   "src": "L001595.A11.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "주요물품(i) ∧ 정수책정기준(k) ∧ ∃ d. 대통령령위임정수기준(d) ∧ 정수책정(d,x,k)",
+   "act": "∀ y. 중앙관서장(y) → ∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,k)",
+   "tgt": "정수책정기준",
+   "tgt_class": "record",
+   "obj": "정수책정기준",
+   "obj_class": "record",
+   "exempt": "∃ z. 국회소관(i) ∧ 중앙관서장(z) ∧ 정수책정(e,z,k)",
+   "note": "다만 단서: 국회ㆍ대법원 및 헌법재판소 소관은 해당 중앙관서의 장이 따로 정할 수 있음",
+   "id": "A16.N1",
+   "src": "L001595.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "주요물품(i) ∨ 필요물품(i)",
+   "act": "∃ e. 승인(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ ∃ b. 소속중앙관서장(b,x) ∧ 상대방(e,b) ∧ 정수(c,i)",
+   "tgt": "정수",
+   "tgt_class": "measure",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "소속 중앙관서의 장의 승인을 받아 정수를 정하여 관리하여야 함",
+   "id": "A16.N2",
+   "src": "L001595.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "k"
+   ],
+   "subject": "물품관리관(x)",
+   "cond": "주요물품(i) ∧ 정수(c,i) ∧ 정수책정기준(k)",
+   "act": "정수기준따름(c,k)",
+   "tgt": "정수",
+   "tgt_class": "measure",
+   "obj": "정수책정기준",
+   "obj_class": "record",
+   "note": "주요 물품에 대하여는 제1항에 따른 정수책정기준에 따라 정수를 정하여야 함",
+   "id": "A16.N3",
+   "src": "L001595.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "s"
+   ],
+   "subject": "중앙관서장(x)",
+   "cond": "주요물품(i) ∧ 주요사용범위(i,x)",
+   "act": "∃ e. 표준정함(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 내용(e,i)",
+   "tgt": "표준",
+   "tgt_class": "rule",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "병렬 1/2: 소속 기관 한정 사용 물품에 관한 표준 정함 (선언적 서술, 권한 기술)",
+   "id": "A6.N1",
+   "src": "L001595.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "s"
+   ],
+   "subject": "조달청장(x)",
+   "cond": "주요물품(i) ∧ ∃ z. 공통사용(i,z)",
+   "act": "∃ e. 표준정함(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 내용(e,i)",
+   "tgt": "표준",
+   "tgt_class": "rule",
+   "obj": "물품",
+   "obj_class": "act",
+   "note": "병렬 2/2: 조달청장이 정부 각 기관 공통 사용 주요 물품의 표준을 정하여야 함. 주체는 원문상 조달청장이며 이 조문의 중앙관서장 규정과 별개 주체로 적음",
+   "id": "A6.N2",
+   "src": "L001595.A6.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "c"
+   ],
+   "subject": "∃ b. 각(b) ∧ 중앙관서의장(b) ∧ 소관(b,x)",
+   "cond": "재물조사결과(k) ∧ (물품소멸(k) ∨ 물품훼손(k))",
+   "act": "∃ e c. 변상명령(e,c) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c)",
+   "tgt": "변상명령",
+   "tgt_class": "measure",
+   "obj": "회계관계직원",
+   "obj_class": "body",
+   "note": "변상명령 요건·절차는 대통령령 위임 및 회계관계직원 등의 책임에 관한 법률 제6조제1항 참조",
+   "id": "A46.N1",
+   "src": "L001595.A46"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공무원(x) ∧ 물품관리사무(x)",
+   "cond": "⊤",
+   "act": "∃ e. 사무종사(e) ∧ 행위자(e,x) ∧ ∀ y. (물품관리법령(y) → 준수(x,y)) ∧ 선량한관리자주의(e,x)",
+   "tgt": "물품관리 사무",
+   "tgt_class": "act",
+   "obj": "물품관리법령",
+   "obj_class": "rule",
+   "note": "이 법(물품관리법)과 그 밖의 물품관리 법령 준수가 전제; 주의의무 기준은 선량한 관리자의 주의; 이법 상수는 식에 직접 넣지 않음",
+   "id": "A26.N1",
+   "src": "L001595.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "중앙관서장(x) ∨ 조달청장(x)",
+   "cond": "매각목적물(i) ∧ (계약법특례(i) ∨ ¬계약법특례(i))",
+   "act": "∃ e. 경매수의계약매각(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 시행방법(e)",
+   "tgt": "매각목적물",
+   "tgt_class": "measure",
+   "obj": "물품",
+   "obj_class": "measure",
+   "exempt": "⊥",
+   "note": "「국가를 당사자로 하는 계약에 관한 법률」에도 불구하고 — 해당 법 적용 배제 특례; 대통령령 위임 방법",
+   "id": "A39.N1",
+   "src": "L001595.A39"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

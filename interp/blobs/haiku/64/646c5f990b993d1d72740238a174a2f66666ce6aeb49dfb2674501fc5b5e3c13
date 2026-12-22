@@ -1,0 +1,226 @@
+{
+ "law": "L014604",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014604.A1",
+   "gloss": "x 는 이 법의 목적으로 규정된 내용"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "폐지됨",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014604.A2.P1",
+   "gloss": "x 는 인천광역시 중구 또는 동구로서 폐지된 자치구이다"
+  },
+  {
+   "name": "설치됨",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014604.A2.P2",
+   "gloss": "x 는 이 법에 따라 설치된 자치구(제물포구·영종구·검단구)이다"
+  },
+  {
+   "name": "관할구역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014604.A2.P2",
+   "gloss": "지역 r 은 자치구 g 의 관할구역에 속한다"
+  },
+  {
+   "name": "검단구관할",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014604.A2.P2",
+   "params": [
+    "r"
+   ],
+   "def": "관할구역(r,검단구) ∧ 설치됨(검단구)",
+   "gloss": "지역 r 은 검단구 관할구역이다 (표 및 좌표 경계로 정해짐)"
+  },
+  {
+   "name": "제외됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014604.A2.P3",
+   "gloss": "지역 r 은 자치구 g 의 관할구역에서 제외된다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014604.A3",
+   "gloss": "x 가 e 로 y 의 비용을 지원한다"
+  },
+  {
+   "name": "비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014604.A3",
+   "gloss": "x 는 인천광역시 제물포구ㆍ영종구 및 검단구 설치에 소요되는 비용"
+  },
+  {
+   "name": "재정특별지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014604.A3",
+   "gloss": "x 가 e 로 재정상 특별한 지원(보조금ㆍ지방교부세, 재정 투자ㆍ융자 등)을 한다"
+  },
+  {
+   "name": "재정상특별지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014604.A3",
+   "gloss": "x 는 재정상 특별한 지원"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x)",
+   "tgt": "주민생활의 편의 증진 및 균형있는 지역발전 도모",
+   "tgt_class": "act",
+   "obj": "인천광역시 구 설치",
+   "obj_class": "rule",
+   "note": "「지방자치법」 제5조제1항에 따라 인천광역시에 제물포구ㆍ영종구 및 검단구를 설치하는 것이 수단으로 제시됨",
+   "id": "A1.N1",
+   "src": "L014604.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "g"
+   ],
+   "subject": "⊤",
+   "cond": "폐지됨(g)",
+   "act": "⊤",
+   "tgt": "인천광역시 중구 및 동구",
+   "tgt_class": "rule",
+   "obj": "인천광역시 자치구",
+   "obj_class": "body",
+   "note": "폐지 효과는 법률 자체가 발생시키는 constitutive 효과로 읽을 수 있으나, 원문 표현에 따라 선언으로 둔다",
+   "id": "A2.N1",
+   "src": "L014604.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "g"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "설치됨(g) ∧ ∀ r. 관할구역(r,g) → 검단구관할(r) ∨ 관할구역(r,제물포구) ∨ 관할구역(r,영종구)",
+   "tgt": "제물포구·영종구·검단구",
+   "tgt_class": "body",
+   "obj": "인천광역시 자치구",
+   "obj_class": "body",
+   "note": "관할구역 표의 세부 경계는 원문 표(이미지·좌표)를 그대로 따르며 기호화하지 않음; 제물포구 관할 = 종전 중구 일부 + 동구",
+   "id": "A2.N2",
+   "src": "L014604.A2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "r",
+    "g"
+   ],
+   "subject": "⊤",
+   "cond": "관할구역(r,서구) ∧ 검단구관할(r)",
+   "act": "제외됨(r,서구)",
+   "tgt": "인천광역시 서구의 관할구역",
+   "tgt_class": "rule",
+   "obj": "인천광역시 서구 관할구역",
+   "obj_class": "body",
+   "note": "제2항 참조 해소: 검단구 관할구역 = L014604.A2.P2 의 검단구 행",
+   "id": "A2.N3",
+   "src": "L014604.A2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "국가(x) ∨ 인천광역시(x)",
+   "cond": "⊤",
+   "act": "∃ e b. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 비용(b)",
+   "tgt": "설치 소요 비용",
+   "tgt_class": "money",
+   "obj": "인천광역시 제물포구ㆍ영종구 및 검단구 설치",
+   "obj_class": "act",
+   "note": "주체는 국가 및 인천광역시(병렬). 지원하며 앞 구는 선언적 성격",
+   "id": "A3.N1",
+   "src": "L014604.A3"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "국가(x) ∨ 인천광역시(x)",
+   "cond": "⊤",
+   "act": "∃ e b. 재정특별지원(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 재정상특별지원(b)",
+   "tgt": "재정상 특별한 지원",
+   "tgt_class": "money",
+   "obj": "재정상 특별한 지원",
+   "obj_class": "act",
+   "note": "보조금ㆍ지방교부세, 재정 투자ㆍ융자 등",
+   "id": "A3.N2",
+   "src": "L014604.A3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

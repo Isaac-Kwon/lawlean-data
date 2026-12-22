@@ -1,0 +1,17 @@
+# sym run qwen_gold__cmp (20261210_224549)
+
+- model `qwen4:latest`, think off, workers 8, 계획 49, 이번 실행 0 ({}), 0.00시간
+- 수락 **46/49** (93.9%); 시도별 1회 32, 2회 13, recheck회 1
+- 묶음별 수락: gold 46/49
+- 정답지 비교 (18조문): 슬롯 정렬 1.00, 규범 kind 0.89 (n=91), skip 종류 0.88 (n=8), tgt_class 0.62 (n=91), obj_class 0.48 (n=91)
+- tgt·obj 채움 (규범 195개, 14_sym_axes 보충 포함): tgt 100%, obj 100%
+- 평균 출력 토큰 1256, 평균 64초/요청
+- 기계적 보정 (자동 선언 술어·상수 인자→∃·변수 가림): nested_arg 38, constant_arg 153, implicit_exists 25, shadow 57, arity_variant 123, auto_declared 82
+- Lean: 법령 묶음 1개 → `out/sym_run/qwen_gold__cmp/lean` (`cd lean && lake env lean <home>/Documents/lawlean/out/sym_run/qwen_gold__cmp/lean/<법령>.lean`); 생성 실패 0
+
+
+## 실패 조문의 마지막 오류 (상위 40)
+
+- L011357.A7_11: 식 오류: trailing ')' in '((당사자(x,s) ∨ ∃ y. 배우자(x,y) ∧ 당사자(y,s) ∨ ∃ y. 배우자였던자(y) ∧ 당사자(y,s) ∨ ∃ y. 배우자(x,y) ∧ 공동권리자의무자관계(y,s) ∨ ∃ y. 배우자였던자(y) ∧ 공동권리자의무자관계(y,s)) ∨
+- L011357.A28_2: 식 오류: A28_2.N1: free variable ∃ in 통계작성 — vars 나 ∀/∃ 로 묶을 것
+- L011357.A25: 식 오류: '영상정보미저장대통령령' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 영상정보미저장대통령령(b) ∧ … 처럼 변수와 술어로 (in '∃ e. 구체적요구허용(e) ∧ 행위자(e,x) ∨ 범죄예방수사필요(e) ∨ ∃ y. 정당한권한(

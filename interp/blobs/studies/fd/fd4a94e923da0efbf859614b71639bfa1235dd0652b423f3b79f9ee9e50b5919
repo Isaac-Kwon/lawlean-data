@@ -1,0 +1,347 @@
+# Term-relations layer: design
+
+Run `20261222-154945-term_relations-286f`, stage `term_relations`, task HT. Design and seed data only; no repository was edited. Readers: the orchestrator and the coding lane that will build this.
+
+Findings and relations in this run are review candidates. A relation marked `inferred` is this agent's reading of the text, not law.
+
+## 1. Purpose and boundary
+
+The holder survey (`lawlean/survey/holders.py`, FN7) pairs sentences whose holders differ (국민 / 누구든지, 사업주 / 사용자, 누구든지 arrested / 형사피고인). Whether such a pair matters depends on how the two words relate, and that is not a property of the pair or of one statute: 사업주 is inside 사용자 in 근로기준법 and the other way round in 국민연금법.
+
+Direction applied here: the survey does not decide these cases and one statute's formalisation does not hard-code them. Word-to-word relations are recorded first, in a layer of their own. A mismatch such as 헌법 12④ (본문: anyone arrested or detained; 단서: 형사피고인 only) stays visible and is aligned later through that layer.
+
+| Layer | Owns | Does not own |
+|---|---|---|
+| Holder survey (Python) | extraction of holders, candidate pairs | how two words relate |
+| **Term relations (this design)** | terms, senses, scopes, relations between terms, their source and status | what a statute says about a holder; which reading of a disputed relation is right |
+| Statute formalisation (Lean, e.g. KRConst) | the articles as written, with their own vocabulary | relations to the vocabulary of other laws |
+| Bridges (Lean) | glue between one formalisation and the term layer | new legal content |
+
+Relation to what exists:
+
+- `vocab/base_terms.txt` → `lean/Lawlean/Base/*.lean` already gives opaque predicates (`«국민»`, `«외국인»`, `«사람»`, `«피의자»`, `«피고인»`, `«공무원»`, ...) and `isa` facts as Props. The term layer **uses** these symbols (`base_symbol` column) and adds relations beyond `isa`.
+- `Base/Refine.lean` (`Refinement`, modes narrows / widens / deems / same / replaces, `scopeMatch`, `resolve`) already models "law X uses term T in a narrower sense". Scoped senses here map onto it (section 4.3); the lane must build on it, not duplicate it.
+- Graph `terms.jsonl` (93,378 definition records: form main / abbr / delegation_fill, scope, borrows) is the bulk source for `defined_as` and `includes_by_reference` rows.
+- `lawlean/official_terms` (law.go.kr term relations) and `lawlean/official_hist` (amendment history) are later sources of the same record shape.
+
+## 2. Terms
+
+A term is a node, not a string. File: `seed_terms.tsv` (101 rows).
+
+| Field | Meaning |
+|---|---|
+| `term_id` | `<lemma>[#sense][@scope uid]`, e.g. `국민`, `사용자#employer@L001872`, `외국에 있는 국민@L010444.A35.P2` |
+| `surface` | surface forms, `|`-separated (`누구든지|누구나|어느 누구|...`) |
+| `lemma` | normalised form: quantifier and particles removed (모든 국민 → 국민) |
+| `sense` | homonym tag: 검사 `#prosecutor` / `#inspection`, 사용자 `#employer` / `#user`, 피고 `#civil` |
+| `kind` | `lexeme` (a word), `alias` (other surface of the same class: 모든 국민, 대한민국의 국민), `phrase` (a class restricted by a modifier in one unit; has `base_term` and `restrictor`) |
+| `category` | `natural_person`, `person_any` (natural or juristic), `role` (a status a person holds in a relation), `public_body`, `non_person` |
+| `relative_to` | for roles: `case`, `business`, `event`. 피의자 is a suspect *in a case*; relations between such roles are stated per case |
+| `scope_type`, `scope` | `all` (`*`), `family` (a law with its decrees and rules, root law uid), `law`, `unit` |
+| `defined_in`, `definition_form` | defining unit uid; `main` (정의 조항), `abbr` (이하 "..."), `anchor` (the unit names the class without defining it, e.g. 헌법 2①), `none` |
+| `survey_lex`, `survey_family` | the canonical and family of `holders.LEX` this term answers to |
+| `base_symbol` | the `Lawlean.Base` symbol, if one exists |
+
+Rules:
+
+1. **Scoped senses are distinct nodes.** `국민` and `국민@L001707` are two terms joined by a relation, never one term. The same surface in two laws is never merged by default.
+2. **Resolution** of a surface at a unit picks the most specific term whose scope contains the unit: unit > law > family > all (lex specialis, the same order as `Refine.resolve`).
+3. **Phrases** carry the restriction that the survey lexicon drops. In 가족관계등록법 35② the survey sees `국민`; the text says "대한민국의 국민이 있는 지역", so the holder is the phrase `외국에 있는 국민@L010444.A35.P2` with base `국민`. A phrase is a subset of its base by construction (rule PHRASE) unless an explicit relation says more.
+4. **누구든지** is a quantifier, not a class: it is the top of the person categories in the domain of its sentence (rule RULE-TOP). Whether it reaches juristic persons is a property of the rule, not of the word.
+5. A term with no relation is legal (`고용주@L001622` in the seed) and shows up in the worklist.
+
+## 3. Relations
+
+File: `seed_relations.jsonl` (140 rows), one JSON object per line.
+
+### 3.1 Types
+
+Semantics are over entities, in a situation (Lean `World`), default mode `at_each_time`.
+
+| `type` | Direction | Meaning | Extra fields |
+|---|---|---|---|
+| `equal` | symmetric | same class | |
+| `subset` | a ⊆ b | every a is a b; `strict: true` when some b is known not to be a | `strict` |
+| `overlap` | symmetric | some a is a b, and neither is known to contain the other | |
+| `disjoint` | symmetric | no a is a b | |
+| `defined_as` | a := definition with genus b | a statutory definition of a; `implies` says what it yields as a set relation: `equal`, `subset` or `none` (the definition lists, deems, or delegates). `b` is null when the genus is not a term of the layer: the row then records the definition and its quote only (19 seed rows) | `implies` |
+| `includes_by_reference` | a takes its meaning from b in another law | 「…법」 제n조에 따른 b; `modifier` records narrowing words (registered, resident, ...) | `implies`, `modifier` |
+| `extended_by_treaty` | holder a of the scoped unit is extended to b | placeholder for task TR; **not a set relation** (section 3.5) | `treaty`, `hook`, `tr_link` |
+| `null` | none | the pair is known to need a relation and none is recorded | `candidates` |
+
+Two optional types came up and are not in the seed: `partition` (b is exactly a₁ ∪ a₂, e.g. 공무원 = 경력직 ∪ 특수경력직) and `extended_by_statute` (a statute opens a 국민-worded right to others, e.g. a reciprocity clause). Both are easy to add later; see section 9.
+
+### 3.2 Common fields
+
+| Field | Values |
+|---|---|
+| `id` | `TR-0001` ...; stable, never reused |
+| `a`, `b` | term ids |
+| `mode` | `at_each_time` (default) or `over_time` (section 3.4) |
+| `scope` | `{type, uid}`: where the relation holds: `all`, `family`, `law`, `unit` |
+| `source` | `{kind, uid, law, force_at_pin}`; kind is `definition`, `cross_reference`, `text` (operative wording), `deeming` (…로 본다), `history` (amendment history), `treaty`, `reading` |
+| `status` | see 3.3 |
+| `evidence` | a quote from the source unit. Build fails unless it is a substring (whitespace-normalised) of the unit text in the pinned graph |
+| `readings` | for `disputed`: list of `{id, type, mode, holder_effect, text, support[{uid, quote, point}], reported[]}` |
+| `note`, `group` | free text; topic group (nationality, criminal, labour, ...) |
+
+### 3.3 Status
+
+| Status | Rule |
+|---|---|
+| `statutory` | the relation follows from the cited text itself: a definition, a list, a cross-reference, a deeming clause. Never combined with source kind `reading` (the build rejects it) |
+| `doctrinal` | rests on a cited court decision or commentary. **Requires a checkable citation.** None in the seed: this run had no web access |
+| `inferred` | the author's reading of ordinary meaning or of the text's structure. 64 of 140 seed rows |
+| `disputed` | two or more readings with support; carries `readings`. 2 seed rows |
+| `unknown` | recorded as open; `type` may be null with `candidates`. 8 seed rows |
+
+Case numbers recalled from memory are stored under `readings[].reported` and labelled unverified. They do not raise a status.
+
+A statutory definition often gives a statutory `subset` and leaves strictness to reading. Example TR-0075: 근로기준법 2① 2호 defines 사용자 as 사업주 or 사업 경영 담당자 or one who acts for the 사업주, so 사업주 ⊆ 사용자 is statutory; that the inclusion is strict is noted as inferred.
+
+### 3.4 Time mode
+
+"Disjoint" and "overlap" can both be true of the same two roles: in one case a person is a 피의자 or a 피고인 and not both (indictment turns one into the other), while over time the same person is both. So:
+
+- `at_each_time`: the relation holds in every single situation (and, for roles, per case).
+- `over_time`: the relation is about one entity across situations.
+
+A `disjoint/at_each_time` and an `overlap/over_time` between the same pair do not conflict. The consistency check compares only within one mode.
+
+### 3.5 extended_by_treaty
+
+Direction applied: a right the Constitution writes for 국민 is read as written. Whether international law widens the holder is a separate review (task TR), with 헌법 6①② as the hook; a treaty provision of similar content counts as extending the concept.
+
+This is not a relation between two classes (국민 ⊂ 사람 holds anyway). It says: in the scoped unit, the holder `a` is read with `b` added, by force of a treaty norm. Fields: `scope` = the unit, `treaty{task, instrument, article, candidates_unverified}`, `hook` = quotes of 헌법 6①②, `tr_link` = pointer to the TR run row.
+
+The seed has five placeholders, all `unknown`: TR-0136 (11① 1문), TR-0137 (12① 1문), TR-0138 (12②), TR-0139 (12④ 단서), TR-0140 (27④). The parallel TR run `20261222-154944-treaty_ext-e87b` finished after the seed was drafted; its `extension.jsonl` has a verdict for each of the five units (`treaty_extends`, for 12④ 단서 `treaty_extends (partial)`), copied into `tr_link` as a pointer only. This run did not re-check the treaty texts.
+
+Import rule for the lane: one `extended_by_treaty` row per `extension.jsonl` row with verdict `treaty_extends*`; `a` = written holder, `b` = the treaty holder mapped to a term; `source.kind = treaty` with instrument, article and serial; status stays `unknown` until the owner adopts the TR review (open question Q5).
+
+### 3.6 The open relation of 헌법 12④ (TR-0059)
+
+`형사피고인@L001444` vs `체포ㆍ구속된 피의자@L001671`, scope unit `L001444.A12.P4`, status `disputed`:
+
+- Reading `as_written`: `disjoint`, `at_each_time`. The proviso names the 형사피고인; a suspect in custody is not one. Support in the corpus: 형사소송법 33① (appointed counsel for the 피고인) next to 201조의2⑧ and 214조의2⑩, which give a suspect appointed counsel by separate statutory text. Holder effect: the arrested suspect has the right of the 본문 and no constitutional claim under the 단서.
+- Reading `over_time` / wide: `overlap`, `over_time`. The proviso is read to reach the suspect in custody, the same person at an earlier stage. Holder effect: the 단서 covers both.
+
+Both readings carry a constitutional-court decision recalled from memory, marked unverified. TR-0139 adds the treaty placeholder for the same unit. TR-0060 is the same pattern for 27④ (형사피고인 only) against 28 (형사피의자 또는 형사피고인).
+
+## 4. Where the logic lives
+
+### 4.1 Source of truth: data files
+
+```
+vocab/terms/terms.tsv          terms (hand-kept + generated rows, column `origin`)
+vocab/terms/relations.jsonl    relations
+vocab/terms/anchors.tsv        (unit uid, surface) -> phrase term id
+```
+
+Data first because (a) the Python survey must read it without Lean, (b) owner review edits one line per relation, (c) the same pattern already works for `vocab/base_terms.txt` → `Base/*.lean`. Lean files are generated from the data; a generated header says so. Alternative (Lean as the source, data exported from it) is possible but puts every status change behind a Lean build; open question Q8.
+
+### 4.2 Lean module `Lawlean.Terms`
+
+```
+lean/Lawlean/Terms/Rel.lean        hand-written: Sub, Equal, Disjoint, Overlap, StrictSub, OverlapOverTime,
+                                   inSome / DisjointPer for case-relative roles, and the lemmas
+lean/Lawlean/Terms/Gen/*.lean      generated: one module per group; term predicates and relation statements
+lean/Lawlean/Terms/Reading.lean    generated: disputed relations as alternative Props
+lean/Lawlean/Terms.lean            imports the above
+lean/Lawlean/Bridge/<Statute>.lean hand-written bridges (section 6)
+```
+
+Imports: `Lawlean.Core`, `Lawlean.Base`. It imports no statute formalisation, and any formalisation may import it.
+
+Shapes (all compiled once against the built library, Lean v4.36.0: `sketch/TermsSketch.lean`, `lake env lean` exit 0, no repository file written):
+
+```lean
+def Sub (A B : Pred) : Prop := ∀ w x, A w x → B w x
+def Equal (A B : Pred) : Prop := ∀ w x, A w x ↔ B w x
+def Disjoint (A B : Pred) : Prop := ∀ w x, A w x → B w x → False
+def Overlap (A B : Pred) : Prop := ∃ w x, A w x ∧ B w x
+def StrictSub (A B : Pred) : Prop := Sub A B ∧ ∃ w x, B w x ∧ ¬ A w x
+def OverlapOverTime (A B : Pred) : Prop := ∃ w w' x, A w x ∧ B w' x
+def DisjointPer (R S : Rel) : Prop := ∀ w x y, R w x y → S w x y → False   -- per case
+```
+
+Rules for the generator:
+
+1. **No axioms.** A relation is a field of a hypothesis bundle, by status:
+   ```lean
+   structure Statutory : Prop where
+     TR_0010 : Disjoint «국민_L001707» «외국인_L001707»      -- L001707.A2.I2
+   structure Inferred : Prop where
+     TR_0045 : Sub Base.«국민» «누구든지»
+   ```
+   A theorem that uses an inferred relation takes `(i : Inferred)`, so its dependence on a reading is in its type. `doctrinal` gets its own bundle when the first cited row exists.
+2. **Definitions unfold.** `defined_as` with `implies: equal` becomes a `def` over the genus and a differentia predicate; the statutory subset is then a theorem, not a hypothesis (`TR_0023_sub : Sub «재외국민_L010444» Base.«국민»`).
+3. **Disputed relations are in no bundle.** Each reading is a `def … : Prop` in `namespace Reading` (`TR_0059_asWritten`, `TR_0059_wide`). A proof that needs one names it as a hypothesis. This is the convention KRConst already uses for unchosen readings.
+4. **Unknown relations generate nothing** but a comment line; they exist in the data and the export only.
+5. Scoped terms get a namespace or suffix per law (`Lawlean.Terms.L010444.«재외국민»` or `«재외국민_L010444»`); phrases a name from the term id. Docstrings carry relation id, source uid and evidence.
+6. Derived relations worth keeping (transitive subsets, inherited disjointness) are generated as theorems with a proof term from `Sub.trans`, `Disjoint.mono`. A failing proof means the Python closure and the Lean semantics disagree: a build failure by design.
+
+### 4.3 Mapping to `Base.Refine`
+
+| Term-layer record | `Refinement` mode |
+|---|---|
+| scoped sense, `subset` of the general term | `narrows` |
+| scoped sense containing the general term (공무원@L001242 adds entrusted private persons) | `widens` |
+| `deeming` source (산재법 124③: 중ㆍ소기업 사업주 deemed 근로자) | `deems` |
+| `equal` | `same` |
+| homonym sense or a definition unrelated to the general word | `replaces` |
+
+The generator emits one `Refinement` per scoped sense so `resolve` gives the right predicate at a unit uid.
+
+### 4.4 Export for Python
+
+`lawlean-cli terms build` writes, in its run dir:
+
+```
+terms.tsv, relations.jsonl      normalised copies (with source.law, force_at_pin)
+closure.jsonl                   derived pairwise relations with provenance:
+                                {a, b, type, mode, status, via:[relation ids and rules], scope}
+anchors.tsv
+check.json                      consistency results
+manifest.json
+```
+
+The survey reads `closure.jsonl`, `terms.tsv`, `anchors.tsv` of a named terms run (recorded in its own manifest as `parent_runs`). Python never parses Lean.
+
+Derivation rules of the closure (the prototype `scripts/apply_seed.py` implements them):
+
+- `equal` is closed symmetric-transitively; `subset` transitively; `defined_as` / `includes_by_reference` contribute their `implies`.
+- `disjoint` is inherited by subsets of both sides. `overlap` is used only as recorded (never derived upwards automatically; it would be sound to lift it to supersets, the prototype does not need it).
+- RULE-TOP: a person-category term ⊆ 누구든지. PHRASE: a phrase ⊆ its base, skipped when an explicit relation between the two exists.
+- A relation applies at a unit only if the unit is inside the relation's scope. (In the prototype the known relations are scoped through their scoped term ids, and the explicit scope test runs for open relations only; the lane must make it general, check C7.)
+- Status of a derived relation = the weakest status on its path (statutory > doctrinal > inferred). Among several paths the best is chosen by (weakest status, number of rule-made steps, length).
+
+## 5. Survey hook
+
+Nothing is dropped. `holders.py` gains an optional input `--terms <terms run>` and each candidate row gains columns:
+
+| Column | Content |
+|---|---|
+| `terms_a`, `terms_b` | resolved term ids of the two holders (section 2, rule 2; `anchors.tsv` first) |
+| `rel_outcome` | `explained_by_relation`, `open_relation`, `no_relation` |
+| `rel_status` | weakest status of the relations used; for open: `disputed`, `unknown` |
+| `rel_effect` | `same_class`, `narrower`, `wider`, `distinct`, `overlap`, `co_holder:…` |
+| `rel_ids` | relation ids and rule names, `; `-separated |
+
+Procedure per candidate:
+
+1. Resolve holders to terms. For a list holder (국가, 지방자치단체 및 사업자) each member is a term.
+2. Needed pairs: for two single holders, a × b. For list pairs, each extra member × each common member (the question is how the extra holder relates to the co-holders, `co_holder:`).
+3. **Open check first.** A `disputed` or `unknown` relation applies when (i) one side's unit is inside the relation's scope, (ii) that side holds a term equal to one end, (iii) the other side holds a term equal to, containing, or contained in the other end. Then the outcome is `open_relation` with the relation ids. The row stays a review candidate and now says what it waits for.
+4. Else, if every needed pair has a known relation in the closure: `explained_by_relation`, with status and effect.
+5. Else `no_relation`: the row stays, and the missing term pair goes to `worklist.tsv` (pair, count of candidates waiting, example units), ordered by count. This is the queue for the next relations to write.
+
+What the tag means, to be kept in the output's README text: `explained_by_relation` says the term relation the mismatch turns on is recorded and known, as written. It does not say the narrower holder is intended, and it does not validate the holder extraction (a row judged `noise` gets the tag too). A statutory `narrower` inside one article whose sibling paragraphs use the wider term (근로기준법 74⑥ 사업주 among 사용자 paragraphs) is explained as a class statement and is still the finding; the hook therefore adds a hint column `sibling_outlier` instead of lowering it (open question Q2).
+
+Default view order of candidates: `open_relation`, `no_relation`, `explained/inferred`, `explained/statutory`. No rows are removed, and `low_priority.tsv` gets the same columns.
+
+Review economy: inferred relations are confirmed once per relation, not once per candidate. In the seed, 25 inferred relations and rules carry 44 candidates; two of them (TR-0045 국민 ⊂ 누구든지, TR-0046 외국인 ⊂ 누구든지) carry 14.
+
+Survey lexicon points found while joining (for the survey lane, not fixed here): `영업자 → 사업자` and `고용주 → 사업주` are treated as the same canonical although no statute in the seed equates them; `피고` (civil defendant) is in family `accused`; `외국 국민` and `외국인` are different terms; 종업원 vs 근로자 is unknown. With the term layer these canonical merges become relations with a status instead of constants in code.
+
+## 6. Use by statute formalisations: bridges, not rewrites
+
+A formalisation keeps its own vocabulary and its articles as written. KRConst (`out/runs/20261222-143145-f6_noharness-f372/KRConst/Base.lean`) has `Status.citizen`, `.arrested`, `.detained`, `.criminalDefendant` and
+
+```lean
+art12_4a : ∀ p, (P.is p .arrested ∨ P.is p .detained) → P.holds p .counsel
+art12_4b : … ∀ p, P.is p .criminalDefendant → P.is p .cannotRetainCounsel → P.holds p .assignedCounsel
+```
+
+These stay. KRConst has no status for a suspect at all; the term layer has (`체포ㆍ구속된 피의자@L001671`). A bridge is a separate file importing both sides:
+
+```lean
+-- lean/Lawlean/Bridge/KRConst.lean   (sketch; not compiled, KRConst is a separate lake project today)
+structure KRConstBridge (P : KRConst.Polity) (w : World) where
+  ent : P.Person → Entity
+  citizen   : ∀ p, P.is p .citizen ↔ Base.«국민» w (ent p)
+  defendant : ∀ p, P.is p .criminalDefendant ↔ Terms.«형사피고인_L001444» w (ent p)
+  custody   : ∀ p, (P.is p .arrested ∨ P.is p .detained) ↔ Terms.«체포구속된사람_L001444_A12» w (ent p)
+```
+
+Then the later alignment is a theorem with the reading in its hypotheses, for example:
+
+```lean
+theorem assignedCounsel_of_suspect (K : KRConst.Articles P) (b : KRConstBridge P w)
+    (h : Terms.Reading.TR_0059_wide) :
+    ∀ p, Terms.«체포구속피의자» w (b.ent p) → P.is p .cannotRetainCounsel → P.holds p .assignedCounsel
+-- proof: TR_0059_wide gives 형사피고인 of (b.ent p); b.defendant turns it into .criminalDefendant; art12_4b
+```
+
+(`KRConst.Articles` stands for whatever structure holds the article fields.) Under `TR_0059_asWritten` the same statement is not derivable, which a countermodel (KRConst's Toy pattern) can show. Treaty extensions enter the same way: `extended_by_treaty` rows become a hypothesis structure `TreatyExt`, and `art12_2` for 사람 is a theorem from `art12_2` (for 국민) plus `TreatyExt`, never an edit of `art12_2`.
+
+Rules: a bridge adds no legal content beyond identifying vocabulary; each bridge field cites the term ids it identifies; a formalisation must still build without its bridge.
+
+## 7. Consistency checks
+
+In Python (`lawlean/terms/check.py`), on every build; exit code non-zero on a conflict.
+
+| Check | Conflict |
+|---|---|
+| C1 | cycle through a `strict` subset |
+| C2 | `disjoint` with `subset` or `equal` between the same (non-empty) terms, after inheritance |
+| C3 | `disjoint` with `overlap` in the same mode |
+| C4 | `overlap` (proper) with `subset` / `equal` |
+| C5 | `equal` between terms of different `category`, or between two senses of one homonym |
+| C6 | `statutory` with source kind `reading`; evidence not found in the source unit; unit not in the pinned graph |
+| C7 | relation applied outside its scope during closure |
+| C8 | each reading of a `disputed` relation is added to the known set and checked alone: a reading that conflicts with statutory relations is reported (a useful finding, not a build failure) |
+
+State of the prototype: C1–C4 are in `scripts/apply_seed.py`, C6 in `scripts/build_seed.py`; C5, C7 and C8 are designed only. Result on the seed: 0 conflicts over the 130 known relations (C1–C4), 0 build errors (C6); self-test: injected strict-subset cycle and injected disjoint-vs-subset conflict both found, clean after removal.
+
+In Lean: the build of `Terms/Gen` proves each derived relation from the bundles (section 4.2 rule 6). `Disjoint.not_overlap` and `StrictSub.asymm` are the Lean counterparts of C3 and C1. Satisfiability of the whole `Statutory ∧ Inferred` bundle by a finite model is a possible later step (the Toy pattern), not part of the first lane.
+
+## 8. Work plan for a coding lane
+
+One lane, in its own worktree. Suggested order; each step ends with tests green.
+
+1. **Data + loader.** `vocab/terms/{terms.tsv, relations.jsonl, anchors.tsv}` from this run's seed files (ids kept). `lawlean/terms/model.py` (dataclasses, enums), `load.py` (parse, validate against a graph run: C6).
+2. **Closure + check.** `lawlean/terms/closure.py`, `check.py` (C1–C8). Port from `scripts/apply_seed.py` (`derive`, `related`, `check`, `selftest`).
+3. **Apply.** `lawlean/terms/apply.py`: `resolve(unit, surface)`, `judge(candidate)`, `worklist`. Hook in `lawlean/survey/holders.py` behind `--terms <run>`; no behaviour change without the flag.
+4. **Lean generation.** `lawlean/terms/leangen.py` → `lean/Lawlean/Terms/Gen/*.lean`, `Reading.lean`; hand-written `lean/Lawlean/Terms/Rel.lean` from `sketch/TermsSketch.lean`; `lake build` in the lane's tests.
+5. **Bulk import** (may be a second lane): `defined_as` / `includes_by_reference` rows from graph `terms.jsonl` (status `statutory`, origin `graph`), restricted first to terms whose surface is in `holders.LEX`; then TR `extension.jsonl` → `extended_by_treaty` (section 3.5).
+6. **Bridge.** `lean/Lawlean/Bridge/KRConst.lean` once KRConst is inside the main lake project; until then the sketch of section 6 stays a design.
+
+CLI (every step, with status / TUI mode like the other stages; registered in `tool_specs.json` by the merge lane):
+
+```
+lawlean-cli terms build   --graph <graph run> [--data vocab/terms]     -> run dir of section 4.4
+lawlean-cli terms check   --run <terms run>                            -> check.json, exit code
+lawlean-cli terms apply   --run <terms run> --holders <holders run>    -> candidates with rel_* columns, worklist.tsv
+lawlean-cli terms lean    --run <terms run>                            -> generated Lean files (+ lake build result)
+lawlean-cli terms status  [--run <terms run>]                          -> counts by type / status, open relations, worklist head
+```
+
+Tests (`tests/terms/`): loader rejects statutory+reading and a quote not in the unit; closure on a 6-term fixture (transitivity, inherited disjointness, scope cut-off, time modes); each check with an injected fault; `judge` on fixtures for the three outcomes; golden test: the 63 candidates of holders-6122 give 54 / 9 / 0 with this seed (`candidates_tagged.tsv` here is the expected file); Lean generation of a small fixture builds.
+
+Manifests: every `terms build` / `apply` run writes a manifest in the strict `schemas/run.v1.json` form (stage `{id: "terms_build", version}`, corpus pins, sha256 of data files and of the graph inputs, `parent_runs`). The manifest of this design run uses the simpler form asked for in the task; it is not valid against `run.v1.json` (string stage, `purpose`, `corpus_pins`).
+
+Not in the lane: choosing a reading of a disputed relation; changing `holders.LEX`; fetching anything.
+
+## 9. Open points for the owner
+
+- Q1. May `inferred` relations tag a candidate `explained_by_relation` at once, or only after a per-relation confirmation (25 relations and rules for the 44 inferred rows)?
+- Q2. A statutory `narrower` inside one article whose siblings use the wider term (근로기준법 74⑥ 사업주; the penalty article for that paragraph is separate): keep it in the review queue through a `sibling_outlier` hint, or treat it as explained?
+- Q3. TR-0035: 가족관계등록법 35② "대한민국의 국민이 있는 지역" taken as the same class as 재외국민 of 제4조의2. Evidence is the amendment history run `20261222-154943-law_history-8476` (34 and 35① read "외국에 있는 대한민국 국민" until 2015-06-30; the 2015 amendment replaced the phrase there and left 35② alone). Accept as `equal` (then with which status: a `history` source is not a definition), or keep it open?
+- Q4. TR-0059 (12④) and TR-0060 (27④ vs 28) stay `disputed` with two readings. Who verifies the recalled 헌재 decisions, and should a verified decision move a reading to `doctrinal` or leave the relation disputed with one reading preferred?
+- Q5. Treaty extensions: adopt the TR run's verdicts into `extended_by_treaty` rows, and with what status (the treaty text is law by 헌법 6①; that it extends a constitutional holder is the rule given for TR)? The seed covers five units; the TR run reviewed all of 제2장.
+- Q6. Add relation types `partition` and `extended_by_statute`?
+- Q7. Family scope (a law with its decrees and rules): computed from the graph's delegation edges, or kept by hand? The prototype has one hand entry (출입국관리법 시행규칙 → 출입국관리법).
+- Q8. Data files as the source of truth with Lean generated (proposed), or Lean as the source?
+- Q9. Anchors: 17 of the 63 candidates needed a phrase anchor set by reading (11 anchors). Should the survey emit the full holder noun phrase so anchors can be proposed mechanically, or stay hand-kept?
+
+## 10. Files of this run
+
+| File | Content |
+|---|---|
+| `DESIGN.md` | this document |
+| `seed_terms.tsv`, `seed_relations.jsonl` | seed: 101 terms, 140 relations |
+| `survey_effect.md` | effect of the seed on the 63 candidates of holders-6122 |
+| `candidates_tagged.tsv`, `effect_counts.json`, `apply_log.txt` | output of the prototype join |
+| `scripts/seed_data.py`, `scripts/build_seed.py`, `scripts/apply_seed.py` | seed source, validator/writer, prototype join and checks. Rerun: `python scripts/build_seed.py <this dir>` then `python scripts/apply_seed.py <this dir> [--selftest]` (expects the graph and holders runs as sibling run dirs) |
+| `sketch/TermsSketch.lean` | compiled sketch of `Lawlean.Terms` |
+| `manifest.json` | inputs and outputs with sha256 |

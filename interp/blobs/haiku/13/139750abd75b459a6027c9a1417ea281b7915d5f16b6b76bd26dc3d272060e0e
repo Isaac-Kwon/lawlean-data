@@ -1,0 +1,1435 @@
+{
+ "law": "L009618",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "혈족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A768",
+   "gloss": "x 는 y 의 혈족"
+  },
+  {
+   "name": "상속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A997",
+   "gloss": "x 는 상속 (사망으로 개시)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "유족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A3.P1",
+   "gloss": "x 는 특수임무수행자의 유족"
+  },
+  {
+   "name": "특수임무수행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A3.P1",
+   "gloss": "x 는 특수임무수행자"
+  },
+  {
+   "name": "사망당시재산상속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A3.P1",
+   "gloss": "x 가 특수임무수행자 사망 당시 민법 재산상속규정에 따라 상속받는 자"
+  },
+  {
+   "name": "보상금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A3.P1",
+   "gloss": "사건 e 로 이 법에 의한 보상금 등이 x 에게 지급됨"
+  },
+  {
+   "name": "형제자매방계혈족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A3.P2",
+   "gloss": "x 는 특수임무수행자의 형제자매 또는 방계혈족"
+  },
+  {
+   "name": "지급총액감액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A3.P2",
+   "gloss": "사건 e 로 지급총액 중 일정 비율이 감하여짐 (대상 개체 x)"
+  },
+  {
+   "name": "대통령령정바에따라",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지급총액 중 감액 비율과 방법"
+  },
+  {
+   "name": "특별공로금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A7",
+   "gloss": "사건 e 로 개인 y 에게 특별공로금을 지급함"
+  },
+  {
+   "name": "공로금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A7",
+   "gloss": "사건 e 로 개인 y 에게 공로금을 지급함"
+  },
+  {
+   "name": "특수임무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A7",
+   "gloss": "개인 x 가 특수임무 w 를 수행함"
+  },
+  {
+   "name": "특수임무교육훈련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A7",
+   "gloss": "개인 x 가 특수임무와 관련한 교육훈련 w 를 받음"
+  },
+  {
+   "name": "지급기준방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "특별공로금 및 공로금의 지급기준·지급방법 등 필요한 사항"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "범죄행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A2_2.P1",
+   "gloss": "x 는 제2조의2제1항 각 호에 열거된 죄에 해당하는 죄"
+  },
+  {
+   "name": "실형선고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A2_2.P1",
+   "gloss": "x 는 죄 c 를 범하여 금고 이상의 실형을 선고받음"
+  },
+  {
+   "name": "형확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A2_2.P1",
+   "gloss": "사건 e 에서 형 c 가 확정됨"
+  },
+  {
+   "name": "적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A2",
+   "gloss": "x 는 이 법의 적용대상자"
+  },
+  {
+   "name": "적용배제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A2_2.P1",
+   "gloss": "x 는 이 법 적용대상에서 제외됨"
+  },
+  {
+   "name": "집행종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A2_2.P2",
+   "gloss": "x 에 대한 형의 집행이 종료됨 또는 집행을 받지 아니하기로 확정됨"
+  },
+  {
+   "name": "뉘우침현저",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009618.A2_2.P2",
+   "phrase": "그의 뉘우친 정도가 현저하다고 인정되는 경우"
+  },
+  {
+   "name": "재결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A2_2.P2",
+   "gloss": "위원회 사건 e 에서 x 를 다시 적용대상자로 결정"
+  },
+  {
+   "name": "보상행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A2_2.P2",
+   "gloss": "위원회가 x 에게 보상을 행함"
+  },
+  {
+   "name": "특별위로금지급자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A8",
+   "gloss": "x 는 특별위로금을 지급할 수 있는 기관"
+  },
+  {
+   "name": "특별위로금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A8.P1",
+   "gloss": "사건 e 는 개체 y 에게 특별위로금을 지급하는 행위"
+  },
+  {
+   "name": "사망또는행방불명처리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A8.P1",
+   "gloss": "x 는 특수임무 수행과정에서 사망 또는 행방불명으로 처리된 자"
+  },
+  {
+   "name": "신체장해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A8.P1",
+   "gloss": "x 는 특수임무 수행과정에서 신체상의 장해를 입은 자"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "추모목적설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A21",
+   "gloss": "단체 y 가 x 의 추모 등을 목적으로 설립되어 있다"
+  },
+  {
+   "name": "지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009618.A21",
+   "gloss": "x 가 y 에게 사업비 등의 일부를 e 로 지원한다"
+  },
+  {
+   "name": "사업비일부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A21",
+   "gloss": "c 는 사업비 등의 일부"
+  },
+  {
+   "name": "비영리단체",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001706",
+   "gloss": "y 는 영리 아닌 사업을 목적으로 하는 법인 또는 단체",
+   "see": "L001706.A32"
+  },
+  {
+   "name": "지원방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009618.A21",
+   "instrument": "대통령령",
+   "what": "지원의 방법·기준 등 (대통령령이 정하는 바에 의함)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A5.P1",
+   "gloss": "x 는 업무처리중 알게 된 비밀"
+  },
+  {
+   "name": "업무처리중알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A5.P1",
+   "gloss": "사람 x 가 비밀 i 를 업무처리 중 알게 됨"
+  },
+  {
+   "name": "위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A5.P1",
+   "gloss": "x 는 위원회의 위원"
+  },
+  {
+   "name": "위원회직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A5.P1",
+   "gloss": "x 는 위원회의 직원"
+  },
+  {
+   "name": "위원회직에있었던자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A5.P1",
+   "gloss": "x 는 위원회의 위원 또는 직원이었던 자"
+  },
+  {
+   "name": "위원회파견자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A5.P1",
+   "gloss": "x 는 위원회에 파견된 자"
+  },
+  {
+   "name": "위원회위촉업무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A5.P1",
+   "gloss": "x 는 위원회의 위촉에 의하여 위원회 업무를 수행하는 자 또는 수행하였던 자"
+  },
+  {
+   "name": "법정예외사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A5.P1",
+   "gloss": "사건 k 가 이 법률에서 정한 경우에 해당함"
+  },
+  {
+   "name": "국가안보중대영향결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A5.P2",
+   "gloss": "위원회가 사실 c 를 국가안보에 중대한 영향이 있다고 결정함 (제4조제2항 각호 사항 관련)"
+  },
+  {
+   "name": "특수임무유족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A5.P2",
+   "gloss": "y 는 특수임무수행자 i 의 유족"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "지급신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A11",
+   "gloss": "x 는 보상금등의 지급신청"
+  },
+  {
+   "name": "지급결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A11",
+   "gloss": "사건 e 는 위원회가 지급여부와 금액을 결정하는 행위"
+  },
+  {
+   "name": "기간내결정불능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009618.A11",
+   "phrase": "이 기간 이내에 결정할 수 없는 상당한 이유가 있는 경우"
+  },
+  {
+   "name": "5월이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L009618.A11",
+   "phrase": "5월 이내"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "송달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A174",
+   "gloss": "x 는 송달"
+  },
+  {
+   "name": "결정서정본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A12.P1",
+   "gloss": "x 는 결정서정본"
+  },
+  {
+   "name": "신청인",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "신청인(x)",
+   "src": "L009618.A10.P1",
+   "gloss": "x 는 신청인 (정의어)"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "위원회(x)",
+   "src": "L009618.A4.P1",
+   "gloss": "x 는 위원회 (정의어)"
+  },
+  {
+   "name": "민사소송송달규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "민사소송법 송달 규정",
+   "gloss": "x 는 민사소송법의 송달에 관한 규정"
+  },
+  {
+   "name": "첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A14.P1",
+   "gloss": "c 는 사건 k 에 첨부된 것 (동의서)"
+  },
+  {
+   "name": "보상결정서정본송달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A14.P1",
+   "gloss": "x 가 보상결정서정본을 송달받음"
+  },
+  {
+   "name": "보상금등지급희망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A14.P1",
+   "gloss": "x 가 보상금등을 지급받고자 함"
+  },
+  {
+   "name": "결정동의서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A14.P1",
+   "gloss": "c 는 해당 결정에 대한 동의서"
+  },
+  {
+   "name": "지급절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009618.A14.P2",
+   "instrument": "대통령령",
+   "what": "보상금등의 지급절차 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A15",
+   "gloss": "x 가 권리 i 를 양도하는 행위"
+  },
+  {
+   "name": "담보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A15",
+   "gloss": "x 가 권리 i 를 담보로 제공하는 행위"
+  },
+  {
+   "name": "압류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A15",
+   "gloss": "x 가 권리 i 에 대해 압류를 하는 행위"
+  },
+  {
+   "name": "보상금등권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A15",
+   "gloss": "i 는 보상금등의 지급을 받을 권리"
+  },
+  {
+   "name": "보상금등",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009618.A9.P1",
+   "see": "L009618.A9.P1",
+   "gloss": "특수임무수행자 보상금등 (정의어)"
+  },
+  {
+   "name": "국세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A16",
+   "gloss": "국세에 해당하는 조세"
+  },
+  {
+   "name": "지방세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A16",
+   "gloss": "지방세에 해당하는 조세"
+  },
+  {
+   "name": "조세부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A16",
+   "gloss": "조세 t 를 대상 e 에 대하여 부과하는 것"
+  },
+  {
+   "name": "재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A451",
+   "gloss": "x 는 재심"
+  },
+  {
+   "name": "보상금등지급소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A17.P1",
+   "gloss": "x 는 보상금등의 지급에 관한 소송"
+  },
+  {
+   "name": "위원회지급결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A17.P1",
+   "gloss": "e 는 위원회가 보상금등을 지급하는 결정, c 는 그 대상 신청"
+  },
+  {
+   "name": "위원회기각결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A17.P1",
+   "gloss": "e 는 위원회가 보상금등 지급신청을 기각하는 결정, c 는 그 대상 신청"
+  },
+  {
+   "name": "지급신청일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A17.P1",
+   "gloss": "d 는 지급신청 x 가 있는 날"
+  },
+  {
+   "name": "5월경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A17.P1",
+   "gloss": "기간 d 부터 5월이 경과된 시점 t"
+  },
+  {
+   "name": "재심의결정서정본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A17.P2",
+   "gloss": "x 는 재심의결정서정본"
+  },
+  {
+   "name": "제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A17.P2",
+   "gloss": "e 는 소의 제기 사건, c 는 그 소송"
+  },
+  {
+   "name": "화해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A731",
+   "gloss": "x 는 화해계약 (재판상 화해는 민사소송법)"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "재판상화해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A220",
+   "gloss": "x 는 화해조서로 확정판결과 같은 효력이 있는 화해"
+  },
+  {
+   "name": "동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A17_2",
+   "gloss": "사람 x 가 결정 d 에 동의함"
+  },
+  {
+   "name": "재판상화해성립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A17_2",
+   "gloss": "사건 k 에 대하여 재판상 화해가 성립된 상태 (민사소송법 기준)"
+  },
+  {
+   "name": "피해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A17_2",
+   "gloss": "사람 x 가 사건 k 로 입은 피해 i"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "지급받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A18.P1",
+   "gloss": "x 가 보상금등 i 를 지급받음"
+  },
+  {
+   "name": "부정지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A18.P1.I1",
+   "gloss": "사건 k: 거짓 그 밖의 부정한 방법으로 i 의 지급을 받음"
+  },
+  {
+   "name": "잘못지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A18.P1.I2",
+   "gloss": "사건 k: i 가 잘못 지급됨"
+  },
+  {
+   "name": "환수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A18.P1",
+   "gloss": "국가가 보상금등 i 를 환수함 (사건 e)"
+  },
+  {
+   "name": "반납대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A18.P2",
+   "gloss": "x 가 보상금등 i 를 반납할 자"
+  },
+  {
+   "name": "기한내미납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A18.P2",
+   "gloss": "x 가 기한 이내에 금액을 납부하지 아니함 (사건 k)"
+  },
+  {
+   "name": "국세체납처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A18.P2",
+   "gloss": "사건 e: 국세체납처분의 예에 의한 징수"
+  },
+  {
+   "name": "지급결정서정본송달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A20",
+   "gloss": "사건 e 로 보상금등 지급결정서정본이 개인 y 에게 송달되었다"
+  },
+  {
+   "name": "권리행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A20",
+   "gloss": "개인 x 가 시점 t 에 권리를 행사했다"
+  },
+  {
+   "name": "시효기간경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A20",
+   "gloss": "사건 e 로부터 3년이 경과했다"
+  },
+  {
+   "name": "시효소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A20",
+   "gloss": "권리 r 이 시효로 소멸했다"
+  },
+  {
+   "name": "보훈급여금지급받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A25",
+   "gloss": "x 가 i 에 해당하는 보훈급여금을 지급받음"
+  },
+  {
+   "name": "보상금산정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A25",
+   "gloss": "x 가 사건 e 로 보상금을 산정함"
+  },
+  {
+   "name": "보상금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A6",
+   "gloss": "x 는 제6조에 따른 보상금"
+  },
+  {
+   "name": "보훈급여금",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001713, L011460",
+   "gloss": "x 는 국가유공자 등 예우 및 지원에 관한 법률 또는 보훈보상대상자 지원에 관한 법률에 의한 보훈급여금"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "위원회위원또는직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A24",
+   "gloss": "x 는 위원회의 위원 또는 직원"
+  },
+  {
+   "name": "벌칙적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A24",
+   "gloss": "x 에 대해 형법 그 밖의 법률에 의한 벌칙을 적용하는 경우"
+  },
+  {
+   "name": "특수임무",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "정보수집(x) ∧ 국가위한희생활동(x)",
+   "src": "L009618.A2.P1.I1",
+   "gloss": "특수임무는 특별한 내용·형태의 정보수집 등을 목적으로 하는 국가를 위한 특별한 희생이 요구되는 활동"
+  },
+  {
+   "name": "정보수집",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A2.P1.I1",
+   "gloss": "x 는 특별한 내용·형태의 정보수집 등을 목적으로 하는 활동"
+  },
+  {
+   "name": "국가위한희생활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A2.P1.I1",
+   "gloss": "x 는 국가를 위한 특별한 희생이 요구되는 활동"
+  },
+  {
+   "name": "관련증빙서류첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A10.P1",
+   "gloss": "사건 e 로 서류 c 가 신청에 첨부됨"
+  },
+  {
+   "name": "서면신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A10.P1",
+   "gloss": "사건 e 는 서면으로 한 보상금등 지급신청, 내용 c"
+  },
+  {
+   "name": "지급신청기한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A10.P2",
+   "gloss": "사건 e 가 2026년 3월 31일까지 이루어짐"
+  },
+  {
+   "name": "지급신청근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A10.P2",
+   "gloss": "x 는 제1항에 따른 보상금등 지급신청"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "도모",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A1",
+   "gloss": "사건 e 로 개체 x 가 개체 y 의 생활안정을 도모함 (목적 선언)"
+  },
+  {
+   "name": "생활안정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A1",
+   "gloss": "x 의 생활안정"
+  },
+  {
+   "name": "국민화합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A1",
+   "gloss": "x 의 국민화합"
+  },
+  {
+   "name": "이바지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A1",
+   "gloss": "사건 e 로 개체 x 가 c 에 이바지함"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A1",
+   "gloss": "x 가 목적 c 를 가짐"
+  },
+  {
+   "name": "부정수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A23.P1",
+   "gloss": "x 가 거짓 그 밖의 부정한 방법으로 보상금등 i 를 지급받음"
+  },
+  {
+   "name": "지급받게함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009618.A23.P1",
+   "gloss": "x 가 타인으로 하여금 거짓 그 밖의 부정한 방법으로 보상금등 i 를 지급받게 함"
+  },
+  {
+   "name": "미수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009618.A23.P4",
+   "gloss": "x 가 제1항 범죄의 실행에 착수하여 결과가 발생하지 아니한 상태"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "유족(x)",
+   "cond": "특수임무수행자(y) ∧ 사망당시재산상속(x,y)",
+   "act": "∃ e. 보상금지급(e) ∧ 상대방(e,x)",
+   "tgt": "보상금 등",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "권리의 존재를 선언하는 조항",
+   "id": "A3.N1",
+   "src": "L009618.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "특수임무수행자(y) ∧ 형제자매방계혈족(x) ∧ 대통령령정바에따라(x)",
+   "act": "∃ e. 지급총액감액(e,x) ∧ 행위자(e,x)",
+   "exempt": "¬(형제자매방계혈족(x))",
+   "tgt": "지급총액",
+   "tgt_class": "money",
+   "obj": "보상금 등",
+   "obj_class": "money",
+   "note": "제1항 규정에 불구하고 적용되는 특칙; 감액은 가능(may)이며 의무 아님",
+   "id": "A3.N2",
+   "src": "L009618.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "w"
+   ],
+   "subject": "특수임무수행자(x)",
+   "cond": "특수임무수행(x,w)",
+   "act": "∃ e. 특별공로금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,w)",
+   "tgt": "특별공로금",
+   "tgt_class": "money",
+   "obj": "특별공로금",
+   "obj_class": "money",
+   "alt": "∃ e. 공로금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,w)",
+   "note": "원문은 특별공로금 지급 또는 교육훈련자에 대한 공로금 지급을 할 수 있다는 재량 규정; 위 식은 특별공로금 경우만 기술하고 교육훈련 경우는 alt 로 표기. 수범자 y 는 원문에 명시되지 않음",
+   "id": "A7.N1",
+   "src": "L009618.A7.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "범죄행위(c) ∧ 행위자(e,x)",
+   "cond": "범죄행위(c) ∧ 실형선고(x,c) ∧ 형확정(e,c)",
+   "act": "적용배제(x)",
+   "tgt": "적용대상에서 제외",
+   "tgt_class": "rule",
+   "obj": "특수임무수행자 보상",
+   "obj_class": "rule",
+   "note": "'이 법' 은 L009618 자기 참조; 죄 목록은 I1~I4 의 열거 죄명",
+   "id": "A2_2.N1",
+   "src": "L009618.A2_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "∃ b. 특수임무수행자보상심의위원회(b) ∧ 행위자(e,b)",
+   "cond": "적용배제(x) ∧ (∃ f. 집행종료(f) ∧ 대상(f,x) ∧ 3년경과(f)) ∧ 뉘우침현저(x)",
+   "act": "재결정(e,x) ∧ 보상행위(e,x)",
+   "tgt": "적용대상자 결정 및 보상",
+   "tgt_class": "measure",
+   "obj": "적용대상",
+   "obj_class": "right",
+   "note": "'제1항의 규정에 따라' 는 N1 참조; 3년경과 는 집행종료 시점부터 3년을 수치로 취급하되 시점 술어를 원문 그대로 둠",
+   "id": "A2_2.N2",
+   "src": "L009618.A2_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "특별위로금지급자(x)",
+   "cond": "(사망또는행방불명처리(y) ∨ 신체장해(y) ∨ ∃ z. 특수임무수행자(z) ∧ 유족(z,y)) ∧ 특수임무수행자(y)",
+   "act": "특별위로금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "특별위로금",
+   "tgt_class": "money",
+   "obj": "특별위로금",
+   "obj_class": "money",
+   "note": "'유족'의 대상을 유족 관계로 모델링; 지급 대상 y 가 특수임무수행자 본인 또는 그 유족인 경우를 포괄하기 위해 cond 를 선언적으로 씀",
+   "id": "A8.N1",
+   "src": "L009618.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "단체(y) ∧ 추모목적설립(y) ∧ 비영리단체(y) ∧ 특수임무수행자(z)",
+   "act": "∃ e c. 지원(x,y,e) ∧ 사업비일부(c) ∧ 내용(e,c) ∧ 상대방(e,y) ∧ 행위자(e,x) ∧ 지원방법(e,y)",
+   "tgt": "사업비 등의 일부",
+   "tgt_class": "money",
+   "obj": "관련단체 지원",
+   "obj_class": "proceeding",
+   "note": "'추모 등' 의 '등' 과 '일부' 의 범위는 원문 불확정; 특수임무수행자 z 는 추모 목적과의 결속을 암묵적으로 둠",
+   "id": "A21.N1",
+   "src": "L009618.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "위원회위원(x) ∨ 위원회직원(x) ∨ 위원회직에있었던자(x) ∨ 위원회파견자(x) ∨ 위원회위촉업무자(x)",
+   "cond": "비밀(i) ∧ 업무처리중알게됨(x,i) ∧ ¬ 법정예외사유(k,i)",
+   "act": "누설(x,i)",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "personal_data",
+   "note": "누설 술어는 위 목록에 없어 vocab 대신 행위로 직접 기술. 예외 k 는 법정예외사유에 의해 면제",
+   "id": "A5.N1",
+   "src": "L009618.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "y"
+   ],
+   "subject": "위원회(x)",
+   "cond": "특수임무수행자(i) ∧ 국가안보중대영향결정(x,c) ∧ 특수임무유족(y,i)",
+   "act": "∃ e. 고지(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "관련사실",
+   "tgt_class": "record",
+   "obj": "관련사실",
+   "obj_class": "record",
+   "exempt": "국가안보중대영향결정(x,c)",
+   "note": "고지하지 아니할 수 있다는 것은 고지 행위에 대한 면제 허용. exempt 는 사실 c 가 국가안보 중대영향 결정 대상이면 고지 의무가 면제됨을 뜻함",
+   "id": "A5.N2",
+   "src": "L009618.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "위원회(x)",
+   "cond": "지급신청(i) ∧ 접수(a) ∧ 행위자(a,x) ∧ 대상(a,i)",
+   "act": "∃ e. 지급결정(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 5월이내(a,e)",
+   "exempt": "기간내결정불능(i)",
+   "tgt": "지급여부와 금액",
+   "tgt_class": "measure",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "접수 사건 a 는 암묵적 결속; 단서는 exempt 로 처리",
+   "id": "A11.N1",
+   "src": "L009618.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "d"
+   ],
+   "subject": "위원회(x)",
+   "cond": "결정(c) ∧ 행위자(c,x) ∧ 결정서정본(d) ∧ 내용(c,d)",
+   "act": "∃ e. 송달(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 상대방(e,y) ∧ 신청인(y)",
+   "tgt": "결정서정본",
+   "tgt_class": "record",
+   "obj": "결정서정본",
+   "obj_class": "record",
+   "note": "기한 30일 이내는 시간 제약으로 act 에 반영되지 않음; 상대방 y 는 신청인 결속",
+   "id": "A12.N1",
+   "src": "L009618.A12.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "신청인(x)",
+   "cond": "보상결정서정본송달(x) ∧ 보상금등지급희망(x)",
+   "act": "∃ e c. 신청(e) ∧ 행위자(e,x) ∧ 상대방(e,위원회) ∧ 내용(e,c) ∧ 결정동의서(c) ∧ 첨부(k,c)",
+   "tgt": "보상금등 지급",
+   "tgt_class": "proceeding",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "첨부 관계는 신청 사건과 결정동의서를 잇는 암묵적 결속",
+   "id": "A14.N1",
+   "src": "L009618.A14.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "보상금등권리(i)",
+   "act": "¬ ∃ e. (양도(e,i) ∨ 담보제공(e,i) ∨ 압류(e,i)) ∧ 행위자(e,x)",
+   "tgt": "보상금등의 지급을 받을 권리",
+   "tgt_class": "right",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "양도·담보제공·압류 세 행위를 한 규범으로 묶음; 세 행위 모두 금지(양태 cannot)",
+   "id": "A15.N1",
+   "src": "L009618.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "⊤",
+   "cond": "보상금등(x) ∧ (국세(t) ∨ 지방세(t))",
+   "act": "¬ ∃ e. 조세부과(e,t) ∧ 대상(e,x)",
+   "tgt": "국세 및 지방세",
+   "tgt_class": "money",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "조세 부과 면제 효과: 보상금등에 대하여는 국세·지방세를 부과하지 않음",
+   "id": "A16.N1",
+   "src": "L009618.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "d"
+   ],
+   "subject": "소송당사자(x)",
+   "cond": "보상금등지급소송(c) ∧ (∃ e1. 위원회지급결정(e1,c) ∨ 위원회기각결정(e1,c)) ∧ 행위자(e1,위원회)",
+   "act": "제기(e,c) ∧ 행위자(e,x)",
+   "exempt": "∃ s d t. 지급신청(s) ∧ 지급신청일(d,s) ∧ 5월경과(d,t)",
+   "tgt": "보상금등 지급에 관한 소송",
+   "tgt_class": "proceeding",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "'위원회 지급 또는 기각의 결정을 거친 후에 한하여' 는 결정전치 조건; 면제는 지급신청일로부터 5월 경과",
+   "id": "A17.N1",
+   "src": "L009618.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "s"
+   ],
+   "subject": "소송당사자(x)",
+   "cond": "∃ s. 결정서정본(s) ∧ 송달(s)",
+   "act": "제기(e,c) ∧ 행위자(e,x)",
+   "tgt": "소의 제기",
+   "tgt_class": "proceeding",
+   "obj": "결정서정본",
+   "obj_class": "record",
+   "note": "기한: 결정서정본 송달일부터 60일 이내 (기한 술어는 ot/timely 로 취급하지 않고 원문 숫자 그대로 후속 검토)",
+   "id": "A17.N2",
+   "src": "L009618.A17.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ y. 보상금등(i) ∧ 지급받음(y,i) ∧ (부정지급(k,i) ∨ 잘못지급(k,i))",
+   "act": "∃ e. 환수(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "보상금등의 전부 또는 일부",
+   "tgt_class": "money",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "일부/전부 선택은 원문 재량 없음; 수범자 y 결속은 암묵적",
+   "id": "A18.N1",
+   "src": "L009618.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "국가(x)",
+   "cond": "반납대상(x,i) ∧ 기한내미납(k,x)",
+   "act": "∃ e. 국세체납처분(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "반납 금액",
+   "tgt_class": "money",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "제1항 참조 해소: 반납 대상은 제1항 환수 대상",
+   "id": "A18.N2",
+   "src": "L009618.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "r",
+    "x",
+    "e"
+   ],
+   "subject": "보상금등권리(r,x)",
+   "cond": "∃ e. 지급결정서정본송달(e,x) ∧ 시효기간경과(e,r)",
+   "act": "시효소멸(r)",
+   "tgt": "보상금등 지급을 받을 권리",
+   "tgt_class": "right",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "송달 후 3년간 미행사(권리행사 부재)를 조건으로 시효 소멸 효과가 자동 발생함",
+   "id": "A20.N1",
+   "src": "L009618.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "특수임무수행자(x)",
+   "cond": "보훈급여금(i) ∧ 보훈급여금지급받음(x,i)",
+   "act": "∃ e. 보상금산정(x,e) ∧ 고려(e,i)",
+   "tgt": "보상금 산정",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "제6조 보상금을 산정할 때 보훈급여금을 고려하도록 함. 고려의 구체적 방법은 원문에 없음",
+   "id": "A25.N1",
+   "src": "L009618.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y",
+    "d"
+   ],
+   "subject": "신청인(x)",
+   "cond": "보상금등(d) ∧ 위원회(y)",
+   "act": "∃ e c. 서면신청(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,d) ∧ 관련증빙서류첨부(e,c)",
+   "tgt": "보상금등 지급 신청",
+   "tgt_class": "proceeding",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "첨부 서류의 구체 방법은 대통령령 위임",
+   "id": "A10.N1",
+   "src": "L009618.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "신청인(x)",
+   "cond": "지급신청근거(x)",
+   "act": "지급신청기한(e) ∧ 행위자(e,x)",
+   "tgt": "보상금등 지급신청",
+   "tgt_class": "proceeding",
+   "obj": "보상금등",
+   "obj_class": "money",
+   "note": "제1항의 신청을 주체로 하는 기한 의무",
+   "id": "A10.N2",
+   "src": "L009618.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "∃ e p q. 도모(e,p) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 특수임무수행자(p) ∧ 유족(q) ∧ 생활안정(p)",
+   "tgt": "특수임무수행자와 그 유족의 생활안정",
+   "tgt_class": "right",
+   "obj": "특수임무수행자 보상",
+   "obj_class": "money",
+   "note": "목적·원칙 선언이므로 실효적 의무가 아님. 국민화합 목적은 목적 술어로 별도 표기",
+   "id": "A1.N1",
+   "src": "L009618.A1"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A23.P1",
+   "src": "L009618.A23.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ i. 보상금등(i) ∧ 부정수령(x,i)",
+   "cap": []
+  },
+  {
+   "id": "A23.P1b",
+   "src": "L009618.A23.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ i. 보상금등(i) ∧ 지급받게함(x,i)",
+   "cap": []
+  },
+  {
+   "id": "A23.P2",
+   "src": "L009618.A23.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ i k a. @breach[A5.N1](x,i,k)",
+   "cap": []
+  },
+  {
+   "id": "A23.P3",
+   "src": "L009618.A23.P3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ i. @breach[A22.N1](x,i,a)",
+   "cap": []
+  }
+ ],
+ "deemings": [
+  {
+   "id": "L009618.A17_2",
+   "src": "L009618.A17_2",
+   "as": "재판상 화해가 성립된 것",
+   "who": "지급결정(d)",
+   "scope": {
+    "uids": [
+     "L001700"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A24",
+   "src": "L009618.A24",
+   "as": "공무원",
+   "who": "∀ x. 위원회위원또는직원(x) ∧ ¬ 공무원(x) → 벌칙적용(x)",
+   "scope": {
+    "allPenal": true
+   },
+   "mandatory": true
+  }
+ ]
+}

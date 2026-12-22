@@ -1,0 +1,85 @@
+"""HS5 modal_label step 3: second-labeller sample (seed 20261222).
+
+Reads R/merged/labels_all.jsonl and the raw packet files.
+Writes R/second/packets/<modality>_s2.jsonl (original packet lines only, shuffled)
+and R/second/sample_key.tsv (modality, pid, packet, line_no, stratum). The key is never written into packets.
+"""
+import json
+import random
+import sys
+from pathlib import Path
+
+RUN = Path(__file__).resolve().parent.parent
+PACKETS = Path("<workspace>/out/runs/20261222-144634-modal_study-c9a2/packets")
+SRC = RUN / "merged" / "labels_all.jsonl"
+OUT_DIR = RUN / "second" / "packets"
+KEY = RUN / "second" / "sample_key.tsv"
+SEED = 20261222
+TOTAL = 60
+CAP = {"a": 35, "b": 10, "c": 10}
+BORDER = {
+    "negation": ["breach_ground", "negative_fact_condition"],
+    "obligation": ["authority_bound_act", "authority_procedure_step"],
+    "deeming": ["legal_effect_fiction", "substitute_compliance", "category_assimilation", "time_point_fixing"],
+    "prohibition": ["status_holder_conduct_ban", "universal_conduct_ban", "ban_on_letting_another_act"],
+    "declarative": ["computation_or_method_rule", "actor_act_rule", "fixed_value_or_attribute"],
+    "may": ["information_or_cooperation_request", "supervisory_or_coercive_power",
+            "individual_case_disposition", "own_task_or_programme_discretion"],
+    "presumption": ["default_fact_when_unknown", "party_intent_default", "document_and_title_evidence"],
+}
+NON_THIS = {"other", "not_this_modality", "unclear"}
+
+
+def main():
+    rng = random.Random(SEED)
+    rows = [json.loads(l) for l in SRC.read_text(encoding="utf-8").split("\n") if l.strip()]
+    rows.sort(key=lambda r: (r["modality"], r["packet"], r["line_no"]))
+    mods = sorted({r["modality"] for r in rows})
+    key_lines = ["modality\tpid\tpacket\tline_no\tstratum"]
+    summary = []
+    for m in mods:
+        pool = [r for r in rows if r["modality"] == m]
+        chosen = {}  # (packet, line_no) -> stratum
+
+        def take(cands, cap, stratum):
+            avail = [r for r in cands if (r["packet"], r["line_no"]) not in chosen]
+            k = min(cap, len(avail))
+            picked = rng.sample(avail, k) if k else []
+            for r in picked:
+                chosen[(r["packet"], r["line_no"])] = stratum
+            return k
+
+        na = take([r for r in pool if r["l1_sense"] in BORDER[m]], CAP["a"], "a")
+        nb = take([r for r in pool if r["l1_sense"] in NON_THIS], CAP["b"], "b")
+        nc = take([r for r in pool if r["l1_note"].strip() != ""], CAP["c"], "c")
+        need = max(0, min(TOTAL, len(pool)) - len(chosen))
+        nd = take(pool, need, "d")
+        assert len(chosen) == min(TOTAL, len(pool)), (m, len(chosen))
+
+        # raw packet lines keyed by (packet, line_no)
+        raw = {}
+        for pkt in sorted({r["packet"] for r in pool if (r["packet"], r["line_no"]) in chosen}):
+            text = (PACKETS / f"{pkt}.jsonl").read_text(encoding="utf-8")
+            lines = text.split("\n")
+            if lines and lines[-1] == "":
+                lines.pop()
+            raw[pkt] = [l[:-1] if l.endswith("\r") else l for l in lines]
+
+        picked_rows = [r for r in pool if (r["packet"], r["line_no"]) in chosen]
+        rng.shuffle(picked_rows)
+        OUT_DIR.mkdir(parents=True, exist_ok=True)
+        with open(OUT_DIR / f"{m}_s2.jsonl", "w", encoding="utf-8", newline="\n") as f:
+            for r in picked_rows:
+                f.write(raw[r["packet"]][r["line_no"]] + "\n")
+                key_lines.append(f"{m}\t{r['pid']}\t{r['packet']}\t{r['line_no']}\t{chosen[(r['packet'], r['line_no'])]}")
+        strata = {s: sum(1 for v in chosen.values() if v == s) for s in "abcd"}
+        summary.append(f"{m}: pool={len(pool)} sample={len(picked_rows)} "
+                       f"a={strata['a']} b={strata['b']} c={strata['c']} d={strata['d']}")
+    KEY.write_text("\n".join(key_lines) + "\n", encoding="utf-8", newline="\n")
+    print("\n".join(summary))
+    print(f"wrote {KEY}")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

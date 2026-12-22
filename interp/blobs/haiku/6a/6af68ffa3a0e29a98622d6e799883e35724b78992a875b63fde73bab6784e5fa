@@ -1,0 +1,4951 @@
+{
+ "law": "L010909",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "학자금지원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A16.P1.I1",
+   "gloss": "x 는 학자금 지원사업(효과성 분석 포함)"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A16.P1",
+   "gloss": "x 는 재단이 하는 사업"
+  },
+  {
+   "name": "수익사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A16.P2",
+   "gloss": "x 는 수익사업"
+  },
+  {
+   "name": "설립목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A16.P1",
+   "gloss": "x 는 재단의 설립 목적"
+  },
+  {
+   "name": "재단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A6.P1",
+   "gloss": "x 는 한국장학재단"
+  },
+  {
+   "name": "교육부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A16.P2",
+   "gloss": "x 는 교육부장관"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A16.P2",
+   "gloss": "사건 e 로 x 가 y 의 승인을 받는다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "전환대출대상",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010909.A3_2",
+   "gloss": "x 는 전환대출의 대상이 되는 사람",
+   "params": [
+    "x"
+   ],
+   "def": "기대출받음(x)"
+  },
+  {
+   "name": "기대출받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A2.I3_2",
+   "gloss": "x 는 제3호 일반 상환 학자금대출 또는 제4호 신용보증을 받은 사람 (2012년 12월 31일까지 받은 것에 한정, 범위는 대통령령)"
+  },
+  {
+   "name": "졸업생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A3_2",
+   "gloss": "x 는 졸업생"
+  },
+  {
+   "name": "전환대출대상범위",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010909.A3_2",
+   "instrument": "대통령령",
+   "what": "2012년 12월 31일까지 받은 기대출 중 전환대출 대상의 범위",
+   "gloss": "c 는 대통령령으로 정하는 전환대출 대상 범위"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "재단업무",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010909.A6.P1",
+   "gloss": "x 는 한국장학재단의 업무"
+  },
+  {
+   "name": "재판상행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A10_2",
+   "gloss": "사건 e 는 재판상 행위 (대리인 x 가 재단업무에 관하여 한 것)"
+  },
+  {
+   "name": "재판외행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A10_2",
+   "gloss": "사건 e 는 재판 외 행위 (대리인 x 가 재단업무에 관하여 한 것)"
+  },
+  {
+   "name": "행위권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A10_2",
+   "gloss": "x 는 e 류 행위를 할 수 있는 권한을 가진다"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A10_2",
+   "gloss": "사건 e 는 y 를 대리인으로 선임하는 행위"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "예산편성",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A17.P1",
+   "gloss": "x 가 사건 e 에서 재단의 시설·운영·사업 경비에 충당하기 위한 예산 i 를 매년 편성함"
+  },
+  {
+   "name": "출연금교부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A17.P1",
+   "gloss": "x 가 사건 e 에서 재단 y 에 출연금 c 를 교부함"
+  },
+  {
+   "name": "출연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A17.P1",
+   "gloss": "x 는 재단에 교부되는 출연금"
+  },
+  {
+   "name": "예산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A17.P1",
+   "gloss": "x 는 매년 편성되는 예산"
+  },
+  {
+   "name": "출연금사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A17.P2",
+   "instrument": "대통령령",
+   "what": "출연금의 교부·사용 및 관리에 필요한 사항"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "무상대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A19.P1",
+   "gloss": "x 가 재산 i 를 재단에 무상으로 대부하는 행위 (사건 e)"
+  },
+  {
+   "name": "재단설립운영필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010909.A19.P1",
+   "phrase": "재단의 설립ㆍ운영 및 업무수행을 위하여 필요하다고 인정하면"
+  },
+  {
+   "name": "공유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010909.A19.P1",
+   "see": "L010000.A2.I1",
+   "gloss": "지방자치단체의 부담, 기부채납 등으로 취득한 재산"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010909.A19.P1",
+   "see": "L001598.A2.I1",
+   "gloss": "국가의 부담, 기부채납 등으로 취득한 재산"
+  },
+  {
+   "name": "재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A19.P1",
+   "gloss": "x 는 국유재산 또는 공유재산인 재산"
+  },
+  {
+   "name": "사용수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A19.P1",
+   "gloss": "x 가 재산 i 를 재단으로 하여금 사용ㆍ수익하게 하는 행위 (사건 e)"
+  },
+  {
+   "name": "대부사용수익절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항 대부와 사용ㆍ수익의 내용, 조건 및 절차"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A21",
+   "gloss": "x 는 사업계획서"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A21",
+   "gloss": "x 는 예산서"
+  },
+  {
+   "name": "사업연도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A21",
+   "gloss": "e 는 x 사업연도의 사업"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A21",
+   "gloss": "사건 e 는 문서 x 의 작성"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A21",
+   "gloss": "사건 e 는 문서 x 의 제출"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A21",
+   "gloss": "사건 e 는 계획 x 의 변경"
+  },
+  {
+   "name": "사업별",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A21",
+   "gloss": "x 는 각 사업별 구분"
+  },
+  {
+   "name": "사업계획서및예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A21",
+   "gloss": "x 는 사업계획서 및 예산서"
+  },
+  {
+   "name": "제출방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사업계획서 및 예산서의 제출 방법과 절차"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "x 는 매 사업연도의 세입ㆍ세출 결산서"
+  },
+  {
+   "name": "계정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "x 는 세입ㆍ세출 결산서를 관리하는 계정"
+  },
+  {
+   "name": "재단설립사업연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "x 는 사업연도"
+  },
+  {
+   "name": "회계감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "사건 e: 공인회계사 또는 회계법인 x 가 대상 d 에 대해 회계감사를 함"
+  },
+  {
+   "name": "회계감사받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "사건 e: 재단 x 가 회계감사 d 를 받음"
+  },
+  {
+   "name": "공인회계사또는회계법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "x 는 공인회계사 또는 회계법인"
+  },
+  {
+   "name": "제출기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "사건 e 가 사업연도 p 다음 해 2월 말일까지 이루어짐"
+  },
+  {
+   "name": "승인받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "사건 e: 재단 x 가 승인 g 를 받음"
+  },
+  {
+   "name": "확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "사건 e: 재단 x 가 결산 d 를 확정함"
+  },
+  {
+   "name": "결산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A22",
+   "gloss": "x 는 결산"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "여유자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A23_2",
+   "gloss": "계정별 여유자금"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A23_2",
+   "gloss": "x 가 계정 c 를 관리한다"
+  },
+  {
+   "name": "있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A23_2",
+   "gloss": "계정 c 에 여유자금이 있다"
+  },
+  {
+   "name": "예치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A23_2.I1",
+   "gloss": "여유자금 f 를 금융회사등에 예치한다"
+  },
+  {
+   "name": "매입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A23_2.I2",
+   "gloss": "x 가 채권 b 를 매입한다"
+  },
+  {
+   "name": "국채지방채",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A23_2.I2",
+   "gloss": "국채 또는 지방채"
+  },
+  {
+   "name": "지급보증채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A23_2.I2",
+   "gloss": "정부가 지급을 보증하는 채권"
+  },
+  {
+   "name": "운용방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A23_2.I3",
+   "instrument": "대통령령",
+   "what": "여유자금 운용을 위한 방법"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "소멸시효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A162",
+   "gloss": "x 는 소멸시효"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채무 y 의 채무자"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "예비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 예비"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "학자금대출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A2.I3",
+   "gloss": "x 는 학자금대출"
+  },
+  {
+   "name": "상환기한연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P1",
+   "gloss": "사건 e 가 학자금대출 i 의 상환기한 연장이다"
+  },
+  {
+   "name": "학자금상환곤란",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010909.A24_10.P1",
+   "phrase": "학자금을 상환하기 어렵게 되었을 때"
+  },
+  {
+   "name": "상환곤란사유",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010909.A24_10.P1",
+   "instrument": "대통령령",
+   "what": "학자금 상환이 어렵게 된 사유"
+  },
+  {
+   "name": "사망또는심신장애",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P2",
+   "gloss": "x 가 사망하거나 심신장애로 본인이 학자금을 상환할 수 없게 된 상태"
+  },
+  {
+   "name": "상환면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P2",
+   "gloss": "사건 e 가 학자금 i 의 전부 또는 일부 상환 면제이다"
+  },
+  {
+   "name": "현역병",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001622.A16",
+   "see": "병역법 제16조"
+  },
+  {
+   "name": "상근예비역",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001622.A21",
+   "see": "병역법 제21조"
+  },
+  {
+   "name": "사회복무요원또는대체복무요원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001622.A2",
+   "see": "병역법 제2조"
+  },
+  {
+   "name": "병역복무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P3",
+   "gloss": "사람 x 가 기간 y 동안 병역법상 복무 중"
+  },
+  {
+   "name": "복무기간이자면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P3",
+   "gloss": "사건 e 가 복무기간 y 에 발생한 학자금대출 이자 c 의 면제이다"
+  },
+  {
+   "name": "소멸시효완성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A24_10.P4",
+   "gloss": "x 채권의 소멸시효가 완성됨"
+  },
+  {
+   "name": "미행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P4",
+   "gloss": "채권 x 를 기간 y 동안 행사하지 않음"
+  },
+  {
+   "name": "납부기한경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P5",
+   "gloss": "대출 원리금 i 가 납부기한까지 납부되지 않음"
+  },
+  {
+   "name": "지연배상금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A24_10.P5",
+   "gloss": "x 는 지연배상금"
+  },
+  {
+   "name": "지연배상금징수",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A24_10.P5",
+   "gloss": "사건 e 가 미납 원리금 i 에 대한 지연배상금 c 의 징수이다"
+  },
+  {
+   "name": "기한이익상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P5",
+   "gloss": "채무자 x 가 채무 i 에 대해 기한의 이익을 상실함"
+  },
+  {
+   "name": "장기미납",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010909.A24_10.P5",
+   "phrase": "장기간 대출 원리금 미납 등의 사유"
+  },
+  {
+   "name": "지연배상금감면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_10.P6",
+   "gloss": "사건 e 가 지연배상금의 전부 또는 일부 감면이다"
+  },
+  {
+   "name": "취업후상환학자금상환사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A24_10.P7",
+   "instrument": "법률",
+   "what": "취업 후 상환 학자금대출금의 상환에 관한 사항"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "장기균형유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_11.P1",
+   "gloss": "c 는 대출계정 k 가 장기적으로 균형을 유지하도록 하는 조정"
+  },
+  {
+   "name": "취업후상환대출",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010909.A2.I2",
+   "gloss": "x 는 취업 후 상환 학자금대출"
+  },
+  {
+   "name": "대출계정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010909.A24_2",
+   "gloss": "x 는 대출계정"
+  },
+  {
+   "name": "수지계산",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A24_11.P2",
+   "gloss": "사건 e 는 주체 x 가 대출계정 k 의 수지를 계산하는 행위"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "대출계정 수지 계산의 방법·절차",
+   "src": "L010909.A24_11.P2"
+  },
+  {
+   "name": "계획수립",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A24_11.P2",
+   "gloss": "사건 e 는 주체 x 가 취업 후 상환 학자금대출 및 상환사업 운영 전반에 관한 계획 p 를 수립하는 행위"
+  },
+  {
+   "name": "계획내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_11.P2",
+   "gloss": "계획 p 는 재정전망·상환계획조정·고등교육기관별 대출한도·운용계획 등을 포함한다"
+  },
+  {
+   "name": "삼년주기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_11.P2",
+   "gloss": "사건 e 는 3년마다 한 번 행해진다"
+  },
+  {
+   "name": "보증계정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A25",
+   "gloss": "x 는 보증계정 (학자금대출 신용보증계정)"
+  },
+  {
+   "name": "재원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A26.P1",
+   "gloss": "c 는 보증계정의 재원 자금 항목 (x 의 재원으로 한다)"
+  },
+  {
+   "name": "보증료수입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A26.P1.I2",
+   "gloss": "x 는 보증료 수입금"
+  },
+  {
+   "name": "구상채권수입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A26.P1.I3",
+   "gloss": "x 는 구상채권 행사에 따른 수입금"
+  },
+  {
+   "name": "운용수익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A26.P1.I4",
+   "gloss": "x 는 보증계정의 운용 수익금"
+  },
+  {
+   "name": "차입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A26.P1.I5",
+   "gloss": "x 는 정부가 관리ㆍ운용하는 기금으로부터 받는 차입금"
+  },
+  {
+   "name": "조성자금",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보증계정의 조성을 위한 자금",
+   "src": "L010909.A26.P1.I6"
+  },
+  {
+   "name": "출연",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A26.P2",
+   "gloss": "주체 x 가 금액 c 를 보증계정에 출연함"
+  },
+  {
+   "name": "출연비율산출",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "연 1천분의 3 이하 범위의 출연 비율",
+   "src": "L010909.A26.P3"
+  },
+  {
+   "name": "금융회사등",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010909.A2.I7",
+   "src": "L010909.A2.I7"
+  },
+  {
+   "name": "신용보증대출금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A26.P3",
+   "gloss": "c 는 재단이 신용보증한 대출금"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A25",
+   "gloss": "e 는 재단이 x 를 설치하는 사건이다"
+  },
+  {
+   "name": "신용보증행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A25",
+   "gloss": "x 는 대학생의 금융회사등 학자금 대출에 대한 신용보증 행위이다"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "보증채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A428",
+   "gloss": "x 는 보증채무"
+  },
+  {
+   "name": "용도사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A27",
+   "gloss": "사건 e 에서 계정 x 가 용도 y 에 사용됨"
+  },
+  {
+   "name": "보증채무이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A27.I1",
+   "gloss": "x 는 보증채무의 이행 용도"
+  },
+  {
+   "name": "원리금상환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A27.I2",
+   "gloss": "x 는 차입금에 대한 원리금 상환 용도"
+  },
+  {
+   "name": "운용관리경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A27.I3",
+   "gloss": "x 는 보증계정의 조성ㆍ운용 및 관리를 위한 경비 용도"
+  },
+  {
+   "name": "건전성연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A27.I4",
+   "gloss": "x 는 보증계정의 건전성 제고 등을 위한 연구 용도"
+  },
+  {
+   "name": "설치목적필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A27.I5",
+   "instrument": "대통령령",
+   "what": "보증계정의 설치 목적 달성에 필요한 사항"
+  },
+  {
+   "name": "보증한도총액",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L010909.A28.P1",
+   "gloss": "재단이 보증계정 부담으로 보증할 수 있는 총액 한도 (원)"
+  },
+  {
+   "name": "보증한도액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A28.P2",
+   "gloss": "x 가 대학생 y 에 대하여 보증할 수 있는 금액의 최고 한도"
+  },
+  {
+   "name": "재단보증한도",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "재단(x)",
+   "src": "L010909.A28.P1",
+   "gloss": "보증 한도를 정하는 주체"
+  },
+  {
+   "name": "채권자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채권 y 의 채권자"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "보증을받은자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A32.P1",
+   "gloss": "x 는 보증을 받은 자"
+  },
+  {
+   "name": "보증채무불이행사유",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보증채무의 채무불이행 사유",
+   "src": "L010909.A32.P1"
+  },
+  {
+   "name": "종속채무",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "주채무에 종속하여 이행해야 하는 채무",
+   "src": "L010909.A32.P2"
+  },
+  {
+   "name": "이행청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A32.P1",
+   "gloss": "사건 e 가 채권자 a 가 재단에 보증채무 이행을 청구함"
+  },
+  {
+   "name": "주채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A32.P2",
+   "gloss": "x 는 주채무"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L010909.A32.P2"
+  },
+  {
+   "name": "주채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A428",
+   "gloss": "x 는 보증된 채무 y 의 주채무자"
+  },
+  {
+   "name": "구상채권행사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A33.P2",
+   "gloss": "x 가 구상채권을 행사하는 행위(사건)"
+  },
+  {
+   "name": "주채무자재산충당후잔여가능성없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010909.A33.P2.I1",
+   "phrase": "주채무자의 재산이 구상채권의 행사에 따른 비용에 충당된 후 남을 가능성이 없다고 인정되는 경우"
+  },
+  {
+   "name": "장래상환능력증가가능성",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010909.A33.P2.I2",
+   "phrase": "구상채권의 행사를 유예함으로써 장래 주채무자의 채무상환능력이 증가할 가능성이 있다고 인정되는 경우"
+  },
+  {
+   "name": "구상채권회수필요",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A33.P2.I3",
+   "instrument": "대통령령",
+   "what": "구상채권의 회수를 위하여 필요한 경우"
+  },
+  {
+   "name": "담보물취득조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A33.P3.I1",
+   "gloss": "구상채권 보존을 위해 담보물을 취득하는 조치"
+  },
+  {
+   "name": "상각조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A33.P3.I2",
+   "gloss": "구상채권을 상각하는 조치"
+  },
+  {
+   "name": "구상채권보존불가피",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010909.A33.P3.I1",
+   "phrase": "구상채권의 보존을 위하여 불가피한 경우"
+  },
+  {
+   "name": "구상채권행사실익없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010909.A33.P3.I2",
+   "phrase": "법적 절차, 그 밖의 어떠한 방법에 의하여도 구상채권의 행사가 실익이 없는 경우"
+  },
+  {
+   "name": "구상채권소멸시효완성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A33.P4",
+   "gloss": "구상채권이 10년간 행사되지 않아 소멸시효가 완성됨"
+  },
+  {
+   "name": "전환대출실시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A33.P5",
+   "gloss": "구상채권 상환을 위해 재단이 전환대출을 실시하는 행위"
+  },
+  {
+   "name": "주채무자사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A34.P1",
+   "gloss": "x 는 주채무자가 사망한 경우"
+  },
+  {
+   "name": "심신장애상환불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A34.P1",
+   "gloss": "x 는 심신장애로 인하여 상환할 수 없는 경우"
+  },
+  {
+   "name": "구상채무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A34.P1",
+   "gloss": "c 는 주채무자 x 에 대한 구상채무"
+  },
+  {
+   "name": "징집소집",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A34.P2",
+   "gloss": "x 는 병역법에 따라 징집 또는 소집된 자"
+  },
+  {
+   "name": "입영학자금곤란",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A34.P2",
+   "gloss": "x 는 지원에 의한 입영으로 학자금을 상환하기 어렵게 된 경우"
+  },
+  {
+   "name": "대출이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A34.P2",
+   "gloss": "c 는 학자금대출의 이자"
+  },
+  {
+   "name": "장학금계정",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010909.A36",
+   "gloss": "x 는 장학금계정 (L010909.A36)",
+   "see": "L010909.A36"
+  },
+  {
+   "name": "장학금계정용도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A38.P1",
+   "gloss": "c 는 장학금계정 x 의 용도로 쓰이는 사용 항목"
+  },
+  {
+   "name": "학자금무상지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A38.P1.I1",
+   "gloss": "c 는 학자금 무상지급 용도 항목"
+  },
+  {
+   "name": "계정조성운용관리경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A38.P1.I2",
+   "gloss": "c 는 장학금계정의 조성ㆍ운용 및 관리를 위한 경비 항목"
+  },
+  {
+   "name": "자금원리금상환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A38.P1.I3",
+   "gloss": "c 는 제37조제1항제3호ㆍ제6호ㆍ제8호 자금의 원리금 상환 항목"
+  },
+  {
+   "name": "계정육성연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A38.P1.I4",
+   "gloss": "c 는 장학금 지원 프로그램 개발 등 장학금계정 육성을 위한 연구 항목"
+  },
+  {
+   "name": "설치목적달성사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A38.P1.I5",
+   "instrument": "대통령령",
+   "what": "장학금계정의 설치 목적 달성에 필요한 사항"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A38.P1",
+   "gloss": "x 가 항목 c 를 장학금계정 용도로 사용한다"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "입양",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A866",
+   "gloss": "x 는 입양"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "우선지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_4.P1",
+   "gloss": "사건 e 로 대학생 c 에게 우선적 학자금 지원이 이루어짐"
+  },
+  {
+   "name": "생계급여수급",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001973.A7.P1.I1",
+   "see": "국민기초생활 보장법 제7조제1항제1호"
+  },
+  {
+   "name": "의료급여수급",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001973.A7.P1.I3",
+   "see": "국민기초생활 보장법 제7조제1항제3호"
+  },
+  {
+   "name": "다자녀가정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A49_4.P1",
+   "gloss": "출산 또는 입양으로 셋 이상의 자녀를 양육하는 가정"
+  },
+  {
+   "name": "대학생지원대상",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A49_4.P1",
+   "instrument": "대통령령",
+   "what": "우선 지원 대상 대학생의 범위"
+  },
+  {
+   "name": "저소득층학생",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A49_4.P2",
+   "instrument": "대통령령",
+   "what": "정보 제공 대상 저소득층 학생 등의 범위"
+  },
+  {
+   "name": "정보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_4.P2",
+   "gloss": "사건 e 로 학자금 지원 자격·신청 방법·절차 정보가 상대방에게 제공됨"
+  },
+  {
+   "name": "제공정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_4.P2",
+   "gloss": "c 는 학자금 지원 자격, 신청 방법 및 절차 등에 관한 정보"
+  },
+  {
+   "name": "정보제공필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A49_4.P3",
+   "instrument": "대통령령",
+   "what": "제2항에 따른 정보 제공에 필요한 사항"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A51.P1",
+   "gloss": "x 는 교육부장관이 위임·위탁할 수 있는 업무"
+  },
+  {
+   "name": "위탁받은자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A51.P3",
+   "gloss": "x 는 y 업무를 위탁받은 자"
+  },
+  {
+   "name": "신용정보회사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010909.A51.P2",
+   "see": "신용정보의 이용 및 보호에 관한 법률"
+  },
+  {
+   "name": "학자금업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A51.P2",
+   "gloss": "x 는 대학생의 학자금 지원에 관한 업무"
+  },
+  {
+   "name": "허가업무",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010909.A51.P2",
+   "see": "신용정보의 이용 및 보호에 관한 법률",
+   "gloss": "x 는 y 법에 따라 허가받은 업무"
+  },
+  {
+   "name": "소득인정액산정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A51.P1.I2",
+   "gloss": "x 는 대학생 가구의 소득인정액 산정에 관한 업무"
+  },
+  {
+   "name": "자료제출요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A51.P1.I1",
+   "gloss": "x 는 제50조의2 자료 제출 요청 및 제50조의3 금융정보등 제공 요청 업무"
+  },
+  {
+   "name": "학자금정보제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A51.P1.I3",
+   "gloss": "x 는 제49조의4제2항에 따른 학자금 지원 정보 제공 업무"
+  },
+  {
+   "name": "학자금지원받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_4",
+   "gloss": "x 가 사건 e 의 대상인 학자금 지원을 받고 있거나 받으려 한다 (x 는 사람)"
+  },
+  {
+   "name": "자격있다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_4",
+   "gloss": "x 가 학자금 지원 자격이 있다 (사람 x)"
+  },
+  {
+   "name": "서류자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_4",
+   "gloss": "c 는 서류나 자료이다"
+  },
+  {
+   "name": "사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_4",
+   "gloss": "c 는 질문할 필요한 사항이다"
+  },
+  {
+   "name": "자격확인필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010909.A50_4",
+   "phrase": "필요한 서류나 자료",
+   "gloss": "서류·자료 c 의 제출이 사람 y 의 지원 자격 확인에 필요하다고 인정됨 (불확정)"
+  },
+  {
+   "name": "출연금기부금지급",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A53.P1",
+   "gloss": "사건 e 에서 재단 x 가 개체 i (정보가 아니라 학자금 무상지급에 쓰이는 출연금ㆍ기부금 항목) 을 받아 학자금 무상지급을 한다"
+  },
+  {
+   "name": "출연자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A53.P1",
+   "gloss": "y 는 개체 i 에 출연금ㆍ기부금을 낸 법인ㆍ단체 또는 개인 (출연자ㆍ기부자)"
+  },
+  {
+   "name": "명의지급희망",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A53.P1",
+   "gloss": "출연자ㆍ기부자 y 가 명의 지급을 희망한다"
+  },
+  {
+   "name": "명의지급",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A53.P1",
+   "gloss": "사건 e 에서 재단 x 가 학자금을 출연자ㆍ기부자 y 의 명의로 지급한다"
+  },
+  {
+   "name": "명의지급사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "출연자ㆍ기부자 명의로 지급할 수 있는 학자금 무상지급에 필요한 사항",
+   "src": "L010909.A53.P2"
+  },
+  {
+   "name": "학자금범위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A4",
+   "gloss": "x 는 대학생에게 지원되는 학자금의 범위"
+  },
+  {
+   "name": "학자금지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A4",
+   "gloss": "사건 e 가 대학생 y 에게 학자금을 지원함"
+  },
+  {
+   "name": "등록금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A4",
+   "gloss": "x 는 등록금"
+  },
+  {
+   "name": "생활비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A4",
+   "gloss": "x 는 숙식비·교재구입비·어학연수비·교통비 등 생활비"
+  },
+  {
+   "name": "학업장려금등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A4",
+   "gloss": "x 는 중앙행정기관장이 정하는 학업장려금 등"
+  },
+  {
+   "name": "중앙행정기관장정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010909.A4",
+   "instrument": "중앙행정기관의 장의 고시(바)",
+   "what": "제2조제1호나목 지원 범위"
+  },
+  {
+   "name": "목적달성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A5",
+   "gloss": "국가 x 가 제1조 목적을 달성하기 위함 (사건 a 의 목적 c)"
+  },
+  {
+   "name": "시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A5",
+   "gloss": "x 는 필요한 시책"
+  },
+  {
+   "name": "학자금재원확충",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A5",
+   "gloss": "c 는 학자금 지원을 위한 재원 확충 등"
+  },
+  {
+   "name": "필요한",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010909.A5",
+   "phrase": "필요한"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "주된사무소소재지등기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A7",
+   "gloss": "x 는 재단이며 e 는 그 주된 사무소의 소재지에서 한 설립등기 사건"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A7",
+   "gloss": "x 가 법인으로 성립함"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "결격사유",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014041.A16",
+   "see": "행정기본법 L014041.A16",
+   "gloss": "x 는 국가공무원법 제33조 각 호의 결격사유 중 하나에 해당하는 사람"
+  },
+  {
+   "name": "임직원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A11.P1",
+   "gloss": "x 는 재단 r 의 임직원"
+  },
+  {
+   "name": "퇴직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A11.P2",
+   "gloss": "x 가 재단 r 에서 퇴직함"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A13",
+   "gloss": "c 는 사람 y 를 직원으로 임명하는 사건 e 의 내용 (임명자 x, 대상 y)"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A13",
+   "gloss": "x 는 재단의 직원이다"
+  },
+  {
+   "name": "이사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A13",
+   "gloss": "x 는 재단의 이사장이다"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "준용규정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A14",
+   "gloss": "c 는 재단에 대해 준용되는 「민법」 중 재단법인에 관한 규정"
+  },
+  {
+   "name": "재단법인규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001706.A43",
+   "gloss": "x 는 「민법」 중 재단법인에 관한 규정"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001444.A66",
+   "gloss": "x 는 정부의 회계연도"
+  },
+  {
+   "name": "따른다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A15",
+   "gloss": "x 가 y 에 따른다 (x 의 기간이 y 의 기간을 따라 정해진다)"
+  },
+  {
+   "name": "모집접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A20.P1",
+   "gloss": "c 는 행위자 x 가 기부금품을 모집·접수하는 행위 e 의 내용"
+  },
+  {
+   "name": "기부금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A20.P2",
+   "gloss": "x 는 재단이 모집·접수한 기부금"
+  },
+  {
+   "name": "별도계정관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A20.P2",
+   "gloss": "e 는 기부금 g 을 별도 계정으로 관리하는 행위"
+  },
+  {
+   "name": "기부금품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A20.P1",
+   "gloss": "x 는 법인·단체 또는 개인 등이 기부하는 금품"
+  },
+  {
+   "name": "제16조사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A16.P1",
+   "gloss": "x 는 제16조제1항 각 호의 사업"
+  },
+  {
+   "name": "이익금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A23.P1",
+   "gloss": "x 는 계정별 결산에서 생긴 이익금"
+  },
+  {
+   "name": "적립",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A23.P1",
+   "gloss": "행위자 x 가 개체 c 를 계정 a 에 적립함"
+  },
+  {
+   "name": "손실금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A23.P2",
+   "gloss": "x 는 결산에서 생긴 손실금"
+  },
+  {
+   "name": "적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A23.P2",
+   "gloss": "x 는 제1항에 따른 적립금"
+  },
+  {
+   "name": "보전",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A23.P2",
+   "gloss": "행위자 x 가 손실 k 를 수단 m 으로 보전함"
+  },
+  {
+   "name": "부족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A23.P2",
+   "gloss": "적립금 m 으로 손실 k 를 보전하고도 부족함"
+  },
+  {
+   "name": "정부보전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A23.P2",
+   "gloss": "정부가 손실 k 를 보전할 수 있음"
+  },
+  {
+   "name": "회계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A24",
+   "gloss": "b 는 회계이다"
+  },
+  {
+   "name": "계정별구분",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A24",
+   "gloss": "x 가 계정 c 별로 회계 b 를 구분하여 처리한다"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_3.P1",
+   "gloss": "x 를 재원으로 대출계정 y 를 조성함"
+  },
+  {
+   "name": "발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_3.P3",
+   "gloss": "재단 x 가 기업어음증권 y 를 발행함"
+  },
+  {
+   "name": "기업어음증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A24_3.P1.I8",
+   "gloss": "x 는 제4조제3항에 따른 기업어음증권"
+  },
+  {
+   "name": "이사회의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A24_3.P3",
+   "gloss": "x 의 사항 y 에 대한 이사회 의결"
+  },
+  {
+   "name": "예산범위",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "매 회계연도 예산의 범위에서",
+   "src": "L010909.A24_3.P2"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "신용보증결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A29.P1",
+   "gloss": "x 는 재단이 신용보증을 하기로 결정한 사실"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A29.P1",
+   "gloss": "x 는 신용보증 결정 사실을 알리는 통지"
+  },
+  {
+   "name": "보증관계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A29.P2",
+   "gloss": "x 는 신용보증에 따른 보증관계"
+  },
+  {
+   "name": "주된채권채무관계성립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A29.P2",
+   "gloss": "c 는 대학생 i 과 채권자 간에 성립한 주된 채권채무관계, i 는 대학생"
+  },
+  {
+   "name": "통지기간내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010909.A29.P3",
+   "phrase": "60일 이내",
+   "gloss": "사건 a 로부터 사건 e 까지 60일 이내"
+  },
+  {
+   "name": "신용보증대상대학생",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010909.A2.I5 대학생, L010909.A2.I4 신용보증",
+   "gloss": "x 는 신용보증을 받을 대학생"
+  },
+  {
+   "name": "통지받은채권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A30",
+   "gloss": "x 는 제29조제1항에 따라 신용보증 통지를 받은 채권자"
+  },
+  {
+   "name": "주된채무소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A30.I2",
+   "gloss": "사건 k 에서 주된 채무의 전부 또는 일부가 소멸함"
+  },
+  {
+   "name": "채무불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A30.I3",
+   "gloss": "채무자 y 가 채무 i 를 이행하지 아니함 (사건 k)"
+  },
+  {
+   "name": "보증채무영향우려사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A30.I5",
+   "gloss": "사건 k 가 보증채무에 영향을 미칠 우려가 있는 사유임"
+  },
+  {
+   "name": "변제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A460",
+   "gloss": "x 는 채무 y 의 변제"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "보증이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A35.P1",
+   "gloss": "x 가 보증채무 y 를 이행한 사건"
+  },
+  {
+   "name": "일시상환약정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A35.P2",
+   "gloss": "x 는 일시상환 또는 분할상환 약정을 체결한 채무자"
+  },
+  {
+   "name": "손해금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A35.P1",
+   "gloss": "e 는 x 에게 징수하는 손해금 (보증이행 금액에 대한)"
+  },
+  {
+   "name": "감면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A35.P2",
+   "gloss": "e 는 손해금 c 의 전부 또는 일부 감면"
+  },
+  {
+   "name": "징수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A35.P1",
+   "gloss": "e 는 징수 사건"
+  },
+  {
+   "name": "우수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A36",
+   "gloss": "x 의 학업성적이 우수하다"
+  },
+  {
+   "name": "장학금지원계정설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A36",
+   "gloss": "재단 x 가 장학금 지원계정 c 를 설치한다"
+  },
+  {
+   "name": "무상지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A36",
+   "gloss": "주체 x 가 대학생 y 에게 학자금을 무상으로 지급한다"
+  },
+  {
+   "name": "경제적어려움",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A36",
+   "gloss": "대학생 x 가 경제적으로 어렵다"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "일정금액",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "일정한 금액",
+   "src": "L010909.A37.P2",
+   "gloss": "일정한 금액이라는 불확정 수량"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011357.A2.I6",
+   "gloss": "x 는 공공기관 (공공기관의 운영에 관한 법률에 따른)"
+  },
+  {
+   "name": "보유주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A37.P1.I2",
+   "gloss": "c 는 x 가 보유한 주식 및 그 밖의 자산"
+  },
+  {
+   "name": "예수금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A37.P1.I3",
+   "gloss": "x 는 공공자금관리기금으로부터 받는 예수금"
+  },
+  {
+   "name": "위탁사업비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A37.P1.I4",
+   "gloss": "x 는 용도를 정하여 재단에 위탁한 학자금 관련 사업 비용"
+  },
+  {
+   "name": "출연기부재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A37.P1.I5",
+   "gloss": "x 는 법인·단체 또는 개인이 출연하거나 기부한 재산"
+  },
+  {
+   "name": "채권매각대금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A37.P1.I6",
+   "gloss": "x 는 제18조에 따른 채권의 매각 대금"
+  },
+  {
+   "name": "운용수익금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A37.P1.I7",
+   "gloss": "x 는 장학금계정의 운용 수익금"
+  },
+  {
+   "name": "그밖수입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A37.P1.I8",
+   "gloss": "x 는 그 밖의 수입금"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "미성년자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "법정대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 y 의 법정대리인 (친권자·후견인 등 법률이 정한 대리인)"
+  },
+  {
+   "name": "대학생인미성년자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010909.A49_2",
+   "gloss": "x 는 대학생이면서 미성년자인 사람",
+   "params": [
+    "x"
+   ],
+   "def": "대학생(x) ∧ 미성년자(x)"
+  },
+  {
+   "name": "민법제5조동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 의 행위 i 에 법정대리인의 동의가 필요하다 (민법 제5조 제1항)"
+  },
+  {
+   "name": "대출사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A49_2",
+   "gloss": "c 는 대출 사실에 관한 내용이다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010909.A49_2",
+   "phrase": "필요하다고 인정하면",
+   "gloss": "재단 b 가 사건 e 에 관하여 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "지도감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_6",
+   "gloss": "x 가 대상 업무 y 를 지도ㆍ감독하는 상태"
+  },
+  {
+   "name": "학자금지원업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A49_6",
+   "gloss": "x 는 재단의 학자금 지원 업무"
+  },
+  {
+   "name": "개선명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_6",
+   "gloss": "c 는 학자금 지원 업무 y 의 개선에 필요한 명령"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "재단출입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_7.P1",
+   "gloss": "x 가 사건 e 로 재단에 출입하여 검사하게 함 (인자: 사건, 교육부장관)"
+  },
+  {
+   "name": "자료제출명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_7.P1",
+   "gloss": "e 는 교육부장관이 재단에 필요한 자료의 제출을 명하는 행위"
+  },
+  {
+   "name": "위법부당사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_7.P2",
+   "gloss": "k 는 검사 결과 위법하거나 부당한 사항"
+  },
+  {
+   "name": "시정명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_7.P2",
+   "gloss": "e 는 교육부장관이 재단에 시정을 명하는 행위"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_7.P2",
+   "gloss": "e 는 교육부장관이 재단에 대해 그 밖에 필요한 조치를 하는 행위"
+  },
+  {
+   "name": "구상채권등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A49_8",
+   "gloss": "x 는 구상채권 또는 기한의 이익이 상실된 일반 상환 학자금대출 채권 (이 조의 약칭)"
+  },
+  {
+   "name": "회수관리필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010909.A49_8",
+   "phrase": "효율적인 회수와 관리를 위하여 필요한 경우",
+   "gloss": "x 를 회수·관리하기 위해 필요한 경우인지 (불확정)"
+  },
+  {
+   "name": "재단의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_8",
+   "gloss": "이사회 e 가 의결을 거쳤음"
+  },
+  {
+   "name": "재단이사회의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_8",
+   "gloss": "사건 e 가 재단 이사회의 의결이다"
+  },
+  {
+   "name": "한국자산관리공사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000533",
+   "see": "L000533",
+   "gloss": "x 는 한국자산관리공사 또는 그 출자 법인"
+  },
+  {
+   "name": "매각",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A49_8",
+   "gloss": "사건 e 로 개체 x 가 y 에게 구상채권등 c 를 매각함"
+  },
+  {
+   "name": "배우자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 배우자"
+  },
+  {
+   "name": "지원대상선정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_6.P1",
+   "gloss": "x 는 재단이 16조1항6·7호 사업의 지원 대상자를 선정하는 행위자"
+  },
+  {
+   "name": "경제여건고려",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_6.P1",
+   "gloss": "x 가 신청 대학생 i 와 그 부모·배우자의 경제적 여건 등을 고려함"
+  },
+  {
+   "name": "신청대학생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_6.P1",
+   "gloss": "x 는 지원을 신청한 대학생"
+  },
+  {
+   "name": "부모또는배우자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_6.P1",
+   "gloss": "y 는 대학생 i 의 부모 또는 배우자"
+  },
+  {
+   "name": "재단명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A52",
+   "gloss": "한국장학재단이라는 명칭"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A52",
+   "gloss": "x 가 명칭 n 을 사용하는 행위"
+  },
+  {
+   "name": "재단임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A55",
+   "gloss": "x 는 한국장학재단의 임직원"
+  },
+  {
+   "name": "형법벌칙적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A55",
+   "gloss": "x 에 대해 형법 제129조부터 제132조까지의 벌칙을 적용하는 상황"
+  },
+  {
+   "name": "공무원의제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A55",
+   "gloss": "x 는 형법 벌칙 적용 시 공무원으로 본다"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "보증료받다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A31.P1",
+   "gloss": "재단 x 가 보증을 받은 자 y 로부터 보증료 c 를 받는다"
+  },
+  {
+   "name": "추가보증료받다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A31.P2",
+   "gloss": "재단 x 가 대학생 y 로부터 추가보증료 c 를 받는다"
+  },
+  {
+   "name": "보증계정운용상황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A31.P1",
+   "gloss": "x 는 보증계정의 운용 상황"
+  },
+  {
+   "name": "신용보증금액",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L010909.A31.P1",
+   "gloss": "x 는 신용보증한 금액 (원)"
+  },
+  {
+   "name": "보증료상한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A31.P1",
+   "gloss": "c 는 신용보증 금액 y 의 100분의 5 를 초과하지 않는 보증료 한도"
+  },
+  {
+   "name": "추가보증료연이율상한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A31.P2",
+   "gloss": "c 는 미이행 금액 y 에 대한 연이율 1천분의 25 를 초과하지 않는 추가보증료 한도"
+  },
+  {
+   "name": "보증채무미이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A31.P2",
+   "gloss": "대학생 x 가 기한 내에 채무 y 를 이행하지 아니함"
+  },
+  {
+   "name": "보증채무이행책임해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A31.P2",
+   "gloss": "x 의 보증채무 이행책임이 해제되지 아니함"
+  },
+  {
+   "name": "대통령령보증료",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보증료 받는 바에 관한 사항",
+   "src": "L010909.A31.P1"
+  },
+  {
+   "name": "대통령령추가보증료",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "추가보증료 받는 바에 관한 사항",
+   "src": "L010909.A31.P2"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "보험료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험료"
+  },
+  {
+   "name": "학자금지원대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50.P1",
+   "gloss": "x 는 학자금 지원(제16조제1항제5호 포함)을 받으려는 사람"
+  },
+  {
+   "name": "입학금무상사업",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010909.A50.P1",
+   "phrase": "교육부장관이 정하는 입학금 지원 목적의 학자금 무상지급 사업"
+  },
+  {
+   "name": "대학",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50.P1",
+   "gloss": "x 는 대학"
+  },
+  {
+   "name": "제출받다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A50.P2",
+   "gloss": "사건 e 에서 x 가 y 로부터 서면 c 를 제출받는다"
+  },
+  {
+   "name": "동의서면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50.P2",
+   "gloss": "x 는 제공 동의를 담은 서면"
+  },
+  {
+   "name": "제공동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50.P2",
+   "gloss": "사건 e 의 내용 c 에 대해 y 가 자료·정보 제공에 동의한다"
+  },
+  {
+   "name": "자료정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50.P2.I1",
+   "gloss": "c 는 제2항 각 호의 자료 또는 정보 항목 i"
+  },
+  {
+   "name": "금융정보",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010909.A50.P2.I12",
+   "params": [
+    "c"
+   ],
+   "def": "∃ b. 금융자산(b) ∧ 금융거래내용(c,b) ∧ 예금평균잔액(c) ∨ 대통령령자료(c)"
+  },
+  {
+   "name": "신용정보",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010909.A50.P2.I13",
+   "params": [
+    "c"
+   ],
+   "def": "신용정보법제2조제1호신용정보(c) ∧ (채무액(c) ∨ 대통령령자료(c))"
+  },
+  {
+   "name": "보험정보",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010909.A50.P2.I14",
+   "params": [
+    "c"
+   ],
+   "def": "보험업법제4조제1항보험가입(c) ∧ (보험료납부(c) ∨ 대통령령자료(c))"
+  },
+  {
+   "name": "신청방법절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A50.P3",
+   "instrument": "대통령령",
+   "what": "학자금 지원 신청의 방법·절차 및 제2항 동의의 방법·절차 등 필요 사항"
+  },
+  {
+   "name": "지원받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P1",
+   "gloss": "x 가 학자금 지원 e 를 받고 있거나 받으려 한다"
+  },
+  {
+   "name": "재산평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P1",
+   "gloss": "사건 a 는 지원 대상자 x 의 재산 평가를 목적으로 한다"
+  },
+  {
+   "name": "명의인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P2",
+   "gloss": "y 는 금융정보등 i 의 명의인이다"
+  },
+  {
+   "name": "금융정보등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_3.P1",
+   "gloss": "i 는 금융정보·신용정보 또는 보험정보(금융정보등)이다"
+  },
+  {
+   "name": "제출동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P1",
+   "gloss": "사람 x 와 그 부모 또는 배우자 y 가 제50조제2항에 따라 제출한 동의 서면"
+  },
+  {
+   "name": "제공요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P1",
+   "gloss": "사건 e 는 금융회사등의 장 b 에게 금융정보등 i 의 제공을 요청한다"
+  },
+  {
+   "name": "동의명의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P3",
+   "gloss": "명의인 y 가 금융정보등 i 의 제공에 동의하였다"
+  },
+  {
+   "name": "통지불능사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_3.P3",
+   "gloss": "명의인의 동의가 있는 경우 통보를 하지 아니할 수 있는 사정"
+  },
+  {
+   "name": "제공사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P3",
+   "gloss": "금융정보등 i 가 제공되었다는 사실"
+  },
+  {
+   "name": "정보통신망",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010909.A50_3.P4",
+   "see": "L000030.A2.P1.I1",
+   "gloss": "정보통신망 이용촉진 및 정보보호 등에 관한 법률의 정보통신망"
+  },
+  {
+   "name": "불가피",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010909.A50_3.P4",
+   "phrase": "정보통신망의 손상 등 불가피한 경우",
+   "gloss": "정보통신망 손상 등 불가피한 사정"
+  },
+  {
+   "name": "목적외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P5",
+   "gloss": "사람 x 가 금융정보등 i 를 이 법에서 정한 목적 외 용도로 사용하거나 제공·누설"
+  },
+  {
+   "name": "위임자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_3.P5",
+   "gloss": "x 는 제51조에 따라 권한을 위임 또는 위탁받았거나 받았던 자"
+  },
+  {
+   "name": "종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_3.P5",
+   "gloss": "x 는 제1항 및 제2항 업무에 종사하거나 종사하였던 사람"
+  },
+  {
+   "name": "제공금지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_3.P5",
+   "gloss": "x 가 i 를 다른 사람 또는 기관에 제공하거나 누설하는 행위"
+  },
+  {
+   "name": "하위법령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A50_3.P6",
+   "instrument": "대통령령",
+   "what": "금융정보등의 제공요청 및 제공 등에 필요한 사항"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "중복지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_5.P1",
+   "gloss": "x 는 학자금 중복 지원 (대학생 학자금대출·무상지급이 다른 학자금 지원과 중복하여 제공되는 것)"
+  },
+  {
+   "name": "중복방지조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 i 의 중복 제공을 막는 필요한 조치를 함"
+  },
+  {
+   "name": "중복판단기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "교육부장관이 정하는 바",
+   "what": "학자금 중복 지원의 기준 및 예외 처리",
+   "src": "L010909.A50_5.P1"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_5.P2",
+   "gloss": "x 는 학자금 지원 현황에 관한 자료"
+  },
+  {
+   "name": "전자시스템",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ r. 재단(r) ∧ 중복방지시스템(x,r)",
+   "src": "L010909.A50_5.P2"
+  },
+  {
+   "name": "중복방지시스템",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P2",
+   "gloss": "x 는 y 가 학자금 중복 지원을 방지하기 위하여 관리·운영하는 시스템"
+  },
+  {
+   "name": "요청받은기관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P2",
+   "gloss": "y 는 사건 e 의 요청을 받은 기관"
+  },
+  {
+   "name": "특별한사정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사정이 없으면",
+   "src": "L010909.A50_5.P2"
+  },
+  {
+   "name": "자료제출면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P2",
+   "gloss": "사건 e 는 학자금 지원기관 y 에 대해 자료 제출 의무의 전부 또는 일부를 면제함"
+  },
+  {
+   "name": "면제기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "학자금 지원기관의 설립 유형·지원 목적 등 면제 기준 및 절차",
+   "src": "L010909.A50_5.P2"
+  },
+  {
+   "name": "자료제출기관",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제2항 각 호의 기관 (그 밖에 대통령령으로 정하는 기관 또는 단체 포함)",
+   "src": "L010909.A50_5.P2.I8"
+  },
+  {
+   "name": "사용료면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P3",
+   "gloss": "사건 e 는 자료 제출에 대한 사용료·수수료 등을 면제함"
+  },
+  {
+   "name": "목적외이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P4",
+   "gloss": "사건 e 에서 행위자 x 가 제출받은 자료 t 를 학자금대출·무상지급 목적 외로 이용함"
+  },
+  {
+   "name": "제공누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P4",
+   "gloss": "사건 e 에서 행위자 x 가 제출받은 자료 t 를 다른 사람 또는 기관에 제공하거나 누설함"
+  },
+  {
+   "name": "자료종류기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제2항에 따라 요청할 수 있는 자료의 종류·내용",
+   "src": "L010909.A50_5.P5"
+  },
+  {
+   "name": "중복방지협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P6",
+   "gloss": "사건 e 에서 행위자 x 가 다른 기관의 학자금 지원내역을 사전에 확인하는 등 중복 방지 조치를 함"
+  },
+  {
+   "name": "이행명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P6",
+   "gloss": "사건 e 는 교육부장관이 기관 y 에 중복방지협조 의무의 이행을 명하는 행위"
+  },
+  {
+   "name": "해태",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "게을리하는",
+   "src": "L010909.A50_5.P6"
+  },
+  {
+   "name": "초과지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_5.P7",
+   "gloss": "x 는 학자금 범위를 초과하여 지원받은 대학생·대학원생·학부모"
+  },
+  {
+   "name": "초과금액반환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P7",
+   "gloss": "사건 e 는 학자금 초과금액을 반환받는 행위"
+  },
+  {
+   "name": "반환의무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P7",
+   "gloss": "사건 e 는 초과금액 반환(학자금 대출 상환 포함) 의무를 부과하는 행위"
+  },
+  {
+   "name": "자료제출협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A50_5.P8",
+   "gloss": "사건 e 는 법인 y 에 학자금 지원 현황 자료 제출 협조를 요청하는 행위"
+  },
+  {
+   "name": "학자금지원법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A50_5.P8",
+   "gloss": "x 는 상사법인·민사법인·특례법 법인·외국법인 중 소속 직원 또는 그 자녀에게 학자금 지원을 하는 법인"
+  },
+  {
+   "name": "목적선언",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A1",
+   "gloss": "x 는 이 법이 목적으로 선언한 바를 담은 조문 또는 법적 취지"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A1",
+   "gloss": "사건 e 에서 행위자 x 가 개체 y 를 설립한다"
+  },
+  {
+   "name": "임원",
+   "arity": 2,
+   "kind": "def",
+   "src": "L010513.A9.P2",
+   "gloss": "x 는 법인 y 의 임원 (이사 또는 감사)",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "이사(x,y) ∨ 감사(x,y)"
+  },
+  {
+   "name": "이사장임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A9.P2",
+   "gloss": "사건 e 에서 x 가 y 를 이사장으로 임명함"
+  },
+  {
+   "name": "제청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A9.P2",
+   "gloss": "사건 e 에서 x 가 y 를 임명하도록 제청함"
+  },
+  {
+   "name": "복수추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A9.P2",
+   "gloss": "임원추천위원회 x 가 후보 y 를 복수로 추천함"
+  },
+  {
+   "name": "비상임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A9.P5",
+   "gloss": "x 는 비상임 임원"
+  },
+  {
+   "name": "보수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A9.P5",
+   "gloss": "x 는 임원에게 지급되는 보수"
+  },
+  {
+   "name": "실비변상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A9.P5",
+   "gloss": "사건 e 에서 x 가 y 에게 실비를 변상함"
+  },
+  {
+   "name": "연임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A9.P4",
+   "gloss": "사건 e 에서 x 가 임기 만료 후 다시 임명됨"
+  },
+  {
+   "name": "임기",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010909.A9.P4",
+   "gloss": "x 가 y 직위로 재임하는 기간 z"
+  },
+  {
+   "name": "임기만료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A9.P4",
+   "gloss": "x 의 임기가 만료됨"
+  },
+  {
+   "name": "공공기관운영법",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375",
+   "see": "L010375",
+   "gloss": "x 는 공공기관의 운영에 관한 법률"
+  },
+  {
+   "name": "임원추천위원회",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010375.A29",
+   "see": "L010375.A29",
+   "gloss": "x 는 재단 y 에 두는 임원추천위원회"
+  },
+  {
+   "name": "3명이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A9.P5",
+   "gloss": "x 는 3명 이내의 이사 집합"
+  },
+  {
+   "name": "1명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A9.P1",
+   "gloss": "x 는 1명의 감사 집합"
+  },
+  {
+   "name": "15명이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A9.P1",
+   "gloss": "x 는 15명 이내의 이사 집합"
+  },
+  {
+   "name": "이사장제외",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A9.P3",
+   "gloss": "x 가 재단 y 의 임원 중 이사장을 제외한 임원임"
+  },
+  {
+   "name": "추천요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_5.P1",
+   "gloss": "사건 e 로 재단 x 가 고등교육기관장 y 에게 학자금 지원 대상자 추천을 요청함"
+  },
+  {
+   "name": "고등교육기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010909.A49_5.P1",
+   "gloss": "x 는 고등교육기관의 장"
+  },
+  {
+   "name": "추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_5.P2",
+   "gloss": "사건 e 로 x 가 대학생 y 를 학자금 지원 대상자로 추천함"
+  },
+  {
+   "name": "경제여건성적고려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010909.A49_5.P2",
+   "phrase": "경제적 여건, 성적 등을 고려하여"
+  },
+  {
+   "name": "추천받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_5.P3",
+   "gloss": "대학생 y 가 고등교육기관장 x 로부터 추천받음"
+  },
+  {
+   "name": "원리금상환성실이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_5.P3",
+   "gloss": "대학생 y 가 학자금대출 원리금 상환을 성실히 이행함"
+  },
+  {
+   "name": "지도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010909.A49_5.P3",
+   "gloss": "사건 e 로 x 가 y 에게 원리금 상환 성실 이행을 지도함"
+  },
+  {
+   "name": "추천기준대상정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010909.A49_5.P4",
+   "instrument": "교육부장관",
+   "what": "학자금 지원 대상자 추천의 기준, 대상 등에 관하여 필요한 사항"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "∃ e. 사업(e) ∧ 행위자(e,x)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "목적 선언 및 사업 열거; 각 호는 사업 종류를 정의",
+   "id": "A16.N1",
+   "src": "L010909.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ y. 교육부장관(y) ∧ 승인(e,y) ∧ 행위자(e,x)",
+   "act": "∃ f. 수익사업(f) ∧ 행위자(f,x) ∧ 설립목적(f)",
+   "tgt": "수익사업",
+   "tgt_class": "act",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "제1항 사업 외의 수익사업; 교육부장관 승인이 전제 조건",
+   "id": "A16.N2",
+   "src": "L010909.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "재단(x) ∧ 이사(y) ∨ 직원(y)",
+   "act": "∃ e. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y) ∧ 행위권한(y,재판상행위) ∨ 행위권한(y,재판외행위)",
+   "tgt": "대리인",
+   "tgt_class": "body",
+   "obj": "재단업무",
+   "obj_class": "act",
+   "note": "주체 이사장 및 재단 구성은 정의어 미확정, 이사 와 직원 선택지 포함",
+   "id": "A10_2.N1",
+   "src": "L010909.A10_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "i"
+   ],
+   "subject": "정부(x)",
+   "cond": "재단(y) ∧ 예산(i)",
+   "act": "∃ e. 예산편성(e,x,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "예산",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "N1 은 예산 편성과 출연금 교부를 묶은 허용 규범. 교부 행위는 별도 사건으로 아래 act 에 포함하지 않음",
+   "id": "A17.N1",
+   "src": "L010909.A17.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "(국가(x) ∨ 지방자치단체(x))",
+   "cond": "재산(i) ∧ (국유재산(i) ∨ 공유재산(i)) ∧ 재단설립운영필요(x,i)",
+   "act": "∃ e. 무상대부(e) ∧ 행위자(e,x) ∧ 상대방(e,재단) ∧ 대상(e,i)",
+   "exempt": "⊥",
+   "tgt": "재산",
+   "tgt_class": "right",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "「국유재산법」·「공유재산 및 물품 관리법」 적용 배제(overrides); 사용ㆍ수익 행위(사용수익)도 같은 권한으로 포함; 주체 국가·지방자치단체 중 누가 하는지 원문상 선택(any_of) 불명확",
+   "id": "A19.N1",
+   "src": "L010909.A19.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "사업연도(d,x) ∧ 사업별(d)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,교육부장관) ∧ 대상(e,d) ∧ 사업계획서및예산서(d) ∧ 작성(e,d) ∧ 제출방법(e)",
+   "tgt": "사업계획서 및 예산서",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "대통령령 위임 절차(제출방법)를 포함하며, 사업계획서와 예산서를 각 사업별로 작성하여 제출",
+   "id": "A21.N1",
+   "src": "L010909.A21"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ e. 변경(e) ∧ 행위자(e,x)",
+   "act": "⊤",
+   "tgt": "사업계획서 및 예산서 변경",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "변경한 때에도 N1 과 같은 제출 의무가 적용됨을 선언하는 슬롯",
+   "id": "A21.N2",
+   "src": "L010909.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "d",
+    "g",
+    "p"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단설립사업연도(p)",
+   "act": "⊤",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "note": "병렬 1/2: 작성·회계감사·제출 절을 포함하는 선언 항. 의무 내용은 N2 가 담당",
+   "id": "A22.N1",
+   "src": "L010909.A22"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "g",
+    "p",
+    "e1",
+    "e2",
+    "e3",
+    "e4"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단설립사업연도(p) ∧ 결산서(d) ∧ 계정(g)",
+   "act": "∃ e1 e2 e3 e4. 작성(e1,x,d,g) ∧ 행위자(e1,x) ∧ 회계감사받다(e2,x,d) ∧ 행위자(e2,x) ∧ 제출(e3,x,d) ∧ 행위자(e3,x) ∧ 제출기한(e3,p) ∧ 승인받다(e4,x,d) ∧ 행위자(e4,x) ∧ 확정(e4,d) ∧ 결산(d)",
+   "tgt": "결산",
+   "tgt_class": "record",
+   "obj": "결산",
+   "obj_class": "record",
+   "note": "병렬 2/2 의 '그 승인을 받아 결산을 확정하여야 한다' 는 승인받다·확정 사건으로 표현. 회계감사 주체 공인회계사또는회계법인(x2) 의 결속은 암묵적으로 둠",
+   "id": "A22.N2",
+   "src": "L010909.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "재단(x)",
+   "cond": "계정(c) ∧ 관리(x,c) ∧ 있음(c)",
+   "act": "∃ f. 여유자금(f) ∧ 운용(x,f) ∧ (예치(f) ∨ (∃ b. (국채지방채(b) ∨ 지급보증채권(b)) ∧ 매입(x,b)) ∨ (∃ m. 운용방법(m) ∧ 운용(x,f,m)))",
+   "tgt": "여유자금",
+   "tgt_class": "money",
+   "obj": "계정",
+   "obj_class": "record",
+   "note": "세 방법은 열거된 선택지이며 각 방법 자체는 별도 원자로 분해됨",
+   "id": "A23_2.N1",
+   "src": "L010909.A23_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "재단(x)",
+   "cond": "학자금대출(i) ∧ 받음(y,i) ∧ 상환곤란사유(k,y) ∧ 학자금상환곤란(k,i)",
+   "act": "∃ e. 상환기한연장(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "상환기한",
+   "tgt_class": "record",
+   "obj": "학자금대출",
+   "obj_class": "money",
+   "note": "'상환곤란사유' 는 대통령령 위임, 학자금상환곤란은 open texture",
+   "id": "A24_10.N1",
+   "src": "L010909.A24_10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "재단(x)",
+   "cond": "학자금대출(i) ∧ 사망또는심신장애(y,i)",
+   "act": "∃ e. 상환면제(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "학자금 상환",
+   "tgt_class": "money",
+   "obj": "학자금대출",
+   "obj_class": "money",
+   "note": "면제 범위(전부 또는 일부)와 방식은 대통령령 위임",
+   "id": "A24_10.N2",
+   "src": "L010909.A24_10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "학자금대출(i) ∧ 병역복무(x,y)",
+   "act": "∃ e. 복무기간이자면제(e,y) ∧ 행위자(e,재단) ∧ 대상(e,i)",
+   "tgt": "학자금대출 이자",
+   "tgt_class": "money",
+   "obj": "학자금대출",
+   "obj_class": "money",
+   "note": "복무 유형 세 가지는 병역법 참조 (선택)",
+   "id": "A24_10.N3",
+   "src": "L010909.A24_10.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "채권(x)",
+   "cond": "일반상환학자금대출채권(x) ∧ 미행사(x,y) ∧ 기간(y)",
+   "act": "소멸시효완성(x)",
+   "tgt": "채권",
+   "tgt_class": "right",
+   "obj": "소멸시효",
+   "obj_class": "rule",
+   "note": "10년 기간 명시",
+   "id": "A24_10.N4",
+   "src": "L010909.A24_10.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "학자금대출(i) ∧ 납부기한경과(i,y) ∧ 채무자(y,i)",
+   "act": "∃ e c. 지연배상금징수(e,c,i) ∧ 행위자(e,x) ∧ 지연배상금(c)",
+   "exempt": "⊥",
+   "tgt": "지연배상금",
+   "tgt_class": "money",
+   "obj": "대출 원리금",
+   "obj_class": "money",
+   "note": "연이율 100분의 12 상한; 단서: 기한이익상실 시 전액 징수 가능",
+   "id": "A24_10.N5",
+   "src": "L010909.A24_10.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "기한이익상실(y,i) ∧ 채무자(y,i)",
+   "act": "∃ e. 지연배상금감면(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지연배상금",
+   "tgt_class": "money",
+   "obj": "대출 원리금",
+   "obj_class": "money",
+   "id": "A24_10.N6",
+   "src": "L010909.A24_10.P6"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "취업후상환학자금상환사항(x)",
+   "tgt": "취업 후 상환 학자금대출금",
+   "tgt_class": "money",
+   "obj": "취업 후 상환 학자금대출",
+   "obj_class": "money",
+   "note": "법률 위임 — 실제 내용은 별도 법률",
+   "id": "A24_10.N7",
+   "src": "L010909.A24_10.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "이법적용대상(x)",
+   "cond": "취업후상환대출(i)",
+   "act": "∃ e. 장기균형유지(e,i) ∧ 대상(e,i)",
+   "tgt": "대출계정",
+   "tgt_class": "record",
+   "obj": "대출계정",
+   "obj_class": "record",
+   "note": "주체 x 는 규모·상환계획을 정하는 자로 원문 명시 없음; subject 는 암묵",
+   "id": "A24_11.N1",
+   "src": "L010909.A24_11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "대출계정(k)",
+   "act": "∃ e. 수지계산(e,x,k) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 삼년주기(e,e) ∧ 대통령령위임(e)",
+   "tgt": "수지",
+   "tgt_class": "money",
+   "obj": "대출계정",
+   "obj_class": "record",
+   "id": "A24_11.N2",
+   "src": "L010909.A24_11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 계획수립(e,x,p) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 계획내용(p,p)",
+   "tgt": "운영 계획",
+   "tgt_class": "record",
+   "obj": "취업후상환대출",
+   "obj_class": "record",
+   "alt": "⊥",
+   "id": "A24_11.N3",
+   "src": "L010909.A24_11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "보증계정(x)",
+   "cond": "⊤",
+   "act": "∀ c. 재원(x,c) ↔ (출연금(c) ∨ 보증료수입(c) ∨ 구상채권수입(c) ∨ 운용수익(c) ∨ 차입금(c) ∨ 조성자금(c))",
+   "tgt": "재원 자금",
+   "tgt_class": "money",
+   "obj": "보증계정",
+   "obj_class": "record",
+   "id": "A26.N1",
+   "src": "L010909.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "보증계정(c)",
+   "act": "∃ m. 출연(x,m,c)",
+   "tgt": "보증계정 출연금",
+   "tgt_class": "money",
+   "obj": "보증계정",
+   "obj_class": "record",
+   "note": "매 회계연도 예산의 범위 — 예산 제약은 ot 로 취급 필요",
+   "id": "A26.N2",
+   "src": "L010909.A26.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "i"
+   ],
+   "subject": "금융회사등(x)",
+   "cond": "신용보증대출금(i,c) ∧ 출연비율산출(x,i)",
+   "act": "∃ m. 출연(x,m,c)",
+   "tgt": "보증계정 출연금",
+   "tgt_class": "money",
+   "obj": "보증계정",
+   "obj_class": "record",
+   "note": "연 1천분의 3 초과 불가 — 비율 상한은 출연비율산출 위임 대상으로 둠",
+   "id": "A26.N3",
+   "src": "L010909.A26.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "재단(e)",
+   "cond": "⊤",
+   "act": "∃ e c. 설치(e) ∧ 행위자(e,재단) ∧ 대상(e,c) ∧ 보증계정(c) ∧ 목적(e,c) ∧ 신용보증행위(c)",
+   "tgt": "학자금대출 신용보증계정",
+   "tgt_class": "record",
+   "obj": "학자금대출 신용보증계정",
+   "obj_class": "body",
+   "note": "선언적 규정. 목적 조건(금융회사등 대출에 대한 신용보증)은 신용보증행위 술어로 축약.",
+   "id": "A25.N1",
+   "src": "L010909.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보증계정(x)",
+   "cond": "⊤",
+   "act": "용도사용(x,y) ↔ (보증채무이행(y) ∨ 원리금상환(y) ∨ 운용관리경비(y) ∨ 건전성연구(y) ∨ 설치목적필요사항(y))",
+   "tgt": "용도",
+   "tgt_class": "record",
+   "obj": "보증계정",
+   "obj_class": "personal_data",
+   "note": "열거 용도 목록; 각 호는 별도 규범이 아닌 선언의 구성 요소",
+   "id": "A27.N1",
+   "src": "L010909.A27"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "대학생(y)",
+   "act": "∃ e. 정하다(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "대학생에 대한 보증 최고 한도",
+   "tgt_class": "measure",
+   "obj": "대학생",
+   "obj_class": "personal_data",
+   "note": "주체 재단 측 표현과 교육부장관 정함 관계는 원문상 명확하지 않음; 공고(인터넷 홈페이지 등) 행위 포함",
+   "id": "A28.N2",
+   "src": "L010909.A28.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "보증을받은자(x)",
+   "cond": "∃ h. 보증채무(h) ∧ 채권자(k,h) ∧ 보증채무불이행사유(k) ∧ 채권자(k,x)",
+   "act": "∃ e c. 이행청구(e) ∧ 행위자(e,k) ∧ 상대방(e,재단) ∧ 대상(e,c) ∧ 보증채무(c)",
+   "tgt": "보증채무의 이행",
+   "tgt_class": "proceeding",
+   "obj": "보증채무",
+   "obj_class": "right",
+   "id": "A32.N1",
+   "src": "L010909.A32.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ e. 이행청구(e) ∧ 상대방(e,x) ∧ 지체없이(a,e)",
+   "act": "∃ e c. 이행(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ (주채무(c) ∨ 종속채무(c)) ∧ 지체없이(e,a)",
+   "tgt": "주채무와 종속채무",
+   "tgt_class": "right",
+   "obj": "주채무",
+   "obj_class": "right",
+   "note": "종속채무의 범위는 대통령령 위임",
+   "id": "A32.N2",
+   "src": "L010909.A32.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "채권자(x,i)",
+   "cond": "보증채무이행(재단,i)",
+   "act": "∃ e. 송부(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,k)",
+   "tgt": "구상채권 행사 서류",
+   "tgt_class": "record",
+   "obj": "구상채권",
+   "obj_class": "right",
+   "note": "재단에 송부 및 적극 협조 의무; 협조 부분은 별도 행위로 보지 않고 동일 규범에 포함",
+   "id": "A33.N1",
+   "src": "L010909.A33.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "j"
+   ],
+   "subject": "재단(x)",
+   "cond": "보증채무이행(x,i) ∧ 주채무자(j,i) ∧ (주채무자재산충당후잔여가능성없음(j) ∨ 장래상환능력증가가능성(j) ∨ (구상채권회수필요(j)))",
+   "act": "∃ e. 구상채권행사유예(e) ∧ 행위자(e,x) ∧ 상대방(e,j)",
+   "tgt": "구상채권 행사",
+   "tgt_class": "act",
+   "obj": "구상채권",
+   "obj_class": "right",
+   "id": "A33.N2",
+   "src": "L010909.A33.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "재단(x)",
+   "cond": "취득(x,k) ∧ 구상채권(k) ∧ 구상채권보존불가피(k)",
+   "act": "담보물취득조치(k)",
+   "tgt": "담보물",
+   "tgt_class": "record",
+   "obj": "구상채권",
+   "obj_class": "right",
+   "id": "A33.N3",
+   "src": "L010909.A33.P3.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "재단(x)",
+   "cond": "취득(x,k) ∧ 구상채권(k) ∧ 구상채권행사실익없음(k)",
+   "act": "상각조치(k)",
+   "tgt": "구상채권",
+   "tgt_class": "right",
+   "obj": "구상채권",
+   "obj_class": "right",
+   "id": "A33.N4",
+   "src": "L010909.A33.P3.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "k"
+   ],
+   "subject": "⊤",
+   "cond": "구상채권(k) ∧ ¬행사(k,10년)",
+   "act": "구상채권소멸시효완성(k)",
+   "tgt": "구상채권",
+   "tgt_class": "right",
+   "obj": "구상채권",
+   "obj_class": "right",
+   "id": "A33.N5",
+   "src": "L010909.A33.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "재단(x)",
+   "cond": "구상채권(k) ∧ 상환대상(k)",
+   "act": "전환대출실시(k)",
+   "tgt": "전환대출",
+   "tgt_class": "right",
+   "obj": "구상채권",
+   "obj_class": "right",
+   "id": "A33.N6",
+   "src": "L010909.A33.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ y. 주채무자사망(y) ∨ 심신장애상환불능(y) ∧ 구상채무(c,y)",
+   "act": "∃ e. 면제(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "구상채무 상환",
+   "tgt_class": "money",
+   "obj": "구상채무",
+   "obj_class": "money",
+   "id": "A34.N1",
+   "src": "L010909.A34.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "재단(x)",
+   "cond": "대학생(i) ∧ 징집소집(i) ∨ 입영학자금곤란(i)",
+   "act": "∃ e c. 유예(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 대출이자(c,i)",
+   "tgt": "대출이자 납부",
+   "tgt_class": "money",
+   "obj": "학자금대출",
+   "obj_class": "money",
+   "note": "「병역법」 징집·소집 정의는 외부 정의 후보(L001622.A2.P1.I1·I2) 로 보류; 보증계정·금융회사등은 정의어",
+   "id": "A34.N2",
+   "src": "L010909.A34.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "장학금계정(x)",
+   "cond": "장학금계정용도(c,x)",
+   "act": "사용(x,c)",
+   "tgt": "용도",
+   "tgt_class": "record",
+   "obj": "장학금계정",
+   "obj_class": "money",
+   "note": "다음 각 호의 항목 c 에 대해 장학금계정은 그 용도로 사용한다 (선언)",
+   "id": "A38.N1",
+   "src": "L010909.A38.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "대학생(y) ∧ (생계급여수급(y) ∨ 의료급여수급(y) ∨ 다자녀가정(y) ∨ 대학생지원대상(y))",
+   "act": "∃ e c. 우선지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 학자금지원(c)",
+   "tgt": "대학생",
+   "tgt_class": "person",
+   "obj": "학자금 지원",
+   "obj_class": "money",
+   "note": "우선 지원 대상 범위는 조건 원자로 두고 위임 사항은 vocab 에 분리",
+   "id": "A49_4.N1",
+   "src": "L010909.A49_4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ s. 저소득층학생(s) ∧ 대상(a,s) ∧ 학자금지원(a) ∧ 행위자(a,x)",
+   "act": "∃ e c. 정보제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 제공정보(c,a)",
+   "tgt": "학자금 지원 자격·신청 방법 및 절차 정보",
+   "tgt_class": "record",
+   "obj": "학자금 지원",
+   "obj_class": "money",
+   "note": "상대방 '등'의 범위는 저소득층학생 위임에 의존; 조건 결속은 암묵적",
+   "id": "A49_4.N2",
+   "src": "L010909.A49_4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "업무(u) ∧ 자료제출요청(u)",
+   "act": "위탁(x,u,y) ∧ 보건복지부장관(y)",
+   "tgt": "업무",
+   "tgt_class": "proceeding",
+   "obj": "업무",
+   "obj_class": "proceeding",
+   "alt": "위임(x,u,y)",
+   "id": "A51.N1",
+   "src": "L010909.A51.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "업무(u) ∧ 소득인정액산정(u)",
+   "act": "위탁(x,u,y) ∧ 지방자치단체장(y)",
+   "tgt": "업무",
+   "tgt_class": "proceeding",
+   "obj": "업무",
+   "obj_class": "proceeding",
+   "id": "A51.N2",
+   "src": "L010909.A51.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "업무(u) ∧ 학자금정보제공(u)",
+   "act": "위탁(x,u,y) ∧ 지방자치단체장(y)",
+   "tgt": "업무",
+   "tgt_class": "proceeding",
+   "obj": "업무",
+   "obj_class": "proceeding",
+   "id": "A51.N3",
+   "src": "L010909.A51.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "재단(x)",
+   "cond": "학자금업무(u) ∧ 대통령령위임(u)",
+   "act": "∃ y. (금융회사등(y) ∨ 신용정보회사(y)) ∧ 위탁(x,u,y)",
+   "exempt": "신용정보회사(y) ∧ ¬ 허가업무(u,y)",
+   "tgt": "업무",
+   "tgt_class": "proceeding",
+   "obj": "업무",
+   "obj_class": "proceeding",
+   "id": "A51.N4",
+   "src": "L010909.A51.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u",
+    "a"
+   ],
+   "subject": "위탁받은자(x,u)",
+   "cond": "⊤",
+   "act": "∃ e. 재판상행위(u,e) ∧ 행위자(e,x)",
+   "exempt": "신용정보회사(x) ∧ ¬ 재판외행위(u,e)",
+   "tgt": "재단 행위",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "proceeding",
+   "note": "신용정보회사는 재판 외 행위만 가능; exempt 식은 재판상행위 제외 의미",
+   "id": "A51.N5",
+   "src": "L010909.A51.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "∃ z. 학자금지원받다(y,z) ∧ 자격확인필요(c,y)",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 서류자료(c)",
+   "tgt": "서류나 자료",
+   "tgt_class": "record",
+   "obj": "학자금 지원 자격 확인 자료",
+   "obj_class": "record",
+   "note": "N1 은 요구 권한과 질문 권한을 한 슬롯에 담은 문장; 질문 부분은 별도 norm 으로 분리하지 않음",
+   "id": "A50_4.N1",
+   "src": "L010909.A50_4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ i. 법인(y) ∨ 출연자(y,i) ∧ 출연금기부금지급(x,i) ∧ 명의지급희망(y,i)",
+   "act": "∃ e. 명의지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "학자금 무상지급",
+   "tgt_class": "act",
+   "obj": "명의지급",
+   "obj_class": "act",
+   "note": "명의 지급은 희망하는 출연자ㆍ기부자에 한해 허용되는 재량이다. 법인ㆍ단체 또는 개인 중 누구인지는 조건 안에서 결속이 원문에 명시되지 않아 y 를 공통으로 두었다.",
+   "id": "A53.N1",
+   "src": "L010909.A53.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "학자금범위(x)",
+   "cond": "대학생(x)",
+   "act": "∀ y. 등록금(y) ∨ 생활비(y) → 포함(x,y)",
+   "tgt": "학자금 범위",
+   "tgt_class": "rule",
+   "obj": "학자금",
+   "obj_class": "money",
+   "exempt": "∃ z. 학자금지원(z) ∧ 학업장려금등(z)",
+   "note": "단서: 제2조제1호나목 지원 범위는 중앙행정기관장이 정함(위임)",
+   "id": "A4.N1",
+   "src": "L010909.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "목적달성(a,c)",
+   "act": "∃ e s. 수립(e) ∧ 행위자(e,x) ∧ 내용(e,s) ∧ 시책(s) ∧ 학자금재원확충(s) ∧ 필요한(s) ∧ 실시(e)",
+   "tgt": "학자금 지원을 위한 재원 확충 등 필요한 시책",
+   "tgt_class": "measure",
+   "obj": "학자금 지원",
+   "obj_class": "measure",
+   "note": "수립·실시 두 행위를 한 규범의 연언으로 묶음; 목적은 제1조 참조",
+   "id": "A5.N1",
+   "src": "L010909.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "재단(x) ∧ 설립등기(e) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "act": "성립(x)",
+   "tgt": "설립등기",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "성립은 설립등기로써 발생 (수단 관계)",
+   "id": "A7.N1",
+   "src": "L010909.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "사람(x)",
+   "cond": "재단(r) ∧ 결격사유(x)",
+   "act": "임직원(x,r)",
+   "tgt": "임직원 지위",
+   "tgt_class": "body",
+   "obj": "재단의 임직원",
+   "obj_class": "body",
+   "note": "금지 대상은 임직원이 되는 것. 국가공무원법 제33조 각 호 내용은 외부 법령 정의어로 처리",
+   "id": "A11.N1",
+   "src": "L010909.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "사람(x)",
+   "cond": "재단(r) ∧ 임직원(x,r) ∧ 결격사유(x)",
+   "act": "퇴직(x,r)",
+   "tgt": "임직원 지위",
+   "tgt_class": "body",
+   "obj": "재단의 임직원",
+   "obj_class": "body",
+   "note": "당연퇴직: 결격사유 발생 시 별도 처분 없이 퇴직 효과 발생",
+   "id": "A11.N2",
+   "src": "L010909.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "직원(y)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "직원",
+   "obj_class": "body",
+   "exempt": "정관(z) ∧ ¬ 정관으로정하는바(y,z)",
+   "note": "임명 방식은 정관에 위임되어 있으므로 정관이 정하는 바에 따른다는 한정은 정관 위임 기호로 처리",
+   "id": "A13.N1",
+   "src": "L010909.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "사업연도(x) → ∃ y. 정부(y) ∧ 따른다(x,y)",
+   "tgt": "사업연도",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "선언적 규정: 재단의 사업연도가 정부의 회계연도에 따른다는 내용",
+   "id": "A15.N1",
+   "src": "L010909.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "g",
+    "s"
+   ],
+   "subject": "재단(x)",
+   "cond": "제16조사업(s) ∧ 기부금품(g)",
+   "act": "∃ e. 모집접수(e) ∧ 행위자(e,x) ∧ 대상(e,g) ∧ 내용(e,s)",
+   "tgt": "기부금품",
+   "tgt_class": "money",
+   "obj": "기부금",
+   "obj_class": "money",
+   "note": "기부 주체인 법인·단체·개인은 조건 '등으로부터'로 흡수; 사업 연결은 제16조 참조",
+   "id": "A20.N1",
+   "src": "L010909.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "재단(x)",
+   "cond": "기부금(g) ∧ ∃ e. 모집접수(e) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "act": "∃ e. 별도계정관리(e,g) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "tgt": "기부금",
+   "tgt_class": "money",
+   "obj": "기부금",
+   "obj_class": "money",
+   "note": "제1항에 따라 모집·접수한 기부금으로 한정",
+   "id": "A20.N2",
+   "src": "L010909.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "c"
+   ],
+   "subject": "재단(x)",
+   "cond": "계정(a) ∧ 관리(x,a) ∧ 결산(e) ∧ 이익금(c) ∧ 생김(c,e,a)",
+   "act": "적립(x,c,a)",
+   "tgt": "이익금 전액",
+   "tgt_class": "money",
+   "obj": "이익금",
+   "obj_class": "money",
+   "note": "'전액'은 전부 적립을 뜻함; 생김(c,e,a)은 결산 e 에서 계정 a 에 이익이 생김을 나타내는 암묵 술어",
+   "id": "A23.N1",
+   "src": "L010909.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "m"
+   ],
+   "subject": "재단(x)",
+   "cond": "결산(e) ∧ 손실금(k) ∧ 생김(k,e) ∧ 적립금(m)",
+   "act": "보전(x,k,m)",
+   "tgt": "손실금",
+   "tgt_class": "money",
+   "obj": "손실금",
+   "obj_class": "money",
+   "note": "병렬 1/2 — 제1항 적립금으로 보전하는 방법 규정",
+   "id": "A23.N2",
+   "src": "L010909.A23.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "m"
+   ],
+   "subject": "정부(x)",
+   "cond": "손실금(k) ∧ 적립금(m) ∧ 부족(m,k)",
+   "act": "정부보전(x,k)",
+   "tgt": "손실금",
+   "tgt_class": "money",
+   "obj": "손실금",
+   "obj_class": "money",
+   "note": "병렬 2/2 — 적립금으로 보전하고도 부족할 때 정부가 보전할 수 있음; 재단 보전이 전제",
+   "id": "A23.N3",
+   "src": "L010909.A23.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "b"
+   ],
+   "subject": "재단(x)",
+   "cond": "계정(c) ∧ 관리(x,c) ∧ 회계(b)",
+   "act": "계정별구분(x,c,b)",
+   "tgt": "회계",
+   "tgt_class": "record",
+   "obj": "회계",
+   "obj_class": "record",
+   "note": "처리 의 정의는 다른 법령 정의 후보이며 본 조문에서 회계 처리 의미로만 사용됨",
+   "id": "A24.N1",
+   "src": "L010909.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "대출계정(x)",
+   "cond": "⊤",
+   "act": "∃ c. 재원(c,x) ∧ 조성(c,x)",
+   "tgt": "재원",
+   "tgt_class": "record",
+   "obj": "대출계정",
+   "obj_class": "record",
+   "id": "A24_3.N1",
+   "src": "L010909.A24_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "예산범위(x,y)",
+   "act": "출연(x,y) ∧ 대출계정(y)",
+   "tgt": "금액",
+   "tgt_class": "money",
+   "obj": "대출계정",
+   "obj_class": "record",
+   "id": "A24_3.N2",
+   "src": "L010909.A24_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "재단(x)",
+   "cond": "기업어음증권(y) ∧ 발행(x,y)",
+   "act": "∃ e. 이사회의결(e,y) ∧ ∃ z. 승인(z,y)",
+   "tgt": "기업어음증권",
+   "tgt_class": "record",
+   "obj": "대출계정",
+   "obj_class": "record",
+   "id": "A24_3.N3",
+   "src": "L010909.A24_3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "재단(x)",
+   "cond": "신용보증대상대학생(i) ∧ 신용보증결정(a) ∧ 행위자(a,x)",
+   "act": "∃ e1 c1. 통지(e1) ∧ 행위자(e1,x) ∧ 상대방(e1,i) ∧ 내용(e1,c1) ∧ 신용보증결정(c1) ∧ ∃ e2 c2. 통지(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 내용(e2,c2) ∧ 신용보증결정(c2)",
+   "tgt": "신용보증 결정 사실",
+   "tgt_class": "record",
+   "obj": "신용보증",
+   "obj_class": "act",
+   "note": "y 는 채권자가 될 자 (∀ 또는 ∃ 로 묶이지 않은 개체; 실제 기호화 시 ∀ y 로 보정 필요)",
+   "id": "A29.N1",
+   "src": "L010909.A29.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "보증관계(x)",
+   "cond": "신용보증대상대학생(i) ∧ 주된채권채무관계성립(c,i)",
+   "act": "성립(x)",
+   "tgt": "보증관계",
+   "tgt_class": "rule",
+   "obj": "보증관계",
+   "obj_class": "rule",
+   "note": "성립은 조건 충족 시 자동 효과로 선언적 기술",
+   "id": "A29.N2",
+   "src": "L010909.A29.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "보증관계(x)",
+   "cond": "통지(e) ∧ 통지기간내(e,a) ∧ ¬ ∃ c. 주된채권채무관계성립(c,i)",
+   "act": "¬ 성립(x)",
+   "tgt": "보증관계",
+   "tgt_class": "rule",
+   "obj": "보증관계",
+   "obj_class": "rule",
+   "id": "A29.N3",
+   "src": "L010909.A29.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "통지받은채권자(x)",
+   "cond": "(주된채권채무관계성립(k,i) ∨ 주된채무소멸(k,i) ∨ 채무불이행(k,i) ∨ 기한이익상실(k,i) ∨ 보증채무영향우려사유(k,i)) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e c. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,재단) ∧ 내용(e,c) ∧ 대상(e,k) ∧ 지체없이(a,e)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "보증채무",
+   "obj_class": "right",
+   "note": "재단 상대방은 정의어 재단(A6.P1) 사용. 선택지 1~5호는 cond 의 선언자로 묶음. 사건 k 는 1~5호 중 하나의 사유 사건.",
+   "id": "A30.N1",
+   "src": "L010909.A30"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "채무자(y,z) ∧ 보증이행(x,z) ∧ 보증채무(z)",
+   "act": "∃ e. 징수(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,z) ∧ 연이율상한(e,20)",
+   "tgt": "손해금",
+   "tgt_class": "money",
+   "obj": "보증채무",
+   "obj_class": "money",
+   "note": "이행일부터 주채무자 변제일까지; 연 100분의 20 이하; 대상 금액은 보증이행 금액",
+   "id": "A35.N1",
+   "src": "L010909.A35.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "구상채무(y) ∧ 일시상환약정(y)",
+   "act": "∃ e. 감면(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "손해금",
+   "tgt_class": "money",
+   "obj": "구상채무",
+   "obj_class": "money",
+   "note": "손해금의 전부 또는 일부 감면 가능",
+   "id": "A35.N2",
+   "src": "L010909.A35.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "장학금계정(c) ∧ 장학금지원계정설치(재단,c)",
+   "tgt": "장학금 지원계정",
+   "tgt_class": "record",
+   "obj": "장학금계정",
+   "obj_class": "record",
+   "note": "목적 조항(무상지급 목적)을 포함한 설치 선언; 목적절은 우수·경제적어려움 술어로 별도 기술 가능",
+   "id": "A36.N1",
+   "src": "L010909.A36"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ r. 재원(r) → (재원조성(r,c) → 장학금계정(c))",
+   "tgt": "장학금계정",
+   "tgt_class": "record",
+   "obj": "장학금계정",
+   "obj_class": "record",
+   "note": "조성 재원 열거 선언",
+   "id": "A37.N1",
+   "src": "L010909.A37.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "정부(x)",
+   "cond": "예산범위(k) ∧ 일정금액(k)",
+   "act": "∃ e. 출연(e) ∧ 행위자(e,x) ∧ 대상(e,장학금계정) ∧ 내용(e,k)",
+   "tgt": "장학금계정",
+   "tgt_class": "money",
+   "obj": "장학금계정",
+   "obj_class": "money",
+   "note": "예산범위 안에서 일정 금액을 출연할 의무",
+   "id": "A37.N2",
+   "src": "L010909.A37.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "대학생인미성년자(x)",
+   "cond": "학자금대출(x,i)",
+   "act": "¬ 민법제5조동의(x,i)",
+   "tgt": "법정대리인의 동의",
+   "tgt_class": "right",
+   "obj": "대출",
+   "obj_class": "money",
+   "note": "민법 제5조 적용 배제에 따라 동의 필요가 발생하지 않음을 선언; 동의 자체가 아닌 필요 요건을 부정",
+   "id": "A49_2.N1",
+   "src": "L010909.A49_2"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "b",
+    "x",
+    "i",
+    "e",
+    "c"
+   ],
+   "subject": "재단(b)",
+   "cond": "학자금대출(x,i) ∧ 대학생인미성년자(x) ∧ 필요인정(b,e) ∧ 행위자(e,b)",
+   "act": "∃ y. 법정대리인(y,x) ∧ ∃ e c. 알림(e) ∧ 행위자(e,b) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 대출사실(c)",
+   "tgt": "대출사실",
+   "tgt_class": "record",
+   "obj": "학자금대출",
+   "obj_class": "money",
+   "note": "'이 경우' 는 N1 의 대출 상황을 가리킴; 알림은 재량적(may)",
+   "id": "A49_2.N2",
+   "src": "L010909.A49_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "재단(y) ∧ 학자금지원업무(y)",
+   "act": "∃ e. 지도감독(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "학자금 지원 업무",
+   "tgt_class": "proceeding",
+   "obj": "재단",
+   "obj_class": "body",
+   "alt": "∃ e. 개선명령(c,y) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "note": "두 번째 절(명령을 할 수 있다)은 같은 슬롯의 대안 권한으로 표현됨; 명령 발령 자체는 alt 에 기록",
+   "id": "A49_6.N1",
+   "src": "L010909.A49_6"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 재단출입(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 공무원(y)",
+   "tgt": "재단",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "출입·검사 또는 자료제출명령은 선택적(∨). 위 act 는 출입 부분만 표현",
+   "id": "A49_7.N1",
+   "src": "L010909.A49_7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "위법부당사항(k) ∧ 검사결과(k)",
+   "act": "∃ e. 시정명령(e) ∧ 행위자(e,x) ∧ 상대방(e,재단) ∨ ∃ e. 필요조치(e) ∧ 행위자(e,x)",
+   "tgt": "시정 명령",
+   "tgt_class": "measure",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "제1항 검사 결과로 한정된 조건; 상대방 재단은 상수 대신 존재 양화로 표현해야 하나 원문상 재단 고정",
+   "id": "A49_7.N2",
+   "src": "L010909.A49_7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "구상채권등(c) ∧ 회수관리필요(x,c) ∧ ∃ d. 재단이사회의결(d,x)",
+   "act": "∃ y. 한국자산관리공사(y) ∧ 매각(e,x,c) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "구상채권등",
+   "tgt_class": "right",
+   "obj": "구상채권등",
+   "obj_class": "right",
+   "note": "이사회 의결은 조건, 상대방은 자산관리공사 또는 그 출자 법인",
+   "id": "A49_8.N1",
+   "src": "L010909.A49_8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "지원대상선정(x) ∧ 신청대학생(i) ∧ 부모또는배우자(y,i)",
+   "act": "경제여건고려(x,i)",
+   "tgt": "신청 대학생과 그 부모·배우자의 경제적 여건",
+   "tgt_class": "personal_data",
+   "obj": "지원 대상자 선정",
+   "obj_class": "proceeding",
+   "note": "등 의 범위는 원문 미상",
+   "id": "A50_6.N1",
+   "src": "L010909.A50_6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "재단(x)",
+   "cond": "경제여건고려(x,i)",
+   "act": "준용규정(r,x)",
+   "tgt": "우선적 지원·추천·신청·자료 제출 요청",
+   "tgt_class": "act",
+   "obj": "제49조의4·제49조의5·제50조·제50조의2~제50조의4 규정",
+   "obj_class": "rule",
+   "note": "준용: 필요한 읽기 변경 원문 미명시",
+   "id": "A50_6.N2",
+   "src": "L010909.A50_6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "n"
+   ],
+   "subject": "¬ 재단(x)",
+   "cond": "재단명칭(n)",
+   "act": "명칭사용(x,n)",
+   "tgt": "한국장학재단이라는 명칭",
+   "tgt_class": "record",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "이 법에 따른 재단이 아닌 자 = ¬재단(x)",
+   "id": "A52.N1",
+   "src": "L010909.A52"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "재단(x)",
+   "cond": "보증계정운용상황(c) ∧ 보증을받다(y,x) ∧ 보증료상한(c,y)",
+   "act": "보증료받다(x,y,c) ∧ 대통령령보증료(x,y)",
+   "tgt": "보증료",
+   "tgt_class": "money",
+   "obj": "보증료",
+   "obj_class": "money",
+   "note": "보증계정 운용 상황 고려는 재량 판단 기준이며 대통령령 위임 포함",
+   "id": "A31.N1",
+   "src": "L010909.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "재단(x)",
+   "cond": "∃ z. 보증을받다(z,x) ∧ 보증채무미이행(z,y) ∧ ¬ 보증채무이행책임해제(z) ∧ 추가보증료연이율상한(c,y)",
+   "act": "추가보증료받다(x,y,c) ∧ 대통령령추가보증료(x,y)",
+   "tgt": "추가보증료",
+   "tgt_class": "money",
+   "obj": "추가보증료",
+   "obj_class": "money",
+   "note": "'보증을 받은 자'와 추가보증료 납부 대학생 y 의 동일성은 원문상 명시되지 않아 결속을 주석으로만 둠",
+   "id": "A31.N2",
+   "src": "L010909.A31.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "학자금지원대상(x)",
+   "cond": "⊤",
+   "act": "∃ e. 신청(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ (기관(y) ∧ (교육부장관(y) ∨ 재단(y)))",
+   "tgt": "학자금 지원 신청",
+   "tgt_class": "proceeding",
+   "obj": "학자금 지원",
+   "obj_class": "proceeding",
+   "exempt": "∃ y. 대학(y) ∧ 입학금무상사업(y)",
+   "alt": "∃ e. 신청(e,x) ∧ 행위자(e,x)",
+   "note": "단서는 대학이 신청할 수 있는 예외(규범의 면제가 아니라 신청 주체 확장으로 처리)",
+   "id": "A50.N1",
+   "src": "L010909.A50.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x)",
+   "cond": "∃ s. 신청(s,y) ∧ 학자금지원대상(y) ∧ 신청접수(x,s)",
+   "act": "∃ e. 제출받다(e,x,c) ∧ 동의서면(c) ∧ 제공동의(c,y) ∧ 자료정보(c,i)",
+   "tgt": "동의서면",
+   "tgt_class": "record",
+   "obj": "개인정보",
+   "obj_class": "personal_data",
+   "note": "동의 주체는 학자금 지원을 받으려는 사람과 그 부모 또는 배우자 (y 로 묶음, 관계 가족·배우자 생략)",
+   "id": "A50.N2",
+   "src": "L010909.A50.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x)",
+   "cond": "지원받다(e,x) ∧ 재산평가(e,x) ∧ 제출동의(x,y) ∧ 금융정보등(i)",
+   "act": "∃ e c. 제공요청(e,c) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "금융정보등 제공 요청",
+   "tgt_class": "proceeding",
+   "obj": "금융정보등",
+   "obj_class": "personal_data",
+   "note": "주체 x 가 교육부장관 또는 재단 중 하나로 열거됨; 의무가 아닌 권한",
+   "id": "A50_3.N1",
+   "src": "L010909.A50_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "∃ b. 금융회사등(b) ∧ 장(x,b)",
+   "cond": "제공요청(e,x) ∧ 금융정보등(i)",
+   "act": "∃ e. 제공(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "금융정보등",
+   "tgt_class": "personal_data",
+   "obj": "금융정보등",
+   "obj_class": "personal_data",
+   "note": "금융실명거래법 제4조제1항, 신용정보법 제32조제1항·제3항에 불구함",
+   "id": "A50_3.N2",
+   "src": "L010909.A50_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "∃ b. 금융회사등(b) ∧ 장(x,b)",
+   "cond": "제공(e,x) ∧ 금융정보등(i) ∧ 명의인(y,i)",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 제공사실(c,i)",
+   "exempt": "동의명의(y,i) ∧ ¬ 통지불능사유(i)",
+   "tgt": "제공사실",
+   "tgt_class": "record",
+   "obj": "금융정보등",
+   "obj_class": "personal_data",
+   "note": "명의인의 동의가 있는 경우 통보하지 아니할 수 있음 (exempt 로 처리)",
+   "id": "A50_3.N3",
+   "src": "L010909.A50_3.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x) ∨ ∃ b. 금융회사등(b) ∧ 장(x,b)",
+   "cond": "제공요청(e,x) ∨ 제공(e,x)",
+   "act": "∃ n. 정보통신망(n) ∧ 행위자(e,x) ∧ 대상(e,n)",
+   "exempt": "불가피(n)",
+   "tgt": "정보통신망",
+   "tgt_class": "act",
+   "obj": "금융정보등",
+   "obj_class": "personal_data",
+   "note": "정보통신망 손상 등 불가피한 경우 그러하지 아니함",
+   "id": "A50_3.N4",
+   "src": "L010909.A50_3.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "종사자(x) ∨ 위임자(x)",
+   "cond": "금융정보등(i) ∧ 종사자(x)",
+   "act": "∃ e. 목적외사용(e,x) ∨ 제공금지(e,x)",
+   "tgt": "금융정보등",
+   "tgt_class": "personal_data",
+   "obj": "금융정보등",
+   "obj_class": "personal_data",
+   "note": "이 법에서 정한 목적 외 사용·제공·누설 금지",
+   "id": "A50_3.N5",
+   "src": "L010909.A50_3.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x)",
+   "cond": "중복지원(i)",
+   "act": "∃ e. 중복방지조치(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "중복 제공",
+   "tgt_class": "act",
+   "obj": "학자금 대출·무상지급",
+   "obj_class": "money",
+   "note": "기준·예외는 중복판단기준으로 위임",
+   "id": "A50_5.N1",
+   "src": "L010909.A50_5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "t"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x)",
+   "cond": "자료(t) ∧ 자료제출기관(y)",
+   "act": "∃ e. 자료제출요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,t)",
+   "tgt": "자료 제출 요청",
+   "tgt_class": "proceeding",
+   "obj": "학자금 지원 현황 자료",
+   "obj_class": "record",
+   "note": "요청 대상 전자시스템 등록 요청도 포함",
+   "id": "A50_5.N2",
+   "src": "L010909.A50_5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "t"
+   ],
+   "subject": "요청받은기관(y,e)",
+   "cond": "자료제출요청(e) ∧ 자료(t)",
+   "act": "∃ f. 자료제출요청(f) ∧ 상대방(f,y) ∧ 내용(f,t)",
+   "tgt": "자료 제출·등록",
+   "tgt_class": "record",
+   "obj": "학자금 지원 현황 자료",
+   "obj_class": "record",
+   "exempt": "특별한사정(e)",
+   "note": "면제는 자료제출면제로 별도",
+   "id": "A50_5.N3",
+   "src": "L010909.A50_5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "t"
+   ],
+   "subject": "자료제출기관(x)",
+   "cond": "자료(t) ∧ 자료제출요청(e) ∧ 행위자(e,x)",
+   "act": "∃ f. 사용료면제(f) ∧ 행위자(f,x) ∧ 대상(f,t)",
+   "tgt": "사용료·수수료",
+   "tgt_class": "money",
+   "obj": "자료 제출",
+   "obj_class": "record",
+   "id": "A50_5.N4",
+   "src": "L010909.A50_5.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x) ∨ 자료제출기관(x)",
+   "cond": "자료(t)",
+   "act": "∃ e. (목적외이용(e,x,t) ∨ 제공누설(e,x,t))",
+   "tgt": "제출받은 자료",
+   "tgt_class": "record",
+   "obj": "학자금 지원 현황 자료",
+   "obj_class": "record",
+   "id": "A50_5.N5",
+   "src": "L010909.A50_5.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "자료제출기관(x)",
+   "cond": "⊤",
+   "act": "∃ f. 중복방지협조(f,x) ∧ 행위자(f,x)",
+   "tgt": "다른 기관의 지원내역 사전확인 등 조치",
+   "tgt_class": "act",
+   "obj": "학자금 중복 지원 방지",
+   "obj_class": "proceeding",
+   "id": "A50_5.N7",
+   "src": "L010909.A50_5.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "자료제출기관(y) ∧ 해태(y,e)",
+   "act": "∃ f. 이행명령(f) ∧ 행위자(f,x) ∧ 상대방(f,y)",
+   "tgt": "이행",
+   "tgt_class": "measure",
+   "obj": "중복방지협조 의무",
+   "obj_class": "measure",
+   "id": "A50_5.N8",
+   "src": "L010909.A50_5.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "t"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x)",
+   "cond": "초과지원(i) ∧ 대상(e,t)",
+   "act": "∃ e. 초과금액반환(e) ∧ 행위자(e,x) ∧ 대상(e,t)",
+   "tgt": "초과금액",
+   "tgt_class": "money",
+   "obj": "학자금 초과금액",
+   "obj_class": "money",
+   "note": "반환 방법은 대통령령으로 위임",
+   "id": "A50_5.N9",
+   "src": "L010909.A50_5.P7"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x)",
+   "cond": "초과지원(i) ∧ ¬반환(i)",
+   "act": "∃ e. 반환의무(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "반환 의무",
+   "tgt_class": "right",
+   "obj": "학자금 초과금액",
+   "obj_class": "money",
+   "id": "A50_5.N10",
+   "src": "L010909.A50_5.P7"
+  },
+  {
+   "slot": "N11",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "교육부장관(x) ∨ 재단(x)",
+   "cond": "학자금지원법인(y)",
+   "act": "∃ f. 자료제출협조요청(f) ∧ 행위자(f,x) ∧ 상대방(f,y)",
+   "tgt": "자료 제출 협조",
+   "tgt_class": "proceeding",
+   "obj": "학자금 지원 현황 자료",
+   "obj_class": "record",
+   "id": "A50_5.N11",
+   "src": "L010909.A50_5.P8"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "요청받은기관(y,e)",
+   "cond": "학자금지원법인(y) ∧ 자료제출협조요청(e) ∧ 상대방(e,y)",
+   "act": "∃ f. 자료제출협조요청(f) ∧ 상대방(f,y)",
+   "tgt": "자료 제출 협조",
+   "tgt_class": "proceeding",
+   "obj": "학자금 지원 현황 자료",
+   "obj_class": "record",
+   "exempt": "특별한사정(e)",
+   "id": "A50_5.N12",
+   "src": "L010909.A50_5.P8"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이(x) ∧ 법(x)",
+   "cond": "⊤",
+   "act": "∃ e y. 설립(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 한국장학재단(y)",
+   "tgt": "한국장학재단",
+   "tgt_class": "body",
+   "obj": "한국장학재단",
+   "obj_class": "body",
+   "note": "목적 조문으로서 선언적 성격이며 규범적 의무를 직접 부과하지 않음",
+   "id": "A1.N1",
+   "src": "L010909.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "∃ b. 15명이내(b) ∧ ∃ c. 1명(c) ∧ 이사(y,x) ∧ 감사(y,x) ∧ 대상(e,y)",
+   "tgt": "이사와 감사",
+   "tgt_class": "body",
+   "obj": "재단",
+   "obj_class": "body",
+   "note": "재단에 두는 임원 구성(이사장 포함 15명 이내 이사 + 감사 1명)을 정함",
+   "id": "A9.N1",
+   "src": "L010909.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "임원추천위원회(z,x) ∧ 복수추천(z,y)",
+   "act": "∃ e. 제청(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 이사장임명(e,y)",
+   "tgt": "이사장",
+   "tgt_class": "body",
+   "obj": "이사장",
+   "obj_class": "body",
+   "note": "대통령 임명의 전제로 교육부장관이 제청한다는 절차 규정",
+   "id": "A9.N2",
+   "src": "L010909.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재단(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "이사장을 제외한 임원의 임명",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "공공기관운영법 및 정관에 위임",
+   "id": "A9.N3",
+   "src": "L010909.A9.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사(x)",
+   "cond": "임원(x,재단) ∧ 임기만료(x)",
+   "act": "∃ e. 연임(e,x) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "이사장 임기 3년, 이사·감사 임기 2년, 1년 단위 연임 허용",
+   "id": "A9.N4",
+   "src": "L010909.A9.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "임원(y,x) ∧ ¬이사장제외(y,x)",
+   "act": "비상임(y)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "이사장, 3명 이내 이사, 감사 1명을 제외한 임원은 비상임",
+   "id": "A9.N5",
+   "src": "L010909.A9.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재단(x)",
+   "cond": "비상임(y) ∧ 임원(y,x)",
+   "exempt": "실비변상(e,y)",
+   "act": "¬∃ e. 지급하지아니함(e,y) ∧ 보수(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "보수",
+   "tgt_class": "money",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "단서: 실비변상은 할 수 있음 (exempt)",
+   "id": "A9.N6",
+   "src": "L010909.A9.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "재단(x)",
+   "cond": "고등교육기관장(y)",
+   "act": "∃ e. 추천요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y)",
+   "tgt": "학자금 지원 대상자 추천",
+   "tgt_class": "proceeding",
+   "obj": "고등교육기관",
+   "obj_class": "body",
+   "id": "A49_5.N1",
+   "src": "L010909.A49_5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "고등교육기관장(x)",
+   "cond": "추천요청(e) ∧ 상대방(e,x) ∧ 대학생(y) ∧ 경제여건성적고려(x,y)",
+   "act": "∃ e. 추천(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "학자금 지원 대상자 추천",
+   "tgt_class": "proceeding",
+   "obj": "대학생",
+   "obj_class": "person",
+   "id": "A49_5.N2",
+   "src": "L010909.A49_5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "고등교육기관장(x)",
+   "cond": "추천받음(y,x) ∧ 대학생(y)",
+   "act": "∃ e. 지도(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,원리금상환성실이행)",
+   "tgt": "원리금 상환 성실 이행",
+   "tgt_class": "person",
+   "obj": "학자금대출 원리금",
+   "obj_class": "money",
+   "id": "A49_5.N3",
+   "src": "L010909.A49_5.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L010909.A55",
+   "src": "L010909.A55",
+   "as": "공무원",
+   "who": "∀ x. 재단임직원(x) ∧ 형법벌칙적용(x) → 공무원의제(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

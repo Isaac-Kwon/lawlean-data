@@ -1,0 +1,197 @@
+# NOTES — 대한민국헌법 제117조–제130조 및 부칙 in Lean 4 (module `KRConst.Economy`)
+
+Share: 제8장 지방자치 (117–118), 제9장 경제 (119–127), 제10장 헌법개정 (128–130), 부칙 제1조–제6조.
+Input: the statute text `data/legalize-kr/kr/대한민국헌법/헌법.md` (헌법 제10호, 1987-10-29), `KRConst/Base.lean`, `NOTES_Base.md`, `prompt.md`.
+Output: `KRConst/Economy.lean` and this file. No other workspace file was read. No web access.
+From the statute text I also read Arts. 41, 49, 53, 59, 67, 70, 72, 75, 76, 89, 104, 107, 111, 114 to check cross-references; they are not formalised here.
+
+## Status
+
+- Check: `lake env lean KRConst/Economy.lean` from the project directory → exit code 0, no errors, no warnings, no output. `lake build` was not run.
+- `sorry`: 0. `axiom` declarations: 0.
+- `#print axioms` (run through `lean --stdin`, not left in the file): the theorems depend on `propext`, and those proved with `omega` also on `Quot.sound` and, in one case seen, `Classical.choice`. These are Lean's built-in axioms. No `sorryAx`.
+- Size: 39 sentence-level fields for 38 paragraphs (부칙 4① is split into 본문 and 단서), 14 alternative readings as definitions, 81 theorems (48 consequences, 11 about readings, 21 model lemmas, 1 joint-satisfiability theorem).
+- The root file `KRConst.lean` still imports Base only. I did not edit it; whoever merges must add `import KRConst.Economy`.
+
+## 1. How the text is modelled
+
+**Same method as Base.** A shallow embedding. `EPolity extends KRConst.Polity` adds 5 sorts (local governments, enterprises, farmland relations, amendment bills, organs) and 66 predicates and numbers. Each paragraph is a field of `LocalAutonomy`, `EconomicOrder`, `AmendmentRules` or `Addenda`; `Articles P` joins the four; `Whole P` is `KRConst.Constitution P.toPolity ∧ Articles P`. Articles are hypotheses of theorems, never axioms.
+
+**Reused from Base without change:** `conforms`, `Statutory` (rests on a statute in force when the act is done), `Citizen`, `holds`, `restricts`, `Shielded` (37②), `act` with Base's features (`expropriation`, `justCompensation`, `punishment`, …), `settles` with Base's matters (`taxation`), `inForceAt`, `domesticEffect`, `Strength`.
+
+**New vocabulary, in namespace `KRConst.Economy`,** because Base's enumerations are closed: `Feature` (12), `Task` (12, with strength), `Matter` (11), `Institution` (3), `Power` (5), `LocalPower` (3), `Resource` (4), `TenureFact` (5), `EconAim` (4), `Standing` (7), `Step` (4). `Barred`, `Reserved`, `Secured` are the counterparts of Base's `Forbidden`, `ByStatute`, `Guaranteed` for the new enumerations.
+
+**Sentence patterns.** Base's five patterns are kept. Three are added:
+
+| Text pattern | Rendering |
+|---|---|
+| a procedure with numbers and periods (128–130) | facts as numbers and days (`sponsors`, `rollAtVote`, `ayes`, `electorate`, `turnout`, `yesVotes`, `noticeDay`, …); stages `Proposed`, `Noticed`, `Adopted`, `Ratified` defined by arithmetic; the status `confirmed` tied to them |
+| a rule on a private legal relation (121) | a sort `Tenure` with the status `recognised` ("인정된다"), separate from `conforms` |
+| dates and transitional fictions (부칙) | day numbers (`promulgated`, `commenced`, …) with arithmetic between them; statuses `deemedAppointed`, `inOffice`, `organActive` |
+
+**Numbers.** "과반수" = more than half (`n < 2 * k`). "3분의 2 이상" = `2 * n ≤ 3 * k`. "…일 이내" from day `d` = `≤ d + n`. 1987-10-29 → 1988-02-25 = 119 days; six months from 1987-10-29 end on 1988-04-29 = day 183. Both were computed by hand from the calendar (1988 is a leap year).
+
+**Readings not chosen** are definitions in `namespace Reading`, with theorems that say how they relate to the chosen field.
+
+**Bridges** (`takeover_is_expropriation`, `landBurden_restricts`, `tenancy_is_lease`) are outside `Articles` and are assumed only by the theorems that name them.
+
+**Model.** `Model.polity` has 8 acts and 5 persons. I did not reuse `KRConst.Toy.polity`: it has two acts with fixed meaning, so every rule of this share would hold there only vacuously. The Base articles were therefore proved again for the larger model (`Model.baseConstitution`); this repeats Base's proof script, not its vocabulary. `satisfiable` proves `Whole`, Base's `Bridges` and this file's `Bridges` together, with these witnesses: a 30-year concession conforms and a perpetual one does not; a compensated takeover on urgent economic need conforms; a bylaw conforms; a lease is recognised and a tenancy is not; one amendment is final and one fails on turnout; an ordinary judge is deemed appointed and the Chief Justice is not. This shows consistency only.
+
+## 2. Readings chosen, article by article
+
+| Art. | Reading chosen | Alternatives not chosen |
+|---|---|---|
+| 117① | Three powers for every local government. "법령의 범위 안에서" attaches to rule-making only and is a limit: a bylaw outside the laws and orders does not conform. | The phrase governs all three powers. The phrase requires a delegation by statute for every bylaw. "법령" as statute only. |
+| 117② | Reserved to statute. | — |
+| 118① | Every local government that exists must have a council; an act that leaves one without a council does not conform. | A duty for some kinds only, as statute chooses. |
+| 118② | Five matters reserved to statute. "의원선거" fixes that council members are elected; "선임방법" leaves the mode of choosing the head open. | `Reading.Art118_2HeadElected` (the head must be elected too). |
+| Ch. 8 as a whole | No field says that local governments must exist. | `Reading.Ch8Existence` (institutional guarantee of local self-government). |
+| 119① | A kept institution: the order based on economic freedom; no act that does away with it conforms. | Rights of persons and enterprises; a mere programme. |
+| 119② | A power. The four purposes are not an exhaustive list and are not tasks. | `Reading.Art119_2Exhaustive`. Reading "유지하고 … 방지하며" as two State tasks and "위하여" as governing the last purpose only. |
+| 120① | A power; a concession conforms only with a statute and a limit in time. | Also: nobody may exploit these resources without a concession (State dominion). |
+| 120② | Two binding tasks. | — |
+| 121① | Effort task; a tenancy is not recognised; no act that sets up tenant farming conforms. The ban works without a statute. | A mandate to the legislature only. |
+| 121② | Necessary conditions: a lease or entrusted management is recognised only on one of the two grounds and only as statute provides. Both grounds qualify both kinds of relation. | `Reading.Art121_2Grant` (sufficient conditions). |
+| 122 | A power; a burden on land conforms only with a statute and if necessary for the use, development and conservation of the land. | Art. 122 as lowering the test of 37②. Art. 122 as excluding compensation. |
+| 123①–③ | Binding tasks. | — |
+| 123④ | Split: improving supply and distribution is worded as effort; protecting farmers' and fishers' interests is worded as binding. | One task, effort only. |
+| 123⑤ | Binding task plus a kept institution (autonomy of self-help organisations). | — |
+| 124 | The movement is kept as an institution; statute shapes it. | A right of each consumer. |
+| 125 | Binding task (육성) plus a power (규제·조정). No statute condition, because the text has none. | Statute condition read in. |
+| 126 | Cumulative: urgent need of defence or of the national economy, and a statute. "경영을 통제 또는 관리" is a fact of its own, distinct from regulation. | `Reading.Art126StatuteSuffices` (weaker; proved to follow from the chosen field). `Reading.Art126Wide` (every regulation of an enterprise is control). |
+| 127①②③ | Effort task; binding task; power of the President. | ③ limited by the purpose of ① as a condition of validity. |
+| 128① | No amendment is final unless proposed by the President or by more than half of the members on the roll. | — |
+| 128② | Limits the effect for one person; does not bar the amendment. Person-bound, without limit in time. | A bar on such amendments. Effect excluded only for the current term. |
+| 129 | A duty of the President and a condition of the amendment (notice given, 20 days or more). | A duty only, whose breach does not affect the amendment. |
+| 130① | A duty of the Assembly and a condition: vote within 60 days of the day of notice, two thirds of the roll. The vote may fall inside the 20 days of notice. | `Reading.VoteAfterNoticePeriod` (stricter). The 60 days as directory. |
+| 130② | Condition: referendum within 30 days after the vote; turnout above half of the electorate; yes above half of those who voted (invalid ballots count as voters). Electors of the Assembly are the voters. | Majority of valid votes. The 30 days as directory. |
+| 130③ | A bill that went through all four stages is final; promulgation is owed; promulgating a bill that is not final does not conform. With the other fields: `confirmed ↔ Complete`. | `Reading.ReferendumCures` (the referendum alone suffices). `Reading.ImpliedLimits` (limits of content). |
+| 부칙 1 | Commencement = promulgation + 119 days. An act done by virtue of this Constitution conforms only from commencement, unless preparatory. | `Reading.Add1Strict` (no proviso). |
+| 부칙 2 | Election at least 40 days before commencement; term starts on commencement. | — |
+| 부칙 3 | Election within 183 days of promulgation; sitting after the election; new term starts on the first sitting; old term ends the day before. | — |
+| 부칙 4① | 본문: incumbent officials outside the proviso class, and government-appointed enterprise officers, are deemed appointed. 단서: the proviso class is not deemed appointed, stays until the successor is selected, term ends the day before. | 단서 as leaving the fiction of 본문 intact. `Reading.Add4ProvisoNaive` (no carve-out for the judges of ②). |
+| 부칙 4② | Ordinary judges are deemed appointed. | — |
+| 부칙 4③ | Only elections and appointments under this Constitution count against a limit on term or re-appointment. | Earlier service counts. For persons deemed appointed: `Reading.DeemedClockAtCommencement`, `Reading.DeemedClockAtAppointment`; neither is chosen. |
+| 부칙 5 | Positive direction only: a statute or treaty not contrary to the Constitution stays in force. | `Reading.Add5Converse` (a contrary statute lapses at commencement without a court). |
+| 부칙 6 | The stand-in organ is active while the new organ is not established. | Also: it ends on the day the new organ is established. |
+
+## 3. Assumptions
+
+1. **All of Base's assumptions carry over** (one predicate of conformity, natural persons only, flat deontics, the State as one bearer, qualifiers folded into names).
+2. **Days.** `time`, `now` and all dates are one day count. Base leaves the unit open; nothing in Base depends on it.
+3. **Counting of periods.** First-day rules are not modelled; `≤ d + n` is used throughout.
+4. **One bill, one set of numbers.** The roll may differ between proposal and vote (`rollAtProposal`, `rollAtVote`); nothing else varies in time.
+5. **One office per person** in 부칙 4. A person who is both a government-appointed enterprise officer and an official of the proviso class would make 4① contradictory as formalised.
+6. **Enterprises are not persons.** Base has natural persons only; "기업" (119①, 126) is a sort without rights. Enterprises are protected only through 119① as an institution and through 126.
+7. **Orders (명령) are not modelled.** Base's `Law` is statute. "법령" in 117① is one feature (`withinLawsAndOrders`); "법령" in 부칙 5 is rendered for statutes and treaties only.
+8. **The formalisation is a snapshot.** `confirmed b` is a status of a bill. What the Constitution says after an amendment is not modelled, so 128② cannot be applied to its own repeal.
+9. **Features are abstract.** `necessaryForLand`, `urgentEconomicNeed`, `withinLawsAndOrders`, `preparatory`, `underThisConstitution` have no inner structure.
+10. **Residents.** "주민" (117①) is not modelled; nothing ties residents to citizens.
+11. **Range.** The preamble and Arts. 40–116 are outside this file. Where they matter (53, 70, 72, 76, 89, 104) the notes say so; nothing is assumed from them.
+
+## 4. Open questions
+
+1. 117①: does "법령의 범위 안에서" only forbid conflict, or does every bylaw need a basis in statute? Art. 114⑥ uses "법령의 범위 안에서" and "법률에 저촉되지 아니하는 범위 안에서" side by side, which suggests the two are not the same.
+2. Chapter 8: may the legislature abolish all local governments, or one whole tier?
+3. 118②: must the head be elected? Is the right to vote in local elections part of Art. 24?
+4. 119②: are the purposes a closed list? Do they count as "공공복리" in 37②?
+5. 120①: may a private person exploit these resources without a concession? Who grants ("특허할 수 있다" has no subject)?
+6. 121: what separates banned 소작 from a permitted 임대차? Does the ban bind private persons directly?
+7. 122: which burdens on land are "제한" in the sense of 23③ and need compensation?
+8. 124: does a consumer hold a right, or is only the movement protected? Is a boycott covered?
+9. 126: is an emergency order with the force of statute (76①) a "법률이 정하는 경우"? Is compensation owed for control of management, as distinct from a takeover?
+10. 128②: does it apply to an amendment that repeals 128② itself? To a change of the form of government? Is the incumbent excluded for life?
+11. 129: what if the President does not give notice? Art. 53⑥ lets the Speaker promulgate a statute; nothing similar exists here.
+12. 130①: may the Assembly change the bill? What if it does not vote within 60 days? May it vote during the 20 days of notice?
+13. 130②: are invalid ballots "투표자"? Who settles a dispute over the result?
+14. 130③: does a successful referendum cure earlier defects? Are there limits of content? When does the amendment take effect (the text links "확정" and "공포" but not "시행")?
+15. 부칙 4③: for an official deemed appointed, does the term run from commencement or from the actual appointment?
+16. 부칙 4③ with Art. 70: is a person who was President under an earlier Constitution barred from one election under this one? Literally not.
+17. 부칙 5: does a contrary statute lapse at commencement by itself, or only by decision under Arts. 107 and 111?
+18. 부칙 6: may the stand-in organ exercise all powers of the new organ, including those that did not exist before?
+
+## 5. Points worth a second look
+
+These are review candidates, not errors.
+
+### 5.1 Where this share meets Arts. 1–39 (Base)
+
+- **부칙 1 and the whole of Base: no limit in time.** Base states every article for acts of any date, so `KRConst.Constitution P` also judges an arrest made in 1985. 부칙 1 puts the Constitution into force on 1988-02-25. `EPolity.sinceCommencement` is the Base polity cut down to acts from that day; `arrest_needs_statute_since_commencement` shows one article used that way. I kept `Whole` on the unlimited form, because that is what Base states and the model satisfies the stronger statement. A merged file should decide which of the two is meant.
+- **117① and 37②, 12①, 38.** A bylaw "within the laws and orders" that restricts a right of a citizen must still rest on a statute (`bylaw_restricting_right_needs_statute`); likewise a bylaw with a penalty (`bylaw_penalty_needs_statute`) and one on taxation (`bylaw_tax_needs_statute`). Under the chosen reading of 117① the need for a statutory basis comes from Base, not from Chapter 8.
+- **37② covers "국민" only.** Residents of a local government may be foreigners. A bylaw that restricts a foreigner has no shield in the formal model. This repeats a gap Base already lists.
+- **121 and 23.** The ban on tenancy limits what an owner of farmland may do with it. It acts on a private relation directly, so it is outside `conforms` and outside 37②. Base's assumption "public acts only" ends here, as it does in 21④ and 23②.
+- **122 and 23③, 37②.** Art. 122 has no word on compensation. `land_burden_checklist` shows that 122 and 37② apply together; `land_burden_as_taking_needs_compensation` shows that 23③ applies if the burden is a "제한" in Base's taking sense. Which burdens are of that kind is open in both files.
+- **126 and 23③.** Art. 126 is silent on compensation. With the bridge that a takeover is an expropriation, `takeover_checklist` gives five conditions: urgent need, statute, public necessity, compensation by statute, just compensation. For control of management there is no bridge and no compensation rule.
+- **125, 119② and 37②.** Neither has "법률이 정하는 바에 의하여". Where a regulation restricts a right of a citizen, the statute is required by 37② (`trade_regulation_restricting_right_needs_statute`). Where it burdens only an enterprise, the formal model requires none.
+- **119① and 15, 10, 23.** Base gives citizens `occupation`, `pursuitOfHappiness`, `property`. Art. 119① adds "기업", which Base cannot hold as a rights-bearer. The freedom of enterprises is therefore an institution here, and an enterprise has no right that 37② would shield.
+- **123 and 11①.** Art. 123 orders the State to favour farmers, fishers, small business and weaker regions. Base's 11① 2문 lets a differentiation conform only with a reasonable ground. No bridge says that a purpose of 123 is such a ground.
+- **123⑤, 124 and 21①, 33.** Self-help organisations and the consumer movement are forms of association and expression. Here they are institutions; in Base the freedoms belong to citizens. The two are not linked.
+- **118② and 24, 25, 13②.** Base reads 24 as: every citizen holds `vote`, statute shapes it. Whether that covers local elections, and the head's election if statute provides for appointment, is not settled in either file.
+- **130② and 24.** The turnout threshold is counted on "국회의원선거권자", a class that statute defines (24, 41③). The legislature thus sets the base of the threshold. Base's reading of 24 gives `vote` to every citizen, children included; that cannot be the class counted here. I added `assemblyElector` as a fact of its own and did not tie it to `holds p .vote`.
+- **130 and 1, 10, 37②.** Base says the essence of a right cannot be touched (37②) and that the State must secure inviolable rights (10). Chapter 10 names no provision that cannot be amended. Under the chosen reading a bill of any content becomes final once the procedure is complete (`content_is_no_bar`, `Reading.implied_limits_collapse`).
+- **부칙 6 and 8④.** Base lets a party be dissolved only by "헌법재판소의 심판". Between commencement and the establishment of the Constitutional Court, 부칙 6 keeps the former organ at work. Base's feature `constitutionalCourtJudgment` must then be read to include that organ's decision. This is not formalised.
+- **부칙 5 and 6①.** Art. 6① speaks of treaties "헌법에 의하여 체결·공포된". Treaties made under earlier Constitutions get their effect from 부칙 5 (`old_treaty_has_domestic_effect`).
+- **부칙 5 and 12①, 13①.** Base's `Statutory` asks for a statute in force when the act is done. Whether an old statute that is contrary to the Constitution is "in force" decides whether acts based on it conform. Under `Reading.Add5Converse` an arrest based only on such statutes does not conform (`Reading.arrest_on_contrary_old_statute`); under the chosen reading nothing follows.
+- **부칙 4 and 7②.** Art. 7② guarantees the status of officials "법률이 정하는 바에 의하여". 부칙 4① 단서 ends the terms of some officials by the Constitution itself.
+
+### 5.2 Tensions and gaps inside the share
+
+- **119① against 119②, 123, 125, 126.** Freedom is "the basis"; five provisions then authorise or order intervention. The file keeps both and links them by one rule only: no regulation may do away with the free order (`regulation_cannot_undo_free_order`).
+- **121① against 121②.** If 소작 is a lease and ② grants recognition, the two agree only when no statute-backed tenancy has one of the two grounds (`Reading.grant_reading_separates_tenancy_from_lease`). The first ground ("농업생산성의 제고와 농지의 합리적인 이용") is wide; the reach of the ban depends on it.
+- **126 against 119②.** If every regulation of an enterprise were "control of management", the power of 119② would exist for emergencies only (`Reading.wide_art126_makes_regulation_exceptional`).
+- **Chapter 8 presupposes local governments.** Every sentence is about local governments that exist. A polity with none satisfies the chapter (`local_autonomy_without_local_governments`, `Model.noLocal_localAutonomy`).
+- **118 and the 부칙.** The 부칙 has no transitional rule for local councils. As I recall, councils were first elected in 1991 (unverified). From commencement until then 118① was not met in fact.
+- **129: the President can stop an amendment by silence.** Notice is a condition (`no_notice_no_amendment`), only the President gives it, and no other organ may step in. The same holds for promulgation in 130③, though there the amendment is already final.
+- **130②: a no vote can help the bill.** With an electorate of 100 and 40 yes votes, the bill fails if nobody else votes and carries if 11 opponents vote no (`no_show_paradox`). Staying away is the better strategy for opponents (`boycott_defeats_amendment`). A bill that every voter approves fails at 50 % turnout (`Model.unanimous_bill_fails_on_turnout`).
+- **130②: a quarter is enough.** Yes votes of just over a quarter of the electorate carry an amendment (`amendment_needs_quarter_of_electorate`).
+- **128①, 130①.** Proposal needs more than half of the roll, adoption two thirds; those who can adopt could have proposed (`two_thirds_exceeds_half`). Absent members count as no (`third_of_roll_blocks`).
+- **128–130: timing.** From notice to referendum at most 90 days (`referendum_within_ninety_days`). The text gives no lower bound for the Assembly's vote; `Reading.vote_window` shows the window of 20 to 60 days under the stricter reading.
+- **128②.** It limits effect, not adoption: in the model a term-change amendment is final and still does not apply to the incumbent (`Model.term_change_final_but_not_for_incumbent`).
+- **부칙 1 and 2①.** The first presidential election must be held before the Constitution is in force. Without the proviso of 부칙 1 it could not be held under this Constitution (`Reading.strict_add1_bars_first_presidential_election`; `early_act_is_preparatory`).
+- **부칙 2② and 3.** The first President's term starts on commencement. The six months for the Assembly election end 64 days later (`assembly_election_window_passes_commencement`). If the election is held after commencement, the first President works with the Assembly elected under the former Constitution (`old_assembly_outlasts_commencement`). The two terms meet without gap or overlap (`assembly_terms_meet`).
+- **부칙 4① 단서 against 4②.** Read without a carve-out they contradict each other for every ordinary judge, because Art. 104③ changed how ordinary judges are appointed (`Reading.naive_add4_collapses`). With the carve-out written into the proviso, ② follows from 본문 (`add4_2_follows_from_carve_out`).
+- **부칙 4①: "정부가 임명한 기업체의 임원".** Officers of enterprises are "deemed appointed under this Constitution", although the Constitution has no rule on appointing them other than Art. 89 item 16 (deliberation on the appointment of "국영기업체관리자").
+- **부칙 4③.** Earlier service does not count (`earlier_terms_do_not_count`). For a person deemed appointed the two possible starting days differ (`Reading.deemed_clock_readings_disagree`).
+
+### 5.3 Wording
+
+- 119②: "유지하고, … 방지하며, … 위하여" can be parsed as three purposes of one power, or as two tasks and one purpose.
+- 120①: the only sentence of Chapter 9 with no subject. It presupposes that these resources are at the State's disposal and does not say so.
+- 121①: "소작제도" names a system; whether a single contract is caught is not said.
+- 123④: "노력하여 … 도모함으로써 … 보호한다" mixes effort and result in one sentence.
+- 124: what is guaranteed is a "운동", qualified by its two purposes.
+- 125: no reference to statute, unlike 120①, 121②, 122, 124, 126.
+- 127③: the only provision of Chapter 9 addressed to the President.
+- 128②: "효력이 없다" has no limit in time; "임기연장 또는 중임변경" does not mention shortening.
+- 130①: "공고된 날로부터 60일" starts at the beginning of the notice, so the 20 days of 129 run inside the 60.
+- 130③: "제2항의 찬성을 얻은 때" refers to the referendum only.
+- 부칙 1, 5: "법령" covers orders; 부칙 5 does not say what happens to contrary norms.
+- 부칙 4②: "대법원판사" is the former title; the Constitution itself says "대법관" (104).
+
+### 5.4 Counts (machine-checked)
+
+- Chapter 9 words 12 State tasks, 3 of them as effort only (`task_counts`); 5 powers; 3 kept institutions.
+- 11 matters in Arts. 117–126 are left to statute (`every_matter_reserved`), 6 of them in Chapter 8.
+
+### 5.5 Limits of this formalisation
+
+- Many fields are thin: a named predicate asserted of the State.
+- The four duties of procedure (`owesStep`) do not say who owes them.
+- `Barred .councilWithoutElection`, `Barred .institutesTenantFarming` and the third part of 130③ are interpretation written into fields.
+- The model proves consistency, not independence. The bills' figures are invented.
+
+## 6. The five readings I am least sure of
+
+1. **117① "법령의 범위 안에서".** Read as a limit on rule-making only. The wording of 114⑥ suggests the phrase means more than "not in conflict with statute". If it requires a statutory basis for every bylaw, the field is too weak and `bylaw_restricting_right_needs_statute` states something 117① already says. If it governs all three powers, the field is too narrow.
+2. **128–130 as `confirmed ↔ Complete`.** Every "하여야 한다" of the procedure is a condition of the amendment, and the procedure is sufficient whatever the content. Three doubts in one: a defect of notice or a late vote may be cured by the referendum; the periods may be directory; and there may be limits of content that the text does not state. I recall the Constitutional Court declining to review a provision of the Constitution itself (헌재 1995. 12. 28. 95헌바3 — unverified), which fits the chosen reading but does not settle it.
+3. **121: tenancy.** The ban is read as acting directly between private persons and as closed to statute; 121② as necessary conditions only. The other reading treats 121 as a mandate to the legislature, with the Farmland Act deciding what is recognised.
+4. **부칙 4① 단서.** Read as: the proviso class is not deemed appointed. The text says only that they serve until a successor is selected. I inferred the rest from "다만" and from ② "제1항 단서의 규정에 불구하고 … 임명된 것으로 본다".
+5. **119 and 126.** 119① as an institution, not as rights; 119② as a bare power with open purposes; "경영을 통제 또는 관리" as distinct from regulation. As I recall, the Constitutional Court treats 119② as a source of public-interest grounds within 37② (헌재 1996. 12. 26. 96헌가18 — unverified) and applied 126 to the break-up of a business group by executive order (헌재 1993. 7. 29. 89헌마31 — unverified).
+
+Close behind: 118② (council elected, head left open; 헌재 2016. 10. 27. 2014헌마797 is said to treat the election of the head as covered by Art. 24 — unverified); 부칙 5 (positive direction only); 124 (institution, not right; 헌재 2011. 12. 29. 2010헌바54 on consumer boycotts — unverified); 130② (invalid ballots as voters); 126 (need and statute cumulative); 122 (no rule on compensation; 헌재 1998. 12. 24. 89헌마214 on development-restriction zones and 헌재 1989. 12. 22. 88헌가13 on land-transaction permits — both unverified).
+
+## 7. Items cited from memory (unverified)
+
+**Case numbers:** 95헌바3, 96헌가18, 89헌마31, 2014헌마797, 2010헌바54, 89헌마214, 88헌가13. Also recalled and not used above: 헌재 2004. 10. 21. 2004헌마554 (a change of customary constitutional law needs the procedure of Art. 130), 헌재 1995. 4. 20. 92헌마264 (a bylaw restricting rights needs a statutory delegation, which may be general), 헌재 2000. 6. 1. 99헌마553 (123⑤ and a merger of agricultural cooperatives). None was used as a premise in `Economy.lean`.
+
+**Dates and facts:** first presidential election 1987-12-16; first Assembly election 1988-04-26; first sitting 1988-05-30 (days 48, 180, 214 of the model); first local council elections 1991; establishment of the Constitutional Court in September 1988; the 1948 Constitution declared the resources of what is now 120① State property; under the 1980 Constitution ordinary judges were appointed by the Chief Justice alone. The dates 1987-10-29 and 1988-02-25 are in the statute text and are verified by it.

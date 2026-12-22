@@ -1,0 +1,909 @@
+{
+ "law": "L000066",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "국제선박",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "선박(x) ∧ 국제항행(x) ∧ 상선(x) ∧ 등록부등록(x)",
+   "src": "L000066.A2.I1",
+   "gloss": "x 는 국제항행을 하는 상선으로서 국제선박등록부에 등록된 선박"
+  },
+  {
+   "name": "등록부등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A4",
+   "gloss": "x 는 국제선박등록부에 등록된 상태"
+  },
+  {
+   "name": "국제항행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A2.I1",
+   "gloss": "x 는 국제항행을 하는 선박"
+  },
+  {
+   "name": "상선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A2.I1",
+   "gloss": "x 는 상선"
+  },
+  {
+   "name": "등록대상",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "국제선박(x) ∧ ¬ 등록대상제외(x)",
+   "src": "L000066.A3",
+   "gloss": "x 는 제3조에 따른 등록대상 선박"
+  },
+  {
+   "name": "등록대상제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A3",
+   "gloss": "x 는 국유·공유 선박 또는 어선으로 등록대상에서 제외됨"
+  },
+  {
+   "name": "멸실침몰해체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A10.P1.I2",
+   "gloss": "x 는 멸실·침몰·해체된 선박"
+  },
+  {
+   "name": "존재불분명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A10.P1.I3",
+   "gloss": "x 선박의 존재 여부가 y 기간 이상 분명하지 아니함"
+  },
+  {
+   "name": "사실인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A10.P1",
+   "gloss": "a 는 사건 k 를 안 사실 인지 사건"
+  },
+  {
+   "name": "말소신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A10.P1",
+   "gloss": "e 는 국제선박 등록말소 신청 행위"
+  },
+  {
+   "name": "말소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A10.P2",
+   "gloss": "e 는 국제선박 등록을 말소하는 행위"
+  },
+  {
+   "name": "독촉",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A10.P2",
+   "gloss": "e 는 말소등록 신청을 독촉하는 행위"
+  },
+  {
+   "name": "말소신청미이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A10.P2",
+   "gloss": "x 가 y 기간 내에 말소등록을 신청하지 아니함"
+  },
+  {
+   "name": "부정등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A10.P2.I2",
+   "gloss": "x 가 거짓이나 부정한 방법으로 국제선박 등록을 함"
+  },
+  {
+   "name": "선박소유자등",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "선박소유자(x) ∨ 선박임차인(x)",
+   "src": "L000066.A4.P1",
+   "gloss": "x 는 선박소유자등 (선박소유자 또는 선박임차인 등)"
+  },
+  {
+   "name": "선박임차인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A4.P1",
+   "gloss": "x 는 선박임차인"
+  },
+  {
+   "name": "해양수산부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A10",
+   "gloss": "x 는 해양수산부장관"
+  },
+  {
+   "name": "등록말소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A10",
+   "gloss": "e 는 국제선박 등록을 말소함"
+  },
+  {
+   "name": "통지기한",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "2주일 이내",
+   "src": "L000066.A10.P1"
+  },
+  {
+   "name": "기간_1개월이내",
+   "arity": 1,
+   "kind": "timely",
+   "phrase": "1개월 이내의 기간",
+   "src": "L000066.A10.P2"
+  },
+  {
+   "name": "말소사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A10.P2.I1",
+   "gloss": "사건 k 가 말소신청 등 말소 사유 해당"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "선박소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A746",
+   "gloss": "x 는 선박 y 의 소유자"
+  },
+  {
+   "name": "단체협약체결권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A6.P1",
+   "gloss": "x 는 외국인 선원에 적용되는 단체협약을 체결할 권한을 가진다"
+  },
+  {
+   "name": "외국인선원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A6.P2",
+   "gloss": "x 는 국제선박에 승무하는 외국인 선원"
+  },
+  {
+   "name": "승무고용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A6.P2",
+   "gloss": "x 가 y 를 국제선박에 승무하게 하기 위하여 고용함"
+  },
+  {
+   "name": "단체협약체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A6.P1",
+   "gloss": "x 가 y 에 대해 단체협약을 체결함"
+  },
+  {
+   "name": "근로계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A6.P2",
+   "gloss": "c 는 근로계약"
+  },
+  {
+   "name": "체결일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A6.P3",
+   "gloss": "c 의 체결 날짜가 d"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "해양수산부장관권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A11_2",
+   "gloss": "x 는 이 법에 따른 해양수산부장관의 권한"
+  },
+  {
+   "name": "소속기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A11_2",
+   "gloss": "x 는 해양수산부장관 소속 기관의 장"
+  },
+  {
+   "name": "위임일부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A11_2",
+   "gloss": "c 는 권한 r 의 일부"
+  },
+  {
+   "name": "위임범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000066.A11_2",
+   "instrument": "대통령령",
+   "what": "위임되는 권한의 일부와 위임 방법"
+  },
+  {
+   "name": "청문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A11",
+   "gloss": "e 는 사건 k 에 대한 청문 절차"
+  },
+  {
+   "name": "국제선박등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A4",
+   "gloss": "x 는 국제선박등록부에 등록된 국제선박"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "승무가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A5.P1",
+   "gloss": "x 는 개체 i 를 국제선박에 승무하게 할 수 있다(허용 근거)"
+  },
+  {
+   "name": "승무기준",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "해양수산부장관 고시",
+   "what": "외국인 선원 승무의 기준 및 범위 (선원노동조합연합단체·외항운송사업자협회 등 이해당사자와 관계 중앙행정기관의 장 의견 청취)",
+   "src": "L000066.A5.P2"
+  },
+  {
+   "name": "국제협약",
+   "arity": 1,
+   "kind": "ext",
+   "see": "선원의 훈련ㆍ자격증명 및 당직근무의 기준에 관한 국제협약",
+   "src": "L000066.A5.P1",
+   "gloss": "x 는 해당 국제협약"
+  },
+  {
+   "name": "등록국제선박",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000066.A2.I1",
+   "gloss": "x 는 제4조에 따라 국제선박등록부에 등록된 국제항행 상선",
+   "params": [
+    "x"
+   ],
+   "def": "상선(x) ∧ ∃ r. 등록(r,x)"
+  },
+  {
+   "name": "국내항간운항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4_2",
+   "gloss": "사건 e 에서 선박 x 가 국내항과 국내항 사이를 운항함"
+  },
+  {
+   "name": "외국항관련운항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4_2",
+   "gloss": "사건 e 에서 선박 x 가 국내항과 외국항 사이 또는 외국항 사이를 운항함"
+  },
+  {
+   "name": "해운법예외허가",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000066.A4_2",
+   "see": "L001743.A25",
+   "gloss": "x 가 「해운법」 제25조에 따라 예외적으로 국내항 간 운항이 인정된 경우"
+  },
+  {
+   "name": "목적규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A1",
+   "gloss": "x 는 이 법의 목적을 규정하는 조문"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "상인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A4",
+   "gloss": "x 는 자기명의로 상행위를 하는 자 (당연상인)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "선박원부등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4.P1",
+   "gloss": "e 는 선박 i 를 선박원부에 등록함"
+  },
+  {
+   "name": "선박국적증서발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4.P1",
+   "gloss": "e 는 선박 i 에 대해 선박국적증서를 발급받음"
+  },
+  {
+   "name": "등록신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4.P1",
+   "gloss": "e 는 사건 k 에 대한 국제선박 등록신청"
+  },
+  {
+   "name": "등록대상확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4.P2",
+   "gloss": "e 는 선박 i 가 등록대상인지 확인함"
+  },
+  {
+   "name": "국제선박등록부등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4.P2",
+   "gloss": "e 는 선박 i 를 국제선박등록부에 등록함"
+  },
+  {
+   "name": "국제선박등록증발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4.P2",
+   "gloss": "e 는 선박 i 에 대한 국제선박등록증 발급"
+  },
+  {
+   "name": "등록사항변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4.P3",
+   "gloss": "x 의 등록사항 i 이 변경됨"
+  },
+  {
+   "name": "변경등록신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A4.P3",
+   "gloss": "e 는 사건 k 에 대한 변경등록 신청"
+  },
+  {
+   "name": "해양수산부령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "해양수산부령",
+   "what": "등록 신청 및 변경등록 신청의 방법"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "1개월이내",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "1개월 이내"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000066.A9.P1",
+   "gloss": "사건 e 로 개체 c 에 대하여 지원이 이루어짐"
+  },
+  {
+   "name": "감면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A9.P1",
+   "gloss": "x 는 조세 감면 또는 그에 준하는 지원"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000066.A9.P2",
+   "gloss": "x 는 노사가 합의한 지원사업"
+  },
+  {
+   "name": "예산범위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000066.A9.P2",
+   "phrase": "예산의 범위에서",
+   "gloss": "사건 e 가 예산의 범위 안에서 이루어짐"
+  },
+  {
+   "name": "필요한",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000066.A9.P1",
+   "phrase": "필요한",
+   "gloss": "사건 e 의 내용이 필요한 것임"
+  },
+  {
+   "name": "관계법령정함",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000066.A9.P1",
+   "phrase": "관계 법령에서 정하는 바에 따라",
+   "gloss": "사건 e 가 관계 법령이 정한 방식에 따름"
+  },
+  {
+   "name": "안정고용",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000066.A9.P2",
+   "phrase": "안정적으로 고용하기 위하여",
+   "gloss": "사건 e 가 국제선박 한국인 선원의 안정적 고용을 목적으로 함"
+  },
+  {
+   "name": "한국인선원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000066.A2.I2",
+   "see": "L000066.A2.I2",
+   "gloss": "국제선박에서 근로하기 위해 고용된 한국인 선원"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "선박소유자등(x)",
+   "cond": "국제선박(i) ∧ 선박소유자등(x) ∧ (등록대상에해당아님(i) ∨ 멸실침몰해체(i) ∨ 존재불분명(i,k)) ∧ 사실인지(a,k) ∧ 행위자(a,x)",
+   "act": "∃ e. 말소신청(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 해양수산부장관(e) ∧ 통지기한(a,e)",
+   "tgt": "등록말소 신청",
+   "tgt_class": "proceeding",
+   "obj": "국제선박",
+   "obj_class": "act",
+   "note": "'등록대상에 해당하지 아니함'은 ¬등록대상(i) 로 표현",
+   "id": "A3.N1",
+   "src": "L000066.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e0"
+   ],
+   "subject": "해양수산부장관(x)",
+   "cond": "국제선박(i) ∧ (말소신청(e0) ∧ 대상(e0,i) ∨ 부정등록(e0,i) ∨ (등록대상에해당아님(i)) ∨ (¬ (∃ e1. 말소신청(e1) ∧ 대상(e1,i)) ∧ 말소신청미이행(i,기간_1개월이내)))",
+   "act": "∃ e. 말소(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "exempt": "¬ 말소신청(e0) ∧ 등록대상제외(i) ∧ ⊥",
+   "alt": "∃ e. 독촉(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 기간_1개월이내(e)",
+   "tgt": "국제선박 등록",
+   "tgt_class": "record",
+   "obj": "국제선박",
+   "obj_class": "act",
+   "note": "단서: 제3호 경우 선박소유자등이 신청하지 않으면 1개월 기간 독촉 후 미이행 시 말소. 제3호 자체는 N1 의 조건을 참조(제1항 각 호)",
+   "id": "A3.N2",
+   "src": "L000066.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "선원노동조합연합단체(x) ∨ 외항운송사업자협회(x)",
+   "cond": "⊤",
+   "act": "단체협약체결권한(x)",
+   "tgt": "단체협약 체결 권한",
+   "tgt_class": "right",
+   "obj": "단체협약",
+   "obj_class": "rule",
+   "id": "A6.N1",
+   "src": "L000066.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "선박소유자등(x)",
+   "cond": "승무고용(x,y) ∧ 외국인선원(y)",
+   "act": "∃ e. 체결(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 근로계약(c) ∧ ∃ z. 단체협약체결(z,x) ∧ 단체협약에따름(c,z)",
+   "tgt": "근로계약",
+   "tgt_class": "record",
+   "obj": "외국인 선원 근로계약",
+   "obj_class": "record",
+   "note": "고용(민법 L001706.A655) 은 암묵 정의 후보로 미확정 — 승무고용 술어로 대체",
+   "id": "A6.N2",
+   "src": "L000066.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "z"
+   ],
+   "subject": "선박소유자등(x)",
+   "cond": "∃ z. 단체협약체결(z,x) ∧ 체결일(z,d)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,해양수산부장관) ∧ 대상(e,z) ∧ 기한내(e,d,15)",
+   "tgt": "단체협약 신고",
+   "tgt_class": "record",
+   "obj": "단체협약",
+   "obj_class": "rule",
+   "note": "해양수산부장관은 상수 대신 술어로 처리해야 하나 간략화 위해 상대방 기호 생략",
+   "id": "A6.N3",
+   "src": "L000066.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "해양수산부장관권한(r) ∧ 기관(x)",
+   "cond": "∃ d. 위임일부(d,r)",
+   "act": "∃ e. 위임범위(d) ∧ 행위자(e,x) ∧ 상대방(e,x) ∧ 대상(e,d) ∧ 내용(e,d)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "해양수산부장관 권한",
+   "obj_class": "right",
+   "note": "위임 상대는 소속기관장 (소속기관장 술어로 한정 가능)",
+   "id": "A11_2.N1",
+   "src": "L000066.A11_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k",
+    "e"
+   ],
+   "subject": "해양수산부장관(x)",
+   "cond": "국제선박(c) ∧ 국제선박등록(c) ∧ 말소사유(k,c) ∧ 등록말소(e,c) ∧ 행위자(e,x)",
+   "act": "∃ h. 청문(h,c) ∧ 행위자(h,x) ∧ 대상(h,c)",
+   "tgt": "국제선박의 등록",
+   "tgt_class": "proceeding",
+   "obj": "국제선박",
+   "obj_class": "act",
+   "note": "제10조제2항제2호·제3호 사유에 따른 말소 처분에 한정. 청문 절차 주체·대상의 결속은 원문에 따름",
+   "id": "A11.N1",
+   "src": "L000066.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "선박소유자등(x)",
+   "cond": "외국인선원(y) ∧ 국제선박(z) ∧ 자격증명서(y)",
+   "act": "승무가능(x,y)",
+   "tgt": "외국인 선원",
+   "tgt_class": "person",
+   "obj": "국제선박",
+   "obj_class": "act",
+   "note": "국제협약에 따른 해양수산부장관 인정 자격증명서 요건을 외국인선원에 포함",
+   "id": "A5.N1",
+   "src": "L000066.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "등록국제선박(x)",
+   "cond": "⊤",
+   "act": "∀ e. 운항(e) ∧ 행위자(e,x) → 외국항관련운항(e,x) ∨ ¬해운법예외허가(x)",
+   "tgt": "운항",
+   "tgt_class": "act",
+   "obj": "국제선박",
+   "obj_class": "rule",
+   "exempt": "해운법예외허가(x)",
+   "note": "exempt 절은 예외 단서를 옮긴 것; 운항 사건 e 는 암묵 도입",
+   "id": "A4_2.N1",
+   "src": "L000066.A4_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b)",
+   "cond": "⊤",
+   "act": "목적규정(x)",
+   "tgt": "국제선박 등록과 지원 사항",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문으로 규범력 없는 선언(declaration)",
+   "id": "A1.N1",
+   "src": "L000066.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "선박소유자등(x)",
+   "cond": "등록대상선박(k) ∧ 소유자(x,k)",
+   "act": "∃ e. 등록신청(e,k) ∧ 행위자(e,x) ∧ 상대방(e,해양수산부장관)",
+   "tgt": "등록 신청",
+   "tgt_class": "proceeding",
+   "obj": "국제선박",
+   "obj_class": "record",
+   "note": "방법은 해양수산부령위임",
+   "id": "A4.N1",
+   "src": "L000066.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "선박소유자등(x)",
+   "cond": "등록대상선박(i) ∧ 소유(x,i)",
+   "act": "∃ e. 선박원부등록(e,i) ∧ 행위자(e,x)",
+   "tgt": "선박",
+   "tgt_class": "record",
+   "obj": "선박",
+   "obj_class": "record",
+   "note": "「선박법」 제8조 등록을 국제선박 등록 전에 선행",
+   "id": "A4.N3",
+   "src": "L000066.A4.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "선박소유자등(x)",
+   "cond": "등록대상선박(i) ∧ 소유(x,i)",
+   "act": "∃ e. 선박국적증서발급(e,i) ∧ 행위자(e,x)",
+   "tgt": "선박국적증서",
+   "tgt_class": "record",
+   "obj": "선박",
+   "obj_class": "record",
+   "id": "A4.N4",
+   "src": "L000066.A4.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "i",
+    "k"
+   ],
+   "subject": "해양수산부장관(y)",
+   "cond": "등록신청(k,i)",
+   "act": "∃ e. 등록대상확인(e,i) ∧ 행위자(e,y)",
+   "tgt": "등록대상 여부",
+   "tgt_class": "proceeding",
+   "obj": "국제선박",
+   "obj_class": "record",
+   "id": "A4.N5",
+   "src": "L000066.A4.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "i",
+    "a"
+   ],
+   "subject": "해양수산부장관(y)",
+   "cond": "등록신청(a,i) ∧ 등록대상선박(i)",
+   "act": "∃ e. 국제선박등록부등록(e,i) ∧ 행위자(e,y) ∧ 지체없이(a,e) ∧ ∃ f. 국제선박등록증발급(f,i) ∧ 행위자(f,y) ∧ 상대방(f,신청인) ∧ 지체없이(a,f)",
+   "tgt": "국제선박등록부",
+   "tgt_class": "record",
+   "obj": "국제선박",
+   "obj_class": "record",
+   "note": "N6은 두 의무(등록·증 발급)를 한 슬롯에 묶음",
+   "id": "A4.N6",
+   "src": "L000066.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "국제선박(c) ∧ 관계법령정함(e) ∧ 감면(e)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 필요한(e,c)",
+   "tgt": "국제선박에 대한 지원",
+   "tgt_class": "measure",
+   "obj": "국제선박",
+   "obj_class": "body",
+   "note": "조세 감면 또는 그 밖의 필요한 지원; 관계 법령에 따름",
+   "id": "A9.N1",
+   "src": "L000066.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "s",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "국제선박(c) ∧ 한국인선원(s) ∧ 승무(s,c) ∧ 안정고용(e,s) ∧ 사업(e)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 예산범위(e,e) ∧ 필요한(e,e)",
+   "tgt": "선원능력개발 지원사업 등 노사 합의 사업에 대한 지원",
+   "obj": "한국인 선원",
+   "obj_class": "person",
+   "tgt_class": "measure",
+   "note": "고용 은 민법 L001706.A655 의 고용계약 개념을 빌려 씀",
+   "id": "A9.N2",
+   "src": "L000066.A9.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

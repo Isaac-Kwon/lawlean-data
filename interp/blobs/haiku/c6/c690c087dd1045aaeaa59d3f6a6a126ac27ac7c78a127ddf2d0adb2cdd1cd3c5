@@ -1,0 +1,908 @@
+{
+ "law": "L000945",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "군사교육과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A9.P1",
+   "gloss": "x 는 학교의 군사교육과"
+  },
+  {
+   "name": "보통교육과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A9.P1",
+   "gloss": "x 는 학교의 보통교육과"
+  },
+  {
+   "name": "전문교육과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A9.P1",
+   "gloss": "x 는 학교의 전문교육과"
+  },
+  {
+   "name": "국방부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A9.P1",
+   "gloss": "x 는 국방부장관"
+  },
+  {
+   "name": "과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A9.P1",
+   "gloss": "x 는 학교의 과"
+  },
+  {
+   "name": "부서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A9.P1",
+   "gloss": "x 는 학교의 부서"
+  },
+  {
+   "name": "운영필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "학교의 운영을 위하여 필요하다고 인정할 때",
+   "src": "L000945.A9.P1",
+   "gloss": "학교의 운영을 위하여 필요하다고 인정되는 상황"
+  },
+  {
+   "name": "설치폐합증설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A9.P1",
+   "gloss": "x 는 과의 설치ㆍ폐합 또는 증설 대상"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항의 규정에 따른 과의 설치ㆍ폐합 또는 증설 등에 관하여 필요한 사항",
+   "src": "L000945.A9.P2"
+  },
+  {
+   "name": "설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "x 가 공군항공과학고등학교를 설치하는 행위"
+  },
+  {
+   "name": "학교",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000945",
+   "gloss": "공군항공과학고등학교(이하 \"학교\"라 한다)"
+  },
+  {
+   "name": "공군",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "x 는 공군이다"
+  },
+  {
+   "name": "수업연한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A3",
+   "gloss": "x 는 학교의 수업연한이다"
+  },
+  {
+   "name": "삼년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A3",
+   "gloss": "x 의 기간은 3년이다"
+  },
+  {
+   "name": "부사관후보생병적편입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "사건 e 로 개체 x 가 부사관후보생의 병적에 편입됨"
+  },
+  {
+   "name": "입학",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "사건 a 로 개체 x 가 학교에 입학함"
+  },
+  {
+   "name": "학생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "개체 x 가 공군항공과학고등학교의 학생임"
+  },
+  {
+   "name": "입학한날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "사건 a 가 개체 x 의 입학이 있었던 날 사건"
+  },
+  {
+   "name": "군사학과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A6.P1",
+   "gloss": "x 는 학교의 군사학 과정이다"
+  },
+  {
+   "name": "일반학과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A6.P1",
+   "gloss": "x 는 학교의 일반학 과정이다"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A6.P1",
+   "gloss": "y 는 교육과정 x 의 구성 요소이다"
+  },
+  {
+   "name": "교육과정세부사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000945.A6.P1",
+   "instrument": "국방부장관",
+   "what": "교육과정의 구체적인 사항"
+  },
+  {
+   "name": "고등학교교육목적",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000900.A45",
+   "see": "L000900.A45"
+  },
+  {
+   "name": "목적실현충분",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000945.A6.P2",
+   "phrase": "고등학교 교육의 목적을 실현하는데 충분한"
+  },
+  {
+   "name": "교장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A7",
+   "gloss": "x 는 학교의 교장"
+  },
+  {
+   "name": "교직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A7",
+   "gloss": "x 는 학교의 교직원"
+  },
+  {
+   "name": "부교장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A7",
+   "gloss": "x 는 학교의 부교장"
+  },
+  {
+   "name": "교관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A7",
+   "gloss": "x 는 학교의 교관"
+  },
+  {
+   "name": "행정직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A7",
+   "gloss": "x 는 학교의 행정직원"
+  },
+  {
+   "name": "장성급장교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A7",
+   "gloss": "x 는 공군의 장성급 장교"
+  },
+  {
+   "name": "영관급장교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A7",
+   "gloss": "x 는 공군의 영관급 장교"
+  },
+  {
+   "name": "공군참모총장제청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A7",
+   "gloss": "사건 e 는 개체 x 에 대해 공군참모총장이 제청한 것"
+  },
+  {
+   "name": "군인군무원",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000945.A7",
+   "instrument": "대통령령",
+   "what": "교직원이 되는 군인 및 군무원의 범위"
+  },
+  {
+   "name": "교육담당교관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "x 는 일반학 과정의 교육을 담당하는 교관"
+  },
+  {
+   "name": "자격준용",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000945",
+   "instrument": "준용",
+   "what": "교육담당교관의 자격에 관하여 초ㆍ중등교육법 제21조제2항 규정을 준용"
+  },
+  {
+   "name": "동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "e 는 교육부장관 c 의 동의"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945",
+   "gloss": "e 는 교관 y 에 대한 임명 행위"
+  },
+  {
+   "name": "학교졸업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A11",
+   "gloss": "x 가 학교를 졸업했다"
+  },
+  {
+   "name": "고등학교졸업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000900",
+   "gloss": "x 가 초ㆍ중등교육법의 규정에 따른 고등학교를 졸업했다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "학교운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A12.P1",
+   "gloss": "x 는 학교운영 사항 (교육계획 심의, 신입생 선발·퇴교 심의, 학교운영의 중요한 정책)"
+  },
+  {
+   "name": "자문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A12.P1",
+   "gloss": "e 는 사항 k 에 관하여 교장에게 자문에 응하는 사건"
+  },
+  {
+   "name": "학교운영위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A12.P1",
+   "gloss": "x 는 학교에 둔 학교운영위원회"
+  },
+  {
+   "name": "위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A12.P2",
+   "gloss": "y 는 학교운영위원회 x 의 위원"
+  },
+  {
+   "name": "학부모위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A12.P2.I1",
+   "gloss": "x 는 학부모위원"
+  },
+  {
+   "name": "교직원위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A12.P2.I2",
+   "gloss": "x 는 교직원위원"
+  },
+  {
+   "name": "지역위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A12.P2.I3",
+   "gloss": "x 는 지역위원"
+  },
+  {
+   "name": "위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A12.P2",
+   "gloss": "y 는 학교운영위원회 x 의 위원장"
+  },
+  {
+   "name": "무기명투표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A12.P2",
+   "gloss": "e 는 무기명투표 사건"
+  },
+  {
+   "name": "업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A12.P3",
+   "gloss": "k 는 학교운영위원회 x 의 업무"
+  },
+  {
+   "name": "회의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A12.P3",
+   "gloss": "m 은 학교운영위원회 x 의 회의"
+  },
+  {
+   "name": "학교운영사항에관한필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "학교운영위원회의 구성 및 운영 등에 관하여 필요한 사항",
+   "src": "L000945.A12.P4"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "결격사유",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001719.A33",
+   "see": "L001719.A33",
+   "gloss": "x 는 「국가공무원법」 제33조 각 호의 어느 하나에 해당하는 사람"
+  },
+  {
+   "name": "선출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A13",
+   "gloss": "사건 e 에서 x 가 y 를 위원으로 선출한다 (y 는 선출되는 사람)"
+  },
+  {
+   "name": "퇴직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A13",
+   "gloss": "사건 e 에서 x 가 위원직에서 당연히 퇴직한다"
+  },
+  {
+   "name": "졸업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A10",
+   "gloss": "x 는 3년의 학교 교육과정을 이수하고 졸업한 자이다"
+  },
+  {
+   "name": "공군하사임용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000945.A10",
+   "gloss": "사건 e 에서 개체 x 를 군인사법 제3조에 따른 공군의 하사로 임용한다"
+  },
+  {
+   "name": "장기복무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A10",
+   "gloss": "x 의 복무는 군인사법 제6조의 규정에 따른 장기복무이다"
+  },
+  {
+   "name": "입학자격있음",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000900",
+   "gloss": "x 는 초·중등교육법 제47조제1항에 따른 고등학교 입학자격이 있는 자이다"
+  },
+  {
+   "name": "연령범위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A4",
+   "gloss": "x 의 나이가 15세 이상 17세 미만이다"
+  },
+  {
+   "name": "입학금지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A4.P1",
+   "gloss": "x 는 제4조 단서 각 호의 어느 하나에 해당하여 학교에 입학할 수 없다"
+  },
+  {
+   "name": "군인사법임용금지",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001629.A10.P2",
+   "gloss": "x 는 군인사법 제10조제2항 각 호의 어느 하나에 해당하여 장교·준사관·부사관으로 임용될 수 없다"
+  },
+  {
+   "name": "신체기준미달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000945.A4.I2",
+   "gloss": "x 는 학칙이 규정하는 신체기준에 미달한다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ f. 군사교육과(f) ∧ 대상(f,x) ∧ 부서(x) ∧ 학교(x) ∧ 두다(x,f)",
+   "tgt": "학교",
+   "tgt_class": "body",
+   "obj": "학교",
+   "obj_class": "body",
+   "exempt": "∃ n. 운영필요(n) ∧ 국방부장관(n)",
+   "note": "단서: 국방부장관은 운영 필요 시 과를 폐합·증설하거나 과 외 부서를 둘 수 있다 (별도 규범으로 처리 가능)",
+   "id": "A9.N1",
+   "src": "L000945.A9.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "설치(x)",
+   "tgt": "공군항공과학고등학교",
+   "tgt_class": "body",
+   "obj": "공군항공과학고등학교",
+   "obj_class": "body",
+   "note": "목적 선언부로 본문 의무 아님; 설치 주체는 법 자체",
+   "id": "A1.N1",
+   "src": "L000945.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "학교(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,x) ∧ 내용(e,x)",
+   "tgt": "학교",
+   "tgt_class": "body",
+   "obj": "학교",
+   "obj_class": "body",
+   "note": "기관 설치 근거. 공군에 둔다는 위치를 정하는 선언적 규정이며, 공군은 설치 장소(기관)로 기재되어 있어 별도 개체 공군(x) 을 행위의 상대방으로 두지 않았다.",
+   "id": "A2.N1",
+   "src": "L000945.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "학교(x)",
+   "cond": "⊤",
+   "act": "∃ d. 수업연한(d) ∧ 삼년(d) ∧ 대상(x,d)",
+   "tgt": "수업연한",
+   "tgt_class": "rule",
+   "obj": "학교",
+   "obj_class": "body",
+   "note": "학교의 수업연한을 3년으로 정하는 구성적 규정",
+   "id": "A3.N1",
+   "src": "L000945.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "학생(x)",
+   "cond": "학생(x) ∧ 입학(a,x)",
+   "act": "∃ e. 부사관후보생병적편입(e,x) ∧ 입학한날(a,x) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "tgt": "병적",
+   "tgt_class": "record",
+   "obj": "부사관후보생",
+   "obj_class": "body",
+   "note": "편입 시점은 입학한 날로 고정된 선언적 규정; 편입의 주체는 명시되지 않아 학생을 행위자로 둠",
+   "id": "A5.N1",
+   "src": "L000945.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "학교(x)",
+   "cond": "⊤",
+   "act": "∃ c. 구성(x,c) ∧ 군사학과정(c) ∧ ∃ d. 구성(x,d) ∧ 일반학과정(d)",
+   "tgt": "교육과정",
+   "tgt_class": "record",
+   "obj": "학교",
+   "obj_class": "body",
+   "note": "교육과정은 군사학 과정과 일반학 과정으로 구성된다",
+   "id": "A6.N1",
+   "src": "L000945.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "일반학과정(d) ∧ 구성(x,d)",
+   "cond": "⊤",
+   "act": "목적실현충분(d,고등학교교육목적)",
+   "tgt": "고등학교 교육의 목적",
+   "tgt_class": "act",
+   "obj": "일반학 과정",
+   "obj_class": "record",
+   "note": "고등학교 교육목적은 ext L000900.A45 참조",
+   "id": "A6.N3",
+   "src": "L000945.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ (교장(y) ∨ 교직원(y) ∨ 부교장(y) ∨ 교관(y) ∨ 행정직원(y))",
+   "tgt": "교장과 교직원",
+   "tgt_class": "body",
+   "obj": "학교",
+   "obj_class": "body",
+   "note": "부교장·교관·행정직원을 교직원으로 두는 취지",
+   "id": "A7.N1",
+   "src": "L000945.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "장성급장교(j) ∨ 영관급장교(j)",
+   "act": "∃ e. 보하다(e) ∧ 행위자(e,x) ∧ 대상(e,j) ∧ 공군참모총장제청(e,j)",
+   "tgt": "장교",
+   "tgt_class": "person",
+   "obj": "교장",
+   "obj_class": "body",
+   "note": "교장 임용 절차: 공군참모총장 제청, 국방부장관 보임",
+   "id": "A7.N2",
+   "src": "L000945.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "교직원(x) → 군인군무원(x)",
+   "tgt": "군인 및 군무원",
+   "tgt_class": "person",
+   "obj": "교직원",
+   "obj_class": "body",
+   "id": "A7.N3",
+   "src": "L000945.A7.P3"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "교육담당교관(y)",
+   "act": "∃ e. 임명(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "교관",
+   "tgt_class": "person",
+   "obj": "교관",
+   "obj_class": "body",
+   "note": "국방부장관 임명은 교육부장관 동의를 얻어야 함: 동의 사건 d 를 포함하는 조건 추가는 원문 'of 얻어' 결속 필요",
+   "id": "A8.N2",
+   "src": "L000945.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "교장(x)",
+   "cond": "학교운영사항(k)",
+   "act": "∃ e. 자문(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "교육계획 심의에 관한 사항",
+   "tgt_class": "proceeding",
+   "obj": "학교운영위원회",
+   "obj_class": "body",
+   "note": "자문 목적의 위원회 설치; 원문 '둔다'는 학교운영위원회 설치 선언",
+   "id": "A12.N1",
+   "src": "L000945.A12.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "교장(x)",
+   "cond": "학교운영사항(k)",
+   "act": "∃ e. 자문(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "신입생 선발 및 퇴교 심의에 관한 사항",
+   "tgt_class": "proceeding",
+   "obj": "학교운영위원회",
+   "obj_class": "body",
+   "id": "A12.N2",
+   "src": "L000945.A12.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "교장(x)",
+   "cond": "학교운영사항(k)",
+   "act": "∃ e. 자문(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "학교운영의 중요한 정책에 관한 사항",
+   "tgt_class": "proceeding",
+   "obj": "학교운영위원회",
+   "obj_class": "body",
+   "id": "A12.N3",
+   "src": "L000945.A12.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "w"
+   ],
+   "subject": "학교운영위원회(x)",
+   "cond": "⊤",
+   "act": "∀ w. 위원(w,x) → (학부모위원(w) ∨ 교직원위원(w) ∨ 지역위원(w))",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "학교운영위원회",
+   "obj_class": "body",
+   "id": "A12.N4",
+   "src": "L000945.A12.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "학교운영위원회(x)",
+   "cond": "위원(y,x)",
+   "act": "∃ e. 무기명투표(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,위원장)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "학교운영위원회",
+   "obj_class": "body",
+   "id": "A12.N5",
+   "src": "L000945.A12.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "y",
+    "x",
+    "k"
+   ],
+   "subject": "위원장(y,x)",
+   "cond": "업무(k,x)",
+   "act": "∃ e. 총괄(e) ∧ 행위자(e,y) ∧ 대상(e,k)",
+   "tgt": "학교운영위원회의 업무",
+   "tgt_class": "act",
+   "obj": "학교운영위원회",
+   "obj_class": "body",
+   "id": "A12.N6",
+   "src": "L000945.A12.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "y",
+    "x",
+    "m"
+   ],
+   "subject": "위원장(y,x)",
+   "cond": "회의(m,x)",
+   "act": "∃ e. 소집(e) ∧ 행위자(e,y) ∧ 대상(e,m) ∧ 의장(e,y)",
+   "tgt": "회의",
+   "tgt_class": "proceeding",
+   "obj": "학교운영위원회",
+   "obj_class": "body",
+   "id": "A12.N7",
+   "src": "L000945.A12.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "결격사유(x)",
+   "act": "∃ e. 선출(e) ∧ 행위자(e,x) ∧ 대상(e,x) ∧ 위원(x)",
+   "tgt": "학교운영위원회 위원 선출",
+   "tgt_class": "body",
+   "obj": "학교운영위원회 위원",
+   "obj_class": "body",
+   "note": "원문은 결격사유 있는 사람이 위원으로 선출될 수 없다는 금지. 행위자는 선출 주체 (미상)로 두고 대상(e,x) 결속",
+   "id": "A13.N1",
+   "src": "L000945.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "결격사유(x)",
+   "act": "∃ e. 퇴직(e) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "tgt": "위원직",
+   "tgt_class": "body",
+   "obj": "학교운영위원회 위원",
+   "obj_class": "body",
+   "note": "당연히 퇴직: 별도 처분 없이 자동 효과",
+   "id": "A13.N2",
+   "src": "L000945.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "졸업자(x)",
+   "cond": "졸업자(x)",
+   "act": "∃ e. 공군하사임용(e,x)",
+   "tgt": "졸업자",
+   "tgt_class": "person",
+   "obj": "공군의 하사",
+   "obj_class": "body",
+   "note": "군인사법 제3조 규정에 따른 임용을 선언하며 임용 사건은 원문에 명시되지 않음",
+   "id": "A10.N1",
+   "src": "L000945.A10"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "졸업자(x)",
+   "cond": "졸업자(x) ∧ ∃ e. 공군하사임용(e,x)",
+   "act": "장기복무(x)",
+   "tgt": "복무",
+   "tgt_class": "act",
+   "obj": "복무",
+   "obj_class": "act",
+   "note": "이 경우 = N1 의 임용 조건, 복무 구분은 군인사법 제6조 장기복무",
+   "id": "A10.N2",
+   "src": "L000945.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "∃ b. 학교(b) ∧ 입학할수있는자(x,b)",
+   "act": "입학자격있음(x) ∧ 연령범위(x)",
+   "tgt": "입학 자격",
+   "tgt_class": "right",
+   "obj": "학교",
+   "obj_class": "body",
+   "exempt": "입학금지(x)",
+   "note": "입학자격 요건을 정의하는 구성적 규정. 단서(exempt)에서 입학금지 사유를 규율한다.",
+   "id": "A4.N1",
+   "src": "L000945.A4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A11",
+   "src": "L000945",
+   "as": "고등학교를 졸업한 자",
+   "who": "∀ x. 학교졸업(x) → 고등학교졸업(x)",
+   "scope": {
+    "uids": [
+     "L000900"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

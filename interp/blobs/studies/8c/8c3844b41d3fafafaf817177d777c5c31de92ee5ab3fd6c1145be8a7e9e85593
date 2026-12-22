@@ -1,0 +1,71 @@
+consistency problems: 0
+Counter({('explained_by_relation', 'inferred'): 44, ('explained_by_relation', 'statutory'): 10, ('open_relation', 'unknown'): 6, ('open_relation', 'disputed/unknown'): 3})
+by judged: Counter({('deliberate', 'explained_by_relation', 'inferred'): 30, ('unjudged', 'explained_by_relation', 'inferred'): 10, ('deliberate', 'explained_by_relation', 'statutory'): 6, ('worth_review', 'open_relation', 'unknown'): 5, ('worth_review', 'explained_by_relation', 'inferred'): 3, ('unjudged', 'explained_by_relation', 'statutory'): 3, ('worth_review', 'open_relation', 'disputed/unknown'): 2, ('deliberate', 'open_relation', 'disputed/unknown'): 1, ('worth_review', 'explained_by_relation', 'statutory'): 1, ('unjudged', 'open_relation', 'unknown'): 1, ('noise', 'explained_by_relation', 'inferred'): 1})
+by force: Counter({('in_force', 'explained_by_relation'): 41, ('not_yet_in_force', 'explained_by_relation'): 13, ('in_force', 'open_relation'): 9})
+class_effect: Counter({'narrower': 15, 'co_holder:distinct': 14, 'wider': 11, 'overlap': 5, 'distinct': 4, 'same_class': 3, 'co_holder:distinct co_holder:overlap': 2})
+relations used: 44 [('TR-0045', 9), ('TR-0046', 5), ('TR-0062', 4), ('TR-0087', 4), ('TR-0043', 3), ('TR-0013', 3), ('TR-0007', 3), ('TR-0122', 3), ('TR-0121', 3), ('TR-0117', 3), ('TR-0035', 2), ('TR-0010', 2)]
+distinct inferred relations/rules behind explained(inferred): 25
+1 가족관계의 등록 등에  | 재외국민 ~ 국민 | 재외국민@L010444 ~ 외국에 있는 국민@L010444.A35.P2 | explained_by_relation inferred same_class TR-0035  | judged: worth_review
+2 국민의 형사재판 참여에 | 누구든지 ~ 국민 | 누구든지 ~ 국민 | explained_by_relation inferred wider TR-0045  | judged: deliberate
+3 공직선거법 | 국민 ~ 주민 | 국민 ~ 주민등록 주민인 국민@L001725.A16.P3 | explained_by_relation statutory wider TR-0043  | judged: deliberate
+4 정보통신망 이용촉진 및 | 누구든지 ~ 피고 | 누구든지 ~ 피고#civil | explained_by_relation inferred wider RULE-TOP  | judged: deliberate
+5 대한민국헌법 | 모든 국민 ~ 형사피고인 | 국민 ~ 형사피고인@L001444 | explained_by_relation inferred overlap TR-0062  | judged: deliberate
+6 출입국관리법 | 외국인 ~ 누구든지 | 외국인@L001707 ~ 누구든지 | explained_by_relation inferred narrower TR-0013; TR-0046  | judged: deliberate
+7 출입국관리법 시행규칙 | 외국인 ~ 국민 | 외국인@L001707 ~ 국민@L001707 | explained_by_relation statutory distinct TR-0010  | judged: deliberate
+8 대한민국헌법 | 모든 국민 ~ 누구든지 | 국민 ~ 병역의무 이행자@L001444.A39.P2 | explained_by_relation inferred wider TR-0066  | judged: worth_review
+9 인신매매등방지 및 피해 | 범죄피해자 ~ 피해자 | 범죄피해자@L014071 ~ 피해자@L014071 | explained_by_relation statutory narrower TR-0069  | judged: deliberate
+10 출입국관리법 | 외국인 ~ 누구든지 | 외국인@L001707 ~ 누구든지 | explained_by_relation inferred narrower TR-0013; TR-0046  | judged: 
+11 대한민국헌법 | 누구든지 ~ 형사피고인 | 체포ㆍ구속된 사람@L001444.A12 ~ 형사피고인@L001444 | open_relation disputed/unknown  TR-0059; TR-0139  | judged: worth_review
+12 대한민국헌법 | 모든 국민 ~ 형사피고인 | 국민 ~ 형사피고인@L001444 | explained_by_relation inferred overlap TR-0062  | judged: deliberate
+13 출입국관리법 | 외국인 ~ 누구든지 | 외국인@L001707 ~ 누구든지 | explained_by_relation inferred narrower TR-0013; TR-0046  | judged: 
+14 정치자금법 | 개인 ~ 누구든지 | 개인 ~ 누구든지 | explained_by_relation inferred narrower TR-0005; TR-0044  | judged: deliberate
+15 공직선거법 | 국민 ~ 주민 | 국민 ~ 주민등록 주민인 국민@L001725.A16.P3 | explained_by_relation statutory wider TR-0043  | judged: 
+16 대한민국헌법 | 형사피고인 ~ 누구든지 | 형사피고인@L001444 ~ 체포ㆍ구속된 사람@L001444.A12 | open_relation disputed/unknown  TR-0059; TR-0139  | judged: deliberate
+17 대한민국헌법 | 모든 국민 ~ 누구든지 | 국민 ~ 누구든지 | open_relation unknown  TR-0136  | judged: worth_review
+18 대한민국헌법 | 모든 국민 ~ 누구든지 | 국민 ~ 누구든지 | open_relation unknown  TR-0137  | judged: worth_review
+19 가족관계의 등록 등에  | 재외국민 ~ 국민 | 재외국민@L010444 ~ 외국에 있는 국민@L010444.A35.P2 | explained_by_relation inferred same_class TR-0035  | judged: worth_review
+20 환경분쟁 조정 및 환경 | 누구든지 ~ 국민 | 누구든지 ~ 국민 | explained_by_relation inferred wider TR-0045  | judged: deliberate
+21 응급의료에 관한 법률 | 모든 국민 ~ 누구든지 | 국민 ~ 누구든지 | explained_by_relation inferred narrower TR-0045  | judged: deliberate
+22 주민등록법 | 주민 ~ 누구든지 | 주민(재외국민 제외)@L001655.A10.P1 ~ 누구든지 | explained_by_relation inferred narrower TR-0040; TR-0037; TR-0044  | judged: deliberate
+23 주민등록법 | 재외국민 ~ 누구든지 | 재외국민@L001655 ~ 누구든지 | explained_by_relation inferred narrower TR-0028; TR-0025; TR-0045  | judged: deliberate
+24 대한민국헌법 | 국민 ~ 형사피고인 | 국민 ~ 형사피고인@L001444 | explained_by_relation inferred overlap TR-0062  | judged: deliberate
+25 대한민국헌법 | 모든 국민 ~ 누구든지 | 국민 ~ 체포ㆍ구속된 사람@L001444.A12 | open_relation unknown  TR-0137  | judged: worth_review
+26 근로기준법 | 사업주 ~ 사용자 | 사업주@L001872 ~ 사용자#employer@L001872 | explained_by_relation statutory narrower TR-0075  | judged: worth_review
+27 출입국관리법 | 외국인 ~ 국민 | 외국인@L001707 ~ 미수교국등 국민@L001707.A7.P4 | explained_by_relation inferred wider TR-0020  | judged: 
+28 대한민국헌법 | 누구든지 ~ 모든 국민 | 누구든지 ~ 국민 | open_relation unknown  TR-0138  | judged: 
+29 보건의료기본법 | 누구든지 ~ 모든 국민 | 누구든지 ~ 국민 | explained_by_relation inferred wider TR-0045  | judged: deliberate
+30 제주특별자치도 설치 및 | 외국인 ~ 누구든지 | 외국인 ~ 누구든지 | explained_by_relation inferred narrower TR-0046  | judged: deliberate
+31 제주특별자치도 설치 및 | 외국인 ~ 누구든지 | 외국인 ~ 누구든지 | explained_by_relation inferred narrower TR-0046  | judged: deliberate
+32 상훈법 | 국민이나 외국인 ~ 국민 | 외국인 + 국민 ~ 국민 + 우방국 국민@L001427.A2 | open_relation unknown  TR-0022  | judged: worth_review
+33 대한민국헌법 | 형사피의자 또는 형사피고인 ~ 국민 | 형사피의자@L001444 + 형사피고인@L001444 ~ 국민 | explained_by_relation inferred overlap TR-0063; TR-0062  | judged: deliberate
+34 환경영향평가법 | 국가, 지방자치단체 및 사업자 ~ 국가, 지방자치단체, 사업자 및 국민 | 지방자치단체 + 사업자@L002016 + 국가 ~ 지방자치단체 + 사업자@L002016 + 국민 + 국가 | explained_by_relation inferred co_holder:distinct co_holder:overlap TR-0007; TR-0122; TR-0111; TR-0121  | judged: deliberate
+35 환경정책기본법 | 사업자 ~ 국가, 지방자치단체 및 사업자 | 사업자@L000173 ~ 지방자치단체 + 사업자@L000173 + 국가 | explained_by_relation inferred co_holder:distinct TR-0107; TR-0106  | judged: deliberate
+36 장애인고용촉진 및 직업 | 사업주 ~ 사업주 및 근로자 | 사업주@L001763 ~ 근로자@L001763 + 사업주@L001763 | explained_by_relation inferred co_holder:distinct TR-0086  | judged: deliberate
+37 장애인고용촉진 및 직업 | 사업주 및 근로자 ~ 사업주 | 근로자@L001763 + 사업주@L001763 ~ 사업주@L001763 | explained_by_relation inferred co_holder:distinct TR-0086  | judged: deliberate
+38 국민연금법 | 근로자와 사용자 ~ 근로자 | 근로자@L001781 + 사용자#employer@L001781 ~ 근로자@L001781 | explained_by_relation inferred co_holder:distinct TR-0095  | judged: deliberate
+39 축산물 위생관리법 | 영업자 및 종업원 ~ 영업자 | 종업원@L001507 + 영업자@L001507 ~ 영업자@L001507 | explained_by_relation inferred co_holder:distinct TR-0116  | judged: deliberate
+40 고용보험 및 산업재해보 | 사업주와 근로자 ~ 사업주 | 근로자@L009589 + 사업주@L009589 ~ 사업주@L009589 | explained_by_relation inferred co_holder:distinct TR-0087  | judged: deliberate
+41 대한민국헌법 | 모든 국민 ~ 누구든지 | 국민 ~ 체포ㆍ구속된 사람@L001444.A12 | open_relation unknown  TR-0138  | judged: worth_review
+42 대한민국헌법 | 모든 국민 ~ 피해자 | 국민 ~ 언론ㆍ출판 피해자@L001444.A21.P4 | explained_by_relation inferred overlap TR-0064  | judged: deliberate
+43 주민등록법 | 주민 ~ 재외국민 | 주민(재외국민 제외)@L001655.A10.P1 ~ 재외국민@L001655 | explained_by_relation statutory distinct TR-0041  | judged: deliberate
+44 고용보험 및 산업재해보 | 사업주와 근로자 ~ 사업주 | 근로자@L009589 + 사업주@L009589 ~ 사업주@L009589 | explained_by_relation inferred co_holder:distinct TR-0087  | judged: 
+45 고용보험 및 산업재해보 | 사업주와 근로자 ~ 사업주 | 근로자@L009589 + 사업주@L009589 ~ 사업주@L009589 | explained_by_relation inferred co_holder:distinct TR-0087  | judged: deliberate
+46 축산물 위생관리법 | 영업자 및 종업원 ~ 영업자 | 종업원@L001507 + 영업자@L001507 ~ 영업자@L001507 | explained_by_relation inferred co_holder:distinct TR-0116  | judged: 
+47 근로기준법 | 사업주 ~ 사용자 | 사업주@L001872 ~ 사용자#employer@L001872 | explained_by_relation statutory narrower TR-0075  | judged: 
+48 재외국민등록법 | 국민 ~ 재외국민 | 등록대상 국민@L000001.A2 ~ 재외국민@L000001.A3 | explained_by_relation statutory same_class TR-0033  | judged: deliberate
+49 응급의료에 관한 법률 | 모든 국민 ~ 누구든지 | 국민 ~ 누구든지 | explained_by_relation inferred narrower TR-0045  | judged: deliberate
+50 응급의료에 관한 법률 | 모든 국민 ~ 누구든지 | 국민 ~ 누구든지 | explained_by_relation inferred narrower TR-0045  | judged: 
+51 응급의료에 관한 법률 | 모든 국민 ~ 누구든지 | 국민 ~ 누구든지 | explained_by_relation inferred narrower TR-0045  | judged: deliberate
+52 동물보호법 | 누구든지 ~ 모든 국민 | 누구든지 ~ 국민 | explained_by_relation inferred wider TR-0045  | judged: deliberate
+53 대한민국헌법 | 형사피고인 ~ 형사피의자 또는 형사피고인 | 형사피고인@L001444 ~ 형사피의자@L001444 + 형사피고인@L001444 | open_relation disputed/unknown  TR-0060; TR-0140  | judged: worth_review
+54 공직선거법 | 국민 ~ 주민 | 국민 ~ 주민등록 주민인 국민@L001725.A16.P3 | explained_by_relation statutory wider TR-0043  | judged: deliberate
+55 환경정책기본법 | 국민 ~ 국가, 지방자치단체, 사업자 및 국민 | 국민 ~ 지방자치단체 + 사업자@L000173 + 국민 + 국가 | explained_by_relation inferred co_holder:distinct co_holder:overlap TR-0007; TR-0122; TR-0108; TR-0121  | judged: noise
+56 출입국관리법 | 국민 ~ 국민 | 국민@L001707 ~ 미수교국등 국민@L001707.A7.P4 | explained_by_relation inferred distinct TR-0020; TR-0010  | judged: 
+57 대한민국헌법 | 형사피고인 ~ 형사피해자 | 형사피고인@L001444 ~ 형사피해자@L001444 | explained_by_relation inferred distinct TR-0061  | judged: deliberate
+58 식품위생법 | 영업자와 종업원 ~ 영업자 | 종업원@L001805 + 영업자@L001805 ~ 영업자@L001805 | explained_by_relation inferred co_holder:distinct TR-0117  | judged: deliberate
+59 고용보험 및 산업재해보 | 사업주와 근로자 ~ 사업주 | 근로자@L009589 + 사업주@L009589 ~ 사업주@L009589 | explained_by_relation inferred co_holder:distinct TR-0087  | judged: 
+60 환경정책기본법 | 국가, 지방자치단체, 사업자 및 국민 ~ 국가와 지방자치단체 | 지방자치단체 + 사업자@L000173 + 국민 + 국가 ~ 지방자치단체 + 국가 | explained_by_relation inferred co_holder:distinct TR-0107; TR-0106; TR-0007; TR-0122; TR-0121  | judged: 
+61 식품위생법 | 영업자와 종업원 ~ 영업자 | 종업원@L001805 + 영업자@L001805 ~ 영업자@L001805 | explained_by_relation inferred co_holder:distinct TR-0117  | judged: 
+62 식품위생법 | 영업자 ~ 영업자와 종업원 | 영업자@L001805 ~ 종업원@L001805 + 영업자@L001805 | explained_by_relation inferred co_holder:distinct TR-0117  | judged: deliberate
+63 재외국민의 가족관계등록 | 국민 ~ 재외국민 | 국민 ~ 재외국민@L001170 | explained_by_relation statutory wider TR-0026  | judged: 
+low_priority (mechanical): [(('also_same', 'explained_by_relation', 'inferred'), 1), (('effort_vs_ban', 'explained_by_relation', 'inferred'), 4), (('proviso_member', 'no_relation', ''), 1), (('public', 'explained_by_relation', 'inferred'), 353), (('public', 'no_relation', ''), 92), (('union_of_cited', 'explained_by_relation', 'inferred'), 6), (('union_of_cited', 'no_relation', ''), 18)]

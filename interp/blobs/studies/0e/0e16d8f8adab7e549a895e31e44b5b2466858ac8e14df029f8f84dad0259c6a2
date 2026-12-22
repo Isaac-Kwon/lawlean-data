@@ -1,0 +1,75 @@
+# -*- coding: utf-8 -*-
+import sys, json, os, hashlib, csv, datetime
+RUN, SCR = sys.argv[1], sys.argv[2]
+WS = "<workspace>"
+def sha(p): return hashlib.sha256(open(p, "rb").read()).hexdigest()
+D = json.load(open(os.path.join(SCR, "trty_sel.json"), encoding="utf-8"))
+trty_sha = dict((l.split()[1], l.split()[0]) for l in open(os.path.join(SCR, "tr_trty_sha.txt"), encoding="utf-8"))
+list_sha = [(l.split()[1], l.split()[0]) for l in open(os.path.join(SCR, "tr_list_sha.txt"), encoding="utf-8")]
+recs = [json.loads(l) for l in open(os.path.join(RUN, "extension.jsonl"), encoding="utf-8")]
+cited = {}
+for r in recs:
+    for p in r["treaty_provisions"]: cited[p["serial"]] = cited.get(p["serial"], 0) + 1
+in_table = {r["serial"] for r in csv.DictReader(open(os.path.join(RUN, "treaties.tsv"), encoding="utf-8"), delimiter="\t")}
+inputs = [
+  {"path": "data/legalize-kr/kr/대한민국헌법/헌법.md", "pin": "430ea6e8", "sha256": sha(WS + "/data/legalize-kr/kr/대한민국헌법/헌법.md"), "use": "제10조-제39조, units and written holders"},
+  {"path": "data/legalize-kr/kr/국가배상법/법률.md", "pin": "430ea6e8", "sha256": sha(WS + "/data/legalize-kr/kr/국가배상법/법률.md"), "use": "제7조 named in REVIEW.md and in the reason of unit 29-1 (not a verdict basis)"},
+  {"path": "data/legalize-kr/kr/범죄피해자보호법/법률.md", "pin": "430ea6e8", "sha256": sha(WS + "/data/legalize-kr/kr/범죄피해자보호법/법률.md"), "use": "제23조 named in REVIEW.md and in the reason of unit 30 (not a verdict basis)"},
+  {"path": "out/runs/20261222-143145-f6_noharness-f372/KRConst/Base.lean", "sha256": sha(WS + "/out/runs/20261222-143145-f6_noharness-f372/KRConst/Base.lean"), "use": "context only: vocabulary for the Lean sketch in REVIEW.md section 8; not edited"},
+  {"path": "out/runs/20261222-143145-f6_noharness-f372/NOTES_Base.md", "sha256": sha(WS + "/out/runs/20261222-143145-f6_noharness-f372/NOTES_Base.md"), "use": "context only"},
+  {"remote_host": "<host>", "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trtyList/", "files": len(list_sha),
+   "sha256_of_listing": hashlib.sha256(open(os.path.join(SCR, "tr_list_sha.txt"), "rb").read()).hexdigest(),
+   "listing_format": "output of `sha256sum trtyList/*.json | sort -k2` run in lawgo-api/",
+   "use": "treaty list, 3,619 rows; name search", "file_sha256": {n: h for n, h in list_sha}},
+  {"remote_host": "<host>", "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/", "files": len(trty_sha),
+   "sha256_of_listing": hashlib.sha256(open(os.path.join(SCR, "tr_trty_sha.txt"), "rb").read()).hexdigest(),
+   "listing_format": "output of `ls | sort | xargs sha256sum` run in lawgo-api/trty/",
+   "use": "all records scanned for kind and subject field (다자조약분야명); the records read in full are listed one by one below"},
+]
+for s, r in D.items():
+    assert trty_sha[s + ".json"] == r["sha256"], s
+    inputs.append({"remote_host": "<host>", "remote_path": r["path"], "sha256": r["sha256"], "bytes": r["bytes"],
+                   "name": r["조약기본정보"]["조약명_한글"].strip(), "in_treaties_tsv": s in in_table, "provisions_cited": cited.get(s, 0)})
+def rows(p):
+    with open(p, encoding="utf-8") as f: return sum(1 for _ in f)
+outs = []
+for name, art in [("treaties.tsv", "treaty registry"), ("rights.tsv", "units with written holder"), ("extension.jsonl", "verdict per unit"),
+                  ("REVIEW.md", "review"), ("code/pull.py", "code"), ("code/build.py", "code"), ("code/tdata.py", "review data"),
+                  ("code/tverdicts.py", "review data"), ("code/mkreview.py", "code"), ("code/mkmanifest.py", "code")]:
+    p = os.path.join(RUN, name)
+    o = {"path": name, "artifact": art, "sha256": sha(p), "bytes": os.path.getsize(p)}
+    if name.endswith((".tsv", ".jsonl")): o["rows"] = rows(p) - (1 if name.endswith(".tsv") else 0)
+    outs.append(o)
+verd = {}
+for r in recs:
+    k = r["verdict"] + (" (partial)" if r["partial"] else ""); verd[k] = verd.get(k, 0) + 1
+m = {
+ "schema": "lawlean.run/v1",
+ "run_id": "20261222-154944-treaty_ext-e87b",
+ "stage": "treaty_ext",
+ "status": "ok",
+ "started": "2026-12-22T15:49:44+09:00",
+ "finished": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=9))).isoformat(timespec="seconds"),
+ "purpose": "TR: treaty extension review of the fundamental rights in 헌법 제2장 (제10조-제39조). The Constitution is read as written; for each unit the cached treaties in force for Korea are checked for a similar provision with a wider holder (hook: 헌법 제6조①②). Output is a review table for the owner and the input of a later Lean extension module; no Lean file in this run.",
+ "model": "claude-fable-5-2 (Claude Code subagent)",
+ "corpus_pins": {"legalize-kr": "430ea6e8"},
+ "params": {
+  "articles": "제10조-제39조 (제2장)",
+  "units": len(recs), "paragraphs": 76,
+  "unit_rule": "one unit per paragraph; split where the written holder changes inside the paragraph",
+  "verdict_values": ["treaty_extends", "treaty_same_class", "treaty_narrower", "no_counterpart", "unclear", "not_applicable"],
+  "verdict_basis": "cached Korean treaty text only; case law and committee views excluded (REVIEW.md section 9 lists remembered ones, marked unverified)",
+  "text_ko_rule": "verbatim cut of the cached record text after whitespace normalisation (HTML entities and tags removed; tab, newline and runs of spaces -> one space); asserted by code/build.py",
+  "treaty_search": {"list_name_keywords": "인권|권리|규약|고문|차별|난민|무국적|아동|여성|장애인|노예|집단살해|강제실종|강제노동|결사의 자유|단결권|인신매매|이주|국적|제네바|...", "record_subject_fields": ["인권", "노동", "난민/국적", "전쟁/인도법", "외교/영사관계"]},
+  "host": "<host>",
+  "network": "none (no web, no API, no downloads)",
+  "scripts": ["code/pull.py", "code/build.py", "code/mkreview.py", "code/mkmanifest.py"],
+  "scratch_not_kept": "trty_sel.json (output of pull.py: the selected records in full) stays in the session scratch directory; whole records are not copied into the run"
+ },
+ "counts": {"verdicts": verd, "provisions_cited": sum(len(r["treaty_provisions"]) for r in recs), "treaty_records_cited": len(cited)},
+ "inputs": inputs,
+ "outputs": outs,
+ "notes": ["data/ and the treaty cache were read only.", "Findings are review candidates, not errors."]
+}
+json.dump(m, open(os.path.join(RUN, "manifest.json"), "w", encoding="utf-8", newline="\n"), ensure_ascii=False, indent=1)
+print("manifest ok", len(inputs), "inputs", len(outs), "outputs", verd)

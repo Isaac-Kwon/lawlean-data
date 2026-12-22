@@ -1,0 +1,767 @@
+{
+ "law": "L009511",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "운항중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "x 는 운항 중인 상태(항해·정박·계류·대기 등 사용 상태)에 있다"
+  },
+  {
+   "name": "파괴",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "사건 e 로 개체 x 가 파괴된다"
+  },
+  {
+   "name": "손상",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "사건 e 로 개체 x 가 안전을 위험하게 할 만한 손상을 입는다"
+  },
+  {
+   "name": "선박또는해상구조물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "x 는 선박 또는 해상구조물이다"
+  },
+  {
+   "name": "적재화물",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "화물 g 는 선박 또는 해상구조물 s 에 적재되어 있다"
+  },
+  {
+   "name": "위험손상",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "안전을 위험하게 할 만한",
+   "src": "L009511.A7",
+   "gloss": "사건 e 의 손상이 안전을 위험하게 할 만한 것이다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A1",
+   "gloss": "x 는 법 y 의 목적 선언"
+  },
+  {
+   "name": "위해행위방지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A1",
+   "gloss": "x 는 운항 중인 선박 및 해상구조물에 대한 위해행위의 방지"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "사형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 사형"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "유기징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A42",
+   "gloss": "x 는 유기징역"
+  },
+  {
+   "name": "예비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 예비"
+  },
+  {
+   "name": "음모",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 음모"
+  },
+  {
+   "name": "자수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A52",
+   "gloss": "x 는 자수"
+  },
+  {
+   "name": "살해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P1",
+   "gloss": "사건 e 로 사람 x 를 살해한다"
+  },
+  {
+   "name": "처벌형",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P1",
+   "gloss": "사람 x 가 형 y 에 처해진다"
+  },
+  {
+   "name": "위해목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P1",
+   "gloss": "사건 e 가 운항 중인 선박 또는 해상구조물의 안전을 위험하게 할 목적의 행위이다"
+  },
+  {
+   "name": "장소사람",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P1",
+   "gloss": "사람 x 는 선박 또는 해상구조물 s 에 있다"
+  },
+  {
+   "name": "상해폭행협박",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P2",
+   "gloss": "사건 e 로 사람 x 의 신체를 상해 또는 폭행하거나 사람을 협박한다"
+  },
+  {
+   "name": "예비음모",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P3",
+   "gloss": "사람 x 가 죄 c 를 범할 목적으로 예비 또는 음모한다"
+  },
+  {
+   "name": "착수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P3",
+   "gloss": "사건 e 는 죄 c 의 실행 착수이다"
+  },
+  {
+   "name": "자수사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P3",
+   "gloss": "사람 x 가 사건 e 로 자수한다"
+  },
+  {
+   "name": "감경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P3",
+   "gloss": "형 y 가 감경된다 (사람 x 에 대해)"
+  },
+  {
+   "name": "면제형",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A5.P3",
+   "gloss": "형 y 가 면제된다 (사람 x 에 대해)"
+  },
+  {
+   "name": "제1항죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A5.P3",
+   "gloss": "c 는 제5조제1항의 죄(살해)이다"
+  },
+  {
+   "name": "목적달성위해행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A8",
+   "gloss": "x 는 운항 중인 선박의 안전을 위험하게 할 목적을 가진 행위"
+  },
+  {
+   "name": "선박운항관련기기시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A8",
+   "gloss": "x 는 선박 운항과 관련된 기기 또는 시설"
+  },
+  {
+   "name": "파괴행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A8",
+   "gloss": "사건 e 는 기기·시설 x 의 파괴"
+  },
+  {
+   "name": "중대손상행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A8",
+   "gloss": "사건 e 는 기기·시설 x 에 중대한 손상을 가함"
+  },
+  {
+   "name": "기능장애발생행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A8",
+   "gloss": "사건 e 는 기기·시설 x 를 기능장애 상태에 빠뜨림"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "위험물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A9",
+   "gloss": "x 는 운항 중인 선박 또는 해상구조물의 안전을 위험하게 할 만한 물건이다"
+  },
+  {
+   "name": "설치또는탑재",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009511.A9",
+   "gloss": "사건 e 에서 행위자 x 가 물건 g 를 선박 또는 해상구조물 s 에 설치하거나 탑재한다"
+  },
+  {
+   "name": "위험물건설치탑재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A9",
+   "gloss": "행위자 x 가 위험 물건을 선박 또는 해상구조물에 설치하거나 탑재한 상태 (sanction trigger 용)"
+  },
+  {
+   "name": "강탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A6.P1",
+   "gloss": "c 는 사건 e 로 선박 또는 해상구조물을 강탈하는 행위"
+  },
+  {
+   "name": "강제운항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A6.P1",
+   "gloss": "사건 e 로 선박을 강제로 운항하게 한다"
+  },
+  {
+   "name": "운항중인선박또는해상구조물",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009511.A6.P1",
+   "params": [
+    "x"
+   ],
+   "def": "운항중(x) ∧ (선박(x) ∨ 해상구조물(x))",
+   "gloss": "운항 중인 선박 또는 해상구조물"
+  },
+  {
+   "name": "예비음모목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A6.P2",
+   "gloss": "사람 x 가 제6조제1항의 죄를 범할 목적으로 사건 e 에서 예비하거나 음모한다"
+  },
+  {
+   "name": "자수실행전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A6.P2",
+   "gloss": "사람 x 가 목적한 죄의 실행에 착수하기 전에 사건 e 로 자수한다"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "거짓정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A10",
+   "gloss": "x 는 거짓된 정보"
+  },
+  {
+   "name": "정보전달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A10",
+   "gloss": "사건 e 로 x 가 정보 c 를 전달한다"
+  },
+  {
+   "name": "안전운항위험",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "선박의 안전운항을 위험하게 한",
+   "src": "L009511.A10",
+   "gloss": "사건 e 가 선박 s 의 안전운항을 위험하게 한다"
+  },
+  {
+   "name": "선박의안전운항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A10",
+   "gloss": "x 는 선박의 안전운항"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "미수범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A25",
+   "gloss": "x 는 실행에 착수하여 결과가 발생하지 아니한 범죄"
+  },
+  {
+   "name": "제6조제1항범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A12.P1",
+   "gloss": "x 는 제6조제1항의 죄 또는 그 미수죄이다"
+  },
+  {
+   "name": "제5조7조범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A12.P2",
+   "gloss": "x 는 제5조제1항·제2항, 제7조의 죄 또는 그 미수죄이다(제5조제2항의 경우 폭행 제외)"
+  },
+  {
+   "name": "제8조10조범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A12.P3",
+   "gloss": "x 는 제8조부터 제10조까지의 죄 또는 그 미수죄이다"
+  },
+  {
+   "name": "살해결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A12.P1",
+   "gloss": "사건 e 로 사람 y 가 살해되거나 사망에 이른다"
+  },
+  {
+   "name": "상해결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A12.P1",
+   "gloss": "사건 e 로 사람 y 의 신체가 상해되거나 상해에 이른다"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "영역밖범행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A3.I1",
+   "gloss": "사람 x 가 대한민국 영역 밖에서 죄 c 를 범함"
+  },
+  {
+   "name": "대한민국선박대상죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A3.I1",
+   "gloss": "죄 c 가 대한민국 선박에 대하여 행해진 죄이다"
+  },
+  {
+   "name": "제5조13조죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A3",
+   "gloss": "c 는 제5조부터 제13조까지의 죄"
+  },
+  {
+   "name": "해상구조물대상죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A3.I2",
+   "gloss": "죄 c 가 대한민국 대륙붕 해상구조물에 대하여 또는 그 해상구조물에서 행해진 죄이다"
+  },
+  {
+   "name": "영역안거주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A3.I3",
+   "gloss": "x 는 대한민국 영역 안에 있는 사람"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "s",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "선박또는해상구조물(s) ∧ 운항중(s) ∧ 파괴(e,s) ∧ 행위자(e,x)",
+   "act": "⊥",
+   "tgt": "운항 중인 선박 또는 해상구조물",
+   "tgt_class": "measure",
+   "obj": "선박 또는 해상구조물",
+   "obj_class": "act",
+   "note": "파괴 또는 손상의 두 행위 유형 중 파괴 분기; 손상 분기는 별도 규범으로 두지 않고 vocab 손상 술어로 표현",
+   "id": "A7.N1",
+   "src": "L009511.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 법(b) ∧ x = b",
+   "cond": "⊤",
+   "act": "목적(x,위해행위방지)",
+   "tgt": "선박 안전 운항과 해상구조물 안전 보호",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언이므로 규범 효력 없음; 위해행위방지는 운항 중인 선박 및 해상구조물에 대한 위해행위 방지를 가리킴",
+   "id": "A1.N1",
+   "src": "L009511.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "∃ e s. 운항중(s) ∧ 선박또는해상구조물(s) ∧ 위해목적(e,s) ∧ 살해(e,x)",
+   "act": "처벌형(x,사형) ∨ 처벌형(x,무기) ∨ 처벌형(x,칠년이상징역)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "사형, 무기 또는 7년 이상의 징역",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L009511.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "∃ e s. 운항중(s) ∧ 선박또는해상구조물(s) ∧ 위해목적(e,s) ∧ 상해폭행협박(e,x)",
+   "act": "처벌형(x,삼년이상유기징역)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "3년 이상의 유기징역",
+   "obj_class": "act",
+   "id": "A5.N2",
+   "src": "L009511.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "사람(x)",
+   "cond": "제1항죄(c) ∧ 예비음모(x,c)",
+   "act": "처벌형(x,십년이하징역)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "10년 이하의 징역",
+   "obj_class": "act",
+   "exempt": "∃ e. 착수(e,c) ∧ 자수사건(x,e)",
+   "alt": "감경(x,형) ∨ 면제형(x,형)",
+   "id": "A5.N3",
+   "src": "L009511.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "선박운항관련기기시설(i) ∧ 목적달성위해행위(x) ∧ (파괴행위(e,i) ∨ 중대손상행위(e,i) ∨ 기능장애발생행위(e,i))",
+   "act": "⊥",
+   "tgt": "기기·시설",
+   "tgt_class": "measure",
+   "obj": "선박 운항 관련 기기·시설",
+   "obj_class": "act",
+   "note": "징역 처벌 규정이므로 sanction 으로 분류하되 본 슬롯은 행위 자체 규율",
+   "id": "A8.N1",
+   "src": "L009511.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "s",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "운항중인선박또는해상구조물(s) ∧ 강탈(e,s) ∧ 행위자(e,x)",
+   "act": "⊤",
+   "tgt": "운항 중인 선박 또는 해상구조물",
+   "tgt_class": "measure",
+   "obj": "선박 납치",
+   "obj_class": "act",
+   "note": "폭행·협박 등 방법 요건은 강탈 술어에 흡수; 선박 강제운항은 같은 항의 다른 행위태양이므로 별도 norms 로 두지 않음",
+   "id": "A6.N1",
+   "src": "L009511.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "v",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "선박(v) ∧ 강제운항(e,v) ∧ 행위자(e,x)",
+   "act": "⊤",
+   "tgt": "선박",
+   "tgt_class": "measure",
+   "obj": "선박 납치",
+   "obj_class": "act",
+   "note": "N1 과 선택 관계 (또는)",
+   "id": "A6.N2",
+   "src": "L009511.A6.P2"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 제1항부터(b) ∧ 미수범(x) ∧ 규정(b,x)",
+   "cond": "⊤",
+   "act": "처벌(x)",
+   "tgt": "미수범",
+   "tgt_class": "act",
+   "obj": "미수범",
+   "obj_class": "act",
+   "note": "선언적 처벌 규정; 제1항부터 제3항까지는 기관 상수 대신 술어로 표현",
+   "id": "A12.N7",
+   "src": "L009511.A12.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "외국인(x)",
+   "cond": "제5조13조죄(c) ∧ ((영역밖범행(x,c) ∧ 대한민국선박대상죄(c)) ∨ (영역밖범행(x,c) ∧ 해상구조물대상죄(c)) ∨ (영역밖범행(x,c) ∧ 영역안거주(x)))",
+   "act": "⊤",
+   "tgt": "이 법",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "세 호 중 하나에 해당하는 외국인에게 이 법을 적용한다는 적용 범위 선언. 세 호의 조건을 하나의 선언 슬롯으로 묶음",
+   "id": "A3.N1",
+   "src": "L009511.A3"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A7.N1",
+   "src": "L009511.A7",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[N1](x,s,e)",
+   "cap": []
+  },
+  {
+   "id": "A8.N1",
+   "src": "L009511.A8",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A8.N1](x,i,e)",
+   "cap": []
+  },
+  {
+   "id": "A9.N1",
+   "src": "L009511.A9",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ g s. 위험물건(g) ∧ 운항중(s) ∧ 선박또는해상구조물(s) ∧ 적재화물(s,g) ∧ 설치또는탑재(x,g,s)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 7
+    }
+   ]
+  },
+  {
+   "id": "A6.P1",
+   "src": "L009511.A6.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[N1](x,s,e) ∨ @breach[N2](x,v,e)",
+   "cap": []
+  },
+  {
+   "id": "A6.P2",
+   "src": "L009511.A6.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "예비음모목적(x,e)",
+   "cap": []
+  },
+  {
+   "id": "A10.S1",
+   "src": "L009511.A10",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 사람(x) → 사람(x)",
+   "trigger": "∃ e c s. 정보전달(e,c) ∧ 행위자(e,x) ∧ 거짓정보(c) ∧ 안전운항위험(e,s)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 50000000
+    }
+   ]
+  },
+  {
+   "id": "A12.P1.I1",
+   "src": "L009511",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ e y. 살해결과(e,y) ∧ 행위자(e,x) ∧ 제6조제1항범죄(x)",
+   "cap": []
+  },
+  {
+   "id": "A12.P1.I2",
+   "src": "L009511",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ e y. 상해결과(e,y) ∧ 행위자(e,x) ∧ 제6조제1항범죄(x)",
+   "cap": []
+  },
+  {
+   "id": "A12.P2.I1",
+   "src": "L009511",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ e y. 살해결과(e,y) ∧ 행위자(e,x) ∧ 제5조7조범죄(x)",
+   "cap": []
+  },
+  {
+   "id": "A12.P2.I2",
+   "src": "L009511",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ e y. 상해결과(e,y) ∧ 행위자(e,x) ∧ 제5조7조범죄(x)",
+   "cap": []
+  },
+  {
+   "id": "A12.P3.I1",
+   "src": "L009511",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ e y. 살해결과(e,y) ∧ 행위자(e,x) ∧ 제8조10조범죄(x)",
+   "cap": []
+  },
+  {
+   "id": "A12.P3.I2",
+   "src": "L009511",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ e y. 상해결과(e,y) ∧ 행위자(e,x) ∧ 제8조10조범죄(x)",
+   "cap": []
+  }
+ ],
+ "deemings": []
+}

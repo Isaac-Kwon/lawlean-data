@@ -1,0 +1,2973 @@
+{
+ "law": "L000274",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "자본금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A451",
+   "gloss": "x 는 회사 y 의 자본금"
+  },
+  {
+   "name": "공사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000274.A2",
+   "gloss": "x 는 한국도로공사 (정의어 공사)",
+   "params": [
+    "x"
+   ],
+   "def": "한국도로공사(x)"
+  },
+  {
+   "name": "주식발행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A5",
+   "gloss": "x 는 공사가 발행하는 주식의 발행 행위 대상"
+  },
+  {
+   "name": "주식종류",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000274.A5",
+   "instrument": "대통령령",
+   "what": "발행하는 주식의 종류",
+   "gloss": "c 는 공사가 발행하는 주식의 종류"
+  },
+  {
+   "name": "주식금액",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000274.A5",
+   "instrument": "대통령령",
+   "what": "1주의 금액",
+   "gloss": "c 는 1주의 금액"
+  },
+  {
+   "name": "발행시기",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000274.A5",
+   "instrument": "대통령령",
+   "what": "주식 발행의 시기",
+   "gloss": "c 는 주식 발행 시기"
+  },
+  {
+   "name": "발행총수",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000274.A5",
+   "instrument": "대통령령",
+   "what": "발행 주식의 총수",
+   "gloss": "c 는 발행 주식의 총수"
+  },
+  {
+   "name": "주금납입액",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000274.A5",
+   "instrument": "대통령령",
+   "what": "주금의 납입액",
+   "gloss": "c 는 주금의 납입액"
+  },
+  {
+   "name": "주금납입방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000274.A5",
+   "instrument": "대통령령",
+   "what": "주금의 납입 시기 및 방법 (정부 출자가 아닌 경우)",
+   "gloss": "c 는 주금 납입 시기 및 방법"
+  },
+  {
+   "name": "정부출자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A5",
+   "gloss": "정부 e 가 공사 y 의 자본금을 출자한다"
+  },
+  {
+   "name": "재정경제부장관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "재정경제부장관",
+   "gloss": "x 는 재정경제부장관"
+  },
+  {
+   "name": "재정경제부장관결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A5",
+   "gloss": "재정경제부장관 x 가 c 를 정한다"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "설립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A7.P1",
+   "gloss": "x 는 공사의 설립"
+  },
+  {
+   "name": "주된사무소소재등기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A7.P1",
+   "gloss": "c 는 사건 x 가 주된 사무소의 소재지에서 한 설립등기"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A7.P1",
+   "gloss": "x 는 성립한 공사"
+  },
+  {
+   "name": "대항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A7.P3",
+   "gloss": "사건 e 가 개체 x 에게 등기사항을 대항하는 행위"
+  },
+  {
+   "name": "등기필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A7.P3",
+   "gloss": "c 는 등기가 필요한 사항"
+  },
+  {
+   "name": "등기완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A7.P3",
+   "gloss": "사건 a 가 등기를 마친 사건인 것"
+  },
+  {
+   "name": "제3자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A7.P3",
+   "gloss": "x 는 제3자"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000274.A7.P2",
+   "instrument": "대통령령",
+   "what": "제1항 설립등기와 지사·사무소 설치등기, 이전등기, 변경등기, 그 밖의 공사 등기에 필요한 사항"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지 및 그 정착물"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "수행가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12.P1",
+   "gloss": "x 가 업무 i 를 수행할 수 있다(법령상 근거가 있는 업무)"
+  },
+  {
+   "name": "유료도로",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000249.A2.I2",
+   "see": "유료도로법 L000249.A2.I2",
+   "gloss": "x 는 유료도로"
+  },
+  {
+   "name": "도로",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001821.A2.I1",
+   "see": "도로법 L001821.A2.I1",
+   "gloss": "x 는 도로"
+  },
+  {
+   "name": "도로공사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001821.A2.I7",
+   "see": "도로법 L001821.A2.I7",
+   "gloss": "x 는 도로의 신설·확장·개량·보수에 관한 공사"
+  },
+  {
+   "name": "공사시행관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12.P1.I1",
+   "gloss": "x 가 대상 y 에 관한 공사의 시행과 관리를 한다"
+  },
+  {
+   "name": "연접지역개발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12.P2",
+   "gloss": "x 가 y 유료도로 연접지역의 개발사업을 한다"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12.P2",
+   "gloss": "사건 e 에서 국토교통부장관이 x 의 행위 y 를 승인한다"
+  },
+  {
+   "name": "구체적범위",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항제9호의2, 제10호부터 제13호까지의 업무의 구체적 범위와 유료도로 연접지역의 범위",
+   "src": "L000274.A12.P3"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12_2.P1",
+   "gloss": "사건 e 로 업무 k 를 개체 y 에게 위탁"
+  },
+  {
+   "name": "승인받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12_2.P1",
+   "gloss": "x 가 사건 a 에 앞서 국토교통부장관의 승인을 받음"
+  },
+  {
+   "name": "투자출연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12_2.P1",
+   "gloss": "y 가 공사에 투자하거나 출연한 자이다"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A12_2.P1",
+   "gloss": "x 는 제12조제1항 각 호에 따른 업무이다"
+  },
+  {
+   "name": "수수료지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12_2.P2",
+   "gloss": "사건 e 로 업무 k 를 수행하는 자 y 에게 수수료를 지급"
+  },
+  {
+   "name": "위탁수행자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12_2.P2",
+   "gloss": "y 가 업무 k 를 수행하는 자이다"
+  },
+  {
+   "name": "위탁한경우",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A12_2.P2",
+   "gloss": "사건 e 로 업무 k 를 위탁한 경우이다"
+  },
+  {
+   "name": "필요수수료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A12_2.P2",
+   "gloss": "c 는 필요한 수수료이다"
+  },
+  {
+   "name": "대통령령에따름",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000274.A12_2.P2",
+   "instrument": "대통령령",
+   "what": "수수료 지급의 방법과 절차"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "도로신설등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A13.P1",
+   "gloss": "x 는 신설·개축·유지·수선 대상이 되는 도로"
+  },
+  {
+   "name": "유료도로화대상결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A13.P1",
+   "gloss": "x 는 그 부담으로 유료도로화할 대상으로 결정된 도로"
+  },
+  {
+   "name": "공사부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A13.P1",
+   "gloss": "e 는 공사가 도로 k 의 공사 비용을 부담하는 것"
+  },
+  {
+   "name": "도로관리청권한대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A13.P3",
+   "gloss": "x 가 도로관리청 권한 c 를 대행하는 것"
+  },
+  {
+   "name": "도로관리청",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001821.A31.P1",
+   "see": "도로법 제31조제1항"
+  },
+  {
+   "name": "시행관리완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A13.P2",
+   "gloss": "k 는 제1항에 따라 공사가 시행과 관리를 한 도로"
+  },
+  {
+   "name": "유료도로로전환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A13.P2",
+   "gloss": "k 는 유료도로로 된 도로"
+  },
+  {
+   "name": "통행료징수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A13.P2",
+   "gloss": "k 는 통행료를 징수하는 유료도로"
+  },
+  {
+   "name": "건설유지비총액",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000249.A16.P4",
+   "see": "유료도로법 제16조제4항"
+  },
+  {
+   "name": "손실보전준비금",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000249.A24.P1",
+   "see": "유료도로법 제24조제1항"
+  },
+  {
+   "name": "공사시행비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A13.P2",
+   "gloss": "c 는 공사가 부담한 유료도로 공사의 시행과 관리에 든 비용"
+  },
+  {
+   "name": "국가예산손실보전",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000274.A13.P2",
+   "instrument": "대통령령",
+   "what": "유료도로관리청이 손실보전을 위하여 정하는 국가예산"
+  },
+  {
+   "name": "국토교통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A13.P1",
+   "gloss": "x 는 국토교통부장관"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000274.A13.P1",
+   "instrument": "대통령령",
+   "what": "공사에 시행·관리를 하게 하는 바"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "위탁권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A13_2",
+   "gloss": "x 가 사건 e 의 권한을 공사에 위탁할 수 있음"
+  },
+  {
+   "name": "대집행",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009295.A89",
+   "gloss": "x 는 공익사업법 제89조에 따른 대집행"
+  },
+  {
+   "name": "불법시설물철거",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001598.A74",
+   "gloss": "x 는 국유재산법 제74조에 따른 불법시설물 철거"
+  },
+  {
+   "name": "공사유료도로사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A13_2",
+   "gloss": "x 는 공사가 수행하는 유료도로 건설·관리 사업"
+  },
+  {
+   "name": "위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000274.A13_2",
+   "instrument": "대통령령",
+   "what": "위탁의 방법과 절차"
+  },
+  {
+   "name": "사채",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A469",
+   "gloss": "x 는 회사 y 의 사채"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000274.A16.P1",
+   "gloss": "x 는 예산의 범위 안에 있는 지출 한도 조건",
+   "phrase": "예산의 범위에서"
+  },
+  {
+   "name": "공사업무필요비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16.P1",
+   "gloss": "c 는 공사의 업무에 필요한 비용 중 일부"
+  },
+  {
+   "name": "보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16.P1",
+   "gloss": "e 는 국가가 공사에 비용의 일부를 보조하는 행위 사건"
+  },
+  {
+   "name": "융자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16.P1",
+   "gloss": "e 는 국가가 재정자금을 융자하는 행위 사건"
+  },
+  {
+   "name": "재정자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16.P1",
+   "gloss": "x 는 재정자금"
+  },
+  {
+   "name": "인수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16.P1",
+   "gloss": "e 는 국가가 사채를 인수하는 행위 사건"
+  },
+  {
+   "name": "고속국도비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16.P2",
+   "gloss": "c 는 고속국도의 개축·수선 및 유지·관리에 드는 비용"
+  },
+  {
+   "name": "대행위임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16.P2",
+   "gloss": "e 는 국토교통부장관의 권한 일부를 공사로 하여금 대행하게 한 사건"
+  },
+  {
+   "name": "통행료미징수고속국도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16.P2",
+   "gloss": "x 는 통행료를 징수하지 아니하는 고속국도"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16.P2",
+   "gloss": "e 는 국가가 비용을 공사에 지급하는 행위 사건"
+  },
+  {
+   "name": "대통령령정바에따라",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보조·융자·지급의 방법과 범위",
+   "src": "L000274.A16.P1"
+  },
+  {
+   "name": "영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A5",
+   "gloss": "x 는 상인 y 의 영업"
+  },
+  {
+   "name": "공익서비스비용부담가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_2.P1",
+   "gloss": "x 가 사건 e 에서 공익서비스비용 중 일부를 부담하게 할 수 있음"
+  },
+  {
+   "name": "공익서비스",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ e. 제공(e) ∧ 행위자(e,공사) ∧ 영리목적영업활동무관(e) ∧ 대상(e,x)",
+   "src": "L000274.A16_2.P2",
+   "gloss": "공사가 영리 목적의 영업활동과 관계없이 국가정책이나 공공목적 등을 위하여 제공하는 통행요금 감면 등"
+  },
+  {
+   "name": "공익서비스비용",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ s. 공익서비스제공(s) ∧ 행위자(s,공사) ∧ 발생비용(s,x)",
+   "src": "L000274.A16_2.P1",
+   "gloss": "공사의 공익서비스 제공으로 발생하는 비용"
+  },
+  {
+   "name": "원인제공자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "국가(x) ∨ ∃ s. 직접요구(s) ∧ 행위자(s,x) ∧ 대상(s,공익서비스)",
+   "src": "L000274.A16_2.P1",
+   "gloss": "국가 또는 해당 공익서비스를 직접 요구한 자"
+  },
+  {
+   "name": "대통령령에따른방식",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "공익서비스비용 부담의 방식"
+  },
+  {
+   "name": "상계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A492",
+   "gloss": "x 는 상계"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "보상계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_3.P1",
+   "gloss": "x 는 보상계약"
+  },
+  {
+   "name": "보상계약체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_3.P1",
+   "gloss": "사건 e 로 x 가 보상계약을 체결한다"
+  },
+  {
+   "name": "적정보상",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "적정한 보상",
+   "src": "L000274.A16_4.P1.I1",
+   "gloss": "c 가 사건 k 에 대해 적정한 보상이다"
+  },
+  {
+   "name": "심의기구조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_3.P5",
+   "gloss": "x 가 심의기구 조정에 따른다 (k 사건)"
+  },
+  {
+   "name": "심의기구",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "심의기구의 구성",
+   "src": "L000274.A16_3.P5",
+   "gloss": "심의기구"
+  },
+  {
+   "name": "승인신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_4.P2",
+   "gloss": "사건 e 로 x 가 승인을 신청한다"
+  },
+  {
+   "name": "승인신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_4.P2",
+   "gloss": "x 는 승인신청서"
+  },
+  {
+   "name": "제한중지조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_4.P1",
+   "gloss": "x 는 공익서비스 제한 또는 중지 등 조치"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_4.P2",
+   "gloss": "사건 e 로 x 가 y 에게 서류를 제출한다"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_4.P3",
+   "gloss": "사건 e 로 x 가 y 와 협의한다"
+  },
+  {
+   "name": "관계행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_4.P3",
+   "gloss": "x 는 관계 행정기관의 장"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_4.P3",
+   "gloss": "사건 e 로 x 가 y 에게 결과를 통보한다"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_4.P3",
+   "gloss": "사건 e 로 x 가 사실을 관보에 공고한다"
+  },
+  {
+   "name": "관보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_4.P3",
+   "gloss": "x 는 관보"
+  },
+  {
+   "name": "승인결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_4.P3",
+   "gloss": "x 는 승인하기로 한 결정"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_4.P3",
+   "gloss": "사건 e 로 심의기구가 x 를 심의한다"
+  },
+  {
+   "name": "결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_4.P3",
+   "gloss": "x 는 승인 여부 결정 결과"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "한국도로공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A2",
+   "gloss": "x 는 한국도로공사(공사)"
+  },
+  {
+   "name": "도로사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274",
+   "gloss": "c 는 도로의 설치ㆍ관리와 그 밖에 이에 관련된 사업이다"
+  },
+  {
+   "name": "도로정비촉진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274",
+   "gloss": "c 는 도로의 정비를 촉진하는 것이다"
+  },
+  {
+   "name": "도로교통발달이바지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274",
+   "gloss": "c 는 도로교통의 발달에 이바지하는 것이다"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274",
+   "gloss": "c 는 법의 목적이다"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "주된사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A3.P1",
+   "gloss": "x 는 공사의 주된 사무소의 소재지"
+  },
+  {
+   "name": "정관으로정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A3.P1",
+   "gloss": "x 는 정관으로 정해진 것"
+  },
+  {
+   "name": "사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A3.P2",
+   "gloss": "x 는 지사 또는 사무소"
+  },
+  {
+   "name": "업무수행필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000274.A3.P2",
+   "phrase": "업무를 수행하기 위하여 필요하면"
+  },
+  {
+   "name": "의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A3.P2",
+   "gloss": "사건 e 는 이사회의 의결"
+  },
+  {
+   "name": "지사또는사무소설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A3.P2",
+   "gloss": "사건 e 는 곳에 지사 또는 사무소를 둠"
+  },
+  {
+   "name": "주주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A331",
+   "gloss": "x 는 회사 y 의 주주"
+  },
+  {
+   "name": "출자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A4.P2",
+   "gloss": "e 로 x 가 자본금을 출자한다"
+  },
+  {
+   "name": "출자주체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A4.P2",
+   "gloss": "x 는 국가, 지방자치단체 또는 한국산업은행"
+  },
+  {
+   "name": "주주모집가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A4.P2",
+   "gloss": "x 는 제1항에 따른 자본금 범위에서 주주를 모집할 수 있는 상태"
+  },
+  {
+   "name": "주식분할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A4.P3",
+   "gloss": "e 로 x 의 자본이 주식으로 분할된다"
+  },
+  {
+   "name": "주주모집한도",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000274.A4.P2",
+   "phrase": "정관으로 정하는 바에 따라 자본금의 2분의 1을 초과하지 아니하는 범위"
+  },
+  {
+   "name": "공사아님",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "¬ 공사(x)",
+   "src": "L000274.A8",
+   "gloss": "이 법에 따른 공사가 아닌 자"
+  },
+  {
+   "name": "명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A8",
+   "gloss": "x 는 명칭이다"
+  },
+  {
+   "name": "한국도로공사명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A8",
+   "gloss": "x 는 한국도로공사 또는 이 명칭과 유사한 명칭이다"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000274.A8",
+   "gloss": "사건 e 에서 x 가 명칭 n 을 사용한다"
+  },
+  {
+   "name": "승인하지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_5.P1",
+   "gloss": "x 가 사건 e 의 대상 승인을 하지 아니함 (x 는 국토교통부장관)"
+  },
+  {
+   "name": "공익저해인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000274.A16_5.P1",
+   "phrase": "공익을 현저하게 저해한다고 인정하는 경우"
+  },
+  {
+   "name": "제한조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_4.P1",
+   "gloss": "사건 a 가 공익서비스 제한 등의 조치(제16조의4제1항 요건 충족)"
+  },
+  {
+   "name": "중대영업손실",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000274.A16_5.P2",
+   "phrase": "경영상 중대한 영업손실을 받은 경우"
+  },
+  {
+   "name": "손실보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_5.P2",
+   "gloss": "사건 e 로 손실을 보상함"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "지도감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A17",
+   "gloss": "x 는 사항 c 에 대하여 지도·감독한다 (x 는 공사 업무 중 각 호 사항의 감독 주체)"
+  },
+  {
+   "name": "사업실적결산사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A17.I1",
+   "gloss": "c 는 사업실적 및 결산에 관한 사항이다"
+  },
+  {
+   "name": "업무수행사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A17.I2",
+   "gloss": "c 는 제12조에 따른 업무의 적절한 수행에 관한 사항이다"
+  },
+  {
+   "name": "위탁사업사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A17.I3",
+   "gloss": "c 는 이 법에 따라 국토교통부장관이 공사에 위탁한 사업에 관한 사항이다"
+  },
+  {
+   "name": "관계법령정함사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A17.I4",
+   "gloss": "c 는 관계 법령에서 정하는 사항이다"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "주식회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A170",
+   "gloss": "x 는 주식회사"
+  },
+  {
+   "name": "준용규정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A19",
+   "gloss": "x 는 y 법 중 주식회사 관련 규정으로서 공사에 준용되는 규정"
+  },
+  {
+   "name": "공공기관운영법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A19",
+   "gloss": "x 는 「공공기관의 운영에 관한 법률」에 규정된 사항"
+  },
+  {
+   "name": "준용제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A19",
+   "gloss": "x 는 「상법」 제292조로서 준용에서 제외되는 규정"
+  },
+  {
+   "name": "주식회사관련규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702",
+   "gloss": "x 는 「상법」 중 주식회사에 관한 규정"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "위반자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A20",
+   "gloss": "x 는 제9조를 위반한 자"
+  },
+  {
+   "name": "처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A14.P1",
+   "gloss": "x 가 결산 이익 b 를 각 호의 순서대로 처리한다"
+  },
+  {
+   "name": "이익발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A14.P1",
+   "gloss": "사업연도 a 의 결산 결과 이익 b 가 생긴다"
+  },
+  {
+   "name": "손실발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A14.P2",
+   "gloss": "사업연도 a 의 결산 결과 손실 b 가 생긴다"
+  },
+  {
+   "name": "보전",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000274.A14.P2",
+   "gloss": "x 가 손실 b 를 적립금 c 로 보전한다"
+  },
+  {
+   "name": "이월",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000274.A14.P2",
+   "gloss": "x 가 남는 손실액 b 를 사업연도 c 로 이월한다"
+  },
+  {
+   "name": "전입가능",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000274.A14.P3",
+   "gloss": "x 는 이익준비금 b 를 자본금 c 로 전입할 수 있다"
+  },
+  {
+   "name": "이월손실금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A14.P1.I1",
+   "gloss": "x 는 이월손실금이다"
+  },
+  {
+   "name": "사업확장적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A14.P1.I4",
+   "gloss": "x 는 사업확장 적립금이다"
+  },
+  {
+   "name": "이익준비금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A14.P1.I2",
+   "gloss": "x 는 이익준비금이다"
+  },
+  {
+   "name": "배당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A14.P1.I3",
+   "gloss": "x 는 주주에 대한 배당이다"
+  },
+  {
+   "name": "사채발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A15.P1",
+   "gloss": "사건 e 가 사채 i 를 발행하는 행위이다"
+  },
+  {
+   "name": "차관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A15.P1",
+   "gloss": "사건 e 가 차관(借款) i 를 하는 행위이다"
+  },
+  {
+   "name": "적정발행한도",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000274.A15.P1",
+   "gloss": "사채 발행 또는 차관 금액 c 가 자본금과 적립금 합계액 y 의 4배를 초과하지 않는다"
+  },
+  {
+   "name": "보증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A15.P2",
+   "gloss": "사건 e 가 개체 i(사채 및 차관)의 원리금 상환을 보증하는 행위이다"
+  },
+  {
+   "name": "원리금상환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A15.P2",
+   "gloss": "x 는 사채 및 차관의 원리금 상환이다"
+  },
+  {
+   "name": "운용계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A15.P3",
+   "gloss": "c 는 연도 y 의 사채발행 및 차관 운용계획이다"
+  },
+  {
+   "name": "예산확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P4",
+   "gloss": "기관 x 의 연도 y 예산이 확정되었다"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A15.P3",
+   "gloss": "사건 e 가 운용계획 c 를 수립하는 행위이다"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A15.P3",
+   "gloss": "사건 e 가 운용계획 c 를 변경하는 행위이다"
+  },
+  {
+   "name": "이사회의결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A15.P1",
+   "gloss": "사건 e 는 이사회의 의결이다"
+  },
+  {
+   "name": "장관승인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A15.P3",
+   "gloss": "사건 e 는 국토교통부장관의 승인이다"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "2개월 이내",
+   "src": "L000274.A15.P3",
+   "gloss": "사건 a 가 사건 e 로부터 2개월 이내에 이루어졌다"
+  },
+  {
+   "name": "유료도로관리권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A6.P1",
+   "gloss": "x 는 유료도로관리권"
+  },
+  {
+   "name": "출자가액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A6.P2",
+   "gloss": "c 는 유료도로 r 의 출자가액"
+  },
+  {
+   "name": "신설또는개축투자가액",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000274.A6.P2",
+   "gloss": "c 는 국가 x 가 유료도로 r 의 신설 또는 개축에 투자한 가액"
+  },
+  {
+   "name": "국유재산법준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A6.P2",
+   "gloss": "x 는 국유재산법 제61조가 준용되는 출자 관계 (L001598.A61)"
+  },
+  {
+   "name": "업무필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000274.A18.P1",
+   "gloss": "x 는 업무를 위하여 필요하다고 인정되는 자료이다",
+   "phrase": "업무를 위하여 필요하다고 인정되는"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000274.A18.P1",
+   "see": "L009295.A2.I5",
+   "gloss": "x 는 관계인이다"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A18.P1",
+   "gloss": "x 는 자료이다"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A18.P1",
+   "gloss": "사건 e 에서 자료 d 의 제공을 요청한다"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000274.A18.P2",
+   "phrase": "특별한 사유",
+   "gloss": "x 는 특별한 사유이다"
+  },
+  {
+   "name": "제공요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A18.P2",
+   "gloss": "개체 y 가 사건 e 로 자료 제공을 요청받았다"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A18.P2",
+   "gloss": "사건 f 에서 y 가 요청 e 에 따른다"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "보상계약사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A16_3.P2",
+   "gloss": "c 는 보상계약 k 에 포함되어야 하는 사항"
+  },
+  {
+   "name": "공익서비스기준내용사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_3.P2.I1",
+   "gloss": "c 는 공사가 제공하는 공익서비스의 기준과 내용에 관한 사항"
+  },
+  {
+   "name": "보상내용방법사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_3.P2.I2",
+   "gloss": "c 는 공익서비스 제공과 관련하여 원인제공자가 부담하여야 하는 보상내용 및 보상방법 등에 관한 사항"
+  },
+  {
+   "name": "계약기간해지사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_3.P2.I3",
+   "gloss": "c 는 계약기간 및 계약기간의 수정·갱신과 계약의 해지에 관한 사항"
+  },
+  {
+   "name": "합의사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_3.P2.I4",
+   "gloss": "c 는 원인제공자와 공사가 필요하다고 합의하는 사항"
+  },
+  {
+   "name": "협의성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_3.P5",
+   "gloss": "원인제공자와 공사 사이 보상계약체결에 관한 협의가 성립함"
+  },
+  {
+   "name": "객관성공정성확보필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_3.P4",
+   "gloss": "공익서비스비용의 객관성과 공정성을 확보하기 위하여 필요한 때"
+  },
+  {
+   "name": "전문기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A16_3.P4",
+   "gloss": "x 는 공익서비스비용의 산정 및 평가 등의 업무를 담당하는 전문기관"
+  },
+  {
+   "name": "전문기관지정사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000274.A16_3.P4",
+   "instrument": "국토교통부령",
+   "what": "전문기관의 지정에 필요한 사항"
+  },
+  {
+   "name": "심의기구구성사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000274.A16_3.P5",
+   "instrument": "대통령령",
+   "what": "보상계약 조정 심의기구의 구성"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A21.P1",
+   "gloss": "행위자 x 가 과태료 y 를 부과한다"
+  },
+  {
+   "name": "과태료징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A21.P2",
+   "gloss": "행위자 x 가 과태료 y 를 징수한다"
+  },
+  {
+   "name": "제8조위반자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A21.P1",
+   "gloss": "x 는 제8조를 위반한 자이다"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A21.P1",
+   "gloss": "x 는 과태료이다"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "위탁업무종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A13_3",
+   "gloss": "x 는 제12조의2제1항에 따라 위탁받은 업무에 종사하는 자"
+  },
+  {
+   "name": "형법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A13_3",
+   "gloss": "x 에 대해 「형법」 제129조부터 제132조까지의 규정을 적용할 때"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "정관정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A11",
+   "gloss": "x 는 정관으로 정하는 바에 따른 것"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A11",
+   "gloss": "x 는 공사의 직원"
+  },
+  {
+   "name": "재판상재판외행위권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A11",
+   "gloss": "x 가 y 의 공사 업무에 관한 재판상 또는 재판 외의 모든 행위를 할 수 있는 권한을 가짐"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000274.A11",
+   "gloss": "사건 e 로 x 가 y 를 대리인으로 선임한다"
+  },
+  {
+   "name": "사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000274.A11",
+   "gloss": "x 는 공사의 사장"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "주식종류(c,x) ∨ 주식금액(c,x) ∨ 발행시기(c,x) ∨ 발행총수(c,x) ∨ 주금납입액(c,x) ∨ 주금납입방법(c,x)",
+   "tgt": "주식 발행 사항",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "위임 대상 규범: 내용은 대통령령으로 정함. 단서(정부 출자 시 주금 납입 시기 및 방법은 재정경제부장관이 정함)는 별도 슬롯이 아니라 N1 의 exempt 로 처리",
+   "id": "A5.N1",
+   "src": "L000274.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∃ e b. 설립(x) ∧ 주된사무소소재등기(e,b) ∧ 행위자(e,x) ∧ 성립(x)",
+   "tgt": "설립등기",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "성립은 설립등기를 함으로써 발생하는 효과로 기술",
+   "id": "A7.N1",
+   "src": "L000274.A7.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "a"
+   ],
+   "subject": "공사(x)",
+   "cond": "등기필요사항(c) ∧ 등기완료(a,c) ∧ 행위자(a,x)",
+   "act": "∀ y. 제3자(y) → ¬ ∃ e. 대항(e,y) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "등기사항",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "등기를 한 후가 아니면 대항하지 못함: 등기완료 사건 a 가 선행하지 않으면 대항 금지",
+   "id": "A7.N3",
+   "src": "L000274.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "유료도로신설관련(y)",
+   "act": "수행가능(x,y) ∧ 공사시행관리(x,y)",
+   "tgt": "유료도로 공사",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 1호",
+   "id": "A12.N1",
+   "src": "L000274.A12.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "이용증진도로(y)",
+   "act": "수행가능(x,y) ∧ 공사시행관리(x,y)",
+   "tgt": "도로 공사",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 2호",
+   "id": "A12.N2",
+   "src": "L000274.A12.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "유료도로화대상고속국도(y)",
+   "act": "수행가능(x,y) ∧ 공사시행관리(x,y)",
+   "tgt": "고속국도 공사",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 3호",
+   "id": "A12.N3",
+   "src": "L000274.A12.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "유료자동차주차장(y)",
+   "act": "수행가능(x,y) ∧ 설치관리(x,y)",
+   "tgt": "유료 자동차주차장",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 4호",
+   "id": "A12.N4",
+   "src": "L000274.A12.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "유료도로관련휴게주유(y)",
+   "act": "수행가능(x,y) ∧ 설치관리(x,y)",
+   "tgt": "휴게소 및 주유소",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 5호",
+   "id": "A12.N5",
+   "src": "L000274.A12.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "도로사업필요부동산(y)",
+   "act": "수행가능(x,y) ∧ 취득관리(x,y)",
+   "tgt": "도로사업 부동산",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 6호",
+   "id": "A12.N6",
+   "src": "L000274.A12.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "위탁도로공사(y)",
+   "act": "수행가능(x,y) ∧ 공사시행관리(x,y)",
+   "tgt": "위탁 도로공사 및 조사측량설계",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 7호",
+   "id": "A12.N7",
+   "src": "L000274.A12.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "해외도로사업(y)",
+   "act": "수행가능(x,y) ∧ 공사시행관리(x,y)",
+   "tgt": "해외 도로공사",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 8호",
+   "id": "A12.N8",
+   "src": "L000274.A12.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "위탁관리시설(y)",
+   "act": "수행가능(x,y) ∧ 관리(x,y)",
+   "tgt": "위탁 유료도로 및 시설",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 9호",
+   "id": "A12.N9",
+   "src": "L000274.A12.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "공사관리부지시설(y)",
+   "act": "수행가능(x,y) ∧ 설치운영관리(x,y)",
+   "tgt": "부지 및 시설 활용 설비",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 9호의2",
+   "id": "A12.N10",
+   "src": "L000274.A12.P1.I9_2"
+  },
+  {
+   "slot": "N11",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "효용증진부지시설(y)",
+   "act": "수행가능(x,y) ∧ 이용사업(x,y)",
+   "tgt": "도로 부지 및 시설 이용사업",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 10호",
+   "id": "A12.N11",
+   "src": "L000274.A12.P1.I10"
+  },
+  {
+   "slot": "N12",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "연접지역개발사업(y)",
+   "act": "수행가능(x,y) ∧ 개발사업(x,y)",
+   "tgt": "도로 연접지역 개발사업",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 11호; 승인은 제2항",
+   "id": "A12.N12",
+   "src": "L000274.A12.P1.I11"
+  },
+  {
+   "slot": "N13",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "유료도로연구기술(y)",
+   "act": "수행가능(x,y) ∧ 연구개발(x,y)",
+   "tgt": "유료도로 연구 및 기술개발",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 12호",
+   "id": "A12.N13",
+   "src": "L000274.A12.P1.I12"
+  },
+  {
+   "slot": "N14",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "공사관련사업(y)",
+   "act": "수행가능(x,y) ∧ 투자출연(x,y)",
+   "tgt": "관련 사업 투자 및 출연",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 13호",
+   "id": "A12.N14",
+   "src": "L000274.A12.P1.I13"
+  },
+  {
+   "slot": "N15",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "딸린업무(y)",
+   "act": "수행가능(x,y)",
+   "tgt": "딸린 업무",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 14호",
+   "id": "A12.N15",
+   "src": "L000274.A12.P1.I14"
+  },
+  {
+   "slot": "N16",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "타법근거업무(y)",
+   "act": "수행가능(x,y)",
+   "tgt": "다른 법률에 따른 업무",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "목록 항목 15호",
+   "id": "A12.N16",
+   "src": "L000274.A12.P1.I15"
+  },
+  {
+   "slot": "N17",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "연접지역개발사업(y)",
+   "act": "∃ e. 승인(e) ∧ 상대방(e,x) ∧ 대상(e,y)",
+   "tgt": "국토교통부장관 승인",
+   "tgt_class": "measure",
+   "obj": "개발사업",
+   "obj_class": "act",
+   "note": "승인 주체는 국토교통부장관; 수단 항목은 제1항제11호 참조",
+   "id": "A12.N17",
+   "src": "L000274.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "업무(k) ∧ 승인받음(a,x) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 투자출연(y,x)",
+   "tgt": "업무의 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "승인 주체 국토교통부장관은 승인받음 술어에 암묵 포함",
+   "id": "A12_2.N1",
+   "src": "L000274.A12_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "k",
+    "y",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "위탁한경우(e,k) ∧ 행위자(e,x) ∧ 위탁수행자(y,k) ∧ 필요수수료(c) ∧ 대통령령에따름(k)",
+   "act": "∃ f. 수수료지급(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 대상(f,k) ∧ 내용(f,c)",
+   "tgt": "수수료",
+   "tgt_class": "money",
+   "obj": "수수료",
+   "obj_class": "money",
+   "id": "A12_2.N2",
+   "src": "L000274.A12_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "유료도로화대상결정(k) ∧ 도로신설등(k)",
+   "act": "∃ e. 공사시행관리(e,k) ∧ 행위자(e,y) ∧ 공사(y) ∧ 대상(e,k) ∧ 공사부담(e,k)",
+   "tgt": "도로 신설·개축·유지·수선 공사",
+   "tgt_class": "act",
+   "obj": "도로",
+   "obj_class": "act",
+   "note": "「도로법」 제31조제1항 적용 배제(특칙); 대통령령 위임 조건 포함",
+   "id": "A13.N1",
+   "src": "L000274.A13.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "공사시행관리(y,k) ∧ 공사(y)",
+   "act": "∃ e. 도로관리청권한대행(e,y) ∧ 행위자(e,y) ∧ 대상(e,k)",
+   "tgt": "도로관리청 권한",
+   "tgt_class": "right",
+   "obj": "도로관리청",
+   "obj_class": "body",
+   "note": "「도로법」에 따른 권한 대행; 대통령령 위임",
+   "id": "A13.N3",
+   "src": "L000274.A13.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "중앙행정기관장(x) ∨ 지방자치단체장(x)",
+   "cond": "공사유료도로사업(k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "act": "∃ b. 공사(b) ∧ 상대방(e,b) ∧ 위탁권한(e,k) ∧ 대집행(k)",
+   "tgt": "대집행 권한",
+   "tgt_class": "right",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "대통령령 위임 조건부 위탁; 공익사업법 제89조 대집행 권한",
+   "id": "A13_2.N1",
+   "src": "L000274.A13_2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "중앙행정기관장(x) ∨ 지방자치단체장(x)",
+   "cond": "공사유료도로사업(k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "act": "∃ b. 공사(b) ∧ 상대방(e,b) ∧ 위탁권한(e,k) ∧ 불법시설물철거(k)",
+   "tgt": "철거 권한",
+   "tgt_class": "right",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "대통령령 위임 조건부 위탁; 국유재산법 제74조 철거 권한",
+   "id": "A13_2.N2",
+   "src": "L000274.A13_2.I2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 보조(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 공사업무필요비용(c,c) ∧ 예산범위(e) ∧ 대통령령정바에따라(e)",
+   "tgt": "공사 업무 필요 비용",
+   "tgt_class": "money",
+   "obj": "공사 업무 비용 보조",
+   "obj_class": "money",
+   "note": "병렬 1/2: 보조 또는 융자를 선언",
+   "id": "A16.N1",
+   "src": "L000274.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ e. 인수(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "사채",
+   "tgt_class": "money",
+   "obj": "사채",
+   "obj_class": "money",
+   "note": "병렬 2/2: 사채 인수 허용",
+   "id": "A16.N2",
+   "src": "L000274.A16.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "통행료미징수고속국도(f) ∧ 대행위임(d,f) ∧ 고속국도비용(c,f)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,공사) ∧ 내용(e,c) ∧ 대통령령정바에따라(e)",
+   "tgt": "고속국도 개축·수선 및 유지·관리 비용",
+   "tgt_class": "money",
+   "obj": "고속국도 비용 지급",
+   "obj_class": "money",
+   "note": "조건의 대행 관계는 암묵적 결속",
+   "id": "A16.N3",
+   "src": "L000274.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "공익서비스비용(c)",
+   "act": "∃ e. 부담(e) ∧ 행위자(e,x) ∧ 상대방(e,원인제공자) ∧ 내용(e,c) ∧ 대통령령에따른방식(e)",
+   "tgt": "공익서비스비용",
+   "tgt_class": "money",
+   "obj": "공익서비스비용",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "주체 x 는 한국도로공사(공사); 부담 주체·상대는 원문상 '국가 또는 원인제공자'가 상대방이므로 상대방 술어를 원인제공자로 둠. 'permission' 이지만 권한(power)으로도 읽힘",
+   "id": "A16_2.N1",
+   "src": "L000274.A16_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공사(x)",
+   "cond": "∃ b. 국토교통부장관(b) ∧ 승인(k) ∧ 승인받다(k,x,b) ∧ (원인제공자(p) ∧ 적정보상(c,k) → ⊥) ∧ 사유(k)",
+   "act": "∃ e a. 제한중지조치(a) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "공익서비스 제한·중지 조치",
+   "tgt_class": "measure",
+   "obj": "공익서비스",
+   "obj_class": "act",
+   "note": "세 사유 중 하나 이상 성립 시 허용; 사유 술어 사유(k) 는 아래 vocab 에 정의 필요하나 목록에 없으므로 원문 조건을 직접 기술",
+   "id": "A16_4.N1",
+   "src": "L000274.A16_4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "∃ s. 승인신청서(s) ∧ ∃ m. 국토교통부장관(m)",
+   "act": "∃ e s m. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,m) ∧ 내용(e,s)",
+   "tgt": "승인신청서",
+   "tgt_class": "record",
+   "obj": "승인신청",
+   "obj_class": "proceeding",
+   "id": "A16_4.N2",
+   "src": "L000274.A16_4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ e0 s. 승인신청(e0) ∧ 대상(e0,s) ∧ 승인신청서(s) ∧ 제출(e0)",
+   "act": "∃ e r. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,공사) ∧ 내용(e,r) ∧ 결과(r)",
+   "tgt": "승인 여부 결정 결과",
+   "tgt_class": "record",
+   "obj": "승인 결정",
+   "obj_class": "measure",
+   "id": "A16_4.N4",
+   "src": "L000274.A16_4.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ e0. 승인결정(k) ∧ 결정(e0) ∧ 행위자(e0,x) ∧ 대상(e0,k)",
+   "act": "∃ e. 공고(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,k)",
+   "tgt": "승인 결정 사실",
+   "tgt_class": "record",
+   "obj": "승인 결정",
+   "obj_class": "measure",
+   "note": "관보 게재는 내용 속 수단으로 두었다",
+   "id": "A16_4.N5",
+   "src": "L000274.A16_4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "한국도로공사(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "법인격",
+   "tgt_class": "rule",
+   "obj": "한국도로공사",
+   "obj_class": "body",
+   "note": "법인으로 한다는 것은 법인격을 부여하는 창설 규정이다",
+   "id": "A2.N1",
+   "src": "L000274.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e y. 설립(e,y) ∧ 한국도로공사(y) ∧ 행위자(e,x)",
+   "tgt": "한국도로공사",
+   "tgt_class": "body",
+   "obj": "한국도로공사",
+   "obj_class": "body",
+   "note": "목적 조항의 일부 — 설립 효과를 선언하는 constitutive 로 옮김",
+   "id": "A1.N1",
+   "src": "L000274.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "주된사무소(x) ∧ 정관으로정함(x)",
+   "tgt": "주된 사무소의 소재지",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "정관으로 정함은 선언적 위임",
+   "id": "A3.N1",
+   "src": "L000274.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "업무수행필요(x,i)",
+   "act": "∃ e. 지사설치(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지사 또는 사무소",
+   "tgt_class": "body",
+   "obj": "공사",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "alt": "∃ b. 이사회(b) ∧ 의결(b,x) ∧ 행위자(e,b)",
+   "note": "이사회 의결을 거쳐야 함",
+   "id": "A3.N2",
+   "src": "L000274.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "자본금(x)",
+   "tgt": "공사의 자본금",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "50조원으로 한다는 수량은 measure 로 취급하지 않고 원문 그대로 둠",
+   "id": "A4.N1",
+   "src": "L000274.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "공사(x)",
+   "cond": "출자주체(i) ∧ 출자(k,i) ∧ 자본금(x) ∧ 주주모집한도(k,x)",
+   "act": "∃ e. 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "주주",
+   "tgt_class": "body",
+   "obj": "공사",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "정관으로 정하는 바에 따라 자본금 2분의 1 초과 금지는 주주모집한도 ot 로 둠",
+   "id": "A4.N2",
+   "src": "L000274.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 행위자(e,x) ∧ 주식분할(e,x)",
+   "tgt": "공사의 자본",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "id": "A4.N3",
+   "src": "L000274.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "n"
+   ],
+   "subject": "공사아님(x)",
+   "cond": "한국도로공사명칭(n)",
+   "act": "∃ e. 명칭사용(e,x,n)",
+   "tgt": "명칭",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "금지 행위는 명칭 사용이며, 사건 e 로 표현. 사건 변수 e 는 act 안에서 묶임",
+   "id": "A8.N1",
+   "src": "L000274.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "a",
+    "i"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "제한조치(a,i) ∧ 행위자(a,공사) ∧ 공익저해인정(x,a)",
+   "act": "∃ e. 승인하지않음(x,e) ∧ 대상(e,a)",
+   "tgt": "승인",
+   "tgt_class": "measure",
+   "obj": "공익서비스 제한 조치 승인",
+   "obj_class": "measure",
+   "exempt": "⊥",
+   "note": "제16조의4제1항 요건을 충족하더라도 공익저해 인정 시 승인을 하지 않을 수 있음",
+   "id": "A16_5.N1",
+   "src": "L000274.A16_5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "중대영업손실(x,k) ∧ 행위자(k,공사) ∧ ∃ d. 승인하지않음(x,d) ∧ 대상(d,k)",
+   "act": "∃ f. 손실보상(f) ∧ 행위자(f,x) ∧ 대상(f,k)",
+   "tgt": "영업손실",
+   "tgt_class": "money",
+   "obj": "공사 영업손실",
+   "obj_class": "money",
+   "note": "승인하지 않아 발생한 경영상 중대한 영업손실에 대한 보상 가능",
+   "id": "A16_5.N2",
+   "src": "L000274.A16_5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "사업실적결산사항(c)",
+   "act": "지도감독(x,c)",
+   "tgt": "사업실적 및 결산에 관한 사항",
+   "tgt_class": "act",
+   "obj": "공사의 업무",
+   "obj_class": "act",
+   "note": "공사 업무 중 각 호 사항에 대한 지도·감독 목록의 1호",
+   "id": "A17.N1",
+   "src": "L000274.A17.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "업무수행사항(c)",
+   "act": "지도감독(x,c)",
+   "tgt": "업무의 적절한 수행에 관한 사항",
+   "tgt_class": "act",
+   "obj": "공사의 업무",
+   "obj_class": "act",
+   "note": "제12조 참조; 목록의 2호",
+   "id": "A17.N2",
+   "src": "L000274.A17.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "위탁사업사항(c)",
+   "act": "지도감독(x,c)",
+   "tgt": "위탁한 사업에 관한 사항",
+   "tgt_class": "act",
+   "obj": "공사의 업무",
+   "obj_class": "act",
+   "note": "이 법에 따른 위탁 관계 전제; 목록의 3호",
+   "id": "A17.N3",
+   "src": "L000274.A17.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "관계법령정함사항(c)",
+   "act": "지도감독(x,c)",
+   "tgt": "관계 법령에서 정하는 사항",
+   "tgt_class": "act",
+   "obj": "공사의 업무",
+   "obj_class": "act",
+   "note": "관계 법령 위임 목록의 4호",
+   "id": "A17.N4",
+   "src": "L000274.A17.I4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "공사(x)",
+   "cond": "주식회사관련규정(r) ∧ ¬공공기관운영법규정(r) ∧ ¬준용제외(r)",
+   "act": "준용규정(x,r)",
+   "tgt": "규정",
+   "tgt_class": "rule",
+   "obj": "주식회사 관련 규정",
+   "obj_class": "rule",
+   "exempt": "공공기관운영법규정(r) ∨ 준용제외(r)",
+   "note": "'다만'단서는 「상법」 제292조 준용 배제(exempt로 표현). mutatis: 준용 시 필요한 읽기 변경은 원문에 없음",
+   "id": "A19.N1",
+   "src": "L000274.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "a",
+    "b"
+   ],
+   "subject": "공사(x)",
+   "cond": "이익발생(a,b)",
+   "act": "처리(x,b)",
+   "tgt": "이익",
+   "tgt_class": "money",
+   "obj": "이익",
+   "obj_class": "money",
+   "note": "순서대로: 이월손실금 보전 → 이익준비금 적립 → 배당 → 사업확장 적립금 적립",
+   "id": "A14.N1",
+   "src": "L000274.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a",
+    "b",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "손실발생(a,b) ∧ 사업확장적립금(c)",
+   "act": "보전(x,b,c)",
+   "tgt": "손실",
+   "tgt_class": "money",
+   "obj": "손실",
+   "obj_class": "money",
+   "id": "A14.N2",
+   "src": "L000274.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a",
+    "b",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "손실발생(a,b) ∧ 이익준비금(c)",
+   "act": "이월(x,b,c)",
+   "tgt": "남는 손실액",
+   "tgt_class": "money",
+   "obj": "손실",
+   "obj_class": "money",
+   "note": "보전 후에도 남는 손실액, 적립금 부족 시 이익준비금으로 보전 후",
+   "id": "A14.N3",
+   "src": "L000274.A14.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "이익준비금(b) ∧ 자본금(c,x)",
+   "act": "전입가능(x,b,c)",
+   "tgt": "이익준비금",
+   "tgt_class": "money",
+   "obj": "자본금",
+   "obj_class": "money",
+   "id": "A14.N4",
+   "src": "L000274.A14.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "대통령령위임(x)",
+   "tgt": "전입 및 사업확장 적립금 사용 사항",
+   "tgt_class": "rule",
+   "obj": "대통령령",
+   "obj_class": "rule",
+   "note": "위임 슬롯",
+   "id": "A14.N5",
+   "src": "L000274.A14.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "공사(x)",
+   "cond": "이사회의결(c) ∧ 적정발행한도(x,i,c)",
+   "act": "∃ e. 사채발행(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "사채",
+   "tgt_class": "proceeding",
+   "obj": "사채",
+   "obj_class": "money",
+   "alt": "∃ e. 차관(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "note": "사채 발행 또는 차관 중 선택 가능",
+   "id": "A15.N1",
+   "src": "L000274.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "g",
+    "i",
+    "x"
+   ],
+   "subject": "정부(g)",
+   "cond": "∃ e. (사채발행(e,i) ∨ 차관(e,i)) ∧ 행위자(e,x) ∧ 공사(x)",
+   "act": "∃ e. 보증(e,i) ∧ 행위자(e,g) ∧ 대상(e,i) ∧ 원리금상환(i)",
+   "tgt": "원리금 상환",
+   "tgt_class": "money",
+   "obj": "사채",
+   "obj_class": "money",
+   "note": "정부 보증은 재량",
+   "id": "A15.N2",
+   "src": "L000274.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "a"
+   ],
+   "subject": "공사(x)",
+   "cond": "예산확정(x,y)",
+   "act": "∃ e c. 수립(e,c) ∧ 운용계획(c,y) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 기한내(e,y) ∧ ∃ e2. 이사회의결(e2) ∧ 행위자(e2,x) ∧ ∃ e3. 장관승인(e3) ∧ 행위자(e3,x)",
+   "tgt": "운용계획",
+   "tgt_class": "record",
+   "obj": "사채발행 및 차관 운용계획",
+   "obj_class": "record",
+   "note": "2개월 이내 수립, 이사회 의결 후 국토교통부장관 승인을 받아야 함",
+   "id": "A15.N3",
+   "src": "L000274.A15.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "유료도로관리권(y)",
+   "act": "∃ e. 출자(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,공사)",
+   "tgt": "유료도로관리권",
+   "tgt_class": "right",
+   "obj": "유료도로관리권",
+   "obj_class": "right",
+   "id": "A6.N1",
+   "src": "L000274.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "출자(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 유료도로관리권(y)",
+   "act": "∃ b. 국유재산법준용(b) ∧ 대상(e,b)",
+   "tgt": "출자 절차",
+   "tgt_class": "proceeding",
+   "obj": "유료도로관리권",
+   "obj_class": "right",
+   "note": "준용: 「국유재산법」 제61조를 이 상황에 맞게 적용(mutatis)",
+   "id": "A6.N2",
+   "src": "L000274.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "r",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "출자(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 유료도로(r)",
+   "act": "출자가액(c,r) ∧ 신설또는개축투자가액(c,x,r)",
+   "tgt": "출자가액",
+   "tgt_class": "money",
+   "obj": "출자가액",
+   "obj_class": "money",
+   "note": "출자가액은 투자 가액으로 본다는 정의적 확정",
+   "id": "A6.N3",
+   "src": "L000274.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "d"
+   ],
+   "subject": "공사(x)",
+   "cond": "자료(d) ∧ 업무필요(d) ∧ (관계행정기관(y) ∨ 관계인(y))",
+   "act": "∃ e. 요청(e,d) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,d)",
+   "tgt": "자료",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "관계인 정의는 외부 법령에서 차용",
+   "id": "A18.N1",
+   "src": "L000274.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "f"
+   ],
+   "subject": "∃ x. 공사(x) ∧ 제공요청받음(y,e) ∧ 행위자(e,x)",
+   "cond": "¬ (∃ b. 특별사유(b))",
+   "act": "∃ f. 따름(f,e) ∧ 행위자(f,y) ∧ 대상(f,e)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "제1항에 따라 자료 제공을 요청받은 자가 수범자",
+   "id": "A18.N2",
+   "src": "L000274.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "원인제공자(x)",
+   "cond": "공익서비스비용부담(x,i)",
+   "act": "∃ e c. 체결(e) ∧ 행위자(e,x) ∧ 상대방(e,k) ∧ 내용(e,c) ∧ 보상계약(c)",
+   "tgt": "보상계약",
+   "tgt_class": "record",
+   "obj": "공익서비스비용",
+   "obj_class": "money",
+   "id": "A16_3.N1",
+   "src": "L000274.A16_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "원인제공자(x)",
+   "cond": "보상계약(k) ∧ 공익서비스기준내용사항(c)",
+   "act": "보상계약사항(c,k)",
+   "tgt": "보상계약 사항",
+   "tgt_class": "record",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "id": "A16_3.N2",
+   "src": "L000274.A16_3.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "원인제공자(x)",
+   "cond": "보상계약(k) ∧ 보상내용방법사항(c)",
+   "act": "보상계약사항(c,k)",
+   "tgt": "보상 사항",
+   "tgt_class": "record",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "id": "A16_3.N3",
+   "src": "L000274.A16_3.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "원인제공자(x)",
+   "cond": "보상계약(k) ∧ 계약기간해지사항(c)",
+   "act": "보상계약사항(c,k)",
+   "tgt": "계약기간 사항",
+   "tgt_class": "record",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "id": "A16_3.N4",
+   "src": "L000274.A16_3.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "원인제공자(x)",
+   "cond": "보상계약(k) ∧ 합의사항(c)",
+   "act": "보상계약사항(c,k)",
+   "tgt": "합의 사항",
+   "tgt_class": "record",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "id": "A16_3.N5",
+   "src": "L000274.A16_3.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "원인제공자(x)",
+   "cond": "보상계약(k)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "계약내용",
+   "tgt_class": "record",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "id": "A16_3.N6",
+   "src": "L000274.A16_3.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "객관성공정성확보필요(x)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 전문기관(y)",
+   "tgt": "전문기관",
+   "tgt_class": "body",
+   "obj": "공익서비스비용",
+   "obj_class": "money",
+   "id": "A16_3.N7",
+   "src": "L000274.A16_3.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "¬ 협의성립(x)",
+   "act": "∃ e. 조정(e) ∧ 행위자(e,y) ∧ 대상(e,x)",
+   "tgt": "심의기구",
+   "tgt_class": "body",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "id": "A16_3.N9",
+   "src": "L000274.A16_3.P5"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "과태료(y)",
+   "act": "∃ e. 과태료징수(e) ∧ 행위자(e,x) ∧ 내용(e,y)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "제1항에 따른 과태료의 부과ㆍ징수 권한",
+   "id": "A21.N2",
+   "src": "L000274.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "사장(x)",
+   "cond": "정관정함(e) ∧ 직원(y) ∧ 재판상재판외행위권한(y,e)",
+   "act": "∃ e. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "대리인",
+   "tgt_class": "person",
+   "obj": "대리인",
+   "obj_class": "person",
+   "note": "사장은 정관으로 정하는 바에 따라 직원 중에서 공사 업무에 관한 재판상 또는 재판 외의 모든 행위를 할 수 있는 권한을 가진 대리인을 선임할 수 있다",
+   "id": "A11.N1",
+   "src": "L000274.A11"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A20",
+   "src": "L000274.A20",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "위반자(x)",
+   "trigger": "@breach[A9.N1](x)",
+   "cap": [
+    {
+     "when": "징역(x)",
+     "won": 2000000
+    },
+    {
+     "when": "벌금(x)",
+     "won": 20000000
+    }
+   ]
+  },
+  {
+   "id": "A21.P1",
+   "src": "L000274.A21.P1",
+   "sort": "과태료",
+   "imposer": "국토교통부장관",
+   "mandatory": true,
+   "subject": "∃ b. 제8조위반자(b) ∧ 대상(b,x)",
+   "trigger": "@breach[A8.N1](x,i,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "L000274.A13.P2",
+   "src": "L000274",
+   "as": "유료도로관리청 손실보전 비용 포함",
+   "who": "공사시행비용(c,k)",
+   "scope": {
+    "uids": [
+     "L000274.A13.P2"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A13_3.P1",
+   "src": "L000274.A13_3",
+   "as": "공무원",
+   "who": "∀ x. 위탁업무종사자(x) → 형법적용(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

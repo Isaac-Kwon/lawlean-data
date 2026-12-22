@@ -1,0 +1,143 @@
+{
+ "law": "L001119",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001119.A1",
+   "gloss": "x 는 이 법이 밝히는 목적 선언의 내용"
+  },
+  {
+   "name": "수호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001119.A1",
+   "gloss": "x 는 y 를 수호함 (헌법상 자유민주적 기본질서)"
+  },
+  {
+   "name": "헌법상자유민주적기본질서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001119.A1",
+   "gloss": "x 는 헌법상 자유민주적 기본질서"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "군사법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A110",
+   "gloss": "x 는 군사법원"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소시효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A249",
+   "gloss": "x 는 공소시효"
+  },
+  {
+   "name": "집단살해범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001119.A3.I2",
+   "gloss": "x 는 형법 제250조의 죄로서 집단살해죄 협약에 규정된 집단살해에 해당하는 범죄"
+  },
+  {
+   "name": "공소시효적용배제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001119.A3",
+   "gloss": "법 y 가 범죄 x 에 대하여 형사소송법 제249조~253조, 군사법원법 제291조~295조의 공소시효를 적용하지 않는다"
+  },
+  {
+   "name": "공소시효적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A249",
+   "gloss": "x 범죄에 대하여 공소시효 규정 y 가 적용된다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "∃ b. 이(b)",
+   "cond": "⊤",
+   "act": "목적(x) ∧ 수호(x,b)",
+   "tgt": "헌법상 자유민주적 기본질서",
+   "tgt_class": "act",
+   "obj": "헌정질서 파괴범죄",
+   "obj_class": "act",
+   "note": "목적 선언이므로 규범적 의무·권리를 부여하지 않음",
+   "id": "A1.N1",
+   "src": "L001119.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "범죄(x)",
+   "cond": "헌정질서파괴범죄(x) ∨ 집단살해범죄(x)",
+   "act": "¬ 공소시효적용(x,공소시효)",
+   "tgt": "공소시효",
+   "tgt_class": "rule",
+   "obj": "공소시효",
+   "obj_class": "rule",
+   "note": "다음 각 호의 범죄를 cond 의 선언으로 옮김. 적용 제외 법조(형사소송법 제249~253조, 군사법원법 제291~295조)는 공소시효 규정 전체를 가리킨다",
+   "id": "A3.N1",
+   "src": "L001119.A3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,50 @@
+# Open coding: what is "other" among the 할 수 없다 sentences
+
+## Background
+A first labelling sorted every "<verb> 수 없다" sentence of Korean statutes into five labels:
+- prohibition: the actor must not do X;
+- no_power: the act is not legally possible or has no effect, or the body lacks competence;
+- no_right: a claim, right or defence is barred;
+- mixed;
+- other: the phrase is not a rule about the act.
+
+The file `opencode.jsonl` holds 681 sentences that were labelled `other`. It is a sample stratified by `role` and `group`. Each line has these fields:
+- `pid`, `law`, `kind`, `article`, `sentence`;
+- `attached`: the verb the phrase attaches to;
+- `object`, `subject`, `condition`: found by particles, so they may be wrong;
+- `proviso`;
+- `group`: a rough stem class, only a hint;
+- `role`: assertion = the sentence states it; modifier = 없는/없을 inside a clause; result = 없도록/없게;
+- `form`.
+
+## Task
+Read every sentence yourself. Do not sort by script or keyword rule; a script may only read and write the files. Propose a sub-classification of `other`: the distinct things the phrase actually does in these sentences. Examples of what such a kind could be (these are not given labels, only examples of granularity):
+- a factual impossibility used as a trigger condition;
+- a numeric ceiling;
+- a purpose clause of a measure;
+- a definition element;
+- a notice content;
+- incapacity of a person;
+- a system failure;
+- a quoted phrase.
+
+Aim for 6–15 kinds that a second labeller could apply consistently. Each kind should matter for formalisation. For example, a condition that triggers another rule is modelled differently from a numeric bound. Also flag any sentence you think was wrongly labelled `other` and is really a prohibition, no_power or no_right.
+
+## Output
+Write to `<workspace>/out/runs/20261222-140607-cannot_other-4cd0\`:
+
+1. `taxonomy.md`, in English. For each kind give:
+   - a snake_case name;
+   - a definition;
+   - deciding cues: the role, the verb or the construction;
+   - what it means for the Lean/IR model, one line;
+   - 2–3 example pids with a few words each, never long quotes;
+   - its rough share of the sample.
+
+   Then add:
+   - the boundary pairs most likely to be confused, and how to decide each;
+   - a final section "not other": the pids you think belong to prohibition, no_power or no_right, each with one line of reason.
+2. `opencode.labels.jsonl`: one line per input line, in the same order:
+   `{"pid": "...", "kind": "<your kind name or not_other:<label>>", "reason": "<at most 20 words>"}`
+
+Read only this prompt and `opencode.jsonl`. Do not read any other workspace file. No web access.

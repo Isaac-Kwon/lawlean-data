@@ -1,0 +1,126 @@
+# Label guide: declarative (plain present: …한다, …된다, …이다, …와 같다)
+
+Each line is a final clause with no modal ending. Say what the plain statement does: edit or apply other text, define,
+organise a body, fix a value, state an effect, or have an actor act. Bare 한다 and N + 하다 occur in seven senses; the cue is
+what stands before the verb (a quoted string, a number, a provision, an agent) and whether the article is 부칙.
+Read `common.md` once before the first packet.
+
+## Senses
+**A. Rules about text and about other rules**
+- `amending_text`: text of an amending act that edits the wording of an enactment: replace, insert, delete a string,
+  renumber. Add `wrong_modality` to `script_error` (these lines belong to the amendment modality).
+  Cues: 제N조 중 "A"를 "B"로 한다, 각각; "…" 다음에 "…"을 삽입한다; quote mark in `attached`; article is 부칙; 별표 or article number as object.
+  Ex: ha720c09390 "제16조중 "…"을 각각 "…"로 한다"; hfb349ba9e4 "…다음에 "국민고충처리위원회 상임위원"을 삽입한다".
+  Neighbour `reference_application`: "…을 적용할 때 "A"는 "B"로 한다" reads a term for one use and changes no text = reference.
+- `purpose_clause`: the Article 1 formula. Cues: 이 법/영/규칙은 … 목적으로 한다; 제1조. Ex: h9c7ca8b0f3 "…함을 목적으로 한다".
+- `commencement_or_transitional`: a 부칙 rule on when the enactment starts or to which cases the new or the former
+  provisions apply.
+  Cues: article 부칙 + 시행한다, …부터 적용한다, 종전의 규정에 따른다, …의 예에 따른다; 시행 당시, 시행 이후, 최초로.
+  Ex: h961d9f0d01 "이 규칙은 2018년 5월 30일부터 시행한다"; h55990feeb2 "개정규정은 … 계속 중인 사건에 대하여도 적용한다".
+  Other 부칙 rules (a value, an effect, an organ) are labelled by their content, not here.
+- `delegation_to_lower_rule`: details of a matter are left to a decree, ministerial rule, ordinance, internal rule or a
+  named authority to determine (and publish).
+  Cues: topic …에 필요한 사항은, 세부기준은, 그 밖에; 대통령령으로 / 부령으로 / 규칙으로 정한다; …장관이 정하여 고시한다.
+  Ex: h23be03f8d2 "그 밖에 필요한 사항은 대통령령으로 정한다"; h550931d36e "재정경제부장관이 정하여 고시한다".
+  Neighbour `actor_act_rule`: fixing general content = delegation; fixing one case (법원이 기일을 정한다) = act.
+- `reference_application`: which provision governs a matter in the main text: mutatis mutandis, "applies", "follows",
+  "the same applies", a read-as term.
+  Cues: 준용한다; 제N조를 적용한다; …법에 따른다 / 의한다 with a provision or statute; 또한 같다.
+  Ex: h40149c9ac5 "제1항의 등기에는 제75조를 준용한다"; hf8f6f10f5e "적용할 때에 "제2항 및 제5항"은 "제2항"으로 한다".
+
+**B. Definitions and contents**
+- `term_definition_or_scope`: defines a term, fills in a term delegated by the parent law, or draws the scope of a term,
+  item or power by inclusion, exclusion or restriction.
+  Cues: "…"(이)란 … 말한다; 포함한다, 제외한다, …만 해당한다, …에 한정한다 closing an item or a proviso.
+  Ex: hcc827e2881 ""연구기관 등"이란 … 말한다"; h2f8f062410 "…의 권한은 … 에 한정한다".
+- `content_by_list_or_annex`: the content is not in the clause but pointed to: the items that follow, an annexed table or form.
+  Cues: 다음 각 호와 같다, 별표 N과 같다, 별지 서식에 따른다; predicate 같다, or 따르다 with 서식 / 양식 / 별표.
+  Ex: h84d2ca3acc "과태료 부과기준은 별표 3과 같다"; h2028627e08 "통지는 별지 제82호서식에 따른다".
+  Tie-break with the definition sense: the predicate decides (말한다/포함한다/제외한다 = definition; 같다/서식에 따른다 = content).
+
+**C. Organisation**
+- `organ_establishment_and_composition`: an organ, office or post is set up, or its membership and chair are fixed: who
+  sits, how many, who presides, who appoints or nominates the members.
+  Cues: …에 …을 둔다; 위원회는 … N명 이내의 위원으로 구성한다; 위원장은 …이 된다; 위원은 …이 임명ㆍ위촉ㆍ지명한다.
+  Ex: h6c34a5d728 "중앙선거관리위원회에 사무처를 둔다"; h8e7089e889 "위원장은 … 부서의 장이 된다".
+  Neighbour: the term of office (임기는 2년으로 한다) is a fixed value; a status that falls to a person on an event
+  (업무집행조합원이 청산인이 된다) is a legal effect.
+
+**D. Substantive rules**
+- `fixed_value_or_attribute`: the text fixes how much, how long, when or which: a number, period, date, amount, limit, rank,
+  outcome, category or attribute of something. No actor; nothing is left to decide.
+  Cues: X은/는 Y(으)로 한다 with Y a number, time, noun of outcome or attribute (3시간, 잔여임기, 불합격, 비공개); `attached` = N 하다.
+  Ex: h39a763cccd "교육시간은 3시간으로 한다"; h17085d0c92 "심사위원회의 회의는 비공개로 한다".
+  "X은/는 Y(으)로 한다" that says which things X covers (…필요한 정보는 … 정보로 한다) is also this sense; a definition needs 말한다,
+  포함한다, 제외한다, 해당한다 or 한정한다.
+- `computation_or_method_rule`: the text fixes how: how an amount, period or score is worked out, or how an act that is given
+  elsewhere is carried out (formula, apportioning, classification, order, priority, time of the act, quorum and voting).
+  Cues: 산출, 계산, 산정, 안분, 배분, 구분, 평정, 더하거나 뺀다; Y with arithmetic (…을 곱한 금액, 나눈 값, 합한 금액);
+  no agent, and the news is the adverbial (…에 따라, …로만, …한도에서, 우선하여, 복직일에).
+  Ex: hcaeba20928 "다음 각 호의 금액을 합하여 산출한다"; h56a17ce2a6 "근무성적은 제2평정요소로만 평정한다".
+  Tie-break with `fixed_value_or_attribute`: Y is a plain number, time or named quantity = value; a calculating verb, an
+  arithmetic expression or a way of proceeding = method.
+  Tie-break with `actor_act_rule`: drop the adverbial. If what is left says nothing new (the act is known), it is method;
+  if a named actor is told to do the act, it is an act rule.
+- `legal_effect_or_status`: a legal consequence arises with nobody acting: a right, duty, liability, effect or procedure
+  begins, ends, passes or is kept; a person or thing gains or loses a status; a cost, power or liability lies with someone.
+  Cues: passive or intransitive verb (종료된다, 소멸한다, 해산한다, 승계한다, 성립된다, 중단된다); N이 된다 outside an organ;
+  부담한다, 진다, 가진다, 속한다, 면한다; 당연히.
+  Ex: h19c245c459 "신원보증계약은 신원보증인의 사망으로 종료된다"; h46dbf2e823 "납부의무는 … 소멸한다".
+- `actor_act_rule`: a named actor performs an act in the plain present: the clause gives the task or competence and binds
+  the actor to it. Mostly a minister, agency, court or committee; sometimes a private actor (the `actor` field says who).
+  Residual sense of group D.
+  Cues: body or person with 은/는 or 이/가 + transitive verb; "…은 …장이 한다"; 경우에만 … 허가한다; 심의ㆍ의결한다.
+  Ex: hbe614beff4 "장관은 … 지역을 수변구역 … 으로 지정ㆍ고시한다"; h32b7c45341 "과태료의 부과는 … 장이 한다".
+
+**E. Rest**: `other` (seen: a penal clause, 가중처벌한다, 벌금형을 과한다: note "penal"), `not_this_modality` (seen: …하지 않아도
+된다, a dispensation: note "may"), `unclear` (seen: a heading ending in a noun, 조정신청의 취하; a table cell).
+
+## Precedence (first that fits wins)
+1. `amending_text`
+2. `purpose_clause`
+3. `commencement_or_transitional`
+4. `delegation_to_lower_rule`
+5. `reference_application`
+6. `term_definition_or_scope`
+7. `content_by_list_or_annex`
+8. `organ_establishment_and_composition`
+9. `fixed_value_or_attribute`
+10. `computation_or_method_rule`
+11. `legal_effect_or_status`
+12. `actor_act_rule`
+13. `other`, `not_this_modality`, `unclear`
+
+## Fields for every line (the same in all seven guides; full text in `common.md`)
+Judge from `sentence` and `clause`. Script fields are hints only: `role=condition/coordinated` is often wrong,
+`attached_quality` is unreliable, `subject` is often empty; noun + 하다 in `attached` (서면 하다, 3년 하다) is an artifact but a real cue.
+- `sense`: one name from this guide. `other` = readable, of this modality, fits nothing (say what in `note`);
+  `not_this_modality` = the ending is not this modality (name the true one in `note`); `unclear` = cannot be read.
+- `actor`: who the labelled predicate is about. One of
+  `state_or_public_body` (State, local government, agency or its head as authority, committee, public corporation) |
+  `official_or_office_holder` (공무원, 위원, 위원장, 검사, 임직원 of a public body) | `court` (법원, 재판장, 법원사무관등, 등기관) |
+  `regulated_status_holder` (subject noun names a licence, registration, designation or regulated trade: …업자, 허가받은 자, 조합) |
+  `private_person_or_business` (누구든지, party, applicant, owner, worker, 사업주, company, …하려는 자) |
+  `none_or_thing` (a thing, amount, period, document, provision, right; no actor) | `mixed` (two or more types named together).
+- `clause_function`: `rule` (final operative clause, or a 하며/하고/하되 clause coordinated with another rule) |
+  `condition` (inside a 경우/때/자/것/면 head, or a ground item of a penalty list) |
+  `adverbial` ("without X", means or manner of the main predicate) | `embedded` (inside a definition, quote, heading, descriptive list item).
+- `script_error`: list from `wrong_modality`, `wrong_role` (`role` contradicts your `clause_function`: assertion/coordinated = rule,
+  condition = condition), `bad_attached` (`attached` is not the word the ending attaches to; noun + 하다 and short stems are not errors),
+  `bad_cut` (`clause` is not a readable clause: starts inside a parenthesis, table cell, heading). Nothing wrong: `["none"]`.
+- `note`: at most 15 words, only when useful; else `""`.
+
+## Output
+Write `labels/<packet>.labels.jsonl`: one JSON per input line, same order, nothing else:
+`{"pid":"<pid>","sense":"<sense>","actor":"<actor>","clause_function":"<function>","script_error":["none"],"note":""}`
+No web, no other files, no script that assigns labels; judge each line alone.
+
+## Changes from open coding (v2, 300 lines)
+- `stipulated_value_or_standard` (26%) split into `fixed_value_or_attribute` and `computation_or_method_rule`: v1 had them
+  apart (`set_value`, `computation_rule`, `procedure_manner`), and the complement before 하다 tells them apart.
+- `application_of_provisions` (12%) split into `reference_application` (main text) and `commencement_or_transitional` (부칙);
+  the coder had named the subtypes and their cues.
+- `official_act_rule` renamed `actor_act_rule`: it also holds the few private-actor lines; `actor` records who.
+- `amending_text_residual` renamed `amending_text` and marked `wrong_modality`; a read-as term in the main text is not amending.
+- v2 `other`: penal lines stay in `other` with note "penal"; "…않아도 된다" is `not_this_modality`; a heading noun is `unclear`.
+- v1 `person_duty_or_liability` not adopted: 부담한다, 진다 go to `legal_effect_or_status`.

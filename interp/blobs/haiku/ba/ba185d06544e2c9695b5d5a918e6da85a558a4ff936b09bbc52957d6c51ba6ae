@@ -1,0 +1,2316 @@
+{
+ "law": "L000755",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "기술사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A2",
+   "gloss": "x 는 기술사"
+  },
+  {
+   "name": "기술사사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A6.P1",
+   "gloss": "x 는 기술사사무소(합동사무소 포함)"
+  },
+  {
+   "name": "합동사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A6.P1",
+   "gloss": "x 는 2명 이상의 기술사가 개설한 합동기술사사무소"
+  },
+  {
+   "name": "사무소개설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A6.P1",
+   "gloss": "e 는 사람 x 가 사무소를 개설하는 행위"
+  },
+  {
+   "name": "사무소등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A6.P1",
+   "gloss": "e 는 사무소 y 에 대한 등록"
+  },
+  {
+   "name": "등록사실통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A6.P2",
+   "gloss": "e 는 등록사실의 통보"
+  },
+  {
+   "name": "개설요건충족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A6.P4",
+   "gloss": "x 가 합동사무소 개설 요건 i 를 갖춤"
+  },
+  {
+   "name": "보조인력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A6.P4.I1",
+   "gloss": "x 는 국가기술자격 취득 기술사·기사 등 보조 인력"
+  },
+  {
+   "name": "운영규약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A6.P4.I2",
+   "gloss": "x 는 합동사무소 운영에 관한 규약"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기술사사무소 등록절차, 규약 작성·기재 사항, 합동사무소 개설에 필요한 사항",
+   "src": "L000755.A6.P5"
+  },
+  {
+   "name": "보조인력확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A6.P4.I1",
+   "gloss": "x 가 보조 인력 y 를 3명 이상 확보"
+  },
+  {
+   "name": "응용능력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A2",
+   "gloss": "c 는 개체 x 가 보유한 해당 기술 분야의 고도 전문지식과 실무경험에 입각한 응용능력"
+  },
+  {
+   "name": "자격취득",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000755.A2",
+   "see": "L000135.A10",
+   "gloss": "x 가 국가기술자격법 제10조에 따른 기술사 자격을 취득함"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "기술사직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A3.P1",
+   "gloss": "x 는 기술사의 직무로 정해진 활동 (계획·연구·설계·분석·조사·시험·시공·감리·평가·진단·시험운전·사업관리·기술판단·기술중재·기술자문·기술지도)"
+  },
+  {
+   "name": "전문응용능력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A3.P1",
+   "gloss": "x 는 과학기술에 관한 전문적 응용능력이 필요한 사항"
+  },
+  {
+   "name": "공공사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A3.P2",
+   "gloss": "x 는 기술사 직무와 관련된 공공사업"
+  },
+  {
+   "name": "우선참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3.P2",
+   "gloss": "사건 e: 기술사를 사업에 우선적으로 참여시킴, 공공의 안전 확보 목적"
+  },
+  {
+   "name": "다른법률특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A3.P3",
+   "gloss": "x 에 관하여 다른 법률에 특별한 규정이 있음"
+  },
+  {
+   "name": "사항종류범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000755.A3.P4",
+   "instrument": "대통령령",
+   "what": "과학기술에 관한 전문적 응용능력이 필요한 사항의 종류 및 범위"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "과학기술정보통신부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_2",
+   "gloss": "x 는 과학기술정보통신부장관"
+  },
+  {
+   "name": "심사요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000755.A5_2.P1",
+   "gloss": "e 는 기술사 x 가 과학기술정보통신부장관 y 에게 자격 요건 충족 여부의 심사를 요청하는 사건"
+  },
+  {
+   "name": "자격요건충족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_2.P1",
+   "gloss": "x 는 국가 간 협약 등에 따른 기술사자격 상호인정에 필요한 자격 요건을 갖추었다"
+  },
+  {
+   "name": "심사요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_2.P2",
+   "gloss": "e 는 과학기술정보통신부장관 x 가 제1항에 따른 심사 요청을 받은 사건, 대상은 심사요청 사건 k"
+  },
+  {
+   "name": "위원회심의",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000755.A3_2.P1",
+   "see": "위원회",
+   "gloss": "e 는 위원회의 심의 사건"
+  },
+  {
+   "name": "자격요건심사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_2.P2",
+   "gloss": "e 는 과학기술정보통신부장관 x 가 기술사 자격 요건 충족 여부를 심사하는 사건"
+  },
+  {
+   "name": "심사결과인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_2.P3",
+   "gloss": "x 의 자격 요건이 제1항·제2항에 따른 심사 결과 인정된다"
+  },
+  {
+   "name": "국제기술사자격인정증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_2.P3",
+   "gloss": "x 는 국제기술사자격인정증명서"
+  },
+  {
+   "name": "증명서발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_2.P3",
+   "gloss": "e 는 과학기술정보통신부장관 x 가 국제기술사자격인정증명서 c 를 발급하는 사건"
+  },
+  {
+   "name": "발급절차세부사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "과학기술정보통신부령",
+   "what": "제3항에 따른 국제기술사자격인정증명서의 발급절차 등에 관한 세부 사항"
+  },
+  {
+   "name": "과학기술정보통신부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_2.P5",
+   "gloss": "x 는 과학기술정보통신부령"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "산업기술활용장려",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A1",
+   "gloss": "x 는 산업기술 분야에서의 기술사 활용을 장려하는 목적"
+  },
+  {
+   "name": "과학기술진흥목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A1",
+   "gloss": "x 는 과학기술의 진흥에 이바지하는 목적"
+  },
+  {
+   "name": "공공안전목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A1",
+   "gloss": "x 는 공공의 안전 확보에 이바지하는 목적"
+  },
+  {
+   "name": "국민경제목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A1",
+   "gloss": "x 는 국민경제의 발전에 이바지하는 목적"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "기술사제도발전심의위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A3_2.P1",
+   "gloss": "x 는 기술사제도발전심의위원회(위원회)"
+  },
+  {
+   "name": "심의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P2",
+   "gloss": "c 는 위원회가 심의하는 사항 k"
+  },
+  {
+   "name": "위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P3",
+   "gloss": "x 는 위원회 y 의 위원"
+  },
+  {
+   "name": "위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P4",
+   "gloss": "x 는 위원회 y 의 위원장"
+  },
+  {
+   "name": "차관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A3_2.P4",
+   "gloss": "x 는 과학기술정보통신부차관"
+  },
+  {
+   "name": "고위공무원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000755.A3_2.P4.I1",
+   "see": "L001719.A2_2.P2",
+   "gloss": "x 는 고위공무원단에 속하는 공무원 또는 이에 상당하는 공무원"
+  },
+  {
+   "name": "학식경험자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A3_2.P4.I2",
+   "gloss": "x 는 과학기술과 기술사제도에 관한 학식과 경험이 풍부한 사람"
+  },
+  {
+   "name": "기술사회회장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A3_2.P4.I3",
+   "gloss": "x 는 제14조에 따른 기술사회의 회장"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P5",
+   "gloss": "기간 e 가 위원 x 의 임기"
+  },
+  {
+   "name": "연임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P5",
+   "gloss": "x 가 임기 만료 후 같은 직에 다시 위촉됨"
+  },
+  {
+   "name": "전문위원회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P6",
+   "gloss": "y 는 위원회 x 에 분야별로 둔 전문위원회"
+  },
+  {
+   "name": "효율운영필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "위원회를 효율적으로 운영하기 위하여 필요한 경우",
+   "src": "L000755.A3_2.P6"
+  },
+  {
+   "name": "위원회규정사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "위원회 및 전문위원회의 구성·기능·운영과 그 밖에 필요한 사항",
+   "src": "L000755.A3_2.P7"
+  },
+  {
+   "name": "위원수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P3",
+   "gloss": "위원회 x 의 위원 수가 n 명 이내"
+  },
+  {
+   "name": "사임위촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P5",
+   "gloss": "위원 y 의 사임 등으로 새로 위촉된 위원 x"
+  },
+  {
+   "name": "남은임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A3_2.P5",
+   "gloss": "위원 x 의 임기는 전임위원의 남은 임기"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A4",
+   "gloss": "x 가 직무 e 를 수행한다"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A4",
+   "gloss": "x 는 기술사의 직무"
+  },
+  {
+   "name": "성실수행",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000755.A4",
+   "phrase": "성실히",
+   "gloss": "사건 e 가 성실하게 이루어졌는지 여부 (불확정)"
+  },
+  {
+   "name": "품위손상행위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000755.A4",
+   "phrase": "품위를 손상하는 행위",
+   "gloss": "x 의 행위 e 가 품위를 손상하는 행위인지 여부 (불확정)"
+  },
+  {
+   "name": "법령준수",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000755.A4",
+   "instrument": "법령",
+   "what": "직무 수행의 근거가 되는 법령의 내용"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5.P1",
+   "gloss": "x 는 기술사제도발전 기본계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5.P1",
+   "gloss": "사건 e 에서 행위자가 대상 기본계획을 수립함"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5.P1",
+   "gloss": "사건 e 에서 행위자가 대상 기본계획을 시행함"
+  },
+  {
+   "name": "기본계획포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5.P1",
+   "gloss": "c 는 기본계획 b 에 포함되는 사항 (I1–I6 중 하나)"
+  },
+  {
+   "name": "정책영역",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000755.A5.P1",
+   "phrase": "산업기술발전에 이바지",
+   "gloss": "기술사의 전문지식이 산업기술발전에 이바지할 수 있도록 하는 목적 요건"
+  },
+  {
+   "name": "기술사제도발전",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000755.A5.P1",
+   "phrase": "기술사제도의 발전을 위하여",
+   "gloss": "기술사제도의 발전을 위하여 필요하다고 인정하는 사항의 목적 요건"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000755.A5.P1",
+   "phrase": "필요하다고 인정하는",
+   "gloss": "x 가 사항 c 를 필요하다고 인정함"
+  },
+  {
+   "name": "3년주기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5.P1",
+   "gloss": "기본계획 수립 주기가 3년 단위임"
+  },
+  {
+   "name": "수립시행사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000755.A5.P2",
+   "instrument": "대통령령",
+   "what": "기본계획의 수립 및 시행에 필요한 사항"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "등록신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_8",
+   "gloss": "x 는 기술사 등록 또는 등록 갱신을 신청한 사람"
+  },
+  {
+   "name": "거부사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_8",
+   "gloss": "x 가 i 라는 사유로 등록 거부 대상 (제7조제2호~제4호, 취소 후 2년 미경과, 교육훈련 미이수 중 하나)"
+  },
+  {
+   "name": "등록취소후미경과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_8.P1.I2",
+   "gloss": "x 의 등록 취소일로부터 2년이 지나지 아니함 (단, 취소사유 해소 또는 복권된 경우 제외)"
+  },
+  {
+   "name": "교육훈련미이수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_8.P1.I3",
+   "gloss": "x 가 제5조의3에 따른 교육훈련을 받지 아니함"
+  },
+  {
+   "name": "거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_8.P1",
+   "gloss": "e 는 사건 x 의 등록 또는 갱신 거부"
+  },
+  {
+   "name": "사유통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_8.P2",
+   "gloss": "e 는 신청인에게 거부 사유를 구체적으로 밝혀 알리는 사건"
+  },
+  {
+   "name": "구체적사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_8.P2",
+   "gloss": "c 는 거부 사유를 구체적으로 밝힌 내용"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L000755.A5_8.P2",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이 이루어짐"
+  },
+  {
+   "name": "사무소등록기술사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A8.P1",
+   "gloss": "x 는 사무소등록기술사"
+  },
+  {
+   "name": "실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A11_2.P1",
+   "gloss": "x 는 기술사사무소가 수행한 실적"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A11_2.P1",
+   "gloss": "사건 e 는 e 의 행위자가 e 의 상대방에게 내용 c 를 신고하는 것"
+  },
+  {
+   "name": "신고사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A11_2.P1",
+   "gloss": "x 는 신고 사항"
+  },
+  {
+   "name": "신고받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A11_2.P2",
+   "gloss": "사건 e 는 행위자 x 가 신고 k 를 받은 것"
+  },
+  {
+   "name": "기록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A11_2.P2",
+   "gloss": "x 는 기술사사무소의 실적에 관한 기록"
+  },
+  {
+   "name": "유지관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A11_2.P2",
+   "gloss": "사건 e 는 기록 r 을 유지ㆍ관리하는 것"
+  },
+  {
+   "name": "증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A11_2.P2",
+   "gloss": "x 는 기술사사무소실적증명서"
+  },
+  {
+   "name": "발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A11_2.P2",
+   "gloss": "사건 e 는 증명서 c 를 발급하는 것"
+  },
+  {
+   "name": "직무의뢰",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A11_2.P3",
+   "gloss": "x 가 기술사사무소에 직무 j 를 의뢰함"
+  },
+  {
+   "name": "확인요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A11_2.P3",
+   "gloss": "사건 e 는 자 y 에게 신고 내용 k 의 확인을 요청하는 것"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000755.A11_2.P3",
+   "phrase": "특별한 사유"
+  },
+  {
+   "name": "거짓신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A11_2.P4",
+   "gloss": "사건 e 는 x 가 실적 k 를 거짓으로 신고하는 것"
+  },
+  {
+   "name": "과기부령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000755.A11_2.P5",
+   "instrument": "과학기술정보통신부령",
+   "what": "실적 신고ㆍ증명서 발급ㆍ관리 등에 필요한 사항"
+  },
+  {
+   "name": "과기부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A11_2.P1",
+   "gloss": "x 는 과학기술정보통신부장관"
+  },
+  {
+   "name": "등록취소결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A12",
+   "gloss": "x 가 사건 e 로 y(등록)를 취소하는 결정"
+  },
+  {
+   "name": "등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A6.P1",
+   "gloss": "기술사사무소의 등록"
+  },
+  {
+   "name": "부정등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A12.I1",
+   "gloss": "x 가 y 를 거짓이나 부정한 방법으로 등록한 사실"
+  },
+  {
+   "name": "등록기준미달",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000755.A12.I2",
+   "phrase": "등록기준에 미치지 못하게 된 경우",
+   "gloss": "x 가 y 의 등록기준에 미달하게 된 사실"
+  },
+  {
+   "name": "시정기간내충족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A12.I2",
+   "gloss": "x 가 미달 사유를 1개월 이내에 갖춘 사실"
+  },
+  {
+   "name": "등록거부사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A7.I2",
+   "gloss": "x 에게 제7조제2호 등록거부 사유가 있는 사실"
+  },
+  {
+   "name": "직무수행불능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000755.A12.I4",
+   "phrase": "정신적 제약으로 직무를 수행할 수 없다고 인정되는 경우",
+   "gloss": "x 가 정신적 제약으로 직무를 수행할 수 없다고 인정되는 사실"
+  },
+  {
+   "name": "기술사관리업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A13",
+   "gloss": "x 는 기술사 관리업무"
+  },
+  {
+   "name": "기술사사무소등록관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A13.I1",
+   "gloss": "x 는 기술사사무소의 등록 및 관리에 관한 사항"
+  },
+  {
+   "name": "기술사육성활용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A13.I2",
+   "gloss": "x 는 기술사의 육성 및 활용에 관한 사항"
+  },
+  {
+   "name": "기술사관리관련사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A13.I3",
+   "gloss": "x 는 기술사의 관리와 관련하여 필요한 사항"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13",
+   "gloss": "e 는 사항 x 에 관하여 주무부장관과 협의하는 사건"
+  },
+  {
+   "name": "주무부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A6.P2",
+   "gloss": "x 는 주무부장관"
+  },
+  {
+   "name": "중요사항",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "중요 사항",
+   "src": "L000755.A13.I1",
+   "gloss": "x 는 중요 사항 (불확정 개념)"
+  },
+  {
+   "name": "기술사회업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A17",
+   "gloss": "x 는 기술사회의 업무이다"
+  },
+  {
+   "name": "지도감독",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000755.A17",
+   "gloss": "행위자 x 가 대상 y 를 지도·감독한다 (사건 e 의 주체 x, 대상 y)"
+  },
+  {
+   "name": "과기정통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A17",
+   "gloss": "x 는 과학기술정보통신부장관이다"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A19",
+   "gloss": "e 는 개체 x 의 청문 실시 사건"
+  },
+  {
+   "name": "등록취소대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A12",
+   "gloss": "x 는 제12조에 따라 등록을 취소할 수 있는 기술사사무소 등록"
+  },
+  {
+   "name": "기술사사무소등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A19",
+   "gloss": "x 는 기술사사무소의 등록"
+  },
+  {
+   "name": "위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000755.A20.P1",
+   "gloss": "x 가 사건 e 에서 권한·업무 y 를 b 에게 위탁한다"
+  },
+  {
+   "name": "위탁가능기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000755.A20.P1",
+   "instrument": "대통령령",
+   "what": "제14조에 따른 기술사회·기술사 관련 업무 수행 기관·단체의 범위 (위탁 상대가 되는 기관)"
+  },
+  {
+   "name": "위탁사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000755.A20.P1.I7",
+   "instrument": "대통령령",
+   "what": "제1항 제7호의 그 밖의 위탁 업무"
+  },
+  {
+   "name": "위탁대상업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A20.P1",
+   "gloss": "y 는 제1항 각 호에 열거된 권한이나 업무 (제5조의3, 제5조의4, 제5조의5, 제6조, 제8조, 제11조의2 관련 업무 및 대통령령 업무)"
+  },
+  {
+   "name": "경비지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000755.A20.P2",
+   "gloss": "x 가 사건 e 에서 위탁받은 자 b 에게 위탁업무 y 수행 경비를 예산 범위에서 전부 또는 일부 지원한다"
+  },
+  {
+   "name": "위탁받은자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A20.P2",
+   "gloss": "y 는 제1항에 따라 권한이나 업무를 위탁받은 자"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000755.A20.P2",
+   "phrase": "예산의 범위에서"
+  },
+  {
+   "name": "종합정보시스템",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000755.A5_5.P1",
+   "gloss": "x 는 기술사의 근무처·경력·학력·교육훈련 등에 관한 기술사 종합정보시스템",
+   "params": [
+    "x"
+   ],
+   "def": "시스템(x)"
+  },
+  {
+   "name": "시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_5.P1",
+   "gloss": "x 는 기술사 종합정보시스템"
+  },
+  {
+   "name": "구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_5.P1",
+   "gloss": "행위자 x 가 시스템 y 를 구축함"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_5.P1",
+   "gloss": "행위자 x 가 시스템 y 를 운영함"
+  },
+  {
+   "name": "요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_5.P2",
+   "gloss": "e 는 과학기술정보통신부장관이 자료 제출을 요청하는 사건"
+  },
+  {
+   "name": "자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_5.P2",
+   "gloss": "c 는 y 를 구축·운영하기 위하여 제출되는 자료"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_5.P2",
+   "gloss": "x 는 관계 중앙행정기관 또는 기술사 관련 협회 등"
+  },
+  {
+   "name": "그요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_5.P2",
+   "gloss": "관계기관 z 가 사건 e 의 요청을 받음"
+  },
+  {
+   "name": "등록취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_9.P1",
+   "gloss": "사건 e 로 개체 i 의 등록(갱신된 등록 포함)이 취소됨"
+  },
+  {
+   "name": "제7조2호해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A7.I2",
+   "gloss": "x 는 파산선고를 받고 복권되지 아니한 사람 (제7조 제2호)"
+  },
+  {
+   "name": "제7조3·4호해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A7.I3",
+   "gloss": "x 는 제7조 제3호 또는 제4호에 해당하는 사람"
+  },
+  {
+   "name": "취소신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A5_9.P1.I2",
+   "gloss": "x 가 등록 및 갱신된 등록의 취소를 신청함"
+  },
+  {
+   "name": "등록증반납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_9.P2",
+   "gloss": "사건 e 로 사람 x 가 등록증을 장관에게 반납함"
+  },
+  {
+   "name": "취소일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_9.P2",
+   "gloss": "x 의 등록이 취소된 날 a"
+  },
+  {
+   "name": "취소후2년경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A5_9.P3",
+   "gloss": "취소된 날 a 부터 2년이 지남 (x 기준)"
+  },
+  {
+   "name": "취소사유해소",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000755.A5_9.P3.I1",
+   "phrase": "취소사유가 해소되었다고 인정되는 경우"
+  },
+  {
+   "name": "복권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A7.I2",
+   "gloss": "x 가 복권됨"
+  },
+  {
+   "name": "기술사였던사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A9",
+   "gloss": "x 는 과거에 기술사였던 사람"
+  },
+  {
+   "name": "직무보조자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A9",
+   "gloss": "x 는 기술사의 직무를 보조하는 사람"
+  },
+  {
+   "name": "직무보조자였던사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A9",
+   "gloss": "x 는 과거에 직무보조자였던 사람"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000755.A9",
+   "phrase": "직무상 알게 된 비밀",
+   "gloss": "x 는 직무상 알게 된 비밀"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A9",
+   "gloss": "x 는 사람 y 가 직무상 알게 된 것"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A9",
+   "gloss": "사건 e 로 사람 x 가 비밀 i 를 누설함"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A16",
+   "gloss": "x 는 기술사회가 수행하는 업무"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A16",
+   "gloss": "행위자 x 가 업무 y 를 수행함"
+  },
+  {
+   "name": "기술향상조사연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A16.I1",
+   "gloss": "x 는 기술향상에 관한 조사·연구 업무"
+  },
+  {
+   "name": "산업기술지도정보교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A16.I2",
+   "gloss": "x 는 산업기술 지도 및 정보교환 업무"
+  },
+  {
+   "name": "기술사교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A16.I3",
+   "gloss": "x 는 기술사의 직무개발과 자질향상을 위한 교육 업무"
+  },
+  {
+   "name": "기술사품위보전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A16.I4",
+   "gloss": "x 는 기술사의 품위 보전 업무"
+  },
+  {
+   "name": "기술사권익옹호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A16.I5",
+   "gloss": "x 는 기술사의 복지 증진 및 권익 옹호 업무"
+  },
+  {
+   "name": "위탁업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A16.I6",
+   "gloss": "x 는 주무부장관이 위탁하는 업무"
+  },
+  {
+   "name": "부대업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A16.I7",
+   "gloss": "업무 x 는 제1호부터 제6호까지의 업무에 부대되는 업무임 (y 는 그 본업무)"
+  },
+  {
+   "name": "정관정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000755.A16.I7",
+   "instrument": "정관",
+   "what": "부대업무로서 정관으로 정하는 업무의 범위"
+  },
+  {
+   "name": "주무부장관위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A16.I6",
+   "gloss": "주무부장관 y 가 업무 x 를 위탁함"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "수수료납부의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A13_2.P1",
+   "gloss": "x 는 과학기술정보통신부령으로 정하는 바에 따라 수수료를 내야 하는 자"
+  },
+  {
+   "name": "수탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A13_2.P1",
+   "gloss": "x 는 제20조제1항에 따라 권한이 위탁된 수탁기관"
+  },
+  {
+   "name": "수수료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000755.A13_2.P1",
+   "gloss": "x 는 수수료"
+  },
+  {
+   "name": "권한위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13_2.P1",
+   "gloss": "x 가 권한 y 를 제20조제1항에 따라 위탁받음"
+  },
+  {
+   "name": "납부대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13_2.P1.I1",
+   "gloss": "x 가 수수료 y 를 내야 할 대상 관계"
+  },
+  {
+   "name": "수수료증명발급신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13_2.P1.I1",
+   "gloss": "x 가 증명 y 를 발급받으려 신청함 (제5조의2제3항·제5조의4제2항·제11조의2제2항)"
+  },
+  {
+   "name": "수수료감액면제사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유가 있는 경우",
+   "src": "L000755.A13_2.P2",
+   "gloss": "감액 또는 면제를 정당화하는 특별한 사유"
+  },
+  {
+   "name": "수수료기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "과학기술정보통신부령",
+   "what": "수수료의 금액·감액·면제 기준",
+   "src": "L000755.A13_2.P3"
+  },
+  {
+   "name": "기준제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13_2.P4",
+   "gloss": "x 가 기준 y 를 정함"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13_2.P4",
+   "gloss": "과학기술정보통신부장관 x 가 y 를 승인함"
+  },
+  {
+   "name": "납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13_2.P1",
+   "gloss": "사건 e: x 가 대상 y 에 해당하는 수수료를 납부함"
+  },
+  {
+   "name": "감액면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13_2.P2",
+   "gloss": "사건 e: 행위자 x 가 수수료 y 를 감액하거나 면제함"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000755.A13_2.P4",
+   "gloss": "행위자 x 가 기준 y 를 변경함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기술사(x)",
+   "cond": "개업하기위하여사무소개설(x)",
+   "act": "∃ b. 사무소등록(e,b) ∧ 행위자(e,x) ∧ 상대방(e,과학기술정보통신부장관)",
+   "tgt": "사무소 등록",
+   "tgt_class": "record",
+   "obj": "기술사사무소",
+   "obj_class": "record",
+   "id": "A6.N1",
+   "src": "L000755.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기술사(x)",
+   "cond": "기술사(y) ∧ x ≠ y",
+   "act": "사무소개설(x,합동사무소)",
+   "tgt": "합동사무소",
+   "tgt_class": "record",
+   "obj": "합동사무소",
+   "obj_class": "record",
+   "note": "2명 이상 기술사가 합동 개설 가능",
+   "id": "A6.N2",
+   "src": "L000755.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "∃ b. 기술사사무소(b) ∧ 사무소등록(b)",
+   "act": "∃ e. 등록사실통보(e) ∧ 행위자(e,x) ∧ 상대방(e,주무부장관)",
+   "tgt": "등록사실",
+   "tgt_class": "record",
+   "obj": "기술사사무소",
+   "obj_class": "record",
+   "id": "A6.N3",
+   "src": "L000755.A6.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "기술사(x)",
+   "cond": "기술사사무소(b) ∧ 사무소개설(x,b)",
+   "act": "⊥",
+   "tgt": "기술사사무소",
+   "tgt_class": "record",
+   "obj": "기술사사무소",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L000755.A6.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "기술사(x)",
+   "cond": "합동사무소개설(x)",
+   "act": "∀ i. 개설요건(i) → 개설요건충족(x,i)",
+   "tgt": "개설 요건",
+   "tgt_class": "record",
+   "obj": "합동사무소",
+   "obj_class": "record",
+   "id": "A6.N5",
+   "src": "L000755.A6.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "기술사(x)",
+   "cond": "전문응용능력(s)",
+   "act": "기술사직무(s) ∧ 직무(x,s)",
+   "tgt": "직무 사항",
+   "tgt_class": "act",
+   "obj": "기술사직무",
+   "obj_class": "act",
+   "note": "기술사의 직무를 정하는 구성적 규정",
+   "id": "A3.N1",
+   "src": "L000755.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "정부(x) ∨ 지방자치단체(x)",
+   "cond": "공공사업(p) ∧ 발주(x,p)",
+   "act": "∃ e. 우선참여(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,p)",
+   "tgt": "기술사",
+   "tgt_class": "person",
+   "obj": "공공사업",
+   "obj_class": "act",
+   "note": "공기업·준정부기관 포함, 공공의 안전 확보 목적 단서",
+   "id": "A3.N2",
+   "src": "L000755.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "기술사(x)",
+   "cond": "자격요건충족(x,y)",
+   "act": "∃ e. 심사요청(e,x,y)",
+   "tgt": "자격 요건 심사",
+   "tgt_class": "proceeding",
+   "obj": "자격 요건",
+   "obj_class": "right",
+   "tgt_note": "심사 요청 사건",
+   "note": "주체 기술사, 상대 과학기술정보통신부장관 y 는 과학기술정보통신부장관(y)로 제한",
+   "id": "A5_2.N1",
+   "src": "L000755.A5_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "∃ k. 심사요청받음(x,k)",
+   "act": "∃ e. 위원회심의(e,k) ∧ 자격요건심사(e,x)",
+   "tgt": "자격 요건 심사",
+   "tgt_class": "proceeding",
+   "obj": "기술사 자격",
+   "obj_class": "proceeding",
+   "note": "위원회 심의를 거쳐 심사",
+   "id": "A5_2.N2",
+   "src": "L000755.A5_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "∃ k. 심사결과인정(k) ∧ 국제기술사자격인정증명서(c)",
+   "act": "∃ e. 증명서발급(e,x,c)",
+   "tgt": "국제기술사자격인정증명서",
+   "tgt_class": "record",
+   "obj": "국제기술사자격인정증명서",
+   "obj_class": "record",
+   "id": "A5_2.N3",
+   "src": "L000755.A5_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "기술사직무(x) ∧ 산업기술활용장려(x) ∧ 과학기술진흥목적(x) ∧ 공공안전목적(x) ∧ 국민경제목적(x)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "기술사법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문; 규범적 의무·권한 없음",
+   "id": "A1.N1",
+   "src": "L000755.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "과학기술정보통신부(x)",
+   "cond": "⊤",
+   "act": "∃ c. 기술사제도발전심의위원회(c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "위원회",
+   "tgt_class": "body",
+   "obj": "기술사제도발전심의위원회",
+   "obj_class": "body",
+   "id": "A3_2.N1",
+   "src": "L000755.A3_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "c",
+    "k"
+   ],
+   "subject": "기술사제도발전심의위원회(c)",
+   "cond": "⊤",
+   "act": "∃ e. 심의사항(e,k) ∧ 행위자(e,c) ∧ 대상(e,k)",
+   "tgt": "중요 사항",
+   "tgt_class": "proceeding",
+   "obj": "기술사제도",
+   "obj_class": "record",
+   "id": "A3_2.N2",
+   "src": "L000755.A3_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "기술사제도발전심의위원회(c)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "구성 상한(30명 이내) 선언",
+   "id": "A3_2.N3",
+   "src": "L000755.A3_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "c",
+    "y"
+   ],
+   "subject": "기술사제도발전심의위원회(c)",
+   "cond": "⊤",
+   "act": "∃ z. 위원장(z,c) ∧ 차관(y) ∧ 대상(z,y)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A3_2.N4",
+   "src": "L000755.A3_2.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "c",
+    "x"
+   ],
+   "subject": "기술사제도발전심의위원회(c)",
+   "cond": "⊤",
+   "act": "∀ x. 위원(x,c) → 사람(x)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A3_2.N5",
+   "src": "L000755.A3_2.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 임기(e,x) ∧ 대상(e,x)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "위원",
+   "obj_class": "body",
+   "id": "A3_2.N6",
+   "src": "L000755.A3_2.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "위원(x)",
+   "cond": "임기(e,x)",
+   "act": "연임(e,x)",
+   "exempt": "¬ 연임(e,x)",
+   "tgt": "연임",
+   "tgt_class": "right",
+   "obj": "위원",
+   "obj_class": "body",
+   "id": "A3_2.N7",
+   "src": "L000755.A3_2.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "c",
+    "y"
+   ],
+   "subject": "위원회(c)",
+   "cond": "효율운영필요(c)",
+   "act": "∃ y. 전문위원회(c,y)",
+   "tgt": "전문위원회",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A3_2.N8",
+   "src": "L000755.A3_2.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기술사(x)",
+   "cond": "직무(e) ∧ 행위자(e,x)",
+   "act": "성실수행(e,x) ∧ 법령준수(e,x)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "note": "법령에 따라 직무를 성실히 수행",
+   "id": "A4.N1",
+   "src": "L000755.A4"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기술사(x)",
+   "cond": "행위(e) ∧ 행위자(e,x)",
+   "act": "품위손상행위(e,x)",
+   "tgt": "품위",
+   "tgt_class": "act",
+   "obj": "행위",
+   "obj_class": "act",
+   "note": "품위를 손상하는 행위 금지",
+   "id": "A4.N2",
+   "src": "L000755.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "정부(x)",
+   "cond": "기본계획(b) ∧ 3년주기(b)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ ∀ c. 기본계획포함사항(c,b) → 내용(e,c)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기술사제도발전 기본계획",
+   "obj_class": "record",
+   "note": "시행 의무 (2차 의무)는 norms 에 별도 표현 없이 act 에 포함하지 않음. 원문의 '…시행하여야 한다'는 같은 슬롯 안에 연결된 의무이나, 구조상 수립과 시행을 한 슬롯으로 묶음",
+   "id": "A5.N1",
+   "src": "L000755.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "등록신청(i) ∧ 신청인(i,y) ∧ (거부사유(y,i) ∨ 등록취소후미경과(i) ∨ 교육훈련미이수(i))",
+   "act": "∃ e. 거부(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "등록 및 등록 갱신",
+   "tgt_class": "proceeding",
+   "obj": "기술사 등록",
+   "obj_class": "proceeding",
+   "exempt": "등록취소후미경과(i) ∧ 취소사유해소(i)",
+   "note": "제5조의8제1항 각 호 단서 사유 중 제5조의9제1항제3호 해소, 제7조제2호 복권은 exempt 로 처리",
+   "id": "A5_8.N1",
+   "src": "L000755.A5_8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e",
+    "c"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "거부(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ e2. 사유통지(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,i) ∧ 내용(e2,c) ∧ 구체적사유(c) ∧ 지체없이(a,e2)",
+   "tgt": "거부 사유",
+   "tgt_class": "record",
+   "obj": "등록 거부",
+   "obj_class": "proceeding",
+   "id": "A5_8.N2",
+   "src": "L000755.A5_8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사무소등록기술사(x)",
+   "cond": "기술사(y) ∧ 직무(j) ∧ 실적(i) ∧ 기술사사무소(s) ∧ 관리(i)",
+   "act": "∃ e c. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,과기부장관) ∧ 내용(e,c) ∧ 대상(c,i)",
+   "tgt": "실적 관리 사항",
+   "tgt_class": "record",
+   "obj": "기술사사무소 실적",
+   "obj_class": "record",
+   "note": "제3조 직무 관련 실적; 비 주요 결속은 암묵적",
+   "id": "A11_2.N1",
+   "src": "L000755.A11_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "과기부장관(x)",
+   "cond": "∃ e. 신고받음(e,x,k) ∧ 대상(e,k)",
+   "act": "∃ e. 유지관리(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 기록(r) ∧ 대통령령위임(r)",
+   "tgt": "실적 기록",
+   "tgt_class": "record",
+   "obj": "기술사사무소 실적 기록",
+   "obj_class": "record",
+   "note": "병렬 1/2",
+   "id": "A11_2.N3",
+   "src": "L000755.A11_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "r",
+    "c"
+   ],
+   "subject": "과기부장관(x)",
+   "cond": "∃ e. 신고받음(e,x,k) ∧ 기록(r) ∧ ∃ f. 신청(f) ∧ 행위자(f,y) ∧ 대상(f,r)",
+   "act": "∃ e. 발급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 증명서(c) ∧ 대상(c,r)",
+   "tgt": "기술사사무소실적증명서",
+   "tgt_class": "record",
+   "obj": "기술사사무소실적증명서",
+   "obj_class": "record",
+   "note": "병렬 2/2; 신청 조건 포함",
+   "id": "A11_2.N4",
+   "src": "L000755.A11_2.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "과기부장관(x)",
+   "cond": "직무의뢰(y,j) ∧ 기술사사무소(s) ∧ 신고받음(k) ∧ 자(y)",
+   "act": "∃ e. 확인요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k)",
+   "tgt": "신고 내용 확인",
+   "tgt_class": "proceeding",
+   "obj": "신고 내용",
+   "obj_class": "record",
+   "id": "A11_2.N5",
+   "src": "L000755.A11_2.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "k"
+   ],
+   "subject": "확인요청을받은자(y)",
+   "cond": "∃ e. 확인요청(e) ∧ 상대방(e,y) ∧ 대상(e,k)",
+   "act": "∃ e. 따르다(e) ∧ 행위자(e,y) ∧ 대상(e,확인요청)",
+   "tgt": "확인 요청",
+   "tgt_class": "proceeding",
+   "obj": "확인 요청",
+   "obj_class": "proceeding",
+   "exempt": "특별한사유(y)",
+   "note": "이 경우 조건",
+   "id": "A11_2.N6",
+   "src": "L000755.A11_2.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "사무소등록기술사(x)",
+   "cond": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "¬ ∃ e. 거짓신고(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "실적 신고",
+   "tgt_class": "record",
+   "obj": "실적",
+   "obj_class": "record",
+   "id": "A11_2.N7",
+   "src": "L000755.A11_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "사무소등록기술사(y) ∧ 등록(k) ∧ 소유(y,k) ∧ (부정등록(y,k) ∨ (등록기준미달(y,k) ∧ ¬시정기간내충족(y,k)) ∨ 등록거부사유(y,k) ∨ 직무수행불능(y,k))",
+   "act": "∃ e. 등록취소결정(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "exempt": "⊥",
+   "alt": "⊥",
+   "tgt": "등록",
+   "tgt_class": "record",
+   "obj": "기술사사무소의 등록",
+   "obj_class": "record",
+   "note": "원문은 1호·3호·4호 해당 시 취소하여야 한다(의무)는 별도 문장(슬롯 없음). 위 식은 재량 권한만 표현; 소유(y,k)·등록거부사유 결속은 암묵적. 1호·3호·4호의 필수적 취소 의무는 N1 과 별도 norm 으로 분리해야 하나 슬롯이 하나뿐이어서 권한 규범으로만 기술.",
+   "id": "A12.N1",
+   "src": "L000755.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "기술사관리업무(e) ∧ 기술사사무소등록관리(e)",
+   "act": "∃ y. 주무부장관(y) ∧ 협의(e,y)",
+   "tgt": "기술사사무소의 등록 및 관리에 관한 중요 사항",
+   "tgt_class": "act",
+   "obj": "기술사사무소 등록 및 관리",
+   "obj_class": "record",
+   "note": "효율적 수행을 위하여 (목적 조건)을 cond 에 흡수하지 않고 생략함; 목록 항목 I1",
+   "id": "A13.N1",
+   "src": "L000755.A13.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "기술사관리업무(e) ∧ 기술사육성활용(e)",
+   "act": "∃ y. 주무부장관(y) ∧ 협의(e,y)",
+   "tgt": "기술사의 육성 및 활용에 관한 사항",
+   "tgt_class": "act",
+   "obj": "기술사 육성 및 활용",
+   "obj_class": "record",
+   "note": "목록 항목 I2",
+   "id": "A13.N2",
+   "src": "L000755.A13.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "기술사관리업무(e) ∧ 기술사관리관련사항(e)",
+   "act": "∃ y. 주무부장관(y) ∧ 협의(e,y)",
+   "tgt": "그 밖에 기술사의 관리와 관련하여 필요한 사항",
+   "tgt_class": "act",
+   "obj": "기술사 관리 관련 필요 사항",
+   "obj_class": "record",
+   "note": "목록 항목 I3",
+   "id": "A13.N3",
+   "src": "L000755.A13.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "과기정통부장관(x)",
+   "cond": "기술사회업무(y)",
+   "act": "지도감독(e,x,y)",
+   "tgt": "기술사회의 업무",
+   "tgt_class": "act",
+   "obj": "기술사회",
+   "obj_class": "body",
+   "note": "지도ㆍ감독은 책무 선언으로 보아 declaration 으로 분류; 구체적 권한·절차는 조문에 없음",
+   "id": "A17.N1",
+   "src": "L000755.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "기술사사무소등록(i) ∧ 등록취소대상(i)",
+   "act": "∃ e. 청문실시(e,i) ∧ 행위자(e,x)",
+   "tgt": "기술사사무소의 등록",
+   "tgt_class": "record",
+   "obj": "기술사사무소",
+   "obj_class": "record",
+   "note": "취소하려면 청문을 하여야 한다: 취소 처분 전 청문 실시 의무로 해석",
+   "id": "A19.N1",
+   "src": "L000755.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "b"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "위탁대상업무(y) ∧ 위탁가능기관(b)",
+   "act": "∃ e. 위탁(e,x,y,b)",
+   "tgt": "권한이나 업무",
+   "tgt_class": "act",
+   "obj": "권한이나 업무",
+   "obj_class": "act",
+   "note": "위탁 상대 기관·단체의 장으로 한정. 임의 위탁 불가 취지; 수권 범위는 제1항 각 호와 대통령령 위임에 의해 정해짐",
+   "id": "A20.N1",
+   "src": "L000755.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "b"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "위탁받은자(b,y) ∧ 예산범위(e)",
+   "act": "∃ e. 경비지원(e,x,y,b)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "위탁업무 수행 경비",
+   "obj_class": "money",
+   "alt": "⊥",
+   "note": "전부 또는 일부 지원 가능; 지원 여부는 재량",
+   "id": "A20.N2",
+   "src": "L000755.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e y. 구축(x,y) ∧ 시스템(y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "종합정보시스템",
+   "tgt_class": "record",
+   "obj": "종합정보시스템",
+   "obj_class": "record",
+   "note": "기술사 효율 활용·국가 간 상호인정 목적 하에 구축·운영 가능",
+   "id": "A5_5.N1",
+   "src": "L000755.A5_5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "e"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "∃ y. 시스템(y) ∧ 구축(x,y)",
+   "act": "∃ c. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,c) ∧ 자료제출(c,y) ∧ 관계기관(z)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "종합정보시스템",
+   "obj_class": "record",
+   "note": "방법은 대통령령으로 정하는 바에 따름(위임)",
+   "id": "A5_5.N2",
+   "src": "L000755.A5_5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "e"
+   ],
+   "subject": "관계기관(z)",
+   "cond": "요청(e) ∧ 그요청받음(z,e) ∧ ¬ 특별한사유(e)",
+   "act": "∃ e1 c1. 자료제출(c1,e) ∧ 행위자(e1,z) ∧ 대상(e1,c1)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "종합정보시스템",
+   "obj_class": "record",
+   "note": "요청을 받은 기관의 장; 특별한 사유가 없으면 요청에 따라야 함",
+   "id": "A5_5.N3",
+   "src": "L000755.A5_5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "등록(i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ (제7조2호해당(i) ∨ 제7조3·4호해당(i) ∨ 취소신청(i) ∨ 직무수행불능(i))",
+   "act": "∃ c. 등록취소(e,i)",
+   "tgt": "등록 및 갱신된 등록",
+   "tgt_class": "right",
+   "obj": "등록",
+   "obj_class": "right",
+   "id": "A5_9.N1",
+   "src": "L000755.A5_9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "a"
+   ],
+   "subject": "사람(x) ∧ 등록(x) ∧ 등록취소(a,x)",
+   "cond": "취소일(a,x)",
+   "act": "∃ e. 등록증반납(e,x) ∧ 행위자(e,x) ∧ 상대방(e,과학기술정보통신부장관)",
+   "tgt": "등록증",
+   "tgt_class": "record",
+   "obj": "등록",
+   "obj_class": "right",
+   "note": "15일 기한(취소일로부터 15일 내)은 수치 기한으로 기록",
+   "id": "A5_9.N2",
+   "src": "L000755.A5_9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "사람(x) ∧ 등록(x) ∧ 등록취소(a,x)",
+   "cond": "취소일(a,x)",
+   "act": "¬ ∃ e. 등록신청(e,x)",
+   "tgt": "등록",
+   "tgt_class": "right",
+   "obj": "등록",
+   "obj_class": "right",
+   "exempt": "취소사유해소(x) ∨ 복권(x)",
+   "note": "취소 후 2년 경과 전까지 금지; 단서 1호는 제1항제3호 취소 후 사유 해소, 2호는 제7조제2호 취소 후 복권 시 예외",
+   "id": "A5_9.N3",
+   "src": "L000755.A5_9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "(기술사(x) ∨ 기술사였던사람(x) ∨ 직무보조자(x) ∨ 직무보조자였던사람(x))",
+   "cond": "비밀(i) ∧ 직무상알게됨(x,i) ∧ ¬(∃ b. 다른법률특별규정(b))",
+   "act": "∃ e c. 누설(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,i)",
+   "exempt": "∃ b. 다른법률특별규정(b)",
+   "tgt": "직무상 알게 된 비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "note": "금지 행위는 누설. 다른 법률 특별규정이 있으면 예외.",
+   "id": "A9.N1",
+   "src": "L000755.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "기술사회(x)",
+   "cond": "업무(u) ∧ 기술향상조사연구(u)",
+   "act": "수행(x,u)",
+   "tgt": "기술향상에 관한 조사·연구",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "원문 '다음 각 호의 업무를 수행한다' 의 열거 항목",
+   "id": "A16.N1",
+   "src": "L000755.A16.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "기술사회(x)",
+   "cond": "업무(u) ∧ 산업기술지도정보교환(u)",
+   "act": "수행(x,u)",
+   "tgt": "산업기술 지도 및 정보교환",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "id": "A16.N2",
+   "src": "L000755.A16.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "기술사회(x)",
+   "cond": "업무(u) ∧ 기술사교육(u)",
+   "act": "수행(x,u)",
+   "tgt": "기술사의 직무개발과 자질향상을 위한 교육",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "id": "A16.N3",
+   "src": "L000755.A16.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "기술사회(x)",
+   "cond": "업무(u) ∧ 기술사품위보전(u)",
+   "act": "수행(x,u)",
+   "tgt": "기술사의 품위 보전",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "id": "A16.N4",
+   "src": "L000755.A16.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "기술사회(x)",
+   "cond": "업무(u) ∧ 기술사권익옹호(u)",
+   "act": "수행(x,u)",
+   "tgt": "기술사의 복지 증진 및 권익 옹호",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "id": "A16.N5",
+   "src": "L000755.A16.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u",
+    "m"
+   ],
+   "subject": "기술사회(x)",
+   "cond": "업무(u) ∧ 위탁업무(u) ∧ 주무부장관(m) ∧ 주무부장관위탁(u,m)",
+   "act": "수행(x,u)",
+   "tgt": "주무부장관이 위탁하는 업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "주무부장관은 정의어(L000755.A6.P2)",
+   "id": "A16.N6",
+   "src": "L000755.A16.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "기술사회(x)",
+   "cond": "업무(u) ∧ ∃ y. (업무(y) ∧ 부대업무(u,y)) ∧ 정관정함(u)",
+   "act": "수행(x,u)",
+   "tgt": "제1호부터 제6호까지의 업무에 부대되는 업무로서 정관으로 정하는 업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "'정관으로 정하는' 범위는 정관에 위임됨; 본업무 y 는 제1호부터 제6호의 업무 중 하나로 존재형 ∃ 로 축약",
+   "id": "A16.N7",
+   "src": "L000755.A16.I7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "수수료납부의무(x)",
+   "cond": "수수료(i) ∧ 납부대상(x,i)",
+   "act": "∃ e. 납부(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "수수료",
+   "tgt_class": "money",
+   "obj": "수수료",
+   "obj_class": "money",
+   "exempt": "수탁(x) ∧ 권한위탁(x,i)",
+   "note": "단서(수탁기관에 납부)는 exempt 가 아니라 별도 수령처 규정; 납부 방법은 과학기술정보통신부령 위임",
+   "id": "A13_2.N1",
+   "src": "L000755.A13_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "∃ b. 과학기술정보통신부장관(b) ∧ 행위자(x,b)",
+   "cond": "수수료(i) ∧ 납부대상(x,i) ∧ ∃ f. 수수료감액면제사유(f)",
+   "act": "∃ e. 감액면제(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "수수료",
+   "tgt_class": "money",
+   "obj": "수수료",
+   "obj_class": "money",
+   "id": "A13_2.N2",
+   "src": "L000755.A13_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "수탁(x)",
+   "cond": "권한위탁(x,k) ∧ 수수료(k)",
+   "act": "∃ e c. 기준제정(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ ∃ f b. 승인(f) ∧ 행위자(f,b) ∧ 대상(f,c)",
+   "tgt": "기준",
+   "tgt_class": "rule",
+   "obj": "수수료",
+   "obj_class": "money",
+   "id": "A13_2.N4",
+   "src": "L000755.A13_2.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "수탁(x)",
+   "cond": "∃ e. 기준제정(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "⊤",
+   "tgt": "기준 변경",
+   "tgt_class": "rule",
+   "obj": "수수료",
+   "obj_class": "money",
+   "id": "A13_2.N5",
+   "src": "L000755.A13_2.P4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

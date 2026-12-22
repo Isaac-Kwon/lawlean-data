@@ -1,0 +1,2187 @@
+{
+ "law": "L011181",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "배우자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 배우자"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "기초급여액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A6.P1",
+   "gloss": "x 는 기초급여의 금액"
+  },
+  {
+   "name": "수급권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A2.I3",
+   "gloss": "x 는 수급권을 가진 사람"
+  },
+  {
+   "name": "기초급여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A6.P1",
+   "gloss": "x 는 기초급여"
+  },
+  {
+   "name": "전국소비자물가변동률반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A6.P1",
+   "gloss": "e 는 기초급여액을 전국소비자물가변동률로 반영하는 조정"
+  },
+  {
+   "name": "장애정도기준해당",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011181.A6.P3",
+   "instrument": "대통령령",
+   "what": "수급권자의 장애 정도가 해당하는 기준"
+  },
+  {
+   "name": "소득인정액선정기준초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A6.P5",
+   "gloss": "소득인정액과 기초급여액의 합이 선정기준액 이상"
+  },
+  {
+   "name": "기초연금수급권자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L012045",
+   "gloss": "x 는 기초연금법에 따른 기초연금 수급권자"
+  },
+  {
+   "name": "적용기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A6.P7",
+   "gloss": "기초급여액의 적용기간이 조정연도 1월부터 12월까지"
+  },
+  {
+   "name": "부가급여액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A7",
+   "gloss": "x 는 부가급여액"
+  },
+  {
+   "name": "월정액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A7",
+   "gloss": "x 는 월정액으로 지급되는 금액"
+  },
+  {
+   "name": "부가급여액정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "부가급여액의 구체적 금액 및 산정 기준 (소득 수준, 장애로 인한 추가비용 등)",
+   "src": "L011181.A7"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P1",
+   "gloss": "x 가 계획을 수립한다 (개체는 계획)"
+  },
+  {
+   "name": "연간조사계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P1",
+   "gloss": "x 는 매년 수립되는 연간조사계획"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P1",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "수급자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A2.I4",
+   "gloss": "x 는 장애인연금을 받는 사람"
+  },
+  {
+   "name": "지자체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P2",
+   "gloss": "x 는 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "관할지역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A11.P2",
+   "gloss": "y 는 지자체장 x 의 관할 지역"
+  },
+  {
+   "name": "사후관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P3",
+   "gloss": "x 는 수급자에 대한 사후관리"
+  },
+  {
+   "name": "조사사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A9.P1",
+   "gloss": "x 는 제9조제1항 각 호의 조사사항"
+  },
+  {
+   "name": "조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P1",
+   "gloss": "x 는 조사 행위"
+  },
+  {
+   "name": "준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P3",
+   "gloss": "x 는 준용되는 규정"
+  },
+  {
+   "name": "지급결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P4",
+   "gloss": "x 는 장애인연금 지급 결정"
+  },
+  {
+   "name": "지급정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P4",
+   "gloss": "x 는 장애인연금 지급 정지"
+  },
+  {
+   "name": "자료제출거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A11.P4",
+   "gloss": "x 가 자료제출 요구 또는 조사를 y 회 이상 거부ㆍ방해 또는 기피"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A9.P3",
+   "gloss": "x 는 수급권자의 배우자 또는 그 밖의 관계인"
+  },
+  {
+   "name": "서면이유통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A11.P4",
+   "gloss": "e 는 수급자에게 서면으로 이유를 밝혀 통지하는 사건"
+  },
+  {
+   "name": "재량",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P4",
+   "gloss": "x 는 재량적으로 행사할 수 있는 권한"
+  },
+  {
+   "name": "두번이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A11.P4",
+   "gloss": "x 는 두 번 이상 반복된 행위"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "이의있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A18.P1",
+   "gloss": "x 는 제10조제1항에 따른 지급결정 또는 이 법상 처분에 이의가 있는 사람"
+  },
+  {
+   "name": "이의신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A18.P1",
+   "gloss": "사건 e 는 이의신청 사건이다 (주체 x, 상대 기관 y)"
+  },
+  {
+   "name": "처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A18.P1",
+   "gloss": "x 는 이 법에 따른 처분 (지급결정 등)"
+  },
+  {
+   "name": "특별자치시장등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A18.P1",
+   "gloss": "x 는 특별자치시장·특별자치도지사·시장·군수·구청장"
+  },
+  {
+   "name": "안날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A18.P2",
+   "gloss": "사람 x 가 처분 i 이 있음을 알게 된 시점"
+  },
+  {
+   "name": "서면제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A18.P2",
+   "gloss": "사건 e 는 서면으로 한 것이다"
+  },
+  {
+   "name": "정당사유증명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A18.P2",
+   "gloss": "x 가 정당한 사유로 기간 내 이의신청 불가를 증명한 사실 (사유 s)"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L011181.A18.P2",
+   "gloss": "기간 내 이의신청을 할 수 없었던 정당한 사유 (불확정 개념)"
+  },
+  {
+   "name": "사유소멸",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "사유가 소멸한 날",
+   "src": "L011181.A18.P2",
+   "gloss": "사유 s 가 소멸한 시점 a"
+  },
+  {
+   "name": "보건복지부령위임",
+   "arity": 0,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "이의신청의 방법 및 절차 등 필요한 사항",
+   "src": "L011181.A18.P3",
+   "gloss": "이의신청 방법·절차 세목은 보건복지부령으로 정함"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A8_2.P1",
+   "gloss": "사건 e 로 개체 c 를 제공하는 행위"
+  },
+  {
+   "name": "중증장애인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011181.A2.I1",
+   "see": "L011181.A2.I1",
+   "gloss": "장애 정도가 심한 장애인 (정의어)"
+  },
+  {
+   "name": "장애인연금정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A8_2.P1",
+   "gloss": "x 는 수급권자의 범위·장애인연금 종류·내용·신청방법 등 장애인연금 관련 정보"
+  },
+  {
+   "name": "지방자치장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A8_2.P1",
+   "gloss": "x 는 특별자치시장·특별자치도지사·시장·군수·구청장"
+  },
+  {
+   "name": "정보내용방법절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항에 따라 제공되는 정보의 내용·방법 및 절차 등에 필요한 사항",
+   "src": "L011181.A8_2.P2"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "신청있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A13_2.P1",
+   "gloss": "x 는 수급자의 신청이 있는 경우"
+  },
+  {
+   "name": "장애인연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A13_2.P1",
+   "gloss": "x 는 이 법에 따른 장애인연금"
+  },
+  {
+   "name": "수급계좌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A13_2.P1",
+   "gloss": "x 는 수급자 명의의 지정된 장애인연금수급계좌"
+  },
+  {
+   "name": "입금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A13_2.P1",
+   "gloss": "사건 e 로 장애인연금 c 를 수급계좌 k 에 입금함"
+  },
+  {
+   "name": "이체불능",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "정보통신장애나 그 밖에 대통령령으로 정하는 불가피한 사유로 장애인연금수급계좌로 이체할 수 없을 때",
+   "src": "L011181.A13_2.P1",
+   "gloss": "x 가 개인 i 에 대해 수급계좌 이체가 불가능한 사유가 있음"
+  },
+  {
+   "name": "현금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A13_2.P1",
+   "gloss": "사건 e 로 장애인연금을 현금으로 지급함"
+  },
+  {
+   "name": "개설금융기관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A13_2.P2",
+   "gloss": "x 는 수급계좌 k 가 개설된 금융기관"
+  },
+  {
+   "name": "허용입금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A13_2.P2",
+   "gloss": "사건 e 의 입금이 이 법에 따른 장애인연금인 경우"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A13_2.P2",
+   "gloss": "x 가 수급계좌 k 에 이 법의 장애인연금만 입금되도록 관리함"
+  },
+  {
+   "name": "위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "신청 방법·절차 및 수급계좌 관리에 필요한 사항",
+   "src": "L011181.A13_2.P3"
+  },
+  {
+   "name": "불가피사유",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "장애인연금수급계좌로 이체할 수 없는 불가피한 사유",
+   "src": "L011181.A13_2.P1"
+  },
+  {
+   "name": "지급방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "현금 지급 등 지급 방법과 절차",
+   "src": "L011181.A13_2.P1"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "장애인연금수령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A14.P1",
+   "gloss": "x 가 장애인연금을 받는 사람"
+  },
+  {
+   "name": "사망한다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A14.P1",
+   "gloss": "x 가 사망한 사건"
+  },
+  {
+   "name": "장애인연금미지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A14.P1",
+   "gloss": "c 는 수급자 x 에게 지급되어야 하나 아직 지급되지 않은 장애인연금"
+  },
+  {
+   "name": "생계동일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A14.P1",
+   "gloss": "x 와 y 가 사망 당시 생계를 같이 함"
+  },
+  {
+   "name": "유족",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011181.A14.P1",
+   "see": "L001615.A2.P1.I2",
+   "gloss": "사망한 사람의 유족 (다른 법령 정의 후보)"
+  },
+  {
+   "name": "청구한다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A14.P1",
+   "gloss": "y 가 미지급 장애인연금 c 에 관해 청구한 사건 e"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A14.P1",
+   "gloss": "사건 e 로 미지급 장애인연금 c 를 지급함"
+  },
+  {
+   "name": "미지급연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A14.P1",
+   "gloss": "c 는 미지급 장애인연금"
+  },
+  {
+   "name": "지급절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011181.A14.P2",
+   "instrument": "대통령령",
+   "what": "미지급 장애인연금의 청구 절차·방법, 유족의 범위와 지급순위"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "재정여건고려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011181.A21",
+   "phrase": "지방자치단체의 재정 여건 등을 고려하여",
+   "gloss": "e 는 재정 여건 등을 고려한 것"
+  },
+  {
+   "name": "부담주체",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A21",
+   "gloss": "x 는 사건 e 에서 부담하는 주체"
+  },
+  {
+   "name": "장애인연금비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A21",
+   "gloss": "c 는 사건 e 의 장애인연금 비용"
+  },
+  {
+   "name": "재정부담방식",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "장애인연금 비용의 부담 방식과 비율",
+   "src": "L011181.A21",
+   "gloss": "e 는 대통령령이 정한 방식으로 이루어진 부담"
+  },
+  {
+   "name": "장애인연금정보시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A22",
+   "gloss": "x 는 장애인연금정보시스템 (전산 시스템)"
+  },
+  {
+   "name": "구축운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A22",
+   "gloss": "사건 e 에서 행위자가 대상 시스템을 구축·운영한다"
+  },
+  {
+   "name": "장애인연금사업자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A22",
+   "gloss": "x 는 제8조부터 제18조까지 및 제27조와 관련된 장애인연금 사업에 필요한 각종 자료 또는 정보"
+  },
+  {
+   "name": "정보처리필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "효율적 처리와 기록ㆍ관리 업무의 전산화를 위하여",
+   "src": "L011181.A22",
+   "gloss": "전산화가 효율적 처리를 위해 필요한지 판단하는 불확정 조건"
+  },
+  {
+   "name": "시스템구축방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "장애인연금정보시스템 구축·운영의 방법(바에 따라)",
+   "src": "L011181.A22"
+  },
+  {
+   "name": "위탁업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A23",
+   "gloss": "x 는 제23조에 따라 위탁받은 업무"
+  },
+  {
+   "name": "위탁업무종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A23",
+   "gloss": "x 는 업무 i 에 종사한다"
+  },
+  {
+   "name": "형법벌칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A129",
+   "gloss": "c 는 형법 제129조부터 제132조까지의 벌칙 규정 적용 대상"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A1",
+   "gloss": "x 가 목적으로 하는 것 e 로서 이 법이 이바지하는 대상"
+  },
+  {
+   "name": "생활안정지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A1",
+   "gloss": "중증장애인의 생활 안정을 지원하는 것"
+  },
+  {
+   "name": "복지증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A1",
+   "gloss": "중증장애인의 복지를 증진하는 것"
+  },
+  {
+   "name": "사회통합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A1",
+   "gloss": "사회통합을 도모하는 것"
+  },
+  {
+   "name": "장애인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "장애인복지법",
+   "src": "L011181.A2.I1",
+   "gloss": "장애인복지법상 장애인"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "압류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A19.P1",
+   "gloss": "x 는 압류 대상 (압류할 수 없는 금품·권리·채권)"
+  },
+  {
+   "name": "지급금품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A19.P1",
+   "gloss": "x 는 장애인연금으로 지급된 금품"
+  },
+  {
+   "name": "수급계좌예금채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A19.P2",
+   "gloss": "x 는 장애인연금수급계좌 예금에 관한 채권"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A19.P3",
+   "gloss": "x 가 y 를 다른 사람에게 양도 (행위 사건)"
+  },
+  {
+   "name": "담보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A19.P3",
+   "gloss": "x 가 y 를 담보로 제공 (행위 사건)"
+  },
+  {
+   "name": "장애인연금권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A19.P3",
+   "gloss": "x 는 장애인연금을 받을 권리"
+  },
+  {
+   "name": "장애인연금권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A20",
+   "gloss": "x 는 장애인연금을 받을 권리를 가진 자 (수급자의 권리)"
+  },
+  {
+   "name": "환수권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A20",
+   "gloss": "x 는 제17조에 따라 장애인연금을 환수할 권리를 가진 지방자치단체"
+  },
+  {
+   "name": "행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A20",
+   "gloss": "x 가 권리 i 를 행사함"
+  },
+  {
+   "name": "소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A20",
+   "gloss": "권리 i 가 소멸됨"
+  },
+  {
+   "name": "기간5년경과",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011181.A20",
+   "phrase": "5년간 행사하지 아니하면",
+   "gloss": "권리 i 를 5년간 행사하지 아니함 (시간 불확정 아님, 기간 명시)"
+  },
+  {
+   "name": "금융정보등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A12.P1",
+   "gloss": "x 는 금융정보등"
+  },
+  {
+   "name": "금융정보사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A12.P6",
+   "gloss": "x 가 금융정보등 y 를 목적 외로 사용·제공·누설한 사건 — 위반 판정용 원시 술어"
+  },
+  {
+   "name": "정보자료사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A9.P6",
+   "gloss": "x 가 제9조제1항부터 제4항에 따라 얻은 정보·자료 y 를 목적 외로 사용·제공·누설한 사건"
+  },
+  {
+   "name": "장애인연금수급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A25.P3",
+   "gloss": "x 가 거짓이나 부정한 방법으로 장애인연금 y 를 받은 사건"
+  },
+  {
+   "name": "장애인연금수급유도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A25.P3",
+   "gloss": "x 가 다른 사람 y 로 하여금 거짓이나 부정한 방법으로 장애인연금을 받게 한 사건"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "법인대표자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A26",
+   "gloss": "x 는 법인의 대표자"
+  },
+  {
+   "name": "사용인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A26",
+   "gloss": "x 는 법인 또는 개인의 사용인이나 그 밖의 종업원"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A26",
+   "gloss": "행위 e 가 법인 또는 개인 y 의 업무에 관한 것"
+  },
+  {
+   "name": "위반행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A25",
+   "gloss": "행위 e 가 제25조의 위반행위"
+  },
+  {
+   "name": "상당주의감독",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011181.A26",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "gloss": "위반행위 방지를 위한 상당한 주의와 감독을 다한 상태"
+  },
+  {
+   "name": "양벌",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A26",
+   "gloss": "개인 y 에게 벌금을 과하는 것 (행위자 처벌과 별도)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "국적상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A15.P1.I2",
+   "gloss": "x 가 국적을 상실함"
+  },
+  {
+   "name": "출국이주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A15.P1.I2",
+   "gloss": "x 가 외국으로 이주하기 위하여 출국함"
+  },
+  {
+   "name": "수급범위외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A15.P1.I3",
+   "gloss": "x 가 제4조에 따른 수급권자의 범위에 해당하지 아니함"
+  },
+  {
+   "name": "중증장애인해당X",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A15.P1.I4",
+   "gloss": "장애 정도 변경 등으로 x 가 중증장애인에 해당하지 아니함"
+  },
+  {
+   "name": "수급권소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A15.P1",
+   "gloss": "사건 e 로 수급권자 x 의 수급권이 소멸함"
+  },
+  {
+   "name": "보건복지부장관기준충족",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부장관 고시",
+   "what": "소득·재산 상태 등의 변동수준, 수급기간 등을 고려하여 정하는 기준에 해당함",
+   "src": "L011181.A15.P1"
+  },
+  {
+   "name": "실형수용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A15.P2.I1",
+   "gloss": "x 가 금고 이상 실형을 선고받고 교정시설 또는 치료감호시설에 수용 중임"
+  },
+  {
+   "name": "사망추정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A15.P2.I2",
+   "gloss": "x 가 행방불명·실종 등으로 사망한 것으로 추정됨"
+  },
+  {
+   "name": "국외체류60일이상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A15.P2.I3",
+   "gloss": "수급자 x 의 국외 체류기간이 60일 이상 지속됨 (기간 a)"
+  },
+  {
+   "name": "특별시장군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A15.P2",
+   "gloss": "x 는 특별자치시장·특별자치도지사·시장·군수·구청장"
+  },
+  {
+   "name": "서면통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A15.P3",
+   "gloss": "사건 e 로 개체 c 를 서면으로 이유를 밝혀 통지함"
+  },
+  {
+   "name": "정당이유명시",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "그 이유를 분명하게 밝혀",
+   "src": "L011181.A15.P3"
+  },
+  {
+   "name": "장애정도심함",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011181.A2.I1",
+   "phrase": "장애의 정도가 심한",
+   "gloss": "장애인복지법 제2조제2항에 따른 장애 정도 심사 결과 장애 정도가 심함"
+  },
+  {
+   "name": "장애인연금수급자격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A2.I2",
+   "gloss": "x 가 y 에 대해 이 법에 따라 장애인연금을 받을 수 있는 자격을 가짐"
+  },
+  {
+   "name": "수급권",
+   "arity": 2,
+   "kind": "def",
+   "src": "L011181.A2.I2",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "장애인연금수급자격(x,y)",
+   "gloss": "x 가 y 에 대해 이 법에 따라 장애인연금을 받을 수 있는 자격"
+  },
+  {
+   "name": "소득평가액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A2.I6",
+   "gloss": "x 와 그 배우자의 실제 소득에도 불구하고 장애인연금 지급 결정 등에 사용하기 위해 산출한 금액 m"
+  },
+  {
+   "name": "소득환산액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A2.I7",
+   "gloss": "x 와 그 배우자의 재산가액에 소득환산율을 곱하여 산출한 금액 m"
+  },
+  {
+   "name": "합산",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011181.A2.I5",
+   "gloss": "m 은 p 와 q 를 합산한 금액"
+  },
+  {
+   "name": "소득인정액",
+   "arity": 2,
+   "kind": "def",
+   "src": "L011181.A2.I5",
+   "params": [
+    "x",
+    "m"
+   ],
+   "def": "∃ p q. 소득평가액(p,x) ∧ 소득환산액(q,x) ∧ 합산(m,p,q)",
+   "gloss": "수급권자 x 와 그 배우자의 소득평가액과 재산의 소득환산액을 합산한 금액 m"
+  },
+  {
+   "name": "소득산출기초범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011181.A2.I6",
+   "instrument": "대통령령",
+   "what": "소득평가액 산출의 기초가 되는 소득의 범위"
+  },
+  {
+   "name": "소득평가산정방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011181.A2.I6",
+   "instrument": "보건복지부령",
+   "what": "소득평가액의 구체적 산정방식"
+  },
+  {
+   "name": "재산소득환산산정사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011181.A2.I7",
+   "instrument": "보건복지부령",
+   "what": "재산 범위, 재산가액 산정기준, 소득환산율, 그 밖의 소득환산액 산정방식에 필요한 사항"
+  },
+  {
+   "name": "연령18이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A4.P1",
+   "gloss": "x 는 18세 이상이다"
+  },
+  {
+   "name": "선정기준초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A4.P1",
+   "gloss": "x 의 소득인정액이 선정기준액을 초과한다"
+  },
+  {
+   "name": "선정기준액이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A4.P1",
+   "gloss": "x 의 소득인정액이 선정기준액 이하이다"
+  },
+  {
+   "name": "수급자비율",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A4.P2",
+   "gloss": "x 는 18세 이상 중증장애인 중 수급자가 차지하는 비율(100분의 70 수준)이다"
+  },
+  {
+   "name": "연금수급자격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A4.P3",
+   "gloss": "x 가 y 에 해당하는 연금을 받을 자격이 있다"
+  },
+  {
+   "name": "연금수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A4.P3",
+   "gloss": "x 가 y 에 해당하는 연금을 받은 사람이다"
+  },
+  {
+   "name": "대통령령사람",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011181.A4.P3",
+   "instrument": "대통령령",
+   "what": "장애인연금 지급 제외 대상이 되는 연금 수령자 범위"
+  },
+  {
+   "name": "장애인연금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011181.A4.P3",
+   "gloss": "x 에게 y 를 지급하다"
+  },
+  {
+   "name": "선정기준사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011181.A4.P4",
+   "instrument": "대통령령",
+   "what": "선정기준액의 기준, 고시 시기 및 적용기간"
+  },
+  {
+   "name": "재원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A3.P1",
+   "gloss": "x 는 장애인연금에 필요한 재원(財源)"
+  },
+  {
+   "name": "생활안정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A3.P1",
+   "gloss": "x 는 중증장애인의 생활 안정"
+  },
+  {
+   "name": "소득역전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A3.P2",
+   "gloss": "x 는 계층 간 소득 역전 현상"
+  },
+  {
+   "name": "근로의욕",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A3.P2",
+   "gloss": "x 는 근로 의욕 및 저축 유인"
+  },
+  {
+   "name": "수급권자누락",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A3.P3",
+   "gloss": "x 는 수급권자에서 누락된 중증장애인"
+  },
+  {
+   "name": "필요수준",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 수준",
+   "src": "L011181.A3.P1",
+   "gloss": "x 는 장애인연금이 생활 안정·복지 증진을 지원하는 데 필요한 수준"
+  },
+  {
+   "name": "최대한노력",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "최대한 노력",
+   "src": "L011181.A3.P1",
+   "gloss": "x 가 사건 e 를 최대한 노력하는 정도 (정도 불확정)"
+  },
+  {
+   "name": "선제적발굴",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "선제적으로 발굴",
+   "src": "L011181.A3.P3",
+   "gloss": "사건 e 가 누락 방지를 위해 선제적으로 중증장애인을 발굴하는 행위"
+  },
+  {
+   "name": "조달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A3.P1",
+   "gloss": "사건 e 로 매년 필요한 재원을 조달함"
+  },
+  {
+   "name": "지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011181.A3.P1",
+   "gloss": "사건 e 로 장애인연금이 생활 안정을 지원함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 고시(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "기초급여액",
+   "tgt_class": "measure",
+   "obj": "기초급여액",
+   "obj_class": "money",
+   "note": "전년도 기초급여액 및 대통령령에 따른 전국소비자물가변동률 반영 부분은 위임 사항",
+   "id": "A6.N1",
+   "src": "L011181.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "∃ e. 고시(e) ∧ 행위자(e,x)",
+   "act": "기초급여액(x)",
+   "tgt": "기준연금액",
+   "tgt_class": "measure",
+   "obj": "기초급여액",
+   "obj_class": "money",
+   "id": "A6.N2",
+   "src": "L011181.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "수급권자(y) ∧ 장애정도기준해당(y)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y)",
+   "tgt": "기초급여액의 100분의 50",
+   "tgt_class": "money",
+   "obj": "기초급여액",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "id": "A6.N3",
+   "src": "L011181.A6.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "수급권자(y) ∧ 배우자(y,z) ∧ 기초급여(y) ∧ 기초급여(z)",
+   "act": "∃ e. 감액(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,기초급여액의100분의20)",
+   "tgt": "기초급여액",
+   "tgt_class": "money",
+   "obj": "기초급여액",
+   "obj_class": "money",
+   "id": "A6.N4",
+   "src": "L011181.A6.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "소득인정액선정기준초과(y)",
+   "act": "∃ e. 감액(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "기초급여액의 일부",
+   "tgt_class": "money",
+   "obj": "기초급여액",
+   "obj_class": "money",
+   "id": "A6.N5",
+   "src": "L011181.A6.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "수급권자(y) ∧ 기초연금수급권자(y)",
+   "act": "¬ ∃ e. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,기초급여)",
+   "tgt": "기초급여",
+   "tgt_class": "money",
+   "obj": "기초급여",
+   "obj_class": "money",
+   "id": "A6.N6",
+   "src": "L011181.A6.P6"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "기초급여액(x)",
+   "act": "적용기간(x,조정연도1월부터12월까지)",
+   "tgt": "적용기간",
+   "tgt_class": "act",
+   "obj": "기초급여액",
+   "obj_class": "money",
+   "id": "A6.N7",
+   "src": "L011181.A6.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "부가급여액(x)",
+   "cond": "⊤",
+   "act": "월정액(x)",
+   "tgt": "부가급여액",
+   "tgt_class": "money",
+   "obj": "부가급여액",
+   "obj_class": "money",
+   "note": "부가급여액은 월정액으로 하며 — 성질 규정",
+   "id": "A7.N1",
+   "src": "L011181.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 연간조사계획(i)",
+   "tgt": "연간조사계획",
+   "tgt_class": "record",
+   "obj": "연간조사계획",
+   "obj_class": "record",
+   "id": "A11.N1",
+   "src": "L011181.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 조사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 조사사항(i)",
+   "tgt": "수급자 조사사항",
+   "tgt_class": "record",
+   "obj": "수급자",
+   "obj_class": "personal_data",
+   "id": "A11.N2",
+   "src": "L011181.A11.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "관할지역(i,x)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 연간조사계획(i)",
+   "tgt": "관할 지역 연간조사계획",
+   "tgt_class": "record",
+   "obj": "연간조사계획",
+   "obj_class": "record",
+   "id": "A11.N3",
+   "src": "L011181.A11.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "관할지역(i,x)",
+   "act": "∃ e. 조사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 조사사항(i)",
+   "tgt": "수급자 조사사항",
+   "tgt_class": "record",
+   "obj": "수급자",
+   "obj_class": "personal_data",
+   "id": "A11.N4",
+   "src": "L011181.A11.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "자료제출거부(y,x) ∧ 두번이상(y) ∧ 관계인(y)",
+   "act": "∃ e. 취소(e) ∨ 지급정지(e)",
+   "tgt": "지급 결정 취소 또는 지급 정지",
+   "tgt_class": "measure",
+   "obj": "지급결정",
+   "obj_class": "measure",
+   "id": "A11.N6",
+   "src": "L011181.A11.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "자료제출거부(y,x) ∧ 두번이상(y) ∧ 관계인(y)",
+   "act": "∃ e. 서면이유통지(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "이유 통지",
+   "tgt_class": "record",
+   "obj": "수급자",
+   "obj_class": "personal_data",
+   "id": "A11.N7",
+   "src": "L011181.A11.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "이의있음(x) ∧ 처분(i) ∧ 이의대상(x,i)",
+   "cond": "처분(i)",
+   "act": "∃ e y. 이의신청(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 특별자치시장등(y)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "장애인연금 처분",
+   "obj_class": "measure",
+   "note": "처분 i 는 제10조제1항 지급결정 또는 이 법상 처분",
+   "id": "A18.N1",
+   "src": "L011181.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "s"
+   ],
+   "subject": "이의있음(x) ∧ 처분(i) ∧ 안날(x,i,a)",
+   "cond": "처분(i) ∧ 안날(x,i,a)",
+   "act": "∃ e. 이의신청(e,x) ∧ 서면제출(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 기한내(e,a,90)",
+   "exempt": "⊥",
+   "alt": "∃ s e. 정당한사유(s) ∧ 정당사유증명(x,s) ∧ 사유소멸(s,a2) ∧ 기한내(e,a2,60) ∧ 이의신청(e,x) ∧ 행위자(e,x)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "장애인연금 처분",
+   "obj_class": "measure",
+   "note": "90일은 안 날부터, 단서는 사유 소멸 후 60일; alt 는 단서 경로",
+   "id": "A18.N2",
+   "src": "L011181.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "(보건복지부장관(x) ∨ 지방자치장(x))",
+   "cond": "중증장애인(k)",
+   "act": "∃ e c. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,k) ∧ 내용(e,c) ∧ 장애인연금정보(c)",
+   "tgt": "장애인연금 관련 정보",
+   "tgt_class": "record",
+   "obj": "장애인연금 관련 정보",
+   "obj_class": "record",
+   "note": "대상 정보 i 는 암묵적 결속; 상대 k 는 중증장애인 개체",
+   "id": "A8_2.N1",
+   "src": "L011181.A8_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "k"
+   ],
+   "subject": "기관(x) ∧ 특별자치시장·특별자치도지사·시장·군수·구청장(x)",
+   "cond": "장애인연금(c) ∧ 수급자(i) ∧ 신청있음(i) ∧ 수급계좌(k) ∧ 소유(k,i)",
+   "act": "∃ e. 입금(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,k)",
+   "exempt": "이체불능(x,i) ∧ 불가피사유(i)",
+   "tgt": "장애인연금",
+   "tgt_class": "money",
+   "obj": "장애인연금",
+   "obj_class": "money",
+   "note": "단서 부분은 exempt 로 처리, 현금지급은 N1 내 대안으로 별도 표현 필요",
+   "id": "A13_2.N1",
+   "src": "L011181.A13_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e0"
+   ],
+   "subject": "개설금융기관(x,k)",
+   "cond": "수급계좌(k)",
+   "act": "∀ e. 입금(e) ∧ 대상(e,k) → 허용입금(e,k)",
+   "tgt": "수급계좌 입금",
+   "tgt_class": "act",
+   "obj": "장애인연금수급계좌",
+   "obj_class": "act",
+   "note": "관리 의무의 내용을 허용입금 제한으로 표현",
+   "id": "A13_2.N2",
+   "src": "L011181.A13_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "행정청(x)",
+   "cond": "수급자(x) ∧ 사망한다(x) ∧ 장애인연금미지급(c,x) ∧ 생계동일(y,x) ∧ 유족(y)",
+   "act": "∃ e. 지급(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "미지급 장애인연금",
+   "tgt_class": "money",
+   "obj": "장애인연금",
+   "obj_class": "money",
+   "note": "청구(e,y,c) 가 선행 조건; 지급 주체는 원문 생략, 행정청으로 가정",
+   "id": "A14.N1",
+   "src": "L011181.A14.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "장애인연금(c) ∧ 재정여건고려(e,x)",
+   "act": "∃ e c. 부담주체(e,x) ∧ 장애인연금비용(c,e) ∧ 재정부담방식(e,x)",
+   "tgt": "장애인연금 비용",
+   "tgt_class": "money",
+   "obj": "장애인연금",
+   "obj_class": "right",
+   "note": "부담 주체는 국가, 특별시·광역시·도, 특별자치시·특별자치도·시·군·구 등 열거된 기관",
+   "id": "A21.N1",
+   "src": "L011181.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s",
+    "i"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "장애인연금정보시스템(s) ∧ 장애인연금사업자료(i) ∧ 정보처리필요(i) ∧ 시스템구축방법(s)",
+   "act": "∃ e. 구축운영(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "장애인연금정보시스템",
+   "tgt_class": "record",
+   "obj": "장애인연금정보시스템",
+   "obj_class": "record",
+   "note": "대통령령 위임 방법은 시스템구축방법으로 표시; 전산화 목적은 정보처리필요로 불확정 처리",
+   "id": "A22.N1",
+   "src": "L011181.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ b. 이법(b) ∧ 행위자(e,b) ∧ 목적(e,장애인연금) ∧ 목적(e,생활안정지원) ∧ 목적(e,복지증진) ∧ 목적(e,사회통합)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 조항 — 규범력 없는 선언; 장애인연금 지급 등 수단은 목적 술어로만 기록",
+   "id": "A1.N1",
+   "src": "L011181.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "수급자(x)",
+   "cond": "지급금품(i) ∧ 지급(i,x) ∧ 수급자(x)",
+   "act": "¬ ∃ e. 압류(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지급 금품 또는 그 권리",
+   "tgt_class": "right",
+   "obj": "장애인연금",
+   "obj_class": "right",
+   "note": "'수급자에게 장애인연금으로 지급된 금품이나 이를 받을 권리' 를 i 로 묶음; 압류 주체는 특정되지 않아 행위자 x 는 수급자 쪽 결속으로 둠",
+   "id": "A19.N1",
+   "src": "L011181.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "수급자(x)",
+   "cond": "수급계좌예금채권(i) ∧ 채권(i) ∧ 관련(i,x)",
+   "act": "¬ ∃ e. 압류(e) ∧ 대상(e,i)",
+   "tgt": "수급계좌 예금 채권",
+   "tgt_class": "right",
+   "obj": "장애인연금수급계좌",
+   "obj_class": "personal_data",
+   "note": "제13조의2제1항 참조는 정의어 장애인연금수급계좌로 해소; 압류 주체 미특정",
+   "id": "A19.N2",
+   "src": "L011181.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "수급자(x)",
+   "cond": "장애인연금권(i) ∧ 수급자(x)",
+   "act": "¬ ∃ e. 양도(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ y. 사람(y) ∧ 상대방(e,y) ∧ y ≠ x ∨ ¬ ∃ e2. 담보제공(e2) ∧ 행위자(e2,x) ∧ 대상(e2,i)",
+   "tgt": "장애인연금을 받을 권리",
+   "tgt_class": "right",
+   "obj": "장애인연금",
+   "obj_class": "right",
+   "note": "양도(다른 사람에게)와 담보제공 두 행위가 한 항에 'or'로 묶인 금지; 원문 'or' 구조를 선언 논리식으로 옮김. 'd' 기호 대신 사건 e 를 존재양화로 처리하며 e 는 위 식에서 실질적으로 사용되지 않아 허용 범위 내 근사",
+   "id": "A19.N3",
+   "src": "L011181.A19.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "i"
+   ],
+   "subject": "권리(i)",
+   "cond": "(장애인연금권리(i) ∨ 환수권리(i)) ∧ ¬ 행사(x,i)",
+   "act": "소멸(i)",
+   "tgt": "권리",
+   "tgt_class": "right",
+   "obj": "권리",
+   "obj_class": "right",
+   "note": "5년간 행사하지 아니한 경우 시효의 완성으로 권리 소멸 (자동 효과). 기간 기산점·중단·정지는 원문에 없음",
+   "id": "A20.N1",
+   "src": "L011181.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "금융정보등(i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 금융정보사용(e,i)",
+   "act": "⊥",
+   "tgt": "금융정보등",
+   "tgt_class": "personal_data",
+   "obj": "금융정보등",
+   "obj_class": "personal_data",
+   "note": "제12조제6항 위반 행위 자체를 규율; 금지 대상은 제12조제6항 위반 사건",
+   "id": "A25.N1",
+   "src": "L011181.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "정보자료사용(e,i) ∧ 행위자(e,x)",
+   "act": "⊥",
+   "tgt": "정보 또는 자료",
+   "tgt_class": "record",
+   "obj": "정보 또는 자료",
+   "obj_class": "record",
+   "exempt": "금융정보사용(e,i)",
+   "note": "제9조제6항 위반; 제12조제6항 위반은 제외",
+   "id": "A25.N2",
+   "src": "L011181.A25.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "사람(x)",
+   "cond": "장애인연금수급(a,y) ∧ 행위자(a,x)",
+   "act": "⊥",
+   "tgt": "장애인연금",
+   "tgt_class": "right",
+   "obj": "장애인연금",
+   "obj_class": "right",
+   "alt": "장애인연금수급유도(a,y)",
+   "note": "거짓·부정 방법으로 장애인연금을 받거나 받게 하는 행위; 유도 행위도 포함",
+   "id": "A25.N3",
+   "src": "L011181.A25.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "x",
+    "e"
+   ],
+   "subject": "법인대표자(x) ∨ 대리인(x,y) ∨ 사용인(x)",
+   "cond": "위반행위(e,x) ∧ 업무관련(e,y)",
+   "act": "∃ f. 벌금(f) ∧ 양벌(f,y)",
+   "tgt": "벌금",
+   "tgt_class": "money",
+   "obj": "벌금",
+   "obj_class": "money",
+   "exempt": "상당주의감독(y)",
+   "note": "행위자 처벌 외에 법인 또는 개인에게도 벌금을 과함; 단서는 면제",
+   "id": "A26.N1",
+   "src": "L011181.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "수급권자(x)",
+   "cond": "사망(x) ∨ 국적상실(x) ∨ 출국이주(x) ∨ 수급범위외(x) ∨ 중증장애인해당X(x)",
+   "act": "∃ e. 수급권소멸(e,x)",
+   "tgt": "수급권",
+   "tgt_class": "right",
+   "obj": "수급권",
+   "obj_class": "right",
+   "exempt": "보건복지부장관기준충족(x)",
+   "note": "제3호 경우에 한해 단서 적용",
+   "id": "A15.N1",
+   "src": "L011181.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "특별시장군수구청장(x)",
+   "cond": "수급자(y) ∧ (실형수용(y,x) ∨ 사망추정(y) ∨ ∃ a. 국외체류60일이상(y,a))",
+   "act": "∃ e. 지급정지(e,y)",
+   "tgt": "장애인연금 지급",
+   "tgt_class": "measure",
+   "obj": "장애인연금",
+   "obj_class": "measure",
+   "note": "주체 x 를 조건 y 의 수급자와 결속",
+   "id": "A15.N2",
+   "src": "L011181.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "특별시장군수구청장(x)",
+   "cond": "∃ e0. (수급권소멸(e0,y) ∨ 지급정지(e0,y))",
+   "act": "∀ z. (수급권자(z) ∨ 수급자(z) ∨ ∃ w. 배우자(w,z)) → ∃ e. 서면통지(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,y) ∧ 정당이유명시(e)",
+   "tgt": "처분 이유",
+   "tgt_class": "record",
+   "obj": "수급권소멸 또는 지급정지",
+   "obj_class": "measure",
+   "note": "서면 통지 수단 명시",
+   "id": "A15.N3",
+   "src": "L011181.A15.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 중증장애인(x) ↔ 장애인(x) ∧ 장애정도심함(x)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "중증장애인",
+   "obj_class": "personal_data",
+   "note": "정의 슬롯",
+   "id": "A2.N1",
+   "src": "L011181.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x y. 수급권(x,y) ↔ 장애인연금수급자격(x,y)",
+   "tgt": "자격",
+   "tgt_class": "right",
+   "obj": "수급권",
+   "obj_class": "right",
+   "note": "정의 슬롯",
+   "id": "A2.N2",
+   "src": "L011181.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 수급권자(x) ↔ ∃ y. 수급권(x,y)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "수급권자",
+   "obj_class": "personal_data",
+   "note": "정의 슬롯",
+   "id": "A2.N3",
+   "src": "L011181.A2.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 수급자(x) ↔ 장애인연금수령(x)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "수급자",
+   "obj_class": "personal_data",
+   "note": "정의 슬롯; 장애인연금수령은 미선언 — 아래 참고",
+   "id": "A2.N4",
+   "src": "L011181.A2.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x m. 소득인정액(x,m) ↔ ∃ p q. 소득평가액(p,x) ∧ 소득환산액(q,x) ∧ 합산(m,p,q)",
+   "tgt": "금액",
+   "tgt_class": "money",
+   "obj": "소득인정액",
+   "obj_class": "money",
+   "note": "정의 슬롯",
+   "id": "A2.N5",
+   "src": "L011181.A2.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x m. 소득평가액(x,m) ↔ 장애인연금지급산출(x,m)",
+   "tgt": "금액",
+   "tgt_class": "money",
+   "obj": "소득평가액",
+   "obj_class": "money",
+   "note": "정의 슬롯; 장애인연금지급산출은 미선언 — 아래 참고",
+   "id": "A2.N6",
+   "src": "L011181.A2.I6"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x m. 소득환산액(x,m) ↔ 재산가액곱소득환산율(x,m)",
+   "tgt": "금액",
+   "tgt_class": "money",
+   "obj": "재산의 소득환산액",
+   "obj_class": "money",
+   "note": "정의 슬롯; 재산가액곱소득환산율 미선언",
+   "id": "A2.N9",
+   "src": "L011181.A2.I7"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "수급권자(x)",
+   "cond": "중증장애인(x) ∧ 연령18이상(x)",
+   "act": "선정기준액이하(x)",
+   "tgt": "소득인정액",
+   "tgt_class": "measure",
+   "obj": "수급권자",
+   "obj_class": "right",
+   "note": "수급권자 자격 요건: 18세 이상 중증장애인으로서 소득인정액이 선정기준액 이하",
+   "id": "A4.N1",
+   "src": "L011181.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "∃ b. 보건복지부장관(b)",
+   "cond": "⊤",
+   "act": "∀ x. 수급자비율(x)",
+   "tgt": "선정기준액",
+   "tgt_class": "measure",
+   "obj": "선정기준액",
+   "obj_class": "measure",
+   "note": "보건복지부장관이 선정기준액을 정할 때 수급자 비율을 100분의 70 수준으로 맞춤",
+   "id": "A4.N2",
+   "src": "L011181.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "∃ b. 보건복지부장관(b)",
+   "cond": "연금수급자격(x,y) ∨ 연금수령(x,y)",
+   "act": "¬ 장애인연금지급(x,y)",
+   "tgt": "장애인연금",
+   "tgt_class": "right",
+   "obj": "장애인연금",
+   "obj_class": "right",
+   "exempt": "대통령령사람(x) ∨ ∃ z. 배우자(z,x)",
+   "note": "제1항에도 불구하고 — N1 의 자격을 배제하는 특칙",
+   "id": "A4.N3",
+   "src": "L011181.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ c. 장애인연금(c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 생활안정(c) ∧ 필요수준(c) ∧ 최대한노력(e,x)",
+   "tgt": "장애인연금의 생활 안정 지원",
+   "tgt_class": "measure",
+   "obj": "장애인연금",
+   "obj_class": "measure",
+   "note": "병렬 1/2: 필요 수준·최대한 노력 부분",
+   "id": "A3.N1",
+   "src": "L011181.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ r. 재원(r) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 조달(e)",
+   "tgt": "재원(財源)",
+   "tgt_class": "money",
+   "obj": "장애인연금",
+   "obj_class": "measure",
+   "note": "병렬 2/2: 매년 재원 조달",
+   "id": "A3.N2",
+   "src": "L011181.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "¬ 소득역전(e) ∧ ¬ 근로의욕(e) ∧ 최대한노력(e,x)",
+   "tgt": "계층 간 소득 역전·근로 의욕 저하",
+   "tgt_class": "measure",
+   "obj": "장애인연금",
+   "obj_class": "measure",
+   "id": "A3.N3",
+   "src": "L011181.A3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ p. 중증장애인(p) ∧ 수급권자누락(p) → 선제적발굴(e,x)",
+   "tgt": "수급권자에서 누락된 중증장애인",
+   "tgt_class": "person",
+   "obj": "수급권자",
+   "obj_class": "personal_data",
+   "id": "A3.N4",
+   "src": "L011181.A3.P3"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A25.P1",
+   "src": "L011181.A25.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A25.N1](x,i,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 50000000
+    }
+   ]
+  },
+  {
+   "id": "A25.P2",
+   "src": "L011181.A25.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A25.N2](x,i,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A25.P3",
+   "src": "L011181.A25.P3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A25.N3](x,y,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A24.P1",
+   "src": "L011181",
+   "as": "공무원",
+   "who": "위탁업무종사(x,i)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L011181.A15.P2.I3",
+   "src": "L011181.A15.P2.I3",
+   "as": "지급 정지 사유 발생일",
+   "who": "∃ b. 국외(b) ∧ 체류(b)",
+   "scope": {
+    "uids": [
+     "L011181.A15.P2.I3"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

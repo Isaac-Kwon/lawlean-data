@@ -1,0 +1,808 @@
+{
+ "schema": "lawlean.run/v1",
+ "run_id": "20261222-154944-treaty_ext-e87b",
+ "stage": "treaty_ext",
+ "status": "ok",
+ "started": "2026-12-22T15:49:44+09:00",
+ "finished": "2026-12-22T16:11:33+09:00",
+ "purpose": "TR: treaty extension review of the fundamental rights in 헌법 제2장 (제10조-제39조). The Constitution is read as written; for each unit the cached treaties in force for Korea are checked for a similar provision with a wider holder (hook: 헌법 제6조①②). Output is a review table for the owner and the input of a later Lean extension module; no Lean file in this run.",
+ "model": "claude-fable-5-2 (Claude Code subagent)",
+ "corpus_pins": {
+  "legalize-kr": "430ea6e8"
+ },
+ "params": {
+  "articles": "제10조-제39조 (제2장)",
+  "units": 86,
+  "paragraphs": 76,
+  "unit_rule": "one unit per paragraph; split where the written holder changes inside the paragraph",
+  "verdict_values": [
+   "treaty_extends",
+   "treaty_same_class",
+   "treaty_narrower",
+   "no_counterpart",
+   "unclear",
+   "not_applicable"
+  ],
+  "verdict_basis": "cached Korean treaty text only; case law and committee views excluded (REVIEW.md section 9 lists remembered ones, marked unverified)",
+  "text_ko_rule": "verbatim cut of the cached record text after whitespace normalisation (HTML entities and tags removed; tab, newline and runs of spaces -> one space); asserted by code/build.py",
+  "treaty_search": {
+   "list_name_keywords": "인권|권리|규약|고문|차별|난민|무국적|아동|여성|장애인|노예|집단살해|강제실종|강제노동|결사의 자유|단결권|인신매매|이주|국적|제네바|...",
+   "record_subject_fields": [
+    "인권",
+    "노동",
+    "난민/국적",
+    "전쟁/인도법",
+    "외교/영사관계"
+   ]
+  },
+  "network": "none (no web, no API, no downloads)",
+  "scripts": [
+   "code/pull.py",
+   "code/build.py",
+   "code/mkreview.py",
+   "code/mkmanifest.py"
+  ],
+  "scratch_not_kept": "trty_sel.json (output of pull.py: the selected records in full) stays in the session scratch directory; whole records are not copied into the run"
+ },
+ "counts": {
+  "verdicts": {
+   "treaty_extends (partial)": 11,
+   "treaty_same_class": 14,
+   "treaty_extends": 22,
+   "not_applicable": 23,
+   "no_counterpart": 13,
+   "treaty_narrower": 1,
+   "unclear": 2
+  },
+  "provisions_cited": 215,
+  "treaty_records_cited": 25
+ },
+ "inputs": [
+  {
+   "path": "data/legalize-kr/kr/대한민국헌법/헌법.md",
+   "pin": "430ea6e8",
+   "sha256": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb",
+   "use": "제10조-제39조, units and written holders"
+  },
+  {
+   "path": "data/legalize-kr/kr/국가배상법/법률.md",
+   "pin": "430ea6e8",
+   "sha256": "e719710565911e8e3a7c5f2670306235ee12215eee54d29a712017913b545950",
+   "use": "제7조 named in REVIEW.md and in the reason of unit 29-1 (not a verdict basis)"
+  },
+  {
+   "path": "data/legalize-kr/kr/범죄피해자보호법/법률.md",
+   "pin": "430ea6e8",
+   "sha256": "a69e3beb7bbac0aa2be022318395466c2cb6b7d47879ca62190d301d248ac45d",
+   "use": "제23조 named in REVIEW.md and in the reason of unit 30 (not a verdict basis)"
+  },
+  {
+   "path": "out/runs/20261222-143145-f6_noharness-f372/KRConst/Base.lean",
+   "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114",
+   "use": "context only: vocabulary for the Lean sketch in REVIEW.md section 8; not edited"
+  },
+  {
+   "path": "out/runs/20261222-143145-f6_noharness-f372/NOTES_Base.md",
+   "sha256": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe",
+   "use": "context only"
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trtyList/",
+   "files": 37,
+   "sha256_of_listing": "10d3380391f6dd6c5485a5588a0904932f736e0e977f2be510c36e06d2850a62",
+   "listing_format": "output of `sha256sum trtyList/*.json | sort -k2` run in lawgo-api/",
+   "use": "treaty list, 3,619 rows; name search",
+   "file_sha256": {
+    "trtyList/all.json": "5e0eedd6fa5a3855832f0354c59b5882aa277a763b75eb25531386d44ce1d02e",
+    "trtyList/all-p10.json": "c3166b2ab92f5b9e44598d17ef319917456a95ed896281501252ef53197fd779",
+    "trtyList/all-p11.json": "7cb2acbb3cc490e996c9f59c1692afc397514a94816b99ded74087e8a1381976",
+    "trtyList/all-p12.json": "3477e6b1cafb564799f6336fa8b180330c5c55e757fbc8b310d8c16770ca4a85",
+    "trtyList/all-p13.json": "4ccf6ea51dad8ff438100b8b7680f1e86bcef516195464c2ee311d86ca6baf4a",
+    "trtyList/all-p14.json": "3d6e95dcf987de2dd87d94f89cb6c56cbfa412b4435f587395eeebb046067d8a",
+    "trtyList/all-p15.json": "002185986bf194ff181fb6b222ab21f808b20b523fb99bb162f86ae2b291193a",
+    "trtyList/all-p16.json": "645bd7680fe4b4cff680449c360765d985d2a20e8a34855d6d8787e0f9fa2aef",
+    "trtyList/all-p17.json": "d921f2a03940dc2cb997dfe846a075c7fddbea3ad7e4f7cfec519b808075414e",
+    "trtyList/all-p18.json": "282b1567eb8d5cb94b72ea92fd6a83d97169b1143bae968c5c6ac6e7dd6b2770",
+    "trtyList/all-p19.json": "7e7247c8dfac716dd0dbd8ab99cd8f4f25e4ffc3e9a159e733fa26716a4e2b79",
+    "trtyList/all-p20.json": "2e24f7ddec56445fdb8602e1048cdba1646a2e9d678405c498f2c891ed21d5d0",
+    "trtyList/all-p21.json": "6c42ab15ba24f308eacb96d044f157a4aa06ba855d05d0abd176fa98ef4732a6",
+    "trtyList/all-p22.json": "533eda312e86bdf1ca52103fec83351710ec2750559b08f46987dd25950f30b6",
+    "trtyList/all-p23.json": "e5dbd1b4fee36c65800c0c114fc55e5d22c213e5b08ebcaa49afe22c9040f1c4",
+    "trtyList/all-p24.json": "ebfe77e1ecda9ea9e5175c8ed69fe6748c7e36d19574b08b48de917c4ec36d5e",
+    "trtyList/all-p25.json": "bbc3fea31bb6baebad2a458a4c2e37c5f87fd368f36002f8218e7dfa7c787f9c",
+    "trtyList/all-p26.json": "fabd55e54306572abfddbfb033a51c86069f502742106b4bc1870d5d2809cb8f",
+    "trtyList/all-p27.json": "6aa96a024a5eea00176b9b626fcc9875505a52114e7ae8a1ccacd34a0408cfb4",
+    "trtyList/all-p28.json": "27e97ce06877f23282ce21f7719a4f3e0fd6a990109124aa7eb9cf716acd786e",
+    "trtyList/all-p29.json": "c82e0b3647cc78f6064be0af565b798806a78c8392acc5764f8624aa2384f1e6",
+    "trtyList/all-p2.json": "2e6932b3a54e32ad2a6a3cdac567aa41019f9aed3ceb149ecf7cc4b901758668",
+    "trtyList/all-p30.json": "7e18c95e26d88fb2b2a8cc0d576f096f2b853a9a0c48084336f77bbdac4433fb",
+    "trtyList/all-p31.json": "7829450d1c83bb1d6d411fc819ec4e0b8e815e8e11ba1c4b7eaaeea2cf865675",
+    "trtyList/all-p32.json": "89b32214e53d98c2f17846c1e81716ac7cf5c3494952ba71ec90528c312151d9",
+    "trtyList/all-p33.json": "12d2cc7198245d4e14e6b24620e236a08058fe44d5637a0e8e5ef7d1c527f54c",
+    "trtyList/all-p34.json": "bb7e6ba469f3c649ca5708e14c565c700605f4b7283f9dd71bbe952fd252ef59",
+    "trtyList/all-p35.json": "f6c6fbde27c1c23493d2b4b91fd4524f3e598c1348dded9fbaab57a92e6299c6",
+    "trtyList/all-p36.json": "ff008ad3724b4f1d8dc5afe41183e9a757c9729df19d46e8a513ad2d6ae7b760",
+    "trtyList/all-p37.json": "fb443e6f09b5657b51e7705fffe56af120f40847cd2aaf8db5169b84169df2df",
+    "trtyList/all-p3.json": "b40a3762f369ea12a83d49ae17e0f0de85ec264424cea648c808a6e71452b236",
+    "trtyList/all-p4.json": "c97787906f1124a659281902963678eae5a5c26053d132c5806a0594cf95926e",
+    "trtyList/all-p5.json": "8a620cbd667f2421c2c6558c161c20c2f52fbdf2284041249efa3ff819e9714b",
+    "trtyList/all-p6.json": "5cef0174474aec6eb412efcaf6f17a8bcb0c92729b3168f465ef28cc119001d8",
+    "trtyList/all-p7.json": "918fc376241561003259c8ba31cad455455bb7d1ca432b3e9aebe5376fcf3086",
+    "trtyList/all-p8.json": "4b7efba4cb078f263d705f5f18a372e59052ad8724b13ffc08e56160b96e2e5b",
+    "trtyList/all-p9.json": "043a5b9dcb44c00422c3f868337d95f57255b614a7035dcff1c6d2dae22c8f9c"
+   }
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/",
+   "files": 3619,
+   "sha256_of_listing": "64b659459687593145686fcee16afeb4bb93d309c49224e1d8aed11004b9ffab",
+   "listing_format": "output of `ls | sort | xargs sha256sum` run in lawgo-api/trty/",
+   "use": "all records scanned for kind and subject field (다자조약분야명); the records read in full are listed one by one below"
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/231.json",
+   "sha256": "f0cdcbad322abec12776552ba0ac857000854c00d84184406bf34ef2627c6de4",
+   "bytes": 42675,
+   "name": "시민적 및 정치적 권리에 관한 국제규약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 79
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/16653.json",
+   "sha256": "24e4c8b082f373b4c552d400dd7ea78ff136f863b5fc84c35c5c9ec728d83ef1",
+   "bytes": 2902,
+   "name": "시민적 및 정치적 권리에 관한 국제규약 중 정정",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/230.json",
+   "sha256": "1d894f846cbd3177a1acfa0871dd47a6406bac3a27985d3255672a27beff1cea",
+   "bytes": 8728,
+   "name": "시민적 및 정치적 권리에 관한 국제규약 선택의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/16655.json",
+   "sha256": "b240222aaeb1ed4fa702eb7626f8e91c968f45dcf75e5138d8186a9d500c702f",
+   "bytes": 1792,
+   "name": "시민적 및 정치적 권리에 관한 국제규약 선택의정서 중 정정",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/4336.json",
+   "sha256": "ad1f5dfe1bf1c80de095ea6a6c6e5a9906c890683ddeee88099aa2aeb425879f",
+   "bytes": 1537,
+   "name": "시민적 및 정치적 권리에 관한 국제규약 제23조 제4항에 대한 유보철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/5758.json",
+   "sha256": "8d39f26739d9d1be1f0cc857720ac615d9e4227d68e7b562630345330093ab2b",
+   "bytes": 1553,
+   "name": "시민적및정치적권리에관한국제규약제14조제7항유보철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2123.json",
+   "sha256": "e3cfccd1f29b9e0ffdac5e0ab787380950083d67375ee9912212ba38763913a4",
+   "bytes": 2340,
+   "name": "시민적 및 정치적 권리에 관한 국제규약 제14조제5항 유보 철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/232.json",
+   "sha256": "8164a72afaa1e65c8b1bfc24efb95c27858a9e871e828156f404617ab78c35c5",
+   "bytes": 24017,
+   "name": "경제적·사회적 및 문화적권리에관한국제규약 (A규약)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 36
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2288.json",
+   "sha256": "15bf51dbd3905e4fe239bab42eb4cf25afdd2a5e569d87ed069a422d778271bc",
+   "bytes": 30709,
+   "name": "고문 및 그 밖의 잔혹한, 비인도적인 또는 굴욕적인 대우나 처벌의 방지에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 5
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/5635.json",
+   "sha256": "5fafbaa2082d80e782519d321128a289bb61a871ecc6593f43baaf0726012ef7",
+   "bytes": 9038,
+   "name": "고문 및 그 밖의 잔혹한ㆍ비인도적인 또는 굴욕적인 대우나 처벌의 방지에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/188.json",
+   "sha256": "d7e840cbe16a8b2a9c009f9c8fa9a076bf413034f0b74186035ea64ede9f80ed",
+   "bytes": 47432,
+   "name": "아동의 권리에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 24
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2103.json",
+   "sha256": "b6fd588aff2cd7781391b7a3044a59b5267c1566acc9ffc891ba8fcae81c3002",
+   "bytes": 2315,
+   "name": "아동의 권리에 관한 협약 제9조 제3항 유보 철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/13199.json",
+   "sha256": "9abdf0d506b0ce881ce912164a3a79e858cf8bfb64613efb935c452d8c2335b2",
+   "bytes": 2796,
+   "name": "아동의 권리에 관한 협약 제21조가항에 대한 유보 철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/15429.json",
+   "sha256": "72bbcaa07fc747f9b28d6e7988c5a385e3fcf65353d100f055d9728efe5de00b",
+   "bytes": 1845,
+   "name": "아동의 권리에 관한 협약 제43조 제2항 개정",
+   "in_treaties_tsv": false,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/15403.json",
+   "sha256": "8c997a459b95189deff4a9e5c6ced0fcc32e46370cb9bd326180bb9c0b3b1721",
+   "bytes": 1483,
+   "name": "아동의 권리에 관한 협약 제43조 제2항 개정 중 발효일 정정",
+   "in_treaties_tsv": false,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/15413.json",
+   "sha256": "4131a857b7dc77fc9332f9647e1063b9c800d7b7cd9e04ff43ac721250c40757",
+   "bytes": 1482,
+   "name": "아동의 권리에 관한 협약 제43조 제2항 개정 중 발효일 정정",
+   "in_treaties_tsv": false,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2155.json",
+   "sha256": "f3c6379710fcbb986fb0922b19867802e099221b8cb05ca7c68c4badac4d0059",
+   "bytes": 19739,
+   "name": "아동 매매·아동 성매매 및 아동 음란물에 관한 아동권리에 관한 협약 선택의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2156.json",
+   "sha256": "63ed6a6bbd0cae64b43a2bf5af3b7865ad2ba869e17e9685d4b307dd6797d0f6",
+   "bytes": 13404,
+   "name": "아동의 무력충돌 참여에 관한 아동권리협약 선택의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2307.json",
+   "sha256": "0184231ddd4d81bc2a1c587846ec0af1a930e6be95ba4b2d1ad5e849b4c57c1a",
+   "bytes": 29317,
+   "name": "모든 형태의 인종차별 철폐에 관한 국제협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 10
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2260.json",
+   "sha256": "90c1a42e8c6ef81b6bed1b9c667e0099b7b9b0a9005e76e9e1d51bc200a33d0e",
+   "bytes": 5450,
+   "name": "모든 형태의 인종차별 철폐에 관한 국제협약 제14조 선언",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/295.json",
+   "sha256": "c61054663d5ccc1ade44cc50449bec31b0dfcc512608b79416ae77bcc27398b1",
+   "bytes": 27779,
+   "name": "여성에 대한 모든 형태의 차별철폐에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 7
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/203.json",
+   "sha256": "fdbf0ac87ca4f361337f00b4570f06395d79c26664541349fa7267db737b17a8",
+   "bytes": 2001,
+   "name": "여성에 대한 모든 형태의 차별 철폐에 관한 협약 제16조 제1항 (다), (라), (바)호에 대한 유보철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2217.json",
+   "sha256": "a1ec5684510fb70d32268048874443c3ff4677d3c4f123b8beb3372187330527",
+   "bytes": 2493,
+   "name": "여성에 대한 모든 형태의 차별 철폐에 관한 협약 제9조 유보철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2124.json",
+   "sha256": "16647c8ab8b7cecded6beb47bffa4e67c38acf3e8ee4b8a765185be50474c1e3",
+   "bytes": 13386,
+   "name": "여성에 대한 모든 형태의 차별철폐에 관한 협약 선택의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2101.json",
+   "sha256": "4975dbc7b43885200426f82e716c91f775908ed01e172a5da842d15c2e1fe610",
+   "bytes": 63412,
+   "name": "장애인의 권리에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 11
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/15925.json",
+   "sha256": "1f3d9daf90cb25a9fc8f7375505b22a01a480dd6464a4d143f24ecb41ffe3cce",
+   "bytes": 2809,
+   "name": "장애인의 권리에 관한 협약 제25조마호에 대한 유보 철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/16365.json",
+   "sha256": "863dc3cff8feaa6d25cb09d5c817ac0fdb9f3c247ec29d8fbe4502c4ea611398",
+   "bytes": 10659,
+   "name": "장애인의 권리에 관한 협약 선택의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/176.json",
+   "sha256": "622264863329699fd635746e410250da983c3fd08f5096380502e70f58030c57",
+   "bytes": 49906,
+   "name": "난민의 지위에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 13
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/182.json",
+   "sha256": "47a32df12b15045981886af411006357d01fe8a250bec5e49c528bbfdb66c28e",
+   "bytes": 7451,
+   "name": "난민의 지위에 관한 의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/122.json",
+   "sha256": "dc174d8411eb5d1b76f4c323574b1c290b8d499a77b2790b12f5c8a424854b07",
+   "bytes": 3679,
+   "name": "'난민의 지위에 관한 협약'의 상호주의 면제조항에 대한 유보 철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/121.json",
+   "sha256": "44098114e544505230b5a0164f6e01cd368bd69bdf5110471da32dfcc7331c53",
+   "bytes": 4620,
+   "name": "'난민의 지위에 관한 의정서'의 상호주의 면제 조항에 대한 유보 철회",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/3935.json",
+   "sha256": "f3214b52964ea55a6f1cf665c27831c4d94da02c82e0e35ee8af195ac381d705",
+   "bytes": 36575,
+   "name": "무국적자의 지위에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/16399.json",
+   "sha256": "29a3ce71a7d324b391800f415537c26b26e34327c1ddda960383bcef2537243e",
+   "bytes": 43071,
+   "name": "강제실종으로부터 모든 사람을 보호하기 위한 국제협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 5
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2256.json",
+   "sha256": "4a8fb7cb5b8a527d7047d9965dfc64d8647334712f760e53aa7c6e6f3e1a7a12",
+   "bytes": 8075,
+   "name": "집단살해죄의 방지와 처벌에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/3877.json",
+   "sha256": "42261ad007a4d6ac1dcd5d815bfb13500bed0f8032e925a2e1c90c84de534970",
+   "bytes": 5802,
+   "name": "부녀자의 정치적권리에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 2
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2798.json",
+   "sha256": "0f2cf7b283b301039f860cc8d36816f1330a4fe1f6c54fbd56a98d5e7b851bb8",
+   "bytes": 16752,
+   "name": "인신매매금지 및 타인의 매춘행위에 의한 착취금지에 관한 협약 및 최종의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2795.json",
+   "sha256": "89c1ccdd1bf988454215c4e0d3cedc52c463fab6d0fa6fa3b2fcdce97f7ec4a9",
+   "bytes": 1450,
+   "name": "세계인권선언",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/16013.json",
+   "sha256": "50c077d8c2a2085f0d32b70eb295a8cac20409c4c180fe88cb7512b5a831d52e",
+   "bytes": 25276,
+   "name": "강제 또는 의무 노동에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 3
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/16015.json",
+   "sha256": "b9d15981ac33d53b25f5669afde36e8da65e714568519161184c6933f788cb9d",
+   "bytes": 11765,
+   "name": "결사의 자유 및 단결권 보호에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 4
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/16017.json",
+   "sha256": "b7883d64c218ad0363e17f70ca13562ca9fcd785ad2b28331ec1cce4480eab15",
+   "bytes": 9656,
+   "name": "단결권 및 단체교섭권 원칙의 적용에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 2
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2225.json",
+   "sha256": "3942b88419e2812fb8e166bec8af5bd713864345597f7136b2a7fbad00596dc3",
+   "bytes": 8965,
+   "name": "동일가치노동에 대한 남녀근로자의 동일보수에 관한 협약(국제노동기구협약 제100호)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2214.json",
+   "sha256": "3ff6cc1a9977fe45e0f33eef994b25effea8be73359e885b9fe919c239faca4d",
+   "bytes": 8710,
+   "name": "고용 및 직업상의 차별에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2212.json",
+   "sha256": "cba2ba418ea49675dce2f55399360f3ff183b5311c41a6795b5138d9eadc7569",
+   "bytes": 17049,
+   "name": "취업최저연령에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2186.json",
+   "sha256": "4437aa8d17d0cc24076914740b006710a1283e0385c3f8a19db78f2986bddae1",
+   "bytes": 10691,
+   "name": "가혹한 형태의 아동노동금지와 근절을 위한 즉각적인 조치에 관한 협약 (국제노동기구협약 제182호)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2194.json",
+   "sha256": "ee2874946b7a88fa3962c8ca4c043732b4704f8c91faa8a8a793a22532b9bb45",
+   "bytes": 6532,
+   "name": "근로자의 재해보상에 대한 내·외국인 근로자의 균등한 대우에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2185.json",
+   "sha256": "a283bb81f849652d4e2c6597e61431e30a937317c9ed82e2718efc8557dd80bb",
+   "bytes": 12602,
+   "name": "가족부양책임이 있는 남녀 근로자에 대한 균등한 기회 및 대우에 관한 협약 (국제노동기구협약 제156호)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2202.json",
+   "sha256": "6b76752ddbf9d06d82f193822e8432104055cc7eb07f3399348ce44bd915ee0a",
+   "bytes": 9842,
+   "name": "장애인의 직업 재활 및 고용에 관한 협약 (국제노동기구협약 제159호)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2177.json",
+   "sha256": "914ccbf1aad691e56efa9d8d483585e7afd252cf1b33a750ffe8cb7081c644c5",
+   "bytes": 7896,
+   "name": "기업의 근로자대표에게 제공되는 보호 및 편의에 관한 협약 (국제노동기구협약 제135호)",
+   "in_treaties_tsv": false,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2180.json",
+   "sha256": "f17230cbc81c1bc3cf709d474e2e1be7852a520c59749c52d3bb8287f9472a40",
+   "bytes": 7492,
+   "name": "최저임금결정제도의 수립에 관한 협약 (국제노동기구협약 제26호)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2178.json",
+   "sha256": "5f25351b9c25979138a9b2a25bb79feb3883d1ba3a414b4a159c943e21da38c6",
+   "bytes": 9400,
+   "name": "개발도상국을 특별히 고려한 최저임금결정에 관한 협약 (국제노동기구협약 제131호)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/168.json",
+   "sha256": "c6f4b79e3d7a671d2f776a8d59e78c38da4ee7b5249c17a3cb0efd4b361d109c",
+   "bytes": 7378,
+   "name": "고용정책에 관한 협약(ILO협약 제122호)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 1
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/189.json",
+   "sha256": "b36548aa2c8cab8280164afb1c989b4dd54861e3fcd61ecb60d223c9185c01f9",
+   "bytes": 39827,
+   "name": "국제노동기구헌장",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2357.json",
+   "sha256": "dc34bffa47d325b22254f5a60e6c701aa51541ad898f777900adf6e521a5c81f",
+   "bytes": 61401,
+   "name": "영사관계에 관한 비엔나협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 2
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/2176.json",
+   "sha256": "35fa22cecabbc49276d9052403d7eb4007539f1826ac8f5597bb0ab04ab157b3",
+   "bytes": 175574,
+   "name": "국제형사재판소에 관한 로마규정",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/18007.json",
+   "sha256": "a09801bb78a441a9d5e3ea809e1719f824831c45766deace10738c302000e52a",
+   "bytes": 23644,
+   "name": "국제연합 초국가적 조직범죄 방지 협약을 보충하는 인신매매, 특히 여성과 아동의 인신매매 방지, 억제 및 처벌을 위한 의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 2
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/18045.json",
+   "sha256": "8ebd4a642e20c5888aca5f61ea3cb158ced45fe6b69b887bda7f37a583718bcb",
+   "bytes": 32798,
+   "name": "국제연합 초국가적 조직범죄 방지 협약을 보충하는 육상, 해상 및 항공을 통한 이주자의 불법이민 방지를 위한 의정서",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/7257.json",
+   "sha256": "5e579eb09c51b26b062c602f5d635addfb07bdee5e1711a6c55eabe7e0ae69af",
+   "bytes": 25145,
+   "name": "국제적 아동탈취의 민사적 측면에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/17919.json",
+   "sha256": "26ecbe06725dd3f51ff20bf0964f18ba733bd5a3acf3fcdd0c1faab2064e2a04",
+   "bytes": 26590,
+   "name": "국제입양에서 아동의 보호 및 협력에 관한 협약",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/3976.json",
+   "sha256": "b241e327c60e61bdb01a8389079ae382e900f3079c831891df72742d93a5bbd5",
+   "bytes": 58524,
+   "name": "육전에 있어서의 군대의 부상자 및 병자의 상태 개선에 관한 1949년 8월 12일자 제네바협약 (제1협약)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/3995.json",
+   "sha256": "2205657bb1e564f1bdf527e2f492060540d55cd19fecff18afdb663df0b2d666",
+   "bytes": 43583,
+   "name": "해상에 있어서의 군대의 부상자, 병자 및 조난자의 상태개선에 관한 1949년 8월 12일자 제네바협약 (제2협약)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/4035.json",
+   "sha256": "ad536d51f7a59b00e4f387f9f19a3ae7f6f1927aa1af5f9adea4dca715ddd1b9",
+   "bytes": 143896,
+   "name": "포로의 대우에 관한 1949년 8월 12일자 제네바협약 (제3협약)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/4036.json",
+   "sha256": "fb71e2dffc62ae64750aa18ca07c4324104232bf819df41e1fa6d16efa07e4d3",
+   "bytes": 140311,
+   "name": "전시에 있어서의 민간인의 보호에 관한 1949년 8월 12일자 제네바협약 (제4협약)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/324.json",
+   "sha256": "e6c714eab178d4738a9d764603263b032b22b4697b2910de145d0b4e834a0b02",
+   "bytes": 147519,
+   "name": "1949년 8월 12일자 제네바협약에 대한 추가 및 국제적 무력충돌의 희생자 보호에 관한 의정서 (제1의정서)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/323.json",
+   "sha256": "b7e95bd2d33150aed1ae88b7bae8c14525e279594f7b7a1b00045b342b4511ab",
+   "bytes": 20745,
+   "name": "1949년 8월 12일자 제네바협약에 대한 추가 및 비국제적 무력충돌의 희생자 보호에 관한 의정서 (제2의정서)",
+   "in_treaties_tsv": true,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/15499.json",
+   "sha256": "c7cae80d267a5a8871860973fdd6cb51052c3e011046053c2a29c68dc7adc85b",
+   "bytes": 3325,
+   "name": "1949년 8월 12일자 제네바협약에 대한 추가 및 국제적 무력충돌의 희생자 보호에 관한 의정서 중 유보사항",
+   "in_treaties_tsv": false,
+   "provisions_cited": 0
+  },
+  {
+   "remote_host": "<host>",
+   "remote_path": "~/Documents/lawlean/data/collection/lawgo-api/trty/262.json",
+   "sha256": "c5e3906ca1e0806eb4bac26266c9f7b5df69567bbf314d2950ad6ec2c91b21e6",
+   "bytes": 3258,
+   "name": "무국적자 및 난민의 저작물에 대한 1971년 7월 24일 파리에서 개정된 세계저작권협약의 적용에 관한 동 협약의 제1부속의정서",
+   "in_treaties_tsv": false,
+   "provisions_cited": 0
+  }
+ ],
+ "outputs": [
+  {
+   "path": "treaties.tsv",
+   "artifact": "treaty registry",
+   "sha256": "1dd2e79b05f715b6fa0a69c551c723644e237ce7b5a41c84d15a778af7d9cff9",
+   "bytes": 27509,
+   "rows": 70
+  },
+  {
+   "path": "rights.tsv",
+   "artifact": "units with written holder",
+   "sha256": "7e1dbd421347d33279cdf74e74b8224743148c112102fba229b49d0ba86f2949",
+   "bytes": 22349,
+   "rows": 86
+  },
+  {
+   "path": "extension.jsonl",
+   "artifact": "verdict per unit",
+   "sha256": "95ed393ef5ec6cdeb8b99bc956cbe79adf292fc4433f7bbbe84ccef9dc90bfc3",
+   "bytes": 165206,
+   "rows": 86
+  },
+  {
+   "path": "REVIEW.md",
+   "artifact": "review",
+   "sha256": "5f16391d47bbfd2839d711ad62229c2625d32089bb98752f5a58c5127be884ce",
+   "bytes": 45535
+  },
+  {
+   "path": "code/pull.py",
+   "artifact": "code",
+   "sha256": "3d9c7212d89e765acb1d8772ef6879c9462df1427fd1a6b1bc29cdcf8b845044",
+   "bytes": 496
+  },
+  {
+   "path": "code/build.py",
+   "artifact": "code",
+   "sha256": "7e24e885f4264f651ab271f5ad5f9a716e63aa051bf311549de56546593609d6",
+   "bytes": 10649
+  },
+  {
+   "path": "code/tdata.py",
+   "artifact": "review data",
+   "sha256": "046fb0212ade032a2c367e935cc9e223c75b8bea50ba36ef99256e5a74304cd8",
+   "bytes": 26447
+  },
+  {
+   "path": "code/tverdicts.py",
+   "artifact": "review data",
+   "sha256": "bc04424ca05f88cf57c16e759ee04bb522980ba993746e8e8b1e2a967bb615ed",
+   "bytes": 60171
+  },
+  {
+   "path": "code/mkreview.py",
+   "artifact": "code",
+   "sha256": "7d499946c7b8755be959d4f195f1772dc91b0c4de02a155f6a28d1471f96a14f",
+   "bytes": 27000
+  },
+  {
+   "path": "code/mkmanifest.py",
+   "artifact": "code",
+   "sha256": "442494ed92784011b027ab4a7e1a32db4a9a96d3cc80cb137c86d62fda0c052c",
+   "bytes": 6705
+  }
+ ],
+ "notes": [
+  "data/ and the treaty cache were read only.",
+  "Findings are review candidates, not errors."
+ ]
+}

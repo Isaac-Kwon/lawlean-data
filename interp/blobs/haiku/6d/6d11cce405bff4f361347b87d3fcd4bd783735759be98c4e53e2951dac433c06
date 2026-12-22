@@ -1,0 +1,939 @@
+{
+ "law": "L001195",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "항소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A390",
+   "gloss": "x 는 항소"
+  },
+  {
+   "name": "청구변경신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A5",
+   "gloss": "x 는 청구변경신청서 (청구를 변경하는 서면)"
+  },
+  {
+   "name": "심급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A5",
+   "gloss": "e 는 심급 c 에 따른 신청서이다"
+  },
+  {
+   "name": "제1심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A5.I1",
+   "gloss": "x 는 제1심 사건"
+  },
+  {
+   "name": "항소심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A5.I2",
+   "gloss": "x 는 항소심 사건"
+  },
+  {
+   "name": "인지첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A5",
+   "gloss": "사건 e 로 개체 c 에 인지를 붙인다"
+  },
+  {
+   "name": "청구금액인지",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "c",
+    "k"
+   ],
+   "def": "∃ v. 소송목적값(k,v) ∧ 인지액(c,v)",
+   "src": "L001195.A2",
+   "gloss": "c 는 청구 k 에 제2조에 따른 금액의 인지액"
+  },
+  {
+   "name": "소송목적값",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A2",
+   "gloss": "v 는 청구 k 의 소송목적의 값"
+  },
+  {
+   "name": "인지액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A2",
+   "gloss": "c 는 값 v 에 대한 인지액"
+  },
+  {
+   "name": "변경전인지액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A5.I1",
+   "gloss": "c 는 변경 전 청구 k 에 대한 인지액"
+  },
+  {
+   "name": "변경후청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A5",
+   "gloss": "k 는 변경 후의 청구이고 k 는 변경 전의 청구 j 를 대신한다"
+  },
+  {
+   "name": "인지차감액",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001195.A5.I1",
+   "gloss": "c 는 변경 후 금액 b 에서 변경 전 인지액 a 를 뺀 금액"
+  },
+  {
+   "name": "인지1.5배",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A5.I2",
+   "gloss": "v 는 변경 후 청구 금액의 1.5배"
+  },
+  {
+   "name": "화해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A731",
+   "gloss": "x 는 화해계약 (재판상 화해는 민사소송법)"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "지급명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A462",
+   "gloss": "x 는 지급명령"
+  },
+  {
+   "name": "화해신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A7.P1",
+   "gloss": "x 는 화해신청서"
+  },
+  {
+   "name": "지급명령신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A7.P2",
+   "gloss": "x 는 지급명령신청서"
+  },
+  {
+   "name": "인지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A7.P1",
+   "gloss": "x 는 인지(印紙)"
+  },
+  {
+   "name": "붙임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A7.P1",
+   "gloss": "x 가 문서 y 에 인지를 붙임"
+  },
+  {
+   "name": "인지액산정",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "법률",
+   "what": "제2조 소송목적 값에 따른 인지액 계산 규칙을 적용한 금액",
+   "src": "L001195.A2"
+  },
+  {
+   "name": "보정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A7.P3",
+   "gloss": "x 가 인지를 보정하는 행위 e"
+  },
+  {
+   "name": "화해또는지급명령신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A7.P3",
+   "gloss": "x 는 화해 또는 지급명령 신청"
+  },
+  {
+   "name": "소제기된것으로봄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A7.P3",
+   "gloss": "x 신청 시에 소가 제기된 것으로 보는 상태"
+  },
+  {
+   "name": "소제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A7.P3",
+   "gloss": "x 가 소 y 를 제기"
+  },
+  {
+   "name": "신청인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A7.P3",
+   "gloss": "x 가 신청 y 의 신청인"
+  },
+  {
+   "name": "신청서붙인인지액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A7.P3",
+   "gloss": "인지 c 가 신청서 y 에 붙은 인지"
+  },
+  {
+   "name": "소장붙일인지액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A7.P3",
+   "gloss": "인지 c 가 소장 y 에 붙여야 할 인지"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "대법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 대법원"
+  },
+  {
+   "name": "대법원규칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A108",
+   "gloss": "x 는 대법원규칙"
+  },
+  {
+   "name": "경제사정변동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A15",
+   "gloss": "x 는 경제사정이 변동된 상태"
+  },
+  {
+   "name": "인지액변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A15",
+   "gloss": "사건 e 는 인지액 c 를 올리거나 내리는 변경"
+  },
+  {
+   "name": "개정시까지",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001195.A15",
+   "phrase": "개정될 때까지"
+  },
+  {
+   "name": "재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A451",
+   "gloss": "x 는 재심"
+  },
+  {
+   "name": "신청접수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A13.P1",
+   "gloss": "x 는 법원에 제출된 신청(소장·참가신청서·재심소장 등)"
+  },
+  {
+   "name": "인지액충족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A13.P1",
+   "gloss": "c 의 인지액이 신청 e 에 필요한 인지액 이상이다"
+  },
+  {
+   "name": "보정명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A13.P1",
+   "gloss": "법원 x 가 신청인 y 에게 인지 보정을 명한 사건"
+  },
+  {
+   "name": "보정이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A13.P1",
+   "gloss": "신청인 y 가 보정명령에 따라 인지를 붙이거나 납부한 사건"
+  },
+  {
+   "name": "접수보류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A13.P2",
+   "gloss": "법원 x 가 신청 e 의 접수를 보류한 사건"
+  },
+  {
+   "name": "보류기준미달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A13.P2",
+   "gloss": "신청 e 의 인지액이 소송목적값 구간별 기준금액 c 에 미달"
+  },
+  {
+   "name": "부적법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A13.P1",
+   "gloss": "x 는 인지 없이 한 신청으로서 부적법하다"
+  },
+  {
+   "name": "구체절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001195.A13.P3",
+   "instrument": "대법원규칙",
+   "what": "접수 보류 및 보류 서류의 반환·폐기 등의 구체적 절차와 방법"
+  },
+  {
+   "name": "인지규칙접수",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001195.A13.P1",
+   "see": "대법원규칙 L001444.A108"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "사용자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용 y 의 사용자"
+  },
+  {
+   "name": "전자소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A16.P1",
+   "gloss": "x 는 전산정보처리시스템을 이용한 민사소송 등의 진행"
+  },
+  {
+   "name": "등록사용자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011173.A8",
+   "gloss": "x 는 전산정보처리시스템 이용에 동의한 자"
+  },
+  {
+   "name": "전자문서",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001362.A2.I8",
+   "see": "행정절차법",
+   "gloss": "x 는 전자문서"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A16.P2",
+   "gloss": "제3조부터 제10조까지 중 a 에 해당하는 규정"
+  },
+  {
+   "name": "조서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A152",
+   "gloss": "x 는 기일 y 의 조서"
+  },
+  {
+   "name": "재심소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A8.P1",
+   "gloss": "x 는 재심소장"
+  },
+  {
+   "name": "재심소장제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A8.P1",
+   "gloss": "x 가 재심소장 y 를 법원에 제출함"
+  },
+  {
+   "name": "재심인지액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A8.P1",
+   "gloss": "인지 c 는 심급 y 에 따른 금액으로서 재심소장에 붙여야 할 인지액"
+  },
+  {
+   "name": "준재심조서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A8.P2",
+   "gloss": "x 는 민사소송법 제220조의 조서에 대한 준재심의 대상"
+  },
+  {
+   "name": "조서준재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A8.P2",
+   "gloss": "x 는 민사소송법 제386조의 조서에 대한 준재심의 대상"
+  },
+  {
+   "name": "직권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법원의 직권 (당사자의 신청 없이)"
+  },
+  {
+   "name": "증거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A288",
+   "gloss": "x 는 증거"
+  },
+  {
+   "name": "제2조해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A10",
+   "gloss": "x 는 제2조부터 제9조까지에 규정되지 아니한 신청서가 아닌 것 (제2조부터 제9조까지 규정에 해당하지 않는 신청서)"
+  },
+  {
+   "name": "답변서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A10",
+   "gloss": "x 는 답변서"
+  },
+  {
+   "name": "증거신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A10",
+   "gloss": "x 는 증거신청서"
+  },
+  {
+   "name": "직권발동촉구신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A10",
+   "gloss": "x 는 법원의 직권 발동을 촉구하는 의미의 신청서"
+  },
+  {
+   "name": "대법원규칙신청서",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001195.A10",
+   "instrument": "대법원규칙",
+   "what": "인지를 붙이지 아니하는 신청서의 범위"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "재판서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A12",
+   "gloss": "x 는 재판서 (판결·결정·명령 등 재판의 원본 문서)"
+  },
+  {
+   "name": "등본초본청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A12",
+   "gloss": "e 는 사람 x 가 재판서 또는 조서의 등본·초본 발급을 청구하는 사건"
+  },
+  {
+   "name": "등본초본문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A12",
+   "gloss": "x 는 재판서 또는 조서의 등본 또는 초본 발급 대상 문서"
+  },
+  {
+   "name": "금액규칙",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001195.A12",
+   "instrument": "대법원규칙",
+   "what": "재판서·조서 등본·초본 발급 청구 시 붙일 인지 금액"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "원고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소송 y 의 원고"
+  },
+  {
+   "name": "변론",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A134",
+   "gloss": "x 는 변론"
+  },
+  {
+   "name": "재판상화해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A220",
+   "gloss": "x 는 화해조서로 확정판결과 같은 효력이 있는 화해"
+  },
+  {
+   "name": "반소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A269",
+   "gloss": "x 는 반소"
+  },
+  {
+   "name": "상소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 상소 (항소·상고·항고)"
+  },
+  {
+   "name": "상고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A422",
+   "gloss": "x 는 상고"
+  },
+  {
+   "name": "환급청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A14.P1",
+   "gloss": "사건 e 로 개체 x 가 인지액 환급을 청구함"
+  },
+  {
+   "name": "각하명령확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A14.P1.I1",
+   "gloss": "x 에 대한 소장등 각하명령이 확정됨"
+  },
+  {
+   "name": "심급내취하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A14.P1.I2",
+   "gloss": "제1심 또는 항소심에서 해당 심급 변론종결 전에 소·항소·반소·청구변경·당사자참가·재심의 소가 취하(간주 포함)됨"
+  },
+  {
+   "name": "상고이유서기간내상고취하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A14.P1.I3",
+   "gloss": "상고이유서 제출기간이 지나기 전에 상고가 취하됨"
+  },
+  {
+   "name": "청구포기인낙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A14.P1.I4",
+   "gloss": "제1심 또는 항소심에서 청구의 포기 또는 인낙이 있음"
+  },
+  {
+   "name": "재판상화해조정성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A14.P1.I5",
+   "gloss": "제1심 또는 항소심에서 재판상 화해 또는 조정이 성립됨"
+  },
+  {
+   "name": "상고심특례기각",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A14.P1.I6",
+   "gloss": "상고심절차에 관한 특례법 제4조에 해당하여 기각됨"
+  },
+  {
+   "name": "민소402조의3각하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A14.P1.I6_2",
+   "gloss": "민사소송법 제402조의3제1항 본문에 따라 각하됨"
+  },
+  {
+   "name": "민소429조기각",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001195.A14.P1.I7",
+   "gloss": "민사소송법 제429조에 해당하여 기각됨"
+  },
+  {
+   "name": "청구사유발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001195.A14.P2",
+   "gloss": "사유 c 가 사건 e 의 발생 시점에 발생함"
+  },
+  {
+   "name": "환급절차규칙",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대법원규칙",
+   "what": "인지액 환급 절차 등 필요한 사항",
+   "src": "L001195.A14.P3"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k",
+    "j"
+   ],
+   "subject": "청구변경신청인(x)",
+   "cond": "청구변경신청서(e) ∧ 제출(x,e) ∧ 변경후청구(k,j) ∧ 변경전청구(j) ∧ 심급(e,c)",
+   "act": "∃ c. 인지첨부(e,c) ∧ 심급금액인지(c,k,j,e)",
+   "tgt": "인지",
+   "tgt_class": "money",
+   "obj": "인지",
+   "obj_class": "money",
+   "note": "심급별 금액은 N2·N3 가 정함; 슬롯 본문은 인지 첨부 의무만 옮김",
+   "id": "A5.N1",
+   "src": "L001195.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "화해신청인(x)",
+   "cond": "화해신청서(s) ∧ 붙임(x,s)",
+   "act": "∃ c. 인지(c) ∧ 인지액(c,s) ∧ 인지액산정(c,s)",
+   "tgt": "인지",
+   "tgt_class": "money",
+   "obj": "인지",
+   "obj_class": "money",
+   "note": "화해신청서에 제2조 금액의 5분의 1 인지 붙임; 화해신청인 x 는 암묵적 주체",
+   "id": "A7.N1",
+   "src": "L001195.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "지급명령신청인(x)",
+   "cond": "지급명령신청서(s) ∧ 붙임(x,s)",
+   "act": "∃ c. 인지(c) ∧ 인지액(c,s) ∧ 인지액산정(c,s)",
+   "tgt": "인지",
+   "tgt_class": "money",
+   "obj": "인지",
+   "obj_class": "money",
+   "note": "지급명령신청서에 제2조 금액의 10분의 1 인지 붙임",
+   "id": "A7.N2",
+   "src": "L001195.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "신청인(x,y)",
+   "cond": "화해또는지급명령신청(y) ∧ 소제기된것으로봄(y) ∧ 소제기(e,z) ∧ 행위자(e,x)",
+   "act": "∃ c. 인지(c) ∧ 소장붙일인지액(c,z) ∧ ¬ 신청서붙인인지액(c,y) ∧ 보정(e,c)",
+   "tgt": "인지액",
+   "tgt_class": "money",
+   "obj": "인지",
+   "obj_class": "money",
+   "note": "「민사소송법」 제388조·제472조 신청 후 소제기 간주 시 보정 의무; 소 z 는 암묵적 대상",
+   "id": "A7.N3",
+   "src": "L001195.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "대법원규칙(x)",
+   "cond": "인지액(c) ∧ 경제사정변동(c)",
+   "act": "∃ e. 인지액변경(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 개정시까지(e)",
+   "tgt": "인지액",
+   "tgt_class": "money",
+   "obj": "인지액",
+   "obj_class": "money",
+   "alt": "⊥",
+   "note": "올리거나 내릴 수 있다: 방향은 선택적 권한. 주체 x 는 대법원규칙 기관으로 한정하여 해석",
+   "id": "A15.N1",
+   "src": "L001195.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "신청인(x)",
+   "cond": "신청접수(e) ∧ 행위자(e,x) ∧ ¬ ∃ c. 인지첨부(e,c)",
+   "act": "부적법(e)",
+   "tgt": "신청",
+   "tgt_class": "proceeding",
+   "obj": "인지",
+   "obj_class": "money",
+   "exempt": "∃ a. 보정명령(a,x) ∧ 보정이행(a,x)",
+   "note": "단서: 보정명령에 따라 인지를 붙이거나 납부한 경우에는 부적법하지 않음",
+   "id": "A13.N1",
+   "src": "L001195.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "법원(x)",
+   "cond": "신청접수(e) ∧ 인지첨부(e,c) ∧ ¬ 인지액충족(e,c) ∧ 보류기준미달(e,c)",
+   "act": "접수보류(x,e)",
+   "tgt": "신청접수",
+   "tgt_class": "proceeding",
+   "obj": "인지",
+   "obj_class": "money",
+   "exempt": "∃ d. 보정이행(d,x)",
+   "id": "A13.N2",
+   "src": "L001195.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "등록사용자(x) ∧ 전자소송(x) ∧ 소(k) ∧ 소장(x,k)",
+   "cond": "인지액(c,k) ∧ 전자문서(k)",
+   "act": "∃ j. 인지첨부(j,k) ∧ 인지액산정(j,k)",
+   "tgt": "소장 인지",
+   "tgt_class": "money",
+   "obj": "소장",
+   "obj_class": "record",
+   "note": "인지액의 10분의 9에 해당하는 금액을 인지로 붙임; 등록사용자 동의는 민사소송 등에서의 전자문서 이용 등에 관한 법률 제8조 참조",
+   "id": "A16.N1",
+   "src": "L001195.A16.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "c"
+   ],
+   "subject": "재심소장제출(x,s)",
+   "cond": "재심소장(s) ∧ 재심인지액(c,s)",
+   "act": "∃ f. 인지첨부(s,f) ∧ 재심인지액(f,s)",
+   "tgt": "재심소장",
+   "tgt_class": "record",
+   "obj": "인지",
+   "obj_class": "money",
+   "note": "심급별 금액 기준은 cond 의 재심인지액으로 처리",
+   "id": "A8.N1",
+   "src": "L001195.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "s"
+   ],
+   "subject": "준재심조서(s)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "재심소장",
+   "tgt_class": "record",
+   "obj": "인지",
+   "obj_class": "money",
+   "exempt": "조서준재심(s)",
+   "note": "제1항과 같다는 준용이므로 실질 규범은 N1 과 같고, 민사소송법 제386조 조서 준재심 소장은 제7조제1항 금액 기준이 적용되는 예외",
+   "id": "A8.N2",
+   "src": "L001195.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "신청서(i) ∧ 제2조해당(i) ∧ 신청인(x,i)",
+   "cond": "¬ 답변서(i) ∧ ¬ 증거신청서(i) ∧ ¬ 직권발동촉구신청서(i) ∧ ¬ 대법원규칙신청서(i)",
+   "act": "인지첨부(x,i)",
+   "tgt": "신청서 인지",
+   "tgt_class": "record",
+   "obj": "인지",
+   "obj_class": "money",
+   "exempt": "답변서(i) ∨ 증거신청서(i) ∨ 직권발동촉구신청서(i) ∨ 대법원규칙신청서(i)",
+   "note": "제2조부터 제9조까지에 규정되지 아니한 신청서 전제; 신청인 관계는 암묵적 결속. 500원 금액은 술어가 아닌 measure 로 sanctions/act 밖에서 처리",
+   "id": "A10.N1",
+   "src": "L001195.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "d"
+   ],
+   "subject": "사람(x)",
+   "cond": "등본초본문서(d) ∧ ∃ e. 등본초본청구(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "act": "∃ f. 인지첨부(f) ∧ 행위자(f,x) ∧ 대상(f,d) ∧ 내용(f,금액규칙(d))",
+   "tgt": "인지",
+   "tgt_class": "money",
+   "obj": "재판서 등본·초본 발급 청구",
+   "obj_class": "proceeding",
+   "note": "인지 금액은 금액규칙(대법원규칙 위임)으로 정해짐",
+   "id": "A12.N1",
+   "src": "L001195.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "∃ b. 원고(b) ∧ x = b",
+   "cond": "소장등(i) ∧ 붙임(x,i) ∧ (각하명령확정(k) ∨ 심급내취하(k) ∨ 상고이유서기간내상고취하(k) ∨ 청구포기인낙(k) ∨ 재판상화해조정성립(k) ∨ 상고심특례기각(k) ∨ 민소402조의3각하(k) ∨ 민소429조기각(k)) ∧ 대상(k,i)",
+   "act": "∃ e. 환급청구(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "인지액 중 2분의 1 환급",
+   "tgt_class": "money",
+   "obj": "인지액",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "원고·상소인·그 밖의 신청인 모두를 포괄하도록 주체 식을 단순화함; 환급액 산식은 어휘로 옮기지 않음",
+   "id": "A14.N1",
+   "src": "L001195.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "∃ b. 원고(b) ∧ x = b",
+   "cond": "청구사유발생(c,e)",
+   "act": "∃ e2. 환급청구(e2) ∧ 행위자(e2,x) ∧ 대상(e2,c)",
+   "tgt": "환급 청구",
+   "tgt_class": "proceeding",
+   "obj": "인지액",
+   "obj_class": "money",
+   "note": "청구 기한 3년 이내; 기간 술어 미선언으로 생략",
+   "id": "A14.N2",
+   "src": "L001195.A14.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,154 @@
+{
+ "law": "L000248",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "사도",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000248.A2",
+   "gloss": "x 는 사도: 다음 각 호의 도로가 아닌 것으로서 그 도로에 연결되는 길",
+   "params": [
+    "x"
+   ],
+   "def": "길(x) ∧ ¬ 도로(x)"
+  },
+  {
+   "name": "사도구조",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000248.A5",
+   "gloss": "x 는 사도의 구조"
+  },
+  {
+   "name": "농어촌도로기준",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000248.A5",
+   "see": "L000996.A2.P1",
+   "gloss": "x 는 농어촌도로 정비법에 따른 면도 또는 이도의 기준"
+  },
+  {
+   "name": "완화기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000248.A5",
+   "instrument": "국토교통부령",
+   "what": "통행에 지장을 주지 아니하는 범위에서 사도 기준을 완화하는 바"
+  },
+  {
+   "name": "통행지장",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000248.A5",
+   "phrase": "통행에 지장을 주지 아니하는"
+  },
+  {
+   "name": "목적선언",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000248.A1",
+   "gloss": "이 법이 사도 설치·관리·사용·구조 사항을 규정하여 교통 발전에 이바지함을 목적으로 한다는 선언"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000248.A3",
+   "gloss": "x 는 이 법이 적용되는 도로다"
+  },
+  {
+   "name": "다른법률설치도로",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000248.A3.I1",
+   "gloss": "x 는 다른 법률에 따라 설치하는 도로다"
+  },
+  {
+   "name": "동일시설내도로",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000248.A3.I2",
+   "gloss": "x 는 공원·광구·공장·주택단지 등 동일한 시설 안에 설치하는 도로다"
+  },
+  {
+   "name": "도로",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000248.A3",
+   "see": "도로법 L001821.A2.I1",
+   "gloss": "도로법상 도로 개념을 차용"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "사도(x)",
+   "cond": "⊤",
+   "act": "사도구조(x) → 농어촌도로기준(x)",
+   "tgt": "사도의 구조",
+   "tgt_class": "record",
+   "obj": "사도",
+   "obj_class": "record",
+   "exempt": "통행지장(x) ∧ 완화기준(x)",
+   "note": "단서: 국토교통부령에 따라 기준 완화 가능 (N1 의 예외로 표현)",
+   "id": "A5.N1",
+   "src": "L000248.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적선언(x)",
+   "tgt": "교통 발전",
+   "tgt_class": "act",
+   "obj": "사도",
+   "obj_class": "act",
+   "note": "목적 선언 조문이므로 규범 효력 없이 선언만 표시",
+   "id": "A1.N1",
+   "src": "L000248.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "도로(x)",
+   "act": "¬ 적용대상(x)",
+   "tgt": "이 법의 적용",
+   "tgt_class": "rule",
+   "obj": "도로",
+   "obj_class": "act",
+   "exempt": "다른법률설치도로(x) ∨ 동일시설내도로(x)",
+   "note": "적용 제외 조문이므로 예외 형태로 표현; 각 호는 독립 선택지",
+   "id": "A3.N1",
+   "src": "L000248.A3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

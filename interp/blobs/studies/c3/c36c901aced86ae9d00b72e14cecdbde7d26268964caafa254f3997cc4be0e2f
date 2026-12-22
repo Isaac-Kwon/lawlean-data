@@ -1,0 +1,343 @@
+# Prototype join of the seed relations with the holders-6122 candidates (task HT). Not project code: the lane rewrites it
+# under lawlean/terms/. Reading decides the anchors (ANCHORS) and the seed; this script only resolves, joins and counts.
+#   python apply_seed.py <run dir of term_relations> [--check]
+import csv, json, os, sys
+from collections import Counter, defaultdict
+from itertools import product
+
+OUT = sys.argv[1]
+RUNS = os.path.join(os.path.abspath(OUT), "..") + "/"   # out/runs, the parent of the output dir
+CAND = RUNS + "20261222-153656-holders-6122/candidates.tsv"
+LOW = RUNS + "20261222-153656-holders-6122/low_priority.tsv"
+JUDGED = [RUNS + "20261222-151022-holders-3874/samples_judged_fable.tsv", RUNS + "20261222-152602-holders-6464/samples_judged_fable.tsv"]
+KNOWN = ("statutory", "doctrinal", "inferred")
+RANK = {"statutory": 0, "doctrinal": 1, "inferred": 2}
+PERSON_CATS = {"natural_person", "role", "person_any"}
+FAMILY = {"L008494": "L001707"}          # decree/rule -> root law, for the laws of the candidates only
+# survey lexicon: surface -> canonical (copied from holders.LEX at commit 5f6601da; read-only reference)
+LEX = {"모든 국민": "국민", "국민": "국민", "재외국민": "재외국민", "누구든지": "누구든지", "누구나": "누구든지", "누구": "누구든지", "모든 사람": "모든 사람",
+       "모든 주민": "주민", "주민": "주민", "개인": "개인", "형사피의자": "형사피의자", "형사피고인": "형사피고인", "피의자": "피의자", "피고인": "피고인", "피고": "피고",
+       "범죄피해자": "범죄피해자", "형사피해자": "형사피해자", "피해자": "피해자", "외국인": "외국인", "근로자": "근로자", "노동자": "노동자", "종업원": "종업원",
+       "사용자": "사용자", "사업주": "사업주", "고용주": "고용주", "국가": "국가", "지방자치단체": "지방자치단체", "정부": "정부", "국가기관": "국가기관",
+       "행정기관": "행정기관", "공공기관": "공공기관", "공무원": "공무원", "법관": "법관", "검사": "검사", "사업자": "사업자", "영업자": "영업자",
+       "소비자": "소비자", "이용자": "이용자"}
+SENSE = {"사용자": "사용자#employer", "피고": "피고#civil", "검사": "검사#prosecutor"}   # default sense of a homonym as a holder
+# anchors by reading: (unit uid, holder surface) -> term ids of that holder in that sentence
+ANCHORS = {
+    ("L010444.A35.P2", "국민"): ["외국에 있는 국민@L010444.A35.P2"],
+    ("L001725.A16.P3", "주민"): ["주민등록 주민인 국민@L001725.A16.P3"],
+    ("L001444.A12.P4", "누구든지"): ["체포ㆍ구속된 사람@L001444.A12"],
+    ("L001444.A12.P5", "누구든지"): ["체포ㆍ구속된 사람@L001444.A12"],
+    ("L001444.A39.P2", "누구든지"): ["병역의무 이행자@L001444.A39.P2"],
+    ("L001444.A21.P4", "피해자"): ["언론ㆍ출판 피해자@L001444.A21.P4"],
+    ("L001707.A7.P4", "국민"): ["미수교국등 국민@L001707.A7.P4"],
+    ("L001427.A2", "국민"): ["국민", "우방국 국민@L001427.A2"],
+    ("L001655.A10.P1", "주민"): ["주민(재외국민 제외)@L001655.A10.P1"],
+    ("L000001.A2", "국민"): ["등록대상 국민@L000001.A2"],
+    ("L000001.A3", "재외국민"): ["재외국민@L000001.A3"],
+}
+
+terms = {r["term_id"]: r for r in csv.DictReader(open(OUT + "/seed_terms.tsv", encoding="utf-8"), delimiter="\t")}
+rels = [json.loads(l) for l in open(OUT + "/seed_relations.jsonl", encoding="utf-8")]
+
+
+# ---------------- known relations as a constraint graph ----------------
+class Graph:
+    def __init__(self):
+        self.parent = {t: t for t in terms}
+        self.eq_ids = defaultdict(list)       # root -> relation ids that merged the class
+        self.sub = defaultdict(list)          # root -> [(root of superset, id, status)]
+        self.dis = defaultdict(list)          # root -> [(root, id, status, mode)]
+        self.ovl = defaultdict(list)
+
+    def find(self, x):
+        while self.parent[x] != x:
+            x = self.parent[x]
+        return x
+
+
+g = Graph()
+eq_edges, sub_edges, dis_edges, ovl_edges = [], [], [], []
+for t in terms.values():                          # alias = equal to its base
+    if t["kind"] == "alias":
+        eq_edges.append((t["term_id"], t["base_term"], "ALIAS:" + t["term_id"], "inferred"))
+    elif t["kind"] == "phrase" and t["base_term"] and not any(
+            r["a"] == t["term_id"] and r["b"] == t["base_term"] and r["status"] in KNOWN and (r["type"] in ("subset", "equal") or r.get("implies") in ("subset", "equal")) for r in rels):
+        sub_edges.append((t["term_id"], t["base_term"], "PHRASE:" + t["term_id"], "inferred"))   # a phrase restricts its base
+    if t["category"] in PERSON_CATS and t["term_id"] != "누구든지":
+        sub_edges.append((t["term_id"], "누구든지", "RULE-TOP", "inferred"))
+for r in rels:
+    if r["status"] not in KNOWN:
+        continue
+    ty = r["type"]
+    imp = r.get("implies")
+    if ty == "equal" or imp == "equal":
+        eq_edges.append((r["a"], r["b"], r["id"], r["status"]))
+    elif ty == "subset" or imp == "subset":
+        sub_edges.append((r["a"], r["b"], r["id"], r["status"]))
+    elif ty == "disjoint":
+        dis_edges.append((r["a"], r["b"], r["id"], r["status"], r.get("mode") or "at_each_time"))
+    elif ty == "overlap":
+        ovl_edges.append((r["a"], r["b"], r["id"], r["status"], r.get("mode") or "at_each_time"))
+EQ = defaultdict(list)                              # undirected equal edges with ids (for explanation paths)
+for a, b, i, s in eq_edges:
+    ra, rb = g.find(a), g.find(b)
+    if ra != rb:
+        g.parent[ra] = rb
+    EQ[a].append((b, i, s)); EQ[b].append((a, i, s))
+for a, b, i, s in sub_edges:
+    g.sub[a].append((b, i, s))
+
+
+def cost(path):
+    """lower is better: weakest status first, then rule-made steps, then length."""
+    return (max((RANK[s] for _, s in path), default=0), sum(1 for i, _ in path if not i.startswith("TR-")), len(path))
+
+
+def best_paths(x, edges_of):
+    out, todo = {x: []}, [x]
+    while todo:
+        cur = todo.pop(0)
+        for y, i, s in edges_of(cur):
+            p = out[cur] + [(i, s)]
+            if y not in out or cost(p) < cost(out[y]):
+                out[y] = p
+                todo.append(y)
+    return out
+
+
+def eq_path(a, b):
+    """ids of the equal edges that join a and b."""
+    return best_paths(a, lambda c: EQ[c]).get(b, [])
+
+
+def ancestors(x):
+    """every term that contains x (x itself, its equals, their supersets): term -> best list of (id, status) to get there."""
+    return best_paths(x, lambda c: EQ[c] + g.sub[c])
+
+
+ANC = {t: ancestors(t) for t in terms}
+SUBSTEP = {(a, b) for a, b, i, s in sub_edges}
+
+
+def is_equal(a, b):
+    return g.find(a) == g.find(b)
+
+
+def derive(a, b):
+    """known relation between two terms: (type as seen from a, [(id,status)], mode) or None. Order: equal, subset, disjoint, overlap;
+    within one type the path with the best cost."""
+    if is_equal(a, b):
+        return "equal", eq_path(a, b), ""
+    if b in ANC[a]:
+        return "subset", ANC[a][b], ""
+    if a in ANC[b]:
+        return "superset", ANC[b][a], ""
+    for kind, edges, lift in (("disjoint", dis_edges, True), ("overlap", ovl_edges, False)):
+        found = []
+        for x, y, i, s, m in edges:
+            for p, q in ((x, y), (y, x)):
+                if lift and p in ANC[a] and q in ANC[b]:
+                    found.append((ANC[a][p] + ANC[b][q] + [(i, s)], m))
+                elif not lift and is_equal(a, p) and is_equal(b, q):
+                    found.append((eq_path(a, p) + eq_path(b, q) + [(i, s)], m))
+        if found:
+            path, m = min(found, key=lambda f: cost(f[0]))
+            return kind, path, m
+    return None
+
+
+def related(x, y):
+    """x equals y, or one contains the other (known relations only)."""
+    return is_equal(x, y) or y in ANC[x] or x in ANC[y]
+
+
+# ---------------- consistency of the known set (prototype of the lane's check) ----------------
+def check():
+    problems = []
+    strict = {(r["a"], r["b"]): r["id"] for r in rels if r["status"] in KNOWN and r["type"] == "subset" and r.get("strict")}
+    for (a, b), i in strict.items():
+        if a in ANC[b]:
+            problems.append(f"strict subset cycle: {i} says {a} < {b}, but {b} is within {a} via {ANC[b][a]}")
+    for x, y, i, s, m in dis_edges:
+        if related(x, y):
+            problems.append(f"disjoint vs subset/equal: {i} ({x} | {y})")
+        for p, q, j, s2, m2 in ovl_edges:
+            if m == m2:
+                for u, v in ((p, q), (q, p)):
+                    if x in ANC[u] and y in ANC[v]:
+                        problems.append(f"disjoint vs overlap: {i} ({x} | {y}, mode '{m}') and {j} ({p} ~ {q}, mode '{m2}')")
+    for p, q, j, s, m in ovl_edges:
+        if related(p, q):
+            problems.append(f"overlap vs subset/equal: {j} ({p} ~ {q})")
+    return problems
+
+
+# ---------------- candidates ----------------
+def lexemes(surface):
+    out, s = [], surface
+    for k in sorted(LEX, key=len, reverse=True):
+        if k in s:
+            out.append(k)
+            s = s.replace(k, " ")
+    return out
+
+
+def resolve(uid, surface, via_foreign=False):
+    law = uid.split(".")[0]
+    root = FAMILY.get(law, law)
+    out = []
+    for lx in lexemes(surface):
+        key = (uid, LEX[lx])
+        if key in ANCHORS:
+            out += ANCHORS[key]
+            continue
+        can = SENSE.get(LEX[lx], LEX[lx])
+        for cand in (f"{can}@{law}", f"{can}@{root}", can):
+            if cand in terms:
+                out.append(cand)
+                break
+        else:
+            out.append("?" + can)
+    seen = []
+    for t in out:
+        if t not in seen:
+            seen.append(t)
+    return seen
+
+
+def within(uid, scope):
+    if scope["type"] == "all":
+        return True
+    if scope["type"] in ("law", "family"):
+        law = uid.split(".")[0]
+        return law == scope["uid"] or FAMILY.get(law) == scope["uid"]
+    return uid == scope["uid"] or uid.startswith(scope["uid"] + ".")
+
+
+OPEN = [r for r in rels if r["status"] in ("disputed", "unknown")]
+
+
+def open_hits(ua, ta, ub, tb):
+    hits = []
+    for r in OPEN:
+        if r["a"] is None or r["b"] is None:
+            continue
+        for (u1, t1, t2) in ((ua, ta, tb), (ub, tb, ta)):
+            for e1, e2 in ((r["a"], r["b"]), (r["b"], r["a"])):
+                if within(u1, r["scope"]) and any(x in terms and is_equal(x, e1) for x in t1) and any(y in terms and related(y, e2) for y in t2):
+                    if not (e1 == r["b"] and r["type"] == "extended_by_treaty"):
+                        hits.append(r["id"])
+    return sorted(set(hits))
+
+
+def judge(ua, sa, ub, sb):
+    ta, tb = resolve(ua, sa), resolve(ub, sb)
+    res = dict(terms_a=" + ".join(ta), terms_b=" + ".join(tb))
+    if any(t.startswith("?") for t in ta + tb):
+        return dict(res, outcome="no_relation", relations="", status="", class_effect="", why="term not in the seed: " + ", ".join(t for t in ta + tb if t.startswith("?")))
+    oh = open_hits(ua, ta, ub, tb)
+    if oh:
+        st = sorted({r["status"] for r in rels if r["id"] in oh})
+        return dict(res, outcome="open_relation", relations="; ".join(oh), status="/".join(st), class_effect="", why="")
+    a_only = [x for x in ta if not any(is_equal(x, y) for y in tb)]
+    b_only = [y for y in tb if not any(is_equal(x, y) for x in ta)]
+    common = [x for x in ta if any(is_equal(x, y) for y in tb)]
+    used, effects, missing = [], [], []
+    if not a_only and not b_only:
+        for x in ta:
+            for y in tb:
+                if is_equal(x, y):
+                    used += eq_path(x, y)
+        effects = ["same_class"]
+    else:
+        if a_only and b_only:
+            pairs, pat = list(product(a_only, b_only)), ""
+        else:
+            pairs, pat = list(product(a_only or b_only, common)), "co_holder:"
+        for x, y in pairs:
+            d = derive(x, y)
+            if not d:
+                missing.append(f"{x} ? {y}")
+                continue
+            ty, ids, mode = d
+            used += ids
+            effects.append(pat + {"subset": "narrower", "superset": "wider", "disjoint": "distinct", "overlap": "overlap", "equal": "same_class"}[ty])
+    if missing:
+        return dict(res, outcome="no_relation", relations="", status="", class_effect="", why="; ".join(missing))
+    worst = max((RANK[s] for _, s in used), default=2)
+    ids = []
+    for i, _ in used:
+        if i not in ids:
+            ids.append(i)
+    return dict(res, outcome="explained_by_relation", relations="; ".join(ids), status={0: "statutory", 1: "doctrinal", 2: "inferred"}[worst],
+                class_effect=" ".join(sorted(set(effects))), why="")
+
+
+if __name__ == "__main__":
+    probs = check()
+    print("consistency problems:", len(probs))
+    for p in probs:
+        print("  ", p)
+    verdict = {}
+    for p in JUDGED:
+        for r in csv.DictReader(open(p, encoding="utf-8"), delimiter="\t"):
+            verdict[r["key"]] = (r["verdict"], p.split("/")[-2][-12:])
+    rows = list(csv.DictReader(open(CAND, encoding="utf-8"), delimiter="\t"))
+    out = []
+    for r in rows:
+        j = judge(r["uid_a"], r["holder_a"], r["uid_b"], r["holder_b"])
+        key = f"{r['uid_a']}|{r['uid_b']}"
+        v = verdict.get(key, ("", ""))
+        out.append(dict(rank=r["rank"], score=r["score"], key=key, law=r["law_title"], force=r["force"], scope=r["scope"], holder_a=r["holder_a"], holder_b=r["holder_b"],
+                        survey_tag=r["tag"], judged=v[0], judged_in=v[1], **j))
+    cols = ["rank", "score", "key", "law", "force", "scope", "holder_a", "holder_b", "survey_tag", "judged", "judged_in", "terms_a", "terms_b", "outcome", "status",
+            "class_effect", "relations", "why"]
+    with open(OUT + "/candidates_tagged.tsv", "w", encoding="utf-8", newline="") as fh:
+        w = csv.DictWriter(fh, cols, delimiter="\t", lineterminator="\n")
+        w.writeheader()
+        w.writerows(out)
+    print(Counter((o["outcome"], o["status"]) for o in out))
+    print("by judged:", Counter((o["judged"] or "unjudged", o["outcome"], o["status"]) for o in out))
+    print("by force:", Counter((o["force"], o["outcome"]) for o in out))
+    print("class_effect:", Counter(o["class_effect"] for o in out if o["outcome"] == "explained_by_relation"))
+    use = Counter()
+    for o in out:
+        for i in filter(None, o["relations"].split("; ")):
+            use[i] += 1
+    print("relations used:", len(use), use.most_common(12))
+    inferred_rel = {r["id"] for r in rels if r["status"] == "inferred"} | {i for i in use if not i.startswith("TR-")}
+    print("distinct inferred relations/rules behind explained(inferred):", len({i for o in out if o["outcome"] == "explained_by_relation" and o["status"] == "inferred" for i in o["relations"].split("; ") if i in inferred_rel}))
+    for o in out:
+        print(o["rank"], o["law"][:12], "|", o["holder_a"], "~", o["holder_b"], "|", o["terms_a"], "~", o["terms_b"], "|", o["outcome"], o["status"], o["class_effect"], o["relations"], o["why"], "| judged:", o["judged"])
+    # mechanical pass over low_priority.tsv (lexeme level, not read)
+    low = list(csv.DictReader(open(LOW, encoding="utf-8"), delimiter="\t"))
+    lc = Counter()
+    for r in low:
+        j = judge(r["uid_a"], r["holder_a"], r["uid_b"], r["holder_b"])
+        lc[(r["low_reason"], j["outcome"], j["status"])] += 1
+    print("low_priority (mechanical):", sorted(lc.items()))
+    json.dump({"candidates": dict(Counter(o["outcome"] + ("/" + o["status"] if o["status"] else "") for o in out)),
+               "low_priority_mechanical": {"|".join(k): v for k, v in sorted(lc.items())}, "consistency_problems": probs,
+               "relations_used": dict(use)}, open(OUT + "/effect_counts.json", "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+
+def selftest():
+    """the consistency check must see an injected strict cycle and an injected disjoint-vs-subset conflict."""
+    global ANC
+    base = len(check())
+    sub_edges.append(("사람", "국민", "TEST-1", "inferred")); g.sub["사람"].append(("국민", "TEST-1", "inferred"))
+    ANC = {t: ancestors(t) for t in terms}
+    cyc = [p for p in check() if "cycle" in p]
+    g.sub["사람"].pop(); sub_edges.pop()
+    dis_edges.append(("재외국민@L010444", "국민", "TEST-2", "inferred", "at_each_time"))
+    ANC = {t: ancestors(t) for t in terms}
+    dis = [p for p in check() if "TEST-2" in p]
+    dis_edges.pop()
+    ANC = {t: ancestors(t) for t in terms}
+    assert base == 0 and cyc and dis and len(check()) == 0, (base, cyc, dis)
+    return {"baseline_problems": base, "injected_cycle_found": len(cyc), "injected_disjoint_conflict_found": len(dis)}
+
+
+if __name__ == "__main__" and "--selftest" in sys.argv:
+    print("selftest:", selftest())

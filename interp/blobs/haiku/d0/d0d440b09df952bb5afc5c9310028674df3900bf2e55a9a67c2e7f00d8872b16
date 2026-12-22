@@ -1,0 +1,1328 @@
+{
+ "law": "L012521",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "미수범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A25",
+   "gloss": "x 는 실행에 착수하여 결과가 발생하지 아니한 범죄"
+  },
+  {
+   "name": "처벌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A10",
+   "gloss": "x 는 처벌 대상이다"
+  },
+  {
+   "name": "미수범8",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012521.A10",
+   "params": [
+    "x"
+   ],
+   "def": "∃ i. 미수범(x) ∧ 보험사기죄(i)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "보험계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약"
+  },
+  {
+   "name": "보험자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험자"
+  },
+  {
+   "name": "보험계약자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험계약자"
+  },
+  {
+   "name": "피보험자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A639",
+   "gloss": "x 는 보험계약 y 의 피보험자"
+  },
+  {
+   "name": "보험금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험금"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A4",
+   "gloss": "x 가 사건 e 로 대상을 금융위원회에 보고한다"
+  },
+  {
+   "name": "의심근거",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L012521.A4",
+   "phrase": "합당한 근거",
+   "gloss": "x 가 보험계약자등 y 의 행위를 보험사기행위로 의심할 만한 합당한 근거"
+  },
+  {
+   "name": "보험계약자등",
+   "arity": 2,
+   "kind": "def",
+   "src": "L012521.A4",
+   "params": [
+    "y",
+    "p"
+   ],
+   "def": "보험계약자(y,p) ∨ 피보험자(y,p) ∨ 보험금취득자(y,p) ∨ 이해관계자(y,p)",
+   "gloss": "y 는 보험계약 p 의 보험계약자등"
+  },
+  {
+   "name": "보험금취득자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A4",
+   "gloss": "y 는 보험계약 p 의 보험금을 취득할 자"
+  },
+  {
+   "name": "이해관계자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A4",
+   "gloss": "y 는 보험계약 p 또는 보험금 지급에 관하여 이해관계가 있는 자"
+  },
+  {
+   "name": "보험사기행위의심",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L012521.A4",
+   "phrase": "보험사기행위로 의심할 만한",
+   "gloss": "y 의 행위 c 가 보험사기행위로 의심된다"
+  },
+  {
+   "name": "금융위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A4",
+   "gloss": "x 는 금융위원회"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "보험사고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A644",
+   "gloss": "x 는 보험계약 y 의 보험사고"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 수사기관 (검사·사법경찰관리)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A234",
+   "gloss": "x 는 고발"
+  },
+  {
+   "name": "보험사기행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A2.I1",
+   "gloss": "x 는 보험자를 기망하여 보험금을 청구하는 행위"
+  },
+  {
+   "name": "조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A6.P1",
+   "gloss": "x 는 그 밖에 필요한 조치"
+  },
+  {
+   "name": "송부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A6.P2",
+   "gloss": "x 는 보험사고 관련 자료를 수사기관에 송부하는 행위"
+  },
+  {
+   "name": "자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A6.P2",
+   "gloss": "x 는 보험사고 y 와 관련된 자료"
+  },
+  {
+   "name": "고발등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A6.P1",
+   "gloss": "사건 e 는 관할 수사기관에 대한 고발 또는 수사의뢰"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "자료제공요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A5_3.P1",
+   "gloss": "x 는 보험사기행위 조사에 필요한 자료의 제공 요청"
+  },
+  {
+   "name": "요청가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5_3.P1",
+   "gloss": "x 가 y 를 상대로 자료 제공을 요청할 수 있음"
+  },
+  {
+   "name": "조사대상행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A5_3.P2",
+   "gloss": "x 는 제5조의2 를 위반하는 행위"
+  },
+  {
+   "name": "정보통신서비스제공자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000030.A2.P1.I3",
+   "src": "L012521.A5_3.P2",
+   "gloss": "x 는 정보통신서비스 제공자"
+  },
+  {
+   "name": "자료제출요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A5_3.P2",
+   "gloss": "x 는 필요한 자료의 제출 요청"
+  },
+  {
+   "name": "요청응답의무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A5_3.P3",
+   "gloss": "x 는 제1항 및 제2항에 따른 요청을 받은 자"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L012521.A5_3.P3",
+   "gloss": "x 는 요청을 따르지 않을 정당한 사유가 있음"
+  },
+  {
+   "name": "목적외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5_3.P4",
+   "gloss": "사건 e 는 제공·제출받은 자료 k 를 목적 외로 사용함"
+  },
+  {
+   "name": "심의시정요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5_3.P5",
+   "gloss": "사건 e 는 방송미디어통신심의위원회에 심의 및 시정요구를 요청함"
+  },
+  {
+   "name": "위반행위발견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A5_3.P5",
+   "gloss": "x 는 제5조의2 위반 행위를 발견함"
+  },
+  {
+   "name": "자료범위",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "요청 가능한 자료의 종류 및 범위",
+   "src": "L012521.A5_3.P1",
+   "gloss": "요청 가능한 자료의 종류 및 범위"
+  },
+  {
+   "name": "알선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5_2",
+   "gloss": "사건 e 는 개체 x 가 행위 y 를 알선하는 행위"
+  },
+  {
+   "name": "권한위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012521.A13",
+   "gloss": "x 가 사건 e 로 권한 c 를 y 에게 위탁"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012521.A13",
+   "phrase": "필요한 경우",
+   "gloss": "위탁이 필요한 경우인지 판단"
+  },
+  {
+   "name": "일부권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A13",
+   "gloss": "c 는 이 법에 따른 권한의 일부"
+  },
+  {
+   "name": "금융감독원원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A13",
+   "gloss": "y 는 금융감독원의 원장"
+  },
+  {
+   "name": "위탁방식",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L012521.A13",
+   "instrument": "대통령령",
+   "what": "권한 위탁의 방법과 기준"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A1",
+   "gloss": "x 는 법의 목적이 y 임"
+  },
+  {
+   "name": "보호대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A1",
+   "gloss": "x 는 y 의 권익 보호 대상 (보험계약자·피보험자·이해관계인)"
+  },
+  {
+   "name": "복리증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A1",
+   "gloss": "x 는 국민의 복리증진 목적 상태"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "우선적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A3",
+   "gloss": "a 는 b 에 우선하여 적용되는 관계 (조사ㆍ방지 및 처벌 사안에 대해 이 법이 다른 법률에 우선)"
+  },
+  {
+   "name": "보험사기행위사안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A3",
+   "gloss": "x 는 보험사기행위의 조사ㆍ방지 또는 보험사기행위자의 처벌에 관한 사안"
+  },
+  {
+   "name": "다른법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A3",
+   "gloss": "x 는 이 법이 아닌 다른 법률"
+  },
+  {
+   "name": "이법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A3",
+   "gloss": "x 는 보험사기방지 특별법"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "상습",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A9",
+   "gloss": "x 는 상습으로 범한 행위 (반복성)"
+  },
+  {
+   "name": "보험사기죄",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "c"
+   ],
+   "def": "∃ x. 제8조위반(c,x)",
+   "src": "L012521.A8",
+   "gloss": "c 는 제8조의 죄"
+  },
+  {
+   "name": "제8조위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A8",
+   "gloss": "c 는 사건 x 가 제8조의 죄를 범한 것"
+  },
+  {
+   "name": "가중형",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A9",
+   "gloss": "c 의 형이 가중됨 (기본 형의 2분의 1까지)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "제11조위반처벌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A16",
+   "gloss": "x 는 보험사기방지 특별법 제11조를 위반하여 처벌받은 사람이다"
+  },
+  {
+   "name": "특경법14조준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A16",
+   "gloss": "x 에 대하여 특정경제범죄 가중처벌 등에 관한 법률 제14조를 준용한다"
+  },
+  {
+   "name": "보험사고조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5.P1",
+   "gloss": "x 가 사건 e 에서 보험사고 y 를 조사한다"
+  },
+  {
+   "name": "개인정보침해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5.P1",
+   "gloss": "사건 e 가 보험계약자등 y 의 개인정보를 침해하는 행위이다"
+  },
+  {
+   "name": "보험금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5.P2",
+   "gloss": "사건 e 가 보험계약 y 의 보험금을 지급하는 행위이다"
+  },
+  {
+   "name": "사유",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보험금 지급을 지체·거절·삭감할 수 있는 정당한 사유",
+   "src": "L012521.A5.P2"
+  },
+  {
+   "name": "지체거절삭감",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5.P2",
+   "gloss": "사건 e 가 보험계약 y 의 보험금 지급을 지체·거절하거나 삭감하는 행위이다"
+  },
+  {
+   "name": "이유보험사고조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5.P2",
+   "gloss": "사건 e 가 보험사고 조사를 이유로 한 것이다"
+  },
+  {
+   "name": "입원적정성심사의뢰",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A7.P1",
+   "gloss": "e 는 수사기관 x 가 개체 y(보험계약자등의 입원)에 대해 입원적정성 심사를 건강보험심사평가원에 의뢰하는 사건"
+  },
+  {
+   "name": "보험사기행위수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A7.P1",
+   "gloss": "x 는 보험사기행위 수사"
+  },
+  {
+   "name": "입원적정성필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A7.P1",
+   "gloss": "y 는 입원적정성 심사가 필요하다고 판단되는 입원"
+  },
+  {
+   "name": "판단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A7.P1",
+   "gloss": "사건 a 는 입원적정성 심사 필요성에 대한 판단"
+  },
+  {
+   "name": "입원적정성심사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A7.P2",
+   "gloss": "e 는 건강보험심사평가원 x 가 입원 y 의 적정성을 심사하는 사건"
+  },
+  {
+   "name": "의뢰받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A7.P2",
+   "gloss": "건강보험심사평가원이 제1항에 따른 의뢰를 받은 사건 x"
+  },
+  {
+   "name": "심사결과통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A7.P2",
+   "gloss": "e 는 건강보험심사평가원이 심사 결과 c 를 수사기관에 통보하는 사건"
+  },
+  {
+   "name": "체계적심사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A7.P3",
+   "gloss": "x 는 입원적정성에 대한 체계적인 심사 목적의 상태"
+  },
+  {
+   "name": "심사기준",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L012521.A7.P3",
+   "instrument": "대통령령",
+   "what": "입원적정성 체계적 심사를 위한 기준 마련 (e 는 기준 g 를 마련하는 사건)"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012521.A7.P3",
+   "instrument": "대통령령",
+   "what": "심사 기준의 내용과 방식"
+  },
+  {
+   "name": "사전협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A7.P3",
+   "gloss": "e 는 건강보험심사평가원이 대통령령으로 정하는 자 y 와 사전에 협의하는 사건"
+  },
+  {
+   "name": "대통령령정자",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012521.A7.P3",
+   "instrument": "대통령령",
+   "what": "수사기관 등 협의 대상자"
+  },
+  {
+   "name": "이경우",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A7.P3",
+   "gloss": "e 는 체계적 심사 기준 마련의 경우 (사건)"
+  },
+  {
+   "name": "보험금지급지체",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5.P2",
+   "gloss": "x 가 사건 e 에서 보험금 지급을 지체하거나 거절하거나 삭감하여 지급함"
+  },
+  {
+   "name": "자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A5_3.P3",
+   "gloss": "x 가 개체 i 에 관한 자료를 제출함"
+  },
+  {
+   "name": "정당사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012521.A5_3.P3",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "보험회사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012521.A2.I2",
+   "params": [
+    "x"
+   ],
+   "def": "∃ b. 보험업(b) ∧ 허가받음(x,b) ∧ 경영(x,b)"
+  },
+  {
+   "name": "보험업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L012521.A2.I2",
+   "see": "보험업법 제4조"
+  },
+  {
+   "name": "허가받음",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L012521.A2.I2",
+   "see": "보험업법 제4조"
+  },
+  {
+   "name": "경영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A2.I2",
+   "gloss": "x 가 보험업 y 를 경영함"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A15.P1",
+   "gloss": "x 는 1천만원 이하의 과태료 처분 대상"
+  },
+  {
+   "name": "과태료징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A15.P2",
+   "gloss": "기관 x 가 과태료 y 를 부과ㆍ징수함"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012521.A15.P2",
+   "instrument": "대통령령",
+   "what": "과태료 부과ㆍ징수 방법"
+  },
+  {
+   "name": "조사업무종사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A12",
+   "gloss": "x 는 보험사기행위 조사업무에 종사하는 자 또는 종사하였던 자"
+  },
+  {
+   "name": "직무정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A12",
+   "gloss": "c 는 사건 k 로 조사업무 수행 중 취득한 정보 또는 자료"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A12",
+   "gloss": "x 가 사건 k 를 직무로 수행함"
+  },
+  {
+   "name": "제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A12",
+   "gloss": "e 는 타인에게 제공하는 행위"
+  },
+  {
+   "name": "누설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A12",
+   "gloss": "e 는 타인에게 누설하는 행위"
+  },
+  {
+   "name": "타인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A12",
+   "gloss": "x 는 자료를 제공·누설받는 타인"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "정보자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A12",
+   "gloss": "x 는 직무수행 중 취득한 정보나 자료"
+  },
+  {
+   "name": "제공누설",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012521.A14",
+   "gloss": "사건 e 로 자료 i 를 타인 y 에게 제공 또는 누설함"
+  },
+  {
+   "name": "보험료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험료"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "자동차보험사기피해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A7_2",
+   "gloss": "c 는 보험사고 k 와 관련된 보험사기행위로 자동차보험의 보험료가 부당하게 할증된 사실"
+  },
+  {
+   "name": "피해사실확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A7_2",
+   "gloss": "사건 a 로 x 가 자동차보험사기피해 c 를 확인함"
+  },
+  {
+   "name": "자동차보험계약",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L012521.A7_2",
+   "see": "보험업법 L001532.A4.P1.I2.S3",
+   "gloss": "x 는 자동차보험 계약"
+  },
+  {
+   "name": "고지대상자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012521.A7_2",
+   "gloss": "y 는 보험계약 k 의 보험계약자 또는 피보험자"
+  },
+  {
+   "name": "후속처리절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012521.A7_2",
+   "gloss": "x 는 보험사기 피해 후속 처리절차"
+  },
+  {
+   "name": "고지방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012521.A7_2",
+   "instrument": "대통령령",
+   "what": "고지의 방법·절차"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "미수범8(x)",
+   "act": "처벌(x)",
+   "tgt": "미수범",
+   "tgt_class": "person",
+   "obj": "보험사기죄",
+   "obj_class": "act",
+   "note": "제8조 및 제9조의 미수범. 원문은 '제8조 및 제9조의 미수범은 처벌한다'로 미수범 처벌 선언이며, 정의어 미수범은 L001692.A25 와 달리 이 법에서 제8조·제9조에 한정된다",
+   "id": "A10.N1",
+   "src": "L012521.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c",
+    "p"
+   ],
+   "subject": "보험회사(x)",
+   "cond": "보험계약(p) ∧ 보험계약자등(y,p) ∧ 행위(c) ∧ 행위자(c,y) ∧ 의심근거(x,c)",
+   "act": "∃ b. 금융위원회(b) ∧ 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,c)",
+   "tgt": "보험계약자등의 행위",
+   "tgt_class": "act",
+   "obj": "보험사기행위",
+   "obj_class": "act",
+   "note": "보고 대상 행위 c 는 보험사기행위로 의심되는 행위이며, 보험사기행위 정의는 L012521.A2.I1 참조",
+   "id": "A4.N1",
+   "src": "L012521.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "금융위원회(x) ∨ 금융감독원(x) ∨ 보험회사(x)",
+   "cond": "보험계약자등(i) ∧ 의심근거(x,i)",
+   "act": "∃ e. 고발등(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "수사기관 고발 또는 수사의뢰",
+   "tgt_class": "proceeding",
+   "obj": "보험사기행위",
+   "obj_class": "act",
+   "note": "'그 밖의 필요한 조치' 선택적 대안 포함, 1 항 전체를 하나의 의무로 옮김",
+   "id": "A6.N1",
+   "src": "L012521.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "금융위원회(x) ∨ 금융감독원(x) ∨ 보험회사(x)",
+   "cond": "∃ e0. 고발등(e0) ∧ 행위자(e0,x) ∧ 대상(e0,k)",
+   "act": "∃ e. 송부(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "보험사고 관련 자료",
+   "tgt_class": "record",
+   "obj": "보험사고",
+   "obj_class": "act",
+   "id": "A6.N2",
+   "src": "L012521.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "보험사기행위조사(e) ∧ 행위자(e,x) ∧ 필요자료(e) ∧ 관계기관(y) ∨ 보험회사(y) ∨ 대통령령기관단체(y)",
+   "act": "∃ c. 자료제공요청(c) ∧ 행위자(c,x) ∧ 상대방(c,y)",
+   "tgt": "자료 제공",
+   "tgt_class": "record",
+   "obj": "보험사기행위 조사",
+   "obj_class": "proceeding",
+   "id": "A5_3.N1",
+   "src": "L012521.A5_3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "조사대상행위(i) ∧ 정보통신서비스제공자(y)",
+   "act": "∃ c. 자료제출요청(c) ∧ 행위자(c,x) ∧ 상대방(c,y)",
+   "tgt": "필요한 자료 제출",
+   "tgt_class": "record",
+   "obj": "정보통신서비스 제공자",
+   "obj_class": "body",
+   "id": "A5_3.N3",
+   "src": "L012521.A5_3.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "y"
+   ],
+   "subject": "요청응답의무자(y)",
+   "cond": "¬ 정당한사유(y)",
+   "act": "∃ c. 자료제공요청(c) ∧ 상대방(c,y)",
+   "tgt": "요청에 따름",
+   "tgt_class": "act",
+   "obj": "자료 제공·제출 요청",
+   "obj_class": "proceeding",
+   "id": "A5_3.N5",
+   "src": "L012521.A5_3.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "자료(k) ∧ 행위자(k,x)",
+   "act": "∃ e. 목적외사용(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "제공·제출받은 자료",
+   "tgt_class": "record",
+   "obj": "자료 제공·제출",
+   "obj_class": "proceeding",
+   "id": "A5_3.N6",
+   "src": "L012521.A5_3.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "위반행위발견(e) ∧ 행위자(e,x)",
+   "act": "∃ c. 심의시정요청(c) ∧ 행위자(c,x)",
+   "tgt": "심의 및 시정요구",
+   "tgt_class": "measure",
+   "obj": "방송미디어통신심의위원회",
+   "obj_class": "body",
+   "id": "A5_3.N7",
+   "src": "L012521.A5_3.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "⊤",
+   "act": "∃ y. 보험사기행위(y) ∧ (알선(e,y) ∨ 유인(e,y) ∨ 권유(e,y) ∨ 광고(e,y)) ∧ 행위자(e,x)",
+   "tgt": "보험사기행위의 알선·유인·권유·광고",
+   "tgt_class": "act",
+   "obj": "보험사기행위",
+   "obj_class": "act",
+   "id": "A5_2.N1",
+   "src": "L012521.A5_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "필요(x) ∧ 일부권한(c) ∧ 금융감독원원장(y)",
+   "act": "∃ e. 권한위탁(e,x,y) ∧ 내용(e,c) ∧ 상대방(e,y) ∧ 행위자(e,x)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "위탁 방식은 대통령령에 위임됨(위탁방식)",
+   "id": "A13.N1",
+   "src": "L012521.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x,보험사기행위조사방지처벌) ∧ 보호대상(x,보험계약자) ∧ 보호대상(x,피보험자) ∧ 복리증진(x)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언 조항; 규범적 의무 아님",
+   "id": "A1.N1",
+   "src": "L012521.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "a",
+    "l"
+   ],
+   "subject": "⊤",
+   "cond": "보험사기행위사안(a) ∧ 다른법률(l)",
+   "act": "우선적용(이법,l) ∧ 적용(이법,a)",
+   "tgt": "다른 법률",
+   "tgt_class": "rule",
+   "obj": "보험사기행위사안",
+   "obj_class": "act",
+   "note": "주체는 '보험사기행위의 조사ㆍ방지 및 보험사기행위자의 처벌에 관하여'로 보험사기행위사안 개체 a 에 결속",
+   "id": "A3.N1",
+   "src": "L012521.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "상습(x) ∧ 제8조위반(c,x)",
+   "cond": "⊤",
+   "act": "가중형(c,x)",
+   "tgt": "그 죄에 정한 형",
+   "tgt_class": "measure",
+   "obj": "형",
+   "obj_class": "measure",
+   "note": "수량 2분의 1 은 cap 으로 표현 불가 — 원문 '2분의 1까지' 는 가중 상한, 별도 open_texture 권장",
+   "id": "A9.N1",
+   "src": "L012521.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "제11조위반처벌(x)",
+   "cond": "제11조위반처벌(x)",
+   "act": "특경법14조준용(x)",
+   "tgt": "특정경제범죄 가중처벌 등에 관한 법률 제14조",
+   "tgt_class": "rule",
+   "obj": "특정경제범죄 가중처벌 등에 관한 법률 제14조",
+   "obj_class": "rule",
+   "note": "준용 대상 조문의 필요한 읽기 변경은 원문에 명시되지 않음 (mutatis 규칙판정)",
+   "id": "A16.N1",
+   "src": "L012521.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "보험회사(x)",
+   "cond": "보험사고(i) ∧ 보험사고조사(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ e2 y. 개인정보침해(e2,y) ∧ 행위자(e2,x) ∧ 대상(e2,y)",
+   "tgt": "개인정보",
+   "tgt_class": "personal_data",
+   "obj": "개인정보",
+   "obj_class": "personal_data",
+   "note": "노력의무; 침해하지 않도록 노력하여야 함",
+   "id": "A5.N1",
+   "src": "L012521.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "보험회사(x)",
+   "cond": "보험계약(y) ∧ 지체거절삭감(e,y) ∧ 행위자(e,x) ∧ 이유보험사고조사(e,y) ∧ ¬ 사유(e)",
+   "act": "⊥",
+   "tgt": "보험금",
+   "tgt_class": "money",
+   "obj": "보험금",
+   "obj_class": "money",
+   "note": "금지; 대통령령 사유 없이 보험사고 조사를 이유로 지급 지체·거절·삭감 금지",
+   "id": "A5.N2",
+   "src": "L012521.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "수사기관(x)",
+   "cond": "보험사기행위수사(x) ∧ 입원적정성필요(y) ∧ 판단(a) ∧ 행위자(a,x) ∧ 대상(a,y)",
+   "act": "∃ e. 입원적정성심사의뢰(e,y) ∧ 행위자(e,x) ∧ 상대방(e,건강보험심사평가원)",
+   "tgt": "입원적정성 심사 의뢰",
+   "tgt_class": "proceeding",
+   "obj": "입원적정성",
+   "obj_class": "proceeding",
+   "id": "A7.N1",
+   "src": "L012521.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e0"
+   ],
+   "subject": "건강보험심사평가원(x)",
+   "cond": "의뢰받음(e0) ∧ 행위자(e0,x) ∧ 대상(e0,y)",
+   "act": "∃ e c. 입원적정성심사(e,y) ∧ 행위자(e,x) ∧ 심사결과통보(e,c) ∧ 상대방(e,수사기관)",
+   "tgt": "심사 결과",
+   "tgt_class": "record",
+   "obj": "입원적정성",
+   "obj_class": "proceeding",
+   "id": "A7.N2",
+   "src": "L012521.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "건강보험심사평가원(x)",
+   "cond": "체계적심사(x) ∧ 대통령령정함(g)",
+   "act": "∃ e. 심사기준(e,g) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "tgt": "심사 기준",
+   "tgt_class": "record",
+   "obj": "입원적정성",
+   "obj_class": "proceeding",
+   "id": "A7.N3",
+   "src": "L012521.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e0"
+   ],
+   "subject": "건강보험심사평가원(x)",
+   "cond": "이경우(e0) ∧ 행위자(e0,x) ∧ 대통령령정자(y)",
+   "act": "∃ e. 사전협의(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "대통령령으로 정하는 자",
+   "tgt_class": "body",
+   "obj": "입원적정성",
+   "obj_class": "proceeding",
+   "id": "A7.N4",
+   "src": "L012521.A7.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "과태료(f)",
+   "act": "과태료징수(x,f) ∧ 대통령령위임(f)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "대통령령으로 정하는 바에 따라 금융위원회가 부과ㆍ징수",
+   "id": "A15.N3",
+   "src": "L012521.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "k",
+    "e"
+   ],
+   "subject": "조사업무종사(x) ∧ 직무정보(c,k) ∧ 직무수행(x,k)",
+   "cond": "직무정보(c,k) ∧ 직무수행(x,k)",
+   "act": "∃ y. 타인(y) ∧ (제공(e) ∨ 누설(e)) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "직무정보 또는 자료",
+   "tgt_class": "record",
+   "obj": "직무정보",
+   "obj_class": "record",
+   "note": "제공·누설 금지; 목적 외 사용은 같은 슬롯 안에서 분리 표현",
+   "id": "A12.N1",
+   "src": "L012521.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a",
+    "y",
+    "e"
+   ],
+   "subject": "보험회사(x)",
+   "cond": "자동차보험계약(k) ∧ 자동차보험사기피해(c,k) ∧ 피해사실확인(a,c) ∧ 행위자(a,x) ∧ 고지대상자(y,k)",
+   "act": "∃ e c. 고지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 후속처리절차(c) ∧ 고지방식(e)",
+   "tgt": "보험사기 피해사실 및 후속 처리절차",
+   "tgt_class": "record",
+   "obj": "보험사기 피해사실",
+   "obj_class": "record",
+   "note": "고지 술어 'Sym 행위' 로 처리; 피해사실 확인 전제는 cond 에 포함",
+   "id": "A7_2.N1",
+   "src": "L012521.A7_2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A15.P1.I1",
+   "src": "L012521",
+   "sort": "과태료",
+   "imposer": "금융위원회",
+   "mandatory": true,
+   "subject": "∃ b. 보험회사(x) ∧ 보험업(b)",
+   "trigger": "@breach[A5.P2](x,i,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A15.P1.I2",
+   "src": "L012521",
+   "sort": "과태료",
+   "imposer": "금융위원회",
+   "mandatory": true,
+   "subject": "정보통신서비스제공자(x)",
+   "trigger": "¬정당사유(x) ∧ @breach[A5_3.P3](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A14.N1",
+   "src": "L012521.A14",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ x. 사람(x)",
+   "trigger": "@breach[A12.N1](x,i,y,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

@@ -1,0 +1,1233 @@
+{
+ "law": "L001583",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "신고의무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A16.P1",
+   "gloss": "x 는 국제조세조정에 관한 법률 제53조제1항의 계좌신고의무자"
+  },
+  {
+   "name": "신고기한내미신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A16.P1",
+   "gloss": "x 가 사건 k 의 금액을 신고기한 내에 신고하지 아니하였다"
+  },
+  {
+   "name": "과소신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A16.P1",
+   "gloss": "x 가 사건 k 의 금액을 과소 신고하였다"
+  },
+  {
+   "name": "신고위반금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A16.P1",
+   "gloss": "금액 m 은 사건 k 의 신고의무 위반금액이다"
+  },
+  {
+   "name": "신고위반금액초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A16.P1",
+   "gloss": "사건 k 의 신고의무 위반금액이 50억원을 초과한다"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001583.A16.P1",
+   "phrase": "정당한 사유가 있는 경우"
+  },
+  {
+   "name": "병과가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A16.P2",
+   "gloss": "법원 x 는 죄 k 에 대해 징역형과 벌금형을 병과할 수 있다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "범칙행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A18",
+   "gloss": "x 는 이 법에서 규정하는 범칙행위"
+  },
+  {
+   "name": "양벌대상행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A18",
+   "gloss": "x 는 사람 y 가 법인·개인의 업무에 관하여 한 범칙행위"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A18",
+   "gloss": "행위 x 가 법인·개인 y 의 업무에 관한 것"
+  },
+  {
+   "name": "주의감독이행",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001583.A18",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "gloss": "x 가 y 의 위반 방지를 위해 상당한 주의와 감독을 게을리하지 아니함"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "세법",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001583",
+   "gloss": "x 는 세법 (세법의 정의는 참조 법령에 따름)",
+   "see": "세법"
+  },
+  {
+   "name": "세법위반자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A1",
+   "gloss": "x 는 세법을 위반한 자"
+  },
+  {
+   "name": "형벌사항규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A1",
+   "gloss": "x 는 세법 위반자에 대한 형벌에 관한 사항을 규정하는 법령"
+  },
+  {
+   "name": "세법실효성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A1",
+   "gloss": "x 는 세법의 실효성"
+  },
+  {
+   "name": "납세의식",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A1",
+   "gloss": "x 는 국민의 건전한 납세의식"
+  },
+  {
+   "name": "조세",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001583.A2",
+   "params": [
+    "x"
+   ],
+   "def": "국세(x) ∧ ¬ 관세(x)",
+   "gloss": "x 는 이 법에서 말하는 조세, 즉 관세를 제외한 국세"
+  },
+  {
+   "name": "국세",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001583.A2",
+   "see": "국세기본법",
+   "gloss": "국세 (다른 법령 정의어)"
+  },
+  {
+   "name": "관세",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001583.A2",
+   "see": "관세법",
+   "gloss": "관세 (다른 법령 정의어)"
+  },
+  {
+   "name": "면세유구입카드부정발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A4_2",
+   "gloss": "x 가 사건 e 에서 거짓이나 그 밖의 부정한 방법으로 면세유류 구입카드등을 발급하게 한 행위(조특법 106조의2 제11항 제1호 행위)"
+  },
+  {
+   "name": "처벌",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A4_2",
+   "gloss": "사건 e 에서 x 에 대해 징역·벌금 형이 선고되는 처분"
+  },
+  {
+   "name": "사건행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A4_2",
+   "gloss": "x 가 행한 면세유구입카드부정발급 행위 사건 e 의 행위자 역할 보조 술어"
+  },
+  {
+   "name": "압수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 압수"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 를 사실상 지배한다"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "승낙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A528",
+   "gloss": "x 는 청약에 대한 승낙"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "압수물",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A129",
+   "gloss": "x 는 사건 y 의 압수물"
+  },
+  {
+   "name": "면탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A7.P1",
+   "gloss": "x 가 체납처분 집행 y 를 면탈한다"
+  },
+  {
+   "name": "체납처분집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A7.P1",
+   "gloss": "x 는 체납처분의 집행"
+  },
+  {
+   "name": "은닉탈루",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A7.P1",
+   "gloss": "x 가 재산 y 를 은닉ㆍ탈루한다"
+  },
+  {
+   "name": "납세의무자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001583.A7.P1",
+   "see": "국세기본법 L001586.A2.I9",
+   "gloss": "x 는 국세를 납부할 의무가 있는 자"
+  },
+  {
+   "name": "재산점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A7.P1",
+   "gloss": "x 가 재산 y 를 점유한다"
+  },
+  {
+   "name": "거짓계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A7.P1",
+   "gloss": "c 는 거짓 계약이다"
+  },
+  {
+   "name": "체납처분면탈목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A7.P1",
+   "gloss": "x 가 행위 e 를 체납처분 면탈 목적으로 한다"
+  },
+  {
+   "name": "압수물보관자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A7.P2",
+   "gloss": "x 는 형사소송법 제130조제1항 압수물건의 보관자"
+  },
+  {
+   "name": "압류물보관자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A7.P2",
+   "gloss": "x 는 국세징수법 제49조제1항 압류물건의 보관자"
+  },
+  {
+   "name": "보관물",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A7.P2",
+   "gloss": "x 가 보관하는 물건 i"
+  },
+  {
+   "name": "손괴소비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A7.P2",
+   "gloss": "x 가 물건 i 를 손괴 또는 소비한다"
+  },
+  {
+   "name": "방조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A7.P3",
+   "gloss": "x 가 행위 e 를 방조한다"
+  },
+  {
+   "name": "사정인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A7.P3",
+   "gloss": "x 가 제1항ㆍ제2항 사정을 알고 있다"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "근로장려금신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A14.P1",
+   "gloss": "x 는 타인이 거짓으로 신청할 수 있도록 하는 근로장려금 신청 행위(사건) 자체"
+  },
+  {
+   "name": "근로제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A14.P1",
+   "gloss": "사건 e 에서 개체 y 가 근로를 제공한 행위가 있었음"
+  },
+  {
+   "name": "원천징수영수증기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A14.P1.I1",
+   "gloss": "사건 e 에서 원천징수영수증을 거짓으로 기재한 행위"
+  },
+  {
+   "name": "지급명세서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A14.P1.I2",
+   "gloss": "사건 e 에서 지급명세서를 거짓으로 기재하여 세무서에 제출한 행위"
+  },
+  {
+   "name": "알선중개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A14.P2",
+   "gloss": "사건 e 에서 제1항 행위를 알선하거나 중개한 행위"
+  },
+  {
+   "name": "처벌형",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A14.P1",
+   "gloss": "x 에게 형 y 를 처한다 (형의 선고)"
+  },
+  {
+   "name": "총급여총지급액",
+   "arity": 2,
+   "kind": "measure",
+   "src": "L001583.A14.P1",
+   "gloss": "x 의 원천징수영수증 및 지급명세서에 기재된 총급여·총지급액 (원)"
+  },
+  {
+   "name": "벌금경합제한가중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A38.P1.I2",
+   "gloss": "x 는 「형법」 제38조제1항제2호 중 벌금경합에 관한 제한가중규정"
+  },
+  {
+   "name": "적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A20",
+   "gloss": "규정 x 가 사건 e 의 행위에 적용됨"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A234",
+   "gloss": "x 는 고발"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "고발가능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001583.A21",
+   "gloss": "x 는 국세청장 등의 고발이 있어 검사가 공소를 제기할 수 있는 상태에 있는 범칙행위"
+  },
+  {
+   "name": "고발주체",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A21",
+   "gloss": "x 는 국세청장·지방국세청장·세무서장 중 하나로서 y 의 고발 권한을 가짐"
+  },
+  {
+   "name": "고발행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A21",
+   "gloss": "e 는 고발주체 x 가 범칙행위 k 에 대해 한 고발"
+  },
+  {
+   "name": "증거인멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A155",
+   "gloss": "x 는 증거인멸죄"
+  },
+  {
+   "name": "증거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A288",
+   "gloss": "x 는 증거"
+  },
+  {
+   "name": "장부증빙서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A8",
+   "gloss": "x 는 세법에서 비치하도록 하는 장부 또는 증빙서류 (전산조직 이용 포함)"
+  },
+  {
+   "name": "증거인멸목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A8",
+   "gloss": "행위 e 가 조세 포탈을 위한 증거인멸의 목적으로 이루어짐"
+  },
+  {
+   "name": "소각파기은닉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A8",
+   "gloss": "사건 e 로 개체 i 를 소각ㆍ파기 또는 은닉함"
+  },
+  {
+   "name": "법정신고기한경과후5년이내",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001583.A8",
+   "phrase": "해당 국세의 법정신고기한이 지난 날부터 5년 이내"
+  },
+  {
+   "name": "장부증빙처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A8",
+   "gloss": "사건 e 에 대한 처분 (sanction 기호 정의용)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A15.P1",
+   "gloss": "x 는 국제조세조정에 관한 법률 제38조제2항부터 제4항까지 및 제57조를 위반한 사람"
+  },
+  {
+   "name": "제1항죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A15.P2",
+   "gloss": "x 는 제15조제1항의 죄를 범한 사람"
+  },
+  {
+   "name": "징역형벌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A15.P2",
+   "gloss": "x 는 징역형"
+  },
+  {
+   "name": "벌금형벌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A15.P2",
+   "gloss": "x 는 벌금형"
+  },
+  {
+   "name": "정상참작",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정상(情狀)에 따라",
+   "src": "L001583.A15.P2",
+   "gloss": "x 는 정상(情狀)에 따라 판단되는 사정"
+  },
+  {
+   "name": "원천징수의무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A13.P1",
+   "gloss": "x 는 조세의 원천징수의무자"
+  },
+  {
+   "name": "원천징수세금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A13.P1",
+   "gloss": "세금 i 는 x 가 원천징수한 조세"
+  },
+  {
+   "name": "징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A13.P1",
+   "gloss": "x 가 세금 i 를 징수함"
+  },
+  {
+   "name": "납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A13.P2",
+   "gloss": "x 가 세금 i 를 납부함"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "거짓신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A9.P1",
+   "gloss": "x 가 사건 e 에서 타인의 조세에 관하여 거짓으로 신고한다"
+  },
+  {
+   "name": "조세부과징수회피목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A9.P1",
+   "gloss": "행위 e 가 조세의 부과 또는 징수를 면하게 하기 위한 목적이다"
+  },
+  {
+   "name": "타인조세",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A9.P1",
+   "gloss": "조세 c 는 행위자 x 가 대리하는 납세의무자가 아닌 타인의 조세이다"
+  },
+  {
+   "name": "납세의무자대리신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A9.P1",
+   "gloss": "x 는 납세의무자를 대리하여 세무신고를 하는 자이다"
+  },
+  {
+   "name": "신고불이행하게함",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001583.A9.P2",
+   "gloss": "x 가 y 로 하여금 과세표준 신고를 하지 아니하게 하거나 거짓으로 신고하게 한다"
+  },
+  {
+   "name": "징수납부불이행선동교사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A9.P2",
+   "gloss": "x 가 사건 e 에서 조세의 징수나 납부를 하지 않을 것을 선동하거나 교사한다"
+  },
+  {
+   "name": "무면허제조판매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A6",
+   "gloss": "x 가 주류 면허 없이 주류·밑술·술덧을 제조하거나 판매함"
+  },
+  {
+   "name": "주류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A6",
+   "gloss": "x 는 주류"
+  },
+  {
+   "name": "밑술술덧",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A6",
+   "gloss": "x 는 밑술 또는 술덧"
+  },
+  {
+   "name": "자가소비제조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A6",
+   "gloss": "사건 e 의 제조가 개인의 자가소비를 위한 것"
+  },
+  {
+   "name": "주세상당액",
+   "arity": 2,
+   "kind": "measure",
+   "src": "L001583.A6",
+   "gloss": "사건 e 에 대응하는 주세 상당액 (원)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "공소시효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A249",
+   "gloss": "x 는 공소시효"
+  },
+  {
+   "name": "공소시효완성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A22",
+   "gloss": "x 는 공소시효가 완성된 범칙행위(또는 법인)"
+  },
+  {
+   "name": "범칙행위7년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A22",
+   "gloss": "x 는 제3조부터 제14조까지에 규정된 범칙행위"
+  },
+  {
+   "name": "법인10년특례",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A22",
+   "gloss": "x 는 제18조 법인이면서 특정범죄가중처벌법 제8조 적용을 받는 행위자와 결부된 법인"
+  },
+  {
+   "name": "특정가중행위자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001583.A22",
+   "gloss": "x 는 특정범죄가중처벌법 제8조의 적용을 받는 행위자"
+  },
+  {
+   "name": "가짜석유제품판매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A5",
+   "gloss": "사건 e 에서 x 가 가짜석유제품을 제조 또는 판매한다"
+  },
+  {
+   "name": "조세포탈",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001583.A5",
+   "gloss": "x 가 사건 k 로 조세를 포탈한다"
+  },
+  {
+   "name": "포탈세액",
+   "arity": 2,
+   "kind": "measure",
+   "src": "L001583.A5",
+   "gloss": "금액 m 은 사건 k 의 포탈한 세액이다"
+  },
+  {
+   "name": "징역기간",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001692.A41",
+   "gloss": "x 에게 선고되는 징역 기간 (년)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "신고의무자(x)",
+   "cond": "신고의무자(x) ∧ (신고기한내미신고(x,k) ∨ 과소신고(x,k)) ∧ 신고위반금액초과(k,k)",
+   "act": "⊤",
+   "tgt": "신고의무 위반금액",
+   "tgt_class": "money",
+   "obj": "해외금융계좌 신고의무",
+   "obj_class": "record",
+   "exempt": "정당한사유(x,k)",
+   "id": "A16.N1",
+   "src": "L001583.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "신고의무자(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "징역형과 벌금형",
+   "tgt_class": "measure",
+   "obj": "징역형과 벌금형",
+   "obj_class": "measure",
+   "note": "주체는 법원으로 추정되나 원문에 없음 (제1항의 죄를 범한 자에 대해 병과)",
+   "id": "A16.N2",
+   "src": "L001583.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "법인(x) ∨ 개인(x)",
+   "cond": "양벌대상행위(z,x) ∧ 업무관련(z,x)",
+   "act": "벌금형(x)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "법인 또는 개인",
+   "obj_class": "body",
+   "exempt": "주의감독이행(x,z)",
+   "note": "행위자 처벌과 병과되는 양벌 규정; 제외 행위(국제조세조정법 제57조 위반)는 범칙행위에서 배제",
+   "id": "A18.N1",
+   "src": "L001583.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "형벌사항규정(x)",
+   "cond": "⊤",
+   "act": "형벌사항규정(x)",
+   "tgt": "세법 위반자 형벌 사항",
+   "tgt_class": "rule",
+   "obj": "세법위반자",
+   "obj_class": "rule",
+   "note": "목적 조문의 목적 선언; 규범적 효력 없음",
+   "id": "A1.N1",
+   "src": "L001583.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "납세의무자(x) ∨ 재산점유(x,i)",
+   "cond": "재산점유(x,i) ∧ 체납처분집행(e) ∧ 체납처분면탈목적(x,e)",
+   "act": "면탈(x,e) ∨ 은닉탈루(x,i) ∨ ∃ c. 거짓계약(c) ∧ 행위자(c,x)",
+   "tgt": "체납처분 집행",
+   "tgt_class": "measure",
+   "obj": "체납처분 집행 면탈",
+   "obj_class": "measure",
+   "note": "sanction 슬롯: 3년 이하 징역 또는 3천만원 이하 벌금",
+   "id": "A7.N1",
+   "src": "L001583.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "압수물보관자(x) ∨ 압류물보관자(x)",
+   "cond": "보관물(x,i)",
+   "act": "은닉탈루(x,i) ∨ 손괴소비(x,i)",
+   "tgt": "보관 물건",
+   "tgt_class": "record",
+   "obj": "압수ㆍ압류 물건",
+   "obj_class": "measure",
+   "note": "declaration 슬롯. 제1항 처벌 준용",
+   "id": "A7.N2",
+   "src": "L001583.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "승낙(x,c) ∧ 사정인지(x,e)",
+   "cond": "∃ e. 방조(x,e) ∧ 사정인지(x,e)",
+   "act": "⊥",
+   "tgt": "거짓 계약",
+   "tgt_class": "act",
+   "obj": "거짓 계약 승낙·방조",
+   "obj_class": "act",
+   "note": "sanction 슬롯: 2년 이하 징역 또는 2천만원 이하 벌금",
+   "id": "A7.N3",
+   "src": "L001583.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "a"
+   ],
+   "subject": "⊤",
+   "cond": "범칙행위(a)",
+   "act": "¬ ∃ r. 벌금경합제한가중(r) ∧ 적용(r,a)",
+   "tgt": "제한가중규정",
+   "tgt_class": "rule",
+   "obj": "범칙행위",
+   "obj_class": "act",
+   "note": "원문은 조세범 처벌법 제3조·제4조·제5조·제6조·제10조·제12조·제13조·제14조의 범칙행위에 한정한 적용 배제이며, 「형법」 제38조제1항제2호 중 벌금경합 제한가중규정을 적용하지 않는다는 효과 선언",
+   "id": "A20.N1",
+   "src": "L001583.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "검사(x)",
+   "cond": "범칙행위(k) ∧ ¬(∃ e. 고발행위(e) ∧ 대상(e,k))",
+   "act": "공소제기(x,k)",
+   "tgt": "공소",
+   "tgt_class": "proceeding",
+   "obj": "공소",
+   "obj_class": "proceeding",
+   "note": "국세청장·지방국세청장·세무서장의 고발 부재를 조건으로 함; 고발 부재 판정은 ∃ 로 표현",
+   "id": "A21.N1",
+   "src": "L001583.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "무면허제조판매(x,e) ∧ ¬ 자가소비제조(e)",
+   "act": "⊥",
+   "tgt": "주류 제조·판매",
+   "tgt_class": "act",
+   "obj": "주류",
+   "obj_class": "act",
+   "note": "처벌 조항이므로 의무 대신 sanctions 에 기술",
+   "id": "A6.N1",
+   "src": "L001583.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "k"
+   ],
+   "subject": "범칙행위7년(k)",
+   "cond": "⊤",
+   "act": "공소시효완성(k)",
+   "tgt": "공소시효",
+   "tgt_class": "proceeding",
+   "obj": "범칙행위",
+   "obj_class": "act",
+   "exempt": "특정가중행위자(k) ∧ 법인10년특례(k)",
+   "note": "7년 경과 시 완성; 단서 해당 시 법인 공소시효 10년",
+   "id": "A22.N1",
+   "src": "L001583.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "조세포탈(x,e)",
+   "act": "⊤",
+   "tgt": "징역 또는 벌금",
+   "tgt_class": "measure",
+   "obj": "조세포탈",
+   "obj_class": "act",
+   "note": "처벌 규정이므로 sanctions 에서 다룸",
+   "id": "A5.N1",
+   "src": "L001583.A5"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A16.P1",
+   "src": "L001583",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "신고의무자(x)",
+   "trigger": "@breach[A16.N1](x,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 0
+    }
+   ]
+  },
+  {
+   "id": "A4_2",
+   "src": "L001583.A4_2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ e. 면세유구입카드부정발급(e,x)",
+   "trigger": "@breach[A106_2.P11.I1](x,i,k,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A7.P1",
+   "src": "L001583",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "납세의무자(x) ∨ 재산점유(x,i)",
+   "trigger": "@breach[L001583.A7.P1.N1](x,i,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A7.P3",
+   "src": "L001583",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "승낙(x,c) ∧ 사정인지(x,e)",
+   "trigger": "@breach[L001583.A7.P3.N3](x,e,c)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  },
+  {
+   "id": "A14.P1",
+   "src": "L001583",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. x = x",
+   "trigger": "∃ e. 근로장려금신청(e) ∧ 행위자(e,x) ∧ 원천징수영수증기재(e,x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2
+    },
+    {
+     "when": "⊤",
+     "ratio": [
+      20,
+      100
+     ],
+     "of": "총급여총지급액"
+    }
+   ]
+  },
+  {
+   "id": "A14.P2",
+   "src": "L001583",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. x = x",
+   "trigger": "∃ e. 알선중개(e) ∧ 행위자(e,x)",
+   "cap": []
+  },
+  {
+   "id": "A8.N1",
+   "src": "L001583.A8",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 행위(b) ∧ 행위자(e,b)",
+   "trigger": "장부증빙서류(i) ∧ 소각파기은닉(e,x,i) ∧ 증거인멸목적(e,x) ∧ 법정신고기한경과후5년이내(e,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  },
+  {
+   "id": "A15.P1",
+   "src": "L001583.A15.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 위반(x) → ∃ c. 징역형벌(c) ∧ 벌금형벌(c)",
+   "trigger": "위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  },
+  {
+   "id": "A13.P1",
+   "src": "L001583.A13.P1",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 원천징수의무자(b) ∧ 원천징수의무자(b)",
+   "trigger": "∀ x. ∀ i. 원천징수의무자(x) ∧ 원천징수세금(i,x) ∧ ¬징수(x,i) ∧ ¬정당(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A13.P2",
+   "src": "L001583.A13.P2",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 원천징수의무자(b) ∧ 원천징수의무자(b)",
+   "trigger": "∀ x. ∀ i. 원천징수의무자(x) ∧ 원천징수세금(i,x) ∧ 징수(x,i) ∧ ¬납부(x,i) ∧ ¬정당(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  },
+  {
+   "id": "A9.P1",
+   "src": "L001583.A9.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "납세의무자대리신고(x)",
+   "trigger": "∃ e. 거짓신고(e) ∧ 행위자(e,x) ∧ 조세부과징수회피목적(e) ∧ 타인조세(e)",
+   "cap": []
+  },
+  {
+   "id": "A9.P2",
+   "src": "L001583.A9.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "신고불이행하게함(x,y,e) ∨ 징수납부불이행선동교사(x,e)",
+   "trigger": "⊤",
+   "cap": []
+  },
+  {
+   "id": "A6.N1",
+   "src": "L001583.A6",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A6.N1](x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A5.N1",
+   "src": "L001583.A5",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "∃ e. 가짜석유제품판매(x,e) ∧ 조세포탈(x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 0
+    },
+    {
+     "when": "⊤",
+     "ratio": [
+      5,
+      1
+     ],
+     "of": "포탈세액"
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A6.P1",
+   "src": "L001583.A6",
+   "as": "탁주",
+   "who": "밑술술덧(x)",
+   "scope": {
+    "uids": [
+     "L001583.A6"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

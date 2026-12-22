@@ -1,0 +1,40 @@
+{
+ "stage": "cannot_other",
+ "purpose": "Sub-classify the HS2 label 'other' of the 할 수 없다 study (owner 2026-12-22: \"기타 도 상세분류 좀 해봐\").",
+ "source_run": "out/runs/20261222-132046-cannot_study-2c92",
+ "inputs": [
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/labels_merged.jsonl",
+   "sha256": "037633246b130d9acba7a5c953948660f6b13f4fac33a2c6c902d89b5c12dcc3"
+  }
+ ],
+ "selection": "representatives (pid == representative) with HS2 label 'other'; alias lines inherit via source pid_alias.tsv",
+ "seed": 20261222,
+ "n_other_representatives": 9344,
+ "by_role": {
+  "modifier": 6303,
+  "assertion": 1956,
+  "result": 655,
+  "other": 430
+ },
+ "opencode_sample": {
+  "file": "opencode.jsonl",
+  "n": 681,
+  "method": "stratified by (role, group), proportional, min 3 per stratum"
+ },
+ "packets": {
+  "n": 38,
+  "size": 250,
+  "order": "seeded shuffle"
+ },
+ "status": "complete",
+ "model": "claude-fable-5-2 (Claude Code subagents)",
+ "label_set": "label.md (orchestrator merge of taxonomy.md + taxonomy_b.md)",
+ "labellers": "8 Fable agents, packets o01-o38",
+ "outputs": [
+  "labels/o*.labels.jsonl",
+  "labels_merged.jsonl",
+  "summary.json (merge.py)"
+ ],
+ "agreement": "labels/x_*.labels.jsonl (2 Fable second labellers, o05 o07 o33 o36, seed 20261223) -> agreement.json (agree.py)"
+}

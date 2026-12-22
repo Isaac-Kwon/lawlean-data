@@ -1,0 +1,273 @@
+# HS5 label design notes
+
+Scope: the seven label guides `label_<modality>.md` and `common.md` in this folder. Source of the senses: v2 open coding
+(`out/runs/20261222-144634-modal_study-c9a2/opencode/`, 300 coded lines per modality, presumption 212). v1
+(`...-b563/opencode/`) was used only where v2 lines showed that a v1 sense exists.
+
+How to read the tables
+- "v2 share" is the share the v2 coder gave to the source sense over the coded lines. The v2 coder gave sense definitions
+  and example pids, not a label per line, so the share of each part of a split sense is not known. Where a figure is
+  marked "cue count" it is a count of a written cue over the 300 lines, not a count of labels.
+- "Weakest borders" are the pairs where a second labeller is most useful.
+
+About the self-test
+- 30 lines per modality, picked from `opencode_<modality>.jsonl` with filters aimed at the weak borders (causatives,
+  subjectless clauses, 부칙 lines, passive and agentless clauses, lines with two candidate cues). The v2 files carry no
+  per-line borderline mark, so the pick is mine. The lines are harder than a random packet.
+- "Before" = placed without doubt with the first version of the guide. "After" = the same 30 lines read again after the
+  guide was edited. The same person wrote the guide and did the test, so these figures show where the guide was silent,
+  not how well independent labellers will agree. The after figure is optimistic.
+- Records: one TSV per modality (pid, sense, doubt before, doubt after, comment) in the designer's scratch folder
+  `hs5_design/st_<modality>.tsv`; every example quoted in a guide was checked by script against the coded lines (0 mismatches).
+
+Summary
+
+| modality | senses | self-test before | after | guide lines |
+|---|---|---|---|---|
+| obligation | 10 | 18/30 | 26/30 | 124 |
+| may | 10 | 23/30 | 27/30 | 115 |
+| prohibition | 11 | 25/30 | 28/30 | 120 |
+| negation | 10 | 26/30 | 27/30 | 117 |
+| declarative | 12 | 26/30 | 27/30 | 126 |
+| deeming | 12 | 23/30 | 25/30 | 126 |
+| presumption | 10 | 25/30 | 27/30 | 117 |
+
+Every guide also has `other`, `not_this_modality`, `unclear`. 22 lines of each guide are the shared field and output block.
+Three guides are a few lines over the 120-line target.
+
+---
+
+## obligation
+
+| final sense | from v2 | v2 share |
+|---|---|---|
+| `required_contents` | `required_contents` | 2.7% |
+| `status_or_standard_requirement` | same, plus agentless technical standards and v2 `other` passive rights | 9.7% + part of 1.3% |
+| `form_or_manner_of_act` | same, plus computation manner (v1 `calculation_rule`) | 9.0% |
+| `prerequisite_or_clearance` | `applicant_prerequisite`, renamed; takes prior approvals (v1 `prior_clearance`) | 6.0% |
+| `report_or_filing_to_authority` | same | 5.7% |
+| `regulated_party_duty` (private residual) | same | 17.3% |
+| `inter_agency_duty` | same | 7.0% |
+| `policy_or_plan_mandate` | `programmatic_mandate`, renamed, tied to the object | 6.7% |
+| `authority_bound_act` | same, limited to acts that change a legal position | 12.0% |
+| `authority_procedure_step` (public residual) | same, plus internal handling moved from the bound act | 22.7% |
+
+Weakest borders
+1. `authority_bound_act` / `authority_procedure_step`: together 35% of lines. The test "does the act change someone's legal
+   position" still needs judgement for 통보, 공고, 감독.
+2. `prerequisite_or_clearance` / `report_or_filing_to_authority`: a filing due before an act starts (착공일까지 신고).
+3. `form_or_manner_of_act` against the actor senses: a clause whose subject is an act noun but which is a step of a body.
+4. `inter_agency_duty` / `authority_procedure_step` when the addressee may or may not be a public body.
+5. `policy_or_plan_mandate` / `authority_bound_act` for standing measures (조치를 마련하여야).
+
+Self-test: 18/30 before, 26/30 after. Still in doubt: ha623eb717a (manner or step), h6393bdd762 (passive principle or
+manner), hbed7b4b5a2 (prerequisite or report), hc494b7a943 (inter-agency or step).
+Changed after the test: bound act limited to acts changing a legal position and the procedure step made the public
+residual (internal 감독, 검사하게, 보관하게 moved there); "협의하여 / 의견을 들어 / 심의를 거쳐 + V하여야" is not manner; agentless
+technical standards go to the status sense; periodic review of a regulation and standing measures go to the policy sense;
+"…되도록 / 가능하도록 하여야" added as a manner cue; "착공일까지 / 사용개시 전에" added as a prerequisite cue.
+
+## may
+
+| final sense | from v2 | v2 share |
+|---|---|---|
+| `manner_alternative_or_relaxation` | same; negated may stays here | 16% |
+| `rule_setting` | same | 3% |
+| `delegation_or_assignment` | same | 7% |
+| `application_or_remedy_right` | same | 7% |
+| `information_or_cooperation_request` | same | 8% |
+| `supervisory_or_coercive_power` | same | 13% |
+| `support_or_payment_grant` | same | 9% |
+| `individual_case_disposition` | same; takes authority-decided adjustments (v1 `bounded_adjustment`) | 14% |
+| `own_task_or_programme_discretion` (public residual) | same | 10% |
+| `permission_or_legal_capacity` (private residual) | same; takes "…아야만 … 할 수 있다" from v2 `other` | 11% + part of 1% |
+
+Weakest borders
+1. `information_or_cooperation_request` / `supervisory_or_coercive_power`: decided by the verb (명하다 against 요청, 요구,
+   권고). 요구 addressed to a private party with a sanction behind it reads as coercive to some.
+2. `individual_case_disposition` / `own_task_or_programme_discretion`: decided by a named addressee; designations with no
+   addressee written.
+3. `manner_alternative_or_relaxation` against `permission_or_legal_capacity`, `application_or_remedy_right` and
+   `individual_case_disposition`: decided by who decides.
+4. Causatives (…하게 할 수 있다): one rule with three outcomes (delegation; inspection by own staff = coercive; permitting
+   or assigning a person = disposition).
+
+Self-test: 23/30 before, 27/30 after. Still in doubt: h3f51eb9e22 (disposition or coercive), hb576429341 (manner or
+application right), hb111b40d55 (own task or disposition).
+Changed after the test: the three-way causative rule; the permissive causative added as a cue of the disposition sense.
+
+## prohibition
+
+| final sense | from v2 | v2 share |
+|---|---|---|
+| `numeric_cap` | same; cue "기준 이상으로 …하여서는" added | 5% |
+| `standard_for_thing_or_norm` | same | 5% |
+| `confidentiality_and_purpose_limit` | same, limited to information | 11% |
+| `name_or_licence_lending_ban` | same | 7% |
+| `reserved_title_mark_or_activity` | same | 5% |
+| `anti_retaliation_or_discrimination` | same | 6% |
+| `must_not_refuse_or_obstruct` | same | 6% |
+| `ban_on_letting_another_act` | new, carved from `status_holder_conduct_ban` (v1 had it at 8%) | about 3% (28 lines have a causative cue, about 10 are pure) |
+| `limit_on_public_power` | same, narrowed to use of the power of an office | 12% |
+| `status_holder_conduct_ban` | same, less the causative lines, plus personal conduct of officials | 30% |
+| `universal_conduct_ban` | same | 12% |
+
+Weakest borders
+1. `status_holder_conduct_ban` / `universal_conduct_ban`: split by a surface rule (status subject written or not).
+   Subjectless provisos (다만, 이 경우) go to universal with a note; this is a convention, not a reading.
+2. `ban_on_letting_another_act` against the ban on the act itself: "사용하거나 사용하게 하여서는" is not the letting sense.
+3. `limit_on_public_power` against personal conduct of an official (now `status_holder_conduct_ban`, actor = official).
+4. `reserved_title_mark_or_activity` / `universal_conduct_ban` / `standard_for_thing_or_norm` for misleading marks.
+5. `status_holder_conduct_ban` is still about a quarter of lines and residual. An unfair-dealing family (부당하게, 강요;
+   about 3%) is left inside it; it can be split later from the labelled lines.
+
+Self-test: 25/30 before, 28/30 after. Still in doubt: h1f6042d1ba (proviso without subject), h5613b30dae (misleading mark).
+Changed after the test: the letting sense applies only when the addressee's own act is not banned alongside; causatives
+with a non-person result (영향을 미치게, 초과하도록) are excluded; numeric cap cue widened; subjectless proviso rule.
+
+## negation
+
+| final sense | from v2 | v2 share |
+|---|---|---|
+| `non_application` | same | 7% |
+| `negative_deeming` | same | 3% |
+| `computation_exclusion` | same | 9% |
+| `breach_ground` | same, decided by three written cues | 24% |
+| `dispensation` | same, defined by "the procedure gets lighter" | 14% |
+| `personal_guarantee` | same | 4% |
+| `no_legal_effect` | same | 6% |
+| `burden_not_imposed` | same, widened to the payer side and any adverse measure | 5% |
+| `benefit_withheld` | same | 8% |
+| `negative_fact_condition` (residual for fact clauses) | same, plus class-delimiting lines from v2 `other` | 17% + part of 3% |
+
+The guide starts with a routing step by clause position: fact clauses (script role: condition 97, coordinated 70 of 300;
+the coder found 41% to be negated facts inside conditions) are tried only against `breach_ground` and
+`negative_fact_condition`; the rule senses are open only to rule clauses.
+
+Weakest borders
+1. `breach_ground` / `negative_fact_condition`: the largest pair (41% together). Cues: 위반하여 or a cited duty; a sanction
+   item or head; a duty verb with an adverse consequence. A neutral omission with a consequence (낙찰자가 계약을 체결하지
+   아니한 때) stays doubtful.
+2. `benefit_withheld` / `dispensation` / `burden_not_imposed`: who is better off when the thing is not done.
+3. `personal_guarantee` / `no_legal_effect`.
+4. A negated clause under a modal it shares with the next clause (…하지 아니하거나 … 할 수 있다; … 아니하여야 한다):
+   labelled `not_this_modality`; labellers may instead label the negated content.
+
+Self-test: 26/30 before, 27/30 after. Still in doubt: hccc1ae5cb7 (breach or neutral fact), he9defca29d (shared 어야 한다),
+hf405c84761 (elections not held: dispensation, non-application or other).
+Changed after the test: the shared-modal rule now also covers 어야 한다; a bare list item that names the failure of a
+cited duty is `breach_ground` even when its head is not in the sentence.
+
+## declarative
+
+| final sense | from v2 | v2 share |
+|---|---|---|
+| `amending_text` (+`wrong_modality`) | `amending_text_residual` | 5.7% |
+| `purpose_clause` | same | 3.0% |
+| `commencement_or_transitional` | 부칙 part of `application_of_provisions` | part of 12% (cue count: 22 of 300) |
+| `delegation_to_lower_rule` | same | 6.0% |
+| `reference_application` | main-text part of `application_of_provisions` | part of 12% (cue count: 9 of 300, undercounts) |
+| `term_definition_or_scope` | same | 4.3% |
+| `content_by_list_or_annex` | same | 4.0% |
+| `organ_establishment_and_composition` | same | 5.3% |
+| `fixed_value_or_attribute` | part of `stipulated_value_or_standard` | part of 25.7% |
+| `computation_or_method_rule` | part of `stipulated_value_or_standard` | part of 25.7% (cue count: 18 lines with a calculating word) |
+| `legal_effect_or_status` | same; takes 부담한다, 진다 (v1 `person_duty_or_liability`) | 12.0% |
+| `actor_act_rule` (residual) | `official_act_rule`, renamed | 20.3% |
+
+Left outside: penal clauses (0.7%) stay in `other` with note "penal"; they can become a sense if the mass labelling shows
+more of them. "…않아도 된다" is `not_this_modality`. A heading noun is `unclear`.
+
+Weakest borders
+1. `computation_or_method_rule` / `actor_act_rule` for agentless acts (to whom, where, in which order something is done).
+2. `fixed_value_or_attribute` / `computation_or_method_rule`: both come from one v2 sense; tie-break by the complement.
+3. `fixed_value_or_attribute` / `term_definition_or_scope` for "X는 Y로 한다" that draws a scope.
+4. 부칙 rules with substance (officers stay in office, a body continues) against `commencement_or_transitional`.
+5. `legal_effect_or_status` / `actor_act_rule` when the verb is active but nobody decides.
+
+Self-test: 26/30 before, 27/30 after. Still in doubt: h303982765f (method or act), h1405f1b343 (부칙 effect or transitional),
+hefbfe0f8fd (method, act or effect).
+Changed after the test: "X는 Y로 한다" scope statements go to `fixed_value_or_attribute`; a definition needs one of the
+defining predicates.
+
+## deeming
+
+| final sense | from v2 | v2 share |
+|---|---|---|
+| `term_substitution` | same | 4.0% |
+| `cross_reference_update` | same | 4.0% |
+| `staffing_quota_fiction` | part of `quantity_and_quota_rule` | part of 6.7% (cue count: 12 lines with 정원) |
+| `penal_public_official_fiction` | same | 3.0% |
+| `permit_concentration` | same | 2.0% |
+| `deemed_by_silence_or_default` | same | 5.0% |
+| `transitional_carryover` | same; needs the old/new pairing; takes transitional counting | 42.7% |
+| `counting_or_amount_fiction` | part of `quantity_and_quota_rule` | part of 6.7% |
+| `substitute_compliance` | same | 8.0% |
+| `time_point_fixing` | split from `legal_effect_fiction` (v1 had it) | part of 18.3% |
+| `category_assimilation` | same | 5.7% |
+| `legal_effect_fiction` (residual) | same, less the time points, plus attribution | part of 18.3% |
+
+Weakest borders
+1. `legal_effect_fiction` / `substitute_compliance` / `category_assimilation`: the three general senses. Tie-breaks: a
+   required act counted as done = substitute; a thing or person put in a class = category; else effect.
+2. `time_point_fixing` / `legal_effect_fiction`: an effect deemed to arise at a named moment.
+3. `counting_or_amount_fiction` / `category_assimilation`: "counts as one unit", "counts as part of the cost".
+4. 부칙 lines without a written old/new pairing against `transitional_carryover` (155 of 300 lines are 부칙).
+   `transitional_carryover` will be about 40% of all lines; it is uniform, so a second labeller adds little there.
+
+Self-test: 23/30 before, 25/30 after; the lowest after figure of the seven. Still in doubt: h7645c1cec5, hb067b8114a
+(effect or time point), h1efc9c1f62, hd88ae54bd4 (counting or category), h0045273dce (substitute or effect). Two test
+lines were `other`.
+Changed after the test: a third time-point pattern (a real event given a deemed date); a 부칙 "이 경우 / 다만" sentence
+that goes on with a carry-over is transitional even without "시행 당시"; more cues for the counting and the substitute sense.
+
+## presumption
+
+| final sense | from v2 | v2 share |
+|---|---|---|
+| `estimate_quantity` (+`wrong_modality`) | same | 2.8% |
+| `damages_amount` | same | 7.1% |
+| `fiscal_and_forfeiture_attribution` | same; takes a purpose presumed for a tax | 9.4% |
+| `exculpation_safe_harbor` | same | 9.4% |
+| `adverse_mental_state_or_participation` | same | 9.9% |
+| `liability_or_causation_fact` | `liability_fact_for_claimant`, renamed | 6.6% |
+| `document_and_title_evidence` | same; possession stated as a base fact | 19.8% |
+| `legal_qualification_threshold` | same | 5.2% |
+| `party_intent_default` | same; takes statements in proceedings | 12.3% |
+| `default_fact_when_unknown` (residual) | same | 17.0% |
+
+Weakest borders
+1. `default_fact_when_unknown` / `party_intent_default`: content of an agreement against an objective fact.
+2. `document_and_title_evidence` / `default_fact_when_unknown` and `party_intent_default`: a paper whose making or content
+   is presumed.
+3. `legal_qualification_threshold` / `liability_or_causation_fact`: a legal label that opens a liability regime.
+4. `fiscal_and_forfeiture_attribution` against `adverse_mental_state_or_participation` and `default_fact_when_unknown`
+   in tax and charge statutes; settled by precedence.
+
+Self-test: 25/30 before, 27/30 after. Still in doubt: h196a70e894 (fiscal or default fact), h55ba8b1386 (liability fact or
+qualification), h0ac4c1f048 (intent or document).
+Changed after the test: a purpose presumed for a tax is fiscal; time of receipt is a default fact; an unanswered notice
+taken as the agreed content is document evidence.
+
+---
+
+## Common fields: known soft spots
+- `actor`: `regulated_status_holder` against `private_person_or_business` depends on whether the subject noun names the
+  licence or trade; 사업주, 사용자, 소유자 are private by rule. Heads of agencies are `state_or_public_body`; individual post
+  holders are `official_or_office_holder`. Expect lower agreement on `actor` than on `sense` in obligation and prohibition.
+- `clause_function`: a 하며/하고 clause at rule level is `rule`. `wrong_role` is defined mechanically from `role` and the
+  chosen function, so it needs no separate judgement.
+- `bad_attached`: noun + 하다, one member of a ㆍ-compound and a short stem are not errors; without this rule the value
+  would fire on a large share of lines.
+
+## Suggested second-labeller priorities
+Lines whose first label falls in one of these pairs, in order of expected gain:
+1. negation: `breach_ground` / `negative_fact_condition`.
+2. obligation: `authority_bound_act` / `authority_procedure_step`.
+3. deeming: `legal_effect_fiction` / `substitute_compliance` / `category_assimilation` / `time_point_fixing`.
+4. prohibition: `status_holder_conduct_ban` / `universal_conduct_ban` / `ban_on_letting_another_act`.
+5. declarative: `computation_or_method_rule` / `actor_act_rule` / `fixed_value_or_attribute`.
+6. may: `information_or_cooperation_request` / `supervisory_or_coercive_power`; `individual_case_disposition` /
+   `own_task_or_programme_discretion`.
+7. presumption: `default_fact_when_unknown` / `party_intent_default` / `document_and_title_evidence`.
+Also every line labelled `other`, `not_this_modality` or `unclear`, and every line with a non-empty `note`.

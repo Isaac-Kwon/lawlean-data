@@ -1,0 +1,198 @@
+# Sub-classification of `other` among the "할 수 없다" sentences
+
+Open coding of the 681 sentences in `opencode.jsonl`. Every sentence was read and labelled by hand; scripts only read and wrote the files. Labels are in `opencode.labels.jsonl`.
+
+Result: 15 kinds, plus 2 sentences flagged as not `other`.
+
+| # | kind | n | share |
+|---|---|---|---|
+| 1 | `fallback_trigger` | 141 | 20.7% |
+| 2 | `unknown_or_undeterminable` | 90 | 13.2% |
+| 3 | `acting_deputy_trigger` | 63 | 9.3% |
+| 4 | `default_or_discontinuation` | 53 | 7.8% |
+| 5 | `deadline_impracticable` | 45 | 6.6% |
+| 6 | `numeric_ceiling` | 39 | 5.7% |
+| 7 | `definition_or_descriptor` | 38 | 5.6% |
+| 8 | `personal_incapacity` | 35 | 5.1% |
+| 9 | `excuse_or_exemption` | 34 | 5.0% |
+| 10 | `legal_bar_reference` | 30 | 4.4% |
+| 11 | `ensure_impossible_measure` | 27 | 4.0% |
+| 12 | `thing_or_system_failure` | 24 | 3.5% |
+| 13 | `quoted_or_reported_content` | 22 | 3.2% |
+| 14 | `necessity_condition` | 20 | 2.9% |
+| 15 | `purpose_unattainable_ground` | 18 | 2.6% |
+| – | `not_other:prohibition` | 2 | 0.3% |
+
+The sample is stratified by `role` and `group`, so the shares describe the sample, not the corpus.
+
+## General picture
+
+In about three quarters of the sample (ten kinds, 77%) the phrase is not a norm at all. It states a fact, namely that something is not possible, not known or not working, and the sentence uses that fact as the antecedent of another rule. These kinds differ in what is impossible and for whom, because that decides which predicate the model needs.
+
+Five kinds are not antecedents:
+- `numeric_ceiling` is a norm, but on a quantity;
+- `ensure_impossible_measure` is the content of a duty to arrange something;
+- `definition_or_descriptor` is a predicate inside a definition or a description;
+- `legal_bar_reference` points to a norm stated elsewhere;
+- `quoted_or_reported_content` is text that is mentioned, not used.
+
+## Decision order
+
+Apply the first test that fits. The specific kinds come before the two general ones (tests 13 and 14).
+
+1. The phrase is inside quoted text, an article title, an amending or reading-replacement clause, or it is the reported content of a notice, statement or register entry → `quoted_or_reported_content`.
+2. The verb is 초과하다 and the subject is an amount, period, ratio or count → `numeric_ceiling`.
+3. A device, structure, measure, contract term or data form must make X impossible → `ensure_impossible_measure`.
+4. The phrase sits in a statutory definition, or only characterises a class of things, amounts or places → `definition_or_descriptor`.
+5. The impossibility comes from a legal rule stated elsewhere, such as a disqualification, a non-appealable decision or a reserved activity → `legal_bar_reference`. If this sentence itself fixes the scope of the bar, flag it `not_other`.
+6. A knowledge verb: 알다, 확인하다, 파악하다, 특정하다, 식별하다, 확정하다, 구분하다, 산출하다, 증명하다 → `unknown_or_undeterminable`.
+7. The object is 목적: counterfactual ("X하면", "X하지 아니하고는", "…만으로는") → `necessity_condition`; plain → `purpose_unattainable_ground`.
+8. An office-holder cannot perform duties and someone else acts or is appointed → `acting_deputy_trigger`.
+9. A natural person cannot act because of a stated cause in body, mind or life situation → `personal_incapacity`.
+10. The grammatical subject of the impossibility is a thing, facility, system or market → `thing_or_system_failure`.
+11. Someone cannot pay, perform an obligation, collect a claim or carry on a business → `default_or_discontinuation`.
+12. An act cannot be done within a prescribed period or by a date, and the time is relaxed → `deadline_impracticable`.
+13. The duty, requirement or sanction simply drops, with nothing substituted → `excuse_or_exemption`.
+14. Otherwise → `fallback_trigger`.
+
+Before test 1, check whether the sentence itself bars the act; if so it is not `other`.
+
+## Kinds
+
+### 1. `fallback_trigger` (141, 20.7%)
+- **Definition.** The ordinary act or route is not practicable for a factual reason, and the sentence switches to another consequence. This is the general kind for "X할 수 없는 경우에는 Y".
+- **Cues.** Role modifier (105 of 141), 없는 경우/없을 때/없으면. The main clause names a substitute. No more specific kind fits.
+- **Sub-patterns** (rough shares inside the kind, by my reading):
+  - substitute method or place, about 35%: public notice in place of personal notice, service at the workplace, old form, print in place of electronic sending;
+  - substitute actor, about 20%: proxy, family member, officer writes the form, court decides when parties cannot agree;
+  - duty to state or record the reason, about 15%: "사유를 통지/기재";
+  - substitute remedy, about 10%: 추징 in place of 몰수, cash in place of compensation in kind;
+  - authority decision ground, about 12%: 각하, 반려, 중지, 보호 해제;
+  - urgency lets a prior step be skipped and done afterwards, about 8%.
+- **Model.** Antecedent `¬Practicable(a)` of a rule whose consequent is the main clause; pair it with the default rule it displaces.
+- **Examples.** `h27f80ab9fb` personal notice impossible, public notice; `he05926a00c` confiscation impossible, value collected; `hc52e199e8a` review impossible, dismissal.
+
+### 2. `unknown_or_undeterminable` (90, 13.2%)
+- **Definition.** A fact, person, address or value cannot be known, verified, identified, apportioned or computed.
+- **Cues.** Knowledge verbs listed in test 6. Typical frames: "소재를 알 수 없는 경우 … 공고", "(…로 확인할 수 없는 경우만 해당한다)" on a document list, "산출할 수 없는 경우" before a default formula.
+- **Model.** Epistemic predicate `¬Known(agent, x)` or `¬Determinable(x)`; different from `¬Possible(act)`. The document-list variant is a condition on a filing requirement.
+- **Examples.** `he846c3afd5` whereabouts unknown, gazette notice; `h01b1f89d9b` document only if the plan does not show it; `h1cd0db0858` place of demurrage not distinguishable, split in half.
+
+### 3. `acting_deputy_trigger` (63, 9.3%)
+- **Definition.** A named office-holder cannot perform the duties of the office, so a deputy acts or a substitute is designated.
+- **Cues.** "직무를 수행할 수 없을 때 … 대행/대리", subject 위원장, 이사장, 원장, 안전관리자; role modifier (58 of 63).
+- **Model.** `Unavailable(holder)` → acting authority passes along an ordered list; a succession rule, the same shape in every instance.
+- **Examples.** `ha18abedb04` chair, then vice-chair; `h8e10fc3990` safety manager, substitute designated; `h876ede057b` presiding judge cannot sign, another judge signs.
+
+### 4. `default_or_discontinuation` (53, 7.8%)
+- **Definition.** A debtor or entity cannot pay, perform an obligation or carry on its business; or a claim cannot be collected.
+- **Cues.** Verbs 지급하다, 내다, 이행하다, 변제하다, 회수하다, 징수하다, 계속하다, 영위하다, 수행하다(업무); causes 파산, 폐업, 부도, 천재지변; often "없다고 인정".
+- **Model.** Default or insolvency event predicate on a party; it triggers deferral, write-off, guarantee, direct payment, cancellation of a designation or bankruptcy.
+- **Examples.** `h5a79a39887` repayment plan clearly cannot be carried out; `ha1c3714130` developer bankrupt, guarantor completes; `h25ac3197e0` claims uncollectible after bankruptcy.
+
+### 5. `deadline_impracticable` (45, 6.6%)
+- **Definition.** An act cannot be done or completed within a prescribed period or by a date, and the time limit is extended, restarted, suspended or postponed.
+- **Cues.** "기간 내에/기한까지 … 수 없는 경우" plus 연장, 연기, "사유가 없어진 날부터 n일", 정지; usually 부득이한 사유; many provisos.
+- **Model.** Condition on a time-limit rule that yields a new limit; needs the period as an explicit parameter.
+- **Examples.** `h551a227c73` review not finished in 30 days, one extension; `hc510b92e50` surcharge, seven days after the cause ends; `hb3de956464` period suspended.
+
+### 6. `numeric_ceiling` (39, 5.7%)
+- **Definition.** A quantity may not exceed a bound.
+- **Cues.** 초과할 수 없다, always role assertion; subject is an amount, period, ratio, score or count.
+- **Model.** Inequality constraint `q ≤ c` on a field. This is the only kind that is itself normative; it has no actor and no act.
+- **Examples.** `hc53d980c06` fee total 2.5 million won; `hd939555281` voting rights 20%; `hc81a06b827` security right five years.
+
+### 7. `definition_or_descriptor` (38, 5.6%)
+- **Definition.** The phrase is part of a statutory definition, or only characterises a class of things, amounts, places or events, including "…로 볼 수 없는" (does not count as).
+- **Cues.** "…을 말한다", "이하 …라 한다", item of a list or table, fixed collocations such as 피할 수 없는 비용, 분할할 수 없는 화물, 예측할 수 없는 지출.
+- **Model.** A predicate in a definition body; no modality and no trigger in this sentence.
+- **Examples.** `h4e127951e4` definition of wastewater; `hcca3ec0d6a` unavoidable costs; `h6328459312` money that cannot be regarded as regular income.
+
+### 8. `personal_incapacity` (35, 5.1%)
+- **Definition.** A natural person cannot act, serve, work, attend, write or express intent because of illness, disability, death, intoxication, detention or a similar stated personal cause. Used as a ground for removal, a proxy, a benefit or a status.
+- **Cues.** Stated cause 질병, 심신장애, 사망, 의식불명, 음주; verbs 감당하다, 수행하다, 복무하다, 의사표시하다; role result "없게 된 경우" is common.
+- **Model.** Capacity predicate on a person, `Incapable(p, activity, cause)`; separate from office succession and from economic default.
+- **Examples.** `h58da8a1ac2` disabled member dismissed; `h49b766512e` owner dead or injured, relative consents; `h4b9bd8ef7a` unfit for military service.
+
+### 9. `excuse_or_exemption` (34, 5.0%)
+- **Definition.** Inability lifts or defers a duty, requirement or adverse consequence, and nothing is put in its place. Includes proof of past, blameless inability as a defence.
+- **Cues.** "그러하지 아니하다", "제외한다", "생략할 수 있다", "면제"; parenthetical "(…할 수 없는 경우는 제외한다)"; past forms 없었던, 없었음을 증명/소명; "책임질 수 없는 사유".
+- **Model.** A defeater of an existing duty or sanction, often with a burden of proof on the person who relies on it.
+- **Examples.** `h7ff7e32600` marking impossible, duty excluded; `hde684afe55` proof of past inability to pay; `h0e1a2b493a` consent unobtainable, consent omitted.
+
+### 10. `legal_bar_reference` (30, 4.4%)
+- **Definition.** The phrase points to a legal impossibility established elsewhere and uses it as a condition or to pick out a class.
+- **Cues.** Role modifier before a noun: "…할 수 없는 사람/자/결정/사항/재산"; "법 제n조에 따라", "정관에서 … 없게 한"; verbs 되다, 임용되다, 불복하다, 처분하다.
+- **Model.** A pointer to another norm's modality (no_power, no_right or prohibition); resolve the reference, do not create a new rule.
+- **Examples.** `h329b6d8a9c` acts the intervenor cannot perform; `h1f408110ee` dispute not arbitrable; `ha4486041ad` persons barred from public office.
+
+### 11. `ensure_impossible_measure` (27, 4.0%)
+- **Definition.** A device, structure, technical or organisational measure, contract term or data form must be such that X cannot happen.
+- **Cues.** Role result (23 of 27): "없도록 하는 장치/조치", "없도록 하여야 한다", "없는 구조/형태"; de-identification, sealing, separation of data, double-vote prevention.
+- **Model.** An obligation of result on the party who arranges the measure: `O(ensure ¬Possible(X))`. The barred party is not the addressee.
+- **Examples.** `hacfa224344` device hiding the ballot; `h70f99c9fb7` no double voting; `hf4260583d2` de-identification.
+
+### 12. `thing_or_system_failure` (24, 3.5%)
+- **Definition.** A thing, land, facility, network or market can no longer be used or function, including when someone made it unusable.
+- **Cues.** Subject is not an agent: 물품, 자동차, 토지, 시설, 정보통신망, 전력시장; verbs 사용하다, 회복하다, 운영하다, 이체하다; causes 장애, 멸실, 훼손, 부패.
+- **Model.** State predicate on an object, `Unusable(obj)` or `Outage(system)`; triggers relief, a manual route, compensation or valuation.
+- **Examples.** `hbe49b2643c` tax network outage; `he58cb20fb6` goods spoiled; `h2ecb77fff4` vehicle function unrecoverable.
+
+### 13. `quoted_or_reported_content` (22, 3.2%)
+- **Definition.** The phrase is mentioned, not used: quoted statutory text in an amending or reading-replacement clause, an article title in a cross-reference, a phrase being defined by a decree, or the content of a notice, statement or register entry.
+- **Cues.** Quotation marks, "…를 …로 한다/본다", "제n조(…)", "…란 …을 말한다" where the phrase is the term being defined, "…없다는 뜻/사실/내용/취지", "…없음을 부기등기".
+- **Model.** No rule here; skip it, or link it to the provision it restates.
+- **Examples.** `hd79c9eaa50` amending clause; `h08db535ceb` article title; `h4bf153d4c1` notice that no extension is available.
+
+### 14. `necessity_condition` (20, 2.9%)
+- **Definition.** A goal cannot be reached unless something is done, or would be defeated if the ordinary step were taken. Includes the double negation "…하지 아니할 수 없는".
+- **Cues.** "X하지 아니하고는 … 수 없다고 인정", "미리 알리면 목적을 달성할 수 없는", "…만으로는", "…외에는"; many provisos.
+- **Model.** Counterfactual necessity `¬Achievable(goal) without a`; it guards an exceptional power or waives a procedural step.
+- **Examples.** `h9d1b560952` advance notice would defeat the inspection; `h0d1a7e0d75` firearm only if danger is otherwise unpreventable; `h5db30a54d2` own design unworkable without another's.
+
+### 15. `purpose_unattainable_ground` (18, 2.6%)
+- **Definition.** The purpose of a designation, project, institution or right cannot be achieved, usually as found by an authority; a ground to cancel or terminate.
+- **Cues.** "지정 목적을 달성할 수 없다고 인정되는 경우", "달성할 수 없거나 달성할 수 없을 것이 예상되는 경우"; role assertion inside a list item.
+- **Model.** An evaluative ground in a list of cancellation grounds; the authority's finding is part of the condition.
+- **Examples.** `h6c2a98d6b6` drone park designation; `hbeb03bf2a8` school founding purpose; `h499d3d380b` purpose of a servitude frustrated.
+
+## Boundary pairs
+
+Ordered by how often I hesitated.
+
+1. **`fallback_trigger` / `excuse_or_exemption`.** Ask whether the sentence names anything that happens instead. A substitute actor, method, notice of reasons or decision → fallback. Only "does not apply", "excluded", "omitted", "waived" → excuse. Consent cases split on this: `h9a78e9ecd6` (document replaces consent) is fallback, `h0e1a2b493a` (consent omitted) is excuse.
+2. **`personal_incapacity` / `fallback_trigger` (proxy cases).** If the sentence states a cause in the person (illness, disability, illiteracy, death, hospital stay) → incapacity (`h4270506e33`). If it only says the person "cannot" file or attend and a proxy acts → fallback (`h8cbffe404b`).
+3. **`personal_incapacity` / `acting_deputy_trigger`.** Same wording "직무를 수행할 수 없게". Someone else acts or is designated → deputy. The person is dismissed, removed or reclassified → incapacity (`h58da8a1ac2`).
+4. **`unknown_or_undeterminable` / `fallback_trigger`.** One sentence often has both: "소재를 알 수 없거나 … 통지할 수 없는 때". Label by the verb the phrase attaches to: 알다 → unknown (`h2aee1bd95f`), 통지하다 → fallback (`h91444dd1f6`).
+5. **`default_or_discontinuation` / `deadline_impracticable`.** Payment "by the due date": if the consequence is a new date or an extension → deadline (`hc510b92e50`); if it is interest, deferral for hardship, write-off or a guarantee → default (`hecf1ad30ce`).
+6. **`default_or_discontinuation` / `purpose_unattainable_ground` / `fallback_trigger` as cancellation grounds.** All three occur in lists of grounds. Object 목적 → purpose. The entity cannot carry on its work or business → default. A procedural step cannot proceed (incurable defect, review impossible) → fallback.
+7. **`thing_or_system_failure` / `default_or_discontinuation`.** Decide by the subject of the impossibility: a thing or system → failure; a party's business → default. "영업정지로 시설을 사용할 수 없게" is failure by this test (`hbe49b2643c` versus `ha1c3714130`).
+8. **`legal_bar_reference` / `definition_or_descriptor`.** A statutory definition that happens to contain a bar ("환매를 청구할 수 없는 투자신탁을 말한다", "12세 미만은 이용할 수 없는 게임물") → definition. A pointer that selects persons or matters already barred elsewhere → reference.
+9. **`legal_bar_reference` / `not_other`.** If the sentence only refers to the bar → reference. If the sentence itself fixes or widens the scope of the bar → not other (see below).
+10. **`purpose_unattainable_ground` / `necessity_condition`.** Both use 목적을 달성할 수 없다. A counterfactual clause before it ("미리 통지하면", "…하지 아니하면", "…로는") → necessity. Plain → ground.
+11. **`ensure_impossible_measure` / prohibition.** The addressee of the duty arranges the impossibility for others (`ha127b42504`, the officer must make the claim non-assignable). If the addressee is the one barred, it is a prohibition; none of that type was found in the sample.
+12. **`quoted_or_reported_content` / `legal_bar_reference`.** A register entry or notice that states a bar (`hb0bb9667f2`, `h2ce873f929`) is reported content, because the operative bar is in another sentence.
+13. **`numeric_ceiling` / no_power or prohibition.** See the note in the next section.
+
+## Not other
+
+Flagged, 2 sentences, both `not_other:prohibition`:
+
+- `h3be29c5403` (협동조합 기본법 시행령 제24조). The decree lists the businesses a social cooperative may not let non-members use. The phrase is a modifier, but this sentence is where the scope of the prohibition is fixed.
+- `hcee25847b9` (세무사법 제14조의3). "제1항의 수임할 수 없는 경우에는 다음 … 포함한다" widens the ban on accepting engagements to the listed cases; it is operative, not a mere reference.
+
+No sentence was flagged as `no_power` or `no_right`.
+
+Not flagged, but a second look is worthwhile:
+
+- **`numeric_ceiling`, 39 sentences.** These are the only assertions in the sample that state a norm. I kept them in `other` because the rule binds a quantity and 초과하다 has no actor. If the five-label scheme must absorb them, most would map to `no_power` (the authority or party cannot validly set a higher amount or longer term, for example `hc81a06b827`), and a few to `prohibition` on conduct (`hd79ed49a1a`, question time of 20 minutes). A separate top-level label for bounds would be cleaner than either.
+- **Register entries and notices that carry a bar:** `h9ffac19ebf`, `hb0bb9667f2`, `h7ab860a746`, `h2ce873f929`. If the Act has no other sentence stating the disposal restriction, these would be `no_power`.
+- **Measures with a restricting effect on third parties:** `ha127b42504` (claim made non-assignable), `h2f9c272ee2` (certificates made untradable). The sentence confers a duty or power on an official; the bar on the third party is its result.
+- **Definitions that encode a bar:** `h51042d710f` (age rating class), `h8a18040d6b` (definition of 결격사유).
+
+## Notes for a second labeller
+
+- `role` is a strong hint for three kinds only: assertion with 초과하다 → `numeric_ceiling`; result → `ensure_impossible_measure` unless it is "없게 된 경우" (then a trigger kind); form 없었던/없었음을 → `excuse_or_exemption` unless it is a record entry or a damages formula.
+- `group` is unreliable for the trigger kinds. `conduct_use` and `bare_do` spread over almost every kind.
+- "수 없다" sometimes expresses unwillingness, not impossibility ("동의할 수 없으면 그 사유를", "받아들일 수 없는 경우"). I put these in `fallback_trigger`, since the consequence is a duty to give reasons.
+- The same statutory formula recurs in many Acts (deputy clause, 몰수–추징, 후유장애 definition, register-check parenthetical). Label formula instances identically.

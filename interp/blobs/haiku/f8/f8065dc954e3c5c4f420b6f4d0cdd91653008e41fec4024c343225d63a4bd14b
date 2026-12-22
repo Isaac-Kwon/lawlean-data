@@ -1,0 +1,190 @@
+{
+ "law": "L000507",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "정위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000507.A5.P1",
+   "gloss": "x 는 사건 e 의 대상인 국제금융기구의 대한민국 정위원이다"
+  },
+  {
+   "name": "대리위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000507.A5.P1",
+   "gloss": "x 는 y 의 대리위원이다"
+  },
+  {
+   "name": "국제금융기구",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000507.A2.P1",
+   "gloss": "이 법상 국제금융기구"
+  },
+  {
+   "name": "재정경제부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000507.A5.P1",
+   "gloss": "x 는 재정경제부장관이다"
+  },
+  {
+   "name": "한국은행총재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000507.A5.P1",
+   "gloss": "x 는 한국은행 총재이다"
+  },
+  {
+   "name": "국제결제은행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000507.A5.P1",
+   "gloss": "x 는 국제결제은행이다"
+  },
+  {
+   "name": "지시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000507.A5.P2",
+   "gloss": "사건 e 에서 y 가 x 의 지시를 받아 행위한다"
+  },
+  {
+   "name": "교섭거래",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000507.A5.P2",
+   "gloss": "사건 e 는 x 가 국제금융기구 y 와 하는 사무·교섭 및 거래이다"
+  },
+  {
+   "name": "임치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A693",
+   "gloss": "x 는 임치계약"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "임치소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000507.A6",
+   "gloss": "x 는 y 의 임치소(任置所)이다"
+  },
+  {
+   "name": "국제금융기구자산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000507.A6",
+   "gloss": "c 는 기구 g 가 보유하는 내국통화 또는 그 밖의 자산이다"
+  },
+  {
+   "name": "협정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000507.A6",
+   "gloss": "p 는 기구 g 의 협정이다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "국제금융기구(g)",
+   "act": "정위원(e,x,g)",
+   "tgt": "정위원 지위",
+   "tgt_class": "right",
+   "obj": "국제금융기구",
+   "obj_class": "body",
+   "note": "각 국제금융기구의 대한민국 정위원이 된다는 자동 효과",
+   "id": "A5.N1",
+   "src": "L000507.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "한국은행총재(x)",
+   "cond": "국제금융기구(g) ∧ ¬국제결제은행(g)",
+   "act": "대리위원(x,g)",
+   "tgt": "대리위원 지위",
+   "tgt_class": "right",
+   "obj": "국제금융기구",
+   "obj_class": "body",
+   "exempt": "국제결제은행(g)",
+   "note": "다만 국제결제은행의 경우 한국은행 총재가 정위원이 된다는 단서는 N1 대상 및 N2 예외로 처리",
+   "id": "A5.N2",
+   "src": "L000507.A5.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "g",
+    "e"
+   ],
+   "subject": "한국은행총재(x)",
+   "cond": "국제금융기구(g) ∧ 교섭거래(e,x,g) ∧ 지시(e,x,재정경제부장관)",
+   "act": "대표(e,x)",
+   "tgt": "정부 대표 행위",
+   "tgt_class": "act",
+   "obj": "정부",
+   "obj_class": "body",
+   "note": "재정경제부장관의 지시를 받아 각 국제금융기구와 사무·교섭 및 거래를 하는 경우에 정부를 대표한다",
+   "id": "A5.N3",
+   "src": "L000507.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "g",
+    "c"
+   ],
+   "subject": "한국은행(x)",
+   "cond": "국제금융기구(g) ∧ 협정(p,g) ∧ 국제금융기구자산(c,g)",
+   "act": "임치소(x,g)",
+   "tgt": "내국통화 또는 그 밖의 자산",
+   "tgt_class": "record",
+   "obj": "임치소",
+   "obj_class": "body",
+   "note": "각 국제금융기구의 협정에 따라 성립하는 법적 지위 부여 (선언적 성격의 구성 규정)",
+   "id": "A6.N1",
+   "src": "L000507.A6"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,2055 @@
+{
+ "law": "L001853",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "사용자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용 y 의 사용자"
+  },
+  {
+   "name": "전기공급비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A3.P1",
+   "gloss": "x 는 전기를 공급하려는 지역의 배전시설공사·자가발전시설공사·개체공사에 드는 비용"
+  },
+  {
+   "name": "충당자금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A3.P1",
+   "gloss": "c 는 비용 k 를 충당하는 자금 (재정융자금·일시부담금·보조금 중 하나)"
+  },
+  {
+   "name": "재정융자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A3.P1.I1",
+   "gloss": "x 는 재정융자금"
+  },
+  {
+   "name": "일시부담금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A3.P1.I2",
+   "gloss": "x 는 전기사용자 y 의 일시부담금 (대통령령으로 정하는 전기사용자)"
+  },
+  {
+   "name": "보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A3.P1.I3",
+   "gloss": "x 는 국가와 지방자치단체의 보조금"
+  },
+  {
+   "name": "내선시설공사비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A3.P2",
+   "gloss": "k 는 내선시설 공사비"
+  },
+  {
+   "name": "재정융자한도",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "재정융자금의 한도 (상환금과 전기요금 부담 능력 고려)",
+   "src": "L001853.A3.P3"
+  },
+  {
+   "name": "보조금부담비율",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보조금에 대한 국가와 지방자치단체의 부담비율",
+   "src": "L001853.A3.P5"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "자가발전시설공사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001853.A2.I1",
+   "gloss": "x 는 배전사업자가 전기를 공급할 수 없는 섬에 전기를 공급하는 시설을 설치하기 위한 발전시설공사 및 배전시설공사",
+   "params": [
+    "x"
+   ],
+   "def": "발전시설공사(x) ∨ 배전시설공사(x)"
+  },
+  {
+   "name": "발전시설공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I1",
+   "gloss": "x 는 발전시설을 설치하는 공사(태양열·풍력 등 대체에너지 포함)"
+  },
+  {
+   "name": "배전시설공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I1",
+   "gloss": "x 는 배전시설을 설치하는 공사(송전·변전시설공사 제외)"
+  },
+  {
+   "name": "배전사업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001853.A2.I1",
+   "see": "L001854.A2.I8",
+   "gloss": "x 는 전기사업법 제7조제1항에 따라 배전사업의 허가를 받은 자"
+  },
+  {
+   "name": "전기사업자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001853.A2.I2",
+   "gloss": "x 는 한국전력공사법에 따른 한국전력공사",
+   "params": [
+    "x"
+   ],
+   "def": "한국전력공사(x)"
+  },
+  {
+   "name": "한국전력공사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001853.A2.I2",
+   "see": "L000286",
+   "gloss": "한국전력공사법상의 한국전력공사"
+  },
+  {
+   "name": "단위공사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 전기가 공급되지 않는 지역의 전기공급을 촉진하기 위해 이 법에 따라 하는 전기시설공사로서, 전기사업자가 하나의 집단공사로 인정하는 배전시설공사 또는 지방자치단체장이 하나의 집단공사로 인정하는 자가발전시설공사",
+   "params": [
+    "x"
+   ],
+   "def": "전기시설공사(x) ∧ (∃ y. 전기사업자(y) ∧ 집단공사인정(y,x) ∧ 배전시설공사(x)) ∨ (∃ z. 지방자치단체장(z) ∧ 집단공사인정(z,x) ∧ 자가발전시설공사(x))"
+  },
+  {
+   "name": "전기시설공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 전기시설을 설치하는 공사"
+  },
+  {
+   "name": "집단공사인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "y 가 공사 x 를 하나의 집단공사로 인정함"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 특별시장·광역시장·도지사·특별자치도지사·시장 또는 군수",
+   "params": [
+    "x"
+   ],
+   "def": "특별시장(x) ∨ 광역시장(x) ∨ 도지사(x) ∨ 특별자치도지사(x) ∨ 시장(x) ∨ 군수(x)"
+  },
+  {
+   "name": "특별시장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 특별시장"
+  },
+  {
+   "name": "광역시장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 광역시장"
+  },
+  {
+   "name": "도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 도지사"
+  },
+  {
+   "name": "특별자치도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 특별자치도지사"
+  },
+  {
+   "name": "시장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 시장"
+  },
+  {
+   "name": "군수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "x 는 군수"
+  },
+  {
+   "name": "계약전력",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001853.A2.I4",
+   "gloss": "x 는 전기사업자(자가발전시설에 의하여 전기를 공급하는 지역은 시장·군수)와 전기사용자 간의 약정에 따라 전기사용자가 사용할 수 있는 최대전력",
+   "params": [
+    "x"
+   ],
+   "def": "최대사용전력(x) ∧ (∃ y z. 전기사용자(z) ∧ 약정(y,z) ∧ 최대사용가능(x,z,y))"
+  },
+  {
+   "name": "최대사용전력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I4",
+   "gloss": "x 는 최대전력"
+  },
+  {
+   "name": "약정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A2.I4",
+   "gloss": "y 와 z 사이의 약정"
+  },
+  {
+   "name": "최대사용가능",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001853.A2.I4",
+   "gloss": "전력 x 를 전기사용자 z 가 약정 y 에 따라 사용할 수 있음"
+  },
+  {
+   "name": "전기사용자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I4",
+   "gloss": "x 는 전기사용자"
+  },
+  {
+   "name": "자가발전시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A2.I1",
+   "gloss": "x 는 자가발전시설"
+  },
+  {
+   "name": "설치관리운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A18.P1",
+   "gloss": "x 가 개체 i 를 설치 및 관리ㆍ운영한다"
+  },
+  {
+   "name": "시장군수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A18.P1",
+   "gloss": "x 는 시장ㆍ군수"
+  },
+  {
+   "name": "적임자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A18.P1",
+   "gloss": "x 는 자가발전시설 설치 및 관리ㆍ운영의 적임자로 인정되는 자"
+  },
+  {
+   "name": "위임설치관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A18.P1",
+   "gloss": "x 가 y 에게 자가발전시설을 설치 및 관리ㆍ운영하게 한다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "arity_check": 2,
+   "phrase": "필요하다고 인정하면",
+   "src": "L001853.A18.P1"
+  },
+  {
+   "name": "효율적운영",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "효율적으로 하기 위하여",
+   "src": "L001853.A18.P1"
+  },
+  {
+   "name": "보조대상비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A18.P2",
+   "gloss": "x 가 y 의 운영에 필요한 비용의 일부를 보조한다"
+  },
+  {
+   "name": "운영자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A18.P2",
+   "gloss": "x 는 자가발전시설의 설치 및 관리ㆍ운영자"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "기술지원요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20.P1",
+   "gloss": "c 는 자가발전시설공사에 대해 시장·군수가 요청한 설계·감리 등 기술지원이다"
+  },
+  {
+   "name": "기술지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20.P1",
+   "gloss": "c 는 자가발전시설공사에 관한 설계·감리 등 기술지원이다"
+  },
+  {
+   "name": "정기순회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20.P2",
+   "gloss": "c 는 자가발전시설로 전기를 공급하는 지역을 정기적으로 순회하는 것이다"
+  },
+  {
+   "name": "정기보수교육",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20.P2",
+   "gloss": "c 는 정기보수 및 관리·운영 요원에 대한 교육이다"
+  },
+  {
+   "name": "집단거주지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A20.P3",
+   "gloss": "x 는 10호 이상의 집단거주지역이다"
+  },
+  {
+   "name": "자가발전시설인수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20.P3",
+   "gloss": "c 는 자가발전시설을 인수하는 것이다"
+  },
+  {
+   "name": "인수지역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20.P3",
+   "gloss": "y 는 자가발전시설을 인수하여 전기를 공급하는 지역이다"
+  },
+  {
+   "name": "무상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A20.P3",
+   "gloss": "c 는 대가 없이 이루어지는 것이다"
+  },
+  {
+   "name": "지원지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A20.P4",
+   "gloss": "x 는 자가발전시설 운영비 전액을 지원받는 집단거주지역이다"
+  },
+  {
+   "name": "운영비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20.P4",
+   "gloss": "c 는 자가발전시설 운영에 드는 비용 전액(전기요금 충당분 제외)의 지원이다"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20.P3",
+   "gloss": "관할 시장·군수와 협의한 사건 e 의 내용 c"
+  },
+  {
+   "name": "적용대상지역",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "⊤",
+   "src": "L001853",
+   "gloss": "x 는 이 법의 적용 대상 지역"
+  },
+  {
+   "name": "기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "농어촌 촌락 지역의 기준 (주민 대부분이 농어업 영위)",
+   "src": "L001853.A2_2"
+  },
+  {
+   "name": "적용지역외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A3_2",
+   "gloss": "x 는 제2조의2에 따른 적용 대상 지역 외의 지역"
+  },
+  {
+   "name": "전기공급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A3_2",
+   "gloss": "x 가 지역 y 에 전기를 공급하려 함"
+  },
+  {
+   "name": "배전시설공사비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A3_2",
+   "gloss": "사건 k 가 지역 y 의 배전시설공사에 드는 비용"
+  },
+  {
+   "name": "자가발전개체공사비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A3_2",
+   "gloss": "사건 k 가 자가발전시설공사 및 개체공사에 드는 비용"
+  },
+  {
+   "name": "재정융자지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001853.A3_2",
+   "gloss": "국가 x 가 사건 k 의 비용에 대해 재정융자금 c 를 지원"
+  },
+  {
+   "name": "재정융자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A3.P1.I1",
+   "gloss": "e 는 재정융자"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "심사결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A5.P1",
+   "gloss": "c 는 사건 e 에서 기후에너지환경부장관이 심사·결정한 농어촌전기공급 사업계획서·자금계획서"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A4.P2",
+   "gloss": "x 는 농어촌전기공급 사업계획서"
+  },
+  {
+   "name": "자금계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A4.P2",
+   "gloss": "x 는 자금계획서"
+  },
+  {
+   "name": "국가보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A5.P1",
+   "gloss": "x 는 국가보조금"
+  },
+  {
+   "name": "예산계상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A5.P1",
+   "gloss": "사건 e 에서 개체 c 를 다음 연도 예산에 계상(計上)함"
+  },
+  {
+   "name": "제출됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A4.P2",
+   "gloss": "c 는 전기사업자가 제4조제2항에 따라 기후에너지환경부장관에게 제출한 것"
+  },
+  {
+   "name": "심사결정완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A5.P1",
+   "gloss": "x 는 제5조제1항에 따라 심사·결정된 것"
+  },
+  {
+   "name": "송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A5.P2",
+   "gloss": "사건 e 에서 c 를 상대방에게 보냄"
+  },
+  {
+   "name": "부담보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A3.P1.I3",
+   "gloss": "x 는 제3조제1항제3호에 따라 시·도지사가 부담하여야 할 보조금"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A4.P1",
+   "gloss": "x 는 시·도지사"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "융자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A6.P1",
+   "gloss": "사건 e 로 국가가 전기사업자에게 재정융자금을 융자한다"
+  },
+  {
+   "name": "연대채무",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001853.A6.P2",
+   "gloss": "x,y 가 단위공사 i 의 재정융자금 상환에 관하여 연대하여 채무를 진다"
+  },
+  {
+   "name": "목적외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A6.P3",
+   "gloss": "사건 e 로 재정융자금 c 를 이 법에 규정된 목적 외에 사용한다"
+  },
+  {
+   "name": "이법목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A6.P3",
+   "gloss": "x 는 이 법에 규정된 목적"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "보낸다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A7.P1",
+   "gloss": "c 는 사건 e 로 기후에너지환경부장관이 보내는 사업계획서·자금계획서"
+  },
+  {
+   "name": "확정예산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A5.P1",
+   "gloss": "x 는 확정된 예산(제5조제1항)이다"
+  },
+  {
+   "name": "기후에너지환경부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A7.P1",
+   "gloss": "x 는 기후에너지환경부장관"
+  },
+  {
+   "name": "시ㆍ도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A4.P1",
+   "gloss": "x 는 시ㆍ도지사 (지방자치단체장 중 시·도)"
+  },
+  {
+   "name": "예치한다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A7.P2",
+   "gloss": "사건 e 로 x 가 y 를 전기사업자에게 예치한다"
+  },
+  {
+   "name": "받는다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A7.P2",
+   "gloss": "사건 e 로 x 가 사업계획서·자금계획서를 받는다"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001853.A7.P2",
+   "phrase": "2개월 이내"
+  },
+  {
+   "name": "일괄납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A7.P3",
+   "gloss": "사건 e 로 x 가 일시부담금을 단위공사별로 일괄하여 낸다"
+  },
+  {
+   "name": "증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A7.P3",
+   "gloss": "x 는 일시부담금 납부 증명서"
+  },
+  {
+   "name": "전기시설요청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A7.P3",
+   "gloss": "x 는 전기시설요청서"
+  },
+  {
+   "name": "제출한다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A7.P3",
+   "gloss": "사건 e 로 x 가 증명서·요청서를 제출한다"
+  },
+  {
+   "name": "사업계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A8",
+   "gloss": "x 는 사업계획"
+  },
+  {
+   "name": "공사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A8",
+   "gloss": "e 는 공사 k (전기공급 공사)"
+  },
+  {
+   "name": "공사시작",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A8",
+   "gloss": "사건 e 가 공사 k 를 시작함"
+  },
+  {
+   "name": "수령",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001853.A8",
+   "gloss": "행위자 x 가 자료 i 를 받음 (재정융자금·보조금·전기시설요청서)"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001853.A8",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이"
+  },
+  {
+   "name": "예산확정시설예정공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A9.P1",
+   "gloss": "x 는 제5조제1항에 따라 예산이 확정된 시설예정공사이다"
+  },
+  {
+   "name": "시공불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A9.P1",
+   "gloss": "x 가 i(공사)를 부득이한 사유로 시공할 수 없다"
+  },
+  {
+   "name": "부득이사유",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "부득이한 사유",
+   "src": "L001853.A9.P1",
+   "gloss": "사유 k 가 부득이한 사유인지 여부 (불확정 개념)"
+  },
+  {
+   "name": "보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A9.P1",
+   "gloss": "c 는 사유를 기재한 보고 내용"
+  },
+  {
+   "name": "사유타당",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "타당하다고 인정",
+   "src": "L001853.A9.P2",
+   "gloss": "보고된 사유 k 가 타당하다고 인정됨 (행정청 판단)"
+  },
+  {
+   "name": "공사비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A9.P2",
+   "gloss": "m 은 공사비이다"
+  },
+  {
+   "name": "전용조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A9.P2",
+   "gloss": "m 을 다른 단위공사에 전용조치한다"
+  },
+  {
+   "name": "보고수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A9.P2",
+   "gloss": "x 가 보고 k 를 받았다"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "상환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A11.P1",
+   "gloss": "e 는 재정융자금 c 의 상환 (5년 거치 후 30년 균등 분할)"
+  },
+  {
+   "name": "무이자상환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A11.P2",
+   "gloss": "e 는 무이자로 이루어지는 상환"
+  },
+  {
+   "name": "상환실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A11.P3",
+   "gloss": "x 는 재정융자금 상환 실적"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A11.P3",
+   "gloss": "e 는 실적 c 의 보고"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001853.A11.P3",
+   "phrase": "필요한 경우"
+  },
+  {
+   "name": "전기미공급지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A12_2.P1",
+   "gloss": "지역 i 는 전기가 공급되지 아니하는 지역이다"
+  },
+  {
+   "name": "시설공사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12_2.P1",
+   "gloss": "e 는 사건 i 의 전기공급을 위한 시설공사이다"
+  },
+  {
+   "name": "협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12_2.P1",
+   "gloss": "사건 e 는 x 가 시설공사 k 에 협조하는 행위이다"
+  },
+  {
+   "name": "배전시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A12_2.P2",
+   "gloss": "s 는 이 법에 따라 설치하는 배전시설이다"
+  },
+  {
+   "name": "준공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A12_2.P2",
+   "gloss": "s 가 준공되었다"
+  },
+  {
+   "name": "인수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12_2.P2",
+   "gloss": "사건 e 는 x 가 배전시설 s 를 인수하는 행위이다"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "자가발전시설공급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A13",
+   "gloss": "x 는 자가발전시설에 의하여 공급하는 전기"
+  },
+  {
+   "name": "자가발전개체신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A13",
+   "gloss": "y 는 자가발전시설을 개체하려는 자 x 의 신청서"
+  },
+  {
+   "name": "단위공사별",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A2.I3",
+   "gloss": "신청서 y 가 단위공사 c 별로 묶임"
+  },
+  {
+   "name": "매년3월말까지",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001853.A13",
+   "phrase": "매년 3월 말일까지",
+   "gloss": "사건 a 가 매년 3월 말일까지 e 에 이루어짐"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "계상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A14.P1",
+   "gloss": "e 는 사건, c 는 다음 연도 예산에 계상되는 재정융자금·보조금"
+  },
+  {
+   "name": "발송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A14.P2",
+   "gloss": "e 는 사건, c 는 심사·결정된 계획서 등 송부 대상"
+  },
+  {
+   "name": "예산확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A15.P1",
+   "gloss": "x 의 예산 e 가 확정되었다. 제14조제1항 참조"
+  },
+  {
+   "name": "사업계획서송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A15.P1",
+   "gloss": "사건 e 로 개체 y 가 확정된 사업계획서와 자금계획서를 받는다"
+  },
+  {
+   "name": "사업계획서접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A15.P2",
+   "gloss": "x 가 사업계획서와 자금계획서를 받았다 (제1항 근거)"
+  },
+  {
+   "name": "관할시장군수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A15.P2",
+   "gloss": "y 는 x 의 관할 시장·군수다"
+  },
+  {
+   "name": "시도지사관할",
+   "arity": 2,
+   "kind": "def",
+   "src": "L001853.A15.P2",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "관할(x,y)"
+  },
+  {
+   "name": "지원가능비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20_2",
+   "gloss": "c 는 사건 k 의 기금에서 지원할 수 있는 전기사업자의 비용 항목"
+  },
+  {
+   "name": "기금지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A20_2",
+   "gloss": "사건 e 는 전력산업기반기금에서 비용을 지원하는 사건"
+  },
+  {
+   "name": "전력산업기반기금",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001854.A48",
+   "see": "L001854.A48",
+   "gloss": "「전기사업법」 제48조의 기금"
+  },
+  {
+   "name": "준용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A21",
+   "gloss": "x 는 제21조에서 준용되는 조문(제6조·제9조·제11조제1항·제2항·제12조) 중 하나"
+  },
+  {
+   "name": "감독권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A22.P1",
+   "gloss": "x 가 사건 e 의 대상인 감독을 할 수 있는 권한"
+  },
+  {
+   "name": "시정명령권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A22.P1",
+   "gloss": "x 가 필요 시 시정을 명할 수 있는 권한"
+  },
+  {
+   "name": "보고요구권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A22.P2",
+   "gloss": "x 가 필요하다고 인정하면 보고를 요구할 수 있는 권한"
+  },
+  {
+   "name": "감독대상",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "재정융자금 사용과 배전·자가발전시설공사 시공 상황",
+   "src": "L001853.A22.P1"
+  },
+  {
+   "name": "필요성판단",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L001853.A22.P1"
+  },
+  {
+   "name": "적용배제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853",
+   "gloss": "c 는 법 a 가 규정 b 의 적용을 배제하는 관계 (배제하지 아니함)"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A1",
+   "gloss": "x 가 목적 c 를 가진다"
+  },
+  {
+   "name": "촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A1",
+   "gloss": "x 가 전기공급을 촉진한다, 대상 c"
+  },
+  {
+   "name": "전기미공급농어촌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A1",
+   "gloss": "x 는 전기가 공급되어 있지 아니한 농어촌"
+  },
+  {
+   "name": "농어업생산력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A1",
+   "gloss": "x 는 농어업의 생산력"
+  },
+  {
+   "name": "농어민생활",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A1",
+   "gloss": "x 는 농어민의 생활"
+  },
+  {
+   "name": "농어촌전기공급사업계획서통지받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A16",
+   "gloss": "개체 x 가 사건 n 으로 농어촌전기공급 사업계획서와 자금계획서의 통지를 받았다"
+  },
+  {
+   "name": "시작",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A16",
+   "gloss": "사건 e 는 공사의 시작이다"
+  },
+  {
+   "name": "징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12.P1",
+   "gloss": "사건 e 에서 개체 c 를 징수함"
+  },
+  {
+   "name": "상환금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A12.P1",
+   "gloss": "x 는 재정융자금의 상환금"
+  },
+  {
+   "name": "전기요금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A12.P1",
+   "gloss": "x 는 전기요금"
+  },
+  {
+   "name": "호수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12.P2.I1",
+   "gloss": "y 는 전기사용자 x 의 호수로 본다"
+  },
+  {
+   "name": "계약전력초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A12.P2.I2",
+   "gloss": "계약전력이 3킬로와트를 초과함"
+  },
+  {
+   "name": "분할상환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12.P3",
+   "gloss": "사건 e 에서 상환금 c 를 연 4회로 나누어 상환함"
+  },
+  {
+   "name": "초과분부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12.P4",
+   "gloss": "사건 e 에서 초과분 c 를 우선 부담함"
+  },
+  {
+   "name": "초과발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001853.A12.P4",
+   "gloss": "이농 및 사용폐지로 상환금 월부담금액이 배전시설공사 당시 부담액을 초과함"
+  },
+  {
+   "name": "보전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12.P4",
+   "gloss": "사건 e 에서 초과분 c 를 보전함"
+  },
+  {
+   "name": "예산반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001853.A12.P4",
+   "gloss": "사건 e 에서 c 를 다음 연도 예산에 반영함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "k"
+   ],
+   "subject": "⊤",
+   "cond": "전기공급비용(k)",
+   "act": "∃ c. 충당자금(c,k)",
+   "tgt": "배전시설공사 비용",
+   "tgt_class": "money",
+   "obj": "전기공급비용",
+   "obj_class": "money",
+   "note": "재원 열거 선언, 권한·의무 아님",
+   "id": "A3.N1",
+   "src": "L001853.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "k"
+   ],
+   "subject": "⊤",
+   "cond": "내선시설공사비(k,k)",
+   "act": "∃ y. 전기사용자(y) ∧ 부담(y,k)",
+   "tgt": "내선시설 공사비",
+   "tgt_class": "money",
+   "obj": "내선시설 공사비",
+   "obj_class": "money",
+   "id": "A3.N2",
+   "src": "L001853.A3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "k",
+    "s"
+   ],
+   "subject": "⊤",
+   "cond": "전기공급비용(k) ∧ 보조금(s)",
+   "act": "∃ e. 부담(e,s)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "보조금 액은 공사비에서 재정융자금·일시부담금을 뺀 금액",
+   "id": "A3.N4",
+   "src": "L001853.A3.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "시장군수(x)",
+   "cond": "자가발전시설(i) ∧ 필요인정(x,i) ∧ 효율적운영(i)",
+   "act": "∃ y. 적임자(y) ∧ 위임설치관리(x,y,i)",
+   "tgt": "자가발전시설의 설치 및 관리ㆍ운영",
+   "tgt_class": "measure",
+   "obj": "자가발전시설",
+   "obj_class": "measure",
+   "note": "위임은 시장ㆍ군수의 책임하에 이루어짐; 위임 대상 y 는 적임자",
+   "id": "A18.N1",
+   "src": "L001853.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "운영자(y) ∧ 설치관리운영(y,i) ∧ 자가발전시설(i)",
+   "act": "보조대상비용(x,y)",
+   "tgt": "운영에 필요한 비용의 일부",
+   "tgt_class": "money",
+   "obj": "자가발전시설",
+   "obj_class": "measure",
+   "note": "제1항의 운영자를 가리킴(참조 P1)",
+   "id": "A18.N2",
+   "src": "L001853.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "c"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "시장·군수(r) ∧ ∃ e. 기술지원요청(e,c) ∧ 행위자(e,r) ∧ 상대방(e,x) ∧ 대상(e,c)",
+   "act": "∃ e. 따름(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "기술지원 요청",
+   "tgt_class": "proceeding",
+   "obj": "자가발전시설공사",
+   "obj_class": "act",
+   "id": "A20.N1",
+   "src": "L001853.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "자가발전시설(z) ∧ 전기공급지역(z)",
+   "act": "∃ e. 순회(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 정기적(e) ∧ ∃ f. 정기보수교육(f) ∧ 행위자(f,x) ∧ 상대방(f,요원) ∧ 실시(e,f)",
+   "tgt": "정기보수 및 요원 교육",
+   "tgt_class": "proceeding",
+   "obj": "자가발전시설",
+   "obj_class": "act",
+   "id": "A20.N2",
+   "src": "L001853.A20.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "r",
+    "e"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "집단거주지역(z) ∧ 자가발전시설(z) ∧ ∃ r. 시장·군수(r) ∧ 협의(e,r) ∧ 행위자(e,x) ∧ 대상(e,z)",
+   "act": "∃ f. 자가발전시설인수(f) ∧ 행위자(f,x) ∧ 대상(f,z) ∧ 전기공급(f)",
+   "tgt": "자가발전시설 인수",
+   "tgt_class": "act",
+   "obj": "자가발전시설",
+   "obj_class": "act",
+   "note": "기후에너지환경부장관 기준 준수는 하위 기준으로 미표현",
+   "id": "A20.N3",
+   "src": "L001853.A20.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "∃ f. 자가발전시설인수(f) ∧ 행위자(f,x)",
+   "act": "무상(f)",
+   "tgt": "자가발전시설 인수",
+   "tgt_class": "act",
+   "obj": "자가발전시설",
+   "obj_class": "act",
+   "id": "A20.N4",
+   "src": "L001853.A20.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "z"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "집단거주지역(z) ∧ 자가발전시설(z) ∧ ¬ 인수지역(z)",
+   "act": "∃ f. 운영비지원(f) ∧ 행위자(f,x) ∧ 대상(f,z)",
+   "tgt": "운영비 전액",
+   "tgt_class": "money",
+   "obj": "자가발전시설 운영",
+   "obj_class": "act",
+   "exempt": "∃ e. 인수지역(z) ∧ 행위자(e,x)",
+   "id": "A20.N5",
+   "src": "L001853.A20.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ z. (전기사업자(z) ∨ ¬전기사업자(z)) ∧ 전기공급(z,y) ∧ 적용지역외(y) ∧ 배전시설공사비용(k,y) ∧ 자가발전개체공사비용(k,y)",
+   "act": "재정융자지원(x,k,c)",
+   "tgt": "재정융자금",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "note": "조건의 전기공급 주체 z 는 전기사업자 또는 그 외의 자 전체를 가리키며, 원문상 두 경우 모두 포함됨. 지역 y 와 사건 k 의 결속은 암묵적임",
+   "id": "A3_2.N1",
+   "src": "L001853.A3_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "사업계획서(c) ∧ 제출됨(c,x) ∧ 자금계획서(c)",
+   "act": "∃ e. 심사결정(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "농어촌전기공급 사업계획서와 자금계획서",
+   "tgt_class": "record",
+   "obj": "농어촌전기공급 사업계획서",
+   "obj_class": "record",
+   "note": "병렬 구조: 심사·결정 대상은 사업계획서와 자금계획서",
+   "id": "A5.N1",
+   "src": "L001853.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "재정융자금(i) ∨ 국가보조금(i)",
+   "act": "∃ e. 예산계상(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "재정융자금과 국가보조금",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "note": "이에 드는(심사·결정에 따른) 비용을 다음 연도 예산에 계상",
+   "id": "A5.N2",
+   "src": "L001853.A5.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "심사결정완료(c) ∧ 사업계획서(c) ∨ 자금계획서(c)",
+   "act": "∀ y. (시도지사(y) ∨ 전기사업자(y)) → ∃ e. 송부(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "심사·결정된 사업계획서와 자금계획서",
+   "tgt_class": "record",
+   "obj": "심사·결정된 사업계획서와 자금계획서",
+   "obj_class": "record",
+   "note": "N3 은 원문상 제2항 첫 문장(송부)이며 예산계상 절은 별도 슬롯 없이 아래 보조금 계상과 연결",
+   "id": "A5.N3",
+   "src": "L001853.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "국가(e)",
+   "cond": "재정융자금(c)",
+   "act": "∃ y. 전기사용자(y) ∧ ∃ b. 전기사업자(b) ∧ 융자(e,c) ∧ 행위자(e,b) ∧ 대상(e,y)",
+   "tgt": "재정융자금",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "note": "주체 국가는 아래 act 의 행위자 역할에 해당; 재정융자금 주체 표기는 원문 '재정융자금은 국가가'에 따름",
+   "id": "A6.N1",
+   "src": "L001853.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "전기사용자(x) ∧ 전기사업자(y)",
+   "cond": "단위공사(i)",
+   "act": "연대채무(x,y,i)",
+   "tgt": "재정융자금 상환",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "note": "'이 법에 따른 전기사용자'는 단위공사 후 사용 시작자를 포함",
+   "id": "A6.N2",
+   "src": "L001853.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "재정융자금(c)",
+   "cond": "이법목적(p)",
+   "act": "¬ ∃ e. 목적외사용(e,c)",
+   "tgt": "재정융자금",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "note": "원문 주체 재정융자금을 객체로 취급하여 금지 대상 행위자는 사용 주체로 둠",
+   "id": "A6.N3",
+   "src": "L001853.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "확정예산(a) ∧ 행위자(a,x)",
+   "act": "∃ e c. 보낸다(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 사업계획서(c) ∧ 자금계획서(c)",
+   "tgt": "사업계획서·자금계획서",
+   "tgt_class": "record",
+   "obj": "농어촌전기공급 사업계획서",
+   "obj_class": "record",
+   "note": "상대방 y 는 관할 시ㆍ도지사와 전기사업자",
+   "id": "A7.N1",
+   "src": "L001853.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a",
+    "e"
+   ],
+   "subject": "시ㆍ도지사(x)",
+   "cond": "받는다(e) ∧ 행위자(e,x) ∧ 사업계획서(k) ∧ 기한내(e,a)",
+   "act": "∃ c. 예치한다(c) ∧ 행위자(c,x) ∧ 상대방(c,y) ∧ 대상(c,i) ∧ 일시부담금(i) ∧ 보조금(i) ∧ 단위공사(u) ∧ 대상(c,u)",
+   "tgt": "일시부담금·보조금",
+   "tgt_class": "money",
+   "obj": "일시부담금",
+   "obj_class": "money",
+   "note": "2개월 이내는 timely 술어로, 단위공사별 예치",
+   "id": "A7.N2",
+   "src": "L001853.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "전기사용자(x)",
+   "cond": "일시부담금(i) ∧ 기한내(a,i)",
+   "act": "∃ e. 일괄납부(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 상대방(e,y) ∧ 시장군수(y) ∧ ∃ f c. 제출한다(f) ∧ 행위자(f,x) ∧ 상대방(f,z) ∧ 전기사업자(z) ∧ 내용(f,c) ∧ 증명서(c) ∧ 전기시설요청서(c)",
+   "tgt": "증명서·전기시설요청서",
+   "tgt_class": "record",
+   "obj": "일시부담금",
+   "obj_class": "money",
+   "note": "기한은 제2항 기한 참조",
+   "id": "A7.N3",
+   "src": "L001853.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "∃ i. (재정융자금(i) ∨ 보조금(i) ∨ 전기시설요청서(i)) ∧ 수령(a,x,i) ∧ 사업계획(i)",
+   "act": "∃ e. 공사시작(e,k) ∧ 행위자(e,x) ∧ 지체없이(a,e)",
+   "tgt": "공사 시작",
+   "tgt_class": "act",
+   "obj": "전기공급 공사",
+   "obj_class": "act",
+   "note": "수령 사건 a 와 공사 k 의 결속은 암묵적; 사업계획에 따른 공사 k 로 해석",
+   "id": "A8.N1",
+   "src": "L001853.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "예산확정시설예정공사(i) ∧ 시공불능(x,i) ∧ 부득이사유(k,i)",
+   "act": "∃ e c. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,기후에너지환경부장관) ∧ 내용(e,c) ∧ 보고서(c)",
+   "tgt": "사유",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "proceeding",
+   "note": "보고 주체·상대방 구조는 암묵 결속 포함",
+   "id": "A9.N1",
+   "src": "L001853.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "∃ e. 보고수령(x,e) ∧ 사유타당(k)",
+   "act": "⊤",
+   "tgt": "사업계획",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "note": "병렬 절 1/2 — 조건 부분만 기술, 실제 변경 효력은 N3 에 대응",
+   "id": "A9.N2",
+   "src": "L001853.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "m",
+    "c"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "사업계획(c) ∧ 공사비(m) ∧ 사유타당(k) ∧ 보고수령(x,e)",
+   "act": "∃ e. 사업계획변경(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 전용조치(m)",
+   "tgt": "공사비",
+   "tgt_class": "money",
+   "obj": "단위공사",
+   "obj_class": "proceeding",
+   "alt": "⊥",
+   "note": "병렬 절 2/2 — 사업계획 변경 및 공사비 전용조치 권한",
+   "id": "A9.N3",
+   "src": "L001853.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "재정융자금(x)",
+   "cond": "재정융자금(c)",
+   "act": "∃ e. 상환(e) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "재정융자금",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "id": "A11.N1",
+   "src": "L001853.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "상환(e)",
+   "act": "무이자상환(e)",
+   "tgt": "상환",
+   "tgt_class": "act",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "note": "제1항에 따른 상환 = 상환(e) 로 해석",
+   "id": "A11.N2",
+   "src": "L001853.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "필요(x) ∧ 전기사업자(y)",
+   "act": "∃ e c. 보고(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 상환실적(c)",
+   "tgt": "상환 실적",
+   "tgt_class": "record",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "id": "A11.N3",
+   "src": "L001853.A11.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "배전사업자(x)",
+   "cond": "전기미공급지역(i) ∧ ∃ k. 시설공사(k,i)",
+   "act": "∃ e. 협조(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "시설공사",
+   "tgt_class": "act",
+   "obj": "전기공급",
+   "obj_class": "act",
+   "id": "A12_2.N1",
+   "src": "L001853.A12_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "i",
+    "a"
+   ],
+   "subject": "배전사업자(x)",
+   "cond": "전기미공급지역(i) ∧ 배전시설(s) ∧ 준공(s)",
+   "act": "∃ e. 인수(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 지체없이(a,e) ∧ ∃ f. 전기공급(f) ∧ 행위자(f,x) ∧ 대상(f,i)",
+   "tgt": "배전시설",
+   "tgt_class": "measure",
+   "obj": "전기공급",
+   "obj_class": "act",
+   "id": "A12_2.N2",
+   "src": "L001853.A12_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "자가발전시설공급(c) ∧ 자가발전개체신청(y,x) ∧ 단위공사별(y,c)",
+   "act": "∃ e p. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,p) ∧ 기후에너지환경부장관(p) ∧ 내용(e,y) ∧ 사업계획서(y) ∧ 자금계획서(y)",
+   "tgt": "사업계획서와 자금계획서",
+   "tgt_class": "record",
+   "obj": "사업계획",
+   "obj_class": "record",
+   "note": "원문 '종합하여' 및 '제출한다' 를 하나의 제출 사건으로 묶음; 제출 기한 매년3월말까지 는 norm 의 시간 조건으로 별도 결속 필요",
+   "id": "A13.N1",
+   "src": "L001853.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "사업계획서(c) ∧ 자금계획서(c)",
+   "act": "∃ e. 심사결정(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "사업계획서와 자금계획서",
+   "tgt_class": "record",
+   "obj": "농어촌전기공급 사업계획서",
+   "obj_class": "record",
+   "note": "제13조 참조",
+   "id": "A14.N1",
+   "src": "L001853.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "재정융자금(c) ∨ 보조금(c)",
+   "act": "∃ e. 계상(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "재정융자금과 보조금",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "id": "A14.N2",
+   "src": "L001853.A14.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "보조금(c)",
+   "act": "∃ e. 계상(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "지방자치단체장 부담 보조금",
+   "obj_class": "money",
+   "note": "지방자치단체장 부담분 계상 주체 표기 원문 그대로 반영, 제3조제1항제3호 참조",
+   "id": "A14.N3",
+   "src": "L001853.A14.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "예산확정(i) ∧ 행위자(e,x)",
+   "act": "∃ y. 시도지사(y) ∧ 관할(y,i) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "사업계획서와 자금계획서",
+   "tgt_class": "record",
+   "obj": "농어촌전기공급 사업계획서",
+   "obj_class": "record",
+   "note": "전기사업자에게 보내는 상대는 ∃ z. 전기사업자(z) ∧ 상대방(e,z) 로 추가 가능; 원문상 보내는 상대 두 곳을 하나의 선언으로 묶음",
+   "id": "A15.N1",
+   "src": "L001853.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "∃ p. 사업계획서접수(x,p)",
+   "act": "∃ e2. 알림(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 관할시장군수(y,x) ∧ 대상(e2,p)",
+   "tgt": "사업계획서와 자금계획서 접수 사실",
+   "tgt_class": "record",
+   "obj": "농어촌전기공급 사업계획서",
+   "obj_class": "record",
+   "id": "A15.N2",
+   "src": "L001853.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "지원가능비용(c,x)",
+   "act": "∃ e. 기금지원(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "전력산업기반기금",
+   "obj_class": "money",
+   "note": "각 호의 비용 목록은 지원가능비용의 정의로 흡수; 참조 법 제48조 기금 연결",
+   "id": "A20_2.N1",
+   "src": "L001853.A20_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "자가발전시설공사(x)",
+   "cond": "⊤",
+   "act": "∀ r. 준용대상(r) → 적용(x,r)",
+   "tgt": "준용 조문",
+   "tgt_class": "rule",
+   "obj": "자가발전시설공사",
+   "obj_class": "act",
+   "note": "제6조·제9조·제11조제1항·제2항·제12조를 준용; 준용 시 치환 사항은 별도 기술 불가로 mutatis 처리",
+   "id": "A21.N1",
+   "src": "L001853.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "⊤",
+   "act": "감독권한(x,e) ∧ 대상(e,감독대상)",
+   "tgt": "시공 상황",
+   "tgt_class": "measure",
+   "obj": "재정융자금 사용과 배전·자가발전시설공사 시공 상황",
+   "obj_class": "measure",
+   "note": "감독 대상 범위는 원문 명사구를 그대로 쓴 것이며 구체 목록은 없음",
+   "id": "A22.N1",
+   "src": "L001853.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기후에너지환경부장관(x)",
+   "cond": "필요성판단(e)",
+   "act": "시정명령권한(x,e) ∧ 행위자(e,x)",
+   "tgt": "시정",
+   "tgt_class": "measure",
+   "obj": "시정",
+   "obj_class": "measure",
+   "note": "필요한 경우 조건은 불확정 개념 필요성판단으로 둠",
+   "id": "A22.N2",
+   "src": "L001853.A22.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "필요인정(x) ∧ 지방자치단체(x)",
+   "act": "∃ e. 보고요구권한(x,e) ∧ 상대방(e,y) ∧ 전기사업자(y) ∧ 대상(e,감독대상)",
+   "tgt": "보고",
+   "tgt_class": "record",
+   "obj": "재정융자금 사용과 배전시설공사 시공 상황",
+   "obj_class": "measure",
+   "note": "전기사업자는 정의어 L001853.A2.I2 에 따라 한국전력공사",
+   "id": "A22.N3",
+   "src": "L001853.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "¬ 적용배제(x,전기사업법)",
+   "tgt": "적용",
+   "tgt_class": "rule",
+   "obj": "전기사업법",
+   "obj_class": "rule",
+   "note": "「전기사업법」은 ext 참조 L001854; 이 법은 배제 관계를 만들지 않음",
+   "id": "A23.N1",
+   "src": "L001853.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b,x)",
+   "cond": "⊤",
+   "act": "목적(x,c)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언 조항이므로 규범 효과 없이 declaration 으로만 기록; 식 오류 수정: 특정 법을 변수와 술어로 표현",
+   "id": "A1.N1",
+   "src": "L001853.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k",
+    "a"
+   ],
+   "subject": "시장군수(x)",
+   "cond": "∃ n. 농어촌전기공급사업계획서통지받음(x,n) ∧ 대상(n,k)",
+   "act": "∃ e2. 시작(e2) ∧ 행위자(e2,x) ∧ 대상(e2,k) ∧ 지체없이(a,e2)",
+   "tgt": "공사",
+   "tgt_class": "act",
+   "obj": "농어촌전기공급사업계획서",
+   "obj_class": "record",
+   "note": "사업계획서에 따른 공사 시작 의무; 조건의 통지 사건 n 과 대상 k 를 결속",
+   "id": "A16.N1",
+   "src": "L001853.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "재정융자금상환금(i) ∧ 전기사용자(y) ∧ 전기요금(c)",
+   "act": "∃ e c. 징수(e,c) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 동시(e,c)",
+   "tgt": "상환금",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "note": "전기요금과 함께 매월 징수. 동시는 암묵적 결속",
+   "id": "A12.N1",
+   "src": "L001853.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "단위공사(i) ∧ 해당연도상환금(k)",
+   "act": "∃ e c. 징수(e,c) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c) ∧ 고르게나눔(e,c)",
+   "tgt": "상환금",
+   "tgt_class": "money",
+   "obj": "단위공사",
+   "obj_class": "proceeding",
+   "note": "호수 산출 기준의 고른 분할 징수",
+   "id": "A12.N2",
+   "src": "L001853.A12.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "전기사용자로부터징수한재정융자금상환금(i)",
+   "act": "∃ e. 분할상환(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 횟수(e,4)",
+   "tgt": "상환금",
+   "tgt_class": "money",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "note": "연 4회 분할 상환",
+   "id": "A12.N5",
+   "src": "L001853.A12.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "상환금(i)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 상대방(e,기후에너지환경부장관)",
+   "tgt": "상환금 상환 사실",
+   "tgt_class": "record",
+   "obj": "재정융자금",
+   "obj_class": "money",
+   "id": "A12.N6",
+   "src": "L001853.A12.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "전기사업자(x)",
+   "cond": "초과발생(i) ∧ 이농사용폐지(i)",
+   "act": "∃ e c. 초과분부담(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 우선(e)",
+   "tgt": "초과분",
+   "tgt_class": "money",
+   "obj": "상환금",
+   "obj_class": "money",
+   "id": "A12.N7",
+   "src": "L001853.A12.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "초과발생(i) ∧ 초과분(c)",
+   "act": "∃ e. 예산반영(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 보전(e,c)",
+   "tgt": "초과분",
+   "tgt_class": "money",
+   "obj": "상환금",
+   "obj_class": "money",
+   "id": "A12.N8",
+   "src": "L001853.A12.P4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

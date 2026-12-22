@@ -1,0 +1,238 @@
+{
+ "law": "L000595",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "부가세",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000595.A2",
+   "gloss": "이 법에서 정의된 부가세",
+   "params": [
+    "x"
+   ],
+   "def": "부가세(x)"
+  },
+  {
+   "name": "수입물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A3",
+   "gloss": "x 는 수입되는 물품"
+  },
+  {
+   "name": "무세물품",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000595.A3",
+   "see": "L001556",
+   "gloss": "관세법 별표 관세율표상 무세(無稅) 물품"
+  },
+  {
+   "name": "부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A3",
+   "gloss": "e 는 개체 x 에 부가세를 부과하는 사건"
+  },
+  {
+   "name": "관세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A6.P1",
+   "gloss": "x 는 관세"
+  },
+  {
+   "name": "징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A6.P1",
+   "gloss": "e 는 개체 x 에 대한 징수 사건"
+  },
+  {
+   "name": "동시징수",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000595.A6.P1",
+   "gloss": "사건 e 가 관세 징수 사건 f 와 동시에 일어남"
+  },
+  {
+   "name": "분할납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A6.P2",
+   "gloss": "e 는 개체 x 에 대한 분할납부 사건"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 헌법에 의해 체결·공포된 조약"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "면제가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A5.P1",
+   "gloss": "x 는 부가세를 면제할 수 있는 물품"
+  },
+  {
+   "name": "관세감면물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A5.P1",
+   "gloss": "x 는 다른 법령·조약 등에 따라 관세가 감면되는 물품"
+  },
+  {
+   "name": "감면관세징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A5.P3",
+   "gloss": "사건 e 는 물품 i 에 대해 감면된 관세를 징수하는 것"
+  },
+  {
+   "name": "부가세면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000595.A5.P3",
+   "gloss": "물품 i 의 부가세가 면제된 상태"
+  },
+  {
+   "name": "부가세징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000595.A5.P3",
+   "gloss": "사건 e 는 물품 i 의 면제된 부가세를 징수하는 것"
+  },
+  {
+   "name": "수입",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L000595.A5.P1",
+   "see": "L001556.A2.I1",
+   "gloss": "사건 e 는 물품 i 의 수입(관세법 정의어)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "부가세(x)",
+   "cond": "수입물품(x) ∧ ¬ 무세물품(x)",
+   "act": "∃ e. 부과(e,x)",
+   "tgt": "수입물품",
+   "tgt_class": "act",
+   "obj": "부가세",
+   "obj_class": "money",
+   "note": "「관세법」 별표 관세율표의 무세물품은 제외. 규칙판정 슬롯이라 원문 그대로 적용",
+   "id": "A3.N1",
+   "src": "L000595.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t",
+    "f"
+   ],
+   "subject": "부가세(x)",
+   "cond": "관세(t) ∧ 징수(f,t)",
+   "act": "∃ e. 징수(e,x) ∧ 동시징수(e,f,x)",
+   "tgt": "부가세",
+   "tgt_class": "money",
+   "obj": "부가세",
+   "obj_class": "money",
+   "id": "A6.N1",
+   "src": "L000595.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "부가세(x)",
+   "cond": "⊤",
+   "act": "¬ ∃ e. 분할납부(e,x)",
+   "tgt": "부가세",
+   "tgt_class": "money",
+   "obj": "부가세",
+   "obj_class": "money",
+   "id": "A6.N2",
+   "src": "L000595.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "대통령(x)",
+   "cond": "관세감면물품(i) ∧ 수입(e,i)",
+   "act": "면제가능(i)",
+   "tgt": "부가세",
+   "tgt_class": "money",
+   "obj": "부가세",
+   "obj_class": "money",
+   "note": "주체 미명시(행정청 권한으로 해석 가능); 대통령령 위임 물품 판정은 하위법령 필요",
+   "id": "A5.N1",
+   "src": "L000595.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "행정청(x)",
+   "cond": "관세감면물품(i) ∧ 부가세면제(i) ∧ 감면관세징수(k,i)",
+   "act": "∃ e. 부가세징수(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "면제된 부가세",
+   "tgt_class": "money",
+   "obj": "부가세",
+   "obj_class": "money",
+   "note": "수범자 미상: 원문에 징수 주체 없음, 행정청 가정",
+   "id": "A5.N2",
+   "src": "L000595.A5.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

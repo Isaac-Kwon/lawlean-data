@@ -1,0 +1,980 @@
+{
+ "law": "L000110",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A12.P1",
+   "gloss": "x 가 사업 k 를 수행한다"
+  },
+  {
+   "name": "목적달성사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A12.P1",
+   "gloss": "사업 k 는 제1조의 목적을 달성하기 위한 사업이다"
+  },
+  {
+   "name": "국제관광진흥사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A12.P1.I1",
+   "gloss": "k 는 국제관광 진흥사업이다"
+  },
+  {
+   "name": "국민관광진흥사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A12.P1.I2",
+   "gloss": "k 는 국민관광 진흥사업이다"
+  },
+  {
+   "name": "관광자원개발사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A12.P1.I3",
+   "gloss": "k 는 관광자원 개발사업이다"
+  },
+  {
+   "name": "관광산업연구개발사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A12.P1.I4",
+   "gloss": "k 는 관광산업의 연구ㆍ개발사업이다"
+  },
+  {
+   "name": "전문인력양성사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A12.P1.I5",
+   "gloss": "k 는 관광 관련 전문인력의 양성과 훈련 사업이다"
+  },
+  {
+   "name": "이사회부대사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A12.P1.I6",
+   "gloss": "k 는 이사회가 의결한 부대사업이다"
+  },
+  {
+   "name": "위탁경영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A12.P2",
+   "gloss": "x 가 사업 k 를 타인에게 위탁하여 경영하게 한다"
+  },
+  {
+   "name": "필요인정사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A12.P2",
+   "gloss": "사업 k 는 공사가 필요하다고 인정하는 사업이다"
+  },
+  {
+   "name": "이사회의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A12.P2",
+   "gloss": "이사회 b 가 사업 k 에 대해 의결을 거쳤다"
+  },
+  {
+   "name": "위탁시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A12.P3",
+   "gloss": "x 가 사업 k 를 위탁받아 시행한다"
+  },
+  {
+   "name": "위탁가능기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "대통령령",
+   "src": "L000110.A12.P3",
+   "gloss": "y 는 국가·지방자치단체·공공기관 등 중 대통령령으로 정하는 위탁 기관이다"
+  },
+  {
+   "name": "제1항사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A12.P2",
+   "gloss": "사업 k 는 제1항 각 호의 어느 하나에 해당하는 사업이다"
+  },
+  {
+   "name": "공사",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000110.A2",
+   "src": "L000110.A12",
+   "gloss": "x 는 한국관광공사이다"
+  },
+  {
+   "name": "주주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A331",
+   "gloss": "x 는 회사 y 의 주주"
+  },
+  {
+   "name": "자본금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A451",
+   "gloss": "x 는 회사 y 의 자본금"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "이익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A13.P1",
+   "gloss": "x 는 매 사업연도 결산의 이익"
+  },
+  {
+   "name": "손실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A13.P2",
+   "gloss": "x 는 매 사업연도 결산의 손실"
+  },
+  {
+   "name": "처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A13.P1",
+   "gloss": "x 가 처리 대상(이익) i 를 처리 순서에 따라 처리한다"
+  },
+  {
+   "name": "이월손실금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A13.P1.I1",
+   "gloss": "x 는 이월된 손실금"
+  },
+  {
+   "name": "이익준비금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A13.P1.I2",
+   "gloss": "x 는 이익준비금"
+  },
+  {
+   "name": "적립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A13.P1.I2",
+   "gloss": "사건 e 로 개체 y 를 적립한다"
+  },
+  {
+   "name": "배당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A13.P1.I3",
+   "gloss": "사건 e 로 주주 y 에게 배당한다"
+  },
+  {
+   "name": "기타준비금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A13.P1.I4",
+   "gloss": "x 는 제2호에 따른 이익준비금 외의 준비금"
+  },
+  {
+   "name": "이월",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A13.P1.I5",
+   "gloss": "사건 e 로 대상 y 를 다음 연도로 이월한다"
+  },
+  {
+   "name": "보전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A13.P2",
+   "gloss": "사건 e 로 손실 y 를 적립금으로 보전한다"
+  },
+  {
+   "name": "적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A13.P2",
+   "gloss": "x 는 제1항제4호 또는 제2호에 따른 적립금"
+  },
+  {
+   "name": "미달액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A13.P2",
+   "gloss": "x 는 적립금으로 보전하지 못한 부족액 y 의 미달액"
+  },
+  {
+   "name": "자본금전입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A13.P3",
+   "gloss": "사건 e 로 적립금 y 를 자본금으로 전입한다"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "적립금의 자본금 전입 방법"
+  },
+  {
+   "name": "부족",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부족하면"
+  },
+  {
+   "name": "한국관광공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A1",
+   "gloss": "x 는 한국관광공사"
+  },
+  {
+   "name": "관광사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A1",
+   "gloss": "사건 e 로 x 가 관광진흥·관광자원 개발·관광산업 연구개발·관광 전문인력 양성훈련 사업을 수행하는 것"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A1",
+   "gloss": "사건 e 로 x 를 설립하는 것"
+  },
+  {
+   "name": "목적달성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A1",
+   "gloss": "사건 e 로 x 가 국가경제 발전과 국민복지 증진에 이바지하는 것"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "주된사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A3.P1",
+   "gloss": "x 는 공사의 주된 사무소 소재지"
+  },
+  {
+   "name": "정관정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A3.P1",
+   "gloss": "x 는 정관으로 정해진 사항"
+  },
+  {
+   "name": "업무수행필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A3.P2",
+   "gloss": "x 는 공사 업무수행을 위해 필요한 곳 y"
+  },
+  {
+   "name": "지사사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A3.P2",
+   "gloss": "x 는 지사 또는 사무소"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "자본금분할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A7.P1",
+   "gloss": "x 는 공사 y 의 자본금이 주식으로 분할되어 있음을 나타내는 술어"
+  },
+  {
+   "name": "주식기명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A7.P2",
+   "gloss": "x 는 기명주식이다"
+  },
+  {
+   "name": "주식종류금액정관",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000110.A7.P2",
+   "instrument": "정관",
+   "what": "주식의 종류와 1주당 금액"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "정부소유주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A8",
+   "gloss": "c 는 정부가 소유하는 주식 (사건 e 의 내용 또는 개체 c)"
+  },
+  {
+   "name": "주식총액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A8",
+   "gloss": "c 는 개체 y 가 소유하는 주식의 총액"
+  },
+  {
+   "name": "매도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A8",
+   "gloss": "사건 e 에서 주체 x 가 객체 c 를 다른 자 y 에게 매도"
+  },
+  {
+   "name": "소유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A8",
+   "gloss": "x 가 c 를 소유한다"
+  },
+  {
+   "name": "초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A8",
+   "gloss": "c1 이 c2 를 초과한다"
+  },
+  {
+   "name": "보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A14",
+   "gloss": "x 는 사건 e 에서 비용 c 를 보조한다 (예산 범위 내)"
+  },
+  {
+   "name": "공사사업운영비용",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공사의 사업과 운영에 필요한",
+   "src": "L000110.A14",
+   "gloss": "c 는 공사의 사업과 운영에 필요한 비용이다"
+  },
+  {
+   "name": "지도감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A16",
+   "gloss": "x 가 사건 e 에서 y 의 업무를 지도·감독한다"
+  },
+  {
+   "name": "경영목표달성필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "경영목표를 달성하기 위하여 필요한 범위에서"
+  },
+  {
+   "name": "감독사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A16",
+   "gloss": "c 는 감독 대상이 되는 사항(국제관광 진흥사업 등 각 호)이다"
+  },
+  {
+   "name": "공사업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A16",
+   "gloss": "y 는 공사 k 의 업무이다"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "규정되지아니함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A17",
+   "gloss": "x 는 이 법에 규정되지 아니한 사항"
+  },
+  {
+   "name": "조직경영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A17",
+   "gloss": "x 는 공사의 조직과 경영 등에 관한 사항"
+  },
+  {
+   "name": "공공기관법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A17",
+   "gloss": "사항 x 에 「공공기관의 운영에 관한 법률」이 따라 적용됨 (y 는 그 법률)"
+  },
+  {
+   "name": "사채",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A469",
+   "gloss": "x 는 회사 y 의 사채"
+  },
+  {
+   "name": "발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A15.P1",
+   "gloss": "x 가 사채 i 를 발행한다"
+  },
+  {
+   "name": "발행한도내",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000110.A15.P1",
+   "phrase": "자본금과 적립금 합계액의 2배를 초과하지 아니하는 범위에서",
+   "gloss": "사채 i 의 발행이 자본금과 적립금 합계액의 2배를 초과하지 않는다"
+  },
+  {
+   "name": "보증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A15.P2",
+   "gloss": "사건 e 로 x 가 사채 i 의 원리금 상환을 보증한다"
+  },
+  {
+   "name": "공사발행사채",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A15.P2",
+   "gloss": "사채 i 는 제1항에 따라 공사가 발행한 사채이다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A11",
+   "gloss": "x 는 공사의 임직원이거나 그 직에 있었던 사람"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A11",
+   "gloss": "x 가 그 직무상 정보 i 를 알게 되었다"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A11",
+   "gloss": "i 는 비밀"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A11",
+   "gloss": "사건 e 에서 x 가 비밀을 누설한다"
+  },
+  {
+   "name": "도용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A11",
+   "gloss": "사건 e 에서 x 가 비밀을 도용한다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A10",
+   "gloss": "사건 e 로 x 가 y 를 대리인으로 선임한다"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A10",
+   "gloss": "x 는 공사의 직원이다"
+  },
+  {
+   "name": "재판상행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A10",
+   "gloss": "x 는 재판상의 행위이다"
+  },
+  {
+   "name": "재판외행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A10",
+   "gloss": "x 는 재판 외의 행위이다"
+  },
+  {
+   "name": "업무행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000110.A10",
+   "gloss": "x 는 공사의 업무에 관한 행위이다"
+  },
+  {
+   "name": "권한부여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000110.A10",
+   "gloss": "사건 e 로 y 에게 x 의 행위를 할 수 있는 권한이 부여된다"
+  },
+  {
+   "name": "정관정함방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000110.A10",
+   "instrument": "정관",
+   "what": "대리인 선임의 방법"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "∀ k. 목적달성사업(k) → 사업수행(x,k)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "id": "A12.N1",
+   "src": "L000110.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "b"
+   ],
+   "subject": "공사(x)",
+   "cond": "제1항사업(k) ∧ 필요인정사업(k)",
+   "act": "∃ b. 이사회(b) ∧ 이사회의결(b,k) ∧ 위탁경영(x,k)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "이사회 의결 거친 후 위탁 경영 가능",
+   "id": "A12.N2",
+   "src": "L000110.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "공사(x)",
+   "cond": "위탁가능기관(y) ∧ 제1항사업(k)",
+   "act": "위탁시행(x,k)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "위탁 주체 y 는 대통령령으로 정하는 기관",
+   "id": "A12.N3",
+   "src": "L000110.A12.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공사(x)",
+   "cond": "이익(i) ∧ 결산(x,i)",
+   "act": "∃ e. 처리(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "결산 결과 이익",
+   "tgt_class": "record",
+   "obj": "손익금",
+   "obj_class": "money",
+   "note": "처리 순서는 제1호~제5호의 순서로 기계 적용",
+   "id": "A13.N1",
+   "src": "L000110.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공사(x)",
+   "cond": "손실(k) ∧ 결산(x,k)",
+   "act": "∃ e. 보전(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,k)",
+   "tgt": "결산 결과 손실",
+   "tgt_class": "money",
+   "obj": "손익금",
+   "obj_class": "money",
+   "note": "적립금 부족 시 미달액 이월은 act 에 포함",
+   "id": "A13.N2",
+   "src": "L000110.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "공사(x)",
+   "cond": "적립금(j)",
+   "act": "∃ e. 자본금전입(e) ∧ 행위자(e,x) ∧ 대상(e,j) ∧ 대통령령정함(e)",
+   "tgt": "적립금",
+   "tgt_class": "money",
+   "obj": "자본금",
+   "obj_class": "money",
+   "id": "A13.N3",
+   "src": "L000110.A13.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설립(e) ∧ 대상(e,한국관광공사)",
+   "tgt": "한국관광공사",
+   "tgt_class": "body",
+   "obj": "한국관광공사",
+   "obj_class": "body",
+   "note": "이 법에 의한 설립 선언(constitutive). 수범자는 입법 주체로 두었다.",
+   "id": "A1.N1",
+   "src": "L000110.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공사(x)",
+   "cond": "⊤",
+   "act": "정관정함(x)",
+   "tgt": "주된 사무소 소재지",
+   "tgt_class": "record",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "선언적 규정, 소재지 결정 방식만 정함",
+   "id": "A3.N1",
+   "src": "L000110.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "업무수행필요(i,y) ∧ 이사회의결(e,x)",
+   "act": "지사사무소(i) ∧ 두다(x,i)",
+   "tgt": "지사 또는 사무소",
+   "tgt_class": "body",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "이사회 의결을 거친 경우에 한해 둘 수 있음",
+   "id": "A3.N2",
+   "src": "L000110.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "정부(x)",
+   "cond": "∃ e0 c1. 매도(e0) ∧ 행위자(e0,x) ∧ 대상(e0,c1) ∧ 정부소유주식(c1) ∧ 상대방(e0,y) ∧ 소유(y,c1)",
+   "act": "¬ (∃ c2 c3. 주식총액(c2,y) ∧ 주식총액(c3,x) ∧ 초과(c2,c3))",
+   "tgt": "주식 총액",
+   "tgt_class": "measure",
+   "obj": "정부 소유주식",
+   "obj_class": "money",
+   "note": "조문의 주체는 '정부'가 아니라 정부소유주식을 매도하는 자이므로 subject 는 정부(x) 로 두고 주체 대응은 행위자 역할로 처리. 다른 자가 소유하는 총액과 정부 소유주식 총액의 비교로 해석.",
+   "id": "A8.N1",
+   "src": "L000110.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "공사사업운영비용(c)",
+   "act": "∃ e. 보조(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "예산의 범위에서 — 예산 한도는 조건으로 표현하지 않고 note 에 둔다",
+   "id": "A14.N1",
+   "src": "L000110.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "경영목표달성필요(c) ∧ 감독사항(c,y)",
+   "act": "∃ k. 공사(k) ∧ 공사업무(y,k) ∧ 지도감독(e,x) ∧ 대상(e,y) ∧ 행위자(e,x)",
+   "tgt": "공사의 업무",
+   "tgt_class": "act",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "각 호 열거를 감독사항 술어로 흡수; 호별 세부 분해는 생략",
+   "id": "A16.N1",
+   "src": "L000110.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "규정되지아니함(x) ∧ 조직경영사항(x)",
+   "act": "공공기관법적용(x,법률)",
+   "tgt": "사항",
+   "tgt_class": "rule",
+   "obj": "공사",
+   "obj_class": "body",
+   "note": "「공공기관의 운영에 관한 법률」은 참조 L010375 로 해소; 법률(·) 술어는 그 법률 자체를 가리키는 자리로 사용",
+   "id": "A17.N1",
+   "src": "L000110.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "공사(x)",
+   "cond": "사채(i) ∧ ∃ b. 이사회(b) ∧ 이사회의결(e,b) ∧ 대상(e,x) ∧ 발행한도내(i,x)",
+   "act": "발행(x,i)",
+   "tgt": "사채(社債)",
+   "tgt_class": "money",
+   "obj": "사채",
+   "obj_class": "money",
+   "note": "발행한도는 자본금과 적립금 합계액의 2배 이하라는 불확정 수량 조건으로 처리",
+   "id": "A15.N1",
+   "src": "L000110.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "사채(i) ∧ 공사발행사채(i)",
+   "act": "∃ e. 보증(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "원리금 상환",
+   "tgt_class": "money",
+   "obj": "사채",
+   "obj_class": "money",
+   "note": "제1항에 따라 공사가 발행한 사채에 한정",
+   "id": "A15.N2",
+   "src": "L000110.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "임직원(x)",
+   "cond": "직무상알게됨(x,i) ∧ 비밀(i)",
+   "act": "(누설(e,x) ∧ 대상(e,i)) ∨ (도용(e,x) ∧ 대상(e,i))",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "note": "누설과 도용을 하나의 금지 규범의 선택지로 묶음; 원문 슬롯이 하나이므로 N1 하나만 둠",
+   "id": "A11.N1",
+   "src": "L000110.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "사장(x)",
+   "cond": "직원(y) ∧ ∀ r. (업무행위(r) → (재판상행위(r) ∨ 재판외행위(r))) ∧ 권한부여(e,y)",
+   "act": "선임(e,x,y)",
+   "tgt": "대리인",
+   "tgt_class": "person",
+   "obj": "대리인",
+   "obj_class": "person",
+   "note": "정관으로 정하는 바에 따라 선임하는 방법은 정관에 위임됨",
+   "id": "A10.N1",
+   "src": "L000110.A10"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,442 @@
+{
+ "law": "L011357",
+ "name": "sym run 20261210_211704",
+ "vocab": [
+  {
+   "name": "생존자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I1",
+   "gloss": "p 는 살아 있는 개인"
+  },
+  {
+   "name": "관한정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A2.I1",
+   "gloss": "정보 i 가 개인 p 에 관한 것"
+  },
+  {
+   "name": "직접식별",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A2.I1.S1",
+   "gloss": "성명·주민등록번호·영상 등으로 i 에서 p 를 알아볼 수 있음"
+  },
+  {
+   "name": "결합식별",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011357.A2.I1.S2",
+   "phrase": "다른 정보와 쉽게 결합하여 알아볼 수 있는",
+   "gloss": "다른 정보와 쉽게 결합하여 i 에서 p 를 알아볼 수 있음 (결합 용이성 = 불확정 개념)"
+  },
+  {
+   "name": "가명정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I1.S3",
+   "gloss": "TODO: 제1호의2 가명처리로 정의"
+  },
+  {
+   "name": "개인정보",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011357.A2.I1",
+   "params": [
+    "i"
+   ],
+   "def": "(∃ p. 생존자(p) ∧ 관한정보(i,p) ∧ (직접식별(i,p) ∨ 결합식별(i,p))) ∨ 가명정보(i)"
+  },
+  {
+   "name": "수집",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I2",
+   "gloss": "e 는 수집 행위"
+  },
+  {
+   "name": "생성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I2"
+  },
+  {
+   "name": "저장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I2"
+  },
+  {
+   "name": "이용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I2"
+  },
+  {
+   "name": "제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I2"
+  },
+  {
+   "name": "공개",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I2"
+  },
+  {
+   "name": "파기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I2"
+  },
+  {
+   "name": "그밖의처리행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I2",
+   "gloss": "연계·연동·기록·보유·가공·편집·검색·출력·정정·복구 및 그 밖에 이와 유사한 행위 (예시 생략분 묶음)"
+  },
+  {
+   "name": "처리행위",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011357.A2.I2",
+   "params": [
+    "e"
+   ],
+   "def": "수집(e) ∨ 생성(e) ∨ 저장(e) ∨ 이용(e) ∨ 제공(e) ∨ 공개(e) ∨ 파기(e) ∨ 그밖의처리행위(e)"
+  },
+  {
+   "name": "처리",
+   "arity": 2,
+   "kind": "def",
+   "src": "L011357.A2.I2",
+   "params": [
+    "x",
+    "i"
+   ],
+   "def": "∃ e. 처리행위(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "note": "'다른 사람을 통하여' 처리(수탁)는 아직 없음"
+  },
+  {
+   "name": "정보주체",
+   "arity": 2,
+   "kind": "def",
+   "src": "L011357.A2.I3",
+   "params": [
+    "y",
+    "i"
+   ],
+   "def": "관한정보(i,y) ∧ (직접식별(i,y) ∨ 결합식별(i,y))",
+   "gloss": "y 는 정보 i 의 정보주체"
+  },
+  {
+   "name": "개인정보파일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A2.I4"
+  },
+  {
+   "name": "업무목적운용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A2.I5",
+   "gloss": "x 가 업무를 목적으로 파일 f 를 운용"
+  },
+  {
+   "name": "개인정보처리자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011357.A2.I5",
+   "params": [
+    "x"
+   ],
+   "def": "∃ f. 개인정보파일(f) ∧ 업무목적운용(x,f) ∧ ∃ i. 개인정보(i) ∧ 처리(x,i)"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011357.A2.I6",
+   "instrument": "대통령령",
+   "what": "가목 기관 + 나목 대통령령으로 정하는 기관",
+   "gloss": "가목 열거는 TODO"
+  },
+  {
+   "name": "동의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A15.P1.I1",
+   "gloss": "e 는 동의 (행위자 = 정보주체, 상대방 = 처리자, 대상 = 정보)"
+  },
+  {
+   "name": "법령상불가피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A15.P1.I2",
+   "gloss": "법률에 특별한 규정이 있거나 법령상 의무 준수에 불가피"
+  },
+  {
+   "name": "소관업무불가피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A15.P1.I3"
+  },
+  {
+   "name": "계약이행필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A15.P1.I4"
+  },
+  {
+   "name": "급박한이익",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011357.A15.P1.I5",
+   "phrase": "명백히 … 급박한 … 이익을 위하여 필요"
+  },
+  {
+   "name": "정당한이익우선",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011357.A15.P1.I6",
+   "phrase": "정당한 이익 … 명백하게 정보주체의 권리보다 우선"
+  },
+  {
+   "name": "공공안전긴급",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011357.A15.P1.I7",
+   "phrase": "공공의 안전과 안녕을 위하여 긴급히 필요"
+  },
+  {
+   "name": "수집목적범위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A15.P1",
+   "gloss": "이용 e 가 정보 i 의 수집 목적 범위 안"
+  },
+  {
+   "name": "유출등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A23.P2",
+   "gloss": "사건 k 는 정보 i 의 분실·도난·유출·위조·변조·훼손"
+  },
+  {
+   "name": "인지",
+   "arity": 1,
+   "kind": "prim",
+   "gloss": "a 는 알게 됨(인지) 사건 — 대상 = 알게 된 사건"
+  },
+  {
+   "name": "알림",
+   "arity": 1,
+   "kind": "prim",
+   "gloss": "e 는 알림(통지) 행위"
+  },
+  {
+   "name": "유출항목",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A34.P1.I1",
+   "gloss": "c 는 사건 k 로 유출등이 된 개인정보의 항목"
+  },
+  {
+   "name": "유출시점경위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A34.P1.I2"
+  },
+  {
+   "name": "추가통지사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L011357.A34.P1.I7",
+   "instrument": "대통령령",
+   "what": "그 밖에 정보주체의 보호를 위하여 대통령령으로 정하는 사항"
+  },
+  {
+   "name": "통지불능사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011357.A34.P1",
+   "phrase": "정보주체의 연락처를 알 수 없는 경우 등 정당한 사유"
+  },
+  {
+   "name": "통지갈음조치",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011357.A34.P1",
+   "instrument": "대통령령",
+   "what": "통지를 갈음하는 조치"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L011357.A34.P1",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 부터 e 까지 지체 없음"
+  },
+  {
+   "name": "안전조치다함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A64_2.P1.I9",
+   "gloss": "x 가 i 에 대해 제29조 안전성 확보 조치를 다함"
+  },
+  {
+   "name": "매출산정곤란",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011357.A64_2.P1",
+   "instrument": "대통령령",
+   "what": "매출액이 없거나 산정이 곤란한 경우"
+  },
+  {
+   "name": "전체매출액",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L011357.A64_2.P1",
+   "gloss": "x 의 전체 매출액 (원)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "ext",
+   "see": "국가공무원법 제2조 · 지방공무원법 제2조",
+   "gloss": "다른 법령의 정의어 (03g 후보)"
+  },
+  {
+   "name": "보호위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A7_2"
+  },
+  {
+   "name": "보호위원회직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A7_13"
+  },
+  {
+   "name": "위탁업무종사임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A69.P2",
+   "gloss": "보호위원회·관계 중앙행정기관의 장의 권한을 위탁한 업무에 종사하는 관계 기관의 임직원"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A7_5",
+   "gloss": "x 는 위원 (개인정보보호위원회 위원)"
+  },
+  {
+   "name": "장기간심신장애",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "장기간 심신장애",
+   "src": "L011357.A7_5.P1.I1"
+  },
+  {
+   "name": "직무수행불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A7_5.P1.I1",
+   "gloss": "x 가 심신장애로 인하여 직무를 수행할 수 없는 상태"
+  },
+  {
+   "name": "결격사유해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A7_5.P1.I2",
+   "gloss": "x 가 제7조의7의 결격사유에 해당"
+  },
+  {
+   "name": "직무상의무위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A7_5.P1.I3",
+   "gloss": "x 가 이 법 또는 그 밖의 다른 법률에 따른 직무상의 의무를 위반"
+  },
+  {
+   "name": "반의사불면직해촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011357.A7_5.P1",
+   "gloss": "e 는 x 의 의사에 반하는 면직 또는 해촉"
+  },
+  {
+   "name": "독립적직무수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011357.A7_5.P2",
+   "gloss": "x 가 법률과 양심에 따라 독립적으로 직무를 수행"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "¬ ∃ e. 반의사불면직해촉(e,x)",
+   "tgt": "면직 또는 해촉",
+   "tgt_class": "act",
+   "obj": "위원",
+   "obj_class": "body",
+   "exempt": "장기간심신장애(x) ∧ ∃ e. 직무수행불능(e) ∧ 행위자(e,x) ∨ 결격사유해당(x) ∨ 직무상의무위반(x)",
+   "note": "면직·해촉을 금지하는 규범이나 원문은 '되지 아니한다'(자동 효과)로 서술; hint 에 따라 prohibition 으로 분류. 예외는 각 호의 OR.",
+   "id": "A7_5.N1",
+   "src": "L011357.A7_5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "∀ e. 독립적직무수행(e,x)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "원문 서술형 '수행한다'는 hint 에 따라 declarative. 법률·양심에 따라 독립적이라는 방식 지시는 독립적직무수행 술어에 내포.",
+   "id": "A7_5.N2",
+   "src": "L011357.A7_5.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

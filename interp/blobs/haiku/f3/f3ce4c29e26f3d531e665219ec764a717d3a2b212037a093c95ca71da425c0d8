@@ -1,0 +1,741 @@
+{
+ "law": "L001000",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "지급가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A3.P1",
+   "gloss": "x 가 사건 e 를 통해 금전을 지급할 수 있는 상태"
+  },
+  {
+   "name": "출연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A3.P1",
+   "gloss": "x 는 새마을운동조직 운영 비용 충당을 위한 출연금"
+  },
+  {
+   "name": "보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A3.P1",
+   "gloss": "x 는 보조금"
+  },
+  {
+   "name": "보조가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A3.P2",
+   "gloss": "x 가 해외협력사업 비용의 전부 또는 일부를 보조할 수 있음"
+  },
+  {
+   "name": "출연가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A3.P3",
+   "gloss": "x 가 금전 또는 재산을 출연·기부할 수 있음"
+  },
+  {
+   "name": "기부금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A3.P4",
+   "gloss": "x 는 특정 목적의 기부금"
+  },
+  {
+   "name": "적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A3.P4",
+   "gloss": "x 는 다른 회계와 구분된 적립금"
+  },
+  {
+   "name": "적립가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A3.P4",
+   "gloss": "x 를 적립금으로 둘 수 있음"
+  },
+  {
+   "name": "새마을운동조직",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001000.A2",
+   "src": "L001000.A2",
+   "gloss": "이 법 제2조 정의어"
+  },
+  {
+   "name": "사용관리운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "출연금·보조금·기부금의 사용·관리 및 적립금 운영에 필요한 사항",
+   "src": "L001000.A3.P5"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "새마을운동조직육성필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001000.A4",
+   "gloss": "x 가 새마을운동조직을 육성하기 위하여 필요한 때라는 조건",
+   "phrase": "필요할 때에는"
+  },
+  {
+   "name": "무상대부양여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A4",
+   "gloss": "c 는 재산 p 를 무상으로 대부·양여하는 조치"
+  },
+  {
+   "name": "무상사용수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A4",
+   "gloss": "c 는 재산 p 를 무상으로 사용·수익하게 하는 조치"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001598.A2.I1",
+   "see": "국유재산법",
+   "gloss": "x 는 국유재산"
+  },
+  {
+   "name": "공유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010000.A2.I1",
+   "see": "공유재산 및 물품 관리법",
+   "gloss": "x 는 공유재산"
+  },
+  {
+   "name": "대통령령방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001000.A4",
+   "instrument": "대통령령",
+   "what": "무상 대부·양여·사용·수익의 방식과 절차"
+  },
+  {
+   "name": "주무부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A9",
+   "gloss": "x 는 주무부장관이다"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A9",
+   "gloss": "x 는 예산서이다"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A9",
+   "gloss": "x 는 사업계획서이다"
+  },
+  {
+   "name": "회계연도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A9",
+   "gloss": "사건 a 는 연도 y 의 회계연도 시작 시점이다"
+  },
+  {
+   "name": "다음연도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A9",
+   "gloss": "문서 d 는 연도 y 의 다음 연도를 대상으로 한다"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A9",
+   "gloss": "사건 e 는 문서 d 의 작성 행위이다"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A9",
+   "gloss": "사건 e 는 문서 d 의 제출 행위이다"
+  },
+  {
+   "name": "변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A9",
+   "gloss": "사건 e 는 문서의 변경 행위이다"
+  },
+  {
+   "name": "시작전",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "회계연도가 시작되기 전에",
+   "src": "L001000.A9",
+   "gloss": "사건 e 는 회계연도 a 시작 이전이다"
+  },
+  {
+   "name": "결산보고서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A10",
+   "gloss": "c 는 연도 y 의 세입ㆍ세출결산보고서이다"
+  },
+  {
+   "name": "사업실적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A10",
+   "gloss": "c 는 연도 y 의 사업 실적이다"
+  },
+  {
+   "name": "첨부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001000.A10",
+   "gloss": "사건 e 에서 문서 d 에 실적 c 가 첨부된다"
+  },
+  {
+   "name": "3월말까지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A10",
+   "gloss": "사건 e 가 다음 연도 3월 말 이전에 일어난다"
+  },
+  {
+   "name": "인가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A2",
+   "gloss": "e 는 주무부장관의 인가 행위"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "조세감면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A5.P1",
+   "gloss": "사건 e 가 개체 c 에 대한 조세 감면 처분이다"
+  },
+  {
+   "name": "조세특례규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001584",
+   "gloss": "x 는 「조세특례제한법」이 정하는 조세특례 규정"
+  },
+  {
+   "name": "과세특례",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A5.P2",
+   "gloss": "사건 e 가 개체 재산 p 에 대한 과세특례 적용이다"
+  },
+  {
+   "name": "출연기부재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A3.P3",
+   "gloss": "x 는 제3조제3항에 따라 새마을운동조직에 출연 또는 기부된 재산이다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "공공단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A7",
+   "gloss": "x 는 공공단체"
+  },
+  {
+   "name": "교육기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A7",
+   "gloss": "x 는 교육기관"
+  },
+  {
+   "name": "연구단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A7",
+   "gloss": "x 는 연구단체"
+  },
+  {
+   "name": "자료제공요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A7",
+   "gloss": "e 는 사건 e 로 자료 제공을 요청하는 행위"
+  },
+  {
+   "name": "관련자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A7",
+   "gloss": "c 는 새마을운동과 관련된 연구논문·조사서·보고서 등 간행물 및 그 밖의 자료"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "새마을운동이념",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A8",
+   "gloss": "x 는 새마을운동의 이념"
+  },
+  {
+   "name": "새마을운동성공사례",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A8",
+   "gloss": "x 는 새마을운동의 성공사례"
+  },
+  {
+   "name": "홍보지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A8",
+   "gloss": "x 는 홍보지"
+  },
+  {
+   "name": "계도필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001000.A8",
+   "phrase": "국민을 계도하기 위하여 필요할 때",
+   "gloss": "e 가 국민 y 를 계도할 필요가 있는 상황"
+  },
+  {
+   "name": "전파",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001000.A8",
+   "gloss": "사건 e: x 가 내용 c 를 널리 알린다 (대상 y 의 입장은 원문에 없음)"
+  },
+  {
+   "name": "발간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A8",
+   "gloss": "사건 e: x 가 홍보지 c 를 발간한다"
+  },
+  {
+   "name": "새마을운동추진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A8_2.P1",
+   "gloss": "x 는 새마을운동을 지속적으로 추진하는 주체"
+  },
+  {
+   "name": "새마을의날",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001000.A8_2.P1",
+   "gloss": "x 는 매년 4월 22일로 정해진 새마을의 날"
+  },
+  {
+   "name": "새마을날행사사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A8_2.P2",
+   "gloss": "c 는 새마을의 날에 적합한 행사 등 사업으로서 주체 x 가 실시하도록 노력하는 사업"
+  },
+  {
+   "name": "지원육성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A1",
+   "gloss": "x 가 개체 y(새마을운동조직)를 지원·육성함"
+  },
+  {
+   "name": "도모",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A1",
+   "gloss": "x 가 목적 y 의 달성을 도모함"
+  },
+  {
+   "name": "이바지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001000.A1",
+   "gloss": "x 가 y(국가·사회 발전)에 이바지함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "새마을운동조직(i) ∧ 운영비용필요(i)",
+   "act": "∃ e c. 지급가능(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 출연금(c) ∨ 보조금(c)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "주체 국가/지방자치단체: 각자 가능한지 공동인지 원문상 불명확(any_of 로 처리)",
+   "id": "A3.N1",
+   "src": "L001000.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "새마을운동조직(i) ∧ 해외협력사업(i)",
+   "act": "∃ e c. 보조가능(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 해외협력비용(c)",
+   "tgt": "해외협력사업 비용",
+   "tgt_class": "money",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "주체 any_of 여부 미확정; 전부 또는 일부 보조",
+   "id": "A3.N2",
+   "src": "L001000.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "개인(x) ∨ 법인(x) ∨ 단체(x)",
+   "cond": "새마을운동조직(i)",
+   "act": "∃ e c. 출연가능(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ (금전(c) ∨ 재산(c))",
+   "tgt": "금전 또는 재산",
+   "tgt_class": "money",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "운영 재원(財源)으로 출연 또는 기부; 목적: 지원·육성",
+   "id": "A3.N3",
+   "src": "L001000.A3.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "새마을운동조직(x)",
+   "cond": "출연금(i) ∨ 기부금(i)",
+   "act": "∃ e c. 적립가능(c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 재원(c,i)",
+   "tgt": "적립금",
+   "tgt_class": "record",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "다른 회계와 구분하여 회계처리",
+   "id": "A3.N4",
+   "src": "L001000.A3.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "새마을운동조직육성필요(x)",
+   "act": "(무상대부양여(c,p) ∧ 대상(c,p) ∧ 국유재산(p) ∨ 공유재산(p)) ∨ (무상사용수익(c,p) ∧ 대상(c,p) ∧ 국유재산(p) ∨ 공유재산(p))",
+   "tgt": "국유재산ㆍ공유재산",
+   "tgt_class": "right",
+   "obj": "국유재산ㆍ공유재산",
+   "obj_class": "right",
+   "exempt": "대통령령방식(x)",
+   "note": "「국유재산법」·「공유재산 및 물품 관리법」 규정에 불구하고 허용되는 특칙; 방식은 대통령령에 위임",
+   "id": "A4.N1",
+   "src": "L001000.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "새마을운동조직(x)",
+   "cond": "∃ a. 회계연도(a,y) ∧ 시작전(e,a) ∧ 다음연도(d,y) ∧ (사업계획서(d) ∨ 예산서(d))",
+   "act": "∃ e2. 제출(e2,d) ∧ 행위자(e2,x) ∧ 상대방(e2,주무부장관) ∧ 내용(e2,d) ∧ 작성(e,d) ∧ 행위자(e,x)",
+   "tgt": "사업계획서와 예산서",
+   "tgt_class": "record",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "작성 의무와 주무부장관 제출 의무를 한 규범으로 묶음; 주무부장관은 상대방으로 처리",
+   "id": "A9.N1",
+   "src": "L001000.A9"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "새마을운동조직(x)",
+   "cond": "변경(e) ∧ 행위자(e,x) ∧ (사업계획서(d) ∨ 예산서(d))",
+   "act": "∃ e2. 제출(e2,d) ∧ 행위자(e2,x) ∧ 상대방(e2,주무부장관) ∧ 내용(e2,d)",
+   "tgt": "변경된 사업계획서와 예산서",
+   "tgt_class": "record",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "N2 는 선언형 준용이므로 N1 과 동일한 제출 의무를 변경 시에도 적용하는 것으로 처리",
+   "id": "A9.N2",
+   "src": "L001000.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "d",
+    "c"
+   ],
+   "subject": "새마을운동조직(x)",
+   "cond": "회계연도(y,y) ∧ 결산보고서(d,y) ∧ 사업실적(c,y)",
+   "act": "∃ e2. 첨부(e2,d,c) ∧ 행위자(e2,x) ∧ 내용(e2,d) ∧ ∃ e. 제출(e,d) ∧ 행위자(e,x) ∧ 상대방(e,주무부장관) ∧ 3월말까지(y,e)",
+   "tgt": "세입ㆍ세출결산보고서",
+   "tgt_class": "record",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "첨부와 제출을 하나의 의무 복합으로 묶음; 연도 y 의 다음 연도 3월 말은 3월말까지 술어가 처리",
+   "id": "A10.N1",
+   "src": "L001000.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "법인(x) ∧ ∃ e. 인가(e) ∧ 대상(e,x) ∧ 행위자(e,b) ∧ 주무부장관(b)",
+   "act": "새마을운동조직(x)",
+   "tgt": "법인",
+   "tgt_class": "body",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "정의 조문: 새마을운동중앙회 등 열거 조직은 정의의 전제로 취급",
+   "id": "A2.N1",
+   "src": "L001000.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "새마을운동조직(e)",
+   "act": "∃ c. 조세감면(e,c) ∧ 조세특례규정(e) ∧ 행위자(e,x) ∧ 상대방(e,c)",
+   "tgt": "조세",
+   "tgt_class": "money",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "감면의 구체 내용은 「조세특례제한법」이 정함 (외부 참조)",
+   "id": "A5.N1",
+   "src": "L001000.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "출연기부재산(p) ∧ 새마을운동조직(e)",
+   "act": "∃ f. 과세특례(f,p) ∧ 조세특례규정(f) ∧ 행위자(f,x) ∧ 대상(f,p)",
+   "tgt": "출연 또는 기부한 재산",
+   "tgt_class": "money",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "제3조제3항 참조 ; 과세특례의 구체 내용은 「조세특례제한법」이 정함",
+   "id": "A5.N2",
+   "src": "L001000.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "새마을운동조직(x)",
+   "cond": "기관(y) ∨ 공공단체(y) ∨ 교육기관(y) ∨ 연구단체(y)",
+   "act": "자료제공요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 관련자료(c)",
+   "tgt": "간행물과 그 밖의 자료",
+   "tgt_class": "record",
+   "obj": "관련자료",
+   "obj_class": "record",
+   "note": "국가는 기관에 포함되는 것으로 봄; 요청 상대 y 는 국가·공공단체·교육기관·연구단체",
+   "id": "A7.N1",
+   "src": "L001000.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "새마을운동조직(x)",
+   "cond": "∃ y. 국민(y) ∧ 계도필요(x,y)",
+   "act": "∃ e c. 발간(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 홍보지(c)",
+   "tgt": "홍보지",
+   "tgt_class": "record",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "원문 1문장에 두 행위(전파, 발간)가 있으나 전파 부분은 '필요할 때에는' 조건이 걸리는지 원문상 불분명하여 N1 은 발간만 규율함. 전파는 조건 없는 별도 허용으로 보지 않음 (원문은 '홍보지를 발간할 수 있다' 가 허용의 자리).",
+   "id": "A8.N1",
+   "src": "L001000.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ d. 새마을의날(d) → ⊤",
+   "tgt": "새마을의 날",
+   "tgt_class": "record",
+   "obj": "새마을의 날",
+   "obj_class": "record",
+   "note": "매년 4월 22일을 새마을의 날로 정하는 선언; 목적(관심 제고, 운동 지속 추진)은 원문 'A8_2.P1 전단'에 따름",
+   "id": "A8_2.N1",
+   "src": "L001000.A8_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "새마을의날(d) ∧ 새마을날행사사업(c,x)",
+   "act": "노력(x,c)",
+   "tgt": "행사 등 사업",
+   "tgt_class": "act",
+   "obj": "새마을의 날",
+   "obj_class": "record",
+   "note": "노력의무(best-efforts): 실시 결과가 아니라 노력 자체를 규율; 제1항 참조는 L001000.A8_2.P1 로 해소",
+   "id": "A8_2.N2",
+   "src": "L001000.A8_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b,x)",
+   "cond": "⊤",
+   "act": "∃ e. 도모(e,새마을운동추진) ∧ 도모(e,새마을운동향상) ∧ 지원육성(e,새마을운동조직) ∧ 이바지(e,국가사회발전)",
+   "tgt": "새마을운동 추진·향상과 국가·사회 발전",
+   "tgt_class": "act",
+   "obj": "새마을운동조직",
+   "obj_class": "body",
+   "note": "목적 선언 조문으로 의무가 아니라 목적 진술. '이 법' 은 ∃ b 로 특정",
+   "id": "A1.N1",
+   "src": "L001000.A1"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,743 @@
+{
+ "law": "L014119",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "화해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A731",
+   "gloss": "x 는 화해계약 (재판상 화해는 민사소송법)"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "조사종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A4.P1",
+   "gloss": "x 는 3ㆍ15의거 조사가 종료되어 진상규명이 된 경우의 사건"
+  },
+  {
+   "name": "진상규명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A4.P1",
+   "gloss": "x 는 진상규명이 된 상태"
+  },
+  {
+   "name": "결과보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A4.P1",
+   "gloss": "x 는 진실화해위원회가 작성한 결과 보고서"
+  },
+  {
+   "name": "진실화해위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A3",
+   "gloss": "x 는 진실화해위원회"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A4.P1",
+   "gloss": "사건 e 는 개체 x 를 보고서로 작성하는 행위"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A4.P1",
+   "gloss": "사건 e 는 개체를 보고하는 행위"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A4.P2",
+   "gloss": "사건 e 는 개체를 공개하는 행위"
+  },
+  {
+   "name": "불공개사유",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "국가의 안전보장, 국민화해와 민주발전을 위하여 불가피하다고 결정한 경우",
+   "src": "L014119.A4.P2",
+   "gloss": "x 가 y 의 일부를 공개하지 아니할 불가피한 사유가 있음"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A5.P1",
+   "gloss": "x 는 국가기관 및 지방자치단체 등 관계 기관"
+  },
+  {
+   "name": "협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A5.P1",
+   "gloss": "사건 e: 행위자가 대상(진상규명)에 적극 협조함"
+  },
+  {
+   "name": "업무수행상필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "업무 수행상 필요하다고 인정하는 경우",
+   "src": "L014119.A5.P2",
+   "gloss": "진실화해위원회가 업무 수행상 필요하다고 인정하는 상황 (주관적·불확정 판단)"
+  },
+  {
+   "name": "업무일부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A5.P2",
+   "gloss": "x 는 업무 y 의 일부 (위임·공동수행 대상)"
+  },
+  {
+   "name": "위임사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A5.P2",
+   "gloss": "사건 e: 업무 일부를 관계기관에 위임함 (민법상 위임과 구별되는 행정상 위임)"
+  },
+  {
+   "name": "공동수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A5.P2",
+   "gloss": "사건 e: 업무 일부를 관계기관과 공동으로 수행함"
+  },
+  {
+   "name": "과거사정리기본법적용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014119.A3",
+   "see": "L009939",
+   "gloss": "x 는 「진실·화해를 위한 과거사정리 기본법」에 따른 절차"
+  },
+  {
+   "name": "3ㆍ15의거",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014119.A2",
+   "gloss": "c 는 3ㆍ15의거 이다",
+   "params": [
+    "x"
+   ],
+   "def": "마산지역민주화운동(x)"
+  },
+  {
+   "name": "마산지역민주화운동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A2",
+   "gloss": "x 는 1960년 3월 15일 부정선거에 항거하여 1960년 3월 15일부터 4월 13일까지를 전후하여 마산지역에서 발생한 민주화운동이다"
+  },
+  {
+   "name": "이법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A6",
+   "gloss": "x 는 이 법에 규정된 사항 — 제외 대상"
+  },
+  {
+   "name": "과거사정리기본법준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A6",
+   "gloss": "사건 e 에서 「진실ㆍ화해를 위한 과거사정리 기본법」 규정을 이 법 사안에 맞게 준용"
+  },
+  {
+   "name": "정신",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A8",
+   "gloss": "x 는 3ㆍ15의거의 정신이다"
+  },
+  {
+   "name": "기념사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A8",
+   "gloss": "x 는 3ㆍ15의거 정신을 계승하는 기념사업이다"
+  },
+  {
+   "name": "계승",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A8",
+   "gloss": "사건 e 는 개체 y 를 계승하는 행위이다"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A11",
+   "gloss": "x 는 제10조를 위반한 자"
+  },
+  {
+   "name": "징역형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A11",
+   "gloss": "x 에게 3년 이하의 징역을 부과함"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A1",
+   "gloss": "법 x 의 목적이 y 임"
+  },
+  {
+   "name": "명예회복",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014119.A1",
+   "gloss": "주체 x 가 대상 y 의 명예를 회복시켜 줌"
+  },
+  {
+   "name": "이바지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A1",
+   "gloss": "x 가 목적 y 에 이바지함"
+  },
+  {
+   "name": "이법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A1",
+   "gloss": "x 는 이 법"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "사면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A79",
+   "gloss": "x 는 사면·감형·복권"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "군사법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A110",
+   "gloss": "x 는 군사법원"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "확정판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A216",
+   "gloss": "x 는 확정된 판결"
+  },
+  {
+   "name": "재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A451",
+   "gloss": "x 는 재심"
+  },
+  {
+   "name": "면소판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A326",
+   "gloss": "x 는 면소판결"
+  },
+  {
+   "name": "재심청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A7.P1",
+   "gloss": "x 가 사건 y 에 대해 재심을 청구한다"
+  },
+  {
+   "name": "유죄확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A7.P1",
+   "gloss": "x 는 3·15의거 관련 행위로 유죄의 확정판결을 받았다"
+  },
+  {
+   "name": "면소확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A7.P1",
+   "gloss": "x 는 3·15의거 관련 행위로 면소판결을 받았다"
+  },
+  {
+   "name": "원판결법원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A7.P2",
+   "gloss": "법원 y 는 사건 x 의 원판결 법원이다"
+  },
+  {
+   "name": "재심관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A7.P2",
+   "gloss": "법원 y 가 재심 사건 x 를 관할한다"
+  },
+  {
+   "name": "사면받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A7.P3",
+   "gloss": "x 는 사면을 받았다"
+  },
+  {
+   "name": "형실효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A7.P3",
+   "gloss": "x 의 형이 실효되었다"
+  },
+  {
+   "name": "종국실체판결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A7.P3",
+   "gloss": "법원 y 가 사건 x 에 대해 종국적 실체 판결을 한다"
+  },
+  {
+   "name": "군법회의관할",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A7.P2",
+   "gloss": "x 는 군법회의 또는 군사법원인 원판결 법원이다"
+  },
+  {
+   "name": "적용받지아니함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A7.P2",
+   "gloss": "x 는 군형법을 적용받지 아니하는 사람이다"
+  },
+  {
+   "name": "주소지법원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A7.P2",
+   "gloss": "법원 y 는 사람 x 의 주소지 법원이다"
+  },
+  {
+   "name": "재심절차준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014119.A7.P4",
+   "gloss": "재심 절차 x 에 법령 y 의 해당 조항을 재심 성격에 어긋나지 않는 범위에서 적용한다"
+  },
+  {
+   "name": "재심절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014119.A7.P4",
+   "gloss": "x 는 제1항의 재심에 관한 절차이다"
+  },
+  {
+   "name": "재심성격부합",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "재심의 성격에 어긋나지 아니하는 범위에서",
+   "src": "L014119.A7.P4"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "진실화해위원회(x)",
+   "cond": "조사종료(k) ∧ 진상규명(k)",
+   "act": "∃ e. 작성(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 결과보고서(k)",
+   "tgt": "결과",
+   "tgt_class": "record",
+   "obj": "진실화해위원회",
+   "obj_class": "body",
+   "note": "보고서 작성 후 대통령과 국회에 보고하는 의무 포함, 두 행위를 함께 기술",
+   "id": "A4.N1",
+   "src": "L014119.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "진실화해위원회(x)",
+   "cond": "결과보고서(r)",
+   "act": "∃ e. 공개(e) ∧ 행위자(e,x) ∧ 대상(e,r)",
+   "exempt": "∃ y. 불공개사유(x,y) ∧ 결정(y)",
+   "tgt": "결과보고서",
+   "tgt_class": "record",
+   "obj": "진실화해위원회",
+   "obj_class": "body",
+   "id": "A4.N2",
+   "src": "L014119.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "관계기관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 협조(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 진상규명(i)",
+   "tgt": "진상규명",
+   "tgt_class": "proceeding",
+   "obj": "진상규명",
+   "obj_class": "proceeding",
+   "note": "'적극' 은 불확정 개념이나 별도 선언하지 않음",
+   "id": "A5.N1",
+   "src": "L014119.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "진실화해위원회(x)",
+   "cond": "업무수행상필요(x) ∧ 업무일부(i,y)",
+   "act": "∃ e. 위임사건(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ z. 관계기관(z) ∧ 상대방(e,z)",
+   "alt": "∃ e. 공동수행(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "업무 일부",
+   "tgt_class": "proceeding",
+   "obj": "진실화해위원회 업무",
+   "obj_class": "proceeding",
+   "note": "위임과 공동수행은 선택적(∨)으로, 위임은 관계기관에게 위임하는 것이므로 상대방 관계 사용",
+   "id": "A5.N2",
+   "src": "L014119.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진실화해위원회(x)",
+   "cond": "진상규명(e) ∧ 과거사정리기본법적용(e)",
+   "act": "∃ c. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 진상규명(c)",
+   "tgt": "3·15의거 진상규명",
+   "tgt_class": "act",
+   "obj": "3·15의거 진상규명",
+   "obj_class": "act",
+   "note": "주체는 진실화해위원회; 법령 정의어 3·15의거 사용",
+   "id": "A3.N1",
+   "src": "L014119.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "진상규명(e,c) ∧ ¬ 이법규정(c)",
+   "act": "과거사정리기본법준용(e,c)",
+   "tgt": "「진실ㆍ화해를 위한 과거사정리 기본법」",
+   "tgt_class": "rule",
+   "obj": "3ㆍ15의거 진상규명",
+   "obj_class": "act",
+   "note": "준용(mutatis): 이 법에 규정된 것을 제외하고 적용. 규칙판정 mutatis 이므로 필요한 읽기 변경은 적용 시 확인",
+   "id": "A6.N1",
+   "src": "L014119.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "m",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "정신(p) ∧ 기념사업(m) ∧ 계승(m,p)",
+   "act": "∃ e. 추진(e) ∧ 행위자(e,x) ∧ 대상(e,m)",
+   "tgt": "기념사업",
+   "tgt_class": "act",
+   "obj": "기념사업",
+   "obj_class": "act",
+   "note": "기념사업 추진의 구체 내용은 원문에 없음.",
+   "id": "A8.N1",
+   "src": "L014119.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "목적(x,g) ∧ 이바지(x,g)",
+   "tgt": "3ㆍ15의거의 진상",
+   "tgt_class": "record",
+   "obj": "3ㆍ15의거",
+   "obj_class": "proceeding",
+   "note": "목적 선언; 진상규명·명예회복의 수단 관계는 원문에 '~함으로써'로만 되어 있어 이바지 관계로 묶음",
+   "id": "A1.N1",
+   "src": "L014119.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "유죄확정(x) ∨ 면소확정(x)",
+   "cond": "재심청구(x,i)",
+   "act": "재심청구(x,i)",
+   "tgt": "재심",
+   "tgt_class": "proceeding",
+   "obj": "재심",
+   "obj_class": "proceeding",
+   "note": "「형사소송법」 제420조·제424조 및 「군사법원법」 제469조·제473조의 제한에 우선함(비적용 특칙)",
+   "id": "A7.N1",
+   "src": "L014119.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "재심청구(x,i)",
+   "cond": "원판결법원(y,i)",
+   "act": "재심관할(y,i)",
+   "tgt": "재심의 청구",
+   "tgt_class": "proceeding",
+   "obj": "재심",
+   "obj_class": "proceeding",
+   "exempt": "군법회의관할(y) ∧ 적용받지아니함(x) ∧ ∃ z. 주소지법원(z,x) ∧ 재심관할(z,i)",
+   "note": "단서: 군형법 비적용자 + 군법회의·군사법원 원판결 법원인 경우 주소지 법원이 관할",
+   "id": "A7.N2",
+   "src": "L014119.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "재심청구인(x) ∧ 유죄확정(x)",
+   "cond": "재심청구(x,i) ∧ (사면받음(x) ∨ 형실효(x)) ∧ 재심관할(y,i)",
+   "act": "∃ e. 종국실체판결(e) ∧ 행위자(e,y) ∧ 대상(e,i)",
+   "tgt": "종국적 실체 판결",
+   "tgt_class": "record",
+   "obj": "재심",
+   "obj_class": "proceeding",
+   "note": "「형사소송법」 제326조~328조, 「군사법원법」 제381조~383조에 우선",
+   "id": "A7.N3",
+   "src": "L014119.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "재심청구인(x) ∧ 면소확정(x)",
+   "cond": "재심청구(x,i) ∧ 재심관할(y,i)",
+   "act": "∃ e. 종국실체판결(e) ∧ 행위자(e,y) ∧ 대상(e,i)",
+   "tgt": "면소판결 재심청구인에 대한 처리",
+   "tgt_class": "record",
+   "obj": "재심",
+   "obj_class": "proceeding",
+   "note": "N3 과 같이 처리한다는 준용 선언",
+   "id": "A7.N4",
+   "src": "L014119.A7.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "재심절차(i) ∧ 재심성격부합(x)",
+   "act": "재심절차준용(i,형사소송법) ∧ 재심절차준용(i,군사법원법)",
+   "tgt": "형사소송법·군사법원법 해당 조항",
+   "tgt_class": "rule",
+   "obj": "재심",
+   "obj_class": "proceeding",
+   "note": "'재심성격부합'은 불확정 개념(open texture). 법령 식별자는 문자열 상수 대신 별도 술어 없이 표기",
+   "id": "A7.N5",
+   "src": "L014119.A7.P4"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A11.P1",
+   "src": "L014119.A11",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": false,
+   "subject": "∀ x. 위반(x) → ⊤",
+   "trigger": "@breach[A10.N1](x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

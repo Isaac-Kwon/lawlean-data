@@ -1,0 +1,2392 @@
+{
+ "law": "L000409",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "낙농지구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A4.P1",
+   "gloss": "x 는 낙농지구"
+  },
+  {
+   "name": "초지",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000408.A2.I1",
+   "gloss": "x 는 초지법상 초지"
+  },
+  {
+   "name": "낙농지구지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A4.P1",
+   "gloss": "사건 e 가 개체 x 를 낙농지구로 지정하는 행위"
+  },
+  {
+   "name": "낙농경영적합",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "낙농 경영에 적합하다고 인정되는",
+   "gloss": "x 가 낙농 경영에 적합하다고 인정되는 곳"
+  },
+  {
+   "name": "개발촉진필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한",
+   "gloss": "x 의 개발을 촉진하기 위하여 필요한 자금"
+  },
+  {
+   "name": "우선지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A4.P2",
+   "gloss": "사건 e 가 자금 c 를 다른 지역에 우선하여 지원하는 행위"
+  },
+  {
+   "name": "낙농지구개발관리사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "농림축산식품부령",
+   "what": "낙농지구의 개발과 자금 지원 및 관리에 필요한 사항",
+   "src": "L000409.A4.P3"
+  },
+  {
+   "name": "농림축산식품부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A4.P1",
+   "gloss": "x 는 농림축산식품부장관"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A4.P1",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "낙농",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000409.A2.I1",
+   "gloss": "x 는 원유를 생산하기 위하여 젖소를 사육·관리하는 것",
+   "params": [
+    "x"
+   ],
+   "def": "젖소사육(x)"
+  },
+  {
+   "name": "젖소사육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A2.I1",
+   "gloss": "x 는 젖소를 사육·관리하는 행위"
+  },
+  {
+   "name": "원유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A2.I2",
+   "gloss": "x 는 젖소에서 생산된 가공되지 아니한 젖"
+  },
+  {
+   "name": "유제품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A2.I3",
+   "gloss": "x 는 판매를 목적으로 원유를 처리·가공한 것"
+  },
+  {
+   "name": "집유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A2.I4",
+   "gloss": "x 는 낙농가가 생산한 원유를 수집하는 것"
+  },
+  {
+   "name": "집유조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A2.I5",
+   "gloss": "x 는 집유를 위하여 설립된 낙농 관련 협동조합 등으로 낙농진흥회가 지정한 조합"
+  },
+  {
+   "name": "낙농관련단체",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000409.A2.I6",
+   "instrument": "대통령령",
+   "what": "낙농업자 또는 유가공업자를 회원으로 하는 단체로서 요건을 충족하는 것"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "생산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A9.P1",
+   "gloss": "사건 e 에서 x 가 원유 c 를 생산하게 한다"
+  },
+  {
+   "name": "구입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A9.P1",
+   "gloss": "사건 e 에서 x 가 원유 c 를 구입한다"
+  },
+  {
+   "name": "낙농가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A9.P1",
+   "gloss": "x 는 낙농가"
+  },
+  {
+   "name": "진흥회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A5.P1",
+   "gloss": "x 는 진흥회"
+  },
+  {
+   "name": "원유생산계약",
+   "arity": 2,
+   "kind": "def",
+   "src": "L000409.A9.P2",
+   "params": [
+    "e",
+    "x"
+   ],
+   "def": "계약(e) ∧ 행위자(e,x)"
+  },
+  {
+   "name": "계약기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A9.P2",
+   "gloss": "계약 e 에 계약기간 c 가 포함된다"
+  },
+  {
+   "name": "계약생산량",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A9.P2",
+   "gloss": "계약 e 에 원유 계약 생산량 c 가 포함된다"
+  },
+  {
+   "name": "구입가격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A9.P2",
+   "gloss": "원유 구입가격 c 가 계약 e 에 포함되거나 정해진다"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A9.P2",
+   "gloss": "계약 e 에 사항 c 가 포함된다"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000409.A9.P2",
+   "instrument": "대통령령",
+   "what": "원유생산계약에 포함되어야 할 그 밖의 사항"
+  },
+  {
+   "name": "생산비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A9.P3",
+   "gloss": "x 는 낙농가의 원유 생산비"
+  },
+  {
+   "name": "유제품생산원가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A9.P3",
+   "gloss": "x 는 원유수요자의 유제품 생산원가"
+  },
+  {
+   "name": "정하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A9.P3",
+   "gloss": "사건 e 에서 x 가 구입가격 c 를 정한다"
+  },
+  {
+   "name": "고려",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A9.P3",
+   "gloss": "사건 e 에서 x 가 c 를 고려한다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "낙농진흥계획수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A3.P1",
+   "gloss": "x 는 낙농진흥계획을 수립하는 행위의 주체 의무 대상"
+  },
+  {
+   "name": "낙농진흥계획포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A3.P1",
+   "gloss": "c 는 낙농진흥계획에 포함되어야 할 사항 k"
+  },
+  {
+   "name": "사업비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A3.P3",
+   "gloss": "x 가 사업 i 의 사업비를 전부 또는 일부 지원하는 행위"
+  },
+  {
+   "name": "낙농진흥계획추진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A3.P3",
+   "gloss": "i 는 낙농진흥계획을 추진하기 위한 사업"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000409.A3.P2",
+   "instrument": "대통령령",
+   "what": "낙농진흥계획의 수립과 그 시행에 필요한 사항"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A1",
+   "gloss": "c 는 법 x 가 달성하려는 목적 내용"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "낙농진흥회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A5.P1",
+   "gloss": "x 는 낙농진흥회(진흥회)"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A5.P1",
+   "gloss": "사건 e 로 개체 y 를 설립"
+  },
+  {
+   "name": "구성원자격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A5.P2",
+   "gloss": "y 는 진흥회 x 의 구성에 참여하려는 자로서 구성원 자격"
+  },
+  {
+   "name": "농업협동조합중앙회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A5.P2",
+   "gloss": "x 는 농업협동조합법에 따라 설립된 농업협동조합중앙회(농협경제지주회사 포함)"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A5.P4",
+   "gloss": "사건 e 로 기관 y 가 정관 c 를 인가"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A6",
+   "gloss": "x 가 업무 y 를 수행한다"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A6",
+   "gloss": "x 는 진흥회가 수행하는 업무"
+  },
+  {
+   "name": "수급계획수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A6.I1",
+   "gloss": "e 는 원유와 유제품의 수급계획을 수립하는 행위"
+  },
+  {
+   "name": "구입판매업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A6.I2",
+   "gloss": "e 는 원유의 구입 또는 판매에 관한 업무"
+  },
+  {
+   "name": "품질향상업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A6.I3",
+   "gloss": "e 는 원유의 품질 향상에 관한 업무"
+  },
+  {
+   "name": "수매비축판매수출입업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A6.I4",
+   "gloss": "e 는 유제품의 수매, 비축, 판매 및 수출입에 관한 업무"
+  },
+  {
+   "name": "소비촉진업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A6.I5",
+   "gloss": "e 는 우유ㆍ유제품의 소비 촉진, 홍보 및 시장 개척에 관한 업무"
+  },
+  {
+   "name": "진흥필요업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A6.I6",
+   "gloss": "e 는 낙농 진흥을 위하여 필요한 그 밖의 업무"
+  },
+  {
+   "name": "사단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 사단법인"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A7",
+   "gloss": "c 는 진흥회에 준용되는 민법 중 사단법인 관련 규정 r"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "원유생산계약체결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A9.P2",
+   "gloss": "x 는 낙농가가 진흥회와 원유생산계약을 체결한 상태"
+  },
+  {
+   "name": "전량",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A11",
+   "gloss": "i 는 낙농가 x 가 생산한 원유 전부 중 하나"
+  },
+  {
+   "name": "검사결과부적합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A11",
+   "gloss": "i 는 제14조 검사에서 유제품 원료로 적합하지 아니하다고 판정됨"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "계약낙농가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A10.P1",
+   "gloss": "x 는 진흥회와 계약한 낙농가"
+  },
+  {
+   "name": "위탁집유",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000409.A13",
+   "gloss": "x 가 원유 i 의 집유를 조합 y 에 위탁함"
+  },
+  {
+   "name": "집유권역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A13",
+   "gloss": "조합 y 의 집유권역 c"
+  },
+  {
+   "name": "집유기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A13",
+   "gloss": "c 는 집유조합 지정·집유권역 결정에 필요한 기준"
+  },
+  {
+   "name": "필요한기준",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요에 따른 기준",
+   "src": "L000409.A13",
+   "gloss": "필요한 기준 (불확정)"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "원유검사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A14.P1",
+   "gloss": "x 는 특별시장·광역시장·특별자치시장·도지사·특별자치도지사로서 원유검사기관인 자"
+  },
+  {
+   "name": "원유수요자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P2.I4",
+   "gloss": "x 는 원유수요자"
+  },
+  {
+   "name": "원유검사결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A14.P3",
+   "gloss": "c 는 원유 검사 결과(제1항·제2항에 따른)"
+  },
+  {
+   "name": "개별통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A14.P4",
+   "gloss": "e 는 개별적으로 알리는 행위"
+  },
+  {
+   "name": "원유검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A14.P1",
+   "gloss": "k 는 낙농가가 생산한 원유에 대한 검사"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "이의신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A16",
+   "gloss": "c 는 사건 e 에서 제13조 사항에 대해 신청된 이의"
+  },
+  {
+   "name": "다툼",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A16",
+   "gloss": "x 에 관하여 제13조 사항에 다툼이 있다"
+  },
+  {
+   "name": "제13조사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A13",
+   "gloss": "x 는 제13조에 규정된 사항 (집유 지정·집유권역 결정 등)"
+  },
+  {
+   "name": "의견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A16",
+   "gloss": "x 는 진흥회가 제시하는 의견"
+  },
+  {
+   "name": "검토",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A16",
+   "gloss": "a 는 이의에 대한 검토 행위"
+  },
+  {
+   "name": "집유조합원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A2.I5",
+   "gloss": "x 는 집유조합"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000409.A16",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 와 e 사이 시간적 즉시성"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P1",
+   "gloss": "x 는 이 법에 따른 농림축산식품부장관의 권한"
+  },
+  {
+   "name": "위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A18.P1",
+   "gloss": "권한 x 는 기관 y 에게 위임될 수 있다"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A18.P1",
+   "gloss": "권한 x 는 기관 y 에게 위탁될 수 있다"
+  },
+  {
+   "name": "위임대상기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P1",
+   "gloss": "x 는 특별시장·광역시장·특별자치시장·도지사·특별자치도지사 또는 진흥회"
+  },
+  {
+   "name": "위탁대상기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P2",
+   "gloss": "x 는 중앙회 또는 집유조합"
+  },
+  {
+   "name": "진흥회업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P2",
+   "gloss": "x 는 이 법에 따른 원유의 생산 및 공급계약 등에 관한 업무"
+  },
+  {
+   "name": "일부업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P2",
+   "gloss": "x 는 진흥회업무 중 다음 각 호에 열거된 업무의 일부"
+  },
+  {
+   "name": "위탁가능업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A18.P2",
+   "gloss": "업무 x 는 정관으로 정하는 바에 따라 기관 y 에게 위탁될 수 있다"
+  },
+  {
+   "name": "원유생산계약업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P2.I1",
+   "gloss": "x 는 제9조제1항·제2항에 따른 계약낙농가와의 원유생산계약 업무"
+  },
+  {
+   "name": "계약내용변경동의업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P2.I2",
+   "gloss": "x 는 제10조에 따른 계약낙농가의 원유생산계약 내용 변경 등에 대한 동의 업무"
+  },
+  {
+   "name": "원유구입업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P2.I3",
+   "gloss": "x 는 제11조에 따른 계약낙농가로부터의 원유 구입 업무"
+  },
+  {
+   "name": "원유공급계약업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P2.I4",
+   "gloss": "x 는 제12조에 따른 원유수요자와의 원유공급계약 및 판매 업무"
+  },
+  {
+   "name": "집유권역결정업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A18.P2.I5",
+   "gloss": "x 는 제13조에 따른 집유조합별 집유권역 결정 업무"
+  },
+  {
+   "name": "대통령령업무",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000409.A18.P2.I6",
+   "instrument": "대통령령",
+   "what": "위탁 가능한 그 밖의 업무"
+  },
+  {
+   "name": "원유공급계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A12.P1",
+   "gloss": "x 는 진흥회가 원유수요자와 맺는 공급계약"
+  },
+  {
+   "name": "판매량",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A12.P2",
+   "gloss": "계약 c 에 원유 판매량 p 가 포함된다"
+  },
+  {
+   "name": "판매가격포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A12.P2",
+   "gloss": "계약 c 에 원유 판매가격 q 가 포함된다"
+  },
+  {
+   "name": "대통령령사항포함",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "원유공급계약에 포함되어야 할 그 밖의 사항",
+   "src": "L000409.A12.P2"
+  },
+  {
+   "name": "집유판매비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A12.P3",
+   "gloss": "d 는 원유 k 의 집유 및 판매 등에 드는 비용"
+  },
+  {
+   "name": "판매가격정하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A12.P3",
+   "gloss": "사건 e 에서 진흥회가 원유 판매가격을 정한다"
+  },
+  {
+   "name": "계약보증금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A12.P4",
+   "gloss": "c 는 원유수요자에게 내도록 하는 계약보증금"
+  },
+  {
+   "name": "계속적안정적",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "계속적ㆍ안정적",
+   "src": "L000409.A12.P1",
+   "gloss": "원유를 계속적ㆍ안정적으로 공급함"
+  },
+  {
+   "name": "농림축산식품부령방식",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "농림축산식품부령",
+   "what": "계약보증금을 내도록 하는 방법",
+   "src": "L000409.A12.P4"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "계약당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A10.P1",
+   "gloss": "개체 x 가 계약 k 의 당사자이다"
+  },
+  {
+   "name": "계약내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A10.P1",
+   "gloss": "c 는 계약 k 의 내용(계약 생산량 등)"
+  },
+  {
+   "name": "계약내용변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A10.P1",
+   "gloss": "사건 e 가 계약 k 의 내용을 바꾸는 것"
+  },
+  {
+   "name": "동의받기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A10.P1",
+   "gloss": "사건 d 에서 상대방이 동의를 준다"
+  },
+  {
+   "name": "부득이사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000409.A10.P1",
+   "phrase": "천재지변이나 그 밖에 대통령령으로 정하는 부득이한 사유",
+   "delegated": "부득이한 사유 목록은 대통령령"
+  },
+  {
+   "name": "계약이행불능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000409.A10.P1",
+   "phrase": "계약을 이행할 수 없을 때"
+  },
+  {
+   "name": "승계",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000409.A10.P2",
+   "gloss": "사건 e 가 계약 k 의 전부 또는 일부를 낙농가 y 에게 넘기는 것"
+  },
+  {
+   "name": "폐업축소",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000409.A10.P2",
+   "phrase": "낙농을 폐업하거나 축소하려는 등의 경우"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A10.P1",
+   "gloss": "사건 e 가 상대방에게 알리는 것"
+  },
+  {
+   "name": "낙농상황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A15",
+   "gloss": "x 는 낙농 상황 (젖소 사육 마릿수, 원유 생산량 등)"
+  },
+  {
+   "name": "파악",
+   "arity": 4,
+   "kind": "prim",
+   "src": "L000409.A15",
+   "gloss": "사건 e: 주체 x 가 집유조합 k 를 통하여 권역 c 의 낙농 상황을 파악하는 행위"
+  },
+  {
+   "name": "통보",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000409.A15",
+   "gloss": "사건 e: 집유조합 k 가 낙농 상황 s 를 진흥회 x 에게 통보하는 행위"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A8.P1",
+   "gloss": "e 는 개체 y 를 수립하는 사건"
+  },
+  {
+   "name": "수급계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P1",
+   "gloss": "x 는 원유 및 유제품의 수급계획"
+  },
+  {
+   "name": "요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A8.P3",
+   "gloss": "e 는 개체 y 의 제출을 요구하는 사건"
+  },
+  {
+   "name": "제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P3",
+   "gloss": "x 는 자료의 제출"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P3",
+   "gloss": "x 는 원유 수급계획·판매실적 등 필요한 자료"
+  },
+  {
+   "name": "따르다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A8.P4",
+   "gloss": "x 가 e 의 요구에 따르는 사건"
+  },
+  {
+   "name": "사육전망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P2.I1",
+   "gloss": "x 는 젖소 사육 전망"
+  },
+  {
+   "name": "생산량",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P2.I2",
+   "gloss": "x 는 원유 생산량 또는 유제품 소비량"
+  },
+  {
+   "name": "생산계획량",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P2.I3",
+   "gloss": "x 는 집유조합별 원유 생산 계획량"
+  },
+  {
+   "name": "공급계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P2.I4",
+   "gloss": "x 는 원유수요자에 대한 원유 공급계획"
+  },
+  {
+   "name": "수급안정사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A8.P2.I5",
+   "gloss": "x 는 원유·유제품 수급 안정을 위한 사항"
+  },
+  {
+   "name": "부령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000409.A8.P2.I6",
+   "instrument": "농림축산식품부령",
+   "what": "수급계획 등과 관련된 사항"
+  },
+  {
+   "name": "수급계획사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000409.A8.P4",
+   "instrument": "농림축산식품부령",
+   "what": "자료 제출 의무 면제 사유"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000409.A8.P3",
+   "phrase": "필요하다고 인정하면"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "인도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A188",
+   "gloss": "x 는 물건의 인도 (동산 물권양도의 효력요건)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A17.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 사항을 보고하게 한다"
+  },
+  {
+   "name": "사항보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A17.P1",
+   "gloss": "c 는 농림축산식품부령으로 정하는 필요한 사항"
+  },
+  {
+   "name": "명하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A17.P2",
+   "gloss": "사건 e 에서 x 가 y 에게 조치 c 를 명한다"
+  },
+  {
+   "name": "수급안정필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000409.A17.P2",
+   "phrase": "원유와 유제품의 수급 안정 등을 위하여 필요하다고 인정되면"
+  },
+  {
+   "name": "유통질서유지조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A17.P2.I1",
+   "gloss": "원유의 유통질서 유지에 관한 조치"
+  },
+  {
+   "name": "공정성유지조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A17.P2.I2",
+   "gloss": "원유생산계약과 원유공급계약의 공정성 유지에 관한 조치"
+  },
+  {
+   "name": "인도공정성조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A17.P2.I3",
+   "gloss": "집유조합이 원유수요자에게 원유를 인도할 때의 공정성 유지에 관한 조치"
+  },
+  {
+   "name": "위임된조치사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000409.A17.P2.I4",
+   "instrument": "대통령령",
+   "what": "원유와 유제품의 수급 안정을 위한 그 밖의 조치 사항"
+  },
+  {
+   "name": "검사하게",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000409.A17.P3",
+   "gloss": "x 가 y 에게 소속 공무원으로 하여금 c 를 검사하게 한다"
+  },
+  {
+   "name": "이행상황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A17.P3",
+   "gloss": "장부 등 관계 서류와 명령의 이행 상황"
+  },
+  {
+   "name": "시정조치",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000409.A17.P3",
+   "phrase": "필요한 조치"
+  },
+  {
+   "name": "증표지님",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A17.P4",
+   "gloss": "x 가 권한을 나타내는 증표 c 를 지닌다"
+  },
+  {
+   "name": "내보임",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000409.A17.P4",
+   "gloss": "사건 e 에서 x 가 y 에게 증표 c 를 내보인다"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000409.A17.P4",
+   "phrase": "관계인"
+  },
+  {
+   "name": "위임된보고사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000409.A17.P1",
+   "instrument": "농림축산식품부령",
+   "what": "보고할 필요한 사항과 방법"
+  },
+  {
+   "name": "소속공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A17.P3",
+   "gloss": "x 는 제3항의 소속 공무원"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "보고거부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A19.P1.I1",
+   "gloss": "x 는 제17조제1항에 따른 보고를 거부하거나 거짓으로 보고한 자"
+  },
+  {
+   "name": "명령위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A19.P1.I2",
+   "gloss": "x 는 제17조제2항 또는 제3항에 따른 명령을 위반한 자"
+  },
+  {
+   "name": "검사방해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A19.P1.I3",
+   "gloss": "x 는 제17조제3항에 따른 검사를 거부ㆍ방해 또는 기피한 자"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000409.A19.P1",
+   "gloss": "x 는 과태료 처분"
+  },
+  {
+   "name": "부과징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000409.A19.P2",
+   "gloss": "사건 e 에서 x 가 과태료 c 를 대통령령에 따라 부과ㆍ징수한다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "l"
+   ],
+   "subject": "(농림축산식품부장관(x) ∨ 지방자치단체장(x))",
+   "cond": "초지(y) ∧ 낙농경영적합(l) ∧ 대상(l,y)",
+   "act": "∃ e. 낙농지구지정(e) ∧ 행위자(e,x) ∧ 대상(e,l)",
+   "tgt": "곳",
+   "tgt_class": "measure",
+   "obj": "낙농지구",
+   "obj_class": "act",
+   "note": "「초지법」 제5조 조성 초지 중심이라는 조건은 초지(y) 에 흡수",
+   "id": "A4.N1",
+   "src": "L000409.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "f",
+    "c"
+   ],
+   "subject": "(농림축산식품부장관(x) ∨ 지방자치단체장(x))",
+   "cond": "∃ l. 낙농지구(l) ∧ ∃ e0. 낙농지구지정(e0) ∧ 대상(e0,l) ∧ 개발촉진필요(f) ∧ 대상(f,l)",
+   "act": "∃ e. 우선지원(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "낙농지구",
+   "obj_class": "act",
+   "note": "제1항 지정 낙농지구 결속은 암묵 결속으로 처리",
+   "id": "A4.N2",
+   "src": "L000409.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "원유(c) ∧ 낙농가(y) ∧ 계약(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 안정성확보(e)",
+   "act": "생산(e,c) ∨ 구입(e,c)",
+   "tgt": "원유",
+   "tgt_class": "act",
+   "obj": "원유",
+   "obj_class": "personal_data",
+   "note": "'안정성 확보'는 목적 조건으로 원문 그대로 두고 프리미티브 안정성확보로 둠; 원유 생산 주체 낙농가 연결은 암묵적",
+   "id": "A9.N1",
+   "src": "L000409.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "원유생산계약(e,x)",
+   "act": "계약기간(e,c) ∧ 계약생산량(e,c) ∧ 구입가격(e,c) ∧ 포함(e,c)",
+   "exempt": "⊥",
+   "alt": "⊥",
+   "tgt": "원유생산계약",
+   "tgt_class": "record",
+   "obj": "원유생산계약",
+   "obj_class": "record",
+   "note": "그 밖의 사항은 대통령령사항 위임으로 처리, 본문 세 항목은 확정 기재",
+   "id": "A9.N2",
+   "src": "L000409.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "낙농가(y) ∧ 생산비(y) ∧ 원유수요자(z) ∧ 유제품생산원가(z) ∧ 고려(e,y) ∧ 고려(e,z)",
+   "act": "정하다(e,c) ∧ 구입가격(e,c)",
+   "tgt": "구입가격",
+   "tgt_class": "money",
+   "obj": "구입가격",
+   "obj_class": "money",
+   "note": "제2항 계약에 따른 원유 구입가격을 정함; 원유수요자는 조문에서 정의된 용어 원유수요자로 취급",
+   "id": "A9.N3",
+   "src": "L000409.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "낙농진흥계획포함사항(c,k)",
+   "tgt": "낙농진흥계획",
+   "tgt_class": "record",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "note": "포함 사항 목록 N1–N8 공통 주체·대상 결속",
+   "id": "A3.N1",
+   "src": "L000409.A3.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "낙농진흥계획포함사항(c,k)",
+   "tgt": "낙농업의 구조 개선",
+   "tgt_class": "record",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "id": "A3.N2",
+   "src": "L000409.A3.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "낙농진흥계획포함사항(c,k)",
+   "tgt": "낙농 기술 향상을 위한 지도",
+   "tgt_class": "record",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "id": "A3.N3",
+   "src": "L000409.A3.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "낙농진흥계획포함사항(c,k)",
+   "tgt": "원유 및 유제품의 수급 안정",
+   "tgt_class": "record",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "id": "A3.N4",
+   "src": "L000409.A3.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "낙농진흥계획포함사항(c,k)",
+   "tgt": "원유의 품질 향상과 유통구조 개선",
+   "tgt_class": "record",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "id": "A3.N5",
+   "src": "L000409.A3.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "낙농진흥계획포함사항(c,k)",
+   "tgt": "원유의 집유·수송·저장시설과 장비",
+   "tgt_class": "record",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "id": "A3.N6",
+   "src": "L000409.A3.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "낙농진흥계획포함사항(c,k)",
+   "tgt": "유제품의 수요 확대",
+   "tgt_class": "record",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "id": "A3.N7",
+   "src": "L000409.A3.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "⊤",
+   "act": "낙농진흥계획포함사항(c,k)",
+   "tgt": "낙농 진흥을 위하여 필요한 사항",
+   "tgt_class": "record",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "id": "A3.N8",
+   "src": "L000409.A3.P1.I8"
+  },
+  {
+   "slot": "N10",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "낙농진흥계획추진(i)",
+   "act": "사업비지원(x,i)",
+   "tgt": "사업비",
+   "tgt_class": "money",
+   "obj": "낙농진흥계획",
+   "obj_class": "record",
+   "note": "주체 국가 또는 지방자치단체 — 각자 가능(any_of)으로 처리, 한 명 한정 아님",
+   "id": "A3.N10",
+   "src": "L000409.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "법(x)",
+   "cond": "⊤",
+   "act": "목적(x,c)",
+   "tgt": "낙농산업 발전",
+   "tgt_class": "act",
+   "obj": "낙농진흥법",
+   "obj_class": "rule",
+   "note": "선언 규범, 행위 주체 없음",
+   "id": "A1.N1",
+   "src": "L000409.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 설립(e) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "tgt": "낙농진흥회",
+   "tgt_class": "body",
+   "obj": "낙농진흥회",
+   "obj_class": "body",
+   "note": "원유·유제품 수급 및 가격 안정사업 추진을 목적으로 함",
+   "id": "A5.N1",
+   "src": "L000409.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "낙농진흥회(x)",
+   "act": "∀ y. 구성원자격(y,x) → (농업협동조합중앙회(y) ∨ 낙농관련단체(y))",
+   "tgt": "진흥회 구성원",
+   "tgt_class": "body",
+   "obj": "낙농진흥회",
+   "obj_class": "body",
+   "note": "구성원 범위를 정하는 조문",
+   "id": "A5.N2",
+   "src": "L000409.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "낙농진흥회(x)",
+   "act": "법인(x)",
+   "tgt": "법인",
+   "tgt_class": "body",
+   "obj": "낙농진흥회",
+   "obj_class": "body",
+   "id": "A5.N3",
+   "src": "L000409.A5.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "낙농진흥회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 정관(c,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ ∃ y. 농림축산식품부장관(y) ∧ 인가(e,y)",
+   "tgt": "정관",
+   "tgt_class": "record",
+   "obj": "낙농진흥회",
+   "obj_class": "body",
+   "id": "A5.N4",
+   "src": "L000409.A5.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "정관(c,x)",
+   "act": "변경시정관적용(c)",
+   "tgt": "정관 변경",
+   "tgt_class": "record",
+   "obj": "낙농진흥회",
+   "obj_class": "body",
+   "note": "정관 변경 시에도 N4 와 같은 인가 절차를 적용한다는 준용 취지",
+   "id": "A5.N5",
+   "src": "L000409.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "⊤",
+   "act": "수급계획수립(e) ∧ 행위자(e,x)",
+   "tgt": "수급계획",
+   "tgt_class": "record",
+   "obj": "원유와 유제품",
+   "obj_class": "act",
+   "id": "A6.N1",
+   "src": "L000409.A6.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "⊤",
+   "act": "구입판매업무(e) ∧ 행위자(e,x)",
+   "tgt": "원유 구입 또는 판매",
+   "tgt_class": "act",
+   "obj": "원유",
+   "obj_class": "act",
+   "id": "A6.N2",
+   "src": "L000409.A6.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "⊤",
+   "act": "품질향상업무(e) ∧ 행위자(e,x)",
+   "tgt": "원유 품질",
+   "tgt_class": "act",
+   "obj": "원유",
+   "obj_class": "act",
+   "id": "A6.N3",
+   "src": "L000409.A6.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "⊤",
+   "act": "수매비축판매수출입업무(e) ∧ 행위자(e,x)",
+   "tgt": "유제품 수매 비축 판매 수출입",
+   "tgt_class": "act",
+   "obj": "유제품",
+   "obj_class": "act",
+   "id": "A6.N4",
+   "src": "L000409.A6.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "⊤",
+   "act": "소비촉진업무(e) ∧ 행위자(e,x)",
+   "tgt": "우유 유제품 소비 촉진 홍보 시장 개척",
+   "tgt_class": "act",
+   "obj": "우유 유제품",
+   "obj_class": "act",
+   "id": "A6.N5",
+   "src": "L000409.A6.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "⊤",
+   "act": "진흥필요업무(e) ∧ 행위자(e,x)",
+   "tgt": "낙농 진흥 업무",
+   "tgt_class": "act",
+   "obj": "낙농 진흥",
+   "obj_class": "act",
+   "note": "진흥을 위하여 필요한 업무는 불확정 개념 (open texture)",
+   "id": "A6.N6",
+   "src": "L000409.A6.I6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "⊤",
+   "act": "∀ r. 준용대상(x,r) → 사단법인(x)",
+   "tgt": "민법 사단법인 규정",
+   "tgt_class": "rule",
+   "obj": "진흥회",
+   "obj_class": "body",
+   "exempt": "∃ r. 이법규정(x,r)",
+   "note": "이 법에 규정된 것을 제외하고 민법 중 사단법인에 관한 규정을 준용; 「민법」 참조는 L001706 로 해소",
+   "id": "A7.N1",
+   "src": "L000409.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "낙농가(y) ∧ 원유생산계약체결(y) ∧ 생산(y,i) ∧ 원유(i) ∧ 전량(i,y) ∧ ¬ 검사결과부적합(i)",
+   "act": "구입(x,i)",
+   "tgt": "원유 전량",
+   "tgt_class": "record",
+   "obj": "원유",
+   "obj_class": "record",
+   "exempt": "검사결과부적합(i)",
+   "note": "낙농가 y 는 원유생산계약에 따라 생산한 자이며 y 는 사건 내 암묵 결속",
+   "id": "A11.N1",
+   "src": "L000409.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "계약낙농가(z) ∧ 원유(i) ∧ 구입(x,i) ∧ 집유조합(y)",
+   "act": "위탁집유(x,i,y)",
+   "tgt": "원유 집유",
+   "tgt_class": "act",
+   "obj": "원유",
+   "obj_class": "personal_data",
+   "id": "A13.N1",
+   "src": "L000409.A13"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "위탁집유(x,i,y) ∧ 필요한기준(c)",
+   "act": "집유기준(c) ∧ 행위자(c,x)",
+   "tgt": "집유 기준",
+   "tgt_class": "rule",
+   "obj": "집유조합 지정·집유권역 결정",
+   "obj_class": "rule",
+   "note": "'이 경우'는 N1 의 위탁 경우로 결속; 필요한기준은 불확정 개념",
+   "id": "A13.N2",
+   "src": "L000409.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "원유검사기관(x)",
+   "cond": "⊤",
+   "act": "∃ k. 원유검사(k) ∧ 행위자(k,x)",
+   "tgt": "원유 검사",
+   "tgt_class": "act",
+   "obj": "원유",
+   "obj_class": "act",
+   "note": "선언적 규정으로 검사 주체 지정",
+   "id": "A14.N1",
+   "src": "L000409.A14.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "원유검사기관(x)",
+   "cond": "원유검사결과(c,x)",
+   "act": "∃ e. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,집유조합) ∧ 내용(e,c)",
+   "tgt": "원유 검사 결과",
+   "tgt_class": "record",
+   "obj": "원유 검사 결과",
+   "obj_class": "record",
+   "note": "원유수요자 등에 대해서도 동일 의무 — 별도 norm 으로 표현 가능; 여기서는 집유조합 대상 의무만 기재",
+   "id": "A14.N3",
+   "src": "L000409.A14.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "집유조합(x)",
+   "cond": "원유검사결과(c,x)",
+   "act": "∀ y. 계약낙농가(y) → ∃ e. 개별통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "원유 검사 결과",
+   "tgt_class": "record",
+   "obj": "원유 검사 결과",
+   "obj_class": "record",
+   "id": "A14.N4",
+   "src": "L000409.A14.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "낙농가(x) ∨ 원유수요자(x) ∨ 집유조합원(x)",
+   "cond": "제13조사항(i) ∧ 다툼(i)",
+   "act": "∃ e c. 이의신청(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 대상(e,i)",
+   "tgt": "이의",
+   "tgt_class": "proceeding",
+   "obj": "집유 및 원유 인도",
+   "obj_class": "record",
+   "note": "상대방 y 는 진흥회로 암묵 결속",
+   "id": "A16.N1",
+   "src": "L000409.A16"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "이의신청(e,c) ∧ 행위자(e,y)",
+   "act": "검토(a) ∧ 행위자(a,x) ∧ 지체없이(e,a)",
+   "tgt": "이의",
+   "tgt_class": "proceeding",
+   "obj": "이의",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2 — 이 경우 진흥회는 지체 없이 검토",
+   "id": "A16.N2",
+   "src": "L000409.A16"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "검토(a) ∧ 행위자(a,x)",
+   "act": "∃ c. 의견(c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "이의",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2 — 의견을 제시하여야 한다",
+   "id": "A16.N3",
+   "src": "L000409.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "권한(x)",
+   "cond": "위임대상기관(y)",
+   "act": "∃ s. 위임가능(x,y) ∧ 대통령령으로정함(s)",
+   "tgt": "권한",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "rule",
+   "note": "대통령령 위임 조건은 act 에 암묵 포함; 위임과 위탁을 모두 허용하여 N1 은 위임 또는 위탁 중 하나",
+   "id": "A18.N1",
+   "src": "L000409.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "진흥회업무(u) ∧ 원유생산계약업무(u) ∧ 필요(x,u) ∧ 정관으로정함(x)",
+   "act": "위탁가능업무(u,y) ∧ 위탁대상기관(y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "목록 항목 I1 은 위탁 대상 업무의 하나",
+   "id": "A18.N2",
+   "src": "L000409.A18.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "진흥회업무(u) ∧ 계약내용변경동의업무(u) ∧ 필요(x,u) ∧ 정관으로정함(x)",
+   "act": "위탁가능업무(u,y) ∧ 위탁대상기관(y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "목록 항목 I2",
+   "id": "A18.N3",
+   "src": "L000409.A18.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "진흥회업무(u) ∧ 원유구입업무(u) ∧ 필요(x,u) ∧ 정관으로정함(x)",
+   "act": "위탁가능업무(u,y) ∧ 위탁대상기관(y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "목록 항목 I3",
+   "id": "A18.N4",
+   "src": "L000409.A18.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "진흥회업무(u) ∧ 원유공급계약업무(u) ∧ 필요(x,u) ∧ 정관으로정함(x)",
+   "act": "위탁가능업무(u,y) ∧ 위탁대상기관(y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "목록 항목 I4",
+   "id": "A18.N5",
+   "src": "L000409.A18.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "진흥회업무(u) ∧ 집유권역결정업무(u) ∧ 필요(x,u) ∧ 정관으로정함(x)",
+   "act": "위탁가능업무(u,y) ∧ 위탁대상기관(y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "목록 항목 I5",
+   "id": "A18.N6",
+   "src": "L000409.A18.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "u"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "진흥회업무(u) ∧ 대통령령업무(u) ∧ 필요(x,u) ∧ 정관으로정함(x)",
+   "act": "위탁가능업무(u,y) ∧ 위탁대상기관(y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "목록 항목 I6; 업무 내용은 대통령령에 위임",
+   "id": "A18.N7",
+   "src": "L000409.A18.P2.I6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "계약낙농가(x) ∧ 원유(k) ∧ 원유수요자(y) ∧ 계속적안정적(x,k)",
+   "act": "∃ e c. 원유공급계약(c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 대상(e,k)",
+   "tgt": "원유",
+   "tgt_class": "act",
+   "obj": "원유공급계약",
+   "obj_class": "record",
+   "note": "계약 체결 후 원유 판매가 허용됨",
+   "id": "A12.N1",
+   "src": "L000409.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "원유공급계약(c) ∧ 행위자(c,x)",
+   "act": "∃ g p q. 계약기간(g,c) ∧ 판매량(p,c) ∧ 판매가격포함(q,c) ∧ 대통령령사항포함(c,c)",
+   "tgt": "계약 내용",
+   "tgt_class": "record",
+   "obj": "원유공급계약",
+   "obj_class": "record",
+   "id": "A12.N2",
+   "src": "L000409.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "d"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "구입가격(c,k) ∧ 집유판매비용(d,k) ∧ 원유(k)",
+   "act": "∃ e q. 판매가격정하다(e,q) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 고려(e,c) ∧ 고려(e,d)",
+   "tgt": "원유의 판매가격",
+   "tgt_class": "money",
+   "obj": "원유공급계약",
+   "obj_class": "record",
+   "id": "A12.N3",
+   "src": "L000409.A12.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "원유공급계약(c) ∧ 행위자(c,x)",
+   "act": "∃ e b. 상대방(e,y) ∧ 원유수요자(y) ∧ 대상(e,b) ∧ 계약보증금(b,y) ∧ 농림축산식품부령방식(e)",
+   "tgt": "계약보증금",
+   "tgt_class": "money",
+   "obj": "원유공급계약",
+   "obj_class": "record",
+   "alt": "⊥",
+   "id": "A12.N4",
+   "src": "L000409.A12.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "계약낙농가(x) ∧ 원유생산계약(k) ∧ 계약당사자(x,k)",
+   "cond": "계약내용변경(e,k) ∧ 행위자(e,x)",
+   "act": "∃ t. 진흥회(t) ∧ ∃ c. 통지(c) ∧ 행위자(c,x) ∧ 상대방(c,t) ∧ 내용(c,k) ∧ ∃ d. 동의받기(d) ∧ 상대방(d,x) ∧ 행위자(d,t)",
+   "exempt": "부득이사유(k) ∧ 계약이행불능(k)",
+   "tgt": "계약 내용 변경",
+   "tgt_class": "record",
+   "obj": "원유생산계약",
+   "obj_class": "record",
+   "note": "exempt 가 성립하면 동의 의무는 면제되고 통지만으로 변경 가능; 통지는 여전히 필요하므로 act 의 통지 부분은 면제 대상이 아님",
+   "id": "A10.N1",
+   "src": "L000409.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "e"
+   ],
+   "subject": "계약낙농가(x) ∧ 원유생산계약(k) ∧ 계약당사자(x,k)",
+   "cond": "폐업축소(x) ∧ ∃ t. 진흥회(t) ∧ 동의받기(d) ∧ 상대방(d,x) ∧ 행위자(d,t)",
+   "act": "∃ e. 승계(e,k,y) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 낙농가(y)",
+   "tgt": "계약 전부 또는 일부",
+   "tgt_class": "record",
+   "obj": "원유생산계약",
+   "obj_class": "record",
+   "note": "승계 대상 계약 k 는 전부 또는 일부; 상대방 y 는 다른 낙농가",
+   "id": "A10.N2",
+   "src": "L000409.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "s",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "원유생산계약(c) ∧ 집유조합(k) ∧ 집유권역(c,k) ∧ 낙농상황(s)",
+   "act": "∃ e. 파악(e,x,k,s) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 내용(e,c)",
+   "tgt": "낙농 상황",
+   "tgt_class": "record",
+   "obj": "원유생산계약",
+   "obj_class": "act",
+   "note": "허용 근거: 원유생산계약을 위하여 필요하면 (필요성은 불확정 개념으로 남김). 통보하게 할 수 있다는 후단은 같은 조 안의 권한이므로 N1 에 포함하여 단일 슬롯으로 처리",
+   "id": "A15.N1",
+   "src": "L000409.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "수급계획(k)",
+   "act": "∃ e. 수립(e,k) ∧ 행위자(e,x) ∧ 기한내(e)",
+   "tgt": "수급계획",
+   "tgt_class": "record",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "note": "기한: 매 사업연도 시작 1개월 전까지 다음 해분",
+   "id": "A8.N1",
+   "src": "L000409.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "수급계획(k)",
+   "cond": "사육전망(i)",
+   "act": "포함(k,i)",
+   "tgt": "사육 전망",
+   "tgt_class": "record",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "id": "A8.N2",
+   "src": "L000409.A8.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "수급계획(k)",
+   "cond": "생산량(i)",
+   "act": "포함(k,i)",
+   "tgt": "생산량 및 소비량",
+   "tgt_class": "record",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "id": "A8.N3",
+   "src": "L000409.A8.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "수급계획(k)",
+   "cond": "생산계획량(i)",
+   "act": "포함(k,i)",
+   "tgt": "집유조합별 생산 계획량",
+   "tgt_class": "record",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "id": "A8.N4",
+   "src": "L000409.A8.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "수급계획(k)",
+   "cond": "공급계획(i)",
+   "act": "포함(k,i)",
+   "tgt": "원유 공급계획",
+   "tgt_class": "record",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "id": "A8.N5",
+   "src": "L000409.A8.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "수급계획(k)",
+   "cond": "수급안정사항(i)",
+   "act": "포함(k,i)",
+   "tgt": "수급 안정 사항",
+   "tgt_class": "record",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "id": "A8.N6",
+   "src": "L000409.A8.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "i"
+   ],
+   "subject": "수급계획(k)",
+   "cond": "부령사항(i)",
+   "act": "포함(k,i)",
+   "tgt": "부령으로 정하는 사항",
+   "tgt_class": "record",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "id": "A8.N7",
+   "src": "L000409.A8.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "e"
+   ],
+   "subject": "진흥회(x)",
+   "cond": "필요인정(x) ∧ 수급계획(k) ∧ 원유수요자(y)",
+   "act": "∃ e. 요구(e,k) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "id": "A8.N8",
+   "src": "L000409.A8.P3"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "집유조합(x) ∨ 원유수요자(x)",
+   "cond": "∃ y. 진흥회(y) ∧ 요구받음(e,x,y)",
+   "act": "∃ f. 따르다(f,e) ∧ 행위자(f,x)",
+   "tgt": "자료 제출 요구",
+   "tgt_class": "act",
+   "obj": "수급계획",
+   "obj_class": "record",
+   "exempt": "∃ d. 수급계획사유(d) ∧ 사유있음(x,d)",
+   "id": "A8.N9",
+   "src": "L000409.A8.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "∃ z. 진흥회(z) ∧ 대상(e,z)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 사항보고(c,y)",
+   "tgt": "필요한 사항",
+   "tgt_class": "record",
+   "obj": "보고",
+   "obj_class": "act",
+   "note": "상대는 진흥회·원유수요자·집유조합·지방자치단체의 장",
+   "id": "A17.N1",
+   "src": "L000409.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "수급안정필요(x)",
+   "act": "∃ e. 명하다(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 유통질서유지조치(c)",
+   "tgt": "조치",
+   "tgt_class": "measure",
+   "obj": "조치",
+   "obj_class": "measure",
+   "note": "상대는 진흥회·원유수요자·집유조합; 각 호 중 하나",
+   "id": "A17.N2",
+   "src": "L000409.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "∃ b. 제3항에(b) ∧ 소속공무원(b)",
+   "act": "∃ e. 검사하게(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 이행상황(c)",
+   "tgt": "장부 등 관계 서류",
+   "tgt_class": "record",
+   "obj": "검사",
+   "obj_class": "act",
+   "note": "소속 공무원에게 검사하게 함; 필요한 시정조치 명령 가능",
+   "id": "A17.N3",
+   "src": "L000409.A17.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "소속공무원(x)",
+   "cond": "증표지님(x,c)",
+   "act": "∀ y. 관계인(y) → ∃ e. 내보임(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "증표",
+   "tgt_class": "record",
+   "obj": "증표",
+   "obj_class": "record",
+   "id": "A17.N4",
+   "src": "L000409.A17.P4"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "과태료(c)",
+   "act": "∃ e. 부과징수(e,c) ∧ 행위자(e,x)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "대통령령 위임 절차 준수",
+   "id": "A19.N4",
+   "src": "L000409.A19.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A19.P1.I1",
+   "src": "L000409.A19.P1.I1",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관",
+   "mandatory": true,
+   "subject": "∀ x. 보고거부(x) → ⊤",
+   "trigger": "보고거부(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  },
+  {
+   "id": "A19.P1.I2",
+   "src": "L000409.A19.P1.I2",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관",
+   "mandatory": true,
+   "subject": "∀ x. 명령위반(x) → ⊤",
+   "trigger": "명령위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  },
+  {
+   "id": "A19.P1.I3",
+   "src": "L000409.A19.P1.I3",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관",
+   "mandatory": true,
+   "subject": "∀ x. 검사방해(x) → ⊤",
+   "trigger": "검사방해(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

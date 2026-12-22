@@ -1,0 +1,1724 @@
+{
+ "law": "L001257",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "재산권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A23",
+   "gloss": "x 는 재산권 (헌법 제23조로 보장, 내용과 한계는 법률로)"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "소유권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 소유권"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "차용물반환예약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A1",
+   "gloss": "x 는 차용물의 반환에 관하여 차주가 차용물을 갈음하여 다른 재산권을 이전할 것을 예약한 사건"
+  },
+  {
+   "name": "담보목적효력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A1",
+   "gloss": "x 의 효력을 이 법이 정함"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "청산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A81",
+   "gloss": "x 는 청산 절차"
+  },
+  {
+   "name": "부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지 및 그 정착물"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "채권자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채권 y 의 채권자"
+  },
+  {
+   "name": "채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채무 y 의 채무자"
+  },
+  {
+   "name": "변제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A460",
+   "gloss": "x 는 채무 y 의 변제"
+  },
+  {
+   "name": "상인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A4",
+   "gloss": "x 는 자기명의로 상행위를 하는 자 (당연상인)"
+  },
+  {
+   "name": "담보권실행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A3.P1",
+   "gloss": "x 는 담보계약에 따른 담보권을 실행하는 행위"
+  },
+  {
+   "name": "통지사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A3.P1",
+   "gloss": "x 는 청산금 평가액 등을 채무자등에게 알리는 통지"
+  },
+  {
+   "name": "평가액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A3.P1",
+   "gloss": "x 는 담보목적부동산의 청산금 평가액"
+  },
+  {
+   "name": "도달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A3.P1",
+   "gloss": "통지 사건 e 가 채무자등 y 에게 도달함"
+  },
+  {
+   "name": "청산기간경과",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001257.A3.P1",
+   "phrase": "2개월이 지나야 한다",
+   "gloss": "통지 e 의 도달 후 청산기간(2개월)이 경과함"
+  },
+  {
+   "name": "청산금없음인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001257.A3.P1",
+   "phrase": "청산금이 없다고 인정되는 경우",
+   "gloss": "청산금이 없다고 인정되는 상태"
+  },
+  {
+   "name": "통지내용기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A3.P2",
+   "gloss": "통지에 담보목적부동산 평가액과 채권액을 밝힘"
+  },
+  {
+   "name": "채권액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A3.P2",
+   "gloss": "x 는 「민법」 제360조에 규정된 채권액"
+  },
+  {
+   "name": "소멸대상채권비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A3.P2",
+   "gloss": "부동산 소유권이전으로 소멸시키려는 채권과 그 비용"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "청산금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A4.P1",
+   "gloss": "x 는 청산금 (담보물 가액에서 채권액을 뺀 차액)"
+  },
+  {
+   "name": "청산기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A3.P1",
+   "gloss": "x 는 청산기간 (청산금 정산을 위한 기간)"
+  },
+  {
+   "name": "후순위권리자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A6.P1",
+   "gloss": "x 는 후순위권리자"
+  },
+  {
+   "name": "처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A7.P1",
+   "gloss": "사건 e 는 개체 x 에 관한 권리의 양도 또는 그 밖의 처분"
+  },
+  {
+   "name": "청산금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A7.P2",
+   "gloss": "사건 e 는 채권자가 청산금을 지급함"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A6.P1",
+   "gloss": "사건 e 는 개체 x 에 대한 제6조제1항에 따른 통지"
+  },
+  {
+   "name": "통지생략",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A7.P2",
+   "gloss": "x 는 통지를 하지 아니하고 청산금을 지급한 경우"
+  },
+  {
+   "name": "처분대항불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A7.P1",
+   "gloss": "사건 e 는 후순위권리자에게 대항하지 못함"
+  },
+  {
+   "name": "다툼가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A9",
+   "gloss": "x 는 개체 c 의 금액에 관하여 다툴 수 있다"
+  },
+  {
+   "name": "통지금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A3.P1",
+   "gloss": "x 가 제3조제1항에 따라 통지한 청산금 금액 c"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "지상권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A279",
+   "gloss": "x 는 지상권"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "동일소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A10",
+   "gloss": "토지 t 와 건물 b 가 같은 소유자에게 속함"
+  },
+  {
+   "name": "동일소유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A10",
+   "gloss": "x 가 토지와 그 위 건물의 동일 소유 상태"
+  },
+  {
+   "name": "본등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A10",
+   "gloss": "x 는 담보가등기에 따른 본등기 (L001257.A4.P2)"
+  },
+  {
+   "name": "소유권취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A10",
+   "gloss": "x 가 대상 y 의 소유권을 제4조제2항에 따라 취득"
+  },
+  {
+   "name": "지상권설정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A10",
+   "gloss": "토지 t 위에 건물 b 소유를 목적으로 지상권이 설정됨"
+  },
+  {
+   "name": "존속기간지료결정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001257.A10",
+   "phrase": "그 존속기간과 지료",
+   "gloss": "법원이 정하는 존속기간과 지료"
+  },
+  {
+   "name": "선의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 사실 y 를 알지 못한다 (선의)"
+  },
+  {
+   "name": "제삼자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A107",
+   "gloss": "x 는 법률관계 y 의 당사자 아닌 제삼자"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "말소청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A11",
+   "gloss": "x 가 개체 y 의 말소를 청구할 수 있는 행위(청구권 행사)"
+  },
+  {
+   "name": "청산금변제완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A11",
+   "gloss": "x 의 청산금채권이 변제되어 소멸함"
+  },
+  {
+   "name": "채무액지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A11",
+   "gloss": "x 가 채무 y 의 채무액(이자·손해금 포함)을 채권자에게 지급함"
+  },
+  {
+   "name": "변제기도과10년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A11",
+   "gloss": "채무 x 의 변제기가 지난 때부터 10년이 지남"
+  },
+  {
+   "name": "선의제삼자소유취득",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A11",
+   "gloss": "선의의 제삼자가 담보목적부동산 x 의 소유권을 취득함"
+  },
+  {
+   "name": "담보목적소유이전등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A11",
+   "gloss": "채권담보 목적으로 마쳐진 소유권이전등기 x"
+  },
+  {
+   "name": "저당권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A356",
+   "gloss": "x 는 저당권"
+  },
+  {
+   "name": "담보가등기권리자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A12.P1",
+   "gloss": "x 는 담보가등기권리자 (선택에 따라 담보권 실행 또는 경매를 청구할 수 있는 자)"
+  },
+  {
+   "name": "경매청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A12.P1",
+   "gloss": "e 는 사건 d 의 담보목적부동산 경매를 청구하는 행위"
+  },
+  {
+   "name": "담보목적부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A12.P1",
+   "gloss": "x 는 담보목적부동산"
+  },
+  {
+   "name": "담보가등기권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A12.P1",
+   "gloss": "x 는 담보가등기권리"
+  },
+  {
+   "name": "저당권취급",
+   "arity": 2,
+   "kind": "def",
+   "src": "L001257.A12.P1",
+   "params": [
+    "y",
+    "x"
+   ],
+   "def": "담보가등기권리(y) ∧ 저당권(x)",
+   "gloss": "경매에 관하여 담보가등기권리 y 를 저당권으로 본다"
+  },
+  {
+   "name": "피담보채권변제기도래",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A12.P2",
+   "gloss": "e 는 후순위권리자 x 의 피담보채권 변제기 도래 시점을 가리키는 사건"
+  },
+  {
+   "name": "청산기간내",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001257.A12.P2",
+   "phrase": "청산기간에 한정하여",
+   "gloss": "사건 a 가 청산기간 안에 있음"
+  },
+  {
+   "name": "선택",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A12.P1",
+   "gloss": "x 가 그 선택에 따라 사건 e 를 택함"
+  },
+  {
+   "name": "담보가등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A13",
+   "gloss": "x 는 담보가등기 (담보 목적의 가등기)"
+  },
+  {
+   "name": "강제경매등개시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A13",
+   "gloss": "사건 e 로 강제경매등이 개시되었다"
+  },
+  {
+   "name": "우선변제청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A13",
+   "gloss": "사건 e 는 채권자 x 가 채권 y 를 다른 채권자보다 우선하여 변제받는 권리 행사"
+  },
+  {
+   "name": "자기채권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A13",
+   "gloss": "채권 y 는 담보가등기권리자 x 의 자기채권"
+  },
+  {
+   "name": "담보가등기부동산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A13",
+   "gloss": "부동산 y 에 담보가등기가 마쳐져 있다 (x 는 그 담보가등기)"
+  },
+  {
+   "name": "설정등기간주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A13",
+   "gloss": "담보가등기 x 를 마친 때에 저당권 y 의 설정등기가 행하여진 것으로 본다"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "강제경매개시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A14",
+   "gloss": "사건 e 로 부동산 x 에 강제경매등의 개시 결정이 있다"
+  },
+  {
+   "name": "경매신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A14",
+   "gloss": "사건 e 로 경매 신청이 행하여졌다"
+  },
+  {
+   "name": "청산금지급전",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "청산금을 지급하기 전에",
+   "src": "L001257.A14",
+   "gloss": "경매 신청 사건 e 가 청산금 지급 전에 행하여졌다"
+  },
+  {
+   "name": "청산금없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A14",
+   "gloss": "부동산 x 에 청산금이 없다"
+  },
+  {
+   "name": "본등기청구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001257.A14",
+   "gloss": "사건 e 로 x 가 가등기 i 에 따른 본등기를 청구한다"
+  },
+  {
+   "name": "강제경매등행해짐",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A15",
+   "gloss": "x 부동산에 대하여 강제경매등이 행하여짐"
+  },
+  {
+   "name": "매각",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A15",
+   "gloss": "e 는 부동산 y 의 매각 사건"
+  },
+  {
+   "name": "매각소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A15",
+   "gloss": "e 매각에 의하여 담보가등기권리 y 가 소멸함"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "파산재단속부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A17.P1",
+   "gloss": "x 는 파산재단에 속하는 부동산"
+  },
+  {
+   "name": "파산재단외파산자부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A17.P2",
+   "gloss": "x 는 파산재단에 속하지 아니하는 파산자의 부동산"
+  },
+  {
+   "name": "준별제권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A17.P2",
+   "gloss": "x 는 준별제권자"
+  },
+  {
+   "name": "파산법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A17.P1",
+   "gloss": "x 는 채무자 회생 및 파산에 관한 법률의 파산 관련 규정이 적용되는 대상"
+  },
+  {
+   "name": "저당권규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A17.P1",
+   "gloss": "x 는 채무자 회생 및 파산에 관한 법률 중 저당권에 관한 규정"
+  },
+  {
+   "name": "별제권규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009930.A414",
+   "gloss": "x 는 별제권에 관한 규정"
+  },
+  {
+   "name": "세법징수적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A17.P3",
+   "gloss": "x 는 국세기본법·국세징수법·지방세기본법·지방세징수법 중 하나의 적용 대상"
+  },
+  {
+   "name": "전세권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A303",
+   "gloss": "x 는 전세권"
+  },
+  {
+   "name": "질권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A329",
+   "gloss": "x 는 질권"
+  },
+  {
+   "name": "준용대상조항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A18",
+   "gloss": "x 는 제3조부터 제17조까지의 규정 중 하나"
+  },
+  {
+   "name": "등기등록가능권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A18",
+   "gloss": "x 는 등기 또는 등록할 수 있는 부동산소유권 외의 권리(질권·저당권·전세권 제외)"
+  },
+  {
+   "name": "담보계약취득목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A18",
+   "gloss": "c 는 권리 r 의 취득을 목적으로 하는 담보계약"
+  },
+  {
+   "name": "담보등기완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A18",
+   "gloss": "x 는 동산·채권 등의 담보에 관한 법률에 따라 담보등기를 마친 계약"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "행사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P1",
+   "gloss": "사건 e 는 후순위권리자의 권리 행사"
+  },
+  {
+   "name": "요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P1",
+   "gloss": "사건 e 는 후순위권리자의 청산금 지급 요구"
+  },
+  {
+   "name": "교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P2",
+   "gloss": "사건 e 는 명세와 증서를 채권자에게 교부하는 행위"
+  },
+  {
+   "name": "명세증서수령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P3",
+   "gloss": "사건 e 는 채권자가 명세와 증서를 받는 것"
+  },
+  {
+   "name": "청산금채무소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P3",
+   "gloss": "사건 e 로 청산금 채무가 소멸함"
+  },
+  {
+   "name": "압류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P4",
+   "gloss": "사건 e 는 청산금의 압류"
+  },
+  {
+   "name": "가압류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P4",
+   "gloss": "사건 e 는 청산금의 가압류"
+  },
+  {
+   "name": "권리행사저지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P4",
+   "gloss": "x 는 후순위권리자의 권리행사를 막으려는 자"
+  },
+  {
+   "name": "준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P5",
+   "gloss": "사건 e 는 민법 제536조의 준용"
+  },
+  {
+   "name": "대항력임차권취득",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A5.P5",
+   "gloss": "x 는 담보가등기 후 대항력 있는 임차권을 취득한 자"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "가등기권리자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A16.P1",
+   "gloss": "x 는 소유권 이전에 관한 가등기의 권리자"
+  },
+  {
+   "name": "강제경매등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001257.A2.I4",
+   "params": [
+    "e"
+   ],
+   "def": "∃ b. 강제경매(b) ∧ 행위자(e,b)"
+  },
+  {
+   "name": "개시결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A16.P1",
+   "gloss": "x 는 강제경매등의 개시결정"
+  },
+  {
+   "name": "가등기부동산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A16.P1",
+   "gloss": "c 는 가등기가 되어 있는 부동산 x"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A16.P1",
+   "gloss": "사건 e 는 사항 c 의 법원에 대한 신고"
+  },
+  {
+   "name": "채권신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A16.P2",
+   "gloss": "사건 e 는 채권에 관한 신고"
+  },
+  {
+   "name": "배당받을권리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A16.P2",
+   "gloss": "x 가 y 를 배당받을 권리"
+  },
+  {
+   "name": "변제금수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A16.P2",
+   "gloss": "x 가 y 변제금을 받을 권리"
+  },
+  {
+   "name": "압류등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A16.P2",
+   "gloss": "x 는 압류등기"
+  },
+  {
+   "name": "말소준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A16.P2",
+   "gloss": "x 에 대해 민사집행법 제144조제1항제2호를 준용"
+  },
+  {
+   "name": "이해관계인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A16.P3",
+   "gloss": "x 는 절차 y 의 이해관계인"
+  },
+  {
+   "name": "최고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A16.P1",
+   "gloss": "사건 e 는 기간 내 신고를 요구하는 최고"
+  },
+  {
+   "name": "적당한기간",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001257.A16.P1",
+   "phrase": "적당한 기간"
+  },
+  {
+   "name": "보증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A428",
+   "gloss": "x 는 주채무 y 의 보증인"
+  },
+  {
+   "name": "증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A303",
+   "gloss": "x 는 사건 y 의 증인"
+  },
+  {
+   "name": "담보계약",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001257.A2.I1",
+   "params": [
+    "x"
+   ],
+   "def": "담보계약(x)",
+   "gloss": "민법 608조 대물반환 예약에 포함되거나 병존하는 채권담보 계약"
+  },
+  {
+   "name": "채무자등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001257.A2.I2",
+   "params": [
+    "x"
+   ],
+   "def": "채무자(x) ∨ 물상보증인(x) ∨ 담보가등기후소유권취득자(x)",
+   "gloss": "채무자, 담보가등기목적 부동산의 물상보증인, 담보가등기 후 소유권을 취득한 제삼자"
+  },
+  {
+   "name": "물상보증인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A2.I2.S2",
+   "gloss": "x 는 담보가등기목적 부동산의 물상보증인"
+  },
+  {
+   "name": "담보가등기후소유권취득자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A2.I2.S3",
+   "gloss": "x 는 담보가등기 후 소유권을 취득한 제삼자"
+  },
+  {
+   "name": "강제경매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A2.I4",
+   "gloss": "x 는 강제경매"
+  },
+  {
+   "name": "담보권실행경매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A2.I4",
+   "gloss": "x 는 담보권의 실행 등을 위한 경매"
+  },
+  {
+   "name": "저당권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A2.I5",
+   "gloss": "x 는 저당권자"
+  },
+  {
+   "name": "전세권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A2.I5",
+   "gloss": "x 는 전세권자"
+  },
+  {
+   "name": "청산금지급의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A4.P1",
+   "gloss": "x 가 청산금을 채무자등에게 지급할 의무 상태"
+  },
+  {
+   "name": "제삼자권리침해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A4.P4",
+   "gloss": "x 는 제삼자의 권리를 침해하는 특약"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "도달후지체없이통지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001257.A6.P1",
+   "gloss": "사건 e 로 후순위권리자 y 에게 통지 사실·내용·도달일을 지체 없이 알림"
+  },
+  {
+   "name": "통지사실내용도달일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A6.P1",
+   "gloss": "통지 사건 e 의 사실·내용·도달일을 개체 c 가 담고 있음"
+  },
+  {
+   "name": "제삼자등기후",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A6.P2",
+   "gloss": "x 는 담보가등기 후에 등기한 제삼자 (통지를 받을 자 제외, 대항력 있는 임차권자 포함)"
+  },
+  {
+   "name": "제삼자통지채권액",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001257.A6.P2",
+   "gloss": "사건 e 로 제삼자 y 에게 제3조제1항 통지 사실과 채권액 c 를 알림"
+  },
+  {
+   "name": "등기부주소발송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A6.P3",
+   "gloss": "사건 e 는 개체 y 의 등기부상 주소로 발송하는 행위"
+  },
+  {
+   "name": "소재지발송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001257.A6.P3",
+   "gloss": "사건 e 는 담보목적부동산 소재지로 발송하는 행위"
+  },
+  {
+   "name": "임차권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A6.P3",
+   "gloss": "x 는 대항력 있는 임차권자"
+  },
+  {
+   "name": "주소발송효력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001257.A6.P3",
+   "gloss": "x 는 등기부상 주소로 발송함으로써 효력 있는 통지"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "차용물반환예약(x)",
+   "act": "∃ e. 담보목적효력(e) ∧ 대상(e,x)",
+   "tgt": "담보계약 및 가등기·소유권이전등기의 효력",
+   "tgt_class": "right",
+   "obj": "담보계약",
+   "obj_class": "act",
+   "note": "목적 선언이므로 실질은 효력 규정의 존재 범위를 정하는 것에 그침",
+   "id": "A1.N1",
+   "src": "L001257.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i",
+    "y"
+   ],
+   "subject": "채권자(x,i)",
+   "cond": "담보계약(i) ∧ 담보권실행(x) ∧ 변제기경과(i)",
+   "act": "∃ e c. 통지사건(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 평가액(c) ∧ 채무자등(y)",
+   "tgt": "청산금 평가액",
+   "tgt_class": "record",
+   "obj": "담보목적부동산",
+   "obj_class": "record",
+   "note": "제4조 청산금 참조; 변제기 후 통지",
+   "id": "A3.N1",
+   "src": "L001257.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "채권자(x,e)",
+   "cond": "통지사건(e) ∧ 상대방(e,y) ∧ 채무자등(y)",
+   "act": "청산기간경과(e,e)",
+   "tgt": "청산기간",
+   "tgt_class": "proceeding",
+   "obj": "담보권실행",
+   "obj_class": "act",
+   "note": "도달일부터 2개월 경과 후에야 실행 가능",
+   "id": "A3.N2",
+   "src": "L001257.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "채권자(x)",
+   "cond": "청산금없음인정(c)",
+   "act": "∃ e. 통지사건(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "청산금 없음 뜻",
+   "tgt_class": "record",
+   "obj": "청산금",
+   "obj_class": "money",
+   "id": "A3.N3",
+   "src": "L001257.A3.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "채권자(x)",
+   "cond": "통지사건(e) ∧ 행위자(e,x)",
+   "act": "통지내용기재(e,c) ∧ 평가액(c) ∧ 채권액(c)",
+   "tgt": "평가액과 채권액",
+   "tgt_class": "record",
+   "obj": "담보목적부동산",
+   "obj_class": "record",
+   "note": "「민법」 제360조 채권액 참조",
+   "id": "A3.N4",
+   "src": "L001257.A3.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "부동산(x)",
+   "cond": "부동산이둘이상(x)",
+   "act": "통지내용기재(e,c) ∧ 소멸대상채권비용(c,x)",
+   "tgt": "소멸시키려는 채권과 비용",
+   "tgt_class": "record",
+   "obj": "담보목적부동산",
+   "obj_class": "record",
+   "note": "부동산이 둘 이상인 경우; 주체 판정 불명확",
+   "id": "A3.N5",
+   "src": "L001257.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "p"
+   ],
+   "subject": "채무자(x,p)",
+   "cond": "청산금(c) ∧ 청산기간(p) ∧ 처분(e,c) ∧ 행위자(e,x) ∧ 시점전(e,p)",
+   "act": "∃ e2. 처분대항불능(e2,y) ∧ 상대방(e2,y) ∧ 행위자(e2,x)",
+   "tgt": "후순위권리자에 대한 대항",
+   "tgt_class": "right",
+   "obj": "청산금",
+   "obj_class": "money",
+   "note": "이로써 — 처분의 효력을 후순위권리자에게 주장하지 못함",
+   "id": "A7.N1",
+   "src": "L001257.A7.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "채권자(x,y)",
+   "cond": "통지금액(x,c)",
+   "act": "¬ 다툼가능(x,c)",
+   "tgt": "청산금 금액",
+   "tgt_class": "money",
+   "obj": "청산금",
+   "obj_class": "money",
+   "id": "A9.N1",
+   "src": "L001257.A9"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "p",
+    "t",
+    "b"
+   ],
+   "subject": "법원(p)",
+   "cond": "지상권설정(t,b) ∧ ∃ c. 청구(c) ∧ 행위자(c,당사자) ∧ 대상(c,지상권설정(t,b))",
+   "act": "존속기간지료결정(t,b)",
+   "tgt": "존속기간과 지료",
+   "tgt_class": "measure",
+   "obj": "지상권",
+   "obj_class": "right",
+   "note": "법원의 결정 권한; 당사자 청구 필요",
+   "id": "A10.N2",
+   "src": "L001257.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "채무자등(x)",
+   "cond": "담보목적소유이전등기(i) ∧ 청산금변제완료(x) ∧ ¬ (변제기도과10년(i) ∨ ∃ y. 선의제삼자소유취득(y) ∧ 대상(e,i))",
+   "act": "∃ e. 말소청구(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "소유권이전등기 말소",
+   "tgt_class": "right",
+   "obj": "채무자등의 말소청구권",
+   "obj_class": "right",
+   "exempt": "변제기도과10년(i) ∨ ∃ y. 선의제삼자소유취득(y) ∧ 대상(e,i)",
+   "note": "청산금채권 변제 전 채무액 지급을 말소청구의 선행 요건으로 함 (채무액지급(x,i) 를 cond 에 포함시키지 않은 것은 원문이 '지급하고'를 선행 조건으로 명시하나 기계 표현상 act 의 전제로 처리)",
+   "id": "A11.N1",
+   "src": "L001257.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "d"
+   ],
+   "subject": "담보가등기권리자(x)",
+   "cond": "담보가등기권리(x) ∧ 선택(x,e)",
+   "act": "∃ c. 담보권실행(c,e) ∨ 경매청구(d,x)",
+   "tgt": "담보권 실행 또는 경매 청구",
+   "tgt_class": "proceeding",
+   "obj": "담보목적부동산",
+   "obj_class": "record",
+   "note": "선택 연결사 '또는'은 원문 '~하거나' 해석",
+   "id": "A12.N1",
+   "src": "L001257.A12.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d",
+    "a"
+   ],
+   "subject": "후순위권리자(x)",
+   "cond": "후순위권리자(x) ∧ 청산기간내(a,x)",
+   "act": "∃ d. 경매청구(d,x) ∧ 대상(d,d)",
+   "exempt": "¬ 피담보채권변제기도래(a,x)",
+   "tgt": "담보목적부동산 경매",
+   "tgt_class": "proceeding",
+   "obj": "담보목적부동산",
+   "obj_class": "record",
+   "note": "'변제기 도래 전이라도'는 exempt 가 아니라 act 허용 조건의 완화 — 원문 예외 구조는 '~이라도'이므로 exempt 로 표현하지 않음; 재검토 필요",
+   "id": "A12.N3",
+   "src": "L001257.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "담보가등기권리자(x,y)",
+   "cond": "담보가등기부동산(z,y) ∧ 강제경매등개시(e) ∧ 자기채권(c,x)",
+   "act": "우선변제청구(e,x,c)",
+   "tgt": "자기채권",
+   "tgt_class": "right",
+   "obj": "담보가등기",
+   "obj_class": "right",
+   "note": "우선변제 받을 권리가 있다 (권리 선언)",
+   "id": "A13.N1",
+   "src": "L001257.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "k",
+    "a"
+   ],
+   "subject": "담보가등기권리자(x)",
+   "cond": "담보가등기(i) ∧ 행위자(a,x) ∧ 대상(a,i) ∧ 강제경매개시(k,i) ∧ 경매신청(e,k) ∧ (청산금지급전(e) ∨ (청산금없음(i) ∧ 청산기간경과(e,a)))",
+   "act": "본등기청구(e,x,i)",
+   "tgt": "본등기",
+   "tgt_class": "right",
+   "obj": "담보가등기",
+   "obj_class": "right",
+   "note": "청구 사건 e 와 경매신청 사건 e 를 같은 사건으로 쓴 것은 실수이므로 청구 사건은 별도 변수로 두는 것이 정확하다",
+   "id": "A14.N1",
+   "src": "L001257.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "r",
+    "x",
+    "e"
+   ],
+   "subject": "담보가등기권리(r)",
+   "cond": "담보가등기(x) ∧ 강제경매등행해짐(x) ∧ 담보가등기권리(r)",
+   "act": "∃ e. 매각(e,x) ∧ 매각소멸(e,r)",
+   "tgt": "담보가등기권리",
+   "tgt_class": "right",
+   "obj": "담보가등기권리",
+   "obj_class": "right",
+   "note": "소멸 효과는 매각 사건에 의하여 자동 발생하는 constitutive 효과이나 kind 는 원문 선언에 따라 declaration 으로 표시",
+   "id": "A15.N1",
+   "src": "L001257.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "파산재단속부동산(x)",
+   "cond": "⊤",
+   "act": "∀ e. 담보가등기권리(e,x) → 저당권규정(e)",
+   "tgt": "담보가등기권리에 대한 규정",
+   "tgt_class": "rule",
+   "obj": "담보가등기권리",
+   "obj_class": "right",
+   "note": "준용이 아닌 직접 적용 관계로 기술",
+   "id": "A17.N1",
+   "src": "L001257.A17.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "c",
+    "r"
+   ],
+   "subject": "담보계약(c)",
+   "cond": "등기등록가능권리(r) ∧ 담보계약취득목적(c,r)",
+   "act": "∀ s. 준용대상조항(s) → 적용(s,c)",
+   "tgt": "제3조부터 제17조까지의 규정",
+   "tgt_class": "rule",
+   "obj": "담보계약",
+   "obj_class": "act",
+   "exempt": "담보등기완료(c)",
+   "note": "규칙판정 mutatis: 준용은 필요한 읽기 변경을 전제로 함; '적용' 기호는 준용 의미로 쓰였으며 원문에 구체적 변경 내용 없음",
+   "id": "A18.N1",
+   "src": "L001257.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "후순위권리자(x)",
+   "cond": "청산금(c) ∧ 통지금액(e,c) ∧ 지급전(c)",
+   "act": "∃ e. 행사(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "그 권리",
+   "tgt_class": "right",
+   "obj": "청산금",
+   "obj_class": "money",
+   "note": "제3조제1항 통지 평가액 범위 내에서 청산금 지급 시까지 행사",
+   "id": "A5.N1",
+   "src": "L001257.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "채권자(x)",
+   "cond": "후순위권리자(y) ∧ 청산금(c) ∧ 요구(y)",
+   "act": "∃ e. 청산금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "청산금",
+   "tgt_class": "money",
+   "obj": "청산금",
+   "obj_class": "money",
+   "id": "A5.N2",
+   "src": "L001257.A5.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "후순위권리자(y)",
+   "cond": "행사(y) ∧ 채권자(x)",
+   "act": "∃ e. 교부(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,c)",
+   "tgt": "그 채권의 명세와 증서",
+   "tgt_class": "record",
+   "obj": "피담보채권",
+   "obj_class": "record",
+   "id": "A5.N3",
+   "src": "L001257.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "채권자(x)",
+   "cond": "∃ e. 명세증서수령(e) ∧ 행위자(e,x) ∧ 청산금지급(e) ∧ 상대방(e,y)",
+   "act": "청산금채무소멸(c)",
+   "tgt": "청산금채무",
+   "tgt_class": "money",
+   "obj": "청산금",
+   "obj_class": "money",
+   "id": "A5.N4",
+   "src": "L001257.A5.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "e",
+    "c"
+   ],
+   "subject": "권리행사저지(z)",
+   "cond": "청산금(c)",
+   "act": "∃ e. (압류(e) ∨ 가압류(e)) ∧ 행위자(e,z) ∧ 대상(e,c)",
+   "tgt": "청산금",
+   "tgt_class": "money",
+   "obj": "청산금",
+   "obj_class": "money",
+   "id": "A5.N5",
+   "src": "L001257.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "법원(x)",
+   "cond": "가등기부동산(i) ∧ 개시결정(k) ∧ 대상(k,i) ∧ 강제경매등(k) ∧ 행위자(k,x)",
+   "act": "∃ e c. 최고(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,c) ∧ 가등기권리자(c) ∧ 적당한기간(a) ∧ 신고(e,c)",
+   "tgt": "신고 사항",
+   "tgt_class": "record",
+   "obj": "가등기",
+   "obj_class": "record",
+   "note": "각 호 구분(담보가등기 여부)에 따른 신고 사항은 별도 처리",
+   "id": "A16.N1",
+   "src": "L001257.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "압류등기전담보가등기권리자(x)",
+   "cond": "담보가등기(i) ∧ 소유권(i) ∧ 매각소멸(i,e) ∧ 채권신고(e,x)",
+   "act": "배당받을권리(x,e) ∨ 변제금수령(x,e)",
+   "tgt": "매각대금",
+   "tgt_class": "money",
+   "obj": "담보가등기",
+   "obj_class": "right",
+   "exempt": "¬ 채권신고(e,x)",
+   "note": "채권신고를 한 경우에만 배당/변제 가능한 조건 권한",
+   "id": "A16.N2",
+   "src": "L001257.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "채권자(x)",
+   "cond": "담보목적부동산(y) ∧ 청산금(c)",
+   "act": "∃ e. 청산금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "청산금",
+   "tgt_class": "money",
+   "obj": "청산금",
+   "obj_class": "money",
+   "note": "청산금은 통지 당시 가액에서 채권액을 뺀 금액으로 정의됨 (L001257.A4.P1)",
+   "id": "A4.N1",
+   "src": "L001257.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "채권자(x)",
+   "cond": "청산기간경과(e,y) ∧ 청산금지급(e,y)",
+   "act": "∃ e. 취득(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "담보목적부동산 소유권",
+   "tgt_class": "right",
+   "obj": "담보목적부동산",
+   "obj_class": "record",
+   "note": "이미 소유권이전등기를 마친 경우, 청산금 지급 시 취득",
+   "id": "A4.N3",
+   "src": "L001257.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "채권자(x)",
+   "cond": "담보가등기(y) ∧ 청산기간경과(e,y)",
+   "act": "∃ e. 청구(e) ∧ 행위자(e,x) ∧ 대상(e,본등기(y))",
+   "tgt": "본등기",
+   "tgt_class": "proceeding",
+   "obj": "담보가등기",
+   "obj_class": "record",
+   "id": "A4.N4",
+   "src": "L001257.A4.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "채무자등(y)",
+   "cond": "특약(x) ∧ 불리(x,y)",
+   "act": "¬ 효력(x)",
+   "tgt": "특약",
+   "tgt_class": "act",
+   "obj": "특약",
+   "obj_class": "act",
+   "exempt": "청산기간경과후특약(x) ∧ ¬ 제삼자권리침해(x)",
+   "note": "제1항부터 제3항에 어긋나는 채무자 불리 특약은 무효; 청산기간 경과 후 제삼자 권리 비침해 특약은 예외",
+   "id": "A4.N6",
+   "src": "L001257.A4.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "d"
+   ],
+   "subject": "채권자(x)",
+   "cond": "통지(e,x) ∧ 도달(e,채무자등) ∧ 후순위권리자(y)",
+   "act": "∃ f. 도달후지체없이통지(f,x,y) ∧ 통지사실내용도달일(f,d)",
+   "tgt": "통지의 사실과 내용 및 도달일",
+   "tgt_class": "record",
+   "obj": "후순위권리자",
+   "obj_class": "right",
+   "note": "지체 없이는 불확정 기한, 여기서는 기술로 처리",
+   "id": "A6.N1",
+   "src": "L001257.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "채권자(x)",
+   "cond": "제삼자등기후(y) ∧ 도달(e,채무자등)",
+   "act": "∃ f. 제삼자통지채권액(f,x,y,c)",
+   "tgt": "제3조제1항에 따른 통지 사실과 채권액",
+   "tgt_class": "record",
+   "obj": "제삼자",
+   "obj_class": "body",
+   "note": "지체 없이 포함, 대항력 있는 임차권자 포함",
+   "id": "A6.N2",
+   "src": "L001257.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "통지(e)",
+   "cond": "통지(e,x)",
+   "act": "주소발송효력(e)",
+   "tgt": "통지",
+   "tgt_class": "act",
+   "obj": "통지",
+   "obj_class": "act",
+   "note": "효력 발생 요건 선언",
+   "id": "A6.N3",
+   "src": "L001257.A6.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "채권자(x)",
+   "cond": "임차권자(y) ∧ 통지(e,x)",
+   "act": "∃ f. 소재지발송(f,y)",
+   "tgt": "담보목적부동산 소재지로의 발송",
+   "tgt_class": "record",
+   "obj": "임차권자",
+   "obj_class": "body",
+   "note": "대항력 있는 임차권자에 한함",
+   "id": "A6.N4",
+   "src": "L001257.A6.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A10",
+   "src": "L001257",
+   "as": "지상권설정",
+   "who": "토지(t) ∧ 건물(b)",
+   "scope": {
+    "uids": [
+     "L001257.A10"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L001257.A12.P1.deem",
+   "src": "L001257",
+   "as": "저당권",
+   "who": "담보가등기권리(x)",
+   "scope": {
+    "uids": [
+     "L001257.A12.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A13.P1.deem",
+   "src": "L001257.A13",
+   "as": "저당권",
+   "who": "담보가등기(x)",
+   "scope": {
+    "uids": [
+     "L001257.A13"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L001257.A17.P3",
+   "src": "L001257",
+   "as": "저당권",
+   "who": "담보가등기권리(e,x)",
+   "scope": {
+    "uids": [
+     "L001586",
+     "L001585",
+     "L011177",
+     "L012708",
+     "L009930"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A16.P3",
+   "src": "L001257.A16.P3",
+   "as": "강제경매등 절차의 이해관계인",
+   "who": "가등기권리자(x)",
+   "scope": {
+    "uids": [
+     "L001257.A16"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

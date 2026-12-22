@@ -1,0 +1,204 @@
+# NOTES — 대한민국헌법 제101조–제116조 in Lean 4 (module `KRConst.Courts`)
+
+Range: 제5장 법원 (101–110), 제6장 헌법재판소 (111–113), 제7장 선거관리 (114–116).
+Input: `data/legalize-kr/kr/대한민국헌법/헌법.md` (헌법 제10호, 1987-10-29), `KRConst/Base.lean`, `NOTES_Base.md`, `prompt.md`.
+Arts. 65 and 77 of the same text were read for context (impeachment, martial law); they are not formalised here.
+No other workspace file was read. No web access. Files written: `KRConst/Courts.lean`, `NOTES_Courts.md`.
+
+## Status
+
+- Check: `lake env lean KRConst/Courts.lean` → exit code 0, no errors, no warnings, no output.
+- `sorry`: 0. `axiom` declarations: 0.
+- `#print axioms` was run on all 155 named declarations through a scratch copy (not left in the file): 112 depend on `propext` only, 43 on no axiom. No `sorryAx`, no `Classical.choice`, no `Quot.sound`. (`omega` and one `decide` over `Fin` were replaced by explicit `Nat` lemmas and explicit list-membership terms to keep it so.)
+- Size: 2,136 lines. 48 paragraph-level fields (25 for Arts. 101–110, 12 for Arts. 111–113, 11 for Arts. 114–116), 7 bridges, 10 alternative readings with 12 theorems about them, 44 consequence theorems, one model (6 persons, 18 acts) with the joint-satisfiability theorem.
+- Imports `KRConst.Base` only. Base, `KRConst.lean` and `lakefile.toml` were not edited. `lake build` was not run.
+
+## 1. How the text is modelled
+
+**Built on Base.** `CourtsPolity extends KRConst.Polity`. Persons, acts, `conforms`, `against`, `time`, `now`, `Statutory`, `inForceAt`, `holds`, `restricts`, `militaryCategory`, `dissolves` and the Base features `militaryTrial`, `emergencyMartialLaw`, `withinTerritory`, `constitutionalCourtJudgment`, `onGovernmentPetition`, `censorship`, `treatsAsGuilty` are reused as they are. Base's statuses `soldier`, `militaryEmployee`, `criminalDefendant`, `finallyConvicted`, `citizen` are reused in 110④ and in the cross-chapter theorems.
+
+**New vocabulary, in `KRConst.Courts`** (Base's enumerations are closed):
+
+| Type | Size | Role |
+|---|---|---|
+| `Office` | 9 | 대법원장, 대법관, 법관, 재판관, 헌법재판소의 장, 중앙선관위 위원, 위원장, 각급 위원, 군사법원 재판관; with tables `isJudge`, `termYears`, `renewal`, `dismissalProtected`, `disciplineProtected`, `partyBan` |
+| `Organ` | 8 | 대법원, 각급법원, 군사법원, 헌법재판소, 중앙/각급 선관위, 행정기관, other |
+| `Track`, `Seat` | 3, 9 | who picks a member (대통령, 국회, 대법원장); `Seat = Track × Fin 3` |
+| `Trait` | 61 | kinds and qualities of an act (counterpart of Base's `Feature`) |
+| `Proceeding` | 5 | the five heads of 111①; `needsSix` marks the four of 113① |
+| `RuleSubject` | 8 | what a 규칙 is about (108, 113②, 114⑥) |
+| `OfficeDuty` | 3 | 103; 112②/114④ |
+| `Reserved` | 16 | matters left to statute (counterpart of Base's `Matter`) |
+| `Capacity` | 16 | powers ("할 수 있다", "권한을 가진다", "관장한다") |
+| `Establishment`, `Mission` | 4, 4 | bodies that must exist; tasks of Chapter 7 |
+
+**Sentence patterns** (the first three are Base's):
+
+| Text pattern | Rendering |
+|---|---|
+| "…아니한다", "…할 수 없다" | an act of that kind does not conform: `P.Barred x`, or `… → ¬ P.conforms a` |
+| "법률로 정한다", "법률이 정하는 바에 의하여" | `P.ForStatute m`, the same shape as Base's `ByStatute` |
+| "…할 수 있다" | `P.can c`, plus the conditions as conditions of conformity |
+| "A의 동의를 얻어 B가 임명한다", "…찬성이 있어야 한다", "공개한다" | condition of conformity of the act: `P.appoints a p o → P.conforms a → …` |
+| "임기는 n년으로 한다" | `P.inOffice p o t → ∃ a`, a conforming appointment of `p` to `o` with `time a ≤ t < time a + n·year` |
+| "중임할 수 없다" | after one conforming appointment, no later appointment of the same person to that office conforms |
+| "연임할 수 있다 (법률이 정하는 바에 의하여)" | a later appointment conforms only if it rests on a statute in force |
+| "9인 … 3인 … 3인 … 3인" | nine seats, three per track, one holder per seat at a time |
+
+**Special before general, made explicit** (as Base does for 29 and 33): 101① is stated with the military court of 110 carved out. `Reading.art101_1_no_exception_bars_military_courts` proves why, and `Model.no_exception_fails` shows the uncarved reading false in the model.
+
+**Glue is separate.** `Courts.Bridges` holds seven links that the text presupposes or that connect this file's words to Base's (a party-dissolution judgment is a "정당해산의 결정"; a dismissal by impeachment is a "탄핵의 결정"; acts of the Chief Justice need a Chief Justice; the Court's President stays a justice; a closed hearing restricts 27③; a campaign limit restricts 21①; a conflict with statute is outside "법령의 범위"). Only the theorems that name `B : Bridges P` use them.
+
+**Model.** `Model.courts` has six persons (civilian, soldier, Chief Justice, Justice, a Constitutional Court justice who is its President, a commissioner who is chair) and eighteen acts. Fifteen conform: a warranted arrest; five appointments and the election of the chair; a party dissolution carried 7–2; a competence dispute upheld 5–4; an impeachment of the Justice carried 6–3; an open trial; a hearing closed for good morals; a single-instance military trial of the soldier under emergency martial law; a commission rule on election management; a statutory, equal campaign limit that restricts the civilian's speech. Three do not: torture; a 5–4 decision of unconstitutionality; a judgment pronounced in closed court. `satisfiable` proves Base's `Constitution`, Base's `Bridges`, `Articles` and `Courts.Bridges` together in this model, with ten existence claims. Base's 103 fields had to be proved again for the larger model, since Base's `Toy.polity` has only two acts. The model shows consistency only; many predicates are constant in it (every statute in force, every power granted, no rule on a reserved matter).
+
+## 2. Readings chosen, article by article
+
+| Art. | Reading chosen | Alternatives not chosen |
+|---|---|---|
+| 101① | Exercise of 사법권 conforms only as the act of 대법원 or 각급법원 with a bench of 법관, or as a military trial (110). The Constitutional Court's five proceedings are not counted as 사법권. | No carve-out (`Reading.Art101_1NoException`; shown to bar military courts). 사법권 including constitutional adjudication. Lay participation (참여재판, 배심) as a breach of "법관으로 구성된": not modelled; a verdict that binds the judges would fail `benchOfJudges`. |
+| 101② | Both tiers must exist. "최고법원": no organ other than the Supreme Court itself, and other than the Constitutional Court, undoes a Supreme Court judgment. The Constitutional Court is left open. | `Reading.Art101_2Absolute` (the Constitutional Court too; implies the chosen field and bars 재판소원). A guarantee of a right of appeal to the Supreme Court in every case: not adopted. |
+| 101③ | Statutory mandate; an appointment as 법관 conforms only if the person has the statutory qualification at that time. | Qualification as a standing condition of office. |
+| 102 | ① power; ② 대법관 must exist, other judges may sit there by statute; ③ statutory mandate. | — |
+| 103 | Three parts: a duty of each judge; conditions of conformity of a judgment by a bench of judges (bound by Constitution and statute, by conscience, independently); a ban on acts that tell a judge how to decide. | Only an institutional principle. Extension to 재판관 of the Constitutional Court and of military courts (the text says 법관 only). "법률" as including treaties (6①), emergency orders (76) and customary law: not decided. |
+| 104 | Each paragraph as conditions of conformity of the appointment. | Consent or proposal as binding the appointing authority to appoint. |
+| 105① | Term: in office at `t` only by a conforming appointment less than 6 years before `t`. 중임: no second conforming appointment ever, consecutive or not. | 중임 as barring only a consecutive term. |
+| 105②③ | Same term pattern (6, 10). A later appointment of the same person conforms only on a statute in force. Consecutive and non-consecutive later terms are not told apart. | "연임" as covering only a consecutive term, with a non-consecutive one either free or barred. |
+| 105④ | Statutory mandate; nobody holds a judicial office past the statutory age. One age predicate per person, although statute may set different ages per office. | — |
+| 106① | 전단: a dismissal of a judge conforms only on impeachment or on a sentence of 금고 or heavier. 후단: 정직·감봉·기타 불리한 처분 only by disciplinary action. Compulsory retirement (②), expiry of term and the retirement age are not "불리한 처분". | Retirement as "불리한 처분" (`Reading.RetirementIsAdverseMeasure`; then 106② opens no way of its own). Refusal of 연임 as "불리한 처분". "선고" as any sentence, final or not (see 27④ below). |
+| 106② | Power; by statute; only for grave incapacity. | — |
+| 107① | A court may not itself set a statute aside as unconstitutional; doing so needs a referral and must follow the ruling; a judgment against the ruling given on the court's own referral does not conform. A court may apply a statute it finds valid without referring. Military courts are covered (any `judicialPower`). | `Reading.Art107_1Literal`: referral whenever validity is a premise. It implies the chosen first half. |
+| 107② | Power of the Supreme Court; where the question is a premise of a trial, a review that claims the last word conforms only as the Supreme Court's. Lower courts may review. Review outside a trial is not addressed. | `Reading.Art107_2CourtsOnly`: only courts review 명령·규칙·처분 at all; shown to bar a 헌법소원 against a 명령 or 규칙 (the Constitutional Court went the other way in 헌재 1990. 10. 15. 89헌마178 — unverified). |
+| 107③ | Power; procedure by statute; an administrative adjudication that closes the way to a court does not conform; the statute on procedure must apply judicial procedure mutatis mutandis. | 행정심판 as optional only (a compulsory prior stage is not excluded here). |
+| 108 | Power; a rule of the Supreme Court conforms only if it does not conflict with a statute and stays within the three named subjects. | Rule-making as an independent basis for restricting rights (rejected by `court_rule_restricting_right_needs_statute`, which uses Base's 37②). |
+| 109 | Applies to every `judicialPower` act, military trials included. 판결 in closed court never conforms. 심리 may be closed only by court decision and on one of the three named grounds. | Proviso extended to the pronouncement. Coverage of 결정·명령 or of the Constitutional Court: not modelled. |
+| 110① | Power; a military trial is an act of the military court and is confined to 군사재판 (an undefined trait). No other special court (follows from 101①: `no_special_court_but_military`). | Military courts as 각급법원. |
+| 110② | A final appeal in a military case conforms only as the Supreme Court's. That an appeal must exist follows from ④, not from ②. | ② as itself a guarantee of a third instance. |
+| 110④ | Per accused: single instance only under emergency martial law, never with a death sentence, and only if the accused is a soldier or military employee, or the charge is military espionage, or the charge is in one of four offence groups and a statute names the case. "법률이 정한 경우" attaches to the four groups only. | `Reading.Art110_4StatuteForAll` (statute needed for all three; implies the chosen field). "사형을 선고한 경우" as covering a death sentence passed on a co-accused. |
+| 111① | The Court has the five heads; a decision under any head conforms only as the Court's; a judgment of the Court (Base's 8④ feature) is a decision under one of the five (closed list). 1호: only on a court's referral. 5호: only as far as statute provides. | Open list (statute may add heads). Statute review also through 5호 is not excluded: such a decision is a `constitutionalComplaint`, not a `statuteReview`. |
+| 111② | Nine seats; every justice appointed by the President and qualified as a judge at appointment; at most nine justices take part in a decision. | Nine as a number that must be full for the Court to act. |
+| 111③ | Seats of the Assembly's track need election by the Assembly, seats of the Chief Justice's track need his nomination; leaving such a person unappointed does not conform. | Presidential discretion to decline or delay. (I recall the Court holding non-appointment a breach in 헌재 2025. 2. 27. 2025헌라1 — unverified.) |
+| 111④ | Consent of the Assembly, appointment by the President, and the person is a justice when appointed. | The person must already be a justice before the nomination; simultaneous appointment as justice and President excluded. |
+| 112① | As 105②, on seats. | — |
+| 112② | Duties of the sitting justice. | `Reading.Art112_2NoRight`: the justice lacks the freedom of 8①. Shown to exclude every citizen from the bench under Base's 8①. |
+| 112③ | As 106① 전단. No counterpart of 106① 후단, 106② or 105④ is read in. | Analogy to judges. |
+| 113① | A decision that upholds, under any head but 권한쟁의, conforms only with six or more votes. The count is absolute; vacancies do not lower it. | Six of those present; two thirds. |
+| 113② | As 108, with the Court's own three subjects. | — |
+| 114① | Commissions must exist; three missions. | — |
+| 114② | Nine seats; the President appoints only the three of his own track; the other six take their seats by election or nomination; the chair by 호선 among members. | Formal appointment of all nine by the President, as in 111②. |
+| 114③–⑤ | "위원" = members of the central commission of ②. Term as 105; the text is silent on a further term, so none of the two renewal rules is stated. | `Reading.Art114Wide` (members of every level). |
+| 114⑥ | Outward rules (선거관리, 국민투표관리, 정당사무): not outside "법령"; internal discipline: not in conflict with "법률". 사무처리 is not a subject. | Both limits as one. "법령" as statute only. |
+| 115 | ① power of commissions of every level; the instruction must concern election or referendum business and be necessary. ② a refusal by the agency does not conform, if the instruction meets ①. | Duty to obey any instruction, lawful or not. Instructions on 정당사무. |
+| 116① | Statutory mandate; equal opportunity as a mission; management is the commissions'; a limit on campaigning conforms only on a statute in force and with equal opportunity. Campaigning is not unlawful merely because no statute allows it. | Permit reading: campaigning exists only inside the statutory range. In this file that reading amounts to dropping the bridge `campaign_regulation_restricts`, so that 37② no longer applies to campaign limits. |
+| 116② | Statutory mandate; charging election costs to a party or candidate conforms only on a statute in force. | A ceiling on what statute may charge (public financing as a principle that binds the legislature). |
+
+## 3. Assumptions
+
+1. **All of Base's assumptions carry over**: one predicate `conforms`, public acts only, natural persons, one case per person, `time : Nat`.
+2. **`year`.** `P.year` is the length of a year in Base's time unit. Nothing requires it to be positive.
+3. **Lawful office only.** `inOffice p o t` means that `p` lawfully holds `o` at `t`. De facto officers, acting holders (권한대행) and holding over until a successor arrives are not modelled.
+4. **A term starts with the appointment act.** `Tenure` counts from `P.time a`. A gap between appointment and taking office is ignored.
+5. **Fixed seats.** A member of a nine-member body holds one seat for the whole of one appointment; the three tracks are attributes of seats, not of persons.
+6. **One act, one decision.** `votesFor` and `sitting` are numbers attached to an act. Separate opinions and partial concurrence are not modelled.
+7. **`upholds` is one trait** for 위헌결정, 탄핵의 결정, 정당해산의 결정 and 인용결정. Variant dispositions (헌법불합치, 한정위헌) are not told apart.
+8. **Organs are kinds.** `doneBy a .lowerCourt` does not say which court. Instance order among courts is not modelled, except for "the last word" (107②), "final appeal" (110②) and "single instance" (110④).
+9. **Capacities are flat.** `P.can c` says that the Constitution gives the power; the conditions of its use are separate conformity conditions.
+10. **Qualifiers folded into names**: "필요한" (115①), "중대한" (106②), "공정한" (114①), "최종적으로" (107②), "선거인명부의 작성 등" (115①).
+11. **Art. 65** is not formalised. Who may be impeached, by what vote, and the suspension of powers pending judgment are outside this file. Art. 77③ (special measures on the powers of courts under emergency martial law) and Art. 79 (pardon) likewise.
+
+## 4. Open questions
+
+1. Is constitutional adjudication "사법권" (101①)? If so, 101① needs a second carve-out and 103, 109 reach the Constitutional Court.
+2. May the Constitutional Court undo a Supreme Court judgment (101② "최고법원" against 111① 5호)?
+3. Who reviews 명령·규칙 outside a trial (107② against 111① 5호)?
+4. Must a court refer whenever a party raises unconstitutionality, or only when the court itself doubts (107①)?
+5. Does 105① bar a former 대법원장 from a later term only as 대법원장, or also as 대법관? (Here: only as 대법원장.) May a 대법관 serve a later non-consecutive term without statute?
+6. Is a refusal of 연임 at the end of a judge's ten years a "불리한 처분" (106①)?
+7. Does "형의 선고" (106①, 112③, 114⑤) mean a final sentence?
+8. Does the President have any discretion over the six justices he does not choose (111②③), and within what time must he act? Same question for 104②.
+9. What is the term of the President of the Constitutional Court (111④)? The text fixes none.
+10. Does 113① count six of nine or six of those sitting? May statute require more justices to sit than six?
+11. Does 114③–⑤ cover the commissions of every level?
+12. May a member of the central commission serve a second term (114③ is silent)?
+13. Does 110④ allow single-instance trials of civilians, given 27②? (Here: yes, for espionage and the four groups.)
+14. Does 116① make campaigning a permitted activity or a free one?
+15. Does "법령의 범위 안에서" (114⑥) put commission rules below presidential decrees?
+16. Do the three grounds of 109 exhaust the reasons for closing a hearing (privacy of a victim, protection of a minor)?
+
+## 5. Points worth a second look
+
+These are review candidates, not errors.
+
+### 5.1 Tensions with Arts. 1–39 (Base)
+
+- **27① / 101① / 110.** 27① gives a right to trial by "헌법과 법률이 정한 법관"; 101① vests judicial power in courts "법관으로 구성된"; 110③ lets statute fix the qualification of military-court 재판관, who need not be 법관. Read without a carve-out, 101① bars every military trial (`Reading.art101_1_no_exception_bars_military_courts`; false in the model: `Model.no_exception_fails`). (The Court is said to have upheld non-judge members in 헌재 1996. 10. 31. 93헌바25 — unverified.)
+- **27② / 110④: the offence lists differ.** 27② lets a civilian be tried by military court for six groups; 110④ lets a martial-law trial be final at first instance for four of them plus 군사에 관한 간첩죄 and the crimes of soldiers. 중대한 군사상 기밀 and 군용물 are in 27② only; 간첩죄 is in 110④ only (`groups_outside_art110_4`, `civilian_secrets_or_supplies_case_is_appealable`). The two paragraphs also place "법률이 정한 경우" differently.
+- **27② (Base's reading) / 110④.** Base lets a civilian be tried by military court for any charge once emergency martial law is declared, and names the 110④-limited reading as the alternative. That alternative is `Reading.Art27_2MartialLawLimited`; it implies Base's field (`art27_2_limited_implies_base`). Under Base's reading, 110④ is the only limit on martial-law military justice over civilians, and it limits finality, not jurisdiction.
+- **27③ / 109 / 37②: three lists.** 27③ gives the defendant a public trial "상당한 이유가 없는 한"; 109 lets a hearing be closed for 국가의 안전보장, 안녕질서 or 선량한 풍속; 37② allows restrictions for 국가안전보장, 질서유지 or 공공복리. `closed_criminal_hearing_checklist` shows all three applying at once to one closed hearing. 선량한 풍속 has no counterpart in 37②; 공공복리 has none in 109. 109 protects every trial, 27③ only the criminal defendant.
+- **27④ / 106① (also 112③, 114⑤).** The text allows dismissal on "형의 선고", not on a final sentence. If a dismissal on a sentence counts as treating the person as guilty, Base's 27④ makes it non-conforming until the conviction is final (`Reading.dismissal_on_sentence_waits_for_finality`).
+- **8① and 21① with 37② / 112②, 114④.** The Constitution itself bars justices and commissioners from joining a party. Base gives every citizen the freedom of 8① and lets it be restricted only by statute. If the bar is read as absence of the freedom, no citizen can sit (`Reading.no_right_reading_excludes_citizens`; false in the model: `Model.no_right_reading_fails`). If it is read as a duty, an act that enforces it still restricts a held freedom and needs a statute under Base's 37② (`party_ban_enforcement_needs_statute`). A limit laid down by the Constitution itself has no place in Base's 37②, which knows only limits "법률로써".
+- **8④ / 111① 3호 / 113①.** No conflict; the three fit together once a bridge says that a dissolving judgment is a "정당해산의 결정": `party_dissolution_needs_six`. Base's `Feature.constitutionalCourtJudgment` and this file's `proceeding` are two vocabularies for one thing.
+- **37② / 108, 113②, 114⑥.** Rule-making powers are given "법률에 저촉되지 아니하는 범위 안에서", while 37② requires restrictions of rights to be "법률로써" and 12①, 27① speak of "법률에 의한" procedure. Under Base, a court rule that restricts a right needs a statutory basis as well (`court_rule_restricting_right_needs_statute`); 108 alone is no basis.
+- **21② / 116①.** "관리하에" cannot reach censorship: `campaign_management_cannot_censor`.
+- **21①, 37② / 116①.** "법률이 정하는 범위 안에서" reads like a permit system for campaigning; 21① with 37② reads like a freedom limited only when necessary. The chosen reading (with the bridge) applies both (`campaign_limit_checklist`). (I recall the Court treating campaigning as free in principle in 헌재 1994. 7. 29. 93헌가4등 — unverified.)
+- **11① / 116① "균등한 기회".** Whether equal means identical or proportionate treatment of candidates and parties is the same question as Base's reading of "차별"; nothing here settles it.
+- **25 / 116②.** Deposits and cost recovery thresholds charge election costs to candidates "as statute provides"; 116② gives no ceiling, 25 with 37② might.
+- **1② / 104, 111, 114.** Base reads 1② as "a conforming act has democratic legitimation". For judicial acts that legitimation can only come through the appointment chains of 104, 111 and 114. The chain is shortest for 대법원장 (President plus Assembly) and longest for ordinary judges and for members named by the 대법원장. Base's feature is a bare flag; nothing connects it to these chains.
+- **12③, 12⑥, 16 / 101, 103.** Warrants "법관이 발부한" and review "법원에 청구" lean on 법관 and 법원 as Chapter 5 defines them. A warrant from a military-court 재판관 who is not a 법관 does not meet 12③ as written.
+- **7② / 106.** 7② guarantees the status of 공무원 "법률이 정하는 바에 의하여"; 106 guarantees judges' status in the Constitution itself. The two levels of protection are not linked in the text.
+- **6① / 103, 107.** Judges decide "헌법과 법률에 의하여"; treaties have "국내법과 같은 효력". Whether a treaty is "법률" for 103 and for 107①, or a "명령·규칙" for 107②, is not said.
+- **19 / 103.** "양심" appears in both; whether the judge's conscience in 103 is the personal conscience of 19 or a professional one is open.
+- **Base's single `conforms` / 107①, 113①.** Base's theorems say when an act conforms. 107① and 113① say who may declare that it does not: courts may not set a statute aside (`court_cannot_strike_statute_alone`), and five justices out of nine are not enough (`five_votes_do_not_carry`). A statute can therefore fail Base's test and still have to be applied. The formalisation has no predicate for "has been declared unconstitutional".
+
+### 5.2 Tensions and gaps inside Arts. 101–116
+
+- **101① / 107③.** Administrative adjudication is allowed only as a stage before a court (`administrative_adjudication_is_not_final`).
+- **101② / 111① 5호 / 107①.** "최고법원" against review of judgments by the Constitutional Court (`Reading.art101_2_absolute_bars_review_of_judgments`; I recall the Court annulling a Supreme Court judgment in 헌재 1997. 12. 24. 96헌마172등 — unverified).
+- **104 and a vacant chief justiceship.** 104② needs a proposal, 104③ an appointment, 111③ and 114② a nomination by the 대법원장. With the bridge, a vacancy blocks new 대법관, new judges and three seats on each nine-member body (`no_justice_without_chief_justice`, `no_judge_without_chief_justice`, `chief_justice_seats_need_chief_justice`). The text has no acting-holder rule.
+- **"대법관회의" (104③)** is named once and never constituted.
+- **중임 / 연임.** 105① says 중임, 105②③ and 112① say 연임. The difference is not explained.
+- **105 / 106.** Term expiry and the retirement age end a judge's office without impeachment, sentence or discipline. Which of 임기 and 정년 prevails is not said.
+- **106① 전단 / 후단.** Dismissal is not available as a disciplinary measure (`judge_cannot_be_dismissed_by_discipline`); with the bridge, a judge who has not been sentenced can be removed only by six justices (`judge_dismissal_without_sentence_needs_six`).
+- **Asymmetries between the three protected groups** (`tables`, `dismissal_shield_of_table`, `party_ban_of_table`): judges have 106① 후단, 106② and 105④, justices and commissioners do not; justices and commissioners have a party ban in the Constitution, judges do not; 103 names 법관 only.
+- **111②–④.** The President appoints all nine justices, but chooses three. The President of the Court needs the Assembly's consent, the three presidential justices do not. No term for the President of the Court; with the bridge it is bounded by the justice's own six years (`court_president_within_justice_term`). No substitute justices.
+- **113① and vacancies.** Six votes are needed whatever the number sitting: with six sitting, unanimity; with five, no decision under four of the five heads (`six_sitting_means_unanimity`, `fewer_than_six_sitting_blocks`). (A statutory quorum of seven and its suspension in 헌재 2024. 10. 14. 2024헌사1250 are from memory — unverified.)
+- **113① and 권한쟁의.** Not in the list; the model has a competence dispute upheld 5–4 that conforms.
+- **111① 1호 / 5호.** "법원의 제청에 의한" confines statute review under 1호; "법률이 정하는 헌법소원" lets statute open another way to the same result.
+- **114② / 111②.** The same 3-3-3 pattern, but only the Constitutional Court's members are all "appointed by the President".
+- **114⑥ / 108, 113②.** "법령의 범위 안에서" for outward rules, "법률에 저촉되지 아니하는 범위 안에서" for internal ones; 사무처리 is missing (`commission_rule_subjects_are_closed`).
+- **114① / 115①.** 정당사무 is a mission of the commissions but not a subject of their instructions (`instruction_limited_to_election_business`).
+- **109.** Only 판결 is named; decisions in other forms are not. The proviso covers 심리 only (`closed_judgment_never_conforms`).
+- **110② / 110④.** The Supreme Court has the final appeal; single-instance trials have none. The death-sentence exception (`death_sentence_not_single_instance`) is the only case where the text itself restores the appeal.
+
+### 5.3 Redundancy under the chosen readings (machine-checked)
+
+- The literal reading of 107① implies the chosen first half (`Reading.art107_1_literal_implies_chosen`).
+- The absolute reading of 101② implies the chosen one (`Reading.art101_2_absolute_implies_chosen`).
+- "No special court but the military court" follows from 101① and needs no clause of its own (`no_special_court_but_military`).
+- Every fixed term has the same shape (`term_of_table`).
+
+### 5.4 Weight on statute
+
+- Sixteen matters are left to statute (`every_reserved_matter`, `tables`). Qualification, organisation, renewal, retirement age, the procedure of 행정심판, the whole of military-court organisation, the scope of 헌법소원 and the scope of campaigning are among them.
+
+### 5.5 Limits of this formalisation
+
+- The carve-out in 101①, the separation of compulsory retirement from "불리한 처분", the ban on withholding an appointment (111③) and the central-only scope of 114③–⑤ are interpretation written into the fields, not text.
+- `Trait.militaryCase`, `Trait.setsAsideSupremeCourt`, `Trait.withholdsSelecteeAppointment`, `Trait.treatsStatuteAsUnconstitutional`, `Trait.contraryToReferralRuling`, `Trait.barsRecourseToCourt` and `Trait.interferesWithJudge` are not words of the text; they name the acts that the chosen readings forbid or confine.
+- `Reserved`, `Capacity` and `Trait` duplicate the shape of Base's `Matter`, `Power` and `Feature`, because Base's types are closed. A merged vocabulary would need an edit of Base.
+- Base's `Feature.statuteAssignsToMilitaryCourt` (27②) and this file's `Trait.statuteAllowsSingleInstance` (110④) are kept apart: one statute names cases for jurisdiction, the other for finality.
+- The appointment traits (`byPresident`, `assemblyConsent`, …) are flags on the act; who the President or the Chief Justice is at that time is not modelled, apart from the bridge `chief_justice_acts_need_chief`.
+- No pigeonhole theorem is proved. "At most nine members" is stated as: holders inject into nine seats (`NineSeats`), the seat list is complete (`seats_complete`) and has length nine (`tables`).
+
+## 6. The five readings I am least sure of
+
+1. **Art. 111③ (and 111②): no withholding.** The field says that leaving a person elected by the Assembly or named by the Chief Justice unappointed does not conform. The text says only "임명한다". Whether the President keeps a power to check formal requirements, and within what time he must act, is not in the text. The same question for 104② is left unanswered here, which is not consistent.
+2. **Art. 107①.** The field forbids a court to set a statute aside on its own and makes it follow the ruling. It does not make referral compulsory whenever the question arises, although the sentence has no "할 수 있다". The literal reading is in `Reading`.
+3. **Art. 101①②: what "사법권" and "최고법원" cover.** Constitutional adjudication is kept outside 사법권; the military court enters through Base's `militaryTrial`; "최고법원" is turned into protection of Supreme Court judgments against everyone except the Constitutional Court. Each step is a choice, and the third decides the 재판소원 question by leaving it open.
+4. **Art. 114③–⑤: "위원" as central members only.** Position after ② and Art. 65① support it; ① and ⑦ speak of commissions of every level, and ③–⑤ do not say "중앙".
+5. **Art. 116①: not a permit system.** The wording "법률이 정하는 범위 안에서 하되" points the other way. The chosen reading rests on 21① and on case law as I remember it, and it enters only through a bridge.
+
+Close behind: 110④ (attachment of "법률이 정한 경우"; single-instance trials of civilians at all); 106① (retirement and non-renewal outside "불리한 처분"; "선고" not read as final); 105 (term counted from the appointment act; no holding over; 중임 as any later term); 112② (duty, not absence of right); 113① (six of nine in every case); 114② (six members take their seats without presidential appointment).
+
+## 7. Case numbers
+
+Every case number in this file is cited from memory and is unverified: 89헌마178, 96헌마172등, 93헌바25, 2025헌라1, 93헌가4등, 2024헌사1250. None was used as a premise in `KRConst/Courts.lean`; they informed the choice among readings only. Statutory details mentioned in passing (an acting Chief Justice, a quorum of seven justices, different retirement ages) are also from memory.

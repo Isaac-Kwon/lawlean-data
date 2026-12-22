@@ -1,0 +1,3348 @@
+{
+ "law": "L000179",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "구호종류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A4.P1",
+   "gloss": "x 는 제4조제1항 각 호의 구호 종류 중 하나"
+  },
+  {
+   "name": "구호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A4.P2",
+   "gloss": "사건 e 로 구호기관 x 가 이재민 y 를 구호함"
+  },
+  {
+   "name": "현금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A4.P2",
+   "gloss": "사건 e 로 구호기관 x 가 이재민에게 현금을 지급함"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000179.A4.P2",
+   "phrase": "필요하다고 인정하면"
+  },
+  {
+   "name": "구호기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000179.A2.I3",
+   "see": "L000179.A2.I3"
+  },
+  {
+   "name": "이재민",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000179.A2.I1",
+   "see": "L000179.A2.I1"
+  },
+  {
+   "name": "구호방법기간절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A4.P3",
+   "instrument": "대통령령",
+   "what": "구호의 방법·기간 및 절차 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "구호종류위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A4.P1.I8",
+   "instrument": "대통령령",
+   "what": "그 밖의 구호 사항"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "지역구호센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A8.P1",
+   "gloss": "x 는 시ㆍ도 및 시ㆍ군ㆍ구에 둔 구호센터"
+  },
+  {
+   "name": "구호활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A4.P1",
+   "gloss": "x 는 제4조제1항의 구호활동"
+  },
+  {
+   "name": "지역재난안전대책본부",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009640.A16",
+   "see": "재난 및 안전관리 기본법 제16조",
+   "gloss": "x 는 재난 및 안전관리 기본법 제16조의 지역재난안전대책본부"
+  },
+  {
+   "name": "본부장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8.P2",
+   "gloss": "y 는 지역재난안전대책본부 x 의 본부장이 된 사람"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A8.P3",
+   "instrument": "행정안전부령",
+   "what": "지역구호센터의 구성 및 운영에 필요한 사항",
+   "gloss": "x 는 지역구호센터의 구성 및 운영에 필요한 사항"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8.P1",
+   "gloss": "사건 e 는 지역구호센터 x 를 두는 행위"
+  },
+  {
+   "name": "재해구호계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A5.P1",
+   "gloss": "x 는 재해구호업무에 관한 계획"
+  },
+  {
+   "name": "수립지침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A5.P1",
+   "gloss": "x 는 재해구호계획의 수립지침"
+  },
+  {
+   "name": "행정안전부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A5.P1",
+   "gloss": "x 는 행정안전부장관"
+  },
+  {
+   "name": "시도지사등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A5.P1",
+   "gloss": "x 는 시ㆍ도지사, 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "구호지원기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000179.A2.I4",
+   "params": [
+    "x"
+   ],
+   "def": "구호지원기관(x)"
+  },
+  {
+   "name": "지역실정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A5.P2",
+   "gloss": "x 는 지역실정"
+  },
+  {
+   "name": "시군구재해구호계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A5.P2",
+   "gloss": "x 는 시ㆍ군ㆍ구 재해구호계획"
+  },
+  {
+   "name": "시도재해구호계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A5.P3",
+   "gloss": "x 는 시ㆍ도 재해구호계획"
+  },
+  {
+   "name": "통보받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A5.P1",
+   "gloss": "e 는 x 가 수립지침을 통보받은 사건"
+  },
+  {
+   "name": "제출받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A5.P3",
+   "gloss": "e 는 x 가 계획을 제출받은 사건"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A5.P5",
+   "instrument": "대통령령",
+   "what": "재해구호계획에 포함되어야 할 사항"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "의연금품의모집",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A2.I6",
+   "gloss": "x 는 의연금품의 모집 행위"
+  },
+  {
+   "name": "모집자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A2.I7",
+   "gloss": "x 는 모집허가를 받은 모집자"
+  },
+  {
+   "name": "모집종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A2.I8",
+   "gloss": "x 는 모집자의 지시를 받아 모집에 종사하는 자"
+  },
+  {
+   "name": "관계서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A22.P1",
+   "gloss": "x 는 검사 대상이 되는 관계 서류·장부·사업보고서"
+  },
+  {
+   "name": "사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A22.P1",
+   "gloss": "x 는 모집자의 사무소 또는 모금장소"
+  },
+  {
+   "name": "증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A22.P2",
+   "gloss": "x 는 검사 공무원의 권한을 표시하는 증표"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A22.P2",
+   "gloss": "x 는 검사 공무원의 검사를 받는 관계인"
+  },
+  {
+   "name": "확인필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000179.A22.P1",
+   "phrase": "필요하다고 인정하면"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "증여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A554",
+   "gloss": "x 는 증여계약"
+  },
+  {
+   "name": "매매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A563",
+   "gloss": "x 는 매매계약"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "기본재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33_2",
+   "gloss": "x 는 협회가 정관으로 정하는 기본재산"
+  },
+  {
+   "name": "취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_2",
+   "gloss": "사건 e 에서 행위자가 대상을 취득하는 행위"
+  },
+  {
+   "name": "담보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_2",
+   "gloss": "사건 e 에서 행위자가 대상을 담보로 제공하는 행위"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_2",
+   "gloss": "사건 e 에서 허가기관이 허가를 부여하는 행위"
+  },
+  {
+   "name": "재난",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009640.A3.I1",
+   "see": "L009640.A3.I1",
+   "gloss": "x 는 재난 및 안전관리 기본법에 따른 재난"
+  },
+  {
+   "name": "대규모재난",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009640.A14.P1",
+   "see": "L009640.A14.P1",
+   "gloss": "x 는 대통령령으로 정하는 대규모 재난"
+  },
+  {
+   "name": "재난발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P1",
+   "gloss": "재난 e 가 발생했다 (대규모재난에 해당)"
+  },
+  {
+   "name": "심리회복지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A3.I3",
+   "gloss": "x 는 심리회복 지원 업무"
+  },
+  {
+   "name": "중앙심리지원단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A8_2.P1",
+   "gloss": "x 는 중앙재난심리회복지원단"
+  },
+  {
+   "name": "시도심리지원단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A8_2.P1",
+   "gloss": "x 는 시ㆍ도재난심리회복지원단"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P1",
+   "gloss": "행위 e 가 개체 y 를 설치(둠)하는 사건"
+  },
+  {
+   "name": "구성원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P3",
+   "gloss": "y 는 단체 x 의 구성원(공무원·임직원·민간전문가 등)"
+  },
+  {
+   "name": "단장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P3",
+   "gloss": "y 는 단체 x 의 단장"
+  },
+  {
+   "name": "지명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P3",
+   "gloss": "행위 e 가 y 를 단장으로 지명하는 사건"
+  },
+  {
+   "name": "총괄조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P2",
+   "gloss": "행위 e 가 업무를 총괄ㆍ조정하는 사건"
+  },
+  {
+   "name": "업무연계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P2",
+   "gloss": "행위 e 가 관련기관 간 업무를 연계·지원하는 사건"
+  },
+  {
+   "name": "협력네트워크구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P4",
+   "gloss": "행위 e 가 협력 네트워크를 구축하는 사건"
+  },
+  {
+   "name": "보건의료기관총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A8_2.P4",
+   "gloss": "행위 e 가 지역 보건·의료기관을 총괄·조정하는 사건"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A8_2.P6",
+   "instrument": "대통령령",
+   "what": "중앙·시도 심리지원단의 구성 및 운영 등에 필요한 사항"
+  },
+  {
+   "name": "심리회복복지원단구성운영",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A8_2.P6",
+   "instrument": "대통령령",
+   "what": "심리지원단의 구성 및 운영"
+  },
+  {
+   "name": "재해발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A7",
+   "gloss": "x 는 재해 발생 상황"
+  },
+  {
+   "name": "재해진행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A7",
+   "gloss": "x 는 진행 중인 재해"
+  },
+  {
+   "name": "재해상황파악",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A7",
+   "gloss": "x 가 재해 발생 상황 e 를 파악함"
+  },
+  {
+   "name": "응급구호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A7",
+   "gloss": "x 가 e 로 응급구호를 함"
+  },
+  {
+   "name": "재해구호내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A7",
+   "gloss": "x 는 재해구호 내용"
+  },
+  {
+   "name": "재해상황보고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A7",
+   "gloss": "x 는 재해의 상황을 보고하는 내용"
+  },
+  {
+   "name": "구호기관보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A7",
+   "gloss": "사건 e 는 구호기관이 행정안전부장관에게 한 보고"
+  },
+  {
+   "name": "행정안전부령기준",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "행정안전부령",
+   "what": "응급구호의 지체 없는 실시 기준"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000179.A7",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "이재민발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A7",
+   "gloss": "재해 r 로 이재민 p 가 발생함"
+  },
+  {
+   "name": "재해구호기술",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_2.P1",
+   "gloss": "x 는 재해구호기술"
+  },
+  {
+   "name": "연구개발사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A16_2.P1",
+   "gloss": "e 는 재해구호기술 연구ㆍ개발 사업을 추진하는 사건"
+  },
+  {
+   "name": "전문기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_2.P2",
+   "gloss": "x 는 대통령령으로 정하는 전문기관"
+  },
+  {
+   "name": "재해구호훈련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_5",
+   "gloss": "x 는 재해구호 훈련"
+  },
+  {
+   "name": "훈련참여기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000179.A16_5.P1",
+   "params": [
+    "x"
+   ],
+   "def": "구호지원기관(x) ∨ 관계기관(x)",
+   "gloss": "구호지원기관 등 관계 기관"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_5.P1",
+   "gloss": "x 는 재해구호 훈련과 관련된 관계 기관"
+  },
+  {
+   "name": "신속원활구호",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000179.A16_5.P1",
+   "phrase": "신속하고 원활한 구호",
+   "gloss": "재해구호 훈련의 목적 상태"
+  },
+  {
+   "name": "정기적필요시",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000179.A16_5.P1",
+   "phrase": "정기적으로 또는 필요 시",
+   "gloss": "훈련 실시 시기 조건"
+  },
+  {
+   "name": "훈련계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_5.P2",
+   "gloss": "x 는 재해구호 훈련계획 문서"
+  },
+  {
+   "name": "사전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A16_5.P2",
+   "gloss": "사건 a 가 사건 e 보다 앞섬"
+  },
+  {
+   "name": "제1항훈련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_5.P2",
+   "gloss": "x 는 제1항에 따른 재해구호 훈련"
+  },
+  {
+   "name": "훈련시기절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A16_5.P3",
+   "instrument": "대통령령",
+   "what": "재해구호 훈련의 시기·절차 등에 필요한 사항"
+  },
+  {
+   "name": "의연금품모집목록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P1",
+   "gloss": "x 는 모집된 의연금품의 목록"
+  },
+  {
+   "name": "목록제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P1",
+   "gloss": "사건 e 는 목록 x 를 행정안전부장관에게 제출하는 행위"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P1",
+   "gloss": "사건 a 가 사건 e 보다 7일 이내에 있다"
+  },
+  {
+   "name": "모집완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P1",
+   "gloss": "사건 a 는 모집 완료 사건 (행위자 x)"
+  },
+  {
+   "name": "모집비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A27",
+   "gloss": "x 는 제27조에 따른 모집비용"
+  },
+  {
+   "name": "의연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P2",
+   "gloss": "x 는 의연금"
+  },
+  {
+   "name": "계좌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P2",
+   "gloss": "x 는 배분위원회가 개설한 의연금 배분 계좌"
+  },
+  {
+   "name": "납입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P2",
+   "gloss": "사건 e 는 의연금을 계좌에 납입하는 행위"
+  },
+  {
+   "name": "즉시",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "즉시",
+   "src": "L000179.A26.P2"
+  },
+  {
+   "name": "심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P3",
+   "gloss": "사건 e 는 배분위원회의 심의ㆍ의결"
+  },
+  {
+   "name": "배분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P3",
+   "gloss": "사건 e 는 의연금을 배분하는 행위"
+  },
+  {
+   "name": "의연물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P3",
+   "gloss": "x 는 의연물품"
+  },
+  {
+   "name": "전달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P3",
+   "gloss": "사건 e 는 의연물품을 지역구호센터에 전달하는 행위"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P4",
+   "gloss": "사건 e 는 의연금을 사업 또는 비용에 사용하는 행위"
+  },
+  {
+   "name": "구호금지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P4.I1",
+   "gloss": "x 는 구호금 지급 사업"
+  },
+  {
+   "name": "장비용품지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P4.I2",
+   "gloss": "x 는 생계 및 생활안정에 필요한 장비ㆍ용품 지원 사업"
+  },
+  {
+   "name": "임시주거지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P4.I3",
+   "gloss": "x 는 임시주거시설 지원 사업"
+  },
+  {
+   "name": "기타사업",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "행정안전부장관이 필요하다고 인정하는 사업",
+   "src": "L000179.A26.P4.I4"
+  },
+  {
+   "name": "전국협회운영비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P5",
+   "gloss": "x 는 전국재해구호협회의 운영 비용"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P7",
+   "gloss": "사건 e 는 행정안전부장관이 지급기준 등을 고시하는 행위"
+  },
+  {
+   "name": "지급기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26.P7",
+   "gloss": "x 는 구호금 지급기준 등 의연금품 관리ㆍ운용 사항"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26.P7",
+   "gloss": "사건 e 는 전국재해구호협회의 장과의 협의"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "의연금의 전국재해구호협회 운영 비용 사용 방법",
+   "src": "L000179.A26.P5"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "주식회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A170",
+   "gloss": "x 는 주식회사"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "장부서류작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A28.P1",
+   "gloss": "x 가 모집 상황 및 목록을 나타내는 장부·서류 c 를 작성하고 갖춘다"
+  },
+  {
+   "name": "모집기간중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A28.P1",
+   "gloss": "사건 e 가 모집 기간 동안 일어남"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A28.P2",
+   "gloss": "x 가 결과 c 를 공개한다"
+  },
+  {
+   "name": "모집중단완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A28.P2",
+   "gloss": "모집자 x 가 의연금품 모집을 중단 또는 완료한 사건 a"
+  },
+  {
+   "name": "배분완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A28.P2",
+   "gloss": "배분위원회 x 가 의연금 배분을 끝낸 사건 a"
+  },
+  {
+   "name": "보고서제출",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000179.A28.P3",
+   "gloss": "x 가 감사보고서 첨부한 보고서 c 를 장관 y 에게 제출"
+  },
+  {
+   "name": "감사보고서첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A28.P3",
+   "gloss": "보고서 c 에 감사인이 작성한 감사보고서가 첨부됨"
+  },
+  {
+   "name": "소규모",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A28.P3",
+   "instrument": "대통령령",
+   "what": "모집된 의연금품 규모 이하 기준"
+  },
+  {
+   "name": "감사인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000179.A28.P3",
+   "see": "주식회사 등의 외부감사에 관한 법률 제2조제7호"
+  },
+  {
+   "name": "공인회계사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000179.A28.P3",
+   "see": "공인회계사법 제7조"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "배분위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A25.P1",
+   "gloss": "x 는 배분위원회 (이사회를 배분위원회로 함)"
+  },
+  {
+   "name": "배분위원회심의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A25.P2",
+   "gloss": "c 는 배분위원회가 심의ㆍ의결하는 사항"
+  },
+  {
+   "name": "사업사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A25.P2.I1",
+   "gloss": "c 는 제26조제4항에 따른 사업에 관한 사항"
+  },
+  {
+   "name": "운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A25.P2.I2",
+   "gloss": "c 는 배분위원회의 비용 등 운영에 관한 사항"
+  },
+  {
+   "name": "사용사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A25.P2.I3",
+   "gloss": "c 는 의연금 사용에 관한 것으로서 배분위원장이 회의에 부치는 사항"
+  },
+  {
+   "name": "배분사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A25.P1",
+   "gloss": "c 는 의연금의 배분에 관한 사항"
+  },
+  {
+   "name": "협회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P1",
+   "gloss": "x 는 전국재해구호협회"
+  },
+  {
+   "name": "재해구호사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A31.P1",
+   "gloss": "c 는 협회가 목적 달성을 위해 수행할 수 있는 사업"
+  },
+  {
+   "name": "의연금품모집배분관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A31.P1.I1",
+   "gloss": "c 는 의연금품의 모집·배분 및 관리 사업"
+  },
+  {
+   "name": "구호세트재해구호물자관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A31.P1.I2",
+   "gloss": "c 는 구호세트 제작 및 재해구호물자 관리·공급·보관창고 설치·운영 사업"
+  },
+  {
+   "name": "재해구호홍보조사연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A31.P1.I3",
+   "gloss": "c 는 재해구호에 관한 홍보 및 조사연구 등 재해구호 관련 사업"
+  },
+  {
+   "name": "배분위원회운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A31.P1.I4",
+   "gloss": "c 는 제25조에 따른 배분위원회의 설치·운영 사업"
+  },
+  {
+   "name": "자원봉사지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A31.P1.I5",
+   "gloss": "c 는 재해구호 활동지원, 자원봉사자 및 자원봉사단체 관리·운영지원 사업"
+  },
+  {
+   "name": "대통령령사업",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "그 밖에 대통령령으로 정하는 사업",
+   "src": "L000179.A31.P1.I6"
+  },
+  {
+   "name": "의연금품관리사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제31조제1항제1호에 따른 의연금품의 관리에 필요한 사항",
+   "src": "L000179.A31.P2"
+  },
+  {
+   "name": "재해구호업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33",
+   "gloss": "x 는 재해구호업무"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33",
+   "gloss": "사건 e 로 x 가 업무 y 를 구호지원기관에 위탁한다"
+  },
+  {
+   "name": "급식제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33.I1",
+   "gloss": "x 는 이재민등에 대한 급식 제공 업무"
+  },
+  {
+   "name": "구호물자관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33.I2",
+   "gloss": "x 는 구호세트 제작 및 재해구호물자 관리ㆍ공급 업무"
+  },
+  {
+   "name": "보관창고운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33.I3",
+   "gloss": "x 는 구호물자 보관창고 설치ㆍ운영 및 관리 업무"
+  },
+  {
+   "name": "행정안전부장관인정업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33.I4",
+   "gloss": "x 는 행정안전부장관이 필요하다고 인정하는 재해구호업무"
+  },
+  {
+   "name": "효율적수행",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000179.A33",
+   "phrase": "효율적으로 수행하기 위하여"
+  },
+  {
+   "name": "대통령령정바",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000179.A33",
+   "instrument": "대통령령",
+   "what": "위탁의 바에 관한 사항"
+  },
+  {
+   "name": "예산안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A54",
+   "gloss": "x 는 예산안"
+  },
+  {
+   "name": "요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1",
+   "gloss": "x 가 y 에게 처분을 요구하는 행위"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1",
+   "gloss": "x 는 협회의 사업"
+  },
+  {
+   "name": "징계등처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1",
+   "gloss": "x 는 협회 임직원에 대한 징계 등 처분"
+  },
+  {
+   "name": "시정정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1",
+   "gloss": "x 는 사업의 시정 또는 정지 처분"
+  },
+  {
+   "name": "구호금지급기준위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1.I2",
+   "gloss": "x 는 제26조제7항에 따른 구호금 지급기준 등을 위반한 행위"
+  },
+  {
+   "name": "의연금배분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1.I2",
+   "gloss": "x 가 의연금을 배분한 행위 (c 는 의연금)"
+  },
+  {
+   "name": "운용계획예산외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1.I3",
+   "gloss": "x 가 의연금 운용계획 및 예산안 외의 용도로 의연금 c 를 사용한 행위"
+  },
+  {
+   "name": "결산서오류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1.I3",
+   "gloss": "x 의 결산서에 오류가 발생한 상태"
+  },
+  {
+   "name": "목적위배",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1.I4",
+   "gloss": "해당 사업을 계속하는 것이 협회 목적에 위배되는 상태"
+  },
+  {
+   "name": "조사검사회계감사위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1.I5",
+   "gloss": "제33조의3에 따른 조사·검사·회계감사 결과가 이 법 또는 정관을 위반하는 상태 (x 는 협회)"
+  },
+  {
+   "name": "운영위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A33_4.P1.I6",
+   "gloss": "x 의 운영이 이 법 또는 정관을 위반하는 상태"
+  },
+  {
+   "name": "공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_4.P2",
+   "gloss": "x 가 사유 및 내용 c 를 공표하는 행위"
+  },
+  {
+   "name": "공표방법기준절차",
+   "arity": 0,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제2항에 따른 공표의 방법, 기준 및 절차 등",
+   "src": "L000179.A33_4.P3"
+  },
+  {
+   "name": "회계부정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "회계부정",
+   "src": "L000179.A33_4.P1.I1"
+  },
+  {
+   "name": "설립목적우려",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "설립목적을 달성하지 못할 우려를 발생시킨",
+   "src": "L000179.A33_4.P1.I1"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A1",
+   "gloss": "c 는 법 x 의 목적 선언 내용이다"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "재해구호물자관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A7_2.P1",
+   "gloss": "x 는 재해구호물자등의 관리를 필요로 하는 사무"
+  },
+  {
+   "name": "재해구호상황보고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A7_2.P1",
+   "gloss": "x 는 재해구호 상황의 보고에 관한 사무"
+  },
+  {
+   "name": "재해구호정보체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A7_2.P1",
+   "gloss": "x 는 재해구호 정보체계"
+  },
+  {
+   "name": "구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A7_2.P1",
+   "gloss": "사건 e 에서 x 가 대상 y 를 구축한다"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A7_2.P1",
+   "gloss": "사건 e 에서 x 가 대상 y 를 운영한다"
+  },
+  {
+   "name": "상호연계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A7_2.P2",
+   "gloss": "x 는 재해구호 정보체계가 상호 연계된 상태"
+  },
+  {
+   "name": "연계허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A7_2.P2",
+   "gloss": "사건 e 에서 x 가 대상 y 의 상호 연계가 가능하도록 한다"
+  },
+  {
+   "name": "구호지원기관장",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000179.A2.I4",
+   "src": "L000179.A7_2.P1",
+   "gloss": "x 는 구호지원기관의 장"
+  },
+  {
+   "name": "재해구호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A12.P1",
+   "gloss": "x 는 재해구호 행위"
+  },
+  {
+   "name": "협력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A12.P1",
+   "gloss": "x 가 y 와 협력하는 관계"
+  },
+  {
+   "name": "재해구호수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A12.P1",
+   "gloss": "x 가 재해구호를 수행하는 활동을 y 에 대해 함"
+  },
+  {
+   "name": "이재민등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A2.I3",
+   "gloss": "x 는 제3조에 따른 구호 대상자(이재민등)"
+  },
+  {
+   "name": "인근거주자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A12.P2",
+   "gloss": "y 는 이재민등 x 의 인근 거주자"
+  },
+  {
+   "name": "구호업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A12.P2",
+   "gloss": "x 는 구호기관의 구호업무"
+  },
+  {
+   "name": "구호업무협력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A12.P2",
+   "gloss": "x 가 구호업무에 협력하는 활동을 y 에 대해 함"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "취소사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A23.P1",
+   "gloss": "c 는 개체 x 의 허가 취소 사유 (제23조제1항 각 호)"
+  },
+  {
+   "name": "청문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A24",
+   "gloss": "사건 e 는 개체 y 에 대한 청문 실시"
+  },
+  {
+   "name": "청문실시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A24",
+   "gloss": "e 는 청문 실시 사건"
+  },
+  {
+   "name": "모집허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A2.I7",
+   "gloss": "x 는 제17조에 따라 모집허가를 받은 자 (모집자)"
+  },
+  {
+   "name": "전문인력양성기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_3.P3",
+   "gloss": "x 는 전문인력 양성기관"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A16_4.P1",
+   "gloss": "기관 y 를 전문인력 양성기관으로 지정한 행위 x"
+  },
+  {
+   "name": "거짓부정지정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_4.P1.I1",
+   "gloss": "x 가 거짓이나 부정한 방법으로 지정을 받은 사실"
+  },
+  {
+   "name": "지정기준부적합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A16_4.P1.I2",
+   "gloss": "기관 x 가 지정기준(제16조의3제4항)에 적합하지 아니하게 된 사실"
+  },
+  {
+   "name": "지정기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "전문인력 양성기관의 지정 기준 및 절차 (제16조의3제4항)",
+   "src": "L000179.A16_3.P4"
+  },
+  {
+   "name": "행정처분세부기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "행정안전부령",
+   "what": "행정처분의 세부기준 (그 사유와 위반의 정도 고려)",
+   "src": "L000179.A16_4.P2"
+  },
+  {
+   "name": "위반정도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A16_4.P2",
+   "gloss": "사건 k 의 위반 정도 c"
+  },
+  {
+   "name": "기한6개월이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A16_4.P1",
+   "gloss": "기간 s 가 6개월의 범위 이내임"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "허가취소사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A23.P1",
+   "gloss": "x 는 제23조제1항 각 호의 허가 취소 사유 중 하나에 해당함"
+  },
+  {
+   "name": "허가취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A23.P1",
+   "gloss": "사건 e 로 행정안전부장관이 모집자 x 의 모집허가를 취소함"
+  },
+  {
+   "name": "반환명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A23.P1",
+   "gloss": "사건 e 로 행정안전부장관이 모집자 x 에게 의연금품 반환을 명함"
+  },
+  {
+   "name": "기부자불명수령거부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A23.P2",
+   "gloss": "x 의 기부자를 알 수 없거나 기부자가 수령을 거부하는 상태"
+  },
+  {
+   "name": "반환의연금납입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A23.P2",
+   "gloss": "사건 e 로 모집자 x 가 반환할 의연금을 제26조제2항 계좌에 납입함"
+  },
+  {
+   "name": "반환의연물품전달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A23.P2",
+   "gloss": "사건 e 로 모집자 x 가 반환할 의연물품을 지역구호센터에 전달함"
+  },
+  {
+   "name": "반환완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A23.P3",
+   "gloss": "x 가 제1항·제2항에 따른 의연금품 반환을 마침"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "자수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A52",
+   "gloss": "x 는 자수"
+  },
+  {
+   "name": "협회회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P1",
+   "gloss": "x 는 전국재해구호협회의 회계연도"
+  },
+  {
+   "name": "정부회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P1",
+   "gloss": "x 는 정부의 회계연도"
+  },
+  {
+   "name": "의연금회계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P2",
+   "gloss": "x 는 의연금 회계"
+  },
+  {
+   "name": "배분계좌납입의연금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26_2.P2",
+   "gloss": "c 는 배분위원회 계좌로 납입된 의연금이고 x 는 그 의연금을 가진 개체"
+  },
+  {
+   "name": "수입지출가시성",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "국민들이 쉽게 수입과 지출을 알 수 있도록",
+   "src": "L000179.A26_2.P2"
+  },
+  {
+   "name": "투명관리",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "투명하게 관리",
+   "src": "L000179.A26_2.P2"
+  },
+  {
+   "name": "운용계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P3",
+   "gloss": "x 는 의연금 회계의 운용계획"
+  },
+  {
+   "name": "결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P3",
+   "gloss": "x 는 결산서"
+  },
+  {
+   "name": "회계연도시작1월전",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "회계연도가 시작되기 1개월 전까지",
+   "src": "L000179.A26_2.P4"
+  },
+  {
+   "name": "회계연도종료3월이내",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "회계연도 종료 후 3개월 이내에",
+   "src": "L000179.A26_2.P4"
+  },
+  {
+   "name": "회계법인감사보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P4",
+   "gloss": "x 는 공인회계사법에 따른 회계법인의 감사보고서"
+  },
+  {
+   "name": "회계법인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "공인회계사법",
+   "src": "L000179.A26_2.P4",
+   "gloss": "x 는 공인회계사법에 따른 회계법인"
+  },
+  {
+   "name": "수입원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A26_2.P5",
+   "gloss": "c 는 의연금 회계의 수입원 x 에 해당함"
+  },
+  {
+   "name": "이자수입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P5",
+   "gloss": "x 는 이자수입"
+  },
+  {
+   "name": "잉여금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P6",
+   "gloss": "x 는 결산상 잉여금"
+  },
+  {
+   "name": "다음회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A26_2.P6",
+   "gloss": "x 는 다음 회계연도"
+  },
+  {
+   "name": "이월",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000179.A26_2.P6",
+   "gloss": "사건 e 에서 행위자 x 가 잉여금 s 를 회계 f 로 이월한다"
+  },
+  {
+   "name": "구호필요물자",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "구호에 필요한 물품ㆍ장비 등 물자",
+   "src": "L000179.A6.P1"
+  },
+  {
+   "name": "물자확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A6.P1",
+   "gloss": "사건 e 에서 x 가 물자 y 를 확보함"
+  },
+  {
+   "name": "조직인력확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A6.P1",
+   "gloss": "사건 e 에서 x 가 조직ㆍ인력 y 를 확보함"
+  },
+  {
+   "name": "응급구호체제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A6.P1",
+   "gloss": "x 는 응급 구호할 수 있는 체제"
+  },
+  {
+   "name": "재해구호물자등",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000179.A6.P2",
+   "gloss": "x 는 재해구호물자등 (물품ㆍ장비 등 물자와 조직ㆍ인력)"
+  },
+  {
+   "name": "확보관리실태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A6.P2",
+   "gloss": "x 는 재해구호물자등의 확보 및 관리 실태"
+  },
+  {
+   "name": "확인점검",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A6.P2",
+   "gloss": "사건 e 에서 x 가 y 의 실태를 정기적으로 또는 수시로 확인ㆍ점검함"
+  },
+  {
+   "name": "시장군수구청장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000179.A6.P3",
+   "gloss": "x 는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "재해구호물자부족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A6.P3",
+   "gloss": "x 는 구호활동 중 재해구호물자등이 부족한 상태"
+  },
+  {
+   "name": "지원요청",
+   "arity": 4,
+   "kind": "prim",
+   "src": "L000179.A6.P3",
+   "gloss": "사건 e 에서 x 가 y 에게 z 를 대상으로 지원을 요청함"
+  },
+  {
+   "name": "지원요청조치불충분",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "그 지원요청에 대한 조치를 충분히 할 수 없는 경우",
+   "src": "L000179.A6.P3"
+  },
+  {
+   "name": "최대한지원",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "최대한 지원",
+   "src": "L000179.A6.P4"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A6.P4",
+   "gloss": "사건 e 에서 x 가 y 를 지원함"
+  },
+  {
+   "name": "창고설치운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A6.P5",
+   "gloss": "x 가 재해구호물자 관리를 위해 창고 y 를 설치ㆍ운영함"
+  },
+  {
+   "name": "확보기준사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "행정안전부령",
+   "what": "재해구호물자등의 종류 및 확보기준 등에 관하여 필요한 사항",
+   "src": "L000179.A6.P6"
+  },
+  {
+   "name": "대통령령확인점검방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "확인ㆍ점검의 방법 등 바에 따른 사항",
+   "src": "L000179.A6.P2"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "조사가능",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000179.A10.P1",
+   "gloss": "x 가 사건 a 에서 y 를 사용하기 위하여 필요하다고 인정하는 상황"
+  },
+  {
+   "name": "토지등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A10.P1",
+   "gloss": "x 는 토지 또는 건물 등이다"
+  },
+  {
+   "name": "현장조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A10.P1",
+   "gloss": "e 는 토지 또는 건물 등에 대한 현장조사 사건이다"
+  },
+  {
+   "name": "조사공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A10.P1",
+   "gloss": "x 는 제1항에 따라 조사를 하는 소속 공무원이다"
+  },
+  {
+   "name": "통지필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A10.P1",
+   "gloss": "e 는 소유자등에게 조사 사실을 미리 통지하는 사건이다"
+  },
+  {
+   "name": "미리",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L000179.A10.P1",
+   "phrase": "미리",
+   "gloss": "사건 a 가 사건 e 보다 앞선다"
+  },
+  {
+   "name": "권한증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A10.P2",
+   "gloss": "y 는 x 의 권한을 표시하는 증표이다"
+  },
+  {
+   "name": "내보임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000179.A10.P2",
+   "gloss": "e 는 증표를 관계인에게 내보이는 사건이다"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "지도감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_3.P1",
+   "gloss": "x 가 협회 y 의 투명하고 효율적인 관리를 위해 지도·감독한다"
+  },
+  {
+   "name": "서류제출명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_3.P2",
+   "gloss": "x 가 협회 y 에 업무·회계·재산 서류의 제출을 명한다"
+  },
+  {
+   "name": "운영조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_3.P2",
+   "gloss": "공무원 z 가 협회 y 의 운영상황을 조사하거나 장부 등 서류를 검사한다"
+  },
+  {
+   "name": "회계감사요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000179.A33_3.P3",
+   "gloss": "x 가 협회 y 에 감사인의 회계감사를 받게 한다"
+  },
+  {
+   "name": "필요하다고인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000179.A33_3.P2",
+   "phrase": "필요하다고 인정할 경우"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "이재민(i) ∧ 필요인정(x)",
+   "act": "∃ e c. 현금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,c)",
+   "tgt": "현금",
+   "tgt_class": "money",
+   "obj": "구호",
+   "obj_class": "act",
+   "note": "구호 수단으로서의 현금 지급 허용, 필요인정은 불확정 개념",
+   "id": "A4.N1",
+   "src": "L000179.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "구호활동(c)",
+   "act": "∃ c. 지역구호센터(c) ∧ 구성(e,c) ∧ 행위자(e,x)",
+   "tgt": "구호센터",
+   "tgt_class": "body",
+   "obj": "지역구호센터",
+   "obj_class": "body",
+   "note": "구호활동 효율화 목적은 declaration 성격이므로 조건으로 두지 않음",
+   "id": "A8.N1",
+   "src": "L000179.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지역구호센터(x)",
+   "cond": "∃ b. 지역재난안전대책본부(b)",
+   "act": "∃ b. 지역재난안전대책본부(b) ∧ 본부장(b,y) ∧ 행위자(y,x)",
+   "tgt": "본부장",
+   "tgt_class": "body",
+   "obj": "지역구호센터의 장",
+   "obj_class": "body",
+   "note": "지역구호센터의 장이 지역재난안전대책본부의 본부장이 된다는 자동 효과",
+   "id": "A8.N2",
+   "src": "L000179.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 수립지침(c) ∧ ∀ y. 시도지사등(y) → 상대방(e,y)",
+   "tgt": "수립지침",
+   "tgt_class": "record",
+   "obj": "재해구호계획",
+   "obj_class": "record",
+   "note": "매년 작성 및 통보; 상대방은 시ㆍ도지사등 및 구호지원기관의 장",
+   "id": "A5.N1",
+   "src": "L000179.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "통보받음(e,x) ∧ 수립지침(e)",
+   "act": "∃ c. 시군구재해구호계획(c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 지역실정고려(x,c) ∧ ∃ y. 시도지사(y) ∧ 상대방(e,y)",
+   "tgt": "시군구재해구호계획",
+   "tgt_class": "record",
+   "obj": "재해구호계획",
+   "obj_class": "record",
+   "note": "제1항 수립지침에 따라 매년 수립 후 시ㆍ도지사에게 제출",
+   "id": "A5.N2",
+   "src": "L000179.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "시도재해구호계획",
+   "tgt_class": "record",
+   "obj": "재해구호계획",
+   "obj_class": "record",
+   "note": "병렬 1/2: 시도 재해구호계획을 수립하여 시장ㆍ군수ㆍ구청장에게 통보",
+   "id": "A5.N3",
+   "src": "L000179.A5.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "시도재해구호계획(c)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ ∃ y. 행정안전부장관(y) ∧ 상대방(e,y)",
+   "tgt": "결과",
+   "tgt_class": "record",
+   "obj": "재해구호계획",
+   "obj_class": "record",
+   "note": "병렬 2/2: 그 결과를 행정안전부장관에게 제출",
+   "id": "A5.N4",
+   "src": "L000179.A5.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "구호지원기관의장(x)",
+   "cond": "구호지원기관(x) ∧ 통보받음(e,x) ∧ 수립지침(e)",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 재해구호계획(c) ∧ ∃ y. 행정안전부장관(y) ∧ 상대방(e,y)",
+   "tgt": "재해구호계획",
+   "tgt_class": "record",
+   "obj": "재해구호계획",
+   "obj_class": "record",
+   "note": "해당 구호지원기관의 계획을 수립하여 행정안전부장관에게 통보",
+   "id": "A5.N5",
+   "src": "L000179.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "a",
+    "i"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "확인필요(x,i) ∧ 위반여부(i)",
+   "act": "∃ e. 제출요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,a) ∧ 관계서류(a) ∧ 모집종사자(y)",
+   "tgt": "관계 서류·장부",
+   "tgt_class": "record",
+   "obj": "의연금품의 모집",
+   "obj_class": "proceeding",
+   "alt": "⊥",
+   "note": "출입·검사 권한은 같은 문장의 후단으로 묶임; 두 권한을 하나의 power 슬롯으로 다룸",
+   "id": "A22.N1",
+   "src": "L000179.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "공무원(x)",
+   "cond": "검사(x) ∧ 행위자(x,검사행위)",
+   "act": "∃ e d. 내보임(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,d) ∧ 증표(d) ∧ 관계인(c)",
+   "tgt": "증표",
+   "tgt_class": "record",
+   "obj": "검사 권한",
+   "obj_class": "right",
+   "note": "주체는 제1항에 따라 검사를 하는 공무원; 검사행위 개체는 N1 의 출입·검사 power 행사로 결속",
+   "id": "A22.N2",
+   "src": "L000179.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "기본재산(i) ∧ 정관기본재산(x,i) ∧ (∃ e1. 취득(e1) ∧ 행위자(e1,x) ∧ 대상(e1,i) ∨ 매매(e1) ∧ 행위자(e1,x) ∧ 대상(e1,i) ∨ 증여(e1) ∧ 행위자(e1,x) ∧ 대상(e1,i) ∨ 교환(e1) ∧ 행위자(e1,x) ∧ 대상(e1,i) ∨ 임대(e1) ∧ 행위자(e1,x) ∧ 대상(e1,i) ∨ 담보제공(e1) ∧ 행위자(e1,x) ∧ 대상(e1,i))",
+   "act": "∃ e2 y. 허가(e2) ∧ 행위자(e2,y) ∧ 상대방(e2,x) ∧ 행정안전부장관(y) ∧ 대상(e2,e)",
+   "tgt": "허가",
+   "tgt_class": "measure",
+   "obj": "기본재산",
+   "obj_class": "record",
+   "note": "정관기본재산 은 정관으로 정하는 기본재산 관계이며 협회 정관 규정을 가리킴. 취득·매매·증여·교환·임대·담보제공의 열거를 단일 cond 의 선언으로 묶었음",
+   "id": "A33_2.N1",
+   "src": "L000179.A33_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "구호기관(x) ∨ 구호지원기관(x)",
+   "cond": "재난발생(i,대규모재난) ∧ 심리회복지원(i)",
+   "act": "∃ e y. 설치(e,y) ∧ 행위자(e,x) ∧ 중앙심리지원단(y) ∧ 대상(e,y)",
+   "tgt": "중앙재난심리회복지원단",
+   "tgt_class": "body",
+   "obj": "심리회복지원",
+   "obj_class": "body",
+   "note": "주체 선택적(any_of): 구호기관 또는 구호지원기관. 행정안전부에 설치; 시ㆍ도에 시도심리지원단을 설치하는 것도 같은 허용 (N1 에 함께 포함)",
+   "id": "A8_2.N1",
+   "src": "L000179.A8_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "중앙심리지원단(x)",
+   "cond": "재난발생(i,대규모재난)",
+   "act": "∃ e. 총괄조정(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "심리회복지원 관련 업무",
+   "tgt_class": "act",
+   "obj": "심리회복지원",
+   "obj_class": "act",
+   "id": "A8_2.N2",
+   "src": "L000179.A8_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "중앙심리지원단(x)",
+   "cond": "재난발생(i,대규모재난)",
+   "act": "∃ e. 업무연계(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지원 업무",
+   "tgt_class": "act",
+   "obj": "심리회복지원",
+   "obj_class": "act",
+   "id": "A8_2.N3",
+   "src": "L000179.A8_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "중앙심리지원단(x)",
+   "cond": "⊤",
+   "act": "∀ y. 구성원(x,y) → (공무원(y) ∨ 임직원(y) ∨ 민간전문가(y))",
+   "tgt": "구성원",
+   "tgt_class": "body",
+   "obj": "중앙심리지원단",
+   "obj_class": "body",
+   "note": "관계부처 공무원, 유관기관 임직원, 민간전문가 등으로 구성",
+   "id": "A8_2.N4",
+   "src": "L000179.A8_2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지명(e,y) ∧ 행위자(e,x) ∧ 단장(x,y)",
+   "tgt": "단장",
+   "tgt_class": "person",
+   "obj": "중앙심리지원단",
+   "obj_class": "body",
+   "id": "A8_2.N5",
+   "src": "L000179.A8_2.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시도심리지원단(x)",
+   "cond": "재난발생(i,대규모재난)",
+   "act": "∃ e. 협력네트워크구축(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 보건의료기관총괄(e,i)",
+   "tgt": "심리회복지원 협력 네트워크·보건의료기관 업무",
+   "tgt_class": "act",
+   "obj": "심리회복지원",
+   "obj_class": "act",
+   "id": "A8_2.N6",
+   "src": "L000179.A8_2.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시도심리지원단(x)",
+   "cond": "⊤",
+   "act": "∀ y. 구성원(x,y) → (공무원(y) ∨ 임직원(y) ∨ 민간전문가(y))",
+   "tgt": "구성원",
+   "tgt_class": "body",
+   "obj": "시도심리지원단",
+   "obj_class": "body",
+   "note": "시ㆍ도 관계부서 공무원, 지역 유관기관 임직원, 민간전문가 등으로 구성",
+   "id": "A8_2.N7",
+   "src": "L000179.A8_2.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지명(e,y) ∧ 행위자(e,x) ∧ 단장(x,y)",
+   "tgt": "단장",
+   "tgt_class": "person",
+   "obj": "시도심리지원단",
+   "obj_class": "body",
+   "id": "A8_2.N8",
+   "src": "L000179.A8_2.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "r",
+    "a"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "재해(r) ∧ 이재민발생(r,x) ∧ 재해진행(r)",
+   "act": "행정안전부령기준(a,x) ∧ ∃ e. 응급구호(e,x) ∧ 대상(e,r) ∧ 지체없이(a,e)",
+   "tgt": "응급구호",
+   "tgt_class": "act",
+   "obj": "재해",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "행정안전부령 기준 참조; 재해 상황 미파악·진행 중에도 적용",
+   "id": "A7.N1",
+   "src": "L000179.A7"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "r"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "재해(r) ∧ 이재민발생(r,x)",
+   "act": "∃ e c. 구호기관보고(e,x) ∧ 상대방(e,행정안전부장관) ∧ 내용(e,c) ∧ 재해상황보고(c) ∧ 재해구호내용(c) ∧ 대상(e,r)",
+   "tgt": "재해 상황과 재해구호 내용",
+   "tgt_class": "record",
+   "obj": "재해",
+   "obj_class": "act",
+   "id": "A7.N2",
+   "src": "L000179.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "행정안전부장관(x) ∨ 시도지사등(x)",
+   "cond": "재해구호기술(e)",
+   "act": "연구개발사업(e) ∧ 행위자(e,x)",
+   "tgt": "재해구호기술 연구ㆍ개발 사업",
+   "tgt_class": "act",
+   "obj": "재해구호기술 연구ㆍ개발 사업",
+   "obj_class": "act",
+   "note": "재해구호기술의 발전에 필요한 경우가 조건",
+   "id": "A16_2.N1",
+   "src": "L000179.A16_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "행정안전부장관(x) ∨ 시도지사등(x)",
+   "cond": "∃ f. 연구개발사업(f) ∧ 행위자(f,x) ∧ 효율추진필요(x)",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,y) ∧ 대상(e,연구개발) ∧ 전문기관(y)",
+   "tgt": "연구ㆍ개발",
+   "tgt_class": "act",
+   "obj": "재해구호기술 연구ㆍ개발 사업",
+   "obj_class": "act",
+   "note": "대통령령으로 정하는 전문기관 위임",
+   "id": "A16_2.N2",
+   "src": "L000179.A16_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "행정안전부장관(x) ∨ 시도지사등(x)",
+   "cond": "∃ z. 수행(z) ∧ 행위자(z,y) ∧ 전문기관(y)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,비용)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "재해구호기술 연구ㆍ개발 사업",
+   "obj_class": "act",
+   "note": "필요한 비용 지원",
+   "id": "A16_2.N3",
+   "src": "L000179.A16_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "행정안전부장관(x) ∨ 시도지사등(x)",
+   "cond": "재해발생(i) ∧ 신속원활구호(i)",
+   "act": "∃ e. 합동(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 훈련참여기관(i) ∧ 정기적필요시(e) ∧ 재해구호훈련(i)",
+   "tgt": "재해구호 훈련",
+   "tgt_class": "act",
+   "obj": "재해구호 훈련",
+   "obj_class": "act",
+   "note": "원문은 합동하여 훈련을 실시할 수 있다는 권한 조문; 합동 대상 훈련참여기관을 상대방으로 둠",
+   "id": "A16_5.N1",
+   "src": "L000179.A16_5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "행정안전부장관(x) ∨ 시도지사등(x)",
+   "cond": "재해구호훈련(t) ∧ 실시(x,t) ∧ 제1항훈련(t)",
+   "act": "∃ p. 훈련계획(p) ∧ 사전(p,t) ∧ 수립(x,p) ∧ ∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,p) ∧ ∀ y. 훈련참여기관(y) → 상대방(e,y)",
+   "tgt": "재해구호 훈련계획",
+   "tgt_class": "record",
+   "obj": "재해구호 훈련",
+   "obj_class": "act",
+   "note": "통보 상대 훈련참여기관의 장을 장(x) 로 단순화; 수립 술어 미선언 — 아래 주석",
+   "id": "A16_5.N2",
+   "src": "L000179.A16_5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "a",
+    "i"
+   ],
+   "subject": "모집자(x)",
+   "cond": "모집완료(a,x) ∧ 의연금품모집목록(i)",
+   "act": "∃ e. 목록제출(e,i) ∧ 행위자(e,x) ∧ 상대방(e,행정안전부장관) ∧ 기한내(a,e)",
+   "tgt": "의연금품 목록",
+   "tgt_class": "record",
+   "obj": "의연금품",
+   "obj_class": "money",
+   "note": "기한 7일 이내는 기한내 술어로 표현",
+   "id": "A26.N1",
+   "src": "L000179.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "모집자(x)",
+   "cond": "의연금(i) ∧ ¬ 모집비용(i)",
+   "act": "∃ e c. 납입(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 상대방(e,계좌) ∧ 즉시(e)",
+   "tgt": "의연금",
+   "tgt_class": "money",
+   "obj": "의연금",
+   "obj_class": "money",
+   "note": "제27조 모집비용 제외는 cond 에 반영",
+   "id": "A26.N2",
+   "src": "L000179.A26.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "배분위원회(x)",
+   "cond": "의연금(i)",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ f. 배분(f) ∧ 행위자(f,x) ∧ 대상(f,i)",
+   "tgt": "의연금 배분",
+   "tgt_class": "measure",
+   "obj": "의연금",
+   "obj_class": "money",
+   "id": "A26.N3",
+   "src": "L000179.A26.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "s"
+   ],
+   "subject": "모집자(x)",
+   "cond": "의연물품(i) ∧ 모집목적(x,i)",
+   "act": "∃ e. 전달(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 상대방(e,s) ∧ 지역구호센터(s)",
+   "tgt": "의연물품",
+   "tgt_class": "money",
+   "obj": "의연물품",
+   "obj_class": "money",
+   "id": "A26.N4",
+   "src": "L000179.A26.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "모집자(x)",
+   "cond": "의연금(i) ∧ 납입됨(i)",
+   "act": "∃ e. 사용(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ (구호금지급(e) ∨ 장비용품지원(e) ∨ 임시주거지원(e) ∨ 기타사업(e))",
+   "tgt": "의연금",
+   "tgt_class": "money",
+   "obj": "의연금",
+   "obj_class": "money",
+   "id": "A26.N5",
+   "src": "L000179.A26.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "모집자(x)",
+   "cond": "의연금(i) ∧ 대통령령위임(i)",
+   "act": "∃ e. 사용(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 전국협회운영비용(e)",
+   "tgt": "의연금",
+   "tgt_class": "money",
+   "obj": "의연금",
+   "obj_class": "money",
+   "id": "A26.N6",
+   "src": "L000179.A26.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "모집자(x)",
+   "cond": "의연금(i) ∧ 납입됨(i)",
+   "act": "∃ e. 사용(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 구호금지급(e) ∧ 우선(e)",
+   "tgt": "의연금",
+   "tgt_class": "money",
+   "obj": "의연금",
+   "obj_class": "money",
+   "id": "A26.N7",
+   "src": "L000179.A26.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "지급기준(e)",
+   "act": "∃ e. 고시(e) ∧ 행위자(e,x) ∧ ∃ f. 협의(f) ∧ 행위자(f,x) ∧ 상대방(f,전국재해구호협회의장)",
+   "tgt": "지급기준",
+   "tgt_class": "rule",
+   "obj": "지급기준",
+   "obj_class": "rule",
+   "id": "A26.N8",
+   "src": "L000179.A26.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "모집자(x) ∨ 모집종사자(x)",
+   "cond": "모집기간중(a)",
+   "act": "장부서류작성(x,c)",
+   "tgt": "장부·서류 등",
+   "tgt_class": "record",
+   "obj": "의연금품",
+   "obj_class": "personal_data",
+   "note": "대통령령 위임 부분은 규칙판정 delegation; 주체 'x' 는 모집자 또는 모집종사자 중 누구나의 선택을 원문이 특정하지 않음",
+   "id": "A28.N1",
+   "src": "L000179.A28.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "모집자(x)",
+   "cond": "모집중단완료(a,x) ∨ 배분완료(a,x)",
+   "act": "∃ e. 공개(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "결과",
+   "tgt_class": "record",
+   "obj": "의연금품",
+   "obj_class": "money",
+   "note": "배분위원회 주체 포함; 방법은 대통령령 위임",
+   "id": "A28.N2",
+   "src": "L000179.A28.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "모집자(x) ∨ 배분위원회(x)",
+   "cond": "모집완료(a) ∨ 배분완료(a,x)",
+   "act": "∃ e. 보고서제출(e,x,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "보고서",
+   "tgt_class": "record",
+   "obj": "감사보고서",
+   "obj_class": "record",
+   "exempt": "소규모(c)",
+   "note": "감사보고서 첨부는 공인회계사 또는 감사인 작성; 제출 상대는 행정안전부장관",
+   "id": "A28.N3",
+   "src": "L000179.A28.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "전국재해구호협회이사회(x)",
+   "cond": "⊤",
+   "act": "배분위원회(x)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "배분위원회",
+   "obj_class": "body",
+   "note": "제29조제4항 협회 이사회를 배분위원회로 지정; 배분사항 심의ㆍ의결 목적",
+   "id": "A25.N1",
+   "src": "L000179.A25.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협회(x)",
+   "cond": "재해구호사업(c) ∧ ∃ t. 목적(t) ∧ 달성(x,t)",
+   "act": "(의연금품모집배분관리(c) ∨ 구호세트재해구호물자관리(c) ∨ 재해구호홍보조사연구(c) ∨ 배분위원회운영(c) ∨ 자원봉사지원(c) ∨ 대통령령사업(c)) ∧ 수행(x,c)",
+   "tgt": "재해구호 사업",
+   "tgt_class": "act",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "각 호는 수행 가능한 사업의 열거이며 act 의 선택지 목록으로 옮김",
+   "id": "A31.N1",
+   "src": "L000179.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "의연금품관리사항(c)",
+   "act": "⊤",
+   "tgt": "의연금품의 관리 사항",
+   "tgt_class": "rule",
+   "obj": "의연금품",
+   "obj_class": "money",
+   "note": "위임 규정으로 내용은 vocab 의 delegated 에 위임됨 (규칙판정 delegation)",
+   "id": "A31.N2",
+   "src": "L000179.A31.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "재해구호업무(y) ∧ 급식제공(y) ∧ 효율적수행(x,y)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "급식 업무",
+   "tgt_class": "act",
+   "obj": "재해구호업무",
+   "obj_class": "act",
+   "note": "상대방은 구호지원기관 (∃ z. 구호지원기관(z) ∧ 상대방(e,z))",
+   "id": "A33.N1",
+   "src": "L000179.A33.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "재해구호업무(y) ∧ 구호물자관리(y) ∧ 효율적수행(x,y)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "구호물자 관리 업무",
+   "tgt_class": "act",
+   "obj": "재해구호업무",
+   "obj_class": "act",
+   "note": "상대방은 구호지원기관",
+   "id": "A33.N2",
+   "src": "L000179.A33.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "재해구호업무(y) ∧ 보관창고운영(y) ∧ 효율적수행(x,y)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "보관창고 운영 업무",
+   "tgt_class": "act",
+   "obj": "재해구호업무",
+   "obj_class": "act",
+   "note": "상대방은 구호지원기관",
+   "id": "A33.N3",
+   "src": "L000179.A33.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "재해구호업무(y) ∧ 행정안전부장관인정업무(y) ∧ 효율적수행(x,y)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "행정안전부장관 인정 업무",
+   "tgt_class": "act",
+   "obj": "재해구호업무",
+   "obj_class": "act",
+   "note": "상대방은 구호지원기관; 행정안전부장관 필요 인정 요건 포함",
+   "id": "A33.N4",
+   "src": "L000179.A33.I4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "협회(y) ∧ (징계등사유(y) ∨ 시정정지사유(y))",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,z) ∧ 징계등처분(z) ∨ ∃ e. 명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,z) ∧ 시정정지(z)",
+   "tgt": "처분",
+   "tgt_class": "measure",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "I1~I6 사유를 징계등사유·시정정지사유 술어로 묶음. 세부 사유는 norms 밖 vocab 으로 기록",
+   "id": "A33_4.N1",
+   "src": "L000179.A33_4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 시정정지(c)",
+   "act": "∃ e. 공표(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "사유 및 내용",
+   "tgt_class": "record",
+   "obj": "시정정지 명령",
+   "obj_class": "measure",
+   "id": "A33_4.N2",
+   "src": "L000179.A33_4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "행정안전부장관(x) ∨ 시도지사등(x) ∨ 구호지원기관장(x)",
+   "cond": "재해구호물자관리(y) ∨ 응급구호(y) ∨ 재해구호상황보고(y)",
+   "act": "∃ e. 구축(e,x,y) ∧ 재해구호정보체계(y)",
+   "tgt": "재해구호 정보체계",
+   "tgt_class": "record",
+   "obj": "재해구호 정보체계",
+   "obj_class": "record",
+   "note": "구축 과 운영 두 사건으로 나뉘나 N1 은 구축 의무만 기호화; 운영 의무는 같은 슬롯의 동일 주체",
+   "id": "A7_2.N1",
+   "src": "L000179.A7_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "∃ z. 재해구호정보체계(z)",
+   "act": "∃ e. 연계허용(e,x,y) ∧ 재해구호정보체계(y) ∧ 상호연계(y)",
+   "tgt": "재해구호 정보체계",
+   "tgt_class": "record",
+   "obj": "재해구호 정보체계",
+   "obj_class": "record",
+   "id": "A7_2.N2",
+   "src": "L000179.A7_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "재해구호(y)",
+   "act": "∃ e. 협력(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y) ∧ 구호지원기관(y) ∧ 재해구호수행(e,y)",
+   "tgt": "구호지원기관 및 자원봉사단체 등",
+   "tgt_class": "body",
+   "obj": "재해구호",
+   "obj_class": "act",
+   "note": "적극 협력의 정도는 원문에 명시되지 않음 (불확정)",
+   "id": "A12.N1",
+   "src": "L000179.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "이재민등(x) ∨ ∃ j. 인근거주자(j,x)",
+   "cond": "구호기관(k) ∧ 구호업무(i)",
+   "act": "∃ e. 구호업무협력(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 상대방(e,k)",
+   "tgt": "구호기관의 구호업무",
+   "tgt_class": "act",
+   "obj": "구호업무",
+   "obj_class": "act",
+   "note": "주체는 이재민등과 그 인근 거주자 (인근 거주자는 y 로 결속된 개체)",
+   "id": "A12.N2",
+   "src": "L000179.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "모집허가(y) ∧ 취소사유(z,y) ∧ 취소대상(z,y)",
+   "act": "∃ e. 청문실시(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "모집자의 허가",
+   "tgt_class": "measure",
+   "obj": "청문",
+   "obj_class": "proceeding",
+   "note": "제23조제1항에 따른 취소 결정 전에 청문 실시. 취소사유 술어 'z' 는 개체가 아니라 사유 단위; 'y' 는 모집자 허가 대상",
+   "id": "A24.N1",
+   "src": "L000179.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "행정안전부장관(x) ∨ 시도지사등(x)",
+   "cond": "전문인력양성기관(y) ∧ (거짓부정지정(y) ∨ ∃ e2. 지정기준부적합(e2,y))",
+   "act": "∃ c. 취소(c) ∧ 행위자(c,x) ∧ 대상(c,y) ∧ 내용(c,e)",
+   "tgt": "전문인력 양성기관 지정",
+   "tgt_class": "measure",
+   "obj": "전문인력 양성기관",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "alt": "∃ s. 정지(s) ∧ 행위자(s,x) ∧ 대상(s,y) ∧ 기간(s) ∧ 기한6개월이내(s)",
+   "note": "정지는 6개월 범위 내 기간 정하여 업무 전부 또는 일부 정지할 수 있는 재량(may). 1호 해당 시 취소는 의무(N1의 단서 참조)",
+   "id": "A16_4.N1",
+   "src": "L000179.A16_4.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "모집자(i) ∧ 허가취소사유(i)",
+   "act": "허가취소(e,i)",
+   "tgt": "허가",
+   "tgt_class": "measure",
+   "obj": "모집허가",
+   "obj_class": "measure",
+   "note": "허가취소 여부는 재량(may)",
+   "id": "A23.N1",
+   "src": "L000179.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "허가취소(e,i) ∧ 행위자(e,x)",
+   "act": "∃ e2 y. 반환명령(e2,i) ∧ 대상(e2,y) ∧ 상대방(e2,i)",
+   "tgt": "의연금품 반환",
+   "tgt_class": "money",
+   "obj": "의연금품",
+   "obj_class": "money",
+   "note": "허가를 취소하는 경우 반환할 것을 명하여야 함",
+   "id": "A23.N2",
+   "src": "L000179.A23.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "모집자(x)",
+   "cond": "반환명령(e,x) ∧ 기부자불명수령거부(y)",
+   "act": "∃ e2. 반환의연금납입(e2,x) ∧ 행위자(e2,x)",
+   "tgt": "반환할 의연금",
+   "tgt_class": "money",
+   "obj": "의연금",
+   "obj_class": "money",
+   "note": "제26조제2항 계좌 납입",
+   "id": "A23.N3",
+   "src": "L000179.A23.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "모집자(x)",
+   "cond": "반환명령(e,x) ∧ 기부자불명수령거부(y)",
+   "act": "∃ e2. 반환의연물품전달(e2,x) ∧ 행위자(e2,x)",
+   "tgt": "반환할 의연물품",
+   "tgt_class": "money",
+   "obj": "의연물품",
+   "obj_class": "money",
+   "note": "해당 지역구호센터 전달",
+   "id": "A23.N4",
+   "src": "L000179.A23.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "모집자(x)",
+   "cond": "반환완료(x)",
+   "act": "∃ e2. 보고(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,행정안전부장관) ∧ 지체없이(a,e2)",
+   "tgt": "반환 결과",
+   "tgt_class": "record",
+   "obj": "반환",
+   "obj_class": "act",
+   "note": "지체 없이 보고",
+   "id": "A23.N5",
+   "src": "L000179.A23.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∀ r. 협회회계연도(r) ↔ 정부회계연도(r)",
+   "tgt": "회계연도",
+   "tgt_class": "rule",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A26_2.N1",
+   "src": "L000179.A26_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "협회(x)",
+   "cond": "배분계좌납입의연금(y,x) ∧ 수입지출가시성(y)",
+   "act": "∃ z. 의연금회계(z) ∧ 투명관리(z)",
+   "tgt": "의연금 회계",
+   "tgt_class": "record",
+   "obj": "의연금 회계",
+   "obj_class": "record",
+   "id": "A26_2.N2",
+   "src": "L000179.A26_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "협회(x)",
+   "cond": "의연금회계(p) ∧ 사용(x,p)",
+   "act": "∃ u b. 운용계획(u) ∧ 예산안(b) ∧ 수립(x,u) ∧ 수립(x,b)",
+   "tgt": "운용계획 및 예산안",
+   "tgt_class": "record",
+   "obj": "의연금 회계",
+   "obj_class": "record",
+   "id": "A26_2.N3",
+   "src": "L000179.A26_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "협회(x)",
+   "cond": "의연금회계(p) ∧ 사용(x,p)",
+   "act": "∃ r. 결산서(r) ∧ 작성(x,r)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "의연금 회계",
+   "obj_class": "record",
+   "id": "A26_2.N4",
+   "src": "L000179.A26_2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "u"
+   ],
+   "subject": "협회(x)",
+   "cond": "운용계획(u)",
+   "act": "∃ e m. 행정안전부장관(m) ∧ 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,m) ∧ 대상(e,u) ∧ 회계연도시작1월전(u,e)",
+   "tgt": "운용계획 및 예산안",
+   "tgt_class": "record",
+   "obj": "의연금 회계",
+   "obj_class": "record",
+   "id": "A26_2.N5",
+   "src": "L000179.A26_2.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "협회(x)",
+   "cond": "결산서(r)",
+   "act": "∃ e m. 행정안전부장관(m) ∧ 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,m) ∧ 대상(e,r) ∧ 회계연도종료3월이내(r,e)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "의연금 회계",
+   "obj_class": "record",
+   "id": "A26_2.N6",
+   "src": "L000179.A26_2.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "d"
+   ],
+   "subject": "협회(x)",
+   "cond": "결산서(r) ∧ 회계법인감사보고서(d) ∧ 결산서제출(x,r)",
+   "act": "첨부(r,d)",
+   "tgt": "회계법인 감사보고서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "note": "이 경우 = 결산서 제출 시",
+   "id": "A26_2.N7",
+   "src": "L000179.A26_2.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "의연금회계(x)",
+   "cond": "⊤",
+   "act": "∀ s. 수입원(s,x) ↔ (배분계좌납입의연금(s,x) ∨ 이자수입(s) ∨ 잉여금(s))",
+   "tgt": "의연금 회계 수입",
+   "tgt_class": "money",
+   "obj": "의연금 회계",
+   "obj_class": "record",
+   "id": "A26_2.N8",
+   "src": "L000179.A26_2.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "f"
+   ],
+   "subject": "협회(x)",
+   "cond": "잉여금(s) ∧ 결산상(s) ∧ 다음회계연도(f)",
+   "act": "∃ f. 다음회계연도(f) ∧ 의연금회계(f) ∧ 이월(x,s,f) ∧ 사용(x,s)",
+   "tgt": "잉여금",
+   "tgt_class": "money",
+   "obj": "의연금 회계",
+   "obj_class": "record",
+   "id": "A26_2.N9",
+   "src": "L000179.A26_2.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시도지사등(x)",
+   "cond": "구호필요물자(i)",
+   "act": "∃ e. 물자확보(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "구호에 필요한 물자",
+   "tgt_class": "measure",
+   "obj": "재해구호물자등",
+   "obj_class": "record",
+   "note": "지역별 재해발생 현황 및 지역실정 고려는 조건의 불확정 표현이므로 생략",
+   "id": "A6.N1",
+   "src": "L000179.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "시도지사등(x)",
+   "cond": "⊤",
+   "act": "∃ e. 조직인력확보(e) ∧ 행위자(e,x) ∧ 대상(e,j) ∧ 응급구호체제(j)",
+   "tgt": "구호에 필요한 조직ㆍ인력",
+   "tgt_class": "body",
+   "obj": "재해구호물자등",
+   "obj_class": "record",
+   "note": "응급구호체제를 갖추도록 노력하여야 한다는 의무로 기술",
+   "id": "A6.N2",
+   "src": "L000179.A6.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "시도지사등(y)",
+   "act": "∃ e. 확인점검(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 확보관리실태(y)",
+   "tgt": "확보 및 관리 실태",
+   "tgt_class": "record",
+   "obj": "재해구호물자등",
+   "obj_class": "record",
+   "alt": "대통령령확인점검방법(y)",
+   "id": "A6.N3",
+   "src": "L000179.A6.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e0"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "구호활동(e0) ∧ 재해구호물자부족(e0)",
+   "act": "∃ e. 지원요청(e,x,y,z) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,z)",
+   "tgt": "재해구호물자등 지원",
+   "tgt_class": "measure",
+   "obj": "재해구호물자등",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L000179.A6.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "z",
+    "e1"
+   ],
+   "subject": "시도지사(y)",
+   "cond": "지원요청조치불충분(e1,y)",
+   "act": "∃ e. 지원요청(e,y,z,w) ∧ 행위자(e,y) ∧ 상대방(e,z) ∧ 행정안전부장관(z) ∧ 대상(e,w)",
+   "tgt": "재해구호물자등 지원",
+   "tgt_class": "measure",
+   "obj": "재해구호물자등",
+   "obj_class": "record",
+   "id": "A6.N5",
+   "src": "L000179.A6.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e2"
+   ],
+   "subject": "시도지사등(x) ∨ 행정안전부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 최대한지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "지원요청 대상 지원",
+   "tgt_class": "measure",
+   "obj": "재해구호물자등",
+   "obj_class": "record",
+   "id": "A6.N6",
+   "src": "L000179.A6.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "구호지원기관(y)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "구호지원기관의 창고 설치ㆍ운영",
+   "tgt_class": "act",
+   "obj": "재해구호물자등",
+   "obj_class": "record",
+   "note": "창고 설치ㆍ운영 경우에 지원할 수 있음",
+   "id": "A6.N7",
+   "src": "L000179.A6.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "타인소유(i,x) ∧ 토지등(i) ∧ 조사가능(a,x,i)",
+   "act": "∃ e. 현장조사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 조사공무원(e,x)",
+   "tgt": "토지 또는 건물 등",
+   "tgt_class": "record",
+   "obj": "토지 또는 건물 등",
+   "obj_class": "record",
+   "note": "사용 목적 조사는 제9조제1항 요건을 따름; 조사 수행은 소속 공무원으로 위임",
+   "id": "A10.N1",
+   "src": "L000179.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "y"
+   ],
+   "subject": "구호기관(x)",
+   "cond": "∃ a. 현장조사(a) ∧ 행위자(a,x) ∧ 대상(a,i)",
+   "act": "∀ y. 소유자등(y,i) → ∃ e. 통지필요(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,i) ∧ 미리(e,a)",
+   "tgt": "조사 사실",
+   "tgt_class": "record",
+   "obj": "소유자등",
+   "obj_class": "person",
+   "note": "소유자등 정의는 L000179.A9.P2 참조",
+   "id": "A10.N2",
+   "src": "L000179.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "e",
+    "y"
+   ],
+   "subject": "조사공무원(x)",
+   "cond": "현장조사(e) ∧ 행위자(e,x) ∧ 권한증표(z,x)",
+   "act": "∀ y. 관계인(y,e) → ∃ e1. 내보임(e1) ∧ 행위자(e1,x) ∧ 상대방(e1,y) ∧ 대상(e1,z)",
+   "tgt": "권한 표시 증표",
+   "tgt_class": "record",
+   "obj": "증표",
+   "obj_class": "record",
+   "note": "'내보이다'는 원문 동사를 술어화한 것; 관계인 상대방 역할 적용",
+   "id": "A10.N3",
+   "src": "L000179.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "협회(y)",
+   "act": "지도감독(x,y)",
+   "tgt": "협회의 관리",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "목적(투명·효율 관리) 선언",
+   "id": "A33_3.N1",
+   "src": "L000179.A33_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "협회(y)",
+   "act": "지도감독(x,y)",
+   "tgt": "협회 관리",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A33_3.N2",
+   "src": "L000179.A33_3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "협회(y) ∧ 필요하다고인정(x)",
+   "act": "서류제출명령(x,y) ∨ (공무원(z) ∧ 운영조사(z,y))",
+   "tgt": "서류·운영상황",
+   "tgt_class": "record",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "필요 인정은 open texture",
+   "id": "A33_3.N3",
+   "src": "L000179.A33_3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "행정안전부장관(x)",
+   "cond": "협회(y) ∧ 필요하다고인정(x)",
+   "act": "회계감사요구(x,y)",
+   "tgt": "회계감사",
+   "tgt_class": "record",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A33_3.N4",
+   "src": "L000179.A33_3.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "w",
+    "r"
+   ],
+   "subject": "공무원(z)",
+   "cond": "∃ k. 운영조사(z,k) ∧ 권한증표(z,w)",
+   "act": "∃ e. 내보임(e) ∧ 행위자(e,z) ∧ 대상(e,w) ∧ 상대방(e,r) ∧ 관계인(r)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "관계인",
+   "obj_class": "person",
+   "note": "관계인 결속은 암묵적",
+   "id": "A33_3.N5",
+   "src": "L000179.A33_3.P4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,2287 @@
+{
+ "law": "L012309",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "진로전담기관지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A15.P1",
+   "gloss": "x 가 개체 y 를 진로교육 지원을 위한 전담기관으로 지정하는 행위(사건 e 아님, 술어 자체)"
+  },
+  {
+   "name": "국가진로교육센터",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012309.A15.P1",
+   "params": [
+    "x"
+   ],
+   "def": "전담기관(x) ∧ 교육부장관이운영(x)",
+   "gloss": "교육부장관이 지정하여 운영하는 진로교육센터(약칭: 국가진로교육센터)"
+  },
+  {
+   "name": "교육부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A15.P1",
+   "gloss": "x 는 교육부장관"
+  },
+  {
+   "name": "전담기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A15.P1",
+   "gloss": "x 는 진로교육 지원을 위하여 지정된 전담기관"
+  },
+  {
+   "name": "경비지원가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A15.P1",
+   "gloss": "x 가 y 에 필요한 경비를 지원할 수 있는 관계"
+  },
+  {
+   "name": "업무수행필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A15.P1",
+   "gloss": "y 는 국가진로교육센터 x 의 업무 수행에 필요한 것"
+  },
+  {
+   "name": "업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A15.P2",
+   "gloss": "y 는 국가진로교육센터 x 가 수행하는 제15조제2항 각 호의 업무 중 하나"
+  },
+  {
+   "name": "진로교육업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A15.P2",
+   "gloss": "x 는 제15조제2항에 열거된 업무 항목"
+  },
+  {
+   "name": "시도진로교육센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A16",
+   "gloss": "x 는 제16조에 따른 시ㆍ도진로교육센터"
+  },
+  {
+   "name": "시군구진로체험지원센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A16_2",
+   "gloss": "x 는 제16조의2에 따른 시ㆍ군ㆍ구진로체험지원센터"
+  },
+  {
+   "name": "교육부령",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "교육부령",
+   "what": "국가진로교육센터의 지정ㆍ운영 및 지원에 필요한 사항",
+   "src": "L012309.A15.P3"
+  },
+  {
+   "name": "요청사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A15.P2.I11",
+   "gloss": "y 는 진로교육을 위하여 교육부장관 x 가 국가진로교육센터에 요청하는 사항"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "진로교육정책수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A6.P1",
+   "gloss": "x 는 진로교육 정책 수립 목적 대상"
+  },
+  {
+   "name": "진로교육현황",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A6.P1",
+   "gloss": "c 는 진로교육 관련 인력·시설·프로그램 운영 등 현황 조사 대상"
+  },
+  {
+   "name": "현황조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A6.P1",
+   "gloss": "사건 e 는 진로교육 현황조사"
+  },
+  {
+   "name": "현황공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A6.P1",
+   "gloss": "사건 e 는 현황조사 결과의 공개"
+  },
+  {
+   "name": "현황조사결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A6.P1",
+   "gloss": "x 는 진로교육 현황조사 결과"
+  },
+  {
+   "name": "현황조사세부사항",
+   "delegated": true,
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A6.P2",
+   "instrument": "대통령령",
+   "what": "진로교육 현황조사의 구체적인 내용, 절차 및 결과공개에 필요한 사항"
+  },
+  {
+   "name": "진로교육",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012309.A2.I1",
+   "gloss": "x 는 학생에게 자신의 소질과 적성을 바탕으로 직업 세계를 이해하고 진로를 탐색ㆍ설계하도록 학교와 지역사회 협력을 통해 진로수업, 진로심리검사, 진로상담, 진로정보 제공, 진로체험, 취업지원 등을 제공하는 활동",
+   "params": [
+    "x"
+   ],
+   "def": "활동(x)"
+  },
+  {
+   "name": "초중등학교",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000900.A2",
+   "see": "초ㆍ중등교육법 제2조",
+   "gloss": "x 는 초ㆍ중등교육법 제2조에 따른 학교"
+  },
+  {
+   "name": "목표성취기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A8",
+   "gloss": "x 는 진로교육의 목표와 성취기준"
+  },
+  {
+   "name": "정하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A8",
+   "gloss": "행위자 e 가 대상 c 를 정한다 (사건 e, 대상 개체)"
+  },
+  {
+   "name": "반영하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A8",
+   "gloss": "행위자 e 가 대상 c 를 교육과정에 반영한다"
+  },
+  {
+   "name": "교육과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A8",
+   "gloss": "x 는 교육과정"
+  },
+  {
+   "name": "교육감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A8",
+   "gloss": "x 는 교육감"
+  },
+  {
+   "name": "국가교육위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A8",
+   "gloss": "x 는 국가교육위원회"
+  },
+  {
+   "name": "범위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A8",
+   "gloss": "c 는 b 가 정한 범위"
+  },
+  {
+   "name": "지역실정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A8",
+   "gloss": "x 는 지역의 실정"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A8.P3",
+   "gloss": "x 는 수립ㆍ시행에 필요한 사항"
+  },
+  {
+   "name": "수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A8.P3",
+   "gloss": "c 를 수립ㆍ시행하는 행위 (행위자 b)"
+  },
+  {
+   "name": "위임대통령령",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "진로교육의 목표와 성취기준의 수립ㆍ시행에 필요한 사항",
+   "src": "L012309.A8.P3",
+   "gloss": "대통령령으로 정하는 진로교육 목표·성취기준 수립·시행 사항"
+  },
+  {
+   "name": "진로전담교사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012309.A9.P1",
+   "params": [
+    "x"
+   ],
+   "def": "교사(x) ∧ 전담(x,진로교육)",
+   "gloss": "x 는 학생의 진로교육을 전담하는 교사(진로전담교사)이다"
+  },
+  {
+   "name": "교사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A9.P1",
+   "gloss": "x 는 교사이다"
+  },
+  {
+   "name": "전담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A9.P1",
+   "gloss": "x 가 y 를 전담한다"
+  },
+  {
+   "name": "두다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A9.P1",
+   "gloss": "사건 e: 행위자가 대상 기관에 인력을 설치한다"
+  },
+  {
+   "name": "전문인력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A9.P2",
+   "gloss": "x 는 진로전담교사를 지원하는 전문인력이다"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A9.P2",
+   "gloss": "x 가 y 를 지원한다"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A9.P3",
+   "gloss": "사건: 진로전담교사가 담당교사와 협의한다"
+  },
+  {
+   "name": "담당교사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A9.P3",
+   "gloss": "x 는 해당 담당교사이다"
+  },
+  {
+   "name": "수업시간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A9.P3",
+   "gloss": "c 는 수업시간이다"
+  },
+  {
+   "name": "진로상담",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A2.I2",
+   "gloss": "c 는 진로상담이다"
+  },
+  {
+   "name": "진로상담시간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A9.P3",
+   "gloss": "c 는 진로상담시간이다"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A9.P3",
+   "gloss": "사건: 행위자가 상대방에게 진로상담을 제공한다"
+  },
+  {
+   "name": "배치기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A9.P4",
+   "instrument": "대통령령",
+   "what": "진로전담교사의 배치 기준"
+  },
+  {
+   "name": "전문인력자격운영",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A9.P4",
+   "instrument": "대통령령",
+   "what": "제2항 전문인력의 자격 및 운영 등 필요한 사항"
+  },
+  {
+   "name": "집중학년학기제운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A13.P1",
+   "gloss": "x 는 진로교육 집중학년ㆍ학기제를 운영한다"
+  },
+  {
+   "name": "특정학년학기지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A13.P1",
+   "gloss": "x 가 학년 또는 학기 y 를 정한다"
+  },
+  {
+   "name": "진로체험교육과정집중운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A13.P1",
+   "gloss": "x 가 학년 또는 학기 y 에서 진로체험 교육과정을 집중적으로 운영한다"
+  },
+  {
+   "name": "집중운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A13.P2",
+   "instrument": "대통령령",
+   "what": "진로교육 집중학년ㆍ학기제의 운영에 필요한 사항"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "진로체험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A2.I3",
+   "gloss": "x 는 학생이 직업 현장을 방문하여 직업인과의 대화, 견학 및 체험을 하거나 진로캠프·진로특강 등 진로교육 프로그램에 참여하는 활동"
+  },
+  {
+   "name": "진로체험기관",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "법인(x) ∨ 기관(x) ∨ 단체(x)",
+   "src": "L012309.A18.P1",
+   "gloss": "학생에게 진로체험을 제공하는 법인·기관·단체 등"
+  },
+  {
+   "name": "학생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A18.P1",
+   "gloss": "x 는 학생"
+  },
+  {
+   "name": "단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A18.P1",
+   "gloss": "x 는 단체"
+  },
+  {
+   "name": "정보시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A18.P2",
+   "gloss": "x 는 진로체험기관을 발굴하고 관련 정보를 제공하는 시스템"
+  },
+  {
+   "name": "발굴",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A18.P2",
+   "gloss": "사건 e 는 진로체험기관 y 를 발굴하는 행위"
+  },
+  {
+   "name": "구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A18.P2",
+   "gloss": "사건 e 는 정보시스템 y 를 구축·운영하는 행위"
+  },
+  {
+   "name": "평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A23.P1",
+   "gloss": "사건 e 에서 주체 x 가 대상 y 를 평가한다"
+  },
+  {
+   "name": "시도진로교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A23.P1",
+   "gloss": "x 는 시ㆍ도 교육청의 진로교육"
+  },
+  {
+   "name": "자체평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A23.P2",
+   "gloss": "사건 e 에서 교육감 x 가 자체평가를 실시한다"
+  },
+  {
+   "name": "평가결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A23.P1",
+   "gloss": "c 는 평가 k 의 결과"
+  },
+  {
+   "name": "격차완화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A23.P1",
+   "gloss": "x 는 시ㆍ도 간 진로교육 격차 완화 등 목적의 대상"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A16.P1",
+   "gloss": "사건 e 는 센터 c 의 설치"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A16.P1",
+   "gloss": "사건 e 는 센터 또는 전담기관 c 의 운영"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A16.P1",
+   "gloss": "사건 e 는 전담기관 c 의 지정"
+  },
+  {
+   "name": "조례제정사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A16.P2",
+   "instrument": "조례",
+   "what": "시ㆍ도진로교육센터의 구성ㆍ운영 및 전담기관의 지정 등에 필요한 사항"
+  },
+  {
+   "name": "진로탐색지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A11.P1",
+   "gloss": "c 는 학생 i 의 진로 탐색 및 선택을 지원하는 활동이다"
+  },
+  {
+   "name": "초중등학교장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A11.P1",
+   "gloss": "x 는 초ㆍ중등학교의 장이다"
+  },
+  {
+   "name": "보호자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A11.P2",
+   "gloss": "y 는 학생 i 의 보호자이다"
+  },
+  {
+   "name": "진로의견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A11.P2",
+   "gloss": "c 는 학생 i 의 진로에 관한 의견이다"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "다양한진로교육기회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A1",
+   "gloss": "c 는 학생 x 에게 제공되는 다양한 진로교육 기회"
+  },
+  {
+   "name": "변화직업세계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A1",
+   "gloss": "x 는 변화하는 직업세계"
+  },
+  {
+   "name": "소질적성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A1",
+   "gloss": "c 는 학생 x 의 소질과 적성"
+  },
+  {
+   "name": "행복한삶",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A1",
+   "gloss": "x 는 국민의 행복한 삶"
+  },
+  {
+   "name": "경제사회발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A1",
+   "gloss": "x 는 경제 사회 발전"
+  },
+  {
+   "name": "활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A2.I1",
+   "gloss": "x 는 진로교육 등 활동"
+  },
+  {
+   "name": "진로정보",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012309.A2.I4",
+   "gloss": "x 는 진로정보",
+   "params": [
+    "x"
+   ],
+   "def": "정보(x)"
+  },
+  {
+   "name": "정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A2.I4",
+   "gloss": "x 는 정보"
+  },
+  {
+   "name": "수업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L012309.A2.I5",
+   "gloss": "x 는 초·중등교육법 제24조의 수업",
+   "see": "L000900.A24"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A3",
+   "gloss": "x 는 진로교육에 관하여 다른 법률에 있는 특별한 규정"
+  },
+  {
+   "name": "이법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A3",
+   "gloss": "x 는 진로교육법 (이 법)"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "진로개척",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A4.P1",
+   "gloss": "사건 e 에서 x 가 스스로 진로를 개척한다"
+  },
+  {
+   "name": "진로개발역량함양",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A4.P1",
+   "gloss": "x 가 진로개발역량의 함양을 목표로 한다"
+  },
+  {
+   "name": "진로교육권리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A4.P2",
+   "gloss": "x(학생)가 진로교육 i 를 받을 권리를 가진다"
+  },
+  {
+   "name": "체험바탕",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A4.P3",
+   "gloss": "x 의 진로교육이 학생 참여와 직업 체험을 바탕으로 이루어진다"
+  },
+  {
+   "name": "협력참여기반활용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A4.P4",
+   "gloss": "x 의 진로교육이 국가·지역사회의 협력과 참여 속에 사회적 기반을 활용하여 이루어진다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "진로교육담당자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A7",
+   "gloss": "x 는 진로교육을 담당하는 사람 또는 담당하였던 사람"
+  },
+  {
+   "name": "업무처리중알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A7",
+   "gloss": "사실 c 를 x 가 업무처리 중 알게 되었다"
+  },
+  {
+   "name": "사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A7",
+   "gloss": "c 는 사실 (정보 내용)"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L012309.A7",
+   "phrase": "정당한 사유",
+   "gloss": "x 가 c 를 누설함에 정당한 사유가 있다"
+  },
+  {
+   "name": "누설",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012309.A7",
+   "gloss": "x 가 사실 c 를 다른 사람 y 에게 누설하는 행위 e"
+  },
+  {
+   "name": "진로심리검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A10.P1",
+   "gloss": "x 는 학생의 소질·적성 이해와 진로상담 자료 활용을 위해 제공되는 진로에 관한 심리검사"
+  },
+  {
+   "name": "운영기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A10.P2",
+   "gloss": "x 는 학생의 발달 단계에 맞는 진로심리검사의 운영 기준"
+  },
+  {
+   "name": "제시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A10.P2",
+   "gloss": "e 는 운영기준을 제시하는 사건"
+  },
+  {
+   "name": "연계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A16_2.P1",
+   "gloss": "사건 e 로 시ㆍ도진로교육센터와 연계하는 행위"
+  },
+  {
+   "name": "설치운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A16_2.P1",
+   "gloss": "사건 e 로 시ㆍ군ㆍ구진로체험지원센터를 설치ㆍ운영하는 행위"
+  },
+  {
+   "name": "전담기관지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A16_2.P1",
+   "gloss": "사건 e 로 전담기관을 지정하는 행위"
+  },
+  {
+   "name": "전담기관운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A16_2.P1",
+   "gloss": "사건 e 로 전담기관을 운영하는 행위"
+  },
+  {
+   "name": "시군구센터",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A16_2.P1",
+   "gloss": "x 는 시ㆍ군ㆍ구진로체험지원센터"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A16_2.P1",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "조례위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A16_2.P2",
+   "instrument": "조례",
+   "what": "시ㆍ군ㆍ구진로체험지원센터의 설치ㆍ운영 및 전담기관의 지정 등에 필요한 사항"
+  },
+  {
+   "name": "지역진로교육협의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A17.P1",
+   "gloss": "x 는 교육감이 구성ㆍ운영하는 지역진로교육협의회"
+  },
+  {
+   "name": "참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A17.P1",
+   "gloss": "x 가 협의회 y 에 참여"
+  },
+  {
+   "name": "지역진로교육지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A17.P1",
+   "gloss": "협의회 y 가 지역의 진로교육을 지원하고 자문하기 위함"
+  },
+  {
+   "name": "조례위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A17.P2",
+   "instrument": "시ㆍ도 조례",
+   "what": "지역진로교육협의회의 구성ㆍ운영 등에 필요한 사항"
+  },
+  {
+   "name": "협력체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A20.P1",
+   "gloss": "x 는 진로체험 등을 활성화하기 위한 협력 체계"
+  },
+  {
+   "name": "협력체계구축",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012309.A20.P1",
+   "gloss": "사건 e: 행위자 x 가 협력체계 c 를 구축함"
+  },
+  {
+   "name": "진로교육시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A20.P2",
+   "gloss": "x 는 진로체험 시설 등 진로교육과 관련된 시설"
+  },
+  {
+   "name": "진로교육프로그램",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A20.P2",
+   "gloss": "x 는 진로교육과 관련된 프로그램"
+  },
+  {
+   "name": "대학의장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L012309.A20.P1",
+   "see": "L012309.A14.P1",
+   "gloss": "x 는 대학의 장"
+  },
+  {
+   "name": "활성화목적",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L012309.A20.P1",
+   "phrase": "활성화하기 위한",
+   "gloss": "체계 c 가 진로체험 등의 활성화를 목적으로 함"
+  },
+  {
+   "name": "진로교육콘텐츠",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A22",
+   "gloss": "x 는 진로교육에 필요한 다양한 콘텐츠"
+  },
+  {
+   "name": "개발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A22",
+   "gloss": "e 는 개체 c 를 개발하는 행위 사건"
+  },
+  {
+   "name": "보급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A22",
+   "gloss": "e 는 개체 c 를 보급하는 행위 사건"
+  },
+  {
+   "name": "교육청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A22",
+   "gloss": "x 는 시·도의 교육청"
+  },
+  {
+   "name": "교육관련연구소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A22",
+   "gloss": "x 는 교육관련 연구소"
+  },
+  {
+   "name": "진로활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A2.I3",
+   "gloss": "x 는 진로체험 활동"
+  },
+  {
+   "name": "진로체험기회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A12.P1",
+   "gloss": "x 는 학생에게 제공되는 다양한 진로체험의 기회"
+  },
+  {
+   "name": "편성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A12.P1",
+   "gloss": "사건 e 는 교육과정을 편성하는 행위"
+  },
+  {
+   "name": "진로체험시간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A12.P2",
+   "gloss": "x 는 학교 교육과정 운영에 따른 진로체험 시간"
+  },
+  {
+   "name": "시행령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "진로체험 교육과정의 편성·운영 및 수업 인정에 필요한 사항",
+   "src": "L012309.A12.P3"
+  },
+  {
+   "name": "실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A14.P1",
+   "gloss": "e 는 행위자 x 가 진로교육을 실시하는 사건"
+  },
+  {
+   "name": "구성운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A14.P3",
+   "gloss": "e 는 행위자 x 가 대학 내 진로교육협의회를 구성ㆍ운영하는 사건"
+  },
+  {
+   "name": "진로교육협의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A14.P3",
+   "gloss": "x 는 대학 내 진로교육협의회"
+  },
+  {
+   "name": "지원자문목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A14.P3",
+   "gloss": "x 는 대학의 진로교육을 지원하고 자문하기 위한 목적"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "교육기부진로체험기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A19.P1",
+   "gloss": "x 는 교육기부 진로체험기관으로 인증된 기관"
+  },
+  {
+   "name": "인증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A19.P1",
+   "gloss": "사건 e 로 행위자가 개체 y 를 교육기부 진로체험기관으로 인증한다"
+  },
+  {
+   "name": "무료진로체험기회제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A19.P1",
+   "gloss": "기관 x 가 학생 y 에게 무료로 진로체험 기회를 제공한다"
+  },
+  {
+   "name": "인증권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A19.P2",
+   "gloss": "x 는 제1항에 따른 인증권한"
+  },
+  {
+   "name": "인증기준절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A19.P3",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 인증 기준ㆍ절차 등에 필요한 사항"
+  },
+  {
+   "name": "시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A5.P1",
+   "gloss": "x 는 진로교육을 활성화하기 위한 시책"
+  },
+  {
+   "name": "발달단계적합",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012309.A5.P1",
+   "phrase": "학생의 발달단계 및 소질과 적성에 맞는"
+  },
+  {
+   "name": "필요한",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012309.A5.P1",
+   "phrase": "필요한"
+  },
+  {
+   "name": "배려대상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A5.P2",
+   "gloss": "x 는 장애인, 북한이탈주민, 저소득층 가정의 학생, 학교 밖 청소년 등 사회적 배려대상자"
+  },
+  {
+   "name": "정하는바",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012309.A5.P3",
+   "instrument": "교육부장관이 정하는 바",
+   "what": "진로체험 기회 제공의 방법"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L012309.A5.P3",
+   "see": "공공기관의 운영에 관한 법률"
+  },
+  {
+   "name": "지방공기업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L012309.A5.P3",
+   "see": "지방공기업법"
+  },
+  {
+   "name": "중앙행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012309.A5.P3",
+   "gloss": "x 는 중앙행정기관"
+  },
+  {
+   "name": "마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A5.P1",
+   "gloss": "사건 e 에서 x 가 y 를 마련하다"
+  },
+  {
+   "name": "보호자참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A21",
+   "gloss": "x 는 학생 i 의 진로교육에 보호자 등이 참여하는 것"
+  },
+  {
+   "name": "참여가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012309.A21",
+   "gloss": "사람 y 가 학생 진로교육에 참여할 수 있는 관계 (x: 기관)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 전담기관(y)",
+   "tgt": "전담기관",
+   "tgt_class": "body",
+   "obj": "국가진로교육센터",
+   "obj_class": "body",
+   "note": "지정 후 운영·경비지원 포함 부분은 N1 의 power 로 함께 허용",
+   "id": "A15.N1",
+   "src": "L012309.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "진로교육의 목표 및 성취기준",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "목록 항목 1호, 술어 개발은 수행 주체의 권한",
+   "id": "A15.N2",
+   "src": "L012309.A15.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "진로정보망",
+   "tgt_class": "record",
+   "obj": "진로정보",
+   "obj_class": "record",
+   "note": "목록 항목 2호",
+   "id": "A15.N3",
+   "src": "L012309.A15.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "진로심리검사",
+   "tgt_class": "act",
+   "obj": "진로심리검사",
+   "obj_class": "act",
+   "note": "목록 항목 3호",
+   "id": "A15.N4",
+   "src": "L012309.A15.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "진로상담",
+   "tgt_class": "act",
+   "obj": "진로상담",
+   "obj_class": "act",
+   "note": "목록 항목 4호",
+   "id": "A15.N5",
+   "src": "L012309.A15.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "진로체험 프로그램",
+   "tgt_class": "act",
+   "obj": "진로체험",
+   "obj_class": "act",
+   "note": "목록 항목 5호",
+   "id": "A15.N6",
+   "src": "L012309.A15.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "진로교육 콘텐츠",
+   "tgt_class": "record",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "목록 항목 6호",
+   "id": "A15.N7",
+   "src": "L012309.A15.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "진로전담교사",
+   "tgt_class": "person",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "목록 항목 7호",
+   "id": "A15.N8",
+   "src": "L012309.A15.P2.I7"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "진로교육 현황",
+   "tgt_class": "record",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "목록 항목 8호",
+   "id": "A15.N9",
+   "src": "L012309.A15.P2.I8"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y)",
+   "act": "⊤",
+   "tgt": "국제 교류ㆍ협력",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "목록 항목 9호",
+   "id": "A15.N10",
+   "src": "L012309.A15.P2.I9"
+  },
+  {
+   "slot": "N11",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "업무(x,y) ∧ 진로교육업무(y) ∧ (시도진로교육센터(y) ∨ 시군구진로체험지원센터(y))",
+   "act": "⊤",
+   "tgt": "연계ㆍ협력",
+   "tgt_class": "act",
+   "obj": "시도진로교육센터",
+   "obj_class": "body",
+   "note": "목록 항목 10호, 제16조·제16조의2 참조",
+   "id": "A15.N11",
+   "src": "L012309.A15.P2.I10"
+  },
+  {
+   "slot": "N12",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가진로교육센터(x)",
+   "cond": "요청사항(x,y)",
+   "act": "⊤",
+   "tgt": "요청 사항",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "목록 항목 11호, 교육부장관의 요청이 전제",
+   "id": "A15.N12",
+   "src": "L012309.A15.P2.I11"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "진로교육정책수립(c)",
+   "act": "∃ e. 현황조사(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 진로교육현황(c,c)",
+   "tgt": "진로교육 현황",
+   "tgt_class": "record",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "병렬 1/2 — 조사 의무의 선언적 부분",
+   "id": "A6.N1",
+   "src": "L012309.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "현황조사(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 진로교육현황(c,c)",
+   "act": "∃ f. 현황공개(f) ∧ 행위자(f,x) ∧ 대상(f,e) ∧ 내용(f,c)",
+   "tgt": "조사 결과",
+   "tgt_class": "record",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "병렬 2/2 — 결과 공개 의무",
+   "id": "A6.N2",
+   "src": "L012309.A6.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가교육위원회(x)",
+   "cond": "학교(s) ∧ 학생(q) ∧ 목표성취기준(c)",
+   "act": "∃ e. 정하다(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "기본적인 사항",
+   "tgt_class": "rule",
+   "obj": "진로교육의 목표와 성취기준",
+   "obj_class": "rule",
+   "note": "선언적 성격의 기본 사항 정함",
+   "id": "A8.N1",
+   "src": "L012309.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "교육감(y)",
+   "cond": "국가교육위원회가정한범위(c) ∧ 지역실정(c)",
+   "act": "∃ e. 정하다(e) ∧ 행위자(e,y) ∧ 대상(e,c)",
+   "tgt": "성취기준",
+   "tgt_class": "rule",
+   "obj": "진로교육의 목표와 성취기준",
+   "obj_class": "rule",
+   "exempt": "⊥",
+   "id": "A8.N2",
+   "src": "L012309.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "국가교육위원회(x) ∨ 교육감(x)",
+   "cond": "목표성취기준(c)",
+   "act": "∃ e. 반영하다(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,교육과정)",
+   "tgt": "교육과정",
+   "tgt_class": "record",
+   "obj": "진로교육의 목표와 성취기준",
+   "obj_class": "rule",
+   "id": "A8.N3",
+   "src": "L012309.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "필요사항(x)",
+   "act": "위임대통령령(x)",
+   "tgt": "수립ㆍ시행에 필요한 사항",
+   "tgt_class": "rule",
+   "obj": "진로교육의 목표와 성취기준",
+   "obj_class": "rule",
+   "note": "대통령령 위임 조항",
+   "id": "A8.N4",
+   "src": "L012309.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육부장관(x) ∨ 교육감(x)",
+   "cond": "초중등학교(y)",
+   "act": "∃ e. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,진로전담교사)",
+   "tgt": "진로전담교사",
+   "tgt_class": "body",
+   "obj": "진로전담교사",
+   "obj_class": "body",
+   "note": "두는 주체가 교육부장관과 교육감 둘 다이므로 subject 는 선언적(∨)으로 표현",
+   "id": "A9.N1",
+   "src": "L012309.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "교육부장관(x) ∨ 교육감(x)",
+   "cond": "초중등학교(y)",
+   "act": "∃ e. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,z) ∧ 전문인력(z) ∧ 지원(z,진로전담교사)",
+   "tgt": "전문인력",
+   "tgt_class": "body",
+   "obj": "전문인력",
+   "obj_class": "body",
+   "id": "A9.N2",
+   "src": "L012309.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "진로전담교사(x)",
+   "cond": "담당교사(y) ∧ 협의(z) ∧ 행위자(z,x) ∧ 상대방(z,y) ∧ 수업시간(c)",
+   "act": "∃ e c. 제공(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 진로상담(c) ∧ 대상(e,z)",
+   "tgt": "진로상담",
+   "tgt_class": "act",
+   "obj": "진로상담",
+   "obj_class": "act",
+   "note": "협의를 거친 뒤 수업시간에 제공하는 조건을 cond 에 포함하는 것이 원문에 더 가까우나 간결을 위해 act 에 묶음",
+   "id": "A9.N3",
+   "src": "L012309.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육감(x)",
+   "cond": "특정학년학기지정(x,y)",
+   "act": "집중학년학기제운영(x)",
+   "tgt": "진로교육 집중학년ㆍ학기제",
+   "tgt_class": "proceeding",
+   "obj": "진로교육 집중학년ㆍ학기제",
+   "obj_class": "proceeding",
+   "note": "「초ㆍ중등교육법」 제24조에도 불구하고 — 제24조의 학년도·수업 규정을 배제하는 특칙(overrides L000900.A24)",
+   "id": "A13.N1",
+   "src": "L012309.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "학생(y) ∧ 진로체험기관(z)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,z)",
+   "tgt": "진로체험기관",
+   "tgt_class": "body",
+   "obj": "진로체험기관",
+   "obj_class": "body",
+   "note": "행정적·재정적 지원의 범위는 open texture 로 남김",
+   "id": "A18.N1",
+   "src": "L012309.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구축(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 정보시스템(z)",
+   "tgt": "정보시스템",
+   "tgt_class": "record",
+   "obj": "진로체험기관",
+   "obj_class": "body",
+   "note": "제2항 전반부 발굴 의무는 같은 조 정보제공 시스템 구축의 목적으로 읽음",
+   "id": "A18.N2",
+   "src": "L012309.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 평가(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 시도진로교육(k)",
+   "tgt": "시ㆍ도 교육청의 진로교육",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "목적 선언(발전·격차 완화 위하여)",
+   "id": "A23.N1",
+   "src": "L012309.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "평가(k) ∧ 평가결과(c,k)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c)",
+   "tgt": "행정적ㆍ재정적 지원",
+   "tgt_class": "money",
+   "obj": "시ㆍ도 교육청",
+   "obj_class": "body",
+   "note": "병렬 2/2; 결과에 따라 지원할 수 있음(재량)",
+   "id": "A23.N2",
+   "src": "L012309.A23.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "x",
+    "k"
+   ],
+   "subject": "교육감(y)",
+   "cond": "평가(k)",
+   "act": "∃ e. 자체평가(e) ∧ 행위자(e,y) ∧ 대상(e,k)",
+   "tgt": "자체평가",
+   "tgt_class": "act",
+   "obj": "진로교육 평가",
+   "obj_class": "act",
+   "note": "제1항 평가를 위한 자체평가 실시 가능",
+   "id": "A23.N3",
+   "src": "L012309.A23.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "교육감(x)",
+   "cond": "⊤",
+   "act": "∃ e c. (설치(e,c) ∧ 시도진로교육센터(c) ∧ 행위자(e,x)) ∨ (∃ e c. 운영(e,c) ∧ 시도진로교육센터(c) ∧ 행위자(e,x)) ∨ (∃ e c. 지정(e,c) ∧ 전담기관(c) ∧ 행위자(e,x) ∧ ∃ f d. 운영(f,d) ∧ 전담기관(d) ∧ 행위자(f,x) ∧ 대상(f,d))",
+   "tgt": "시ㆍ도진로교육센터",
+   "tgt_class": "body",
+   "obj": "시ㆍ도진로교육센터",
+   "obj_class": "body",
+   "note": "국가진로교육센터와 연계하여 수행. 원문은 '설치ㆍ운영하거나 전담기관을 지정하여 운영할 수 있다'로 선택적 권한",
+   "id": "A16.N1",
+   "src": "L012309.A16.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "초중등학교장(x) ∧ 학생(i)",
+   "cond": "⊤",
+   "act": "∃ e c. 제공(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 진로상담(c) ∧ 진로탐색지원(c,i)",
+   "tgt": "진로상담",
+   "tgt_class": "act",
+   "obj": "진로상담",
+   "obj_class": "act",
+   "note": "지원할 수 있도록 제공한다는 목적 구조는 act 에 포함",
+   "id": "A11.N1",
+   "src": "L012309.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "c"
+   ],
+   "subject": "초중등학교장(x) ∧ 학생(i)",
+   "cond": "보호자(y,i) ∧ 진로의견(c,i)",
+   "act": "∃ e. 듣다(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "진로의견",
+   "obj_class": "record",
+   "id": "A11.N2",
+   "src": "L012309.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e c. 대처(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 변화직업세계(c)",
+   "tgt": "변화하는 직업세계",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "목적 선언 조문으로 규범 효력 없음; 제1조 목적 문장을 선언적 술어로 옮김",
+   "id": "A1.N1",
+   "src": "L012309.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 진로교육(x) ↔ 활동(x)",
+   "tgt": "진로교육",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "정의 슬롯; 정의 본체는 vocab def 로 표현",
+   "id": "A2.N1",
+   "src": "L012309.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 진로상담(x) ↔ 활동(x)",
+   "tgt": "진로상담",
+   "tgt_class": "act",
+   "obj": "진로상담",
+   "obj_class": "act",
+   "note": "정의 슬롯",
+   "id": "A2.N2",
+   "src": "L012309.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 진로체험(x) ↔ 활동(x)",
+   "tgt": "진로체험",
+   "tgt_class": "act",
+   "obj": "진로체험",
+   "obj_class": "act",
+   "note": "정의 슬롯",
+   "id": "A2.N3",
+   "src": "L012309.A2.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 진로정보(x) ↔ 정보(x)",
+   "tgt": "진로정보",
+   "tgt_class": "record",
+   "obj": "진로정보",
+   "obj_class": "record",
+   "note": "정의 슬롯",
+   "id": "A2.N4",
+   "src": "L012309.A2.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 수업(x) ↔ 수업(x)",
+   "tgt": "수업",
+   "tgt_class": "act",
+   "obj": "수업",
+   "obj_class": "act",
+   "note": "정의 슬롯; 외부 참조 정의",
+   "id": "A2.N5",
+   "src": "L012309.A2.I5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 진로교육(x) ∧ ¬ (∃ r. 특별규정(r) ∧ 적용대상(r,x)) → 적용(이법,x)",
+   "tgt": "진로교육",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "exempt": "∃ r. 특별규정(r) ∧ 적용대상(r,x)",
+   "note": "적용대상 술어 미정의: 특별규정이 어떤 진로교육 사안에 적용되는지 원문에 없음",
+   "id": "A3.N1",
+   "src": "L012309.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "진로교육(x)",
+   "cond": "⊤",
+   "act": "개척(e) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "tgt": "진로",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "변화하는 직업세계·평생학습사회에 적극 대응할 수 있도록 — 수단 조건은 원문 표현 그대로 보존 필요",
+   "id": "A4.N1",
+   "src": "L012309.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "진로교육(x)",
+   "cond": "⊤",
+   "act": "진로개발역량함양(x,x)",
+   "tgt": "진로개발역량",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "병렬 2/2; N1 과 목적 관계로 묶인다",
+   "id": "A4.N2",
+   "src": "L012309.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "right",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "학생(x)",
+   "cond": "진로교육(i) ∧ 대상(i,x)",
+   "act": "진로교육권리(x,i)",
+   "tgt": "진로교육을 받을 권리",
+   "tgt_class": "right",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "발달 단계 및 소질·적성에 맞는 진로교육 한정",
+   "id": "A4.N3",
+   "src": "L012309.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "진로교육(x)",
+   "cond": "⊤",
+   "act": "체험바탕(x,i)",
+   "tgt": "직업 체험",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "당위 표현 '이루어져야 한다' 는 주체가 생략됨 — 주체는 암묵적으로 진로교육 제공 기관",
+   "id": "A4.N4",
+   "src": "L012309.A4.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "진로교육(x)",
+   "cond": "⊤",
+   "act": "협력참여기반활용(x,i)",
+   "tgt": "사회적 기반",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "당위 표현 '이루어져야 한다' 주체 생략; 국가·지역사회 협력 조건 포함",
+   "id": "A4.N5",
+   "src": "L012309.A4.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "e"
+   ],
+   "subject": "진로교육담당자(x)",
+   "cond": "사실(c) ∧ 업무처리중알게됨(x,c) ∧ 사람(y) ∧ ¬ 정당한사유(x,c)",
+   "act": "∃ e. 누설(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "알게 된 사실",
+   "tgt_class": "record",
+   "obj": "직무상 알게 된 사실",
+   "obj_class": "record",
+   "note": "누설 금지 규범. 정당한 사유는 불확정 개념으로 open_texture 처리",
+   "id": "A7.N1",
+   "src": "L012309.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "초중등학교장(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,c) ∧ 진로심리검사(c)",
+   "tgt": "진로심리검사",
+   "tgt_class": "record",
+   "obj": "진로심리검사",
+   "obj_class": "record",
+   "id": "A10.N1",
+   "src": "L012309.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 제시(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 운영기준(c)",
+   "tgt": "운영 기준",
+   "tgt_class": "record",
+   "obj": "진로심리검사",
+   "obj_class": "record",
+   "id": "A10.N2",
+   "src": "L012309.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "교육감(x) ∨ 지방자치단체장(x)",
+   "cond": "시도진로교육센터(c)",
+   "act": "∃ e. 연계(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "시ㆍ도진로교육센터",
+   "tgt_class": "body",
+   "obj": "시ㆍ군ㆍ구진로체험지원센터",
+   "obj_class": "body",
+   "alt": "∃ e. 설치운영(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 시군구센터(s)",
+   "note": "N1 은 연계·설치운영·전담기관지정 중 선택 가능한 권한 규정으로 다중 선언 — 단일 permission 으로 근사",
+   "id": "A16_2.N1",
+   "src": "L012309.A16_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육감(x)",
+   "cond": "지역진로교육지원(y,x)",
+   "act": "∃ e. 구성(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 지역진로교육협의회(y)",
+   "tgt": "지역진로교육협의회",
+   "tgt_class": "body",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "exempt": "⊥",
+   "note": "참여 주체(지방자치단체, 공공기관, 대학, 지역사회단체)는 구성 요건의 기술이며 별도 규범으로 쓰지 않음",
+   "id": "A17.N1",
+   "src": "L012309.A17.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "교육감(x)",
+   "cond": "∃ y. 대학의장(y) ∧ 진로체험(y)",
+   "act": "∃ e c. 협력체계구축(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 협력체계(c) ∧ 활성화목적(c,c)",
+   "tgt": "협력 체계",
+   "tgt_class": "measure",
+   "obj": "진로체험",
+   "obj_class": "act",
+   "note": "대학의 장 및 지방자치단체의 장과의 협력 결속은 act 에 포함, 암묵 결속 있음",
+   "id": "A20.N1",
+   "src": "L012309.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지방자치단체장(x) ∧ 교육감(x)",
+   "cond": "진로교육시설(c) ∨ 진로교육프로그램(c)",
+   "act": "∃ e. (설치운영(e,x) ∧ 행위자(e,x) ∧ 내용(e,c)) ∨ (지원(e,x) ∧ 행위자(e,x) ∧ 내용(e,c))",
+   "tgt": "시설 및 프로그램",
+   "tgt_class": "record",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "주체가 지방자치단체의 장과 교육감 둘 다이므로 subject 는 연언으로 표기",
+   "id": "A20.N2",
+   "src": "L012309.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육부장관(x) ∨ 교육감(x)",
+   "cond": "진로교육콘텐츠(c)",
+   "act": "∃ e. 개발(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "진로교육 콘텐츠",
+   "tgt_class": "record",
+   "obj": "진로교육 콘텐츠",
+   "obj_class": "record",
+   "id": "A22.N1",
+   "src": "L012309.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "진로교육콘텐츠(c) ∧ (교육청(y) ∨ 교육관련연구소(y))",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "진로교육 콘텐츠 개발·보급",
+   "tgt_class": "record",
+   "obj": "진로교육 콘텐츠",
+   "obj_class": "record",
+   "note": "개발·보급 행위 자체는 지원의 대상 내용으로 기술",
+   "id": "A22.N2",
+   "src": "L012309.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "교육부장관(x) ∨ 교육감(x)",
+   "cond": "학생(s) ∧ 진로체험기회(c) ∧ 교육과정(c)",
+   "act": "∃ e. 편성(e) ∧ 행위자(e,x) ∧ 대상(e,교육과정) ∧ 내용(e,c) ∧ 운영(e)",
+   "tgt": "교육과정",
+   "tgt_class": "record",
+   "obj": "진로체험 교육과정",
+   "obj_class": "record",
+   "note": "편성과 운영을 한 의무 안에 묶음; 제공할 수 있도록 하는 목적절은 내용으로 취급",
+   "id": "A12.N1",
+   "src": "L012309.A12.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "대학의장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 실시(e,x)",
+   "tgt": "진로교육",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "대학의 장이 주체; 「고등교육법」 제2조 대학 참조",
+   "id": "A14.N1",
+   "src": "L012309.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "교육부장관(y)",
+   "cond": "⊤",
+   "act": "∃ e. 지원(e,y)",
+   "tgt": "지원",
+   "tgt_class": "act",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "id": "A14.N2",
+   "src": "L012309.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "대학의장(x)",
+   "cond": "지원자문목적(x)",
+   "act": "∃ e. 구성운영(e,x)",
+   "tgt": "진로교육협의회",
+   "tgt_class": "body",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "note": "지방자치단체·공공기관·지역사회 단체·산업체 등이 참여하는 협의회",
+   "id": "A14.N3",
+   "src": "L012309.A14.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "진로체험기관(y) ∧ ∃ z. 학생(z) ∧ 무료진로체험기회제공(y,z)",
+   "act": "∃ e. 인증(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "진로체험기관",
+   "tgt_class": "body",
+   "obj": "교육기부진로체험기관",
+   "obj_class": "body",
+   "note": "무료 제공 요건은 진로체험 정의에 따라 판단",
+   "id": "A19.N1",
+   "src": "L012309.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "w"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "인증권한(z)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 상대방(e,w) ∧ 대상(e,z) ∧ 교육감(w)",
+   "tgt": "인증권한",
+   "tgt_class": "right",
+   "obj": "인증권한",
+   "obj_class": "right",
+   "id": "A19.N2",
+   "src": "L012309.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "기관(x) ∧ (국가(x) ∨ 지방자치단체(x))",
+   "cond": "발달단계적합(c) ∧ 진로교육(c)",
+   "act": "∃ e c. 마련(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 필요한(c) ∧ 시책(c)",
+   "tgt": "시책",
+   "tgt_class": "record",
+   "obj": "진로교육",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L012309.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "기관(x) ∧ (국가(x) ∨ 지방자치단체(x))",
+   "cond": "배려대상자(c)",
+   "act": "∃ e c2. 마련(e) ∧ 행위자(e,x) ∧ 내용(e,c2) ∧ 시책(c2) ∧ 대상(e,c)",
+   "tgt": "시책",
+   "tgt_class": "record",
+   "obj": "배려대상자",
+   "obj_class": "body",
+   "id": "A5.N2",
+   "src": "L012309.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "중앙행정기관(x) ∨ 지방자치단체(x) ∨ 공공기관(x) ∨ 지방공기업(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 제공(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 진로체험기회(c) ∧ 정하는바(e)",
+   "tgt": "진로체험 기회",
+   "tgt_class": "act",
+   "obj": "진로체험",
+   "obj_class": "act",
+   "id": "A5.N3",
+   "src": "L012309.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "c"
+   ],
+   "subject": "교육부장관(x) ∨ 교육감(x)",
+   "cond": "학생(i) ∧ ∃ y. 사람(y) ∧ 보호자(y,i) ∧ 진로교육(i)",
+   "act": "∃ c. 시책(c) ∧ 마련(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 참여가능(c,y)",
+   "tgt": "시책",
+   "tgt_class": "act",
+   "obj": "진로교육 참여 시책",
+   "obj_class": "act",
+   "note": "교육부장관·교육감 각각 주체; 보호자 등 범위(지역사회 인사, 졸업생)는 원문 나열, 암묵 결속 없음",
+   "id": "A21.N1",
+   "src": "L012309.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "i"
+   ],
+   "subject": "교육부장관(x) ∨ 교육감(x)",
+   "cond": "∃ i. 진로교육참여(y,i) ∧ 보호자등(y)",
+   "act": "∃ e c. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 설명회연수(c)",
+   "tgt": "진로교육 설명회·연수",
+   "tgt_class": "act",
+   "obj": "보호자 등",
+   "obj_class": "person",
+   "exempt": "⊥",
+   "note": "제1항 참조 → 진로교육에 참여한 보호자 등; 가능 규정",
+   "id": "A21.N2",
+   "src": "L012309.A21.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L012309.A9.P3",
+   "src": "L012309.A9.P3",
+   "as": "수업시간",
+   "who": "진로상담시간(c)",
+   "scope": {
+    "uids": [
+     "L012309.A9.P3"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A12.P2",
+   "src": "L012309",
+   "as": "수업시간",
+   "who": "진로체험시간(t)",
+   "scope": {
+    "uids": [
+     "L012309.A12"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

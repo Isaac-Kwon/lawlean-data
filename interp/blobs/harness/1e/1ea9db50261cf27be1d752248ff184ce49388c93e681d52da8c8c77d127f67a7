@@ -1,0 +1,19 @@
+import json, glob, collections
+C = ["fidelity","completeness","precision","transparency","formal"]
+rows = []
+for f in sorted(glob.glob("verdicts/pass2_a*.jsonl")):
+    rows += [json.loads(l) for l in open(f, encoding="utf-8") if l.strip()]
+key = json.load(open("key/key.json"))
+name = {key["harness"]: "harness", key["no_harness"]: "no_harness"}
+tot = {s: {c: 0 for c in C} for s in "XY"}
+for r in rows:
+    for c in C:
+        for s in "XY": tot[s][c] += r[c][s]
+better = collections.Counter(r["better"] for r in rows)
+out = {"articles": len(rows), "max_per_criterion": 2*len(rows),
+       "totals": {name[s]: tot[s] for s in "XY"},
+       "sum": {name[s]: sum(tot[s].values()) for s in "XY"},
+       "wins": {name.get(k, k): v for k, v in better.items()},
+       "sum_without_formal": {name[s]: sum(v for c, v in tot[s].items() if c != "formal") for s in "XY"}}
+json.dump(out, open("verdicts/pass2_aggregate.json","w"), indent=1)
+print(json.dumps(out, indent=1))

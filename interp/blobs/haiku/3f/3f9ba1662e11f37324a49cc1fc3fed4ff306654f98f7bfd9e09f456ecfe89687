@@ -1,0 +1,8810 @@
+{
+ "law": "L001721",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "선거관리위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A114",
+   "gloss": "x 는 선거관리위원회"
+  },
+  {
+   "name": "후원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A15",
+   "gloss": "x 는 후원회"
+  },
+  {
+   "name": "후원회지정권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6",
+   "gloss": "x 는 후원회지정권자 (정의어)"
+  },
+  {
+   "name": "공직선거후보자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A15.P1",
+   "gloss": "x 는 공직선거의 후보자 (후보자가 되려는 자 포함)"
+  },
+  {
+   "name": "정기간행물",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010755.A2",
+   "gloss": "x 는 정기간행물 (신문 제외)"
+  },
+  {
+   "name": "신문",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001604.A2.I1",
+   "gloss": "x 는 신문"
+  },
+  {
+   "name": "광고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A15.P2",
+   "gloss": "사건 e 는 개체 y 를 이용한 광고 (c 는 제1항 내용)"
+  },
+  {
+   "name": "광고횟수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A15.P2",
+   "gloss": "사건 e 는 광고 1회 (기간 내 분기별 횟수에 산입)"
+  },
+  {
+   "name": "광고규격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A15.P3",
+   "gloss": "광고 e 의 규격이 기준 c 에 맞다"
+  },
+  {
+   "name": "고지방법",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "인쇄물·시설물 등에 의한 고지방법 및 그 밖의 필요한 사항"
+  },
+  {
+   "name": "기간내모집",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "회원모집 또는 후원금 모금을 위하여"
+  },
+  {
+   "name": "3월초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A15.P2",
+   "gloss": "x 기간이 3월을 초과하다"
+  },
+  {
+   "name": "같은날발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A15.P4",
+   "gloss": "정기간행물 y 가 같은 날에 발행되다 (사건 a)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "정치자금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A31",
+   "gloss": "x 는 정치자금이다"
+  },
+  {
+   "name": "기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A31",
+   "gloss": "e 는 x 가 정치자금을 기부하는 사건이다"
+  },
+  {
+   "name": "외국인기부자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A31",
+   "gloss": "x 는 외국인이다"
+  },
+  {
+   "name": "국내외법인단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A31",
+   "gloss": "x 는 국내ㆍ외의 법인 또는 단체이다"
+  },
+  {
+   "name": "관련자금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A31",
+   "gloss": "자금 c 는 개체 y 와 관련된 자금이다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A118",
+   "gloss": "x 는 지방의회"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "예비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 예비"
+  },
+  {
+   "name": "유가증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A65",
+   "gloss": "x 는 유가증권"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "당비",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I3",
+   "params": [
+    "x"
+   ],
+   "def": "∃ p. 정당(p) ∧ 당원(x,p) ∧ 당헌당규부담(x,p)"
+  },
+  {
+   "name": "당원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A3.I3",
+   "gloss": "x 는 정당 p 의 당원"
+  },
+  {
+   "name": "당헌당규부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A3.I3",
+   "gloss": "x 가 정당 p 의 당헌·당규 등에 의하여 금전·유가증권·물건을 부담함"
+  },
+  {
+   "name": "후원금",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I4",
+   "params": [
+    "x"
+   ],
+   "def": "∃ h. 후원회(h) ∧ 기부대상(x,h) ∧ 법근거(x)"
+  },
+  {
+   "name": "기부대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A3.I4",
+   "gloss": "x 가 후원회 h 에 기부되는 대상"
+  },
+  {
+   "name": "법근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I4",
+   "gloss": "x 가 이 법의 규정에 의하여 기부됨"
+  },
+  {
+   "name": "기탁금",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I5",
+   "params": [
+    "x"
+   ],
+   "def": "∃ p c. 정당(p) ∧ 정치자금기부(x,p) ∧ 선관위기탁(x,c) ∧ 법근거(x)"
+  },
+  {
+   "name": "정치자금기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A3.I5",
+   "gloss": "x 가 정당 p 에 기부하고자 하는 정치자금"
+  },
+  {
+   "name": "선관위기탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A3.I5",
+   "gloss": "x 가 선거관리위원회 c 에 기탁됨"
+  },
+  {
+   "name": "보조금",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I6",
+   "params": [
+    "x"
+   ],
+   "def": "∃ p. 정당(p) ∧ 국가지급(x,p) ∧ 보호육성목적(x)"
+  },
+  {
+   "name": "국가지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A3.I6",
+   "gloss": "국가 x 가 정당 p 에 지급함"
+  },
+  {
+   "name": "보호육성목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I6",
+   "gloss": "정당의 보호·육성을 위함"
+  },
+  {
+   "name": "공직선거",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I8.S1",
+   "params": [
+    "x"
+   ],
+   "def": "선거(x) ∧ 공직선거법적용(x)"
+  },
+  {
+   "name": "선거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A2",
+   "gloss": "x 는 선거"
+  },
+  {
+   "name": "공직선거법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A2",
+   "gloss": "x 가 공직선거법 제2조의 적용범위에 속함"
+  },
+  {
+   "name": "선거구선관위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A49",
+   "gloss": "x 는 관할 선거구선거관리위원회"
+  },
+  {
+   "name": "등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001725.A49",
+   "gloss": "x 가 선관위 c 에 등록됨"
+  },
+  {
+   "name": "공직선거법등록근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A49",
+   "gloss": "공직선거법 제49조에 의한 등록"
+  },
+  {
+   "name": "공직선거예비후보자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I8.S3",
+   "params": [
+    "x"
+   ],
+   "def": "∃ c. 선거구선관위(c) ∧ 등록(x,c) ∧ 공직선거법예비등록근거(x)"
+  },
+  {
+   "name": "공직선거법예비등록근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A60_2",
+   "gloss": "공직선거법 제60조의2에 의한 예비후보자등록"
+  },
+  {
+   "name": "비례대표지방의회의원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I8.S4",
+   "gloss": "x 는 비례대표 시·도의회의원 또는 비례대표 자치구·시·군의회의원"
+  },
+  {
+   "name": "정당선거사무소",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I8.S5",
+   "params": [
+    "x"
+   ],
+   "def": "정당사무소(x) ∧ 공직선거법정당선거사무소근거(x)"
+  },
+  {
+   "name": "정당사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A61_2",
+   "gloss": "x 는 선거에 관한 정당의 사무소"
+  },
+  {
+   "name": "공직선거법정당선거사무소근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A61_2",
+   "gloss": "공직선거법 제61조의2에 의한 설치"
+  },
+  {
+   "name": "선거사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A63",
+   "gloss": "x 는 공직선거법 제63조에 의한 선거사무소"
+  },
+  {
+   "name": "선거연락소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A63",
+   "gloss": "x 는 공직선거법 제63조에 의한 선거연락소"
+  },
+  {
+   "name": "선거사무장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A63",
+   "gloss": "x 는 공직선거법 제63조에 의한 선거사무장"
+  },
+  {
+   "name": "선거연락소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A63",
+   "gloss": "x 는 공직선거법 제63조에 의한 선거연락소장"
+  },
+  {
+   "name": "선거비용",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I8.S8",
+   "params": [
+    "x"
+   ],
+   "def": "선거(x) ∧ 공직선거법비용근거(x)"
+  },
+  {
+   "name": "공직선거법비용근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A119",
+   "gloss": "공직선거법 제119조에 의한 선거비용"
+  },
+  {
+   "name": "선거비용제한액",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A3.I8.S9",
+   "params": [
+    "x"
+   ],
+   "def": "∃ c. 선거구선관위(c) ∧ 공고(c,x) ∧ 공직선거법제한액근거(x)"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001725.A122",
+   "gloss": "선관위 c 가 x 를 공고함"
+  },
+  {
+   "name": "공직선거법제한액근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001725.A122",
+   "gloss": "공직선거법 제122조에 의한 선거비용제한액"
+  },
+  {
+   "name": "정치활동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I1.S6",
+   "gloss": "x 는 정치활동"
+  },
+  {
+   "name": "정치활동비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I1.S7",
+   "gloss": "x 는 정치활동에 소요되는 비용"
+  },
+  {
+   "name": "제공",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001721.A3.I1.S6",
+   "gloss": "행위자 a 가 상대 b 에게 물건 x 를 정치활동 목적으로 제공함"
+  },
+  {
+   "name": "기부행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I2",
+   "gloss": "x 는 정치활동을 위한 정치자금 제공 행위"
+  },
+  {
+   "name": "기부로본다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I2",
+   "gloss": "x 를 기부로 간주함"
+  },
+  {
+   "name": "제3자비용부담",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I2",
+   "gloss": "제3자가 정치활동 비용을 부담·지출함"
+  },
+  {
+   "name": "무상대여등이익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I2",
+   "gloss": "금품·시설의 무상대여, 채무 면제·경감 등 이익 제공"
+  },
+  {
+   "name": "말하다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A3.I3",
+   "gloss": "정의 선언 (declaration)"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "국회의원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A41",
+   "gloss": "x 는 국회의원"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "중앙당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I1",
+   "gloss": "x 는 중앙당(중앙당창당준비위원회를 포함)"
+  },
+  {
+   "name": "지방의회의원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I2_2",
+   "gloss": "x 는 지방의회의원(당선인을 포함)"
+  },
+  {
+   "name": "대통령후보자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I2_3",
+   "gloss": "x 는 대통령선거의 후보자 및 예비후보자"
+  },
+  {
+   "name": "대통령선거경선후보자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I3",
+   "gloss": "x 는 정당의 대통령선거후보자 선출을 위한 당내경선후보자"
+  },
+  {
+   "name": "국회의원후보자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I4",
+   "gloss": "x 는 지역구 국회의원선거의 후보자 및 예비후보자"
+  },
+  {
+   "name": "당대표경선후보자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I5",
+   "gloss": "x 는 중앙당 대표자 및 최고 집행기관 구성원 선출을 위한 당내경선후보자"
+  },
+  {
+   "name": "지방의회의원후보자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I6",
+   "gloss": "x 는 지역구 지방의회의원선거의 후보자 및 예비후보자"
+  },
+  {
+   "name": "지방자치단체장후보자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I7",
+   "gloss": "x 는 지방자치단체의 장선거의 후보자 및 예비후보자"
+  },
+  {
+   "name": "후원회를둔국회의원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I4",
+   "gloss": "x 는 후원회를 둔 국회의원"
+  },
+  {
+   "name": "후원회를둔지방의회의원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A6.I6",
+   "gloss": "x 는 후원회를 둔 지방의회의원"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A6",
+   "gloss": "사건 e: x 가 후원회 y 를 지정"
+  },
+  {
+   "name": "두다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A6",
+   "gloss": "사건 e: x 가 후원회를 둠"
+  },
+  {
+   "name": "지정횟수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A6",
+   "gloss": "x 가 지정한 후원회 수 (각각 하나로 제한, 지정권자별 1개)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "변제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A460",
+   "gloss": "x 는 채무 y 의 변제"
+  },
+  {
+   "name": "정치활동경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A2",
+   "gloss": "x 는 정치활동을 위하여 소요되는 경비"
+  },
+  {
+   "name": "사적경비",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ u. 사적용도(u) ∧ 용도(x,u)",
+   "src": "L001721.A2.P3",
+   "gloss": "x 는 제2조③각호 용도로 사용하는 경비"
+  },
+  {
+   "name": "사적용도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A2.P3",
+   "gloss": "x 는 가계지원·개인채무변제·사적모임회비·개인여가비용 중 하나의 용도"
+  },
+  {
+   "name": "용도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A2.P3",
+   "gloss": "경비 x 가 용도 u 로 사용됨"
+  },
+  {
+   "name": "지출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A2",
+   "gloss": "사건 e 로 x 가 정치자금을 지출함"
+  },
+  {
+   "name": "부정용도",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부정한 용도",
+   "src": "L001721.A2.P3",
+   "gloss": "x 는 부정한 용도"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A2.P2",
+   "gloss": "사건 e 로 x 의 회계가 공개됨"
+  },
+  {
+   "name": "회계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A2.P2",
+   "gloss": "x 는 정치자금의 회계"
+  },
+  {
+   "name": "공명정대운용",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공명정대하게 운용",
+   "src": "L001721.A2.P2",
+   "gloss": "x 가 공명정대하게 운용됨"
+  },
+  {
+   "name": "의혹",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A2.P2",
+   "gloss": "x 는 국민의 의혹"
+  },
+  {
+   "name": "실명확인방법",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "실명이 확인되는 방법",
+   "src": "L001721.A2.P4",
+   "gloss": "x 는 수표·신용카드·예금계좌입금 등 실명 확인 방법"
+  },
+  {
+   "name": "고액기부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A2.P4",
+   "gloss": "x 는 1회 120만원 초과 기부"
+  },
+  {
+   "name": "고액지출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A2.P4",
+   "gloss": "x 는 제2조④각호 금액 초과 지출"
+  },
+  {
+   "name": "현금지출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A2.P4",
+   "gloss": "사건 e 가 현금으로 한 지출"
+  },
+  {
+   "name": "타인명의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A2.P5",
+   "gloss": "x 는 타인의 명의 또는 가명"
+  },
+  {
+   "name": "정치자금허용근거",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "이 법",
+   "what": "정치자금 기부·지출의 허용 근거 규정",
+   "src": "L001721.A2.P1"
+  },
+  {
+   "name": "공직후보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A2.P4",
+   "gloss": "x 는 공직선거의 후보자·예비후보자"
+  },
+  {
+   "name": "당비받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A4.P1",
+   "gloss": "정당 x 가 당원 y 로부터 당비 i 를 받을 수 있다 (허용)"
+  },
+  {
+   "name": "명의가명납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A4.P2",
+   "gloss": "당비 i 가 타인의 명의나 가명으로 납부된 것 (사건 k)"
+  },
+  {
+   "name": "국고귀속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A4.P2",
+   "gloss": "당비 i 가 국고에 귀속된다 (사건 k)"
+  },
+  {
+   "name": "회계책임자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A4.P2",
+   "gloss": "x 는 정당의 회계책임자"
+  },
+  {
+   "name": "국고귀속절차위임",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L001721.A4.P4",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "제3항의 국고귀속절차 그 밖에 필요한 사항"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "당비영수증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A5",
+   "gloss": "x 는 당비영수증 (당비 납부 사실을 증명하는 문서)"
+  },
+  {
+   "name": "원부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A5",
+   "gloss": "x 는 당비영수증의 원부 (보관용 기록)"
+  },
+  {
+   "name": "당비납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A5",
+   "gloss": "사건 e 는 당원 x 가 당비를 납부한 사건"
+  },
+  {
+   "name": "교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A5",
+   "gloss": "사건 e 는 당비영수증을 당원에게 교부하는 사건"
+  },
+  {
+   "name": "발행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A5",
+   "gloss": "사건 e 는 당비영수증을 발행하는 사건"
+  },
+  {
+   "name": "보관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A5",
+   "gloss": "사건 e 는 원부를 보관하는 사건"
+  },
+  {
+   "name": "1만원이하당비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A5.P2",
+   "gloss": "x 는 1회 1만원 이하의 당비납부"
+  },
+  {
+   "name": "등록취소또는해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A5.P2",
+   "gloss": "x 는 정당의 등록취소 또는 해산"
+  },
+  {
+   "name": "전자적발행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A5.P3",
+   "gloss": "사건 e 는 전자적 형태의 당비영수증을 인터넷으로 발행·교부하는 사건"
+  },
+  {
+   "name": "위조변조방지조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A5.P3",
+   "gloss": "사건 e 는 개체 x 에 대해 위조·변조를 방지하는 기술적 조치를 하는 사건"
+  },
+  {
+   "name": "중앙선거관리위원회규칙",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A5.P4",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "당비영수증의 서식 그 밖에 필요한 사항"
+  },
+  {
+   "name": "사무소설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A9.P1",
+   "gloss": "x 는 후원회가 사무소와 연락소를 설치할 수 있는 주체"
+  },
+  {
+   "name": "중앙당후원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A9.P1.I1",
+   "gloss": "x 는 중앙당후원회"
+  },
+  {
+   "name": "유급사무직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A9.P2",
+   "gloss": "x 는 후원회 사무소·연락소에 두는 유급사무직원"
+  },
+  {
+   "name": "초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A9.P2",
+   "gloss": "x 의 수가 기준 수 y 를 넘는다"
+  },
+  {
+   "name": "국회의원지역사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A9.P3",
+   "gloss": "x 는 국회의원이 지역에 두는 사무소"
+  },
+  {
+   "name": "후원인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A10.P1",
+   "gloss": "x 는 후원인 (회원 및 회원이 아닌 자)"
+  },
+  {
+   "name": "차입금등금품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A10.P1",
+   "gloss": "x 는 후원회가 모금한 후원금 외의 차입금 등 금품"
+  },
+  {
+   "name": "등록완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A7",
+   "gloss": "x 는 제7조에 따라 등록을 마친 후원회"
+  },
+  {
+   "name": "모금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A10.P1",
+   "gloss": "사건 e: 후원회 x 가 후원금을 모금함"
+  },
+  {
+   "name": "공제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A10.P2",
+   "gloss": "사건 e: 모금 경비를 공제함"
+  },
+  {
+   "name": "모금경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A10.P2",
+   "gloss": "x 는 모금에 직접 소요된 경비"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L001721.A10.P2",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이"
+  },
+  {
+   "name": "직접기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A10.P3",
+   "gloss": "사건 e: 후원인 x 가 후원회지정권자에게 직접 후원금을 기부함"
+  },
+  {
+   "name": "정치활동비용등가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A10.P3",
+   "gloss": "x 는 정치활동 비용 부담·지출, 금품·시설 무상대여, 채무 면제·경감 등 기부 방법"
+  },
+  {
+   "name": "전달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A10.P3",
+   "gloss": "사건 e: 기부받은 후원금과 인적사항을 회계책임자에게 전달함"
+  },
+  {
+   "name": "기부받은것으로본다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A10.P3",
+   "gloss": "x 는 후원회가 기부받은 것으로 간주되는 후원금"
+  },
+  {
+   "name": "자격상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A10.P3",
+   "gloss": "사건 e: 후원회지정권자가 후원회를 둘 수 있는 자격을 잃음"
+  },
+  {
+   "name": "기부된금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "c 는 사건 e 로 기부된 금액"
+  },
+  {
+   "name": "연간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "e 는 연간 기간 a 에 속하는 사건"
+  },
+  {
+   "name": "익명기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "e 는 익명으로 이루어진 기부 사건"
+  },
+  {
+   "name": "익명기부한도내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "e 의 금액이 제3항 한도(1회 10만원, 연간 120만원) 이내"
+  },
+  {
+   "name": "타인명의가명기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "e 는 타인 명의 또는 가명으로 이루어진 기부 사건"
+  },
+  {
+   "name": "회원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "x 는 후원회 b 의 회원"
+  },
+  {
+   "name": "기부가액이상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "e 의 금액이 1만원 이상이거나 그에 상당하는 가액 이상"
+  },
+  {
+   "name": "기부방법사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "x 는 기부방법 그 밖에 필요한 사항"
+  },
+  {
+   "name": "후원금한도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A11",
+   "gloss": "e 의 금액이 2천만원 이하"
+  },
+  {
+   "name": "연간모금한도액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A12.P1",
+   "gloss": "x 는 후원회의 연간 모금 한도액 금액"
+  },
+  {
+   "name": "연간기부한도액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A12.P2",
+   "gloss": "x 는 후원회의 연간 기부 한도액 금액"
+  },
+  {
+   "name": "이월",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A12.P3",
+   "gloss": "사건 e 에서 후원금 x 가 다음 연도로 이월된다"
+  },
+  {
+   "name": "신규후원회설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A12.P4",
+   "gloss": "사건 e 에서 후원회지정권자 x 가 같은 종류의 새로운 후원회 y 를 둔다"
+  },
+  {
+   "name": "전년도모금초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A12.P1",
+   "gloss": "x 는 전년도 연간 모금한도액을 초과하여 모금한 금액"
+  },
+  {
+   "name": "연간기부초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A12.P3",
+   "gloss": "x 는 후원회가 모금한 후원금이 연간 기부한도액을 초과한 상태"
+  },
+  {
+   "name": "부득이기부불가",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001721.A12.P2",
+   "phrase": "부득이하게 해당 연도에 기부하지 못한",
+   "gloss": "주체 x 가 해당 연도에 후원회지정권자에게 기부하지 못한 사정"
+  },
+  {
+   "name": "신용카드등모금초과",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001721.A12.P1",
+   "phrase": "부득이하게 연간 모금한도액을 초과하게 된",
+   "gloss": "신용카드·예금계좌·전화·인터넷전자결제 등에 의한 모금으로 한도액을 부득이하게 초과한 사정"
+  },
+  {
+   "name": "회계보고기한",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001721.A12.P2",
+   "see": "L001721.A40",
+   "gloss": "사건 e 가 회계보고(제40조) 를 하는 시점 또는 그 이전"
+  },
+  {
+   "name": "중앙당후원회금액",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001721.A12.P1.I1",
+   "gloss": "중앙당후원회 연간 모금한도 50억원"
+  },
+  {
+   "name": "공직선거연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A13.P1",
+   "gloss": "연도 y 는 공직선거가 있는 연도"
+  },
+  {
+   "name": "모금기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A13.P1",
+   "gloss": "x 가 금액 y 를 모금ㆍ기부한다"
+  },
+  {
+   "name": "지역구국회의원후원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A13.P1.I1",
+   "gloss": "x 는 지역구국회의원후원회"
+  },
+  {
+   "name": "대통령선거후보선출정당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A13.P1.I1",
+   "gloss": "정당 p 가 대통령선거 후보자를 선출했다"
+  },
+  {
+   "name": "국회의원선거후보추천정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A13.P1.I2",
+   "gloss": "정당 p 가 임기만료 국회의원선거 후보자를 추천했다"
+  },
+  {
+   "name": "지역구등록후원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A13.P1.I2",
+   "gloss": "x 는 지역구에 후보자로 등록한 국회의원후원회"
+  },
+  {
+   "name": "동시지방선거후보추천정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A13.P1.I3",
+   "gloss": "정당 p 가 임기만료 동시지방선거 후보자를 추천했다"
+  },
+  {
+   "name": "지방의회의원후원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A13.P1.I3",
+   "gloss": "x 는 지방의회의원후원회"
+  },
+  {
+   "name": "같은연도공직선거2이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A13.P1",
+   "gloss": "연도 y 에 2 이상의 공직선거가 있다"
+  },
+  {
+   "name": "선거일연도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A13.P2",
+   "gloss": "선거 e 의 선거일이 연도 y 에 속한다"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "정치자금영수증",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001721.A14.P1",
+   "gloss": "x 는 정치자금영수증"
+  },
+  {
+   "name": "후원회위임자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A16.P1",
+   "gloss": "x 는 후원회로부터 위임을 받은 자"
+  },
+  {
+   "name": "교환모금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A16.P1",
+   "gloss": "정치자금영수증을 후원금과 교환하는 방법의 모금 사건 e 에서 상대 개체 y"
+  },
+  {
+   "name": "인계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A16.P2",
+   "gloss": "e 는 원부와 후원인 정보·후원금을 넘겨주는 행위"
+  },
+  {
+   "name": "정치자금영수증원부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A16.P2",
+   "gloss": "x 는 정치자금영수증 원부"
+  },
+  {
+   "name": "후원인정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A16.P2",
+   "gloss": "c 는 후원인 y 의 성명·생년월일·주소·전화번호 중 하나"
+  },
+  {
+   "name": "모금완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A16.P2",
+   "gloss": "e 는 후원회위임자가 후원금을 모금한 사건"
+  },
+  {
+   "name": "위임절차와방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "정치자금영수증과의 교환에 의한 모금의 위임절차와 방법 그 밖에 필요한 사항",
+   "src": "L001721.A16.P3"
+  },
+  {
+   "name": "30일이내",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "30일 이내에",
+   "gloss": "사건 a 로부터 사건 e 까지 30일 이내"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "사실안날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A18",
+   "gloss": "행위자 a 가 사건 k 에 관해 사실을 안 날 (시점 a)"
+  },
+  {
+   "name": "기부받은후원금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A18",
+   "gloss": "x 가 y 로부터 기부받은 후원금"
+  },
+  {
+   "name": "불법후원금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A18",
+   "gloss": "c 는 이 법 또는 다른 법률에 위반되는 청탁 또는 불법의 후원금"
+  },
+  {
+   "name": "연락처알지못함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A18",
+   "gloss": "행위자 x 가 후원인 y 의 주소 등 연락처를 알지 못함"
+  },
+  {
+   "name": "반환불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A18",
+   "gloss": "후원금 c 를 후원인 y 에게 반환할 수 없음"
+  },
+  {
+   "name": "수령거절",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A18",
+   "gloss": "후원인 y 가 후원금 c 의 수령을 거절함"
+  },
+  {
+   "name": "영수증교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A18",
+   "gloss": "정치자금영수증 e 를 교부함"
+  },
+  {
+   "name": "영수증회수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A18",
+   "gloss": "정치자금영수증 e 를 회수함"
+  },
+  {
+   "name": "반환기한",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001721.A18",
+   "phrase": "사실을 안 날부터 30일 이내",
+   "gloss": "사건 a 로부터 30일 이내에 반환 사건 e"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "선의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 사실 y 를 알지 못한다 (선의)"
+  },
+  {
+   "name": "결의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A368",
+   "gloss": "x 는 회의체 y 의 결의"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P3",
+   "gloss": "사건 e 는 사실 c 의 관할 선거관리위원회 신고"
+  },
+  {
+   "name": "말소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P4",
+   "gloss": "x 는 후원회 등록의 말소"
+  },
+  {
+   "name": "해산일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P4",
+   "gloss": "사건 e 의 기준 해산 시점 (후원회 x)"
+  },
+  {
+   "name": "해산신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P4",
+   "gloss": "사건 e 는 후원회의 해산신고"
+  },
+  {
+   "name": "존속결의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P1",
+   "gloss": "사건 e 는 대의기관·수임기관의 존속결의"
+  },
+  {
+   "name": "변경등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P2",
+   "gloss": "x 는 제7조제4항에 따른 변경등록"
+  },
+  {
+   "name": "승계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P2",
+   "gloss": "사건 e 는 후원회의 권리·의무 승계"
+  },
+  {
+   "name": "국회의원후보자후원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P2",
+   "gloss": "x 는 국회의원후보자후원회"
+  },
+  {
+   "name": "지방의회의원후보자후원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P2",
+   "gloss": "x 는 지방의회의원후보자후원회"
+  },
+  {
+   "name": "대표자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P2",
+   "gloss": "x 는 후원회 y 의 대표자"
+  },
+  {
+   "name": "신분상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P3",
+   "gloss": "x 는 신분 상실"
+  },
+  {
+   "name": "임기만료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P3",
+   "gloss": "x 는 임기 만료"
+  },
+  {
+   "name": "관할선관위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P3",
+   "gloss": "x 는 사건 관할 선거관리위원회 (y 관련)"
+  },
+  {
+   "name": "사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P3",
+   "gloss": "x 는 신고 대상 사실 (해산 사실)"
+  },
+  {
+   "name": "경선종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P3",
+   "gloss": "x 는 경선의 종료"
+  },
+  {
+   "name": "해산신고기한도과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P4",
+   "gloss": "후원회 x 가 해산일 e 로부터 14일 이내 해산신고를 하지 아니함"
+  },
+  {
+   "name": "중앙당창당준비위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P1",
+   "gloss": "x 는 중앙당창당준비위원회"
+  },
+  {
+   "name": "당선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P1",
+   "gloss": "x 는 당선"
+  },
+  {
+   "name": "지정철회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P1",
+   "gloss": "x 는 후원회 지정 철회"
+  },
+  {
+   "name": "정관해산사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P1",
+   "gloss": "정관 등에 정한 해산사유 e 가 후원회 x 에 발생"
+  },
+  {
+   "name": "등록말소가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P4",
+   "gloss": "관할 선관위 x 가 후원회 y 의 등록을 말소할 수 있다"
+  },
+  {
+   "name": "등록후보자변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A19.P1",
+   "gloss": "예비후보자 등록 후보자 전환 (deeming 대상)"
+  },
+  {
+   "name": "14일이내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "14일 이내",
+   "src": "L001721.A19.P2"
+  },
+  {
+   "name": "지체없이기한",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "14일 이내",
+   "src": "L001721.A19.P3"
+  },
+  {
+   "name": "제7조제4항변경등록의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A19.P2",
+   "gloss": "x 는 제7조제4항 변경등록 의무"
+  },
+  {
+   "name": "합병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A174",
+   "gloss": "x 는 회사의 합병"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "신설합당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P1",
+   "gloss": "c 는 정당 x 가 정당법 제19조에 따라 y 와 신설합당하는 사건"
+  },
+  {
+   "name": "흡수합당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P1",
+   "gloss": "c 는 정당 x 가 정당법 제19조에 따라 y 에 흡수합당되는 사건"
+  },
+  {
+   "name": "합병결의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P1",
+   "gloss": "e 는 후원회들의 합동회의 합병결의 사건"
+  },
+  {
+   "name": "존속후원회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P1",
+   "gloss": "y 는 사건 e 로 흡수 또는 신설 정당의 후원회로 존속하는 후원회 x"
+  },
+  {
+   "name": "변경등록신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P1",
+   "gloss": "e 는 후원회 x 가 제7조제4항에 따라 하는 변경등록신청 사건"
+  },
+  {
+   "name": "합병신설존속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P2",
+   "gloss": "y 는 합병으로 신설 또는 존속하는 후원회 x"
+  },
+  {
+   "name": "합병전후원회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P2",
+   "gloss": "y 는 합병 전 후원회 x"
+  },
+  {
+   "name": "권리의무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P2",
+   "gloss": "x 는 후원회 y 의 권리·의무 (승계 대상)"
+  },
+  {
+   "name": "모금기부한도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A20.P3",
+   "gloss": "x 는 존속후원회 y 의 모금·기부 한도액 및 그 밖의 필요 사항"
+  },
+  {
+   "name": "중앙선관위규칙",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A20.P3",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "존속후원회의 모금·기부 한도액 및 그 밖에 필요한 사항"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "기탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A22",
+   "gloss": "x 가 사건 e 로 기탁금을 기탁한다 (기탁 행위 자체는 행위자/대상 역할로 표현)"
+  },
+  {
+   "name": "사립학교교원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A22",
+   "gloss": "x 는 사립학교 교원"
+  },
+  {
+   "name": "각급선거관리위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A22",
+   "gloss": "x 는 읍ㆍ면ㆍ동선거관리위원회를 제외한 선거관리위원회"
+  },
+  {
+   "name": "인적사항밝힘",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A22",
+   "gloss": "x 가 타인의 명의나 가명 또는 성명 등 인적 사항을 밝히지 아니한 상태로 기탁함"
+  },
+  {
+   "name": "공개면제조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A22",
+   "gloss": "기탁자의 성명 등 인적 사항을 공개하지 아니할 것을 조건으로 함"
+  },
+  {
+   "name": "기탁절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A22",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "기탁절차 그 밖에 필요한 사항"
+  },
+  {
+   "name": "1인기탁한도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A22",
+   "gloss": "x 가 사건 e 에서 기탁할 수 있는 금액 한도 (1회 1만원 이상, 연간 1억원 또는 전년도 소득 100분의 5 중 다액 이하)"
+  },
+  {
+   "name": "국고보조금배분율",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A23.P1",
+   "gloss": "x 는 제27조에 따른 국고보조금 배분율"
+  },
+  {
+   "name": "배분지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A23.P1",
+   "gloss": "사건 e 에서 기탁금 c 를 배분·지급함 (경비 공제 후)"
+  },
+  {
+   "name": "인적사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A22.P3",
+   "gloss": "x 는 기탁자의 성명 등 인적 사항"
+  },
+  {
+   "name": "고액기탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A23.P2",
+   "gloss": "기탁자 y 가 1회 300만원을 초과하여 기탁함"
+  },
+  {
+   "name": "공개불요조건기탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A23.P2",
+   "gloss": "기탁자 y 가 인적사항 비공개를 조건으로 기탁함 (제22조제3항 후단)"
+  },
+  {
+   "name": "지급절차사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A23.P3",
+   "gloss": "x 는 기탁금의 지급시기 및 절차 그 밖에 필요한 사항"
+  },
+  {
+   "name": "중앙선관위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A23.P1",
+   "gloss": "x 는 중앙선거관리위원회"
+  },
+  {
+   "name": "위반기탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A24.P1",
+   "gloss": "x 는 제22조 제2항·제3항을 위반하여 기탁된 기탁금"
+  },
+  {
+   "name": "배분지급대상정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A24.P2",
+   "gloss": "x 는 제23조에 따라 배분ㆍ지급받을 정당"
+  },
+  {
+   "name": "선거권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A24",
+   "gloss": "x 는 선거권"
+  },
+  {
+   "name": "여성추천보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26.P1",
+   "gloss": "x 는 여성추천보조금"
+  },
+  {
+   "name": "계상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A26.P1",
+   "gloss": "c 는 연도 예산에 계상된 금액 x"
+  },
+  {
+   "name": "여성후보자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26.P2",
+   "gloss": "x 는 여성후보자"
+  },
+  {
+   "name": "추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A26.P2",
+   "gloss": "정당 x 가 선거 e 에서 후보자 y 를 추천한다"
+  },
+  {
+   "name": "최소액초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A26.P2.I2",
+   "gloss": "보조금 x 가 최소액 y 를 초과한다"
+  },
+  {
+   "name": "지역구총수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26.P2.I1",
+   "gloss": "x 는 전국지역구총수 기준 비율 산정 대상"
+  },
+  {
+   "name": "예산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26.P1",
+   "gloss": "x 는 연도 예산"
+  },
+  {
+   "name": "선거권자총수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26.P1",
+   "gloss": "x 는 최근 국회의원선거 선거권자 총수"
+  },
+  {
+   "name": "후보자등록마감일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26.P3",
+   "gloss": "x 는 후보자등록마감일"
+  },
+  {
+   "name": "보조금지급권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721",
+   "gloss": "x 는 이 법에 따라 정당이 보조금을 지급받을 권리"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721",
+   "gloss": "사건 e 는 권리 x 의 양도"
+  },
+  {
+   "name": "압류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721",
+   "gloss": "사건 e 는 권리 x 에 대한 압류"
+  },
+  {
+   "name": "담보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721",
+   "gloss": "사건 e 는 권리 x 를 담보로 제공함"
+  },
+  {
+   "name": "보조금지급받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A30",
+   "gloss": "x 는 개체 i 인 보조금을 지급받았다"
+  },
+  {
+   "name": "정책연구소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A30",
+   "gloss": "x 는 정책연구소"
+  },
+  {
+   "name": "소멸",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001721.A30",
+   "phrase": "소멸"
+  },
+  {
+   "name": "지출내역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A30",
+   "gloss": "x 는 보조금 지출내역"
+  },
+  {
+   "name": "잔액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A30",
+   "gloss": "c 는 사건 k 에 따른 보조금 잔액"
+  },
+  {
+   "name": "강제징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A30",
+   "gloss": "사건 e 로 미반환 보조금이 강제징수됨"
+  },
+  {
+   "name": "미반환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A30",
+   "gloss": "정당 x 가 보조금 i 를 반환하지 아니함"
+  },
+  {
+   "name": "등록취소",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001721.A30",
+   "see": "정당등록 취소"
+  },
+  {
+   "name": "중앙선거관리위원회규칙사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A30.P4",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "보조금 잔액의 반환 그 밖에 필요한 사항"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "알선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A33",
+   "gloss": "사건 e 로 개체 c 를 기부로 알선한다 (c 는 기부 내용)"
+  },
+  {
+   "name": "업무관계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A33",
+   "gloss": "x 와 y 사이에 업무 관계가 있다"
+  },
+  {
+   "name": "고용관계",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001721.A33",
+   "see": "민법 L001706.A655",
+   "gloss": "x 와 y 사이에 고용 관계가 있다"
+  },
+  {
+   "name": "의사억압",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001721.A33",
+   "phrase": "부당하게 타인의 의사를 억압하는 방법",
+   "gloss": "사건 e 가 상대 y 의 의사를 부당하게 억압하는 방법이다"
+  },
+  {
+   "name": "정치자금수입지출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A39",
+   "gloss": "사건 e 는 개체 i 의 정치자금 수입 또는 지출"
+  },
+  {
+   "name": "증빙서류구비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A39",
+   "gloss": "x 가 사건 e 에 대해 영수증 그 밖의 증빙서류를 구비함"
+  },
+  {
+   "name": "중앙선거관리위원회규칙정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A39",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "증빙서류 구비 의무의 예외가 되는 경우"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "회계보고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A40.P1",
+   "gloss": "x 는 회계보고 행위"
+  },
+  {
+   "name": "정당의중앙당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "x 는 정당의 중앙당"
+  },
+  {
+   "name": "대의기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "x 는 대의기관 또는 그 수임기관"
+  },
+  {
+   "name": "예산결산위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "x 는 예산결산위원회"
+  },
+  {
+   "name": "심사의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "사건 e 는 대상 개체 y 에 대한 심사ㆍ의결 행위"
+  },
+  {
+   "name": "자체감사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "x 는 자체 감사기관"
+  },
+  {
+   "name": "감사의견서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "x 는 감사의견서"
+  },
+  {
+   "name": "의결서사본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "x 는 의결서 사본"
+  },
+  {
+   "name": "공인회계사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A41.P2",
+   "gloss": "x 는 공인회계사"
+  },
+  {
+   "name": "첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "사건 e 는 대상 개체 y 를 서류에 첨부하는 행위"
+  },
+  {
+   "name": "회계보고하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A41.P1",
+   "gloss": "x 가 회계보고 c 를 하는 상태"
+  },
+  {
+   "name": "성실감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A41.P2",
+   "gloss": "사건 e 는 x 가 성실하게 감사하는 행위"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "범인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A151",
+   "gloss": "x 는 범죄 y 의 범인"
+  },
+  {
+   "name": "현행범인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A211",
+   "gloss": "x 는 범죄를 실행 중이거나 실행 직후인 자"
+  },
+  {
+   "name": "위반행위자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51",
+   "gloss": "x 는 제51조 각 호의 위반행위를 한 자"
+  },
+  {
+   "name": "당비영수증발행교부해태",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A51.P1.I1",
+   "gloss": "x 가 사건 e 로 당비영수증 또는 정치자금영수증의 발행·교부를 해태함"
+  },
+  {
+   "name": "유급사무직원초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P1.I2",
+   "gloss": "x 가 후원회 사무소의 유급사무직원을 법정 수 초과하여 둠"
+  },
+  {
+   "name": "동행요구불응",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P1.I3",
+   "gloss": "x 가 현행범인 또는 준현행범인으로서 동행요구에 응하지 아니함"
+  },
+  {
+   "name": "인계인수지체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P2.I1",
+   "gloss": "x 가 회계책임자 변경 시 인계·인수를 지체함"
+  },
+  {
+   "name": "지출결의서미비지출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P2.I2",
+   "gloss": "x 가 지출결의서·구입지급품의서에 의하지 않고 정치자금을 지출함"
+  },
+  {
+   "name": "신고보고신청해태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I1",
+   "gloss": "x 가 열거된 규정상 신고·보고·신청을 해태함"
+  },
+  {
+   "name": "등록신청허위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I2",
+   "gloss": "x 가 후원회 등록·변경등록신청을 허위로 함"
+  },
+  {
+   "name": "회원자격위반가입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I3",
+   "gloss": "x 가 회원이 될 수 없는 자를 후원회 회원으로 가입하게 하거나 가입함"
+  },
+  {
+   "name": "사용실태보고해태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I4",
+   "gloss": "x 가 정치자금영수증 사용실태 보고 또는 반납을 하지 아니함"
+  },
+  {
+   "name": "잔여재산인계해태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I5",
+   "gloss": "x 가 잔여재산·반환기탁금·보전비용의 인계의무를 해태함"
+  },
+  {
+   "name": "회계책임자위반선임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I6",
+   "gloss": "x 가 2 이상 회계책임자 금지 규정을 위반하여 회계책임자가 됨"
+  },
+  {
+   "name": "회계구분경리위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I7",
+   "gloss": "x 가 보조금·선거비용 등을 구분하여 경리하지 아니함"
+  },
+  {
+   "name": "회계보고첨부서류누락",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I8",
+   "gloss": "x 가 회계보고에 필수 첨부서류를 첨부하지 아니함"
+  },
+  {
+   "name": "출석요구불응",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P3.I9",
+   "gloss": "x 가 선거관리위원회의 출석요구에 응하지 아니함"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A51.P4",
+   "gloss": "관할 선거관리위원회가 사건 e 로 위반자 y 에게 과태료를 부과함"
+  },
+  {
+   "name": "세무서위탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P4",
+   "gloss": "납부기한 경과 시 관할 세무서장에게 위탁함"
+  },
+  {
+   "name": "국세체납처분징수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P4",
+   "gloss": "관할 세무서장이 국세체납처분의 예에 따라 과태료를 징수함"
+  },
+  {
+   "name": "보조금공제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A51.P4",
+   "gloss": "정당 과태료를 당해 정당에 배분·지급될 보조금에서 공제할 수 있음"
+  },
+  {
+   "name": "기탁금보전금공제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A51.P4",
+   "gloss": "후보자 과태료를 기탁금·선거비용 보전금에서 공제할 수 있음"
+  },
+  {
+   "name": "과태료처분대상정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A51.P4",
+   "gloss": "x 는 과태료 처분대상자인 정당"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "고소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A223",
+   "gloss": "x 는 고소 (피해자 등의 범죄사실 신고와 소추 요구)"
+  },
+  {
+   "name": "고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A234",
+   "gloss": "x 는 고발"
+  },
+  {
+   "name": "정치자금범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A53.P1",
+   "gloss": "x 는 제8장에 해당하는 정치자금범죄"
+  },
+  {
+   "name": "신고자등",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ c. 정치자금범죄(c) ∧ 신고등(x,c)",
+   "src": "L001721.A53.P1",
+   "gloss": "x 는 정치자금범죄에 관한 신고·진정·고소·고발·제보·검거 등을 한 자"
+  },
+  {
+   "name": "신고등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A53.P1",
+   "gloss": "x 가 범죄 c 에 관해 신고·진정·고소·고발·진술·증언·자료제출·제보·검거활동을 함"
+  },
+  {
+   "name": "피해우려",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "피해를 입거나 입을 우려가 있다고 인정할 만한 상당한 이유가 있는 경우",
+   "src": "L001721.A53.P1",
+   "gloss": "x 가 신고등과 관련하여 피해를 입거나 입을 우려가 상당한 이유로 인정됨"
+  },
+  {
+   "name": "보호대상",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "신고자등(x) ∧ ∃ c. 피해우려(x,c)",
+   "src": "L001721.A53.P1",
+   "gloss": "x 는 제1항에 의하여 보호되는 정치자금범죄 신고자등"
+  },
+  {
+   "name": "신고자등여부알림",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A53.P2",
+   "gloss": "사건 e 가 x 의 신고자등 여부 또는 인적사항을 알림·공개·보도하는 행위"
+  },
+  {
+   "name": "특정범죄신고자등보호법규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L002009.A5 L002009.A7 L002009.A9 L002009.A12 L002009.A16",
+   "gloss": "준용 대상 규정 묶음"
+  },
+  {
+   "name": "수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 수사기관 (검사·사법경찰관리)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "포상금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P1",
+   "gloss": "x 가 사건 e 로 신고자 y 에게 포상금을 지급함"
+  },
+  {
+   "name": "인지전신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P1",
+   "gloss": "신고 y 가 선거관리위원회 또는 수사기관의 인지 이전에 이루어짐"
+  },
+  {
+   "name": "고지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P2",
+   "gloss": "x 가 신고자 y 에게 반환할 금액을 고지하는 사건 e"
+  },
+  {
+   "name": "거짓신고발견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A54.P2",
+   "gloss": "담합 등 거짓의 방법으로 한 신고 사실이 발견됨"
+  },
+  {
+   "name": "반환금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P2",
+   "gloss": "금액 c 는 신고자 y 가 반환할 금액"
+  },
+  {
+   "name": "납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P2",
+   "gloss": "신고자 x 가 기관 y 에 금액을 납부하는 사건 e"
+  },
+  {
+   "name": "고지수령일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P2",
+   "gloss": "사건 e 가 고지를 받은 날"
+  },
+  {
+   "name": "위탁징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P3",
+   "gloss": "x 가 세무서장 y 에게 징수를 위탁하는 사건 e"
+  },
+  {
+   "name": "미납",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A54.P3",
+   "gloss": "신고자가 납부기한까지 반환할 금액을 납부하지 아니함"
+  },
+  {
+   "name": "주소지관할세무서장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P3",
+   "gloss": "y 는 신고자 x 의 주소지를 관할하는 세무서장"
+  },
+  {
+   "name": "체납징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P3",
+   "gloss": "세무서장 x 가 국세 체납처분의 예에 따라 금액을 징수함"
+  },
+  {
+   "name": "귀속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P4",
+   "gloss": "금액 c 가 국가 y 에 귀속됨"
+  },
+  {
+   "name": "납부또는징수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A54.P4",
+   "gloss": "금액이 납부되거나 징수됨"
+  },
+  {
+   "name": "세무서장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001721.A54.P3",
+   "gloss": "x 는 세무서장"
+  },
+  {
+   "name": "신고자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001721.A54.P2",
+   "gloss": "x 는 신고자"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A54.P2",
+   "gloss": "사건 e 가 기한 d 이내에 이루어짐"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "피고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소송 y 의 피고"
+  },
+  {
+   "name": "기일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A165",
+   "gloss": "x 는 기일"
+  },
+  {
+   "name": "송달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A174",
+   "gloss": "x 는 송달"
+  },
+  {
+   "name": "공시송달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A194",
+   "gloss": "x 는 공시송달"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "피고인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A15",
+   "gloss": "x 는 사건 y 의 피고인"
+  },
+  {
+   "name": "변호인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A30",
+   "gloss": "x 는 피의자·피고인 y 의 변호인"
+  },
+  {
+   "name": "공판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 공판"
+  },
+  {
+   "name": "공판기일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A267",
+   "gloss": "x 는 공판기일"
+  },
+  {
+   "name": "소환받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A55.P1",
+   "gloss": "x 가 공시송달에 의하지 아니한 적법한 소환을 받음"
+  },
+  {
+   "name": "출석함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A55.P1",
+   "gloss": "x 가 기일 y 에 출석함"
+  },
+  {
+   "name": "정치자금범죄재판",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A55.P1",
+   "gloss": "사건 y 가 정치자금범죄에 관한 재판임"
+  },
+  {
+   "name": "재정기일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A55.P1",
+   "gloss": "기일 y 를 다시 정함(사건 y 의)"
+  },
+  {
+   "name": "정당한사유없이불출석",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "정당한 사유 없이",
+   "src": "L001721.A55.P2"
+  },
+  {
+   "name": "공판절차진행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A55.P2",
+   "gloss": "사건 y 의 공판절차를 진행함"
+  },
+  {
+   "name": "검사의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A55.P3",
+   "gloss": "법원이 출석한 검사 y 의 의견을 들음"
+  },
+  {
+   "name": "변호인의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A55.P3",
+   "gloss": "법원이 출석한 변호인 y 의 의견을 들음"
+  },
+  {
+   "name": "판결선고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A55.P4",
+   "gloss": "법원이 사건 y 에 판결을 선고함"
+  },
+  {
+   "name": "변호인존재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A55.P4",
+   "gloss": "피고인에게 변호인 x 가 있음"
+  },
+  {
+   "name": "신속통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A55.P4",
+   "gloss": "x 가 사건 y 의 판결 선고 사실을 전화 등 신속한 방법으로 통지받음"
+  },
+  {
+   "name": "판결서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A208",
+   "gloss": "x 는 판결 y 의 판결서"
+  },
+  {
+   "name": "확정판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A216",
+   "gloss": "x 는 확정된 판결"
+  },
+  {
+   "name": "재판장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A135",
+   "gloss": "x 는 재판부 y 의 재판장"
+  },
+  {
+   "name": "기소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A56.P1",
+   "gloss": "사건 e 에서 검사 x 가 피고인 y 를 기소한다"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A56.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 통지한다"
+  },
+  {
+   "name": "송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A56.P2",
+   "gloss": "사건 e 에서 x 가 y 를 보낸다"
+  },
+  {
+   "name": "등본",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A56.P2",
+   "gloss": "판결서 등본 c 가 판결 k 의 등본이다"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "유죄판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A321",
+   "gloss": "x 는 유죄판결 (형의 선고·면제·선고유예)"
+  },
+  {
+   "name": "정치자금부정수수죄",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001721.A45",
+   "see": "L001721.A45",
+   "gloss": "x 는 정치자금법 제45조의 죄"
+  },
+  {
+   "name": "공직선거법범죄",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001725.A266",
+   "see": "L001725.A266",
+   "gloss": "x 는 공직선거법 제266조제1항이 정한 죄"
+  },
+  {
+   "name": "집행받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A57",
+   "gloss": "x 는 형의 집행을 받는 것"
+  },
+  {
+   "name": "확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A57",
+   "gloss": "x 는 판결·형이 확정된 것"
+  },
+  {
+   "name": "집행종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A57",
+   "gloss": "x 는 형의 집행이 종료된 것"
+  },
+  {
+   "name": "공무담임제한직",
+   "arity": 2,
+   "kind": "def",
+   "src": "L001725.A266",
+   "params": [
+    "x",
+    "p"
+   ],
+   "def": "∃ y. 공직선거법범죄(y) ∧ 제한대상(x,p)",
+   "gloss": "x 가 p 직에 취임·임용될 수 없음"
+  },
+  {
+   "name": "제한대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001725.A266",
+   "gloss": "x 는 p 직의 취임·임용이 제한되는 자"
+  },
+  {
+   "name": "반환보전비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A58.P1",
+   "gloss": "x 는 공직선거 후보자가 기탁금 반환이나 선거비용 보전으로 돌려받은 비용(자기 재산 지출분 공제 후 잔액)"
+  },
+  {
+   "name": "후보자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A58.P1",
+   "gloss": "x 는 공직선거의 후보자"
+  },
+  {
+   "name": "정당추천후보자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A58.P1",
+   "gloss": "x 는 정당이 추천한 후보자"
+  },
+  {
+   "name": "무소속후보자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A58.P1",
+   "gloss": "x 는 정당 추천을 받지 않은 후보자"
+  },
+  {
+   "name": "인계기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A58.P1",
+   "gloss": "사건 e 가 보전받은 날로부터 20일 이내임을 나타내는 기한"
+  },
+  {
+   "name": "당선인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A58.P2",
+   "gloss": "x 는 국회의원선거 또는 지방의회의원선거의 당선인"
+  },
+  {
+   "name": "정치자금사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A58.P2",
+   "gloss": "e 는 개체 y 를 정치자금으로 쓰는 행위"
+  },
+  {
+   "name": "예금계좌입금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A58.P2",
+   "gloss": "e 는 금액 y 를 제34조제4항제1호 예금계좌에 넣는 행위"
+  },
+  {
+   "name": "인계불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A58.P4",
+   "gloss": "x 가 금액 y 를 인계기한 이내에 소속 정당 등에 인계하지 않음"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A58.P3",
+   "gloss": "e 는 사건 y 를 관할 선거관리위원회에 규칙이 정하는 방식으로 알리는 행위"
+  },
+  {
+   "name": "지출완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A58.P3",
+   "gloss": "x 가 입금된 자금을 모두 지출한 상태"
+  },
+  {
+   "name": "후원회없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A58.P3",
+   "gloss": "x 가 후원회를 두지 아니한 상태"
+  },
+  {
+   "name": "중앙선관위규칙정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A58.P3",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "보고 방법 및 절차"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A58.P4",
+   "gloss": "조문 y 의 규정을 이 조의 국고귀속절차에 적용함"
+  },
+  {
+   "name": "기부자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A59.P1",
+   "gloss": "x 는 정치자금을 기부한 자 또는 기부받은 자"
+  },
+  {
+   "name": "개인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A59.P1",
+   "gloss": "x 는 개인"
+  },
+  {
+   "name": "세액공제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A59.P1",
+   "gloss": "e 는 개체 x 에 대한 세액공제 행위"
+  },
+  {
+   "name": "세액공제금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A59.P1",
+   "gloss": "c 는 세액공제 대상 금액 k"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A59.P2",
+   "gloss": "e 는 개체 x 가 영수증 등을 세액공제용으로 사용하는 행위"
+  },
+  {
+   "name": "홍보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A60",
+   "gloss": "e 는 사건 c 의 홍보 행위: 정치자금 기부·기탁의 방법·절차·필요성을 인쇄물·시설물·광고물 등으로 알리는 것"
+  },
+  {
+   "name": "정치자금기부촉진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A60",
+   "gloss": "a 는 정치자금의 기부·기탁을 촉진하기 위한 목적"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "지상파방송사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A61.P1",
+   "gloss": "x 는 「방송법」에 의한 지상파방송사"
+  },
+  {
+   "name": "공익광고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A61.P1",
+   "gloss": "x 는 깨끗한 정치자금의 기부문화 조성을 위한 공익광고"
+  },
+  {
+   "name": "방송광고물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A61.P2",
+   "gloss": "x 는 공익광고를 위하여 제작되는 방송광고물"
+  },
+  {
+   "name": "한국방송광고진흥공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A61.P2",
+   "gloss": "x 는 「방송광고판매대행 등에 관한 법률」에 따른 한국방송광고진흥공사"
+  },
+  {
+   "name": "중앙선거관리위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A61.P3",
+   "gloss": "x 는 중앙선거관리위원회"
+  },
+  {
+   "name": "제작",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A61.P2",
+   "gloss": "사건 e 에서 x 가 방송광고물 y 를 제작한다"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A61.P3",
+   "gloss": "사건 e 에서 x 가 y 와 방송광고의 주제에 관하여 협의한다"
+  },
+  {
+   "name": "부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A61.P1",
+   "gloss": "x 가 대상 y 의 비용을 부담한다"
+  },
+  {
+   "name": "연1회이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A61.P2",
+   "gloss": "사건 e 가 연 1회 이상의 빈도로 행하여진다"
+  },
+  {
+   "name": "제작하고자하는때",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A61.P3",
+   "gloss": "x 가 방송광고물 y 를 제작하고자 하는 때"
+  },
+  {
+   "name": "선거관리위원회위원직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A63",
+   "gloss": "x 는 각급 선거관리위원회의 위원 또는 직원"
+  },
+  {
+   "name": "재직중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A63",
+   "gloss": "x 는 재직 중이다"
+  },
+  {
+   "name": "퇴직후",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A63",
+   "gloss": "x 는 퇴직 후이다"
+  },
+  {
+   "name": "시행관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A63",
+   "gloss": "개체 i 는 이 법의 시행과 관련된다"
+  },
+  {
+   "name": "직무인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A63",
+   "gloss": "x 가 직무상 개체 i 를 알게 되었다"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A63",
+   "gloss": "x 는 비밀이다"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A63",
+   "gloss": "사건 e 는 개체 i 를 누설하는 행위이다"
+  },
+  {
+   "name": "신고또는등록신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A64",
+   "gloss": "c 는 사건 k 에 관한 후원회의 등록신청 또는 해산신고"
+  },
+  {
+   "name": "회계보고수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A64",
+   "gloss": "e 는 회계보고 c 를 받는 사건"
+  },
+  {
+   "name": "등록말소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A64",
+   "gloss": "e 는 후원회 c 의 등록을 말소하는 사건"
+  },
+  {
+   "name": "정치자금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A64",
+   "gloss": "e 는 정치자금 c 을 정당에 지급하는 사건"
+  },
+  {
+   "name": "보조금반환수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A64",
+   "gloss": "e 는 보조금 반환 또는 보고를 받는 사건"
+  },
+  {
+   "name": "시행사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A65",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "이 법 시행에 관하여 필요한 사항",
+   "gloss": "x 는 이 법 시행에 관하여 필요한 사항"
+  },
+  {
+   "name": "계상단가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "x 는 보조금 계상단가"
+  },
+  {
+   "name": "임기만료국회의원선거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "k 는 임기만료에 의한 국회의원선거"
+  },
+  {
+   "name": "최근실시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "k 는 최근 실시된 선거"
+  },
+  {
+   "name": "선거종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "k 가 종료된 선거"
+  },
+  {
+   "name": "총수변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "k 의 실시로 선거권자 총수가 k2 로 변경됨"
+  },
+  {
+   "name": "대통령선거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "k 는 대통령선거"
+  },
+  {
+   "name": "동시지방선거",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001725.A203",
+   "gloss": "공직선거법 제203조 제1항의 동시지방선거"
+  },
+  {
+   "name": "경상보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "x 는 경상보조금"
+  },
+  {
+   "name": "선거보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "x 는 선거보조금"
+  },
+  {
+   "name": "후보자등록마감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "k 의 후보자등록마감일"
+  },
+  {
+   "name": "분기균등분할",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "x 는 매년 분기별 균등분할 대상"
+  },
+  {
+   "name": "소비자물가변동률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "x 는 전국소비자물가변동률"
+  },
+  {
+   "name": "산정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "x 의 금액을 산정함"
+  },
+  {
+   "name": "증감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "x 의 금액을 증감함"
+  },
+  {
+   "name": "전년도계상단가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A25",
+   "gloss": "x 는 전년도 보조금 계상단가"
+  },
+  {
+   "name": "후원회대표자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A7.P1",
+   "gloss": "x 는 후원회 y 의 대표자"
+  },
+  {
+   "name": "지정서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A7.P1",
+   "gloss": "x 는 지정서"
+  },
+  {
+   "name": "등록신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A7.P1",
+   "gloss": "사건 e 는 x 가 y 에 대한 등록신청이다"
+  },
+  {
+   "name": "등록증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A7.P5",
+   "gloss": "x 는 등록증"
+  },
+  {
+   "name": "인영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A7.P3",
+   "gloss": "x 는 회인 및 대표자 직인의 인영"
+  },
+  {
+   "name": "기간내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A7.P1",
+   "gloss": "사건 e 가 사건 a 로부터 14일 이내에 일어난다"
+  },
+  {
+   "name": "7일내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A7.P5",
+   "gloss": "사건 e 가 사건 a 로부터 7일 이내에 일어난다"
+  },
+  {
+   "name": "등록사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A7.P4",
+   "gloss": "x 는 제2항 제1호 내지 제5호 또는 제3항 인영 등 변경이 생긴 사항"
+  },
+  {
+   "name": "수리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A7.P5",
+   "gloss": "사건 e 는 등록을 수리하는 행위이다"
+  },
+  {
+   "name": "등록신청접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A7.P5",
+   "gloss": "사건 e 는 등록신청을 접수한 사건이다"
+  },
+  {
+   "name": "후원회변경지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A7.P3",
+   "gloss": "사건 e 는 기존 후원회 y 를 다른 후원회로 지정하는 행위이다"
+  },
+  {
+   "name": "지정사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A7.P3",
+   "gloss": "x 는 사건 e 가 제3항 각 호의 경우에 해당한다는 사유이다"
+  },
+  {
+   "name": "제3항유형",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A7.P3",
+   "gloss": "x 는 제3항 각 호 유형 y 에 해당한다"
+  },
+  {
+   "name": "중앙선관위규칙사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "등록신청사항 제6호",
+   "src": "L001721.A7.P2.I6"
+  },
+  {
+   "name": "우편통신모금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A14.P1",
+   "gloss": "a 는 우편·통신(전화, 인터넷전자결제시스템 등)에 의한 모금"
+  },
+  {
+   "name": "영수증교환모금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A14.P1",
+   "gloss": "a 는 정치자금영수증과의 교환에 의한 모금"
+  },
+  {
+   "name": "신용카드예금모금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A14.P1",
+   "gloss": "a 는 신용카드·예금계좌 등에 의한 모금"
+  },
+  {
+   "name": "집회모금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A14.P1",
+   "gloss": "a 는 집회에 의한 모금"
+  },
+  {
+   "name": "위반없음방법",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "이 법과 「정당법」 및 「공직선거법」에 위반되지 아니하는 방법",
+   "src": "L001721.A14.P1",
+   "gloss": "a 는 이 법·정당법·공직선거법에 위반되지 않는 방법"
+  },
+  {
+   "name": "장애인추천보조금",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "장애인추천보조금(x)",
+   "src": "L001721.A26_2.P1",
+   "gloss": "x 는 장애인추천보조금"
+  },
+  {
+   "name": "장애인후보자추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A26_2.P2",
+   "gloss": "정당 p 가 장애인후보자를 추천함 (선거 e)"
+  },
+  {
+   "name": "추천비율5이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26_2.P2.I1",
+   "gloss": "정당 p 가 전국지역구총수의 100분의 5 이상 장애인후보자를 추천함"
+  },
+  {
+   "name": "추천비율3이상5미만",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26_2.P2.I2",
+   "gloss": "정당 p 가 전국지역구총수의 100분의 3 이상 100분의 5 미만 장애인후보자를 추천함"
+  },
+  {
+   "name": "추천비율1이상3미만",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26_2.P2.I3",
+   "gloss": "정당 p 가 전국지역구총수의 100분의 1 이상 100분의 3 미만 장애인후보자를 추천함"
+  },
+  {
+   "name": "최소액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26_2.P2.I2",
+   "gloss": "제1호에 따라 각 정당에 배분되는 장애인추천보조금 중 최소액 m"
+  },
+  {
+   "name": "후보자등록마감일후2일이내",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "후보자등록마감일 후 2일 이내",
+   "src": "L001721.A26_2.P3",
+   "gloss": "사건 a 로부터 사건 e 까지 2일 이내"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "지분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 y 에 대한 지분"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A32",
+   "gloss": "e 는 x 가 정치자금을 받는 사건"
+  },
+  {
+   "name": "특정행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A32",
+   "gloss": "b 는 제32조 각 호의 어느 하나에 해당하는 행위"
+  },
+  {
+   "name": "관련",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001721.A32",
+   "phrase": "관련하여",
+   "gloss": "기부·수령 사건 e 와 특정행위 b 의 관련"
+  },
+  {
+   "name": "후보자추천",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001721.A32.I1",
+   "gloss": "e 는 x 가 공직선거에서 y 를 후보자로 추천하는 행위"
+  },
+  {
+   "name": "의장선거등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A32.I2",
+   "gloss": "b 는 지방의회 의장·부의장, 교육위원회 의장·부의장, 교육감·교육위원을 선출하는 일"
+  },
+  {
+   "name": "사무청탁알선",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001721.A32.I3",
+   "gloss": "e 는 공무원 x 가 담당·처리하는 사무에 관하여 y 가 청탁 또는 알선하는 행위"
+  },
+  {
+   "name": "계약처분취득",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001721.A32.I4",
+   "gloss": "e 는 법인 y 와의 계약이나 처분에 의하여 x 가 재산상 권리·이익 또는 직위를 취득하는 행위"
+  },
+  {
+   "name": "재산상이익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A32.I4",
+   "gloss": "x 는 재산상의 권리·이익 또는 직위"
+  },
+  {
+   "name": "공공법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A32.I4.S1",
+   "gloss": "x 는 국가·공공단체 또는 특별법에 의하여 설립된 법인"
+  },
+  {
+   "name": "과반수지분소유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A32.I4.S2",
+   "gloss": "x 가 y 의 주식 또는 지분의 과반수를 소유함 (주체는 국가 또는 지방자치단체, 각자 또는 합산 여부는 원문 불명확)"
+  },
+  {
+   "name": "보조금수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A32.I4.S3",
+   "gloss": "x 가 국가·공공단체로부터 직접 또는 간접으로 보조금을 받음 (y 는 공공단체)"
+  },
+  {
+   "name": "정부지급보증투자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A32.I4.S4",
+   "gloss": "정부 x 가 법인 y 에 지급보증 또는 투자함"
+  },
+  {
+   "name": "회계책임자변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A35.P1",
+   "gloss": "x 는 회계책임자의 변경이 있는 상태"
+  },
+  {
+   "name": "변경신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A35.P1",
+   "gloss": "사건 e 는 회계책임자 변경에 관한 서면 변경신고"
+  },
+  {
+   "name": "선임권자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A34.P1",
+   "params": [
+    "x"
+   ],
+   "def": "∃ y. 회계책임자선임(y) ∧ 행위자(y,x)"
+  },
+  {
+   "name": "회계책임자선임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A34.P1",
+   "gloss": "x 는 회계책임자를 선임하는 행위"
+  },
+  {
+   "name": "관할선거관리위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A35.P1",
+   "gloss": "x 는 관할 선거관리위원회"
+  },
+  {
+   "name": "인계자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A35.P2",
+   "gloss": "x 는 회계책임자 변경에서 인계하는 자"
+  },
+  {
+   "name": "인수자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A35.P2",
+   "gloss": "x 는 회계책임자 변경에서 인수하는 자"
+  },
+  {
+   "name": "인계인수서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A35.P2",
+   "gloss": "x 는 인계ㆍ인수서 문서"
+  },
+  {
+   "name": "인계인수서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A35.P2",
+   "gloss": "사건 e 는 주체 x 가 인계ㆍ인수서를 작성하는 것"
+  },
+  {
+   "name": "인계인수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A35.P2",
+   "gloss": "사건 e 는 재산·잔액·회계장부·예금통장·인장 등 관계서류를 인계ㆍ인수하는 것"
+  },
+  {
+   "name": "서명날인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A35.P2",
+   "gloss": "사건 e 는 주체 x 가 인계ㆍ인수서에 서명ㆍ날인하는 것"
+  },
+  {
+   "name": "인계인수서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A35.P3",
+   "gloss": "사건 e 는 변경신고와 함께 인계ㆍ인수서를 제출하는 것"
+  },
+  {
+   "name": "중앙선관위규칙위임",
+   "arity": 0,
+   "kind": "delegated",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "회계책임자의 변경신고 및 인계ㆍ인수 그 밖에 필요한 사항"
+  },
+  {
+   "name": "기한14일이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001721.A35.P1",
+   "phrase": "14일 이내에",
+   "gloss": "사건 a 로부터 사건 e 까지 14일 이내"
+  },
+  {
+   "name": "회계장부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A37.P1",
+   "gloss": "x 는 회계장부"
+  },
+  {
+   "name": "정치자금수입지출사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A37.P1",
+   "gloss": "c 는 정치자금의 수입과 지출에 관한 사항"
+  },
+  {
+   "name": "계정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A37.P1",
+   "gloss": "x 는 보조금·선거비용 등 구분 계정"
+  },
+  {
+   "name": "구분경리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A37.P1",
+   "gloss": "사건 e 로 계정 c 를 구분·경리함"
+  },
+  {
+   "name": "비치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A37.P1",
+   "gloss": "사건 e 로 회계장부 c 를 비치함"
+  },
+  {
+   "name": "기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A37.P1",
+   "gloss": "사건 e 로 사항 c 를 회계장부에 기재함"
+  },
+  {
+   "name": "수입명세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A37.P2.I1",
+   "gloss": "x 는 수입의 일자·금액·제공자 등 명세"
+  },
+  {
+   "name": "지출명세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A37.P2.I2",
+   "gloss": "x 는 지출의 일자·금액·목적·수령자 등 명세"
+  },
+  {
+   "name": "통상가액계상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A37.P2.I2",
+   "gloss": "사건 e 로 물품 사용을 통상 거래가격 상당액으로 계상함"
+  },
+  {
+   "name": "현저히싼값",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001721.A37.P2.I2",
+   "phrase": "현저히 싼 값 또는 무상",
+   "gloss": "x 는 시중 통상가격보다 현저히 싼 값 또는 무상 사용"
+  },
+  {
+   "name": "지출결의서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A38",
+   "gloss": "x 는 지출과목·목적·일자·금액 및 지급받을 자를 명시한 지출결의서"
+  },
+  {
+   "name": "구입지급품의서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A38",
+   "gloss": "x 는 물품·용역의 구입·계약에 관한 구입·지급품의서"
+  },
+  {
+   "name": "확인검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A38",
+   "gloss": "e 는 위원회 x 가 매분기 사항을 확인ㆍ검사하는 사건"
+  },
+  {
+   "name": "예금잔액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A38",
+   "gloss": "x 는 예금계좌의 잔액"
+  },
+  {
+   "name": "수입내역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A38",
+   "gloss": "x 는 정치자금의 수입금액 및 그 내역"
+  },
+  {
+   "name": "정당회계사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A38",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "정당의 회계처리 등에 관하여 필요한 사항",
+   "gloss": "정당의 회계처리에 관한 위임 사항"
+  },
+  {
+   "name": "확인필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001721.A43.P1",
+   "phrase": "확인할 필요가 있다고 인정되는 때"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A43.P1",
+   "gloss": "x 는 정당·후보자·회계책임자·비용수령자 그 밖의 관계인"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A43.P1",
+   "gloss": "x 는 보고 또는 제출되는 자료"
+  },
+  {
+   "name": "요구받은자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A43.P2",
+   "gloss": "x 는 선거관리위원회로부터 제1항의 요구를 받은 자 (사건 e)"
+  },
+  {
+   "name": "허위사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A43.P3",
+   "gloss": "x 는 허위사실의 기재·불법지출·초과지출 등 이 법 위반 사실"
+  },
+  {
+   "name": "위반사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A43.P3",
+   "gloss": "사건 k 는 회계장부·회계보고서의 위반 사실"
+  },
+  {
+   "name": "관할수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A43.P3",
+   "gloss": "x 는 관할 수사기관"
+  },
+  {
+   "name": "따름",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A43.P2",
+   "gloss": "사건 f 는 요구에 따르는 행위"
+  },
+  {
+   "name": "지체없이기한사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A43.P2",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이 (기한 표지)"
+  },
+  {
+   "name": "적용배제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A62",
+   "gloss": "사건 e 에서 법령 y 의 적용이 배제됨"
+  },
+  {
+   "name": "기부금품법",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001721.A62",
+   "see": "기부금품의 모집 및 사용에 관한 법률",
+   "gloss": "x 는 기부금품의 모집 및 사용에 관한 법률"
+  },
+  {
+   "name": "영장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 법관이 발부한 영장"
+  },
+  {
+   "name": "법관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법관"
+  },
+  {
+   "name": "자유의사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A8.P1",
+   "gloss": "x 는 자유의사로 후원회에 가입하는 자"
+  },
+  {
+   "name": "기부불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A8.P1",
+   "gloss": "x 는 제31조제1항에 따라 정치자금을 기부할 수 없는 자"
+  },
+  {
+   "name": "정당당원불가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A8.P1",
+   "gloss": "x 는 정당법 제22조에 따라 정당의 당원이 될 수 없는 자"
+  },
+  {
+   "name": "회원명부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A8.P2",
+   "gloss": "m 은 후원회가 비치하는 회원명부"
+  },
+  {
+   "name": "재판상요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A8.P3",
+   "gloss": "법원 y 가 명부 x 를 재판상 요구함"
+  },
+  {
+   "name": "회원자격확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A8.P3",
+   "gloss": "관할 선거관리위원회 y 가 회원 자격과 후원금 내역을 확인함 (제52조)"
+  },
+  {
+   "name": "열람요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A8.P3",
+   "gloss": "y 가 명부 x 의 열람을 강요받음"
+  },
+  {
+   "name": "범죄수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A8.P4",
+   "gloss": "x 는 범죄수사를 위한 조사"
+  },
+  {
+   "name": "직무알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A8.P5",
+   "gloss": "x 가 사실 y 를 직무상 알게 됨"
+  },
+  {
+   "name": "후원금기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P1",
+   "gloss": "x 가 후원금 i 를 기부받았다"
+  },
+  {
+   "name": "정액영수증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P2",
+   "gloss": "x 는 정액영수증"
+  },
+  {
+   "name": "무정액영수증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P2",
+   "gloss": "x 는 무정액영수증"
+  },
+  {
+   "name": "전자적형태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P2",
+   "gloss": "x 는 전자적 형태로 제작된 영수증"
+  },
+  {
+   "name": "소액후원금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P3",
+   "gloss": "후원금 x 가 1회 10만원 미만이다 (i 기준)"
+  },
+  {
+   "name": "연간만원이하",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P5",
+   "gloss": "후원인 x 가 연간 1만원 이하의 후원금을 기부했다"
+  },
+  {
+   "name": "익명연락불명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P5",
+   "gloss": "후원인 x 의 주소 등 연락처를 알 수 없다 (i 기부)"
+  },
+  {
+   "name": "수령거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P5",
+   "gloss": "후원인 x 가 정치자금영수증 수령을 원하지 아니한다"
+  },
+  {
+   "name": "매년연말",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P4",
+   "gloss": "시점 x 는 해당 연도말일 현재이다"
+  },
+  {
+   "name": "신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P6",
+   "gloss": "x 는 발급 종류·수량을 기재한 신청서"
+  },
+  {
+   "name": "제작비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P6",
+   "gloss": "x 는 정치자금영수증 제작비용"
+  },
+  {
+   "name": "연간모금한도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P7",
+   "gloss": "후원회 x 의 연간 모금한도액 y"
+  },
+  {
+   "name": "액면가총액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P7",
+   "gloss": "후원회 x 가 연간 발급받은 정액영수증 액면가액총액 y"
+  },
+  {
+   "name": "일련번호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P8",
+   "gloss": "x 는 정치자금영수증의 일련번호"
+  },
+  {
+   "name": "세금혜택문언",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P8",
+   "gloss": "x 는 세금혜택 문언"
+  },
+  {
+   "name": "정액금액종",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P9",
+   "gloss": "액면 금액 x 는 정액영수증 6종 중 하나"
+  },
+  {
+   "name": "후원회명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P9",
+   "gloss": "x 는 후원회명"
+  },
+  {
+   "name": "사용실태보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P10",
+   "gloss": "후원회 x 가 보고 e 로 사용실태를 관할 선관위에 보고"
+  },
+  {
+   "name": "미사용영수증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P10",
+   "gloss": "x 는 사용하지 아니한 정치자금영수증"
+  },
+  {
+   "name": "상이금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P11",
+   "gloss": "금액 x 가 기재금액·액면금액과 상이하다"
+  },
+  {
+   "name": "기한내보고반납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P11",
+   "gloss": "후원회 x 가 영수증 매수를 제10항 기한 내 보고·반납했다"
+  },
+  {
+   "name": "일련번호공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P12",
+   "gloss": "행위 e 가 일련번호를 공개하거나 국가기관에 고지했다"
+  },
+  {
+   "name": "법률절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P12",
+   "gloss": "x 는 법률에 의한 절차"
+  },
+  {
+   "name": "입금의뢰인정보요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A17.P13",
+   "gloss": "후원회 x 가 금융기관 y 에 입금의뢰인 성명·연락처를 서면으로 요청했다"
+  },
+  {
+   "name": "금융기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P13",
+   "gloss": "x 는 금융기관"
+  },
+  {
+   "name": "금융실명거래특례",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A17.P13",
+   "gloss": "금융실명거래 및 비밀보장에 관한 법률 (L000549) 적용을 배제하는 상황"
+  },
+  {
+   "name": "입금의뢰서식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001721.A17.P14",
+   "instrument": "중앙선거관리위원회규칙",
+   "what": "입금의뢰인 성명·연락처 요청 서식과 필요한 사항"
+  },
+  {
+   "name": "회계장부등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001721.A44.P1",
+   "gloss": "x 는 회계장부등 (당비영수증원부·정치자금영수증원부·회계장부·명세서·증빙서류·예금통장·지출결의서·구입지급품의서)",
+   "params": [
+    "x"
+   ],
+   "def": "당비영수증원부(x) ∨ 정치자금영수증원부(x) ∨ 회계장부(x) ∨ 명세서(x) ∨ 증빙서류(x) ∨ 예금통장(x) ∨ 지출결의서(x) ∨ 구입지급품의서(x)"
+  },
+  {
+   "name": "회계보고완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A40.P1",
+   "gloss": "사건 e 는 개체 x 의 회계보고 완료"
+  },
+  {
+   "name": "보존",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A44.P1",
+   "gloss": "사건 e 는 대상 y 를 보존하는 사건"
+  },
+  {
+   "name": "보존기간3년",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A44.P1",
+   "gloss": "사건 e 는 회계보고 완료일부터 3년간 보존하는 사건"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A44.P2",
+   "gloss": "사건 e 는 회계장부등 y 의 보존을 관할 선거관리위원회에 위탁하는 사건"
+  },
+  {
+   "name": "동의획득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A44.P2",
+   "gloss": "사건 e 는 선임권자 x 의 동의를 얻는 사건"
+  },
+  {
+   "name": "당비영수증발급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I1",
+   "gloss": "x 는 당비영수증·정치자금영수증을 허위작성하여 교부하거나 위조·변조하여 사용한 행위자"
+  },
+  {
+   "name": "당비영수증위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I1",
+   "gloss": "x 는 제5조제1항·제2항 또는 제17조제11항을 위반하여 기재금액과 상이한 금액을 기부하거나 받은 자"
+  },
+  {
+   "name": "회원명부열람강요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I2",
+   "gloss": "x 는 제8조제3항을 위반하여 회원명부 열람을 강요한 자"
+  },
+  {
+   "name": "회원명부누설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I2",
+   "gloss": "x 는 제8조제5항을 위반하여 회원명부 관련 직무상 알게 된 사실을 누설한 자"
+  },
+  {
+   "name": "후원금기부위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I3",
+   "gloss": "x 는 제10조제1항 후단을 위반하여 정치자금을 기부한 자"
+  },
+  {
+   "name": "영수증번호누설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I4",
+   "gloss": "x 는 제17조제12항을 위반하여 영수증 일련번호를 공개하거나 다른 국가기관에 고지한 자"
+  },
+  {
+   "name": "회계장부위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I5",
+   "gloss": "x 는 제37조·제40조를 위반하여 회계장부 미비치·허위기재, 회계보고 미이행·허위제출, 증빙서류 허위기재·위조·변조한 자"
+  },
+  {
+   "name": "회계장부인계위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I6",
+   "gloss": "x 는 제44조제1항을 위반하여 회계장부 등을 인계·보존하지 아니한 자"
+  },
+  {
+   "name": "비밀누설위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A46.I7",
+   "gloss": "x 는 제63조를 위반하여 직무상 비밀을 누설한 자"
+  },
+  {
+   "name": "친족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 친족 (배우자·혈족·인척)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "추징",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A48",
+   "gloss": "x 는 몰수할 수 없을 때의 추징"
+  },
+  {
+   "name": "정치자금부정수수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A45.P1",
+   "gloss": "x 는 이 법에 정하지 아니한 방법으로 정치자금을 기부하거나 기부받은 행위"
+  },
+  {
+   "name": "이법에정하지아니한방법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A45.P1",
+   "gloss": "x 는 이 법에 정하지 아니한 방법"
+  },
+  {
+   "name": "기부받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P1",
+   "gloss": "e 는 x 가 정치자금을 기부받는 사건"
+  },
+  {
+   "name": "친족관계",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001706.A777",
+   "see": "민법 제777조",
+   "gloss": "x 와 y 가 민법 제777조의 친족 관계"
+  },
+  {
+   "name": "구성원위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P1",
+   "gloss": "x 는 단체 y 의 구성원으로서 위반행위를 한 자"
+  },
+  {
+   "name": "후원회지정권자아님기구설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P2.I1",
+   "gloss": "x 는 후원회지정권자가 아니면서 정치자금 기부 목적으로 기구 y 를 설치·운영한 자"
+  },
+  {
+   "name": "기부한도위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P2.I2",
+   "gloss": "x 가 제11조·제12조·제13조 규정을 위반하여 기부·모금한 행위"
+  },
+  {
+   "name": "모금방법위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P2.I3",
+   "gloss": "x 가 제14조~제16조 규정을 위반하여 고지·광고·모금한 행위"
+  },
+  {
+   "name": "기탁위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P2.I4",
+   "gloss": "x 가 제22조제1항을 위반하여 선관위에 기탁하지 아니하고 정치자금을 기부·수령한 행위"
+  },
+  {
+   "name": "제한위반기부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P2.I5",
+   "gloss": "x 가 제31조 또는 제32조를 위반하여 정치자금을 기부·수령한 행위"
+  },
+  {
+   "name": "알선위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P2.I6",
+   "gloss": "x 가 제33조를 위반하여 기부를 받거나 알선한 행위"
+  },
+  {
+   "name": "제공금품",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A45.P3",
+   "gloss": "y 는 x 와 관련하여 제공된 금품 그 밖의 재산상 이익"
+  },
+  {
+   "name": "징역5년이하벌금천만원이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A45.P1",
+   "gloss": "x 에 대한 5년 이하 징역 또는 1천만원 이하 벌금 처분"
+  },
+  {
+   "name": "몰수불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A45.P3",
+   "gloss": "x 를 몰수할 수 없는 상태"
+  },
+  {
+   "name": "자수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A52",
+   "gloss": "x 는 자수"
+  },
+  {
+   "name": "청년후보자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26_3.P2",
+   "gloss": "x 는 39세 이하 후보자인 청년후보자"
+  },
+  {
+   "name": "청년추천보조금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A26_3.P1",
+   "gloss": "x 는 청년추천보조금"
+  },
+  {
+   "name": "지역구총수비율",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A26_3.P2.I1",
+   "gloss": "정당 p 가 청년후보자를 전국지역구총수의 일정 비율 이상 추천함"
+  },
+  {
+   "name": "최소액초과금지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A26_3.P2.I2",
+   "gloss": "배분액 c 가 최소액을 초과하지 않음"
+  },
+  {
+   "name": "정당보조금사용가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A28.P1",
+   "gloss": "x 는 정당 보조금을 사용할 수 있는 경비 항목"
+  },
+  {
+   "name": "경상보조금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "사건 e 로 정당 x 가 경상보조금을 지급받음"
+  },
+  {
+   "name": "정책연구소배분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "경상보조금 c 의 일정 비율을 정책연구소에 배분"
+  },
+  {
+   "name": "시도당배분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "경상보조금 c 의 일정 비율을 시·도당에 배분ㆍ지급"
+  },
+  {
+   "name": "여성정치발전사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "경상보조금 c 를 여성정치발전에 사용"
+  },
+  {
+   "name": "청년정치발전사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "경상보조금 c 를 청년정치발전에 사용"
+  },
+  {
+   "name": "여성후보자선거경비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P3",
+   "gloss": "여성추천보조금 c 를 여성후보자 선거경비로 사용"
+  },
+  {
+   "name": "장애인후보자선거경비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P3",
+   "gloss": "장애인추천보조금 c 를 장애인후보자 선거경비로 사용"
+  },
+  {
+   "name": "청년후보자선거경비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P3",
+   "gloss": "청년추천보조금 c 를 청년후보자 선거경비로 사용"
+  },
+  {
+   "name": "후보자보조금지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A28.P3",
+   "gloss": "정당 x 가 소속 당원 후보자 y 에게 보조금을 지원"
+  },
+  {
+   "name": "보조금지출조사",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001721.A28.P4",
+   "gloss": "선거관리위원회 x 가 관계인 y 에 대해 보조금 지출 c 를 조사"
+  },
+  {
+   "name": "위반여부확인필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001721.A28.P4",
+   "phrase": "필요하다고 인정하는 때"
+  },
+  {
+   "name": "보조금지급받은정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "x 는 경상보조금을 지급받은 정당"
+  },
+  {
+   "name": "시도당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "x 는 시·도당"
+  },
+  {
+   "name": "여성정치발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "x 는 여성정치발전"
+  },
+  {
+   "name": "청년정치발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A28.P2",
+   "gloss": "x 는 청년정치발전"
+  },
+  {
+   "name": "정치자금위반의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47",
+   "gloss": "x 는 정치자금법상 의무규정을 위반한 행위"
+  },
+  {
+   "name": "사적경비지출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I1",
+   "gloss": "사건 e 로 정치자금을 정치활동 외 용도로 지출함"
+  },
+  {
+   "name": "영수증미교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I2",
+   "gloss": "x 는 기한 내 영수증을 발행·교부하지 아니한 자"
+  },
+  {
+   "name": "인계해태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I3",
+   "gloss": "x 는 정당한 사유 없이 원부·인적사항·후원금을 인계하지 아니한 자"
+  },
+  {
+   "name": "보조금용도위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I4",
+   "gloss": "x 는 보조금을 허용 용도 외에 사용한 자"
+  },
+  {
+   "name": "잔액미반환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I5",
+   "gloss": "x 는 보조금 잔액을 반환하지 아니한 자"
+  },
+  {
+   "name": "예금계좌미신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I6",
+   "gloss": "x 는 수입·지출 예금계좌를 신고하지 아니한 자"
+  },
+  {
+   "name": "인계인수해태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I7",
+   "gloss": "x 는 재산·잔액·회계장부 등을 인계·인수하지 아니한 자"
+  },
+  {
+   "name": "회계책임자외수입지출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I8",
+   "gloss": "x 는 회계책임자에 의하지 아니하고 정치자금을 수입·지출한 자"
+  },
+  {
+   "name": "미신고계좌수입지출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I9",
+   "gloss": "x 는 신고된 예금계좌 외로 정치자금을 수입·지출한 자"
+  },
+  {
+   "name": "증빙서류위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I10",
+   "gloss": "x 는 증빙서류를 구비하지 아니하거나 허위기재·위조·변조한 자"
+  },
+  {
+   "name": "허위감사보고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I11",
+   "gloss": "x 는 허위의 감사보고를 한 자"
+  },
+  {
+   "name": "기부내역정치이용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I12",
+   "gloss": "x 는 공개된 기부내역을 인터넷에 게시하여 정치적 목적에 이용한 자"
+  },
+  {
+   "name": "신고자보호의무위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P1.I13",
+   "gloss": "x 는 정치자금범죄 신고자 보호 규정(제53조②)을 위반한 자"
+  },
+  {
+   "name": "조사자료거부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A47.P2",
+   "gloss": "x 는 선거관리위원회의 조사·자료제출 요구에 정당한 사유 없이 응하지 아니하거나 허위자료 제출·출입 방해한 자"
+  },
+  {
+   "name": "선거사무소회계책임자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A40.P5",
+   "gloss": "x 는 선거사무소 또는 선거연락소의 회계책임자"
+  },
+  {
+   "name": "연대서명날인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A40.P5",
+   "gloss": "사건 e 에서 x 가 y 와 함께 회계보고서에 서명·날인함"
+  },
+  {
+   "name": "선거연락소인경우",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A40.P5",
+   "gloss": "x 는 선거연락소인 경우"
+  },
+  {
+   "name": "연간회계보고기한",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001721.A40.P1",
+   "phrase": "다음 각 호에서 정하는 기한까지",
+   "gloss": "회계보고 기한 불확정 개념 (아래 세부 기한을 따름)"
+  },
+  {
+   "name": "연간모금한도수량",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001721.A40.P1.I3.S2",
+   "gloss": "연간 모금한도액의 배수 기준"
+  },
+  {
+   "name": "회수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A29",
+   "gloss": "x 를 회수한다 (보조금 회수)"
+  },
+  {
+   "name": "감액지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A29",
+   "gloss": "x 를 이후 지급할 보조금에서 감액하여 지급할 수 있다"
+  },
+  {
+   "name": "보조금지급대상정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001721.A29",
+   "gloss": "x 는 보조금을 지급받은 정당 (정책연구소·정당선거사무소 포함)"
+  },
+  {
+   "name": "회계보고허위누락",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A29",
+   "gloss": "정당 x 가 보조금 회계보고를 허위·누락함 (사건 e)"
+  },
+  {
+   "name": "용도외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A29",
+   "gloss": "정당 x 가 보조금 i 를 제28조제1항 용도 외로 사용함"
+  },
+  {
+   "name": "용도외사용2항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A29",
+   "gloss": "정당 x 가 보조금 i 를 제28조제2항 용도 외로 사용함"
+  },
+  {
+   "name": "추천보조금용도외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A29",
+   "gloss": "정당 x 가 여성·장애인·청년추천보조금 i 를 그 용도 외로 사용함"
+  },
+  {
+   "name": "회계보고미이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001721.A29",
+   "gloss": "정당 x 가 제40조 회계보고를 하지 아니함 (사건 e)"
+  },
+  {
+   "name": "지급보조금",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001721.A29",
+   "gloss": "정당에 지급한 보조금 금액 (원)"
+  },
+  {
+   "name": "중앙당지원보조금",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001721.A29",
+   "gloss": "시·도당이 중앙당으로부터 지원받은 보조금 금액 (원)"
+  },
+  {
+   "name": "허위누락금액",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001721.A29",
+   "gloss": "회계보고 허위·누락에 해당하는 금액 (원)"
+  },
+  {
+   "name": "위반사용보조금",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001721.A29",
+   "gloss": "용도를 위반하여 사용한 보조금 금액 (원)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "후원회(x)",
+   "cond": "∃ y. 후원회지정권자(y) ∧ 기간내모집(x,y)",
+   "act": "∃ e c. 알림(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 인쇄물등이용(e,c)",
+   "tgt": "후원회명 등 홍보 사항",
+   "tgt_class": "record",
+   "obj": "후원금 모금",
+   "obj_class": "money",
+   "exempt": "∃ y. 다른정당후보(y) ∧ 내용(e,y)",
+   "note": "단서는 exempt 로 처리; 열거된 항목은 목록으로 취급하지 않음",
+   "id": "A15.N1",
+   "src": "L001721.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "후원회(x)",
+   "cond": "∃ k. 기간내모집(x,k)",
+   "act": "∃ e c. 광고(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 정기간행물이용(e,c)",
+   "tgt": "제1항 내용",
+   "tgt_class": "act",
+   "obj": "광고",
+   "obj_class": "act",
+   "note": "분기별 4회 이내 제한은 norms 외 조건으로 기록",
+   "id": "A15.N2",
+   "src": "L001721.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "후원회(x)",
+   "cond": "기간(x) ∧ ¬3월초과(x)",
+   "act": "광고횟수상한(x,4)",
+   "tgt": "광고 횟수",
+   "tgt_class": "measure",
+   "obj": "광고",
+   "obj_class": "act",
+   "note": "이 경우: 후원회를 둘 수 있는 기간이 3월을 초과하지 않을 때 4회 이내",
+   "id": "A15.N3",
+   "src": "L001721.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "외국인(x) ∨ 국내외법인단체(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정치자금(c) ∧ 기부(e,x) ∧ 대상(e,c)",
+   "tgt": "정치자금",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "id": "A31.N1",
+   "src": "L001721.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "∃ y. 국내외법인단체(y) ∧ 관련자금(c,y)",
+   "act": "정치자금(c) ∧ 기부(e,x) ∧ 대상(e,c)",
+   "tgt": "정치자금",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "자금 c 는 국내ㆍ외 법인 또는 단체와 관련된 자금",
+   "id": "A31.N2",
+   "src": "L001721.A31.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "후원회지정권자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 후원회(y) ∧ 지정횟수(x,1)",
+   "tgt": "후원회",
+   "tgt_class": "record",
+   "obj": "후원회",
+   "obj_class": "record",
+   "note": "각각 하나의 후원회를 지정하여 둘 수 있다 — 허용 + 개수 제한(1)",
+   "id": "A6.N1",
+   "src": "L001721.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "⊤",
+   "act": "∀ m. 정치자금(m) → (¬ 허용근거(x,m) → ¬ ∃ e. 기부(e) ∧ 행위자(e,x) ∧ 대상(e,m))",
+   "tgt": "정치자금",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "이 법에 의하지 아니하고 기부·수수 금지 원칙 선언",
+   "id": "A2.N1",
+   "src": "L001721.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정치자금(x)",
+   "cond": "⊤",
+   "act": "정치운용(x) ∧ 공명정대운용(x)",
+   "tgt": "정치자금 운용",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "국민의 의혹을 사지 않도록",
+   "id": "A2.N2",
+   "src": "L001721.A2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정치자금(x)",
+   "cond": "⊤",
+   "act": "회계(x) ∧ 공개(e,x)",
+   "tgt": "회계",
+   "tgt_class": "record",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "id": "A2.N3",
+   "src": "L001721.A2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정치자금(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지출(e) ∧ 대상(e,x) ∧ 정치활동경비(x)",
+   "tgt": "정치자금 지출",
+   "tgt_class": "money",
+   "obj": "정치활동",
+   "obj_class": "act",
+   "id": "A2.N4",
+   "src": "L001721.A2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정치자금(x)",
+   "cond": "⊤",
+   "act": "¬ ∃ e. 지출(e) ∧ 대상(e,x) ∧ (사적경비(x) ∨ 부정용도(x))",
+   "tgt": "정치자금 지출",
+   "tgt_class": "money",
+   "obj": "정치활동",
+   "obj_class": "act",
+   "id": "A2.N5",
+   "src": "L001721.A2.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "(고액기부(x) ∨ 고액지출(x))",
+   "act": "∃ e. (기부(e) ∨ 지출(e)) ∧ 행위자(e,x) ∧ 실명확인방법(e)",
+   "tgt": "정치자금 기부·지출",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "exempt": "∃ e. 현금지출(e) ∧ 행위자(e,x) ∧ 연간지출한도내(e)",
+   "note": "현금 연간 지출은 연간 지출총액의 100분의 20(선거비용 제외 100분의 10) 한도 내 면제",
+   "id": "A2.N7",
+   "src": "L001721.A2.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "타인명의(x)",
+   "act": "¬ ∃ e. 기부(e) ∧ 행위자(e,x) ∧ 대상(e,정치자금)",
+   "tgt": "정치자금 기부",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "id": "A2.N8",
+   "src": "L001721.A2.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "정당(x)",
+   "cond": "당원(y,x) ∧ 당비(i)",
+   "act": "당비받다(x,y,i)",
+   "tgt": "당비",
+   "tgt_class": "money",
+   "obj": "당비",
+   "obj_class": "money",
+   "id": "A4.N1",
+   "src": "L001721.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "i"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "명의가명납부(k,i)",
+   "act": "국고귀속(k,i)",
+   "tgt": "당비",
+   "tgt_class": "money",
+   "obj": "당비",
+   "obj_class": "money",
+   "id": "A4.N2",
+   "src": "L001721.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "관할선거관리위원회(x)",
+   "cond": "국고귀속(i,x) ∧ ¬납부(i)",
+   "act": "징수(i)",
+   "tgt": "당비",
+   "tgt_class": "money",
+   "obj": "당비",
+   "obj_class": "money",
+   "note": "관할 세무서장에게 위탁 — 위탁 대상 행위 포함, 국세체납처분 예에 따름",
+   "id": "A4.N3",
+   "src": "L001721.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "당비(d) ∧ 납부받음(x,d)",
+   "act": "∃ e. 교부(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "당비영수증",
+   "tgt_class": "record",
+   "obj": "당비",
+   "obj_class": "personal_data",
+   "note": "30일 기한 및 교부 상대 당원은 원문 그대로; 병렬 1/2 분할",
+   "id": "A5.N1",
+   "src": "L001721.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "당비(d) ∧ 납부받음(x,d)",
+   "act": "∃ e. 보관(e) ∧ 행위자(e,x) ∧ 대상(e,원부)",
+   "exempt": "∃ r. 당원(r) ∧ 당비납부(r,d) ∧ 수령불원(r)",
+   "tgt": "원부",
+   "tgt_class": "record",
+   "obj": "당비영수증",
+   "obj_class": "record",
+   "note": "단서: 당원이 수령을 원하지 않으면 교부 없이 발행하여 원부와 함께 보관 가능",
+   "id": "A5.N2",
+   "src": "L001721.A5.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "1만원이하당비(d) ∧ 등록취소또는해산(x)",
+   "act": "∃ e. 발행(e) ∧ 행위자(e,x) ∧ 대상(e,당비영수증)",
+   "tgt": "당비영수증",
+   "tgt_class": "record",
+   "obj": "당비",
+   "obj_class": "personal_data",
+   "note": "연간 1매 발행·교부 허용; 기준일은 해당 연도말일 또는 등록취소일·해산일",
+   "id": "A5.N3",
+   "src": "L001721.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "전자적발행(e)",
+   "act": "∃ s. 위조변조방지조치(s,e) ∧ 행위자(s,x)",
+   "tgt": "전자적 당비영수증",
+   "tgt_class": "record",
+   "obj": "당비영수증",
+   "obj_class": "record",
+   "note": "제1항·제2항에 따른 전자적 당비영수증에 한함",
+   "id": "A5.N4",
+   "src": "L001721.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "후원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 사무소설치(s)",
+   "tgt": "사무소와 연락소",
+   "tgt_class": "record",
+   "obj": "후원회",
+   "obj_class": "body",
+   "note": "사무를 처리하기 위한 설치 허용, 각 호의 설치 한도 적용",
+   "id": "A9.N1",
+   "src": "L001721.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "n"
+   ],
+   "subject": "후원회(x)",
+   "cond": "유급사무직원(n) ∧ 두다(x,n)",
+   "act": "¬ 초과(n,2)",
+   "exempt": "중앙당후원회(x) ∨ 대통령후보자등후원회(x) ∨ 대통령선거경선후보자후원회(x)",
+   "tgt": "유급사무직원의 수",
+   "tgt_class": "person",
+   "obj": "후원회",
+   "obj_class": "body",
+   "note": "사무소와 연락소 유급사무직원 합계 2인 한도",
+   "id": "A9.N2",
+   "src": "L001721.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "n"
+   ],
+   "subject": "국회의원(x)",
+   "cond": "국회의원지역사무소(n) ∧ 두다(x,n)",
+   "act": "¬ 초과(n,5)",
+   "tgt": "유급사무직원의 수",
+   "tgt_class": "person",
+   "obj": "국회의원지역사무소",
+   "obj_class": "body",
+   "note": "다만 2 이상 구·시·군 지역구는 2 초과 구·시·군마다 2인 추가 가능, 추가 허용은 별도 처리 필요",
+   "id": "A9.N3",
+   "src": "L001721.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "후원회(x) ∧ 등록완료(x)",
+   "cond": "⊤",
+   "act": "∃ e. 모금(e) ∧ 행위자(e,x) ∧ ∃ y. 후원인(y) ∧ 상대방(e,y)",
+   "tgt": "후원금",
+   "tgt_class": "record",
+   "obj": "후원금",
+   "obj_class": "money",
+   "id": "A10.N1",
+   "src": "L001721.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "후원회(x)",
+   "cond": "차입금등금품(y) ∧ 행위자(y,x)",
+   "act": "∃ e. 기부(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ ∃ z. 후원회지정권자(z) ∧ 상대방(e,z)",
+   "tgt": "차입금 등 금품",
+   "tgt_class": "money",
+   "obj": "후원금",
+   "obj_class": "money",
+   "id": "A10.N2",
+   "src": "L001721.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "후원회(x) ∧ 모금(k) ∧ 행위자(k,x) ∧ 모금경비(c) ∧ 대상(k,c)",
+   "act": "∃ f. 공제(f) ∧ 행위자(f,x) ∧ 대상(f,c) ∧ ∃ e. 기부(e) ∧ 행위자(e,x) ∧ ∃ z. 후원회지정권자(z) ∧ 상대방(e,z) ∧ 지체없이(k,e)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "후원금",
+   "obj_class": "money",
+   "id": "A10.N3",
+   "src": "L001721.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "b",
+    "e",
+    "c"
+   ],
+   "subject": "후원인(x)",
+   "cond": "후원회(b) ∧ 기부(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 연간(e,x)",
+   "act": "¬ 후원금한도(e,c)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "후원금",
+   "obj_class": "money",
+   "note": "연간 2천만원 초과 금지 (기부할 수 있는 후원금 한도)",
+   "id": "A11.N1",
+   "src": "L001721.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "e"
+   ],
+   "subject": "후원인(x)",
+   "cond": "후원회(b) ∧ 기부(e) ∧ 행위자(e,x) ∧ 상대방(e,b)",
+   "act": "익명기부(e,x)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "후원금",
+   "obj_class": "money",
+   "exempt": "¬ 익명기부한도내(e,x)",
+   "note": "1회 10만원 이하, 연간 120만원 이하 익명기부 허용",
+   "id": "A11.N2",
+   "src": "L001721.A11.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "e",
+    "c"
+   ],
+   "subject": "회계책임자(x,b)",
+   "cond": "후원회(b) ∧ 회계책임자(x,b) ∧ 기부(e) ∧ 상대방(e,b) ∧ (¬ 익명기부한도내(e,x) ∨ 타인명의가명기부(e,x)) ∧ 기부된금액(e,c)",
+   "act": "국고귀속(c,b)",
+   "tgt": "초과분 또는 타인 명의 금액",
+   "tgt_class": "money",
+   "obj": "국고",
+   "obj_class": "money",
+   "note": "국고귀속 의무",
+   "id": "A11.N3",
+   "src": "L001721.A11.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "e",
+    "c"
+   ],
+   "subject": "회원(x,b)",
+   "cond": "후원회(b) ∧ 회원(x,b) ∧ 기부(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 기부된금액(e,c)",
+   "act": "기부가액이상(e,c)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "후원금",
+   "obj_class": "money",
+   "note": "연간 1만원 이상 기부 의무",
+   "id": "A11.N5",
+   "src": "L001721.A11.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "후원회(x)",
+   "cond": "⊤",
+   "act": "연간모금한도액(x) ∧ 연간기부한도액(x)",
+   "tgt": "연간 모금한도액",
+   "tgt_class": "measure",
+   "obj": "후원회",
+   "obj_class": "body",
+   "exempt": "신용카드등모금초과(x)",
+   "note": "호별 수량은 slot 외 measure 로 처리. 단서는 예외로 표기",
+   "id": "A12.N1",
+   "src": "L001721.A12.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "연간기부초과(x)",
+   "act": "∃ e. 이월(e,x)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A12.N2",
+   "src": "L001721.A12.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "후원회지정권자(x)",
+   "cond": "신규후원회설립(e,x) ∧ 후원회(y)",
+   "act": "연간모금한도액(y) ∧ 연간기부한도액(y)",
+   "tgt": "후원금 한도액",
+   "tgt_class": "money",
+   "obj": "후원회",
+   "obj_class": "body",
+   "note": "종전 후원회 모금·기부 후원금을 공제한 금액으로 함. 공제 항 생략",
+   "id": "A12.N3",
+   "src": "L001721.A12.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "후원회(x) ∧ (중앙당후원회(x) ∨ 지역구국회의원후원회(x) ∨ 지역구등록후원회(x) ∨ 지방의회의원후원회(x))",
+   "cond": "공직선거연도(y)",
+   "act": "모금기부(x,y)",
+   "tgt": "연간 모금ㆍ기부한도액의 2배",
+   "tgt_class": "money",
+   "obj": "연간 모금ㆍ기부한도액",
+   "obj_class": "money",
+   "note": "한도액 2배 특례; 호별 해당 후원회 한정",
+   "id": "A13.N1",
+   "src": "L001721.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "후원회(x)",
+   "cond": "같은연도공직선거2이상(y)",
+   "act": "⊤",
+   "tgt": "공직선거 2 이상 연도 특례",
+   "tgt_class": "rule",
+   "obj": "연간 모금ㆍ기부한도액",
+   "obj_class": "money",
+   "note": "'또한 같다' 는 N1 의 특례를 2 이상 선거 연도에도 적용한다는 확인 선언",
+   "id": "A13.N2",
+   "src": "L001721.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "후원회(x) ∨ 후원회위임자(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정치자금영수증(c) ∧ 교환모금(e,c) ∧ 행위자(e,x) ∧ 모금(e,x)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "note": "정치자금영수증과 후원금을 교환하는 방법으로 모금",
+   "id": "A16.N1",
+   "src": "L001721.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "후원회위임자(x)",
+   "cond": "모금완료(e) ∧ 행위자(e,x)",
+   "act": "∃ e2 c. 인계(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,회계책임자) ∧ 대상(e2,후원금) ∧ 내용(e2,c) ∧ 정치자금영수증원부(c) ∧ 30일이내(e,e2)",
+   "tgt": "정치자금영수증 원부와 후원인 정보 및 후원금",
+   "tgt_class": "record",
+   "obj": "후원금",
+   "obj_class": "money",
+   "note": "제1항 위임 전제(후원회위임자), 회계책임자는 그 후원회의 회계책임자",
+   "id": "A16.N2",
+   "src": "L001721.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "a",
+    "e"
+   ],
+   "subject": "회계책임자(x,y) ∧ 후원회(y)",
+   "cond": "기부받은후원금(c,z) ∧ 후원인(z,y) ∧ 불법후원금(c) ∧ 사실안날(a,c)",
+   "act": "∃ e. 반환(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,c) ∧ 반환기한(a,e)",
+   "tgt": "후원금",
+   "tgt_class": "measure",
+   "obj": "후원금",
+   "obj_class": "money",
+   "note": "'사실'은 청탁·불법 사실이며 c 는 그 후원금",
+   "id": "A18.N1",
+   "src": "L001721.A18"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "회계책임자(x,y) ∧ 후원회(y)",
+   "cond": "영수증교부(e,z) ∧ 후원인(z,y)",
+   "act": "∃ f. 영수증회수(f) ∧ 행위자(f,x) ∧ 대상(f,e)",
+   "tgt": "정치자금영수증",
+   "tgt_class": "record",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "note": "병렬 1/2 조건에서 교부된 영수증",
+   "id": "A18.N2",
+   "src": "L001721.A18"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "회계책임자(x,y) ∧ 후원회(y)",
+   "cond": "(반환불능(c,z) ∨ 수령거절(z,c)) ∧ 후원인(z,y) ∧ 연락처알지못함(x,z)",
+   "act": "∃ b. 선거관리위원회(b) ∧ ∃ e. 국고귀속(e,c) ∧ 행위자(e,b) ∧ 대상(e,c)",
+   "tgt": "후원금",
+   "tgt_class": "measure",
+   "obj": "후원금",
+   "obj_class": "money",
+   "note": "'이 경우' 조건은 반환불능 또는 수령거절과 연락처 불명을 묶음; 주체는 위원회를 통한 귀속",
+   "id": "A18.N3",
+   "src": "L001721.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "후원회(x)",
+   "cond": "해산사유(x) ∨ 지정철회(x) ∨ 정관해산사유(x)",
+   "act": "해산(x)",
+   "tgt": "후원회",
+   "tgt_class": "body",
+   "obj": "후원회",
+   "obj_class": "body",
+   "exempt": "∃ e. 존속결의(e) ∧ 대상(e,x)",
+   "note": "단서는 존속 특칙; 해산사유는 민법 정의 차용 후보",
+   "id": "A19.N1",
+   "src": "L001721.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "대표자(x,y)",
+   "cond": "후원회(y) ∧ 존속결의(e) ∧ 대상(e,y)",
+   "act": "∃ e2. 변경등록(e2) ∧ 행위자(e2,x) ∧ 대상(e2,y)",
+   "tgt": "변경등록",
+   "tgt_class": "record",
+   "obj": "후원회",
+   "obj_class": "body",
+   "note": "14일 이내 기한 및 제7조제4항 참조",
+   "id": "A19.N2",
+   "src": "L001721.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "후원회(x)",
+   "cond": "존속결의(y) ∧ 대상(y,x)",
+   "act": "∃ e. 승계(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "권리·의무",
+   "tgt_class": "right",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A19.N3",
+   "src": "L001721.A19.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "대표자(x,y)",
+   "cond": "후원회(y) ∧ 해산(y) ∧ 관할선관위(i,y)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,y)",
+   "tgt": "해산 사실",
+   "tgt_class": "record",
+   "obj": "후원회",
+   "obj_class": "body",
+   "exempt": "경선종료(x) ∨ 임기만료(x) ∨ 신분상실(x)",
+   "note": "14일 이내 기한; 제1호·제2호 면제",
+   "id": "A19.N4",
+   "src": "L001721.A19.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "관할선관위(i,y)",
+   "cond": "후원회(y) ∧ 해산신고기한도과(y,e)",
+   "act": "∃ e2. 말소(e2) ∧ 행위자(e2,i) ∧ 대상(e2,y)",
+   "tgt": "후원회 등록",
+   "tgt_class": "record",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A19.N5",
+   "src": "L001721.A19.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정당(x)",
+   "cond": "신설합당(e,x) ∨ 흡수합당(e,x)",
+   "act": "∃ b. 후원회(b) ∧ 존속후원회(b,e)",
+   "tgt": "후원회 존속",
+   "tgt_class": "right",
+   "obj": "후원회",
+   "obj_class": "body",
+   "note": "정당법 제19조 참조; 합병결의·존속결의 수단 명시",
+   "id": "A20.N1",
+   "src": "L001721.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "후원회(x)",
+   "cond": "∃ e. 존속후원회(x,e) ∧ 신설합당(e,b) ∨ 흡수합당(e,b)",
+   "act": "∃ e. 변경등록신청(e,x)",
+   "tgt": "변경등록신청",
+   "tgt_class": "proceeding",
+   "obj": "후원회",
+   "obj_class": "body",
+   "note": "제7조제4항 참조; 조건 '이 경우' 는 N1 의 존속 경우",
+   "id": "A20.N2",
+   "src": "L001721.A20.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "합병신설존속(x)",
+   "cond": "∃ e. 합병결의(e) ∧ 합병신설존속(x,e)",
+   "act": "∀ r. 권리의무(r,y) ∧ 합병전후원회(y,x) → 승계(x,r)",
+   "tgt": "권리·의무",
+   "tgt_class": "right",
+   "obj": "후원회",
+   "obj_class": "body",
+   "note": "승계 술어 미선언; 권리·의무 원시 개체로 처리",
+   "id": "A20.N3",
+   "src": "L001721.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "개인(x) ∧ 기탁금을기탁하고자하는(x) ∧ ¬당원불가공무원(x) ∧ ¬당원불가사립학교교원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 각급선거관리위원회(c) ∧ 기탁(e,x) ∧ 상대방(e,c) ∧ 대상(e,c)",
+   "tgt": "기탁금",
+   "tgt_class": "money",
+   "obj": "기탁금",
+   "obj_class": "money",
+   "note": "괄호 안 '당원이 될 수 없는 공무원과 사립학교 교원을 포함한다'는 개인의 범위 확장으로 해석; 당원불가공무원/교원 술어는 공무원·사립학교교원 술어로 대체 가능",
+   "id": "A22.N1",
+   "src": "L001721.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "개인(x)",
+   "cond": "기탁(e,x)",
+   "act": "1인기탁한도(e,c)",
+   "tgt": "기탁금",
+   "tgt_class": "money",
+   "obj": "기탁금",
+   "obj_class": "money",
+   "note": "수량 제한 조항; 1회 1만원 이상 및 연간 1억원 또는 전년도 소득 100분의 5 중 다액 이하",
+   "id": "A22.N2",
+   "src": "L001721.A22.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "인적사항밝힘(e,x)",
+   "act": "¬기탁(e,x)",
+   "tgt": "기탁금",
+   "tgt_class": "money",
+   "obj": "기탁금",
+   "obj_class": "money",
+   "exempt": "공개면제조건(e,x)",
+   "id": "A22.N3",
+   "src": "L001721.A22.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "공개면제조건(e,x)",
+   "act": "기탁(e,x)",
+   "tgt": "기탁금",
+   "tgt_class": "money",
+   "obj": "기탁금",
+   "obj_class": "money",
+   "id": "A22.N4",
+   "src": "L001721.A22.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "중앙선관위(x)",
+   "cond": "기탁금(c) ∧ 모금경비(k) ∧ 국고보조금배분율(k)",
+   "act": "∃ e. 배분지급(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "기탁금",
+   "tgt_class": "money",
+   "obj": "기탁금",
+   "obj_class": "money",
+   "id": "A23.N1",
+   "src": "L001721.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "d"
+   ],
+   "subject": "중앙선관위(x)",
+   "cond": "고액기탁(d,y) ∧ 배분지급(d,y)",
+   "act": "∃ e. 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "인적 사항",
+   "tgt_class": "personal_data",
+   "obj": "기탁자 성명",
+   "obj_class": "personal_data",
+   "exempt": "공개불요조건기탁(y)",
+   "id": "A23.N2",
+   "src": "L001721.A23.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "기탁금(c) ∧ 위반기탁(c)",
+   "act": "국고귀속(c)",
+   "tgt": "기탁금",
+   "tgt_class": "money",
+   "obj": "기탁금",
+   "obj_class": "money",
+   "note": "제22조 제2항·제3항 위반 기탁금의 국고귀속 효과 선언",
+   "id": "A24.N1",
+   "src": "L001721.A24.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "p"
+   ],
+   "subject": "중앙선거관리위원회(x)",
+   "cond": "기탁금(c) ∧ 수령거절(p,c) ∧ 정당(p)",
+   "act": "∃ e. 배분지급(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,q) ∧ 배분지급대상정당(q) ∧ q ≠ p",
+   "tgt": "나머지 정당에 대한 배분·지급",
+   "tgt_class": "money",
+   "obj": "기탁금",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "수령을 거절한 정당을 제외한 나머지 정당에 배분·지급",
+   "id": "A24.N2",
+   "src": "L001721.A24.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 준용(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "당비 규정 준용",
+   "tgt_class": "rule",
+   "obj": "국고귀속절차",
+   "obj_class": "rule",
+   "note": "제4조 제3항·제4항 준용(mutatis)",
+   "id": "A24.N3",
+   "src": "L001721.A24.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "선거(c)",
+   "act": "∃ e. 계상(e,c)",
+   "tgt": "여성추천보조금",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "id": "A26.N1",
+   "src": "L001721.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p)",
+   "act": "∃ e. 배분지급(e,p,x)",
+   "tgt": "여성추천보조금",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "id": "A26.N2",
+   "src": "L001721.A26.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "여성추천보조금(x)",
+   "cond": "선거(x)",
+   "act": "⊤",
+   "tgt": "여성추천보조금 총액",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "id": "A26.N3",
+   "src": "L001721.A26.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p) ∧ 추천(p,x)",
+   "act": "∃ e. 배분지급(e,p,x)",
+   "tgt": "여성추천보조금",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "note": "전국지역구총수 100분의 40 이상",
+   "id": "A26.N4",
+   "src": "L001721.A26.P2.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p)",
+   "act": "∃ e. 배분지급(e,p,x)",
+   "tgt": "여성추천보조금",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "note": "100분의 30 이상 100분의 40 미만",
+   "id": "A26.N5",
+   "src": "L001721.A26.P2.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "정당(p)",
+   "cond": "최소액초과(x,p)",
+   "act": "⊥",
+   "tgt": "최소액",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "id": "A26.N6",
+   "src": "L001721.A26.P2.I2"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p)",
+   "act": "∃ e. 배분지급(e,p,x)",
+   "tgt": "여성추천보조금",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "note": "100분의 20 이상 100분의 30 미만",
+   "id": "A26.N7",
+   "src": "L001721.A26.P2.I3"
+  },
+  {
+   "slot": "N8",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "정당(p)",
+   "cond": "최소액초과(x,p)",
+   "act": "⊥",
+   "tgt": "최소액",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "id": "A26.N8",
+   "src": "L001721.A26.P2.I3"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p)",
+   "act": "∃ e. 배분지급(e,p,x)",
+   "tgt": "여성추천보조금",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "note": "100분의 10 이상 100분의 20 미만",
+   "id": "A26.N9",
+   "src": "L001721.A26.P2.I4"
+  },
+  {
+   "slot": "N10",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "정당(p)",
+   "cond": "최소액초과(x,p)",
+   "act": "⊥",
+   "tgt": "최소액",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "id": "A26.N10",
+   "src": "L001721.A26.P2.I4"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "선거(x) ∧ 정당(p)",
+   "act": "∃ e. 배분지급(e,p,x) ∧ 기한이내(e,후보자등록마감일)",
+   "tgt": "여성추천보조금",
+   "tgt_class": "money",
+   "obj": "여성추천보조금",
+   "obj_class": "money",
+   "note": "후보자등록마감일 후 2일 이내",
+   "id": "A26.N11",
+   "src": "L001721.A26.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정당(x)",
+   "cond": "보조금지급권리(e)",
+   "act": "¬ ∃ e. (양도(e,y) ∨ 압류(e,y) ∨ 담보제공(e,y)) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "보조금을 지급받을 권리",
+   "tgt_class": "right",
+   "obj": "보조금을 지급받을 권리",
+   "obj_class": "right",
+   "note": "양도·압류·담보제공 셋 중 하나라도 금지. 주체 정당 x 를 수범자로 둠",
+   "id": "A27_2.N1",
+   "src": "L001721.A27_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "정당(x)",
+   "cond": "보조금(i) ∧ 보조금지급받음(x,i) ∧ (해산(x) ∨ 등록취소(x) ∨ (정책연구소(x) ∧ (해산(x) ∨ 소멸(x))))",
+   "act": "∃ e. 처리(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지급받은 보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "지체 없이 및 각 호 처리 방식은 하위 슬롯 참조",
+   "id": "A30.N1",
+   "src": "L001721.A30.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e0",
+    "c"
+   ],
+   "subject": "정당(x)",
+   "cond": "정책연구소(k) ∧ 잔액(c,k)",
+   "act": "∃ e. 인계(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "잔액",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "새로이 설립하는 정책연구소에 인계",
+   "id": "A30.N4",
+   "src": "L001721.A30.P1.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "중앙선거관리위원회(x)",
+   "cond": "미반환(x,i)",
+   "act": "∃ e. 강제징수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "미반환 보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "id": "A30.N6",
+   "src": "L001721.A30.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "∃ r. (업무관계(x,y) ∨ 고용관계(x,y)) ∧ 관계이용(e,r) ∧ 행위자(e,x) ∧ 기부(c) ∧ 의사억압(e,y)",
+   "act": "∃ e2. 알선(e2) ∧ 행위자(e2,x) ∧ 대상(e2,c) ∧ 상대방(e2,y)",
+   "tgt": "기부",
+   "tgt_class": "act",
+   "obj": "기부",
+   "obj_class": "act",
+   "note": "누구든지: 수범자는 모든 사람(x). 관계이용은 수단 조건으로 cond 에 포함",
+   "id": "A33.N1",
+   "src": "L001721.A33"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "∃ i. 정치자금수입지출(e,i) ∧ 행위자(e,x)",
+   "act": "증빙서류구비(e,x)",
+   "tgt": "영수증 그 밖의 증빙서류",
+   "tgt_class": "record",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "exempt": "중앙선거관리위원회규칙정함(e)",
+   "note": "단서는 위임 규칙에 의한 예외로 exempt 처리",
+   "id": "A39.N1",
+   "src": "L001721.A39"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "정당(x) ∧ 회계책임자(x)",
+   "cond": "회계보고하다(x,c) ∧ ¬정당선거사무소(x)",
+   "act": "∃ e. 심사의결(e,y) ∧ 행위자(e,y) ∧ (대의기관(y) ∨ 예산결산위원회(y))",
+   "tgt": "회계보고",
+   "tgt_class": "proceeding",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "id": "A41.N1",
+   "src": "L001721.A41.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "g"
+   ],
+   "subject": "정당(x) ∧ 회계책임자(x)",
+   "cond": "회계보고하다(x,c) ∧ ¬정당선거사무소(x)",
+   "act": "∃ e. 첨부(e,g) ∧ 행위자(e,x) ∧ (의결서사본(g) ∨ 감사의견서(g) ∧ 자체감사기관(g)) ∧ 대상(e,c)",
+   "exempt": "⊥",
+   "tgt": "감사의견서",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "id": "A41.N2",
+   "src": "L001721.A41.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "공인회계사(x)",
+   "cond": "⊤",
+   "act": "성실감사(e,x)",
+   "tgt": "감사",
+   "tgt_class": "act",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "id": "A41.N3",
+   "src": "L001721.A41.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "과태료처분대상정당(x)",
+   "cond": "⊤",
+   "act": "⊥",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "id": "A51.N5",
+   "src": "L001721.A51.P4"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "사람(y)",
+   "cond": "보호대상(x) ∧ 인적사항(c,x) ∧ 알고있음(y,x)",
+   "act": "∃ e. 신고자등여부알림(e) ∧ 행위자(e,y) ∧ 대상(e,x) ∧ 내용(e,c) ∧ ∃ z. 사람(z) ∧ 상대방(e,z)",
+   "tgt": "인적사항 또는 신고자등 사실",
+   "tgt_class": "personal_data",
+   "obj": "정치자금범죄 신고자등의 인적사항",
+   "obj_class": "personal_data",
+   "note": "알고있음(y,x)는 원문의 '정을 알면서'에 해당하는 인식 조건; 상대방 z 는 '다른 사람'",
+   "id": "A53.N2",
+   "src": "L001721.A53.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "선거관리위원회(x) ∨ 수사기관(x)",
+   "cond": "정치자금범죄(p) ∧ 신고(y) ∧ 인지전신고(y,p)",
+   "act": "∃ e. 포상금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "포상금",
+   "tgt_class": "money",
+   "obj": "포상금",
+   "obj_class": "money",
+   "note": "중앙선거관리위원회규칙이 정하는 바에 따름",
+   "id": "A54.N1",
+   "src": "L001721.A54.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "a"
+   ],
+   "subject": "각급선거관리위원회(x) ∨ 수사기관(x)",
+   "cond": "포상금지급(a) ∧ 행위자(a,x) ∧ 거짓신고발견(y) ∧ 신고(y)",
+   "act": "∃ e c. 고지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 반환금액(c,y)",
+   "tgt": "반환금액 고지",
+   "tgt_class": "record",
+   "obj": "반환금액",
+   "obj_class": "money",
+   "id": "A54.N2",
+   "src": "L001721.A54.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c",
+    "e0",
+    "x"
+   ],
+   "subject": "신고자(y)",
+   "cond": "고지(e0) ∧ 상대방(e0,y) ∧ 반환금액(c,y)",
+   "act": "∃ e. 납부(e) ∧ 행위자(e,y) ∧ 대상(e,c) ∧ 기한내(e,d30)",
+   "tgt": "반환금액 납부",
+   "tgt_class": "money",
+   "obj": "반환금액",
+   "obj_class": "money",
+   "note": "기한 d30 은 고지수령일로부터 30일 이내. 상대 기관 x 는 각급선거관리위원회 또는 수사기관",
+   "id": "A54.N3",
+   "src": "L001721.A54.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "각급선거관리위원회(x) ∨ 수사기관(x)",
+   "cond": "신고자(y) ∧ 반환금액(c,y) ∧ 미납(y)",
+   "act": "∃ e. 위탁징수(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 주소지관할세무서장(z,y) ∧ 대상(e,c)",
+   "tgt": "징수 위탁",
+   "tgt_class": "act",
+   "obj": "징수",
+   "obj_class": "act",
+   "note": "세무서장 z 가 국세 체납처분의 예에 따라 징수하는 것은 별도 사건 (체납징수)",
+   "id": "A54.N4",
+   "src": "L001721.A54.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "(∃ e. 납부(e) ∧ 대상(e,c)) ∨ (∃ e. 체납징수(e) ∧ 대상(e,c))",
+   "act": "귀속(c,국가)",
+   "tgt": "금액 귀속",
+   "tgt_class": "money",
+   "obj": "금액",
+   "obj_class": "money",
+   "id": "A54.N5",
+   "src": "L001721.A54.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법원(x)",
+   "cond": "정치자금범죄재판(x,i) ∧ ∃ d. 소환받음(d) ∧ ¬ 출석함(d,i)",
+   "act": "∃ j. 재정기일(x,j)",
+   "tgt": "기일",
+   "tgt_class": "proceeding",
+   "obj": "공판기일",
+   "obj_class": "proceeding",
+   "note": "주체를 피고인이 아닌 법원으로 봄(정하여야 한다의 행위자)",
+   "id": "A55.N1",
+   "src": "L001721.A55.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법원(x)",
+   "cond": "∃ d. ¬ 출석함(d,i) ∧ ⊤ ∧ 정당한사유없이불출석(d,i)",
+   "act": "공판절차진행(x,i)",
+   "tgt": "공판절차",
+   "tgt_class": "proceeding",
+   "obj": "공판절차",
+   "obj_class": "proceeding",
+   "exempt": "¬ 정당한사유없이불출석(d,i)",
+   "note": "피고인 d 의 정당한 사유 없는 불출석 조건",
+   "id": "A55.N2",
+   "src": "L001721.A55.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법원(x)",
+   "cond": "공판절차진행(x,i)",
+   "act": "∃ p q. 검사의견청취(x,p) ∧ 변호인의견청취(x,q)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "공판절차",
+   "obj_class": "proceeding",
+   "id": "A55.N3",
+   "src": "L001721.A55.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "법원(x)",
+   "cond": "판결선고(x,i)",
+   "act": "∀ y. 피고인(y,i) → ∃ e. 신속통지(e,y) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "사실",
+   "tgt_class": "record",
+   "obj": "판결선고",
+   "obj_class": "proceeding",
+   "alt": "∃ v. 변호인존재(v) ∧ 신속통지(e,v)",
+   "note": "변호인이 있는 경우에 한해 변호인에게도 통지",
+   "id": "A55.N4",
+   "src": "L001721.A55.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "검사(x)",
+   "cond": "∃ z. 정치자금범죄(z) ∧ 기소(e,x) ∧ 대상(e,y) ∧ 내용(e,z)",
+   "act": "∃ c. 관할선관위(c) ∧ 통지(e,c)",
+   "tgt": "기소 사실",
+   "tgt_class": "record",
+   "obj": "정치자금범죄 기소",
+   "obj_class": "proceeding",
+   "id": "A56.N1",
+   "src": "L001721.A56.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "재판장(x)",
+   "cond": "∃ k. 확정판결(k) ∧ 재판장(x) ∧ 대상(e,k)",
+   "act": "∃ c. 관할선관위(c) ∧ 송부(e,c) ∧ 내용(e,k)",
+   "tgt": "판결서 등본",
+   "tgt_class": "record",
+   "obj": "확정판결",
+   "obj_class": "proceeding",
+   "id": "A56.N2",
+   "src": "L001721.A56.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "자(x)",
+   "cond": "∃ y. 정치자금부정수수죄(y) ∧ 유죄판결(y) ∧ 범죄(y)",
+   "act": "⊤",
+   "tgt": "공무담임",
+   "tgt_class": "right",
+   "obj": "공직선거법범죄",
+   "obj_class": "rule",
+   "note": "병렬 1/2: 징역형 선고 후 집행·종료·면제 뒤 10년간 해당 직 취임·임용 불가",
+   "id": "A57.N1",
+   "src": "L001721.A57"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "자(x)",
+   "cond": "∃ y. 정치자금부정수수죄(y) ∧ 유죄판결(y) ∧ 범죄(y)",
+   "act": "∃ p. 취임(x,p) ∧ 퇴직(x,p)",
+   "tgt": "직위",
+   "tgt_class": "body",
+   "obj": "공직선거법범죄",
+   "obj_class": "rule",
+   "note": "병렬 2/2: 이미 취임·임용된 자는 그 직에서 퇴직",
+   "id": "A57.N2",
+   "src": "L001721.A57"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "무소속후보자(x) ∨ 정당추천후보자(x)",
+   "cond": "반환보전비용(i) ∧ 후보자(x) ∧ 지출(x,i)",
+   "act": "∃ e. 인계(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 인계기한(e,a)",
+   "tgt": "반환보전비용",
+   "tgt_class": "money",
+   "obj": "반환보전비용",
+   "obj_class": "money",
+   "note": "상대방은 정당추천후보자는 소속정당, 무소속후보자는 공익법인 또는 사회복지시설이며 y 로 둠",
+   "id": "A58.N1",
+   "src": "L001721.A58.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "당선인(x)",
+   "cond": "반환보전비용(i) ∧ 당선인(x)",
+   "act": "∃ e. 정치자금사용(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "반환보전비용",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "제1항의 인계의무에 대한 예외적 허용",
+   "id": "A58.N2",
+   "src": "L001721.A58.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "당선인(x)",
+   "cond": "반환보전비용(i) ∧ 당선인(x) ∧ 정치자금사용(e,i) ∧ 행위자(e,x)",
+   "act": "∃ e. 예금계좌입금(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "예금계좌",
+   "tgt_class": "record",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "후원회 없으면 자신 명의 계좌",
+   "id": "A58.N3",
+   "src": "L001721.A58.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "후원회없음(x) ∧ 당선인(x)",
+   "cond": "지출완료(x) ∧ 예금계좌입금(e,i)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,관할선거관리위원회) ∧ 대상(e,i)",
+   "tgt": "지출 보고",
+   "tgt_class": "record",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "방식은 중앙선관위규칙정함(x)에 위임",
+   "id": "A58.N4",
+   "src": "L001721.A58.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "후보자(x)",
+   "cond": "반환보전비용(i) ∧ 인계불이행(x,i) ∧ 인계기한(a,e)",
+   "act": "∃ e. 국고귀속(e) ∧ 행위자(e,국가) ∧ 대상(e,i)",
+   "tgt": "반환보전비용",
+   "tgt_class": "money",
+   "obj": "반환보전비용",
+   "obj_class": "money",
+   "note": "인계의무 불이행 시 국고귀속; 수범자는 국가",
+   "id": "A58.N5",
+   "src": "L001721.A58.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기부자(x)",
+   "cond": "정치자금(k) ∧ 기부자(x)",
+   "act": "∃ e. 세액공제(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "정치자금에 상당하는 금액",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "조세 감면의 세부 요건은 조세특례제한법에 위임",
+   "id": "A59.N1",
+   "src": "L001721.A59.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기부자(x)",
+   "cond": "정치자금(k) ∧ 기부자(x)",
+   "act": "∃ e. 세액공제(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "exempt": "∃ c. 익명기부(c) ∧ 기부(c,x)",
+   "tgt": "개인지방소득세 산출세액 공제금액",
+   "tgt_class": "money",
+   "obj": "세액공제금액",
+   "obj_class": "money",
+   "note": "지방세특례제한법에 따른 추가 공제; 단서 예외 적용",
+   "id": "A59.N2",
+   "src": "L001721.A59.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "기부자(x)",
+   "cond": "정치자금(i) ∧ 기부자(x) ∧ 기부(x,i)",
+   "act": "∃ e. 사용(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "영수증",
+   "tgt_class": "record",
+   "obj": "정치자금",
+   "obj_class": "personal_data",
+   "note": "1회 10만원·연간 120만원 이하 후원회 계좌 입금 조건은 조건절 보완 필요",
+   "id": "A59.N3",
+   "src": "L001721.A59.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "선거관리위원회(x)",
+   "cond": "정치자금기부촉진(e)",
+   "act": "∃ e c. 홍보(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "기부ㆍ기탁 방법ㆍ절차 및 필요성",
+   "tgt_class": "record",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "주체는 읍ㆍ면ㆍ동선거관리위원회를 제외한 각급 선거관리위원회. 수단(인쇄물ㆍ시설물ㆍ광고물 등)은 act 의 내용으로 본다.",
+   "id": "A60.N1",
+   "src": "L001721.A60"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "지상파방송사(x)",
+   "cond": "⊤",
+   "act": "∃ c. 공익광고(c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 목적조성(e)",
+   "tgt": "공익광고",
+   "tgt_class": "record",
+   "obj": "공익광고",
+   "obj_class": "record",
+   "note": "‘조성을 위하여’ 목적 관계는 술어 목적조성으로 표기; 원문 ‘정치자금의 기부문화 조성’ 은 ot 로 두지 않음",
+   "id": "A61.N1",
+   "src": "L001721.A61.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지상파방송사(x)",
+   "cond": "공익광고(y)",
+   "act": "부담(x,y)",
+   "tgt": "비용",
+   "tgt_class": "money",
+   "obj": "공익광고",
+   "obj_class": "record",
+   "id": "A61.N2",
+   "src": "L001721.A61.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "m"
+   ],
+   "subject": "한국방송광고진흥공사(x)",
+   "cond": "방송광고물(m) ∧ 공익광고(m)",
+   "act": "∃ e2. 제공(e2) ∧ 행위자(e2,x) ∧ 대상(e2,m) ∧ 연1회이상(e2) ∧ ∃ b. 지상파방송사(b) ∧ 상대방(e2,b)",
+   "tgt": "방송광고물",
+   "tgt_class": "record",
+   "obj": "방송광고물",
+   "obj_class": "record",
+   "alt": "⊥",
+   "note": "제1항의 공익광고를 위하여 제작 주체가 ‘그 부담으로’ 제작하는 의무 포함; 제작 자체의 사건은 제작(e,x,m) 으로 별도 표기 가능",
+   "id": "A61.N3",
+   "src": "L001721.A61.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "m"
+   ],
+   "subject": "한국방송광고진흥공사(x)",
+   "cond": "방송광고물(m) ∧ 제작하고자하는때(x,m)",
+   "act": "∃ e3. 협의(e3) ∧ 행위자(e3,x) ∧ ∃ z. 중앙선거관리위원회(z) ∧ 상대방(e3,z) ∧ 내용(e3,m)",
+   "tgt": "방송광고 주제",
+   "tgt_class": "record",
+   "obj": "방송광고물",
+   "obj_class": "record",
+   "note": "조건의 ‘제2항의 규정에 의한’ 은 cond 의 방송광고물(m) 로 결속",
+   "id": "A61.N4",
+   "src": "L001721.A61.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "선거관리위원회위원직원(x)",
+   "cond": "(재직중(x) ∨ 퇴직후(x)) ∧ 시행관련(i) ∧ 직무인지(x,i) ∧ 비밀(i)",
+   "act": "∃ e. 누설(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "비밀",
+   "tgt_class": "personal_data",
+   "obj": "비밀",
+   "obj_class": "record",
+   "note": "재직 중 또는 퇴직 후 모두 적용",
+   "id": "A63.N1",
+   "src": "L001721.A63"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "관할선관위(x)",
+   "cond": "∃ c. 신고또는등록신청(c,e) ∨ 회계보고수령(c,e) ∨ 등록말소(c,e) ∨ 정치자금지급(c,e) ∨ 보조금반환수령(c,e)",
+   "act": "∃ f. 공고(f) ∧ 행위자(f,x) ∧ 대상(f,e) ∧ 중앙선관위규칙(x)",
+   "tgt": "뜻",
+   "tgt_class": "act",
+   "obj": "공고",
+   "obj_class": "act",
+   "id": "A64.N1",
+   "src": "L001721.A64"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "임기만료국회의원선거(k) ∧ 최근실시(k) ∧ 선거권자총수(k,c) ∧ 계상단가(c)",
+   "act": "∃ e. 계상(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "보조금 계상단가",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "id": "A25.N1",
+   "src": "L001721.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "k2",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "임기만료국회의원선거(k) ∧ 선거종료(k) ∧ 총수변경(k,k2) ∧ 선거권자총수(k2,c)",
+   "act": "∃ e. 계상(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "변경된 선거권자 총수",
+   "tgt_class": "record",
+   "obj": "보조금",
+   "obj_class": "money",
+   "id": "A25.N2",
+   "src": "L001721.A25.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "국가(x)",
+   "cond": "(대통령선거(k) ∨ 임기만료국회의원선거(k) ∨ 동시지방선거(k))",
+   "act": "∃ e. 계상(e) ∧ 행위자(e,x) ∧ 대상(e,계상단가)",
+   "tgt": "보조금 계상단가 추가 금액",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "동시지방선거는 하나의 선거로 봄; 금액은 제1항의 기준에 의함",
+   "id": "A25.N3",
+   "src": "L001721.A25.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "계상단가(x)",
+   "cond": "전년도계상단가(x) ∧ 소비자물가변동률(x)",
+   "act": "산정(x) ∧ 증감(x)",
+   "tgt": "보조금 계상단가",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "「통계법」 제3조에 따라 국가데이터처장이 매년 고시하는 전국소비자물가변동률 적용",
+   "id": "A25.N4",
+   "src": "L001721.A25.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "중앙선거관리위원회(x)",
+   "cond": "경상보조금(c) ∧ 정당(y)",
+   "act": "∃ e. 분기균등분할(c) ∧ 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "경상보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "id": "A25.N5",
+   "src": "L001721.A25.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "k"
+   ],
+   "subject": "중앙선거관리위원회(x)",
+   "cond": "선거보조금(c) ∧ 정당(y) ∧ 후보자등록마감(k)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 시기(e,k)",
+   "tgt": "선거보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "후보자등록마감일 후 2일 이내 지급",
+   "id": "A25.N6",
+   "src": "L001721.A25.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "후원회대표자(x,y)",
+   "cond": "후원회(y) ∧ 후원회지정권자(z) ∧ 지정(z,y,e)",
+   "act": "∃ e2 w. 지정서(w) ∧ 첨부(e2,x) ∧ 관할선관위(w) ∧ 기간내(e2,e) ∧ ∃ e3. 등록신청(e3,x) ∧ 대상(e3,y) ∧ 행위자(e3,x) ∧ 상대방(e3,w)",
+   "tgt": "등록신청",
+   "tgt_class": "proceeding",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A7.N1",
+   "src": "L001721.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "z",
+    "y",
+    "e"
+   ],
+   "subject": "후원회지정권자(z)",
+   "cond": "후원회(y) ∧ 지정(z,y,e) ∧ ∃ c. 지정사유(c,z) ∧ 제3항유형(c,y)",
+   "act": "∃ e2. 후원회변경지정(e2,z) ∧ 대상(e2,y)",
+   "tgt": "후원회",
+   "tgt_class": "body",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L001721.A7.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "후원회대표자(x,y)",
+   "cond": "후원회변경지정(e,y) ∧ 행위자(e,x)",
+   "act": "∃ e2 w. 지정서(w) ∧ 인영(w) ∧ 첨부(e2,x) ∧ 기간내(e2,e) ∧ ∃ e3. 신고(e3,x) ∧ 대상(e3,y) ∧ 행위자(e3,x) ∧ 상대방(e3,w) ∧ 관할선관위(w)",
+   "tgt": "신고",
+   "tgt_class": "proceeding",
+   "obj": "후원회",
+   "obj_class": "body",
+   "note": "14일 기한과 지정서·인영 첨부를 한 조문으로 묶음",
+   "id": "A7.N3",
+   "src": "L001721.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "후원회대표자(x,y)",
+   "cond": "등록사유(e) ∧ 후원회(y) ∧ 대상(e,y)",
+   "act": "∃ e2 w. 변경등록신청(e2,x) ∧ 대상(e2,y) ∧ 행위자(e2,x) ∧ 상대방(e2,w) ∧ 관할선관위(w) ∧ 기간내(e2,e)",
+   "tgt": "변경등록신청 또는 신고",
+   "tgt_class": "proceeding",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A7.N4",
+   "src": "L001721.A7.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "관할선관위(x)",
+   "cond": "등록신청접수(e,x)",
+   "act": "∃ e2. 수리(e2) ∧ 행위자(e2,x) ∧ 대상(e2,e) ∧ 7일내(e2,e)",
+   "tgt": "등록",
+   "tgt_class": "proceeding",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A7.N5",
+   "src": "L001721.A7.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "관할선관위(x)",
+   "cond": "등록신청접수(e,x) ∧ ∃ r. 수리(r) ∧ 대상(r,e)",
+   "act": "∃ e2 w. 교부(e2) ∧ 행위자(e2,x) ∧ 대상(e2,w) ∧ 등록증(w)",
+   "tgt": "등록증",
+   "tgt_class": "record",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A7.N6",
+   "src": "L001721.A7.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "후원회(x)",
+   "cond": "후원금(i) ∧ 모금방법(a)",
+   "act": "(우편통신모금(a) ∨ 영수증교환모금(a) ∨ 신용카드예금모금(a) ∨ 위반없음방법(a)) ∧ ¬ 집회모금(a)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "후원금",
+   "obj_class": "money",
+   "exempt": "집회모금(a)",
+   "note": "「정당법」·「공직선거법」은 참조로 적용되는 규범. 집회에 의한 방법은 단서로 배제",
+   "id": "A14.N1",
+   "src": "L001721.A14.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ s. 선거(s) ∧ 임기만료선거(s) ∧ 지역구선거(s) ∧ 대상(s,e)",
+   "act": "∃ e0 c. 계상(e0) ∧ 행위자(e0,x) ∧ 내용(e0,c) ∧ 장애인추천보조금(c)",
+   "tgt": "장애인추천보조금",
+   "tgt_class": "money",
+   "obj": "장애인추천보조금",
+   "obj_class": "money",
+   "note": "선거권자 총수×20원 금액을 선거 연도 예산에 계상",
+   "id": "A26_2.N1",
+   "src": "L001721.A26_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ e. 선거(e) ∧ 장애인후보자추천(e,p)",
+   "act": "∃ e0 c. 지급(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,p) ∧ 내용(e0,c) ∧ 장애인추천보조금(c)",
+   "tgt": "장애인추천보조금",
+   "tgt_class": "money",
+   "obj": "장애인추천보조금",
+   "obj_class": "money",
+   "note": "다음 각 호에 따라 배분ㆍ지급",
+   "id": "A26_2.N2",
+   "src": "L001721.A26_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ e. 선거(e) ∧ 장애인후보자추천(e,p) ∧ 추천비율5이상(p)",
+   "act": "∃ e0. 지급(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,p) ∧ 내용(e0,c) ∧ 장애인추천보조금(c)",
+   "tgt": "장애인추천보조금 총액의 100분의 50",
+   "tgt_class": "money",
+   "obj": "장애인추천보조금",
+   "obj_class": "money",
+   "note": "제1호 각 목 기준에 따라 배분",
+   "id": "A26_2.N4",
+   "src": "L001721.A26_2.P2.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ e. 선거(e) ∧ 장애인후보자추천(e,p) ∧ 추천비율3이상5미만(p)",
+   "act": "∃ e0. 지급(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,p) ∧ 내용(e0,c) ∧ 장애인추천보조금(c)",
+   "tgt": "장애인추천보조금 총액의 100분의 30",
+   "tgt_class": "money",
+   "obj": "장애인추천보조금",
+   "obj_class": "money",
+   "note": "제1호 각 목의 기준에 따라 배분",
+   "id": "A26_2.N5",
+   "src": "L001721.A26_2.P2.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ e. 선거(e) ∧ 장애인후보자추천(e,p) ∧ 추천비율3이상5미만(p) ∧ 지급(e) ∧ 상대방(e,p) ∧ 내용(e,c)",
+   "act": "∃ m. 최소액(m) ∧ 초과(c,m)",
+   "tgt": "장애인추천보조금",
+   "tgt_class": "money",
+   "obj": "장애인추천보조금",
+   "obj_class": "money",
+   "note": "이 경우 최소액 초과 금지 단서",
+   "id": "A26_2.N6",
+   "src": "L001721.A26_2.P2.I2"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ e. 선거(e) ∧ 장애인후보자추천(e,p) ∧ 추천비율1이상3미만(p)",
+   "act": "∃ e0. 지급(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,p) ∧ 내용(e0,c) ∧ 장애인추천보조금(c)",
+   "tgt": "장애인추천보조금 총액의 100분의 20",
+   "tgt_class": "money",
+   "obj": "장애인추천보조금",
+   "obj_class": "money",
+   "note": "제1호 각 목의 기준에 따라 배분",
+   "id": "A26_2.N7",
+   "src": "L001721.A26_2.P2.I3"
+  },
+  {
+   "slot": "N8",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ e. 선거(e) ∧ 장애인후보자추천(e,p) ∧ 추천비율1이상3미만(p) ∧ 지급(e) ∧ 상대방(e,p) ∧ 내용(e,c)",
+   "act": "∃ m. 최소액(m) ∧ 초과(c,m)",
+   "tgt": "장애인추천보조금",
+   "tgt_class": "money",
+   "obj": "장애인추천보조금",
+   "obj_class": "money",
+   "note": "이 경우 제2호 최소액 초과 금지 단서",
+   "id": "A26_2.N8",
+   "src": "L001721.A26_2.P2.I3"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e",
+    "a",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ s. 선거(s) ∧ 임기만료선거(s) ∧ 후보자등록마감(a) ∧ 대상(a,s)",
+   "act": "후보자등록마감일후2일이내(a,e) ∧ 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,p) ∧ 내용(e,c) ∧ 장애인추천보조금(c)",
+   "tgt": "장애인추천보조금",
+   "tgt_class": "money",
+   "obj": "장애인추천보조금",
+   "obj_class": "money",
+   "note": "후보자등록마감일 후 2일 이내 정당에 지급",
+   "id": "A26_2.N9",
+   "src": "L001721.A26_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "∃ p. 누구든지(p)",
+   "cond": "특정행위(b) ∧ 관련(e,b)",
+   "act": "기부(e,x) ∨ 수령(e,x)",
+   "tgt": "정치자금",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "특정행위 b 의 구체적 유형은 각 호 어휘로 기술되며 단일 슬롯이므로 b 의 범위는 cond 에 남긴다",
+   "id": "A32.N1",
+   "src": "L001721.A32"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "선임권자(x)",
+   "cond": "회계책임자변경(a) ∧ 행위자(a,x)",
+   "act": "∃ b. 관할선거관리위원회(b) ∧ 상대방(e,b) ∧ 행위자(e,x) ∧ 변경신고(e) ∧ 기한14일이내(a,e)",
+   "tgt": "변경신고",
+   "tgt_class": "record",
+   "obj": "회계책임자",
+   "obj_class": "body",
+   "note": "제34조제1항제5·6호 선임권자는 지체 없이 — 규칙판정 미적용, 예외 정보는 참조 해소 미확인",
+   "id": "A35.N1",
+   "src": "L001721.A35.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a",
+    "d"
+   ],
+   "subject": "인계자(x)",
+   "cond": "회계책임자변경(a) ∧ 인수자(y) ∧ 행위자(a,x) ∧ 상대방(a,y)",
+   "act": "∃ e. 인계인수서작성(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 지체없이(a,e) ∧ 서명날인(e,x) ∧ ∃ f. 인계인수(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 지체없이(a,f)",
+   "tgt": "재산·정치자금 잔액·회계장부·예금통장·인장 등 관계서류",
+   "tgt_class": "record",
+   "obj": "회계책임자",
+   "obj_class": "body",
+   "note": "인계자·인수자 쌍방 의무를 한 슬롯으로 묶음 (인수자 측 의무는 아래 N2 공통 규범으로 표현)",
+   "id": "A35.N2",
+   "src": "L001721.A35.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "선임권자(x)",
+   "cond": "회계책임자변경(a) ∧ 행위자(a,x)",
+   "act": "∃ e. 변경신고(e) ∧ 행위자(e,x) ∧ ∃ d. 인계인수서(d) ∧ 인계인수서제출(e,d)",
+   "tgt": "인계·인수서",
+   "tgt_class": "record",
+   "obj": "회계책임자",
+   "obj_class": "body",
+   "note": "제2항 인계·인수서를 변경신고와 함께 제출 — 주체를 선임권자로 해석 (원문 주체 미기재 주의)",
+   "id": "A35.N3",
+   "src": "L001721.A35.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "정치자금수입지출사항(c)",
+   "act": "∃ e. 기재(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "수입과 지출에 관한 사항",
+   "tgt_class": "record",
+   "obj": "회계장부",
+   "obj_class": "record",
+   "note": "회계장부 비치 의무 포함 (비치 사건 별도 발생)",
+   "id": "A37.N1",
+   "src": "L001721.A37.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "계정(k)",
+   "act": "∃ e. 구분경리(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "보조금과 선거비용 계정",
+   "tgt_class": "record",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "id": "A37.N2",
+   "src": "L001721.A37.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "수입명세(c)",
+   "act": "수입명세(c)",
+   "tgt": "수입 상세내역",
+   "tgt_class": "record",
+   "obj": "수입의 상세내역",
+   "obj_class": "record",
+   "note": "정의 규정",
+   "id": "A37.N3",
+   "src": "L001721.A37.P2.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "지출명세(x)",
+   "act": "지출명세(x)",
+   "tgt": "지출 상세내역",
+   "tgt_class": "record",
+   "obj": "지출의 상세내역",
+   "obj_class": "record",
+   "note": "정의 규정",
+   "id": "A37.N4",
+   "src": "L001721.A37.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "e",
+    "x",
+    "m"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "현저히싼값(e)",
+   "act": "∃ a. 통상가액계상(a) ∧ 행위자(a,x) ∧ 대상(a,m)",
+   "tgt": "지출금액",
+   "tgt_class": "money",
+   "obj": "지출금액",
+   "obj_class": "money",
+   "note": "통상 거래가격 상당액 계상; 현저히 싼 값 판단은 불확정 개념",
+   "id": "A37.N5",
+   "src": "L001721.A37.P2.I2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "중앙당(x)",
+   "cond": "정치자금지출(x) ∧ 당헌당규(r)",
+   "act": "∃ p. 회계절차(p) ∧ 정함(x,r,p)",
+   "tgt": "회계처리 절차",
+   "tgt_class": "rule",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "note": "지출을 공개적ㆍ민주적으로 처리하기 위한 목적 조건",
+   "id": "A38.N1",
+   "src": "L001721.A38.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "중앙당(x)",
+   "cond": "당헌당규(r)",
+   "act": "∃ s. 예산결산위원회(s) ∧ 포함(r,s)",
+   "tgt": "당헌당규 내용",
+   "tgt_class": "rule",
+   "obj": "당헌당규",
+   "obj_class": "rule",
+   "id": "A38.N2",
+   "src": "L001721.A38.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "중앙당(x)",
+   "cond": "당헌당규(r)",
+   "act": "∃ s. 지출결의서(s) ∧ 포함(r,s)",
+   "tgt": "당헌당규 내용",
+   "tgt_class": "rule",
+   "obj": "당헌당규",
+   "obj_class": "rule",
+   "id": "A38.N3",
+   "src": "L001721.A38.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "중앙당(x)",
+   "cond": "당헌당규(r)",
+   "act": "∃ s. 구입지급품의서(s) ∧ 포함(r,s)",
+   "tgt": "당헌당규 내용",
+   "tgt_class": "rule",
+   "obj": "당헌당규",
+   "obj_class": "rule",
+   "id": "A38.N4",
+   "src": "L001721.A38.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "예산결산위원회(x)",
+   "cond": "분기(x,e)",
+   "act": "∃ s. 회계절차(s) ∧ 확인검사(e,s)",
+   "tgt": "회계처리절차 준수 여부",
+   "tgt_class": "record",
+   "obj": "회계절차",
+   "obj_class": "rule",
+   "id": "A38.N5",
+   "src": "L001721.A38.P3.I1"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "예산결산위원회(x)",
+   "cond": "분기(x,e)",
+   "act": "∃ s. 예금잔액(s) ∧ 확인검사(e,s)",
+   "tgt": "예금계좌 잔액",
+   "tgt_class": "record",
+   "obj": "예금잔액",
+   "obj_class": "record",
+   "id": "A38.N6",
+   "src": "L001721.A38.P3.I2"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "예산결산위원회(x)",
+   "cond": "분기(x,e)",
+   "act": "∃ s. 수입내역(s) ∧ 확인검사(e,s)",
+   "tgt": "정치자금 수입",
+   "tgt_class": "record",
+   "obj": "수입내역",
+   "obj_class": "record",
+   "id": "A38.N7",
+   "src": "L001721.A38.P3.I3"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "예산결산위원회(x)",
+   "cond": "분기(x,e)",
+   "act": "∃ s. 지출내역(s) ∧ 확인검사(e,s)",
+   "tgt": "정치자금 지출",
+   "tgt_class": "record",
+   "obj": "지출내역",
+   "obj_class": "record",
+   "id": "A38.N8",
+   "src": "L001721.A38.P3.I4"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "예산결산위원회(x)",
+   "cond": "분기(x,a)",
+   "act": "∃ c. 공개(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 지체없이(a,e)",
+   "tgt": "확인ㆍ검사 결과",
+   "tgt_class": "record",
+   "obj": "확인검사결과",
+   "obj_class": "record",
+   "note": "상대방 y 는 당원",
+   "id": "A38.N9",
+   "src": "L001721.A38.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "선거관리위원회위원(x) ∨ 선거관리위원회직원(x)",
+   "cond": "선거비용(i) ∧ 확인필요(i)",
+   "act": "∃ e. 열람(e) ∧ 행위자(e,x) ∧ 대상(e,회계장부)",
+   "tgt": "회계장부 그 밖의 출납서류",
+   "tgt_class": "record",
+   "obj": "선거비용",
+   "obj_class": "money",
+   "alt": "∃ y. 관계인(y) ∧ 조사(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "note": "병렬 1/2: 보거나 조사할 수 있음; 대상이 두 갈래이므로 act 는 열람 또는 조사",
+   "id": "A43.N1",
+   "src": "L001721.A43.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "선거관리위원회위원(x) ∨ 선거관리위원회직원(x)",
+   "cond": "선거비용(i) ∧ 확인필요(i)",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,x) ∧ 내용(e,자료)",
+   "tgt": "보고 또는 자료의 제출",
+   "tgt_class": "record",
+   "obj": "선거비용",
+   "obj_class": "money",
+   "note": "병렬 2/2",
+   "id": "A43.N2",
+   "src": "L001721.A43.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "j",
+    "a",
+    "e"
+   ],
+   "subject": "요구받은자(x)",
+   "cond": "∃ e. 요구(e) ∧ 상대방(e,x)",
+   "act": "∃ f. 따름(f) ∧ 행위자(f,x) ∧ 지체없이기한사건(a,f)",
+   "tgt": "선거관리위원회의 요구",
+   "tgt_class": "measure",
+   "obj": "회계장부 및 자료 제출 요구",
+   "obj_class": "act",
+   "id": "A43.N3",
+   "src": "L001721.A43.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "선거관리위원회(x)",
+   "cond": "위반사실(k) ∧ 인정(x,k)",
+   "act": "∃ e. 고발(e) ∧ 행위자(e,x) ∧ 상대방(e,관할수사기관) ∨ ∃ e. 수사의뢰(e) ∧ 행위자(e,x) ∧ 상대방(e,관할수사기관) ∨ ∃ e. 조치(e) ∧ 행위자(e,x)",
+   "tgt": "고발 또는 수사의뢰 그 밖의 필요한 조치",
+   "tgt_class": "act",
+   "obj": "회계장부·회계보고서 위반",
+   "obj_class": "record",
+   "note": "제42조제6항 이의신청 및 제1항 열람·제출 자료에 의한 인정 근거",
+   "id": "A43.N4",
+   "src": "L001721.A43.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "i",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "정치자금(i) ∧ ∃ x. 기부(e,x) ∧ 대상(e,i) ∧ 법근거(e)",
+   "act": "∃ y. 기부금품법(y) ∧ 적용배제(e,y)",
+   "tgt": "적용",
+   "tgt_class": "rule",
+   "obj": "기부금품의 모집 및 사용에 관한 법률",
+   "obj_class": "rule",
+   "note": "법률 간 적용 관계를 정하는 조항: 이 법에 따라 정치자금을 기부하거나 받는 경우 해당 법률의 적용이 배제된다",
+   "id": "A62.N1",
+   "src": "L001721.A62"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "자유의사(x)",
+   "cond": "⊤",
+   "act": "∃ b. 후원회(b) ∧ 회원(x,b)",
+   "tgt": "후원회 회원",
+   "tgt_class": "right",
+   "obj": "후원회",
+   "obj_class": "body",
+   "exempt": "기부불가(x) ∨ 정당당원불가(x)",
+   "note": "단서는 제31조제1항 및 정당법 제22조 참조",
+   "id": "A8.N1",
+   "src": "L001721.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "m"
+   ],
+   "subject": "∃ b. 후원회(b) ∧ 행위자(x,b)",
+   "cond": "회원명부(m)",
+   "act": "∃ e. 비치(e) ∧ 행위자(e,x) ∧ 대상(e,m)",
+   "tgt": "회원명부",
+   "tgt_class": "record",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A8.N2",
+   "src": "L001721.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "m",
+    "y"
+   ],
+   "subject": "회원명부(m)",
+   "cond": "¬ (재판상요구(y,m) ∨ 회원자격확인(y,m))",
+   "act": "¬ 열람요구(m,y)",
+   "tgt": "회원명부 열람",
+   "tgt_class": "record",
+   "obj": "회원명부",
+   "obj_class": "record",
+   "id": "A8.N3",
+   "src": "L001721.A8.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "v",
+    "j"
+   ],
+   "subject": "범죄수사(i)",
+   "cond": "회원명부(i) ∧ 행위자(i,x)",
+   "act": "∃ v. 영장(v) ∧ ∃ j. 법관(j) ∧ 발부(j,v)",
+   "tgt": "법관이 발부한 영장",
+   "tgt_class": "record",
+   "obj": "회원명부",
+   "obj_class": "record",
+   "id": "A8.N4",
+   "src": "L001721.A8.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "f",
+    "e"
+   ],
+   "subject": "∃ c. 회원명부(c) ∧ 직무알게됨(x,f)",
+   "cond": "사실(f)",
+   "act": "∃ e. 누설(e) ∧ 행위자(e,x) ∧ 내용(e,f)",
+   "tgt": "직무상 알게 된 사실",
+   "tgt_class": "record",
+   "obj": "회원명부",
+   "obj_class": "record",
+   "id": "A8.N5",
+   "src": "L001721.A8.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "후원금기부(x,i)",
+   "act": "∃ e c. 교부(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 정치자금영수증(c) ∧ 기한30일(e,i)",
+   "tgt": "정치자금영수증",
+   "tgt_class": "record",
+   "obj": "후원금",
+   "obj_class": "money",
+   "id": "A17.N1",
+   "src": "L001721.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "무정액영수증(c) ∧ 전자적형태(c)",
+   "act": "∃ e. 위조변조방지조치(e,c) ∧ 행위자(e,x)",
+   "tgt": "위조·변조 방지 기술적 조치",
+   "tgt_class": "measure",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N2",
+   "src": "L001721.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "무정액영수증(c) ∧ 소액후원금(i,c)",
+   "act": "∃ e. 교부(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "exempt": "전자적형태(c) ∧ 인터넷교부(c)",
+   "tgt": "무정액영수증",
+   "tgt_class": "record",
+   "obj": "후원금",
+   "obj_class": "money",
+   "note": "단서: 전자적 형태 인터넷 교부는 제외",
+   "id": "A17.N3",
+   "src": "L001721.A17.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "후원금기부(x,i) ∧ 연간만원이하(i) ∧ 매년연말(t)",
+   "act": "∃ e. 발행교부(e) ∧ 행위자(e,x) ∧ 시점(e,t)",
+   "tgt": "정치자금영수증",
+   "tgt_class": "record",
+   "obj": "후원금",
+   "obj_class": "money",
+   "id": "A17.N4",
+   "src": "L001721.A17.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "∃ j. 후원금기부(x,i) ∧ 해당사유(i)",
+   "act": "∃ e. 발행(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 정치자금영수증(c) ∧ 보관(e)",
+   "exempt": "∃ j. 후원인(j,i) ∧ 교부(j)",
+   "tgt": "정치자금영수증",
+   "tgt_class": "record",
+   "obj": "후원금",
+   "obj_class": "money",
+   "note": "제5항 각 호 사유 중 하나에 해당 (수령거부·익명연락불명·연간1만원이하)",
+   "id": "A17.N5",
+   "src": "L001721.A17.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "발급받고자함(x)",
+   "act": "∃ e s. 제출(e) ∧ 행위자(e,x) ∧ 내용(e,s) ∧ 신청서(s) ∧ 관할선관위(y,x) ∧ 상대방(e,y)",
+   "tgt": "신청서·제작비용",
+   "tgt_class": "record",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N6",
+   "src": "L001721.A17.P6"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "후원회(x)",
+   "cond": "∃ c. 정액영수증(c) ∧ 발급받음(x,c)",
+   "act": "¬ (액면가총액(x,t) ∧ 연간모금한도(x,t))",
+   "tgt": "정액영수증 액면가총액",
+   "tgt_class": "money",
+   "obj": "정액영수증",
+   "obj_class": "record",
+   "id": "A17.N7",
+   "src": "L001721.A17.P7"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "연간모금한도(x,t)",
+   "act": "∃ e c. 발급받음(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 정액영수증(c)",
+   "tgt": "정액영수증",
+   "tgt_class": "record",
+   "obj": "정액영수증",
+   "obj_class": "record",
+   "id": "A17.N8",
+   "src": "L001721.A17.P7"
+  },
+  {
+   "slot": "N10",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "후원회(x)",
+   "cond": "정액영수증(c) ∧ 교부(c,y)",
+   "act": "¬ 후원회명(c)",
+   "tgt": "후원회명",
+   "tgt_class": "record",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N10",
+   "src": "L001721.A17.P9"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "미사용영수증(c) ∧ 발급받음(x,c)",
+   "act": "∃ e. 사용실태보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 관할선관위(y,x) ∧ 기한31일(e)",
+   "tgt": "사용실태",
+   "tgt_class": "record",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N11",
+   "src": "L001721.A17.P10"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "해산(x) ∧ 미사용영수증(c)",
+   "act": "∃ e. 반납(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,y) ∧ 관할선관위(y,x)",
+   "tgt": "미사용 정치자금영수증",
+   "tgt_class": "record",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N12",
+   "src": "L001721.A17.P10"
+  },
+  {
+   "slot": "N13",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "후원회(x)",
+   "cond": "정액영수증(c) ∨ 무정액영수증(c)",
+   "act": "¬ (기부받음(x,c) ∧ 상이금액(c,c))",
+   "tgt": "상이 금액",
+   "tgt_class": "money",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N13",
+   "src": "L001721.A17.P11"
+  },
+  {
+   "slot": "N15",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "선거관리위원회(x)",
+   "cond": "일련번호(c) ∧ 발급(x,c)",
+   "act": "¬ (일련번호공개(x,c) ∨ 고지(x,c)) ∧ ¬ 법률절차(x)",
+   "tgt": "일련번호",
+   "tgt_class": "record",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N15",
+   "src": "L001721.A17.P12"
+  },
+  {
+   "slot": "N16",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "후원회(x)",
+   "cond": "금융기관(y) ∧ 입금(y,x)",
+   "act": "∃ e. 입금의뢰인정보요청(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "입금의뢰인 성명·연락처",
+   "tgt_class": "personal_data",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N16",
+   "src": "L001721.A17.P13"
+  },
+  {
+   "slot": "N17",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "입금의뢰인정보요청(e,y) ∧ 금융실명거래특례(x)",
+   "act": "∃ e2. 알림(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 기한지체없이(e,e2)",
+   "tgt": "입금의뢰인 정보",
+   "tgt_class": "personal_data",
+   "obj": "정치자금영수증",
+   "obj_class": "record",
+   "id": "A17.N17",
+   "src": "L001721.A17.P13"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a",
+    "z"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "회계보고완료(a,x) ∧ 선임권자(z) ∧ 회계장부등(y)",
+   "act": "∃ e. 인계(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 대상(e,y) ∧ 지체없이(a,e)",
+   "tgt": "회계장부등",
+   "tgt_class": "record",
+   "obj": "회계장부등",
+   "obj_class": "record",
+   "note": "선임권자 z 와 회계책임자 x 의 결속은 암묵적",
+   "id": "A44.N1",
+   "src": "L001721.A44.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "선임권자(z)",
+   "cond": "회계책임자(x) ∧ 회계보고완료(a,x) ∧ 회계장부등(y)",
+   "act": "∃ e. 보존(e) ∧ 행위자(e,z) ∧ 대상(e,y) ∧ 보존기간3년(e,a)",
+   "tgt": "회계장부등",
+   "tgt_class": "record",
+   "obj": "회계장부등",
+   "obj_class": "record",
+   "id": "A44.N2",
+   "src": "L001721.A44.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "b"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "선임권자(z) ∧ 회계장부등(y) ∧ ∃ c. 관할선관위(b,c) ∧ 동의획득(c,z)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,y)",
+   "tgt": "회계장부등의 보존",
+   "tgt_class": "record",
+   "obj": "회계장부등",
+   "obj_class": "record",
+   "note": "제1항 규정에 불구하고 적용; 동의획득 사건을 ∃로 묶어 자유변수 제거",
+   "id": "A44.N3",
+   "src": "L001721.A44.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "자(x)",
+   "cond": "정치자금부정수수죄(x)",
+   "act": "징역5년이하벌금천만원이하(x)",
+   "tgt": "정치자금부정수수",
+   "tgt_class": "act",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "exempt": "∃ y. 친족관계(x,y)",
+   "note": "단서의 친족 예외 포함; 구성원 주체 확장은 구성원위반으로 표현",
+   "id": "A45.N1",
+   "src": "L001721.A45.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "자(x)",
+   "cond": "후원회지정권자아님기구설치(x,y)",
+   "act": "징역5년이하벌금천만원이하(x)",
+   "tgt": "기구",
+   "tgt_class": "act",
+   "obj": "후원회",
+   "obj_class": "body",
+   "id": "A45.N2",
+   "src": "L001721.A45.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "자(x)",
+   "cond": "기한내기부한도위반(x,k)",
+   "act": "징역5년이하벌금천만원이하(x)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "후원금",
+   "obj_class": "money",
+   "id": "A45.N3",
+   "src": "L001721.A45.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "자(x)",
+   "cond": "모금방법위반(x,k)",
+   "act": "징역5년이하벌금천만원이하(x)",
+   "tgt": "후원금",
+   "tgt_class": "money",
+   "obj": "후원금",
+   "obj_class": "money",
+   "id": "A45.N4",
+   "src": "L001721.A45.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "자(x)",
+   "cond": "기탁위반(x,k)",
+   "act": "징역5년이하벌금천만원이하(x)",
+   "tgt": "기탁금",
+   "tgt_class": "money",
+   "obj": "기탁금",
+   "obj_class": "money",
+   "id": "A45.N5",
+   "src": "L001721.A45.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "자(x)",
+   "cond": "제한위반기부(x,k)",
+   "act": "징역5년이하벌금천만원이하(x)",
+   "tgt": "정치자금",
+   "tgt_class": "money",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "id": "A45.N6",
+   "src": "L001721.A45.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "자(x)",
+   "cond": "알선위반(x,k)",
+   "act": "징역5년이하벌금천만원이하(x)",
+   "tgt": "기부",
+   "tgt_class": "act",
+   "obj": "정치자금",
+   "obj_class": "money",
+   "id": "A45.N7",
+   "src": "L001721.A45.P2.I6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ c. 청년추천보조금(c) ∧ 계상(e,c)",
+   "tgt": "청년추천보조금 예산",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "note": "계상 금액은 최근 국회의원선거 선거권자 총수×100원 (수량 조건은 주석)",
+   "id": "A26_3.N1",
+   "src": "L001721.A26_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ q. 정당(p) ∧ 청년후보자(q) ∧ 추천(p,q)",
+   "act": "∃ c. 청년추천보조금(c) ∧ 배분지급(e,c,p)",
+   "tgt": "청년추천보조금",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "id": "A26_3.N2",
+   "src": "L001721.A26_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "⊤",
+   "act": "∃ c. 청년추천보조금(c) ∧ 계상(e,c)",
+   "tgt": "지역구선거 청년추천보조금 총액",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "note": "총액 규정: 해당 연도 예산 계상액의 100분의 50 을 각 선거 총액으로 한다",
+   "id": "A26_3.N3",
+   "src": "L001721.A26_3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p) ∧ 지역구총수비율(p,20)",
+   "act": "∃ c. 청년추천보조금(c) ∧ 배분지급(e,c,p)",
+   "tgt": "청년추천보조금 총액의 100분의 50",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "note": "제1호 각 목 기준(국회의석수 40%, 득표수 40%, 지역구 청년후보자수 20%)은 배분 비율 규칙이며 skip 대상 수치",
+   "id": "A26_3.N4",
+   "src": "L001721.A26_3.P2.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p) ∧ 지역구총수비율(p,15) ∧ ¬지역구총수비율(p,20)",
+   "act": "∃ c. 청년추천보조금(c) ∧ 배분지급(e,c,p)",
+   "tgt": "청년추천보조금 총액의 100분의 30",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "id": "A26_3.N5",
+   "src": "L001721.A26_3.P2.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p) ∧ 지역구총수비율(p,15) ∧ 배분액(c,p)",
+   "act": "최소액초과금지(c,p)",
+   "tgt": "배분액",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "id": "A26_3.N6",
+   "src": "L001721.A26_3.P2.I2"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p) ∧ 지역구총수비율(p,10) ∧ ¬지역구총수비율(p,15)",
+   "act": "∃ c. 청년추천보조금(c) ∧ 배분지급(e,c,p)",
+   "tgt": "청년추천보조금 총액의 100분의 20",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "id": "A26_3.N7",
+   "src": "L001721.A26_3.P2.I3"
+  },
+  {
+   "slot": "N8",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "p",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "정당(p) ∧ 지역구총수비율(p,10) ∧ 배분액(c,p)",
+   "act": "최소액초과금지(c,p)",
+   "tgt": "배분액",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "id": "A26_3.N8",
+   "src": "L001721.A26_3.P2.I3"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "∃ a. 후보자등록마감(a) ∧ 2일이내(a,e)",
+   "act": "∃ c. 청년추천보조금(c) ∧ 배분지급(e,c,p)",
+   "tgt": "청년추천보조금",
+   "tgt_class": "money",
+   "obj": "청년추천보조금",
+   "obj_class": "money",
+   "note": "2일 이내 기한은 ot 가 아닌 시간 표지; 2일이내는 timely 로 선언하지 않고 arity 2 사건 관계로 둠",
+   "id": "A26_3.N9",
+   "src": "L001721.A26_3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "정당(x)",
+   "cond": "정당보조금사용가능(c) ∧ 보조금(c) ∧ 운영경비(c)",
+   "act": "¬ 사용(x,c)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "exempt": "정당보조금사용가능(c)",
+   "note": "열거 항목 9개 외 사용 금지; 열거 항목 세부는 생략",
+   "id": "A28.N1",
+   "src": "L001721.A28.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "정당(x)",
+   "cond": "보조금지급받은정당(x) ∧ 경상보조금지급(x,c)",
+   "act": "∃ e. 시도당배분(e,c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "경상보조금",
+   "tgt_class": "money",
+   "obj": "경상보조금",
+   "obj_class": "money",
+   "note": "100분의 10 이상 배분·지급 의무",
+   "id": "A28.N3",
+   "src": "L001721.A28.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "정당(x)",
+   "cond": "보조금지급받은정당(x) ∧ 경상보조금지급(x,c)",
+   "act": "∃ e. 여성정치발전사용(e,c) ∧ 청년정치발전사용(e,c) ∧ 행위자(e,x)",
+   "tgt": "경상보조금",
+   "tgt_class": "money",
+   "obj": "경상보조금",
+   "obj_class": "money",
+   "note": "여성 100분의10 이상, 청년 100분의5 이상 사용 의무; 비율 세부 생략",
+   "id": "A28.N4",
+   "src": "L001721.A28.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "정당(x)",
+   "cond": "공직선거후보자(y) ∧ 소속당원(y,x)",
+   "act": "후보자보조금지원(x,y)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "예비후보자 포함; 소속 당원 요건",
+   "id": "A28.N5",
+   "src": "L001721.A28.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "정당(x)",
+   "cond": "여성추천보조금(c) ∨ 장애인추천보조금(c) ∨ 청년추천보조금(c)",
+   "act": "(여성추천보조금(c) → 여성후보자선거경비(c)) ∧ (장애인추천보조금(c) → 장애인후보자선거경비(c)) ∧ (청년추천보조금(c) → 청년후보자선거경비(c))",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "제1항 적용 배제(§28①에도 불구하고)",
+   "id": "A28.N6",
+   "src": "L001721.A28.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "각급선거관리위원회(x)",
+   "cond": "위반여부확인필요(x)",
+   "act": "보조금지출조사(x,y,c)",
+   "tgt": "보조금 지출",
+   "tgt_class": "measure",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "조사 대상 y 는 관계인; 필요성 판단은 open_texture",
+   "id": "A28.N7",
+   "src": "L001721.A28.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "∃ k. 정치자금수입지출(k,x)",
+   "act": "∃ e. 회계보고(e) ∧ 행위자(e,x) ∧ 대상(e,관할선거관리위원회)",
+   "tgt": "관할 선거관리위원회",
+   "tgt_class": "body",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "note": "기한은 연간회계보고기한(e) 으로 정함",
+   "id": "A40.N1",
+   "src": "L001721.A40.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "중앙당",
+   "tgt_class": "body",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "note": "병렬 1/2 — 중앙당·정책연구소는 가목 기한 적용",
+   "id": "A40.N2",
+   "src": "L001721.A40.P1.I1.S3"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "시ㆍ도당",
+   "tgt_class": "body",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "note": "병렬 2/2 — 시ㆍ도당·정당선거사무소는 나목 기한 적용",
+   "id": "A40.N3",
+   "src": "L001721.A40.P1.I1.S3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "∃ d. 해당사유발생(d) ∧ 행위자(d,x) ∧ 기한14일이내(d,e)",
+   "act": "∃ e. 회계보고(e) ∧ 행위자(e,x) ∧ 대상(e,관할선거관리위원회)",
+   "tgt": "관할 선거관리위원회",
+   "tgt_class": "body",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "note": "제2항 각 호 사유 발생 시 14일 이내",
+   "id": "A40.N4",
+   "src": "L001721.A40.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "재산상황",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "note": "정당은 12월 31일 현재 회계보고에 한함",
+   "id": "A40.N5",
+   "src": "L001721.A40.P3.I1.S1"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,정치자금수입지출명세서)",
+   "tgt": "정치자금의 수입과 지출명세서",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "id": "A40.N6",
+   "src": "L001721.A40.P4.I1"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,영수증사본)",
+   "tgt": "영수증 그 밖의 증빙서류 사본",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "id": "A40.N7",
+   "src": "L001721.A40.P4.I2"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,예금통장사본)",
+   "tgt": "예금통장 사본",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "id": "A40.N8",
+   "src": "L001721.A40.P4.I3"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,감사의견서및심사의결서사본)",
+   "tgt": "감사의견서 및 심사의결서 사본",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "note": "정당·후원회 회계책임자 한정",
+   "id": "A40.N9",
+   "src": "L001721.A40.P4.I4"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,공인회계사감사의견서)",
+   "tgt": "공인회계사 감사의견서",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "exempt": "∃ k. 정치자금수입지출(k,x) ∧ ¬정치자금수입지출(k,x)",
+   "note": "중앙당·후원회 한정; 수입·지출 없으면 면제",
+   "id": "A40.N10",
+   "src": "L001721.A40.P4.I5"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 대상(e,잔여재산인계인수서)",
+   "tgt": "잔여재산의 인계ㆍ인수서",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "note": "반환ㆍ보전받은 날부터 30일까지 제출",
+   "id": "A40.N11",
+   "src": "L001721.A40.P4.I6"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "회계책임자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,예비후보자선거비용지출내역서사본)",
+   "tgt": "예비후보자 선거비용 지출내역서 사본",
+   "tgt_class": "record",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "id": "A40.N12",
+   "src": "L001721.A40.P4.I7"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "선거사무소회계책임자(x)",
+   "cond": "⊤",
+   "act": "∃ e. 연대서명날인(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "정당 대표자 또는 공직선거후보자와 선거사무장 서명날인",
+   "tgt_class": "person",
+   "obj": "회계보고",
+   "obj_class": "record",
+   "exempt": "선거연락소인경우(x)",
+   "note": "선거연락소인 경우 선거연락소장 서명날인으로 대체",
+   "id": "A40.N13",
+   "src": "L001721.A40.P5"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "중앙선거관리위원회(x)",
+   "cond": "보조금지급대상정당(p) ∧ 회수(i) ∧ 감액대상(i)",
+   "act": "감액지급(i)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "회수가 어려운 때에 한한 감액 지급 권능",
+   "id": "A29.N2",
+   "src": "L001721.A29"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A51.P1",
+   "src": "L001721.A51.P1",
+   "sort": "과태료",
+   "imposer": "관할 선거관리위원회",
+   "mandatory": true,
+   "subject": "위반행위자(x)",
+   "trigger": "당비영수증발행교부해태(x,e) ∨ 유급사무직원초과(x) ∨ 동행요구불응(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A51.P2",
+   "src": "L001721.A51.P2",
+   "sort": "과태료",
+   "imposer": "관할 선거관리위원회",
+   "mandatory": true,
+   "subject": "위반행위자(x)",
+   "trigger": "인계인수지체(x) ∨ 지출결의서미비지출(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A51.P3",
+   "src": "L001721.A51.P3",
+   "sort": "과태료",
+   "imposer": "관할 선거관리위원회",
+   "mandatory": true,
+   "subject": "위반행위자(x)",
+   "trigger": "신고보고신청해태(x) ∨ 등록신청허위(x) ∨ 회원자격위반가입(x) ∨ 사용실태보고해태(x) ∨ 잔여재산인계해태(x) ∨ 회계책임자위반선임(x) ∨ 회계구분경리위반(x) ∨ 회계보고첨부서류누락(x) ∨ 출석요구불응(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 1000000
+    }
+   ]
+  },
+  {
+   "id": "A46",
+   "src": "L001721.A46",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 당비영수증발급(x) ∨ 당비영수증위반(x)",
+   "trigger": "당비영수증발급(x) ∨ 당비영수증위반(x) ∨ 회원명부열람강요(x) ∨ 회원명부누설(x) ∨ 후원금기부위반(x) ∨ 영수증번호누설(x) ∨ 회계장부위반(x) ∨ 회계장부인계위반(x) ∨ 비밀누설위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 6000000
+    }
+   ]
+  },
+  {
+   "id": "A45.P3",
+   "src": "L001721.A45.P3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "제공금품(x,y)",
+   "trigger": "정치자금부정수수(x) ∨ ∃ k. 제공금품(k,x)",
+   "cap": []
+  },
+  {
+   "id": "A45.P3-추징",
+   "src": "L001721.A45.P3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "제공금품(x,y)",
+   "trigger": "몰수불능(y)",
+   "cap": []
+  },
+  {
+   "id": "A47.P1",
+   "src": "L001721.A47.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "정치자금위반의무(x)",
+   "trigger": "사적경비지출(e,x) ∨ 영수증미교부(x) ∨ 인계해태(x) ∨ 보조금용도위반(x) ∨ 잔액미반환(x) ∨ 예금계좌미신고(x) ∨ 인계인수해태(x) ∨ 회계책임자외수입지출(x) ∨ 미신고계좌수입지출(x) ∨ 증빙서류위반(x) ∨ 허위감사보고(x) ∨ 기부내역정치이용(x) ∨ 신고자보호의무위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 4000000
+    }
+   ]
+  },
+  {
+   "id": "A47.P2",
+   "src": "L001721.A47.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "조사자료거부(x)",
+   "trigger": "조사자료거부(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A29.I1",
+   "src": "L001721.A29.I1",
+   "sort": "과징금",
+   "imposer": "중앙선거관리위원회",
+   "mandatory": false,
+   "subject": "정당(x)",
+   "trigger": "∃ e. 회계보고허위누락(x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "ratio": [
+      2,
+      1
+     ],
+     "of": "허위누락금액"
+    }
+   ]
+  },
+  {
+   "id": "A29.I2",
+   "src": "L001721.A29.I2",
+   "sort": "과징금",
+   "imposer": "중앙선거관리위원회",
+   "mandatory": false,
+   "subject": "정당(x)",
+   "trigger": "용도외사용(x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "ratio": [
+      2,
+      1
+     ],
+     "of": "위반사용보조금"
+    }
+   ]
+  },
+  {
+   "id": "A29.I3",
+   "src": "L001721.A29.I3",
+   "sort": "과징금",
+   "imposer": "중앙선거관리위원회",
+   "mandatory": false,
+   "subject": "정당(x)",
+   "trigger": "용도외사용2항(x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "ratio": [
+      2,
+      1
+     ],
+     "of": "위반사용보조금"
+    }
+   ]
+  },
+  {
+   "id": "A29.I4",
+   "src": "L001721.A29.I4",
+   "sort": "과징금",
+   "imposer": "중앙선거관리위원회",
+   "mandatory": false,
+   "subject": "정당(x)",
+   "trigger": "추천보조금용도외사용(x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "ratio": [
+      2,
+      1
+     ],
+     "of": "위반사용보조금"
+    }
+   ]
+  },
+  {
+   "id": "A29.I5",
+   "src": "L001721.A29.I5",
+   "sort": "과징금",
+   "imposer": "중앙선거관리위원회",
+   "mandatory": false,
+   "subject": "정당(x)",
+   "trigger": "회계보고미이행(x,e)",
+   "cap": [
+    {
+     "when": "중앙당(x)",
+     "ratio": [
+      25,
+      100
+     ],
+     "of": "지급보조금"
+    },
+    {
+     "when": "시도당(x)",
+     "ratio": [
+      2,
+      1
+     ],
+     "of": "중앙당지원보조금"
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "L001721.A15.P4.1",
+   "src": "L001721.A15.P4",
+   "as": "1회 광고",
+   "who": "∃ e. 광고(e) ∧ 같은날발행(e,y)",
+   "scope": {
+    "uids": [
+     "L001721.A15.P4"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A3.P2.deem",
+   "src": "L001721.A3.I2",
+   "as": "기부",
+   "who": "∃ a. 제3자비용부담(x) ∨ 무상대여등이익(x)",
+   "scope": {
+    "allPenal": false
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L001721.A10.P3",
+   "src": "L001721",
+   "as": "후원회가 기부받은 것",
+   "who": "후원회(x)",
+   "scope": {
+    "uids": [
+     "L001721.A10.P3"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L001721.A19.P1.deem",
+   "src": "L001721.A19.P1",
+   "as": "후원회 대표 지위 승계",
+   "who": "후원회(x)",
+   "scope": {
+    "uids": [
+     "L001721.A19.P1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

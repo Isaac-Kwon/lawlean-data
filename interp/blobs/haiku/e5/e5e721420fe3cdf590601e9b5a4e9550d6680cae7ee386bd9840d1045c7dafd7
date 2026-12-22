@@ -1,0 +1,884 @@
+{
+ "law": "L000747",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "상계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A492",
+   "gloss": "x 는 상계"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "계약금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A565",
+   "gloss": "x 는 계약금"
+  },
+  {
+   "name": "보상료금액",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000747.A7",
+   "gloss": "x 는 보상료의 금액 (보상계약금액에 보상손실 가능성과 정부 사무처리비 등을 고려하여 대통령령 요율을 곱한 금액)",
+   "params": [
+    "x"
+   ],
+   "def": "⊤"
+  },
+  {
+   "name": "요율",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000747.A7",
+   "instrument": "대통령령",
+   "what": "보상료 산정에 곱하는 요율"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "보상손실",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000747.A4",
+   "gloss": "x 는 정부가 보상계약에 의하여 보상하는 손실",
+   "params": [
+    "x"
+   ],
+   "def": "∃ c. 원자력손해(c) ∧ 배상함(x,c)"
+  },
+  {
+   "name": "원자력손해",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000747.A2.I2",
+   "see": "배상법 제2조제1항제2호",
+   "gloss": "x 는 원자력손해"
+  },
+  {
+   "name": "정상운전손해",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000747.A4.I1",
+   "instrument": "대통령령",
+   "what": "정상적인 원자로의 운전등"
+  },
+  {
+   "name": "기타원자력손해",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000747.A4.I2",
+   "instrument": "대통령령",
+   "what": "제1호 외의 원자력손해"
+  },
+  {
+   "name": "배상함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A4",
+   "gloss": "y 를 원자력사업자 x 가 배상함"
+  },
+  {
+   "name": "보상계약체결사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000747.A8",
+   "gloss": "x 는 보상계약의 체결에 관하여 필요한 사항",
+   "instrument": "대통령령",
+   "what": "보상계약의 체결"
+  },
+  {
+   "name": "보상료납입사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000747.A8",
+   "gloss": "x 는 보상료의 납입시기·납입방법에 관하여 필요한 사항",
+   "instrument": "대통령령",
+   "what": "보상료의 납입시기·납입방법"
+  },
+  {
+   "name": "보상금지급사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000747.A8",
+   "gloss": "x 는 보상금의 지급시기·지급방법에 관하여 필요한 사항",
+   "instrument": "대통령령",
+   "what": "보상금의 지급시기·지급방법"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A11",
+   "gloss": "사건 e 로 개체 c 를 정부에 보고한다"
+  },
+  {
+   "name": "보상계약체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A11",
+   "gloss": "사람 x 가 시점 a 에 보상계약을 체결한다"
+  },
+  {
+   "name": "중요사항",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000747.A11",
+   "phrase": "원자로의 운전등에 관한 중요한 사항"
+  },
+  {
+   "name": "보고방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000747.A11",
+   "instrument": "대통령령",
+   "what": "보고하는 방법과 절차"
+  },
+  {
+   "name": "보고사항변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A11",
+   "gloss": "보고한 사항 c 가 변경된다"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "보상금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A14",
+   "gloss": "c 는 원자력손해에 관한 보상손실 사건 k 에 대해 정부가 지급한 보상금"
+  },
+  {
+   "name": "보상금반환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A14",
+   "gloss": "사건 e 로 원자력사업자 x 가 보상금 c 를 정부에 반환"
+  },
+  {
+   "name": "보고불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A14.I1",
+   "gloss": "x 가 제11조 보고를 하지 아니하거나 거짓 보고한 사항 k"
+  },
+  {
+   "name": "보고사항원자력손해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A14.I1",
+   "gloss": "k 는 보고불이행 사항으로 인한 원자력손해 i"
+  },
+  {
+   "name": "해지통지수령",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000747.A14.I2",
+   "gloss": "x 가 날짜 d 에 해지의 통지를 받음 (사건 g)"
+  },
+  {
+   "name": "해지효력발생전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A14.I2",
+   "gloss": "사건 a 가 해지의 효력 발생 전날 이전의 원자로 운전등 사건"
+  },
+  {
+   "name": "운전등손해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A14.I2",
+   "gloss": "k 는 해지 통지일부터 효력발생 전날까지 원자로 운전등으로 인한 원자력손해 i"
+  },
+  {
+   "name": "보상금지급사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A14",
+   "gloss": "사건 k 는 원자력손해 관련 보상손실에 대한 보상금 지급"
+  },
+  {
+   "name": "손해배상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 손해 y 의 배상 (배상 행위·채무)"
+  },
+  {
+   "name": "피해자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A24",
+   "gloss": "x 는 범죄·불법행위 y 의 피해자"
+  },
+  {
+   "name": "원자력손해배상보상계약",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000747",
+   "gloss": "x 는 원자력손해배상 보상계약 (원자력 손해배상법 제5조제2항에서 정의)",
+   "see": "L000748.A9.P1"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A1",
+   "gloss": "법 e 의 목적은 c 이다 (선언적)"
+  },
+  {
+   "name": "체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A3",
+   "gloss": "x 가 y 와 계약을 체결하는 행위"
+  },
+  {
+   "name": "원자력사업자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000747.A2.I3",
+   "gloss": "x 는 배상법 제2조제1항제3호의 원자력사업자",
+   "params": [
+    "x"
+   ],
+   "def": "원자력사업자(x)"
+  },
+  {
+   "name": "보상계약",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000747.A3",
+   "gloss": "x 는 원자력사업자와 정부 사이의 원자력손해배상 보상계약",
+   "params": [
+    "x"
+   ],
+   "def": "계약(x)"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "보상계약기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000747.A6",
+   "gloss": "x 는 보상계약의 기간"
+  },
+  {
+   "name": "체결일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A6",
+   "gloss": "시점 t 는 계약 c 를 체결한 날"
+  },
+  {
+   "name": "운전폐지일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A6",
+   "gloss": "시점 t 는 계약 c 의 대상이 되는 원자로의 운전등을 폐지하는 날"
+  },
+  {
+   "name": "대상원자로운전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A6",
+   "gloss": "행위 o 는 계약 c 의 대상이 되는 원자로의 운전등"
+  },
+  {
+   "name": "보상계약금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A5",
+   "gloss": "m 은 보상계약 c 의 보상계약금액"
+  },
+  {
+   "name": "원자로운전등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A2.I1",
+   "gloss": "k 는 원자로의 운전등으로 인한 사건"
+  },
+  {
+   "name": "인하여생김",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A9",
+   "gloss": "d 는 사건 k 로 인하여 생긴 것"
+  },
+  {
+   "name": "보상계약기간내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A9",
+   "gloss": "사건 k 가 보상계약 c 의 보상계약기간 안에 생김"
+  },
+  {
+   "name": "보상계약금액이내",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000747.A9",
+   "gloss": "금액 m 이 보상계약 c 의 보상손실 l 에 대한 보상계약금액 이내"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "보상금지급권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000747.A12",
+   "gloss": "x 는 보상금을 지급받을 권리"
+  },
+  {
+   "name": "행사가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A12",
+   "gloss": "사건 a 시점에 권리 x 를 행사할 수 있음"
+  },
+  {
+   "name": "행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A12",
+   "gloss": "사건 e 는 권리 x 의 행사"
+  },
+  {
+   "name": "시효소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000747.A12",
+   "gloss": "x 는 시효로 인하여 소멸한 권리"
+  },
+  {
+   "name": "이년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000747.A12",
+   "gloss": "기간 a 는 2년간"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A13",
+   "gloss": "x 가 보상계약에 따라 상대방 피해에 대해 금액 c 를 보상한 사건"
+  },
+  {
+   "name": "구상권보유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A13",
+   "gloss": "x 가 제3자 y 에 대하여 구상권을 가지고 있다"
+  },
+  {
+   "name": "대위가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A13",
+   "gloss": "정부 x 가 구상권 c 를 대위할 수 있는 상태"
+  },
+  {
+   "name": "구상금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A13",
+   "gloss": "원자력사업자 x 가 구상권 행사로 금액 c 를 지급받았다"
+  },
+  {
+   "name": "보상의무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A13",
+   "gloss": "정부 x 가 금액 c 범위에서 부담하는 보상의무"
+  },
+  {
+   "name": "관장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A18",
+   "gloss": "x 는 개체 y 의 업무를 관장한다 (업무 주체를 지정)"
+  },
+  {
+   "name": "법업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000747.A18",
+   "gloss": "x 는 이 법에 따른 정부의 업무이다"
+  },
+  {
+   "name": "원자력안전위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000747.A18",
+   "gloss": "x 는 원자력안전위원회이다 (원자력안전위원회 설치 법령 정의 기관)"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000747.A10",
+   "gloss": "x 는 회계연도"
+  },
+  {
+   "name": "회계연도내체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A10",
+   "gloss": "e 는 회계연도 y 안에 체결된 보상계약 사건"
+  },
+  {
+   "name": "체결합계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A10",
+   "gloss": "c 는 회계연도 y 안에 체결된 보상계약금액의 합계액"
+  },
+  {
+   "name": "의결금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A10",
+   "gloss": "c 는 회계연도 y 에 국회가 의결한 금액"
+  },
+  {
+   "name": "이내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A10",
+   "gloss": "금액 c 는 금액 d 이내이다"
+  },
+  {
+   "name": "승낙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A528",
+   "gloss": "x 는 청약에 대한 승낙"
+  },
+  {
+   "name": "승인받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A16.P1",
+   "gloss": "x 가 사건 e 에서 정부의 승인을 받는다"
+  },
+  {
+   "name": "정부승인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000747.A16.P1",
+   "gloss": "x 는 정부의 승인"
+  },
+  {
+   "name": "승낙하려하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A16.P1",
+   "gloss": "x 가 y 에 대한 배상책임의 전부 또는 일부를 승낙하려 한다"
+  },
+  {
+   "name": "피해자배상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A16.P1",
+   "gloss": "y 는 원자로의 운전등으로 인한 원자력손해의 피해자이다"
+  },
+  {
+   "name": "원자로운전손해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A16.P2.I1",
+   "gloss": "사건 k 는 원자로의 운전등으로 인하여 원자력손해가 생긴 경우이다"
+  },
+  {
+   "name": "배상책임소제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000747.A16.P2.I2",
+   "gloss": "배상책임 c 에 관하여 소가 제기되었거나 제기된 사건 k"
+  },
+  {
+   "name": "보고하다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000747.A16.P2",
+   "gloss": "x 가 사건 e 에서 사실 c 를 정부에 보고한다"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L000747.A16.P2",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이 (시간 불확정)"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항 및 제2항에 따른 승인과 보고에 필요한 사항",
+   "src": "L000747.A16.P3"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "원자력사업자(x)",
+   "cond": "원자력손해(c) ∧ (정상운전손해(c) ∨ 기타원자력손해(c))",
+   "act": "보상손실(x)",
+   "tgt": "보상손실",
+   "tgt_class": "money",
+   "obj": "보상손실",
+   "obj_class": "money",
+   "note": "제1호의 '정상적인 원자로의 운전등' 및 제2호의 손해 범위는 하위법령(대통령령)에 위임됨",
+   "id": "A4.N1",
+   "src": "L000747.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "원자력사업자(x)",
+   "cond": "∃ a. 보상계약체결(a,x)",
+   "act": "∃ e. 보고(e,c) ∧ 행위자(e,x) ∧ 상대방(e,정부) ∧ 내용(e,c) ∧ 중요사항(c) ∧ 보고방법(e)",
+   "tgt": "중요한 사항",
+   "tgt_class": "record",
+   "obj": "원자력사업자",
+   "obj_class": "body",
+   "note": "정부는 상대방 개체; 보고방법은 대통령령 위임",
+   "id": "A11.N1",
+   "src": "L000747.A11"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "원자력사업자(x)",
+   "cond": "보고사항변경(c,x)",
+   "act": "∃ e. 보고(e,c) ∧ 행위자(e,x) ∧ 상대방(e,정부) ∧ 내용(e,c)",
+   "tgt": "변경된 사항",
+   "tgt_class": "record",
+   "obj": "원자력사업자",
+   "obj_class": "body",
+   "note": "또한 같다: N1 의 의무를 변경 시점에도 동일하게 적용",
+   "id": "A11.N2",
+   "src": "L000747.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "i"
+   ],
+   "subject": "정부(x)",
+   "cond": "(보고불이행(x,k) ∧ 보고사항원자력손해(k,i)) ∨ (∃ g d. 해지통지수령(x,g,d) ∧ 운전등손해(g,i)) ∧ 보상금지급(c,k)",
+   "act": "∃ e. 보상금반환(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "note": "정부 지급 후 반환 명령 주체는 정부; 행위자 원자력사업자 명시 없어 주체 불일치 가능. 이행방법은 대통령령에 위임",
+   "id": "A14.N1",
+   "src": "L000747.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "l"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e c. 목적(e,c) ∧ 행위자(e,l) ∧ 내용(e,c)",
+   "tgt": "원자력손해 피해자 보호와 원자력사업 건전한 발전",
+   "tgt_class": "act",
+   "obj": "원자력손해배상 보상계약",
+   "obj_class": "rule",
+   "note": "목적 선언 조문이므로 규범 효력이 아니라 해석 지침. 규정함 대상은 원자력손해배상 보상계약에 관한 사항",
+   "id": "A1.N1",
+   "src": "L000747.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "원자력사업자(y)",
+   "act": "∃ e c. 체결(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 보상계약(c)",
+   "tgt": "보상계약",
+   "tgt_class": "right",
+   "obj": "원자력손해배상 보상계약",
+   "obj_class": "act",
+   "note": "정부의 체결 권한은 재량(may); 상대방 원자력사업자는 정의어 원자력사업자 기준",
+   "id": "A3.N1",
+   "src": "L000747.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "c",
+    "t1",
+    "t2"
+   ],
+   "subject": "보상계약기간(c)",
+   "cond": "계약(c) ∧ 체결일(t1,c) ∧ 운전폐지일(t2,c)",
+   "act": "기간(c) ∧ 시작(c,t1) ∧ 끝(c,t2)",
+   "tgt": "보상계약기간",
+   "tgt_class": "record",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "note": "보상계약기간은 체결일부터 운전폐지일까지로 정함. 시작·끝 술어는 기간의 정의 보충이 필요할 수 있음",
+   "id": "A6.N1",
+   "src": "L000747.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c",
+    "k",
+    "d",
+    "l",
+    "m"
+   ],
+   "subject": "정부(x)",
+   "cond": "보상계약(c) ∧ 보상계약에의한보상(x,c) ∧ 원자로운전등(k) ∧ 보상계약기간내(k,c) ∧ 인하여생김(d,k) ∧ 원자력손해(d) ∧ 보상손실(l,c) ∧ 보상계약금액(m,c)",
+   "act": "보상계약금액이내(m,c,l)",
+   "tgt": "보상금액",
+   "tgt_class": "money",
+   "obj": "보상계약금액",
+   "obj_class": "money",
+   "note": "보상금액의 한도 규정 — 행위 주체 없는 한도(상한) 선언이므로 constitutive; 보상금액 자체는 vars 의 m 로 표현",
+   "id": "A9.N1",
+   "src": "L000747.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "보상금지급권리(x)",
+   "cond": "행사가능(a,x)",
+   "act": "시효소멸(x)",
+   "tgt": "보상금을 지급받을 권리",
+   "tgt_class": "right",
+   "obj": "보상금을 지급받을 권리",
+   "obj_class": "right",
+   "note": "권리 행사 가능일로부터 2년간 행사하지 아니하면 시효로 소멸. 기간 계산 세부는 open_texture 후보 아님(수치 명시)",
+   "id": "A12.N1",
+   "src": "L000747.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "보상(i,x) ∧ 구상권보유(i,c)",
+   "act": "대위가능(x,c)",
+   "tgt": "구상권",
+   "tgt_class": "right",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "note": "대위 효과를 선언하는 조항이므로 kind 는 declaration으로 둠",
+   "id": "A13.N1",
+   "src": "L000747.A13"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "구상금지급(i,c)",
+   "act": "¬ 보상의무(x,c)",
+   "tgt": "보상의무",
+   "tgt_class": "right",
+   "obj": "보상계약",
+   "obj_class": "record",
+   "note": "지급받은 금액 한도에서 보상의무가 소멸하는 자동 효과",
+   "id": "A13.N2",
+   "src": "L000747.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "b",
+    "w"
+   ],
+   "subject": "원자력안전위원회(b)",
+   "cond": "법업무(w)",
+   "act": "관장(b,w)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "정부의 업무",
+   "obj_class": "act",
+   "note": "주체는 정부 업무 전체에 대한 관장 권한을 가진 기관으로 기술; 관장 대상은 이 법에 따른 정부의 업무",
+   "id": "A18.N1",
+   "src": "L000747.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "d"
+   ],
+   "subject": "정부(x)",
+   "cond": "회계연도(y) ∧ 체결합계(c,y) ∧ 의결금액(d,y)",
+   "act": "이내(c,d)",
+   "tgt": "보상계약금액의 합계액",
+   "tgt_class": "money",
+   "obj": "보상계약금액",
+   "obj_class": "money",
+   "note": "정부의 1회계연도 체결 합계가 국회 의결 금액 이내라는 상한 제약; 체결합계는 회계연도 y 안 체결 사건들의 합으로 정의됨",
+   "id": "A10.N1",
+   "src": "L000747.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "보상계약상대방(x) ∧ 원자력사업자(x)",
+   "cond": "피해자배상(y,x) ∧ 승낙하려하다(x,y)",
+   "act": "∃ b. 정부승인(b) ∧ 승인받다(e,x) ∧ 대상(e,b)",
+   "tgt": "배상책임 승낙",
+   "tgt_class": "right",
+   "obj": "보상계약",
+   "obj_class": "act",
+   "note": "승낙하려는 경우의 전제 조건으로 정부 승인 의무",
+   "id": "A16.N1",
+   "src": "L000747.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "a"
+   ],
+   "subject": "보상계약상대방(x) ∧ 원자력사업자(x)",
+   "cond": "(원자로운전손해(k,x) ∨ 배상책임소제기(k,c)) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e b. 보고하다(e,x,c) ∧ 대상(e,b) ∧ 정부(b) ∧ 지체없이(a,e)",
+   "tgt": "사실 보고",
+   "tgt_class": "record",
+   "obj": "원자력손해",
+   "obj_class": "act",
+   "note": "각 호 어느 하나에 해당하는 경우 지체 없이 보고",
+   "id": "A16.N2",
+   "src": "L000747.A16.P2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

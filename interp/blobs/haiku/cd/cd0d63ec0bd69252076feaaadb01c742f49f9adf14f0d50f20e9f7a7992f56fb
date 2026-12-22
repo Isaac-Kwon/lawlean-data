@@ -1,0 +1,353 @@
+{
+ "law": "L001350",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "범인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A151",
+   "gloss": "x 는 범죄 y 의 범인"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "뇌물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A129",
+   "gloss": "x 는 뇌물"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "제공뇌물",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "뇌물(x) ∧ ∃ e. 제공(e) ∧ 대상(e,x)",
+   "src": "L001350.A5",
+   "gloss": "이 법에 규정된 범죄행위에 제공된 뇌물"
+  },
+  {
+   "name": "범인외취득자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001350.A5",
+   "gloss": "x 는 범인이 아닌 자로서 물건 i 를 정황을 알면서 취득한 자"
+  },
+  {
+   "name": "정황인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001350.A5",
+   "gloss": "x 가 물건 i 의 정황을 알고 있음"
+  },
+  {
+   "name": "소유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001350.A5",
+   "gloss": "x 가 물건 i 를 소유함"
+  },
+  {
+   "name": "범죄행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A5",
+   "gloss": "c 는 이 법에 규정된 범죄행위"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소시효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A249",
+   "gloss": "x 는 공소시효"
+  },
+  {
+   "name": "공소시효완성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A6",
+   "gloss": "x 는 공소시효가 완성된 공소 또는 사건"
+  },
+  {
+   "name": "법인규정적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A6",
+   "gloss": "x 는 제4조에 따라 처벌 대상이 되는 법인"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "처벌함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001350.A1",
+   "gloss": "행위 e 가 대상 행위 c 를 처벌하는 것"
+  },
+  {
+   "name": "기여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001350.A1",
+   "gloss": "행위 e 가 국제상거래 질서 확립에 기여하는 것"
+  },
+  {
+   "name": "뇌물제공행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001350.A1",
+   "gloss": "사건 e 는 국제상거래와 관련하여 외국공무원등에게 뇌물을 제공하는 행위 c"
+  },
+  {
+   "name": "외국공무원등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001350.A2",
+   "gloss": "이 법에서 정의된 외국공무원등",
+   "params": [
+    "x"
+   ],
+   "def": "외국공무원등(x)"
+  },
+  {
+   "name": "국제상거래질서",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001350.A1",
+   "phrase": "건전한 국제상거래 질서",
+   "gloss": "건전한 국제상거래 질서 (불확정 개념)"
+  },
+  {
+   "name": "협약이행사항",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001350.A1",
+   "phrase": "이행에 필요한 사항",
+   "gloss": "경제협력개발기구 협약의 이행에 필요한 사항 (불확정 개념)"
+  },
+  {
+   "name": "목적규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A1",
+   "gloss": "x 는 이 법이 규정하는 목적 선언"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "자본금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A451",
+   "gloss": "x 는 회사 y 의 자본금"
+  },
+  {
+   "name": "외국정부공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A2.I1",
+   "gloss": "x 는 임명직 또는 선출직을 불문하고 외국정부(모든 단계 포함)의 입법·행정·사법업무에 종사하는 사람"
+  },
+  {
+   "name": "외국공공기능수행자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001350.A2.I2",
+   "gloss": "x 는 외국의 공공기능 수행자 (목 가·나·다 중 하나에 해당)",
+   "params": [
+    "x"
+   ],
+   "def": "외국정부위임업무수행(x) ∨ 공공단체업무종사(x) ∨ 외국정부출자기업임직원(x)"
+  },
+  {
+   "name": "외국정부위임업무수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A2.I2.S1",
+   "gloss": "x 는 외국정부로부터 공적 업무를 위임받아 수행하는 사람"
+  },
+  {
+   "name": "공공단체업무종사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A2.I2.S2",
+   "gloss": "x 는 특정한 공적 업무를 수행하기 위해 법령에 따라 설립된 공공단체 또는 공공기관의 업무에 종사하는 사람"
+  },
+  {
+   "name": "외국정부출자기업임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A2.I2.S3",
+   "gloss": "x 는 외국정부가 납입자본금의 50퍼센트를 초과하여 출자하였거나 실질적 지배력을 행사하는 기업체의 임직원 (차별적 특혜 없이 일반 사경제 주체와 동등 경쟁하는 기업은 제외)"
+  },
+  {
+   "name": "공적국제기구업무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001350.A2.I3",
+   "gloss": "x 는 공적 국제기구의 업무를 수행하는 사람"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "i",
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "제공뇌물(i) ∧ ∃ c. 범죄행위(c) ∧ 제공(c,i) ∧ (∃ b. 범인(b,c) ∧ 소유(b,i) ∨ ∃ b. 범인외취득자(b,i) ∧ 정황인지(b,i))",
+   "act": "몰수(i)",
+   "tgt": "뇌물",
+   "tgt_class": "money",
+   "obj": "몰수",
+   "obj_class": "measure",
+   "note": "제5조는 몰수 대상 요건과 효과를 함께 규정한 선언적 조문; 범인 외 취득자 조건은 vars 와 cond 로 표현",
+   "id": "A5.N1",
+   "src": "L001350.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "법인규정적용(x)",
+   "cond": "⊤",
+   "act": "공소시효완성(x)",
+   "tgt": "공소시효",
+   "tgt_class": "proceeding",
+   "obj": "공소시효",
+   "obj_class": "proceeding",
+   "note": "기한 7년 경과로 완성되는 자동 효과; 기산점은 원문에 없음",
+   "id": "A6.N1",
+   "src": "L001350.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b) ∧ 행위자(e,b)",
+   "cond": "⊤",
+   "act": "목적규정(c) ∧ 처벌함(e,c) ∧ 기여(e,c) ∧ 뇌물제공행위(c,c)",
+   "tgt": "국제상거래 질서",
+   "tgt_class": "rule",
+   "obj": "뇌물",
+   "obj_class": "act",
+   "note": "목적 선언 조문으로 규범적 의무 없음; 이 법은 법 개체 b 로 표현",
+   "id": "A1.N1",
+   "src": "L001350.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 외국공무원등(x) ↔ (외국정부공무원(x) ∨ 외국공공기능수행자(x) ∨ 공적국제기구업무자(x))",
+   "tgt": "외국공무원등",
+   "tgt_class": "person",
+   "obj": "외국공무원등",
+   "obj_class": "person",
+   "note": "정의 슬롯 — 호별 세부 요건은 어휘 항목으로 분해됨",
+   "id": "A2.N1",
+   "src": "L001350.A2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

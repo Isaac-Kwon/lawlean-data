@@ -1,0 +1,54 @@
+# sym run haiku_laws (20261211_010520)
+
+- model `claude-haiku-5-5`, think off, workers 8, 계획 83032, 이번 실행 0 ({}), 0.58시간
+- 수락 **70365/82879** (84.9%); 시도별 1회 53761, 2회 12234, 3회 4370
+- 묶음별 수락: gold 129/146, base 3671/3917, law 66565/78816
+- 정답지 비교 (57조문): 슬롯 정렬 1.00, 규범 kind 0.81 (n=220), skip 종류 0.74 (n=39), tgt_class 0.72 (n=220), obj_class 0.75 (n=220)
+- tgt·obj 채움 (규범 187073개, 14_sym_axes 보충 포함): tgt 100%, obj 100%
+- 평균 출력 토큰 1461, 평균 0초/요청
+- 기계적 보정 (자동 선언 술어·상수 인자→∃·변수 가림): constant_arg 27481, auto_declared 56660, arity_variant 113051, shadow 47082, implicit_exists 32368, nested_arg 1082
+- Lean: 법령 묶음 1740개 → `out/sym_run/haiku_laws/lean` (`cd lean && lake env lean <home>/Documents/lawlean/out/sym_run/haiku_laws/lean/<법령>.lean`); 생성 실패 0
+
+
+## 실패 조문의 마지막 오류 (상위 40)
+
+- L001584.A126_7: JSONDecodeError: Expecting value: line 1 column 1 (char 0): '이전 답에서 N17 의 `요건충족` 인자 수 오류를 고치고, 전체를 다시 낸다. 핵심은 `요건충족` 을 1항 술어로 쓰는 것, 그리고 `제10항에 따른 요건` 은 `요건충족(x)
+- L000660.A15_2: JSONDecodeError: Expecting value: line 1 column 1 (char 0): '오류 수정: 특정 기관을 상수로 쓰지 않고 변수·술어로 표현했다. 또한 N10 deeming 은 deemings 에, N12 delegation 은 vocab 에 선언하고 ski
+- L012522.A23: JSONDecodeError: Expecting ',' delimiter: line 1 column 1131 (char 1130): '{"vocab":[{"name":"개발사업촉진","arity":1,"kind":"prim","src":"L012522.A23.P1","gloss":"x 
+- L009943.A10: JSONDecodeError: Expecting value: line 1 column 1 (char 0): '오류를 고쳐 전체를 다시 답한다. 주요 수정: 식에서 상수 기관명(해양수산부장관 등)을 변수+술어로 바꾸고, 슬롯 N2 의 선택 주체를 "∃ z. … ∧ 행위자(b,z)" 형태로
+- L001654.A51: JSONDecodeError: Unterminated string starting at: line 1 column 6003 (char 6002): '{"vocab": [{"name": "부당표시광고", "arity": 2, "kind": "prim", "src": "L001654.A18
+- L012265.A30: JSONDecodeError: Expecting ':' delimiter: line 1 column 2336 (char 2335): '{"vocab": [{"name": "전수교육학교선정", "arity": 2, "kind": "prim", "src": "L012265.A30", "gl
+- L000064.A48: JSONDecodeError: Expecting property name enclosed in double quotes: line 1 column 118 (char 117): '{"vocab":[{"name":"손해배상보장계약","arity":1,"kind":"prim","src":"L
+- L014908.A6: JSONDecodeError: Extra data: line 1 column 3514 (char 3513): '{"vocab": [{"name": "위원", "arity": 1, "kind": "prim", "src": "L014908.A6.P1", "gloss": "x 는 위원회의 위
+- L001707.A31: 식 오류: bad token at 5: 'ㆍ외국인관서의장(x)' in '지방출입국ㆍ외국인관서의장(x)'
+- L001707.A33: 식 오류: '영주증을' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 영주증을(b) ∧ … 처럼 변수와 술어로 (in '영주증을 발급받은 사람(x)')
+- L001707.A34: 식 오류: bad token at 5: 'ㆍ외국인관서(x)' in '지방출입국ㆍ외국인관서(x)'
+- L001707.A51: 식 오류: '긴급사정' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 긴급사정(b) ∧ … 처럼 변수와 술어로 (in '보호조건(y) ∧ 긴급사정')
+- L001707.A11: N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N2: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A39: N3: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A3: 식 오류: '대한민국에서' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 대한민국에서(b) ∧ … 처럼 변수와 술어로 (in '대한민국에서 대한민국 밖의 지역으로 출국하려(x) ∧ 유효한여권(x)')
+- L001707.A6: 식 오류: bad token at 6: ': 입국심사필요(x)' in '입국심사필요: 입국심사필요(x)'
+- L001707.A19_5: N12: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A14: 식 오류: '제11조제1항' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 제11조제1항(b) ∧ … 처럼 변수와 술어로 (in '제11조제1항 각 호의 어느 하나에 해당하는 외국인승무원(y)')
+- L001707.A13: N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A9: 식 오류: '외국인을' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 외국인을(b) ∧ … 처럼 변수와 술어로 (in '외국인을 초청하려는 자(x)')
+- L001707.A63: 식 오류: bad token at 5: 'ㆍ외국인관서의 장(x)' in '지방출입국ㆍ외국인관서의 장(x)'
+- L001707.A30: 식 오류: A30.N2: 재입국허가 takes 2 args, got 1 — 선언: 재입국허가(2) 사람 x 가 제30조에 따른 재입국허가. 인자 수를 맞추거나, 뜻이 다르면 다른 이름으로 새로 선언
+- L001707.A75: 식 오류: A75.N1: free variable · in 승무원명부승객명부첨부 — vars 나 ∀/∃ 로 묶을 것
+- L001707.A65: 식 오류: bad token at 5: 'ㆍ외국인관서의 장(x)' in '지방출입국ㆍ외국인관서의 장(x)'
+- L001707.A12_3: 식 오류: A12_3.N1: 행위자 takes 2 args, got 1 — 선언: 행위자(2). 인자 수를 맞추거나, 뜻이 다르면 다른 이름으로 새로 선언
+- L001707.A100: 식 오류: 'x' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. x(b) ∧ … 처럼 변수와 술어로 (in 'x')
+- L001707.A4_4: 식 오류: bad token at 39: ' > 3)) ∨ 소재불' in '중대명백위해우려(i) ∨ (수사장애우려(i) ∧ ¬(출국금지총기간(i) > 3)) ∨ 소재불명(i)'
+- L001707.A12_2: 식 오류: A12_2.N5: free variable _ in 생체정보제공 — vars 나 ∀/∃ 로 묶을 것
+- L001707.A17: N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N2: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N3: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는
+- L001707.A89_2: N2: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A91_2: 식 오류: '파일에' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 파일에(b) ∧ … 처럼 변수와 술어로 (in '파일에 수록된 내용')
+- L001707.A56_2: N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N2: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A29_2: 식 오류: '검사' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 검사(b) ∧ … 처럼 변수와 술어로 (in '검사 또는 수사기관(x)')
+- L001707.A41: 식 오류: '외국인의' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 외국인의(b) ∧ … 처럼 변수와 술어로 (in '외국인의 사회통합 지원 목적(y)')
+- L001707.A83: N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A19_2: N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N3: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A33_2: 식 오류: bad token at 12: 'ㆍ외국인관서의 장(x)' in '체류지 관할 지방출입국ㆍ외국인관서의 장(x)'
+- L001707.A48: N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A40: N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L001707.A56_3: N2: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N3: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N4: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는

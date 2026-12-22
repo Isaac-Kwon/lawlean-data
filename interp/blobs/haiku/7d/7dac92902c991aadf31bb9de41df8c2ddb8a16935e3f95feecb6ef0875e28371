@@ -1,0 +1,4229 @@
+{
+ "law": "L010008",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "지방의료원",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "의료기관(x) ∧ 설립(x) ∧ 목적(x)",
+   "src": "L010008.A2",
+   "gloss": "x 는 지역주민에 대한 의료사업을 수행할 목적으로 이 법에 따라 설립된 의료기관"
+  },
+  {
+   "name": "의료기관",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001788.A3.P1",
+   "src": "L010008.A2",
+   "gloss": "의료법상 의료기관 (정의어 차용)"
+  },
+  {
+   "name": "설립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A2",
+   "gloss": "x 는 이 법에 따라 설립된 것이다"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A2",
+   "gloss": "x 는 지역주민에 대한 의료사업을 수행할 목적을 가진다"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A7.P1",
+   "gloss": "x 는 지방의료원이 수행하는 사업"
+  },
+  {
+   "name": "사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A7.P1",
+   "gloss": "e 는 지방의료원 x 가 사업을 수행하는 사건"
+  },
+  {
+   "name": "공동수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A7.P2",
+   "gloss": "e 는 다른 의료기관·대학·연구기관과 공동으로 사업을 수행하는 사건"
+  },
+  {
+   "name": "협약체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A7.P2",
+   "gloss": "e 는 인력·기술 지원에 관한 협약을 체결하는 사건"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "감사원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A97",
+   "gloss": "x 는 감사원"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "사원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사단·회사 y 의 사원"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "공시대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24.P1",
+   "gloss": "c 는 원장이 주민에게 공시해야 하는 운영 사항 항목 (x 는 항목을 공시하는 원장을 가리키는 인자 자리)"
+  },
+  {
+   "name": "공시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24.P1",
+   "gloss": "사건 e 는 주민에게 사항 c 를 공시하는 행위"
+  },
+  {
+   "name": "연도별운영목표예산사업계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I1",
+   "gloss": "c 는 연도별 운영목표와 예산서 및 사업계획서"
+  },
+  {
+   "name": "세입세출결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I2",
+   "gloss": "c 는 세입ㆍ세출 결산서"
+  },
+  {
+   "name": "임원운영인력현황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I3",
+   "gloss": "c 는 임원 및 운영인력 현황"
+  },
+  {
+   "name": "인건비예산집행현황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I4",
+   "gloss": "c 는 인건비 예산과 집행 현황"
+  },
+  {
+   "name": "단체협약내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I5",
+   "gloss": "c 는 원장과 직원 간 체결한 단체협약의 내용"
+  },
+  {
+   "name": "운영평가결과조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I6",
+   "gloss": "c 는 제21조에 따른 운영평가 결과와 그에 따른 조치사항"
+  },
+  {
+   "name": "운영진단결과조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I7",
+   "gloss": "c 는 제22조에 따른 운영진단 결과와 그에 따른 조치사항"
+  },
+  {
+   "name": "검사결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I8",
+   "gloss": "c 는 제23조제2항에 따른 검사 결과"
+  },
+  {
+   "name": "정관규정이사회회의록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I9",
+   "gloss": "c 는 정관, 규정 및 경영비밀 관련 사항을 제외한 이사회 회의록"
+  },
+  {
+   "name": "감사결과조치계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I10",
+   "gloss": "c 는 지방자치단체장의 감사결과(지적·처분요구·조치계획 포함) 또는 자체 감사 결과보고서"
+  },
+  {
+   "name": "감사원지방자치시정개선요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A24.P1.I11",
+   "gloss": "c 는 감사원법 제33·34·34의2조 또는 지방자치법 제50조제2항에 따라 받은 시정·개선 요구·권고 및 그 조치사항"
+  },
+  {
+   "name": "보건복지부령운영중요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "지방의료원 운영에 관한 중요한 사항",
+   "src": "L010008.A24.P1.I12"
+  },
+  {
+   "name": "매체공시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24.P2",
+   "gloss": "사건 e 는 홈페이지 및 보건복지부장관이 정하는 매체에 사항 c 를 공시하는 행위"
+  },
+  {
+   "name": "확인서류비치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24.P2",
+   "gloss": "사건 e 는 공시사항 확인에 필요한 서류를 주된 사무소에 갖추어 두는 행위"
+  },
+  {
+   "name": "공시시기방법절차위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "공시의 시기·방법 및 절차",
+   "src": "L010008.A24.P3"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "운영개선필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A24_2.P1",
+   "phrase": "운영 개선을 위하여 필요한 경우",
+   "gloss": "x 는 지방의료원의 운영 개선을 위하여 필요한 경우"
+  },
+  {
+   "name": "표준화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P1",
+   "gloss": "c 는 사항 k 를 표준화한 것"
+  },
+  {
+   "name": "통합공시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P1",
+   "gloss": "c 는 사항 k 를 통합하여 공시한 것"
+  },
+  {
+   "name": "자료제출요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P2",
+   "gloss": "e 는 원장 y 에게 통합공시 자료 제출을 요청하는 사건"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A24_2.P2",
+   "phrase": "특별한 사유가 없으면",
+   "gloss": "x 에게 요청에 응하지 않을 특별한 사유가 있음"
+  },
+  {
+   "name": "미이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P3",
+   "gloss": "x 가 사건 k(공시 또는 자료제출)를 이행하지 아니함"
+  },
+  {
+   "name": "거짓공시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P3",
+   "gloss": "x 가 거짓 사실을 공시하거나 거짓 자료를 제출함"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P3",
+   "gloss": "e 는 지방의료원 y 로 하여금 사실을 공고하게 하는 사건"
+  },
+  {
+   "name": "시정명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P3",
+   "gloss": "e 는 지방의료원 y 에게 허위 사실을 시정하도록 명령하는 사건"
+  },
+  {
+   "name": "인사조치요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P3",
+   "gloss": "e 는 지방자치단체장 y 에게 관련자 인사상 조치를 요청하는 사건"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A24_2.P3",
+   "gloss": "e 는 결과 c 를 보건복지부장관에게 통보하는 사건"
+  },
+  {
+   "name": "위임내용",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A24_2.P4",
+   "instrument": "보건복지부령",
+   "what": "통합공시의 기준·방법 및 공고의 방법"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "정관포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A6.P1",
+   "gloss": "c 는 지방의료원 x 의 정관에 포함되는 사항"
+  },
+  {
+   "name": "정관변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A6.P2",
+   "gloss": "변경 사건 e 는 지방의료원 x 의 정관을 바꾸는 것"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A6.P2",
+   "gloss": "사건 e 는 지방자치단체의 장이 인가하는 행위"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P2",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "목적사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I1",
+   "gloss": "목적"
+  },
+  {
+   "name": "명칭사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I2",
+   "gloss": "명칭"
+  },
+  {
+   "name": "소재지사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I3",
+   "gloss": "주된 사무소의 소재지"
+  },
+  {
+   "name": "사업사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I4",
+   "gloss": "사업에 관한 사항"
+  },
+  {
+   "name": "임직원사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I5",
+   "gloss": "임원 및 직원에 관한 사항"
+  },
+  {
+   "name": "조직사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I6",
+   "gloss": "조직에 관한 사항"
+  },
+  {
+   "name": "이사회사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I7",
+   "gloss": "이사회에 관한 사항"
+  },
+  {
+   "name": "재산회계사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I8",
+   "gloss": "재산과 회계에 관한 사항"
+  },
+  {
+   "name": "공고사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I9",
+   "gloss": "공고의 방법에 관한 사항"
+  },
+  {
+   "name": "정관변경사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I10",
+   "gloss": "정관의 변경에 관한 사항"
+  },
+  {
+   "name": "해산통합사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I11",
+   "gloss": "해산 및 통합에 관한 사항"
+  },
+  {
+   "name": "분원설치사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A6.P1.I11_2",
+   "gloss": "분원의 설치에 관한 사항"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A6.P1.I12",
+   "instrument": "대통령령",
+   "what": "정관에 포함할 그 밖의 사항"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "교육공무원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010008.A13.P1",
+   "gloss": "x 는 교육공무원",
+   "see": "공무원"
+  },
+  {
+   "name": "대학근무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13.P1",
+   "gloss": "x 는 「고등교육법」 제2조제1호에 따른 대학에 근무하는 사람"
+  },
+  {
+   "name": "연구기관근무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13.P1",
+   "gloss": "x 는 연구기관에 근무하는 사람"
+  },
+  {
+   "name": "의료기관근무자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13.P1",
+   "gloss": "x 는 의료기관에 근무하는 사람"
+  },
+  {
+   "name": "소속장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A13.P1",
+   "gloss": "x 는 개체 y 의 소속 대학·연구기관·의료기관의 장"
+  },
+  {
+   "name": "사업수행필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A13.P1",
+   "gloss": "개체 x 가 제7조 사업 수행을 위하여 필요한 경우 (y 는 사업)"
+  },
+  {
+   "name": "허가",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A13.P1",
+   "gloss": "x 가 소속장 y 로부터 행위 z 에 대한 허가를 받음"
+  },
+  {
+   "name": "겸직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A13.P1",
+   "gloss": "x 가 지방의료원 업무 y 를 겸함"
+  },
+  {
+   "name": "지방의료원업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13.P1",
+   "gloss": "x 는 지방의료원의 연구 또는 진료 업무"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13.P2",
+   "gloss": "x 는 겸직자의 직무"
+  },
+  {
+   "name": "보수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13.P2",
+   "gloss": "x 는 겸직자의 보수"
+  },
+  {
+   "name": "겸직필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13.P2",
+   "gloss": "x 는 겸직에 필요한 사항"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A13.P2",
+   "instrument": "대통령령",
+   "what": "겸직자의 직무·보수 및 겸직에 필요한 사항"
+  },
+  {
+   "name": "사업계획서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A16.P1",
+   "gloss": "사건 e 로 개체 c(사업계획서 및 예산서)를 작성한다"
+  },
+  {
+   "name": "사업연도시작전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A16.P1",
+   "gloss": "사건 a 가 사업연도 시작 이전 시점에 일어난다"
+  },
+  {
+   "name": "승인받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A16.P1",
+   "gloss": "사건 e 로 주체 x 가 승인을 받는다"
+  },
+  {
+   "name": "의결거침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A16.P1",
+   "gloss": "사건 e 로 이사회가 의결을 한다"
+  },
+  {
+   "name": "중요내용변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A16.P2",
+   "gloss": "사건 e 로 대통령령이 정하는 중요 내용을 변경한다"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A16.P3",
+   "gloss": "사건 e 로 개체 c 를 제출한다"
+  },
+  {
+   "name": "승인날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A16.P3",
+   "gloss": "사건 a 가 승인한 날이다"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A16.P1",
+   "gloss": "x 는 사업계획서 및 예산서이다"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A16.P1",
+   "gloss": "x 는 예산서이다"
+  },
+  {
+   "name": "원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P2",
+   "gloss": "x 는 지방의료원의 원장이다"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A16.P3",
+   "gloss": "x 는 보건복지부장관이다"
+  },
+  {
+   "name": "사업계획예산위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A16.P1",
+   "instrument": "대통령령",
+   "what": "사업계획서 및 예산서 작성 절차",
+   "gloss": "대통령령으로 정하는 바에 따라"
+  },
+  {
+   "name": "중요내용위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A16.P2",
+   "instrument": "대통령령",
+   "what": "중요 내용의 범위",
+   "gloss": "대통령령으로 정하는 중요 내용"
+  },
+  {
+   "name": "사업연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A16.P1",
+   "gloss": "x 는 사업연도이다"
+  },
+  {
+   "name": "승인된사업계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A16.P2",
+   "gloss": "사건 a 로 승인된 사업계획서 또는 예산서 c"
+  },
+  {
+   "name": "폐업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20_2.P1",
+   "gloss": "x 는 지방의료원의 폐업 또는 해산 행위"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A20_2.P1",
+   "gloss": "사건 e 에서 x 가 y 와 협의한다"
+  },
+  {
+   "name": "협의시기절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A20_2.P1",
+   "instrument": "대통령령",
+   "what": "협의의 시기ㆍ절차 등에 필요한 사항"
+  },
+  {
+   "name": "재산처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A20_2.P2",
+   "gloss": "해산에 따라 남은 재산 c 를 정관으로 정하는 바에 따라 처리"
+  },
+  {
+   "name": "국고보조금부분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20_2.P2",
+   "gloss": "x 는 남은 재산 중 국고보조금에 해당하는 부분"
+  },
+  {
+   "name": "국고귀속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20_2.P2",
+   "gloss": "x 를 국고로 귀속"
+  },
+  {
+   "name": "공공보건의료사업사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20_2.P2",
+   "gloss": "x 를 공공보건의료사업에 사용"
+  },
+  {
+   "name": "입원환자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A20_2.P3.I1",
+   "gloss": "x 는 지방의료원 y 의 입원 환자"
+  },
+  {
+   "name": "전원안내지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A20_2.P3.I1",
+   "gloss": "사건 e 에서 환자 y 의 다른 의료기관 전원을 위한 안내 및 지원"
+  },
+  {
+   "name": "재산확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A20_2.P3.I2",
+   "gloss": "사건 e 에서 보조금 등 사용 실태 및 남은 재산을 확인"
+  },
+  {
+   "name": "권익보호조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A20_2.P3.I3",
+   "gloss": "사건 e 에서 환자 권익 보호를 위한 필요한 조치"
+  },
+  {
+   "name": "지체없이폐업",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010008.A20_2.P1",
+   "phrase": "미리"
+  },
+  {
+   "name": "사업지원필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010008.A25",
+   "phrase": "필요한 경우에는",
+   "gloss": "e 가 지방의료원에서 수행하는 사업을 지원하기 위해 필요한 경우"
+  },
+  {
+   "name": "파견",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A25",
+   "gloss": "사건 e 에서 x 가 소속 공무원 y 를 지방의료원 z 에 파견"
+  },
+  {
+   "name": "소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A25",
+   "gloss": "y 는 x 의 소속 공무원"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "지방의료원임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A28",
+   "gloss": "x 는 지방의료원의 임직원"
+  },
+  {
+   "name": "형법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A28",
+   "gloss": "x 에 대해 형법 제129조부터 제132조까지의 규정을 적용하는 경우"
+  },
+  {
+   "name": "지방의료원설립운영지원사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A1",
+   "gloss": "지방의료원의 설립ㆍ운영 및 지원에 관한 사항"
+  },
+  {
+   "name": "지역주민건강증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A1",
+   "gloss": "지역주민의 건강 증진"
+  },
+  {
+   "name": "지역보건의료발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A1",
+   "gloss": "지역보건의료의 발전"
+  },
+  {
+   "name": "명칭",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A5",
+   "gloss": "c 는 개체 x 가 사용하는 명칭"
+  },
+  {
+   "name": "설립지방자치단체",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A5",
+   "gloss": "y 는 지방의료원 x 를 설립한 지방자치단체"
+  },
+  {
+   "name": "유사명칭",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A5",
+   "gloss": "c 는 명칭 d 와 유사한 명칭"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A8_2.P1",
+   "gloss": "x 의 임기가 기간 y 로 정해짐"
+  },
+  {
+   "name": "연임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8_2.P2",
+   "gloss": "x 가 임기 만료 후 연속하여 다시 임기를 맡음"
+  },
+  {
+   "name": "궐위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8_2.P3",
+   "gloss": "x 가 임기 중 공석이 됨"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A8_2.P3",
+   "gloss": "기관 e 가 x 를 직위에 임명함"
+  },
+  {
+   "name": "삼년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8_2.P1",
+   "gloss": "기간 y 가 3년임"
+  },
+  {
+   "name": "심의의결사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A9.P1",
+   "gloss": "c 는 이사회 e 가 심의·의결하도록 법정된 사항 (각 호)"
+  },
+  {
+   "name": "이사회설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A9.P1",
+   "gloss": "x 가 사항 y 를 심의·의결하기 위해 이사회를 둔다"
+  },
+  {
+   "name": "이사회구성원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A9.P2",
+   "gloss": "x 는 이사회의 구성원(원장 또는 이사)이다"
+  },
+  {
+   "name": "이사회소집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A9.P3",
+   "gloss": "x 가 이사회 y 를 소집한다"
+  },
+  {
+   "name": "이사회의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A9.P3",
+   "gloss": "x 가 이사회 y 의 의장이다"
+  },
+  {
+   "name": "개의정족수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A9.P4",
+   "gloss": "출석 e 가 이사회 y 의 재적이사 과반수에 해당하여 개의 요건을 충족한다"
+  },
+  {
+   "name": "의결정족수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A9.P4",
+   "gloss": "찬성 e 가 출석이사 과반수에 해당하여 의결 요건을 충족한다"
+  },
+  {
+   "name": "출석의견진술",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A9.P5",
+   "gloss": "x 가 이사회 y 에 출석하여 의견을 진술한다"
+  },
+  {
+   "name": "필요인정사항",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하는 사항",
+   "src": "L010008.A9.P1.I6"
+  },
+  {
+   "name": "정관정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "정관",
+   "what": "이사회 및 감사의 권한과 운영에 관한 필요 사항",
+   "src": "L010008.A9.P6"
+  },
+  {
+   "name": "지방의료원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P2",
+   "gloss": "x 는 지방의료원의 원장"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A10.P1",
+   "gloss": "x 는 지방의료원의 업무"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A10.P1",
+   "gloss": "x 는 지방의료원 소속 직원"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A10.P2",
+   "gloss": "x 는 지방의료원의 임원"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10.P1",
+   "gloss": "x 가 지방의료원 y 를 대표한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10.P1",
+   "gloss": "x 가 업무 y 를 총괄한다"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10.P1",
+   "gloss": "x 가 직원 y 를 지휘ㆍ감독한다"
+  },
+  {
+   "name": "직무수행불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A10.P2",
+   "gloss": "x 가 부득이한 사유로 직무를 수행할 수 없는 상태"
+  },
+  {
+   "name": "대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10.P2",
+   "gloss": "x 가 직무 y 를 대행한다"
+  },
+  {
+   "name": "정관순위",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010008.A10.P2",
+   "instrument": "정관",
+   "what": "임원의 대행 순위를 정관으로 정함",
+   "gloss": "x 를 y 순위로 대행하게 정관이 정함"
+  },
+  {
+   "name": "임면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A12",
+   "gloss": "c 는 개체 y 에 대해 원장 x 가 임명 또는 면직하는 행위의 대상"
+  },
+  {
+   "name": "정관으로정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010008.A12",
+   "instrument": "정관",
+   "what": "직원 임면의 바에 관한 사항"
+  },
+  {
+   "name": "예산조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13_2",
+   "gloss": "x 는 지방의료원의 조직·보수·재산관리 등 예산상의 조치를 수반하는 규정"
+  },
+  {
+   "name": "규정제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A13_2",
+   "gloss": "사건 e 는 개체 c 를 제정하는 행위"
+  },
+  {
+   "name": "규정개정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A13_2",
+   "gloss": "사건 e 는 개체 c 를 개정하는 행위"
+  },
+  {
+   "name": "의결완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A13_2",
+   "gloss": "사건 e 는 이사회 b 가 의결을 거친 행위"
+  },
+  {
+   "name": "보고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A13_2",
+   "gloss": "사건 e 는 보고 행위"
+  },
+  {
+   "name": "회계연도따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A14",
+   "gloss": "사업연도 x 는 회계연도 y 에 따른다"
+  },
+  {
+   "name": "수익금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A18",
+   "gloss": "x 는 제7조에 따른 사업으로 얻은 수익금이다"
+  },
+  {
+   "name": "보조금출연금기부금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A18",
+   "gloss": "x 는 제17조에 따른 보조금·출연금 또는 기부금이다"
+  },
+  {
+   "name": "기타수입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A18",
+   "gloss": "x 는 그 밖의 수입금이다"
+  },
+  {
+   "name": "운영재원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A18",
+   "gloss": "재원 x 로 기관 y 를 운영한다"
+  },
+  {
+   "name": "운영지침제정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A21_2.P1",
+   "gloss": "x 는 지방의료원에 적용할 운영지침을 정한 사건"
+  },
+  {
+   "name": "효율적운영필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010008.A21_2.P1",
+   "phrase": "지방의료원의 효율적인 운영 등을 위하여 필요하다고 인정하면",
+   "gloss": "c 의 판단 주체 x 가 지방의료원의 효율적 운영 등을 위해 필요하다고 인정함"
+  },
+  {
+   "name": "의견청취",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A21_2.P1",
+   "gloss": "사건 e 는 지방자치단체의 장의 의견을 듣는 행위"
+  },
+  {
+   "name": "운영지침통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A21_2.P2",
+   "gloss": "사건 e 는 운영지침을 통보하는 행위"
+  },
+  {
+   "name": "지방자치단체의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A21_2.P2",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "운영지침정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A21_2.P2",
+   "gloss": "사건 e 로 x 가 운영지침 c 를 정함"
+  },
+  {
+   "name": "운영지침사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A21_2.P1",
+   "gloss": "c 는 지방의료원에 적용할 운영지침의 사항 항목 (각 호의 사항)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "위임가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A26.P1",
+   "gloss": "x 는 보건복지부장관 권한 중 대통령령으로 정하는 바에 따라 지방자치단체의 장에게 위임 가능한 일부"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A26.P2",
+   "gloss": "x 는 지방자치단체 장의 권한 중 조례로 정하는 바에 따라 원장에게 위탁 가능한 일부"
+  },
+  {
+   "name": "목적수행필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A26.P2",
+   "phrase": "지방의료원의 목적수행을 위하여 필요한 경우"
+  },
+  {
+   "name": "위탁운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A26.P3",
+   "gloss": "x 는 지방의료원의 대학병원 등에 대한 위탁 운영에 관한 사항"
+  },
+  {
+   "name": "조례규정",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A26.P3",
+   "instrument": "조례",
+   "what": "위탁 운영에 관한 사항"
+  },
+  {
+   "name": "장관승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A26.P3",
+   "gloss": "사건 a 는 개체 x 에 대한 보건복지부장관의 승인"
+  },
+  {
+   "name": "보건복지부장관권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A26.P1",
+   "gloss": "x 는 이 법에 따른 보건복지부장관의 권한"
+  },
+  {
+   "name": "지방자치단체장권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A26.P2",
+   "gloss": "x 는 이 법에 따른 지방자치단체의 장의 권한"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A27",
+   "gloss": "x 에게 y 규정이 준용된다 (필요한 읽기 변경 포함)"
+  },
+  {
+   "name": "재단법인규정",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001706.A43",
+   "see": "민법 L001706.A43 재단법인 규정 범위"
+  },
+  {
+   "name": "재무제표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A447",
+   "gloss": "x 는 회사 y 의 재무제표"
+  },
+  {
+   "name": "장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20.P1",
+   "gloss": "x 는 보건복지부장관 또는 지방자치단체의 장"
+  },
+  {
+   "name": "결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20.P1",
+   "gloss": "x 는 사업연도마다 작성하는 세입ㆍ세출 결산서"
+  },
+  {
+   "name": "의결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20.P1",
+   "gloss": "x 는 이사회의 의결"
+  },
+  {
+   "name": "작성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20.P1",
+   "gloss": "사건 e 는 결산서를 작성하는 행위"
+  },
+  {
+   "name": "승인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20.P1",
+   "gloss": "사건 e 는 지방자치단체의 장이 결산서를 승인하는 행위"
+  },
+  {
+   "name": "첨부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20.P2",
+   "gloss": "사건 e 는 결산서에 서류를 첨부하는 행위"
+  },
+  {
+   "name": "감사증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20.P2.I2",
+   "gloss": "x 는 지방자치단체가 지정하는 공인회계사의 감사증명서"
+  },
+  {
+   "name": "결산내용서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A20.P2.I3",
+   "gloss": "x 는 결산의 내용을 명확하게 하기 위하여 보건복지부령으로 정하는 서류"
+  },
+  {
+   "name": "보건복지부령위임",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L010008.A20.P2.I3",
+   "instrument": "보건복지부령",
+   "what": "결산 내용을 명확하게 하는 서류"
+  },
+  {
+   "name": "자금차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A19.P1",
+   "gloss": "사건 e 로 x 가 필요한 자금을 장기 또는 일시 차입한다"
+  },
+  {
+   "name": "상환보증",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A19.P2",
+   "gloss": "사건 e 로 x 가 차입의 상환을 보증한다"
+  },
+  {
+   "name": "장기일시차입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A19.P2",
+   "gloss": "x 는 제1항의 장기 차입 또는 일시 차입"
+  },
+  {
+   "name": "지도감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A23",
+   "gloss": "x 가 y(지방의료원 업무)를 지도·감독한다"
+  },
+  {
+   "name": "보고요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A23",
+   "gloss": "사건 e 는 x 가 상대방에게 업무·회계 등에 관한 사항을 보고하게 하는 행위"
+  },
+  {
+   "name": "서류제출명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A23",
+   "gloss": "사건 e 는 x 가 상대방에게 필요한 서류의 제출을 명하는 행위"
+  },
+  {
+   "name": "지도감독필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A23",
+   "phrase": "필요하다고 인정할 때",
+   "gloss": "지도·감독을 위하여 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "권한증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A23",
+   "gloss": "x 가 y(권한)를 표시하는 증표를 지닌다"
+  },
+  {
+   "name": "증표제시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A23",
+   "gloss": "사건 e 는 x 가 상대방에게 증표를 보여주는 행위"
+  },
+  {
+   "name": "소속공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A23",
+   "gloss": "y 는 x 의 소속 공무원이다"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "분원두기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A4.P1",
+   "gloss": "x 가 지방의료원 y 에 분원을 둔다"
+  },
+  {
+   "name": "통합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A4.P1",
+   "gloss": "x 가 지방의료원 y 를 통합한다"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A4.P1",
+   "gloss": "x 에 대해 필요한 경우이다"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A4.P2",
+   "gloss": "지방의료원 x 가 성립한다"
+  },
+  {
+   "name": "검토",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A4.P4",
+   "gloss": "x 가 사안 y 를 미리 검토한다"
+  },
+  {
+   "name": "해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A4.P4",
+   "gloss": "사건 c 가 호 y 에 해당한다"
+  },
+  {
+   "name": "조례제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A4.P5",
+   "gloss": "x 가 사항 y 를 조례로 정한다"
+  },
+  {
+   "name": "방법절차사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "검토의 방법·절차 등 필요 사항",
+   "src": "L010008.A4.P4"
+  },
+  {
+   "name": "등기사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지방의료원 등기에 관한 필요 사항",
+   "src": "L010008.A4.P6"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "임원추천위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P2",
+   "gloss": "x 는 임원추천위원회"
+  },
+  {
+   "name": "추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A8.P2",
+   "gloss": "사건 e 로 개체 y 가 추천됨"
+  },
+  {
+   "name": "상근",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P5",
+   "gloss": "x 가 상근으로 근무함"
+  },
+  {
+   "name": "감사행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A8.P6",
+   "gloss": "x 가 지방의료원 y 의 업무 및 회계를 감사함"
+  },
+  {
+   "name": "보건소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P4.I1",
+   "gloss": "x 는 지역의 보건소장"
+  },
+  {
+   "name": "공공보건의료전문가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P4.I3",
+   "gloss": "x 는 공공보건의료 또는 병원 경영에 관한 학식·경험이 풍부한 보건의료분야 전문가"
+  },
+  {
+   "name": "지역주민대표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P4.I5",
+   "gloss": "x 는 지역주민 대표"
+  },
+  {
+   "name": "성별고려",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P4",
+   "gloss": "이사 구성에서 성별이 고려됨"
+  },
+  {
+   "name": "인원균형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P4",
+   "gloss": "제4항 각 호의 인원수가 균형을 이룸"
+  },
+  {
+   "name": "연임추천면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A8.P3",
+   "gloss": "연임 이사 등에 대해 임원추천위원회 추천을 거치지 않음(단서)"
+  },
+  {
+   "name": "delegated_임원추천절차",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L010008.A8.P2",
+   "instrument": "대통령령",
+   "what": "임원추천위원회의 구성과 추천 절차"
+  },
+  {
+   "name": "delegated_상근비상근",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L010008.A8.P5",
+   "instrument": "조례",
+   "what": "이사·감사의 상근 또는 비상근 여부"
+  },
+  {
+   "name": "delegated_추천절차방법",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L010008.A8.P7",
+   "instrument": "보건복지부령",
+   "what": "원장·이사의 임원추천위원회 추천 절차·방법"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "운영평가실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A21.P1",
+   "gloss": "e 는 주체 x 가 지방의료원에 대해 운영평가를 실시하는 행위"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A21.P1",
+   "gloss": "e 는 운영평가 결과에 따른 필요한 조치를 마련하는 행위, c 는 그 조치"
+  },
+  {
+   "name": "운영평가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A21",
+   "gloss": "x 는 지방의료원에 대한 운영평가"
+  },
+  {
+   "name": "필요하다고인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A21.P1",
+   "phrase": "필요하다고 인정하는 경우"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A21.P6",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "해임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A21.P6",
+   "gloss": "e 는 개체 y 를 해임하는 행위"
+  },
+  {
+   "name": "성과계약이행평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A21.P5",
+   "gloss": "e 는 원장의 성과계약 이행 여부와 이행정도를 평가하는 행위, c 는 성과계약서"
+  },
+  {
+   "name": "성과계약서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A21.P5",
+   "gloss": "x 는 제10조의2제1항제2호에 따른 성과계약서"
+  },
+  {
+   "name": "운영평가보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A21.P3",
+   "gloss": "x 는 운영평가보고서"
+  },
+  {
+   "name": "평가서류",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A21.P3",
+   "instrument": "대통령령",
+   "what": "운영평가 제출 서류"
+  },
+  {
+   "name": "공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A21.P4",
+   "gloss": "e 는 운영평가 결과 c 를 공표하는 행위"
+  },
+  {
+   "name": "운영개선계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A21.P4",
+   "gloss": "x 는 운영개선계획"
+  },
+  {
+   "name": "지도권고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A21.P4",
+   "gloss": "e 는 필요한 지도나 권고를 하는 행위"
+  },
+  {
+   "name": "제출기한",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010008.A21.P3",
+   "phrase": "1개월 이내"
+  },
+  {
+   "name": "보건복지부령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010008.A21.P7",
+   "instrument": "보건복지부령",
+   "what": "운영평가의 세부 기준과 절차"
+  },
+  {
+   "name": "운영진단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A22.P1",
+   "gloss": "x 는 운영진단"
+  },
+  {
+   "name": "운영진단실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A22.P1",
+   "gloss": "사건 e 로 개체 x 에 대한 운영진단이 실시됨"
+  },
+  {
+   "name": "운영진단결과공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A22.P1",
+   "gloss": "사건 e 로 개체 x 에 대한 운영진단 결과가 공표됨"
+  },
+  {
+   "name": "당기순손실발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A22.P1.I1",
+   "gloss": "개체 x 에 연도 y 의 당기 순손실이 발생함"
+  },
+  {
+   "name": "경영수입현저감소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A22.P1.I2",
+   "gloss": "개체 x 의 경영수입이 전년도 대비 현저하게 감소함"
+  },
+  {
+   "name": "특별사유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A22.P1.I2",
+   "phrase": "특별한 사유 없이"
+  },
+  {
+   "name": "사업규모축소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A22.P1.I3",
+   "gloss": "x 의 사업 규모가 축소됨"
+  },
+  {
+   "name": "경영구조개편필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A22.P1.I3",
+   "phrase": "경영 구조를 개편할 필요가 있는 경우"
+  },
+  {
+   "name": "공공보건의료비중저하",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A22.P1.I4",
+   "phrase": "공공보건의료사업이 차지하는 비중이 현저하게 낮은 경우"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010008.A22.P1.I5",
+   "phrase": "필요하다고 인정하는 경우"
+  },
+  {
+   "name": "조치요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A22.P2",
+   "gloss": "사건 e 로 주체 x 가 상대 y 에게 조치 c 를 하도록 요청함"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A22.P3",
+   "gloss": "사건 e 로 개체 x 가 요청 r 에 따름"
+  },
+  {
+   "name": "운영진단위임",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L010008.A22.P1",
+   "instrument": "대통령령",
+   "what": "운영진단의 방법과 절차"
+  },
+  {
+   "name": "임기계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A10_2.P1.I1",
+   "gloss": "c 는 원장이 임기 중 달성하여야 할 운영목표, 성과에 대한 보상과 책임 등에 관한 계약"
+  },
+  {
+   "name": "성과계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A10_2.P1.I2",
+   "gloss": "c 는 원장이 해당 연도에 달성하여야 할 구체적인 운영목표에 관한 성과계약"
+  },
+  {
+   "name": "체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10_2.P1",
+   "gloss": "사건 e 로 개체 c 를 체결한다"
+  },
+  {
+   "name": "임명시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10_2.P2.I1",
+   "gloss": "사건 a 가 원장의 임명 시점에 일어난다"
+  },
+  {
+   "name": "회계연도개시후1개월",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "매 회계연도 개시 후 1개월 이내",
+   "src": "L010008.A10_2.P2.I2",
+   "gloss": "사건 e 가 매 회계연도 개시 후 1개월 이내에 일어난다"
+  },
+  {
+   "name": "보수책정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10_2.P3",
+   "gloss": "사건 e 는 원장의 다음 연도 보수를 책정하는 행위"
+  },
+  {
+   "name": "반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10_2.P3",
+   "gloss": "사건 e 로 개체 c(운영목표 달성 정도)를 보수 책정에 반영한다"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10_2.P4",
+   "gloss": "사건 e 로 개체 c(계약 내용)를 변경한다"
+  },
+  {
+   "name": "불가피사정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "계약 내용을 변경할 불가피한 사정",
+   "src": "L010008.A10_2.P4",
+   "gloss": "x 에 계약 내용 변경이 불가피하게 된 사정이 발생함"
+  },
+  {
+   "name": "정하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010008.A10_2.P5",
+   "gloss": "사건 e 로 개체 c(서류·계약서 작성방법 등)를 보건복지부장관이 정한다"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공공보건의료시책수행",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010008.A17.P1",
+   "phrase": "공공보건의료 시책을 수행하기 위하여 필요한 경우",
+   "gloss": "x 가 공공보건의료 시책을 수행하기 위하여 필요한 경우"
+  },
+  {
+   "name": "지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A17.P1",
+   "gloss": "사건 e 에서 x 가 대상 c 에 대해 예산의 범위에서 경비를 지원함"
+  },
+  {
+   "name": "출연",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A17.P2",
+   "gloss": "사건 e 에서 x 가 대상 c 에 경비를 출연함"
+  },
+  {
+   "name": "보조",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A17.P2",
+   "gloss": "사건 e 에서 x 가 대상 c 에 운영 경비를 보조함"
+  },
+  {
+   "name": "조사",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A17.P3",
+   "gloss": "사건 e 에서 x 가 대상 c 에 드는 비용을 조사함"
+  },
+  {
+   "name": "조정",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A17.P4",
+   "gloss": "사건 e 에서 x 가 지원 규모 c 를 조사된 비용을 고려하여 조정함"
+  },
+  {
+   "name": "기부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010008.A17.P5",
+   "gloss": "사건 e 에서 x 가 대상 c 에 금전 또는 재산을 기부함"
+  },
+  {
+   "name": "경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A17.P1",
+   "gloss": "공공보건의료사업 등에 드는 비용"
+  },
+  {
+   "name": "개인또는법인또는단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010008.A17.P5",
+   "gloss": "x 는 개인, 법인 또는 단체 중 하나"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "∀ a. 사업(a) → ∃ e. 사업수행(e) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "각 호의 사업 목록은 같은 조 제1항 각 호에 나열된 것으로 본다",
+   "id": "A7.N1",
+   "src": "L010008.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 공동수행(e) ∧ 행위자(e,x) ∧ 협약체결(e)",
+   "tgt": "인력·기술 지원 협약",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "제1항 사업을 다른 의료기관·대학·연구기관과 공동 수행하거나 협약을 체결하는 선택지",
+   "id": "A7.N2",
+   "src": "L010008.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "지방의료원(y) ∧ 운영(y) ∧ 공시대상(c,x) ∧ 연도별운영목표예산사업계획(c)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "연도별 운영목표와 예산서 및 사업계획서",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N1",
+   "src": "L010008.A24.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "세입세출결산서(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "세입ㆍ세출 결산서",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N2",
+   "src": "L010008.A24.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "임원운영인력현황(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "임원 및 운영인력 현황",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N3",
+   "src": "L010008.A24.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "인건비예산집행현황(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "인건비 예산과 집행 현황",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N4",
+   "src": "L010008.A24.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "단체협약내용(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "원장과 직원 간 체결한 단체협약의 내용",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N5",
+   "src": "L010008.A24.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "운영평가결과조치(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "운영평가 결과와 조치사항",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N6",
+   "src": "L010008.A24.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "운영진단결과조치(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "운영진단 결과와 조치사항",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N7",
+   "src": "L010008.A24.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "검사결과(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "검사 결과",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N8",
+   "src": "L010008.A24.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "정관규정이사회회의록(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "exempt": "경영비밀관련(c)",
+   "tgt": "정관, 규정 및 이사회 회의록",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N9",
+   "src": "L010008.A24.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "감사결과조치계획(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "지방자치단체장의 감사결과 또는 자체 감사 결과보고서",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N10",
+   "src": "L010008.A24.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "감사원지방자치시정개선요구(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "시정·개선 요구 및 그에 따른 조치사항",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N11",
+   "src": "L010008.A24.P1.I11"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "보건복지부령운영중요사항(c) ∧ 공시대상(c,x)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 상대방(e,주민) ∧ 내용(e,c)",
+   "tgt": "보건복지부령으로 정하는 운영 중요 사항",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "id": "A24.N12",
+   "src": "L010008.A24.P1.I12"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "공시대상(c,x)",
+   "act": "∃ e. 매체공시(e) ∧ 행위자(e,x) ∧ 대상(e,매체) ∧ 내용(e,c)",
+   "tgt": "지방의료원 홈페이지 및 보건복지부장관이 정하는 매체",
+   "tgt_class": "record",
+   "obj": "지방의료원 운영 사항",
+   "obj_class": "record",
+   "note": "병렬 의무: 홈페이지 및 정해진 매체에 공시",
+   "id": "A24.N13",
+   "src": "L010008.A24.P2"
+  },
+  {
+   "slot": "N14",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "공시대상(c,x)",
+   "act": "∃ e. 확인서류비치(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,주된사무소)",
+   "tgt": "공시사항 확인에 필요한 서류",
+   "tgt_class": "record",
+   "obj": "공시사항 확인 서류",
+   "obj_class": "record",
+   "note": "병렬 의무: 주된 사무소에 서류 비치",
+   "id": "A24.N14",
+   "src": "L010008.A24.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "운영개선필요(x)",
+   "act": "∃ e c. 표준화(c,i) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 통합공시(c,i)",
+   "tgt": "지방의료원 사항",
+   "tgt_class": "record",
+   "obj": "통합공시",
+   "obj_class": "record",
+   "note": "N1 과 병렬 분할, 제24조제1항 각 호 사항을 대상으로 함",
+   "id": "A24_2.N2",
+   "src": "L010008.A24_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "운영개선필요(x)",
+   "act": "∃ e. 자료제출요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "통합공시",
+   "obj_class": "record",
+   "id": "A24_2.N3",
+   "src": "L010008.A24_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "i"
+   ],
+   "subject": "원장(y)",
+   "cond": "자료제출요청(e) ∧ 상대방(e,y) ∧ ¬특별한사유(y)",
+   "act": "∃ e. 자료제출요청(e) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "통합공시",
+   "obj_class": "record",
+   "note": "요청에 따름 — 불확정 조건 특별한사유 사용",
+   "id": "A24_2.N4",
+   "src": "L010008.A24_2.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "미이행(y,i) ∨ 거짓공시(y,i)",
+   "act": "∃ e. 시정명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "허위 사실 시정",
+   "tgt_class": "measure",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A24_2.N5",
+   "src": "L010008.A24_2.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "미이행(y,i) ∨ 거짓공시(y,i)",
+   "act": "∃ e. 인사조치요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "인사상 조치",
+   "tgt_class": "measure",
+   "obj": "지방자치단체장",
+   "obj_class": "body",
+   "id": "A24_2.N6",
+   "src": "L010008.A24_2.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "e"
+   ],
+   "subject": "지방자치단체장(y)",
+   "cond": "인사조치요청(e) ∧ 상대방(e,y)",
+   "act": "⊤",
+   "tgt": "요청 존중",
+   "tgt_class": "act",
+   "obj": "인사조치요청",
+   "obj_class": "act",
+   "id": "A24_2.N7",
+   "src": "L010008.A24_2.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "e"
+   ],
+   "subject": "지방자치단체장(y)",
+   "cond": "인사조치요청(e) ∧ 상대방(e,y)",
+   "act": "∃ e2 c. 통보(e2) ∧ 행위자(e2,y) ∧ 상대방(e2,x) ∧ 내용(e2,c)",
+   "tgt": "결과",
+   "tgt_class": "record",
+   "obj": "인사조치요청",
+   "obj_class": "act",
+   "id": "A24_2.N8",
+   "src": "L010008.A24_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "목적사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N1",
+   "src": "L010008.A6.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "명칭사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N2",
+   "src": "L010008.A6.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "소재지사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N3",
+   "src": "L010008.A6.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "사업사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L010008.A6.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "임직원사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N5",
+   "src": "L010008.A6.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "조직사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N6",
+   "src": "L010008.A6.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "이사회사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N7",
+   "src": "L010008.A6.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "재산회계사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N8",
+   "src": "L010008.A6.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "공고사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N9",
+   "src": "L010008.A6.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "정관변경사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N10",
+   "src": "L010008.A6.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "해산통합사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N11",
+   "src": "L010008.A6.P1.I11"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "분원설치사항(c) ∧ 정관포함(c,x)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N12",
+   "src": "L010008.A6.P1.I11_2"
+  },
+  {
+   "slot": "N14",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "∃ v. 정관변경(e,x) ∧ 행위자(e,x)",
+   "act": "∃ e2. 인가(e2) ∧ 행위자(e2,y) ∧ 지방자치단체장(y) ∧ 대상(e2,e)",
+   "tgt": "정관 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A6.N14",
+   "src": "L010008.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "대학근무자(x) ∨ 연구기관근무자(x) ∨ 의료기관근무자(x)",
+   "cond": "사업수행필요(x,y) ∧ 허가(x,소속장,겸직)",
+   "act": "겸직(x,i) ∧ 지방의료원업무(i)",
+   "tgt": "지방의료원 업무",
+   "tgt_class": "act",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "소속장 허가를 조건으로 하는 허용",
+   "id": "A13.N1",
+   "src": "L010008.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "원장(x)",
+   "cond": "지방의료원(i) ∧ 사업연도(k) ∧ 사업계획예산위임(k)",
+   "act": "∃ e c. 사업계획서작성(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 예산서(c) ∧ 사업연도시작전(e,k) ∧ ∃ e2. 의결거침(e2) ∧ 행위자(e2,x) ∧ ∃ e3. 승인받음(e3) ∧ 행위자(e3,x)",
+   "tgt": "사업계획서 및 예산서",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "의결과 승인이 같은 사건 흐름에서 이어짐; 승인 주체는 지방자치단체의 장",
+   "id": "A16.N1",
+   "src": "L010008.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e1",
+    "c",
+    "a"
+   ],
+   "subject": "원장(x)",
+   "cond": "승인받음(e1,x) ∧ 승인된사업계획(a,c) ∧ 중요내용위임(c) ∧ 중요내용변경(e1,c)",
+   "act": "∃ e c2. 사업계획서작성(e,c2) ∧ 행위자(e,x) ∧ 대상(e,c2) ∧ 예산서(c2) ∧ ∃ e2. 의결거침(e2) ∧ 행위자(e2,x) ∧ ∃ e3. 승인받음(e3) ∧ 행위자(e3,x)",
+   "tgt": "변경 사업계획서 및 예산서",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "제1항에 따른 승인 후 중요 내용 변경 시에만 적용",
+   "id": "A16.N2",
+   "src": "L010008.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "a"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "승인날(a,e) ∧ ∃ d. 승인된사업계획(a,d) ∧ 예산서(d) ∧ 사업계획서(d)",
+   "act": "∃ e2. 제출(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,보건복지부장관) ∧ 대상(e2,d) ∧ 기한7일이내(a,e2)",
+   "tgt": "승인한 사업계획서 및 예산서",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "기한7일이내 는 승인날부터 7일 이내를 뜻하는 기간 술어로 처리 필요",
+   "id": "A16.N3",
+   "src": "L010008.A16.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "지방의료원(i) ∧ 행위자(k,i) ∧ (폐업(k) ∨ 해산(k))",
+   "act": "∃ e y. 보건복지부장관(y) ∧ 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k)",
+   "tgt": "폐업 또는 해산 협의",
+   "tgt_class": "proceeding",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "미리 = 시간 불확정 (timely 표기 대상 아님, 설명용)",
+   "id": "A20_2.N1",
+   "src": "L010008.A20_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "지방의료원(i) ∧ 해산(c)",
+   "act": "∃ f. 재산처리(f,c) ∧ 정관(f,i)",
+   "tgt": "남은 재산",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "exempt": "국고보조금부분(c) ∧ (국고귀속(c) ∨ 공공보건의료사업사용(c))",
+   "note": "단서는 exempt 로 처리; 주체 지방자치단체장은 원문상 명시되지 않음 (해산 후 재산 처리 행위자 불명확)",
+   "id": "A20_2.N3",
+   "src": "L010008.A20_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "p"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "지방의료원(i) ∧ (폐업(p) ∨ 해산(p)) ∧ 행위자(p,x) ∧ 원장(r) ∧ 입원환자(p2,i)",
+   "act": "∃ f. 전원안내지원(f,p2) ∧ 행위자(f,r) ∧ 상대방(f,p2)",
+   "tgt": "입원 환자 전원 안내",
+   "tgt_class": "person",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "원장에게 하도록 함; 행위자는 원장",
+   "id": "A20_2.N4",
+   "src": "L010008.A20_2.P3.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "f"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "지방의료원(i) ∧ (폐업(f) ∨ 해산(f))",
+   "act": "∃ g. 재산확인(g,i) ∧ 행위자(g,x)",
+   "tgt": "재산 사용 실태 및 남은 재산",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A20_2.N5",
+   "src": "L010008.A20_2.P3.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "f"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "지방의료원(i) ∧ (폐업(f) ∨ 해산(f))",
+   "act": "∃ g. 권익보호조치(g,i) ∧ 행위자(g,x)",
+   "tgt": "환자 권익 보호 조치",
+   "tgt_class": "act",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A20_2.N6",
+   "src": "L010008.A20_2.P3.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "사업지원필요(e,x) ∧ 소속(y,x) ∧ 공무원(y) ∧ 지방의료원(z)",
+   "act": "∃ f. 파견(f,x,y,z)",
+   "tgt": "소속 공무원",
+   "tgt_class": "body",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "지방의료원 지원 사업 수행 관련 파견 허용",
+   "id": "A25.N1",
+   "src": "L010008.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x) ∧ 지방의료원설립운영지원사항(x) ∧ 지역주민건강증진(x) ∧ 지역보건의료발전(x)",
+   "tgt": "지역주민의 건강 증진과 지역보건의료의 발전",
+   "tgt_class": "act",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "목적 선언 조문이므로 규범이 아닌 선언으로 취급",
+   "id": "A1.N1",
+   "src": "L010008.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "설립지방자치단체(x,y)",
+   "act": "∃ c. 명칭(c,x) ∧ 명칭구성(c,y,의료원)",
+   "tgt": "지방의료원의 명칭",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "명칭 구성 규칙을 선언하는 것으로 보고 명칭구성 술어를 vocab 에 쓰지 않음",
+   "id": "A5.N1",
+   "src": "L010008.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "¬ 지방의료원(x)",
+   "cond": "명칭(c,x)",
+   "act": "¬ ∃ d. 명칭(d,x) ∧ (c = d ∨ 유사명칭(d,c))",
+   "tgt": "지방의료원 명칭",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "제1항 명칭 참조는 N1 에 대응",
+   "id": "A5.N2",
+   "src": "L010008.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ t. 삼년(t) ∧ 임기(x,t)",
+   "tgt": "원장의 임기",
+   "tgt_class": "right",
+   "obj": "원장",
+   "obj_class": "body",
+   "id": "A8_2.N1",
+   "src": "L010008.A8_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "이사(x) ∨ 감사(x)",
+   "cond": "⊤",
+   "act": "∃ t. 삼년(t) ∧ 임기(x,t)",
+   "tgt": "이사 및 감사의 임기",
+   "tgt_class": "right",
+   "obj": "이사",
+   "obj_class": "body",
+   "id": "A8_2.N2",
+   "src": "L010008.A8_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "이사(x) ∨ 감사(x)",
+   "cond": "⊤",
+   "act": "연임(x)",
+   "exempt": "¬ ∃ t. 삼년(t) ∧ 임기(x,t)",
+   "tgt": "연임",
+   "tgt_class": "right",
+   "obj": "이사",
+   "obj_class": "body",
+   "note": "3년의 범위에서 한 차례만: 연임 횟수 1회 제한",
+   "id": "A8_2.N3",
+   "src": "L010008.A8_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x) ∨ 이사(x) ∨ 감사(x)",
+   "cond": "궐위(x)",
+   "act": "∃ t. 삼년(t) ∧ 임기(x,t) ∧ ∃ e. 임명(e) ∧ 대상(e,x)",
+   "tgt": "새로 임명되는 원장ㆍ이사 및 감사의 임기",
+   "tgt_class": "right",
+   "obj": "원장",
+   "obj_class": "body",
+   "id": "A8_2.N4",
+   "src": "L010008.A8_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(c1,정관변경)",
+   "tgt": "정관의 변경에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "목록 항목 1호; 상위 P1 의 이사회 설치 규범에 종속",
+   "id": "A9.N1",
+   "src": "L010008.A9.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(c2,사업계획예산결산)",
+   "tgt": "사업계획 및 예산·결산에 관한 사항",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "목록 항목 2호",
+   "id": "A9.N2",
+   "src": "L010008.A9.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(c3,조직)",
+   "tgt": "조직에 관한 사항",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "목록 항목 3호",
+   "id": "A9.N3",
+   "src": "L010008.A9.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(c4,재산취득처분)",
+   "tgt": "재산의 취득과 처분에 관한 사항",
+   "tgt_class": "money",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "목록 항목 4호",
+   "id": "A9.N4",
+   "src": "L010008.A9.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(c5,인사보수복무규정)",
+   "tgt": "인사·보수·복무 등에 관한 규정의 제정 및 개정에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "목록 항목 5호",
+   "id": "A9.N5",
+   "src": "L010008.A9.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "필요인정사항(c)",
+   "act": "심의의결사항(c,c)",
+   "tgt": "그 밖에 이사회가 필요하다고 인정하는 사항",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "목록 항목 6호; 필요 인정의 주체는 이사회 자신",
+   "id": "A9.N6",
+   "src": "L010008.A9.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "이사회구성원(y,x) ∧ (원장(y) ∨ 이사(y))",
+   "tgt": "원장과 이사",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A9.N7",
+   "src": "L010008.A9.P2"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "이사회(y)",
+   "act": "이사회소집(x,y)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "병렬 1/2",
+   "id": "A9.N8",
+   "src": "L010008.A9.P3"
+  },
+  {
+   "slot": "N9",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "이사회(y) ∧ 이사회소집(x,y)",
+   "act": "이사회의장(x,y)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "병렬 2/2; 의장 지위는 소집 행위와 결합",
+   "id": "A9.N9",
+   "src": "L010008.A9.P3"
+  },
+  {
+   "slot": "N10",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "개의정족수(e,x)",
+   "tgt": "재적이사 과반수의 출석",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "병렬 1/2; 개의 요건",
+   "id": "A9.N10",
+   "src": "L010008.A9.P4"
+  },
+  {
+   "slot": "N11",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이사회(x)",
+   "cond": "개의정족수(e,x)",
+   "act": "의결정족수(e,x)",
+   "tgt": "출석이사 과반수의 찬성",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "병렬 2/2; 의결 요건",
+   "id": "A9.N11",
+   "src": "L010008.A9.P4"
+  },
+  {
+   "slot": "N12",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "감사(x)",
+   "cond": "이사회(y)",
+   "act": "출석의견진술(x,y)",
+   "tgt": "이사회에 출석하여 의견을 진술",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "alt": "⊤",
+   "id": "A9.N12",
+   "src": "L010008.A9.P5"
+  },
+  {
+   "slot": "N13",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "정관(x)",
+   "cond": "⊤",
+   "act": "정관정함(x)",
+   "tgt": "이사회 및 감사의 권한과 운영에 관하여 필요한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "rule",
+   "id": "A9.N13",
+   "src": "L010008.A9.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "지방의료원(y)",
+   "act": "대표(x,y)",
+   "tgt": "지방의료원",
+   "tgt_class": "body",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A10.N1",
+   "src": "L010008.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "지방의료원(y)",
+   "act": "총괄(x,y) ∧ 지휘감독(x,y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A10.N2",
+   "src": "L010008.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "임원(x)",
+   "cond": "원장(y) ∧ 직무수행불능(y) ∧ 직무(z) ∧ 정관순위(x,y)",
+   "act": "대행(x,z)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "원장",
+   "obj_class": "body",
+   "id": "A10.N3",
+   "src": "L010008.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "직원(y)",
+   "act": "∃ d. 임면(d,y) ∧ 행위자(d,x)",
+   "tgt": "직원",
+   "tgt_class": "body",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "정관으로정함(x,y) 에 따른 위임 조건 포함 가능",
+   "id": "A12.N1",
+   "src": "L010008.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "b",
+    "e",
+    "r"
+   ],
+   "subject": "지방의료원(x) ∧ 이사회(b,x)",
+   "cond": "예산조치(c) ∧ (규정제정(e,c) ∨ 규정개정(e,c))",
+   "act": "∃ g. 의결완료(g,b) ∧ 지방자치단체장(r) ∧ 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,r) ∧ 대상(e,c)",
+   "tgt": "규정 제정·개정 사실",
+   "tgt_class": "record",
+   "obj": "지방의료원 규정",
+   "obj_class": "rule",
+   "note": "의결 완료(g)가 보고(e)에 앞선다는 순서 조건은 원문 '후'를 근거로 하나 시간 술어는 생략. 수범자 x 는 지방의료원, 이사회 b 는 x 의 이사회로 가정한 결속.",
+   "id": "A13_2.N1",
+   "src": "L010008.A13_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "지방자치단체(y) ∧ 일반회계(y)",
+   "act": "∀ z. 사업연도(z) ∧ 소속(z,x) → 회계연도따름(z,y)",
+   "tgt": "사업연도",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "소속(z,x) 는 사업연도가 지방의료원에 속한다는 암묵적 결속",
+   "id": "A14.N1",
+   "src": "L010008.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "∀ f. (수익금(f) ∨ 보조금출연금기부금(f) ∨ 기타수입금(f)) → 운영재원(f,x)",
+   "tgt": "재원",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "운영 재원의 종류를 규정한 선언적 조문; 의무가 아님",
+   "id": "A18.N1",
+   "src": "L010008.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "지방의료원(x)",
+   "act": "∃ e c. 운영지침제정(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 운영지침사항(c,x)",
+   "tgt": "운영지침",
+   "tgt_class": "rule",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "운영지침 정하는 권한 (각 호 사항의 범위)",
+   "id": "A21_2.N1",
+   "src": "L010008.A21_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "효율적운영필요(e,x)",
+   "act": "∃ e. 의견청취(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ ∃ y. 지방자치단체의장(y)",
+   "tgt": "지방자치단체의 장 의견",
+   "tgt_class": "body",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "의견을 들을 수 있음, 미리 청취 가능",
+   "id": "A21_2.N2",
+   "src": "L010008.A21_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y",
+    "z"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "∃ c. 운영지침정함(c,x)",
+   "act": "∃ e. 운영지침통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 지방자치단체의장(y) ∧ 상대방(e,z) ∧ 원장(z)",
+   "tgt": "운영지침",
+   "tgt_class": "rule",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A21_2.N3",
+   "src": "L010008.A21_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "보건복지부장관권한(y) ∧ 위임가능(y)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y)",
+   "tgt": "권한 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "대통령령으로 정하는 바에 따라; 상대는 지방자치단체의 장",
+   "id": "A26.N1",
+   "src": "L010008.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "지방자치단체장권한(y) ∧ 위탁가능(y) ∧ 목적수행필요(y)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,원장) ∧ 대상(e,y)",
+   "tgt": "권한 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "조례로 정하는 바에 따라; 상대는 원장",
+   "id": "A26.N2",
+   "src": "L010008.A26.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "위탁운영사항(a) ∧ 행위자(a,x)",
+   "act": "∃ e. 장관승인(e,a) ∧ 행위자(e,보건복지부장관)",
+   "tgt": "위탁 운영 사항",
+   "tgt_class": "proceeding",
+   "obj": "위탁 운영 사항",
+   "obj_class": "proceeding",
+   "note": "위탁 운영에 관한 조례 정하기 이후 승인",
+   "id": "A26.N4",
+   "src": "L010008.A26.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,장) ∧ 대상(e,결산서)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "note": "이사회 의결을 거친 후 다음 연도 2월 말일까지 제출",
+   "id": "A20.N1",
+   "src": "L010008.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 승인(e) ∧ 행위자(e,장) ∧ 대상(e,결산서)",
+   "tgt": "승인",
+   "tgt_class": "act",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A20.N2",
+   "src": "L010008.A20.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "결산서(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,재무제표)",
+   "tgt": "재무제표",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A20.N3",
+   "src": "L010008.A20.P2.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "결산서(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,감사증명서)",
+   "tgt": "감사증명서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A20.N4",
+   "src": "L010008.A20.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "결산서(x)",
+   "cond": "⊤",
+   "act": "∃ e. 첨부(e) ∧ 행위자(e,x) ∧ 대상(e,결산내용서류)",
+   "tgt": "결산내용서류",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A20.N5",
+   "src": "L010008.A20.P2.I3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "∃ b. 지방자치단체의장(b) ∧ 승인(e,x)",
+   "act": "자금차입(e,x) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "장기 또는 일시 차입 모두 허용되며 승인은 조건으로 둠",
+   "id": "A19.N1",
+   "src": "L010008.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "b",
+    "e",
+    "x"
+   ],
+   "subject": "지방자치단체의장(b)",
+   "cond": "장기일시차입(x)",
+   "act": "상환보증(e,b) ∧ 행위자(e,b) ∧ 내용(e,x)",
+   "tgt": "상환",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "제1항의 차입을 가리키는 조건은 장기일시차입(x) 로 표현",
+   "id": "A19.N2",
+   "src": "L010008.A19.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "∃ b. 지방자치단체의장(x)",
+   "cond": "∃ g. 지방의료원(g) ∧ 업무(y) ∧ 소속(y,g)",
+   "act": "지도감독(x,y)",
+   "tgt": "지방의료원의 업무",
+   "tgt_class": "act",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A23.N2",
+   "src": "L010008.A23.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "∃ b. 지방자치단체의장(x)",
+   "cond": "∃ g. 지방의료원(g) ∧ 소속(y,g) ∧ 사항(y)",
+   "act": "보고요구(e,y) ∧ 행위자(e,x) ∧ 상대방(e,g)",
+   "tgt": "업무·회계 등 사항",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A23.N3",
+   "src": "L010008.A23.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "∃ b. 지방자치단체의장(x)",
+   "cond": "∃ g. 지방의료원(g) ∧ 서류(y) ∧ 필요(y)",
+   "act": "서류제출명령(e,y) ∧ 행위자(e,x) ∧ 상대방(e,g)",
+   "tgt": "필요한 서류",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A23.N4",
+   "src": "L010008.A23.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "⊤",
+   "act": "지방의료원(y) ∧ 설립(x,y)",
+   "tgt": "지방의료원",
+   "tgt_class": "body",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "신설·매입 등 방법은 수단 예시",
+   "id": "A4.N1",
+   "src": "L010008.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "필요한경우(x)",
+   "act": "지방의료원(y) ∧ 통합(x,y)",
+   "tgt": "지방의료원",
+   "tgt_class": "body",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A4.N2",
+   "src": "L010008.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설립등기(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "설립등기",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A4.N3",
+   "src": "L010008.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "설립(x,i) ∨ 통합(x,i) ∨ 분원두기(x,i)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,보건복지부장관)",
+   "tgt": "보건복지부장관과 협의",
+   "tgt_class": "proceeding",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "제1항 참조 해소 가정",
+   "id": "A4.N4",
+   "src": "L010008.A4.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "해당(i,i)",
+   "act": "∃ e. 검토(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지역주민 건강증진 등 검토",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "id": "A4.N5",
+   "src": "L010008.A4.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "설립(x,i)",
+   "act": "∃ e. 조례제정(e,x) ∧ 행위자(e,x)",
+   "tgt": "설립·업무·운영 사항",
+   "tgt_class": "rule",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A4.N7",
+   "src": "L010008.A4.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방의료원(x)",
+   "cond": "⊤",
+   "act": "∃ p. 임원(p) ∧ 소속(p,x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "원장 1명, 이사 8~12명, 감사 1명을 둔다 (수량은 조문 원문)",
+   "id": "A8.N1",
+   "src": "L010008.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "∃ b. 지방자치단체의장(b) ∧ 행위자(e,b)",
+   "cond": "원장후보(y) ∧ 전문식견능력(y) ∧ 추천(e,y)",
+   "act": "∃ e2. 임명(e2) ∧ 행위자(e2,x) ∧ 대상(e2,y)",
+   "tgt": "원장",
+   "tgt_class": "body",
+   "obj": "원장",
+   "obj_class": "body",
+   "note": "임원추천위원회 추천을 받은 사람 중에서 임명. 연임 시에도 같다(N3)",
+   "id": "A8.N2",
+   "src": "L010008.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "연임(x)",
+   "act": "⊤",
+   "tgt": "원장 연임",
+   "tgt_class": "body",
+   "obj": "원장",
+   "obj_class": "body",
+   "note": "N2 의 절차를 연임 경우에도 적용한다는 확인 규정",
+   "id": "A8.N3",
+   "src": "L010008.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "연임이사(y) ∨ 추천(e,y)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "이사",
+   "tgt_class": "body",
+   "obj": "이사",
+   "obj_class": "body",
+   "note": "이사는 임원추천위원회 추천과 지방자치단체장 승인을 받아 원장이 임명",
+   "id": "A8.N4",
+   "src": "L010008.A8.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "∃ b. 지방자치단체의장(b) ∧ 행위자(e,b)",
+   "cond": "⊤",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 감사(y)",
+   "tgt": "감사",
+   "tgt_class": "body",
+   "obj": "감사",
+   "obj_class": "body",
+   "exempt": "연임추천면제(y)",
+   "note": "단서는 이사 연임·제4항 제1·2호 이사 임명 시 추천 생략 가능 (이사 쪽 면제는 N4 쪽 cond 에 반영)",
+   "id": "A8.N5",
+   "src": "L010008.A8.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "∃ b. 지방자치단체의장(b) ∧ 행위자(e,b)",
+   "cond": "이사임명(y)",
+   "act": "∃ z. 공무원(z) ∧ 추천(e,z) ∧ 행위자(e,x) ∧ ∃ b. 성별고려(b) ∧ 대상(e,b) ∧ ∃ c. 인원균형(c) ∧ 대상(e,c)",
+   "tgt": "이사 구성",
+   "tgt_class": "body",
+   "obj": "이사",
+   "obj_class": "body",
+   "note": "제4항 각 호 인원(보건소장 포함 공무원 2명 이상, 의회 추천 1명 이상, 전문가·단체추천 각 1명 이상, 주민대표 1명 이상)을 포함하고 성별·인원 균형을 맞춘다. 세부 인원 제약은 vocab 기호로 표현되지 않으므로 note 참조",
+   "id": "A8.N6",
+   "src": "L010008.A8.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "상근(x)",
+   "tgt": "원장 근무 형태",
+   "tgt_class": "body",
+   "obj": "원장",
+   "obj_class": "body",
+   "id": "A8.N7",
+   "src": "L010008.A8.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "감사(x)",
+   "cond": "⊤",
+   "act": "감사행위(x,y)",
+   "tgt": "업무 및 회계",
+   "tgt_class": "record",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A8.N9",
+   "src": "L010008.A8.P6"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "운영평가(e)",
+   "act": "∃ c. 필요조치(e,c) ∧ 행위자(e,x)",
+   "tgt": "필요한 조치",
+   "tgt_class": "measure",
+   "obj": "운영평가",
+   "obj_class": "measure",
+   "note": "운영평가 결과에 따른 조치",
+   "id": "A21.N2",
+   "src": "L010008.A21.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "운영평가 요소",
+   "tgt_class": "record",
+   "obj": "운영평가",
+   "obj_class": "measure",
+   "id": "A21.N3",
+   "src": "L010008.A21.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "운영평가(e) ∧ 행위자(e,x)",
+   "act": "∃ d. 평가서류(d) ∧ 제출기한(e,d) ∧ ∃ f. 보건복지부장관(f) ∧ 상대방(e,f)",
+   "tgt": "평가서류",
+   "tgt_class": "record",
+   "obj": "운영평가",
+   "obj_class": "measure",
+   "id": "A21.N4",
+   "src": "L010008.A21.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "운영평가(e)",
+   "act": "∃ c. 공표(e,c) ∨ ∃ o. 운영개선계획(o) ∧ 지도권고(e,o)",
+   "tgt": "운영평가 결과",
+   "tgt_class": "record",
+   "obj": "운영평가",
+   "obj_class": "measure",
+   "id": "A21.N5",
+   "src": "L010008.A21.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "운영평가(e) ∧ 성과계약서(c)",
+   "act": "성과계약이행평가(e,c)",
+   "tgt": "성과계약 이행",
+   "tgt_class": "record",
+   "obj": "성과계약서",
+   "obj_class": "record",
+   "id": "A21.N6",
+   "src": "L010008.A21.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "∃ c. 성과계약이행평가(e,c)",
+   "act": "∃ y. 지방자치단체장(y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ ∃ z. 원장(z) ∧ 해임(e,z)",
+   "tgt": "원장 해임 요청",
+   "tgt_class": "act",
+   "obj": "원장",
+   "obj_class": "body",
+   "id": "A21.N7",
+   "src": "L010008.A21.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "원장(y) ∧ ¬ 정당한사유(x)",
+   "act": "∃ e. 해임(e,y) ∧ 행위자(e,x)",
+   "tgt": "원장",
+   "tgt_class": "person",
+   "obj": "원장",
+   "obj_class": "body",
+   "id": "A21.N8",
+   "src": "L010008.A21.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지방자치단체장(x)",
+   "cond": "해임(e,c)",
+   "act": "∃ f. 보건복지부장관(f) ∧ 통보(e,c) ∧ 상대방(e,f)",
+   "tgt": "해임 결과",
+   "tgt_class": "record",
+   "obj": "원장",
+   "obj_class": "body",
+   "id": "A21.N9",
+   "src": "L010008.A21.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "운영평가(k) ∧ 지방의료원(k) ∧ (∃ y. 당기순손실발생(k,y) ∨ ∃ y. 경영수입현저감소(k,y) ∨ 경영구조개편필요(k) ∨ 공공보건의료비중저하(k) ∨ 필요인정(x,k))",
+   "act": "∃ e. 운영진단실시(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "지방의료원에 대한 운영진단",
+   "tgt_class": "proceeding",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "운영진단 실시 및 결과 공표는 가능규정. 공표 부분은 N1 에 포함되나 별도 사건으로 보아도 무방",
+   "id": "A22.N1",
+   "src": "L010008.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "운영진단(k) ∧ 필요인정(x,k)",
+   "act": "∃ e c. 조치요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "운영 개선 조치 요청",
+   "tgt_class": "measure",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "상대방 y 는 지방자치단체의 장 또는 원장",
+   "id": "A22.N2",
+   "src": "L010008.A22.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "∃ b. 지방자치단체의장(b) ∧ (x = b ∨ 원장(x))",
+   "cond": "∃ e. 조치요청(e) ∧ 상대방(e,x) ∧ 내용(e,r)",
+   "act": "∃ e. 따름(e) ∧ 행위자(e,x) ∧ 대상(e,r)",
+   "exempt": "정당한사유(x)",
+   "tgt": "조치 요청",
+   "tgt_class": "measure",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A22.N3",
+   "src": "L010008.A22.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "지방자치단체의장(x) ∧ 원장(y)",
+   "cond": "임기계약(c) ∨ 성과계약(c)",
+   "act": "∃ e. 체결(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "계약",
+   "tgt_class": "record",
+   "obj": "원장",
+   "obj_class": "person",
+   "note": "c 는 제1호 임기계약 또는 제2호 성과계약 중 하나 (각 호 나열)",
+   "id": "A10_2.N1",
+   "src": "L010008.A10_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "c",
+    "e",
+    "a"
+   ],
+   "subject": "⊤",
+   "cond": "임기계약(c) ∨ 성과계약(c)",
+   "act": "(임기계약(c) → ∃ e. 체결(e) ∧ 내용(e,c) ∧ 임명시(a,e)) ∧ (성과계약(c) → ∃ e. 체결(e) ∧ 내용(e,c) ∧ 회계연도개시후1개월(a,e))",
+   "tgt": "계약 체결 시기",
+   "tgt_class": "record",
+   "obj": "계약",
+   "obj_class": "record",
+   "note": "제1호는 원장 임명 시, 제2호는 매 회계연도 개시 후 1개월 이내",
+   "id": "A10_2.N2",
+   "src": "L010008.A10_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "지방자치단체의장(x)",
+   "cond": "원장(y) ∧ 성과계약(c) ∧ 보수책정(e,y)",
+   "act": "∃ e2. 반영(e2,c) ∧ 행위자(e2,x)",
+   "tgt": "운영목표 달성 정도",
+   "tgt_class": "record",
+   "obj": "원장 보수",
+   "obj_class": "money",
+   "note": "보수책정 주체는 지방자치단체의 장, 달성 정도는 제1항제2호 운영목표 기준",
+   "id": "A10_2.N3",
+   "src": "L010008.A10_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "지방자치단체의장(x) ∧ 원장(y)",
+   "cond": "임기계약(c) ∧ 불가피사정(x)",
+   "act": "∃ e. 변경(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 협의(e,x,y)",
+   "tgt": "계약 내용",
+   "tgt_class": "record",
+   "obj": "계약",
+   "obj_class": "record",
+   "note": "계약 체결 후 불가피한 사정이 발생한 경우에 한함; 서로 협의하여 변경",
+   "id": "A10_2.N4",
+   "src": "L010008.A10_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "공공보건의료시책수행(x)",
+   "act": "지원(e,x,c) ∧ 경비(c)",
+   "tgt": "공공보건의료사업 경비",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "예산의 범위에서 일부 지원",
+   "id": "A17.N1",
+   "src": "L010008.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "⊤",
+   "act": "(출연(e,x,c) ∨ 보조(e,x,c)) ∧ 경비(c)",
+   "tgt": "지방의료원 설립·운영 경비",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A17.N2",
+   "src": "L010008.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "조사(e,x,c)",
+   "tgt": "지방의료원 사업 준수 비용",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "id": "A17.N3",
+   "src": "L010008.A17.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "조정(e,x,c)",
+   "tgt": "지원 규모",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "제1·2항 경비 지원·출연·보조 시 제3항 조사 비용 고려",
+   "id": "A17.N4",
+   "src": "L010008.A17.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "개인또는법인또는단체(x)",
+   "cond": "⊤",
+   "act": "기부(e,x,c) ∧ (금전(c) ∨ 재산(c))",
+   "tgt": "금전 또는 재산",
+   "tgt_class": "money",
+   "obj": "지방의료원",
+   "obj_class": "body",
+   "note": "주체가 개인·법인·단체 중 하나임을 술어로 표현; 선택적 주체로 해석",
+   "id": "A17.N5",
+   "src": "L010008.A17.P5"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A28",
+   "src": "L010008.A28",
+   "as": "공무원",
+   "who": "지방의료원임직원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

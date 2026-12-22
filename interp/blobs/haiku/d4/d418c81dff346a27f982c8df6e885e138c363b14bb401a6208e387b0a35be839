@@ -1,0 +1,1421 @@
+{
+ "law": "L010910",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "채무자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채무 y 의 채무자"
+  },
+  {
+   "name": "채권추심자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010910.A2.I1",
+   "gloss": "x 는 채권추심자",
+   "params": [
+    "x"
+   ],
+   "def": "채권추심(x)"
+  },
+  {
+   "name": "채권추심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I4",
+   "gloss": "x 는 채권추심 행위"
+  },
+  {
+   "name": "신용정보",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010910.A2.I6",
+   "gloss": "x 는 신용정보",
+   "see": "신용정보의 이용 및 보호에 관한 법률 제2조제1호"
+  },
+  {
+   "name": "개인정보",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010910.A2.I5",
+   "gloss": "x 는 개인정보",
+   "see": "개인정보 보호법 제2조제1호"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A10.P1",
+   "gloss": "x 가 정보 i 를 누설한다 (채권발생·추심 관련 취득 정보)"
+  },
+  {
+   "name": "이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A10.P1",
+   "gloss": "x 가 정보 i 를 채권추심 목적 외로 이용한다"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A10.P2",
+   "gloss": "x 가 정보 i 를 다른 법률에 따라 제공한다"
+  },
+  {
+   "name": "다른법률근거",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010910.A10.P2",
+   "gloss": "제공 e 가 다른 법률에 근거한다",
+   "see": "L010910.A10.P2"
+  },
+  {
+   "name": "채무자관계정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A10.P1",
+   "gloss": "정보 i 는 채무자 또는 관계인의 정보"
+  },
+  {
+   "name": "목적외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A10.P1",
+   "gloss": "사용 e 는 채권추심 목적 외이다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "변제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A460",
+   "gloss": "x 는 채무 y 의 변제"
+  },
+  {
+   "name": "혼인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A807",
+   "gloss": "x 는 혼인 (신고로 성립)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I3",
+   "gloss": "x 는 채무자와 동거·생계를 같이 하는 자, 친족, 같은 근무장소의 자"
+  },
+  {
+   "name": "추심의사공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A12.I1",
+   "gloss": "사건 e 는 e 행위자 x 가 채무자 또는 관계인에게 채권추심 의사를 공개적으로 표시하는 행위"
+  },
+  {
+   "name": "곤란사정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010910.A12.I1",
+   "phrase": "혼인, 장례 등 채무자가 채권추심에 응하기 곤란한 사정",
+   "gloss": "i 에 대해 채무자가 채권추심에 응하기 곤란한 사정이 있다"
+  },
+  {
+   "name": "소재문의",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010910.A12.I2",
+   "gloss": "사건 e 는 x 가 관계인 y 에게 채무자 i 의 소재·연락처 등을 문의하는 행위"
+  },
+  {
+   "name": "소재파악곤란",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010910.A12.I2",
+   "phrase": "연락두절 등 소재파악이 곤란한 경우",
+   "gloss": "채무자 i 의 소재파악이 곤란하다"
+  },
+  {
+   "name": "통신비용발생",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010910.A12.I3",
+   "gloss": "사건 e 는 x 가 정당한 사유 없이 통신비용을 채무자 y 에게 발생하게 하는 행위"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010910.A12.I3",
+   "phrase": "정당한 사유",
+   "gloss": "사건 e 에 정당한 사유가 있다"
+  },
+  {
+   "name": "회생파산면책",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L009930.A593.P1.I4",
+   "see": "L009930.A593.P1.I4",
+   "gloss": "채무자 i 의 개인회생채권에 대한 변제 등 행위가 중지·금지되었다"
+  },
+  {
+   "name": "면책확정",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010910.A12.I4",
+   "see": "L009930",
+   "gloss": "채무자 i 가 회생·파산·개인회생절차에 따라 전부 또는 일부 면책되었다"
+  },
+  {
+   "name": "법령정한절차",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010910.A12.I3_2",
+   "phrase": "법령으로 정한 절차",
+   "gloss": "사건 e 가 법령으로 정한 절차에 의한다"
+  },
+  {
+   "name": "반복적변제요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010910.A12.I3_2",
+   "gloss": "사건 e 는 x 가 채무자 y 에게 채무변제를 반복적으로 요구하는 행위"
+  },
+  {
+   "name": "엽서변제요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010910.A12.I5",
+   "gloss": "사건 e 는 x 가 채무자 외의 자가 채무사실을 알 수 있게 하는 방법(엽서 등)으로 채무변제를 요구하는 행위"
+  },
+  {
+   "name": "채무사실노출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A12.I5",
+   "gloss": "사건 e 로 채무 i 의 사실이 채무자 외의 자에게 알려진다"
+  },
+  {
+   "name": "제9조7호행위",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010910.A9.I7",
+   "see": "L010910.A9.I7",
+   "gloss": "사건 e 는 제9조제7호에 해당하는 행위이다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "채무불이행자등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A8",
+   "gloss": "c 는 채무자 y 를 채무불이행자로 등록하는 신용정보 등록 행위"
+  },
+  {
+   "name": "채무존재다툼소송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A8",
+   "gloss": "k 는 y 에 대해 채무의 존재를 다투는 소송으로, 진행 중인 소송"
+  },
+  {
+   "name": "등록삭제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A8",
+   "gloss": "c 는 y 에 대한 채무불이행자 등록을 삭제하는 행위"
+  },
+  {
+   "name": "소송인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A8",
+   "gloss": "a 는 소송 k 가 제기되어 진행 중임을 채권추심자가 안 사건"
+  },
+  {
+   "name": "신용정보전산시스템등록",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010910.A8",
+   "gloss": "e 는 x 가 신용정보집중기관 또는 신용정보업자의 전산시스템에 y 를 등록하는 행위"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "지체 없이",
+   "src": "L010910.A8"
+  },
+  {
+   "name": "삭제기한30일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A8",
+   "gloss": "a 로부터 30일 이내의 기간 안에 e 가 일어남"
+  },
+  {
+   "name": "채권추심위임",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010910.A7",
+   "gloss": "a 는 채권추심자 x 가 채권 c 에 대한 채권추심을 사람 y 에게 위임하는 행위"
+  },
+  {
+   "name": "동일채권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A7",
+   "gloss": "c 와 d 는 같은 채권"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "권리남용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A1",
+   "gloss": "x 는 권리를 남용하는 행위자"
+  },
+  {
+   "name": "방지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A1",
+   "gloss": "방지 대상 행위"
+  },
+  {
+   "name": "공정추심풍토",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A1",
+   "gloss": "공정한 채권추심 풍토"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A1",
+   "gloss": "이 법의 목적 선언"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "시책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A3",
+   "gloss": "x 는 공정한 채권추심 풍토 정착을 위한 시책"
+  },
+  {
+   "name": "제도여건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A3",
+   "gloss": "x 는 공정한 채권추심 풍토 정착을 위한 제도와 여건"
+  },
+  {
+   "name": "풍토정착",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A3",
+   "gloss": "x 는 공정한 채권추심 풍토가 정착된 상태"
+  },
+  {
+   "name": "추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A3",
+   "gloss": "사건 e 에서 행위자가 개체 y 를 추진한다"
+  },
+  {
+   "name": "마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A3",
+   "gloss": "사건 e 에서 행위자가 개체 y 를 마련한다"
+  },
+  {
+   "name": "보호노력",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010910.A3",
+   "gloss": "사건 e 에서 x 가 y 를 z 로부터 보호하기 위해 노력한다"
+  },
+  {
+   "name": "보호대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A3",
+   "gloss": "x 는 채무자 또는 관계인으로서 보호 대상"
+  },
+  {
+   "name": "남용채권추심",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A3",
+   "gloss": "채권추심자 y 가 권리를 남용하거나 불법적인 채권추심행위를 하는 것"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "채무자관계인",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010910.A11",
+   "gloss": "x 는 채무자 또는 관계인",
+   "params": [
+    "x"
+   ],
+   "def": "채무자(x) ∨ 관계인(x)"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "도급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A664",
+   "gloss": "x 는 도급계약"
+  },
+  {
+   "name": "변호사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A87",
+   "gloss": "x 는 변호사"
+  },
+  {
+   "name": "소송행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송행위"
+  },
+  {
+   "name": "변호사아님",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010910.A8_4",
+   "gloss": "x 는 변호사가 아니다",
+   "params": [
+    "x"
+   ],
+   "def": "¬ 변호사(x)"
+  },
+  {
+   "name": "채권추심관련소송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A8_4",
+   "gloss": "사건 e 는 개체 y 의 채권추심과 관련된 소송행위이다"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A18",
+   "gloss": "x 는 이 법에 따라 부과되는 과태료"
+  },
+  {
+   "name": "과태료부과대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A18",
+   "gloss": "x 는 과태료 대상자"
+  },
+  {
+   "name": "감독기관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A18",
+   "gloss": "x 는 y 에 대해 다른 법률에 따른 인가·허가·등록 등을 한 감독기관"
+  },
+  {
+   "name": "광역지자체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A18",
+   "gloss": "x 는 특별시장·광역시장·도지사 또는 특별자치도지사"
+  },
+  {
+   "name": "시군구장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A18",
+   "gloss": "x 는 시장·군수 또는 구청장"
+  },
+  {
+   "name": "권한일부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A18",
+   "gloss": "x 는 과태료의 부과·징수에 관한 권한의 일부"
+  },
+  {
+   "name": "부과징수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A18",
+   "gloss": "e 는 과태료를 부과·징수하는 행위"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L010910.A18",
+   "instrument": "대통령령",
+   "what": "과태료 부과·징수 절차 및 권한 위임의 방법"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "부당청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A13.P1",
+   "gloss": "c 는 채권추심자 x 가 청구한 채권추심비용 중 부당한 금액"
+  },
+  {
+   "name": "지급의무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A13.P1",
+   "gloss": "c 는 개체 y 가 지급할 의무가 있는 채권추심비용"
+  },
+  {
+   "name": "실사용초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A13.P1",
+   "gloss": "c 는 실제로 사용된 금액을 초과한 채권추심비용"
+  },
+  {
+   "name": "채권추심비용범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010910.A13.P2",
+   "instrument": "대통령령",
+   "what": "채무자 또는 관계인에게 청구할 수 있는 채권추심비용의 범위 등 제1항 관련 필요 사항"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "문의경우",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A8_3.P1",
+   "gloss": "x 가 채무자의 소재·연락처 등을 문의하는 경우 (제외 사유)"
+  },
+  {
+   "name": "사실알게함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A8_3.P2",
+   "gloss": "x 가 y 로 하여금 채무 내용 또는 신용에 관한 사실을 알게 한다"
+  },
+  {
+   "name": "밝힘",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A8_3.P2",
+   "gloss": "사건 e 는 각 호의 사항을 관계인에게 밝히는 행위이다"
+  },
+  {
+   "name": "사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A8_3.P2",
+   "gloss": "x 는 각 호에 열거된 밝혀야 할 사항"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "채권자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A387",
+   "gloss": "x 는 채권 y 의 채권자"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "소재파악",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I4",
+   "gloss": "x 는 채무자의 소재를 파악하는 행위"
+  },
+  {
+   "name": "수임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A6.P1",
+   "gloss": "x 가 채권자 y 로부터 채권추심을 위임받음"
+  },
+  {
+   "name": "통지필요면제동의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A6.P1",
+   "gloss": "x 는 채무자가 통지가 필요 없다고 동의한 상태"
+  },
+  {
+   "name": "통지사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A6.P1.I1",
+   "gloss": "c 는 통지사항 (채권추심자 성명·명칭·연락처, 채권자·채무·채무불이행, 입금계좌)"
+  },
+  {
+   "name": "채권추심착수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A6.P1",
+   "gloss": "a 는 x 가 채권추심에 착수한 사건"
+  },
+  {
+   "name": "기한이익상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A6.P2",
+   "gloss": "a 는 채무자 y 가 기한의 이익을 상실한 사건"
+  },
+  {
+   "name": "계속적서비스계약해지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A6.P3",
+   "gloss": "a 는 채무불이행으로 계속적 서비스 공급 계약이 해지된 사건"
+  },
+  {
+   "name": "즉시통지",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010910.A6.P2",
+   "phrase": "즉시",
+   "gloss": "사건 a 이후 사건 e 가 즉시 이루어짐"
+  },
+  {
+   "name": "채무발생계약",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A6.P2",
+   "gloss": "계약 c 는 채무발생의 원인이 된 계약"
+  },
+  {
+   "name": "기한이익규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A6.P2",
+   "gloss": "x 는 기한의 이익에 관한 규정"
+  },
+  {
+   "name": "계속적서비스공급계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A6.P3",
+   "gloss": "x 는 계속적인 서비스 공급 계약"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "친족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A767",
+   "gloss": "x 는 y 의 친족 (배우자·혈족·인척)"
+  },
+  {
+   "name": "상행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A46",
+   "gloss": "x 는 상행위 (기본적·보조적)"
+  },
+  {
+   "name": "대부업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010910.A2.I1.S1",
+   "see": "L009348.A2.I1",
+   "gloss": "x 는 대부업자"
+  },
+  {
+   "name": "대부중개업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010910.A2.I1.S1",
+   "see": "L009348.A2.I3",
+   "gloss": "x 는 대부중개업자"
+  },
+  {
+   "name": "불법사금융업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010910.A2.I1.S1",
+   "see": "L009348.A2.I7",
+   "gloss": "x 는 불법사금융업자"
+  },
+  {
+   "name": "불법사금융중개업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010910.A2.I1.S1",
+   "see": "L009348.A2.I8",
+   "gloss": "x 는 불법사금융중개업자"
+  },
+  {
+   "name": "여신금융기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010910.A2.I1.S1",
+   "see": "L009348.A2.I4",
+   "gloss": "x 는 여신금융기관"
+  },
+  {
+   "name": "대부계약채권양수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A2.I1.S1",
+   "gloss": "x 는 y 로부터 대부계약에 따른 채권을 양도받거나 재양도 받은 자"
+  },
+  {
+   "name": "금전대여채권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I1.S2",
+   "gloss": "x 는 가목 외의 금전대여 채권자"
+  },
+  {
+   "name": "상행위금전채권양수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I1.S3",
+   "gloss": "x 는 상행위로 생긴 금전채권을 양도받거나 재양도 받은 자"
+  },
+  {
+   "name": "추심대가자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I1.S4",
+   "gloss": "x 는 경제적 이익을 대가로 하고 타인의 채권을 추심하는 자"
+  },
+  {
+   "name": "추심수임자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I1.S5",
+   "gloss": "x 는 가목~라목 자들을 위하여 고용·도급·위임 등으로 채권추심을 하는 자"
+  },
+  {
+   "name": "동거생계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A2.I3",
+   "gloss": "x 는 y 와 동거하거나 생계를 같이 하는 자"
+  },
+  {
+   "name": "같은장소근무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010910.A2.I3",
+   "gloss": "x 는 y 가 근무하는 장소에 함께 근무하는 자"
+  },
+  {
+   "name": "재산조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I4",
+   "gloss": "e 는 채무자에 대한 재산조사 행위"
+  },
+  {
+   "name": "변제요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I4",
+   "gloss": "e 는 채권에 대한 변제 요구 행위"
+  },
+  {
+   "name": "변제수령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010910.A2.I4",
+   "gloss": "e 는 채무자로부터 변제를 받는 행위"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "개인정보(i) ∧ 채무자관계정보(i) ∧ 취득(x,i)",
+   "act": "∃ e. 누설(e,i) ∧ 행위자(e,x)",
+   "tgt": "개인정보",
+   "tgt_class": "personal_data",
+   "obj": "개인정보",
+   "obj_class": "personal_data",
+   "note": "누설 또는 목적외 이용 금지; 이용 절은 별도 행위 e 로 표현 가능 (아래 노트)",
+   "id": "A10.N1",
+   "src": "L010910.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "행위(e) ∧ 행위자(e,x) ∧ 채권추심(e)",
+   "act": "∃ e1. (추심의사공개(e1) ∧ 행위자(e1,x) ∧ 곤란사정(e1)) ∨ (소재문의(e1) ∧ 행위자(e1,x) ∧ ¬소재파악곤란(e1)) ∨ (통신비용발생(e1) ∧ 행위자(e1,x) ∧ ¬정당한사유(e1)) ∨ (반복적변제요구(e1) ∧ 행위자(e1,x) ∧ 회생파산면책(e1,e1) ∧ ¬법령정한절차(e1)) ∨ (반복적변제요구(e1) ∧ 행위자(e1,x) ∧ 면책확정(e1,e1) ∧ ¬법령정한절차(e1)) ∨ (엽서변제요구(e1) ∧ 행위자(e1,x) ∧ 채무사실노출(e1,e1) ∧ ¬제9조7호행위(e1))",
+   "tgt": "채권추심 행위",
+   "tgt_class": "act",
+   "obj": "채권추심",
+   "obj_class": "act",
+   "note": "6개 호를 하나의 선언적 금지로 묶었다. 각 호의 조건은 act 안에서 선언된 술어로 옮겼고, 호별 정당성 검토가 필요하다. 3의2·4호의 회생파산면책 술어는 채무 i 를 명시하지 않아 같은 사건 인자를 임시로 썼다.",
+   "id": "A12.N1",
+   "src": "L010910.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채무자(y) ∧ 채무존재다툼소송(k,y) ∧ 진행중(k)",
+   "act": "∃ e. 채무불이행자등록(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 신용정보전산시스템등록(e,x,y)",
+   "tgt": "채무자 등록",
+   "tgt_class": "record",
+   "obj": "채무자",
+   "obj_class": "personal_data",
+   "note": "채권추심자 정의 참조는 제2조제1호가목 및 라목 및 위임 등 포괄 정의이며 subject 에 반영",
+   "id": "A8.N1",
+   "src": "L010910.A8"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "a"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채무자(y) ∧ 채무불이행자등록(e0,y) ∧ 행위자(e0,x) ∧ 채무존재다툼소송(k,y) ∧ 소송인지(a,k) ∧ 행위자(a,x)",
+   "act": "∃ e. 등록삭제(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 삭제기한30일(a,e) ∧ 지체없이(a,e)",
+   "tgt": "채무불이행자 등록",
+   "tgt_class": "record",
+   "obj": "채무자",
+   "obj_class": "personal_data",
+   "note": "이미 등록된 경우에 한정하는 조건을 cond 에 반영; 30일 이내 기한은 삭제기한30일 술어로 표현",
+   "id": "A8.N2",
+   "src": "L010910.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "y1",
+    "y2",
+    "a1",
+    "a2"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채권(c) ∧ 자(y1) ∧ 자(y2) ∧ y1 ≠ y2 ∧ ∃ a1 a2. 채권추심위임(a1,x,c,y1) ∧ 채권추심위임(a2,x,c,y2) ∧ a1 ≠ a2",
+   "act": "⊥",
+   "tgt": "채권추심",
+   "tgt_class": "act",
+   "obj": "채권추심",
+   "obj_class": "act",
+   "note": "동시에 는 두 위임이 같은 시점에 존재하는 것으로 읽음; 위임의 내용(채권추심)은 정의어 채권추심을 따름",
+   "id": "A7.N1",
+   "src": "L010910.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "⊤",
+   "act": "권리남용(x)",
+   "tgt": "권리",
+   "tgt_class": "right",
+   "obj": "채권추심자",
+   "obj_class": "body",
+   "note": "목적 조항의 선언적 서술",
+   "id": "A1.N1",
+   "src": "L010910.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ c. 제도여건(c) ∧ 풍토정착(c) ∧ 행위자(e,x) ∧ 마련(e,c)",
+   "tgt": "제도와 여건",
+   "tgt_class": "measure",
+   "obj": "공정한 채권추심 풍토 정착",
+   "obj_class": "act",
+   "note": "시책 추진 부분은 별도 규범으로 보지 않고 같은 슬롯의 연결 행위로 취급하지 않음",
+   "id": "A3.N1",
+   "src": "L010910.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "z"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "보호대상(y) ∧ 남용채권추심(z,y)",
+   "act": "행위자(e,x) ∧ 보호노력(e,x,y,z)",
+   "tgt": "채무자 또는 관계인",
+   "tgt_class": "person",
+   "obj": "채무자 또는 관계인 보호",
+   "obj_class": "act",
+   "note": "노력 의무(결과 아님)이며 '노력하여야 한다'로 의무 표현",
+   "id": "A3.N2",
+   "src": "L010910.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채권추심(e) ∧ 행위자(e,x) ∧ 채무자관계인(y) ∧ 상대방(e,y) ∧ (∃ c. 무효이거나존재하지않는채권(c) ∧ 추심의사표시(e,c)) ∨ (∃ t. 국가기관오인표지(t) ∧ 표지사용(e,t)) ∨ 법률권한거짓표시(e) ∨ 절차미진행거짓표시(e) ∨ 명칭무단사용(e)",
+   "act": "⊥",
+   "tgt": "행위",
+   "tgt_class": "act",
+   "obj": "채권추심",
+   "obj_class": "act",
+   "note": "호별 선택지 I1~I5 를 하나의 금지 규범의 선언 항으로 묶음; act 는 금지이므로 ⊥",
+   "id": "A11.N1",
+   "src": "L010910.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "채권추심자(x) ∧ 변호사아님(x)",
+   "cond": "∃ y. 채권추심(y) ∧ 채권추심관련소송(e,y)",
+   "act": "소송행위(e) ∧ 행위자(e,x)",
+   "tgt": "채권추심과 관련한 소송행위",
+   "tgt_class": "proceeding",
+   "obj": "채권추심자",
+   "obj_class": "body",
+   "note": "'고용·도급·위임' 은 민법 정의어로 암묵 차용 후보이나 채권추심자 정의(라목) 안에 이미 포함되어 여기서는 별도 술어로 쓰지 않음",
+   "id": "A8_4.N1",
+   "src": "L010910.A8_4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "감독기관(x,y)",
+   "cond": "과태료부과대상(y) ∧ 감독기관(x,y)",
+   "act": "∃ e. 부과징수(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "제18조제1항 전단: 감독기관이 있는 경우 그 감독기관이 부과·징수. 보충 적용 주체(광역지자체장)는 별도 슬롯으로 기술되지 않음",
+   "id": "A18.N1",
+   "src": "L010910.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "w"
+   ],
+   "subject": "감독기관(x,w)",
+   "cond": "권한일부(z) ∧ 시군구장(y)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,z)",
+   "tgt": "권한의 일부",
+   "tgt_class": "measure",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "제18조제2항: 감독기관이 권한 일부를 대통령령에 따라 시장·군수·구청장에게 위임할 수 있음(재량)",
+   "id": "A18.N2",
+   "src": "L010910.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채권추심비용(c) ∧ (실사용초과(c) ∨ ¬지급의무(c,y))",
+   "act": "∃ y. (채무자(y) ∨ 관계인(y)) ∧ ∃ e. 청구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "채권추심비용",
+   "tgt_class": "money",
+   "obj": "채무자 또는 관계인",
+   "obj_class": "person",
+   "note": "부당청구 판단은 지급의무 없음 또는 실제 사용금액 초과 여부에 의존",
+   "id": "A13.N1",
+   "src": "L010910.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "관계인(y) ∧ ¬ 문의경우(x,y)",
+   "act": "¬ 방문(x,y) ∧ ¬ ∃ e. 도달(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y)",
+   "tgt": "관계인",
+   "tgt_class": "person",
+   "obj": "관계인",
+   "obj_class": "person",
+   "exempt": "문의경우(x,y)",
+   "note": "채무와 관련하여 관계인을 방문하거나 말·글·음향·영상·물건을 도달하게 하는 행위",
+   "id": "A8_3.N1",
+   "src": "L010910.A8_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "관계인(y) ∧ ∃ e0. 도달(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,y)",
+   "act": "∃ e c. 밝힘(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 사항(c)",
+   "tgt": "사항",
+   "tgt_class": "record",
+   "obj": "관계인",
+   "obj_class": "person",
+   "id": "A8_3.N2",
+   "src": "L010910.A8_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "관계인(y)",
+   "act": "¬ 사실알게함(x,y)",
+   "tgt": "채무 내용 또는 신용에 관한 사실",
+   "tgt_class": "record",
+   "obj": "채무",
+   "obj_class": "record",
+   "id": "A8_3.N3",
+   "src": "L010910.A8_3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채권자(y) ∧ 수임(x,y) ∧ 채권추심착수(a,x)",
+   "act": "∃ e c. 서면통지(e) ∧ 행위자(e,x) ∧ 상대방(e,채무자) ∧ 내용(e,c) ∧ 통지사항(c,성명명칭연락처) ∧ 전(a,e)",
+   "tgt": "채권추심자의 성명·명칭 또는 연락처",
+   "tgt_class": "record",
+   "obj": "채무자 통지",
+   "obj_class": "proceeding",
+   "exempt": "∃ b. 통지필요면제동의(b) ∧ 행위자(b,채무자)",
+   "note": "법인인 경우 담당자 성명·연락처 포함 (소목 세부 생략)",
+   "id": "A6.N1",
+   "src": "L010910.A6.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채권자(y) ∧ 수임(x,y) ∧ 채권추심착수(a,x)",
+   "act": "∃ e c. 서면통지(e) ∧ 행위자(e,x) ∧ 상대방(e,채무자) ∧ 내용(e,c) ∧ 통지사항(c,채무사항) ∧ 전(a,e)",
+   "tgt": "채권자의 성명·명칭, 채무금액, 채무불이행 기간 등 채무에 관한 사항",
+   "tgt_class": "record",
+   "obj": "채무자 통지",
+   "obj_class": "proceeding",
+   "exempt": "∃ b. 통지필요면제동의(b) ∧ 행위자(b,채무자)",
+   "note": "채무에 관한 사항의 세부 항목 열거",
+   "id": "A6.N2",
+   "src": "L010910.A6.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채권자(y) ∧ 수임(x,y) ∧ 채권추심착수(a,x)",
+   "act": "∃ e c. 서면통지(e) ∧ 행위자(e,x) ∧ 상대방(e,채무자) ∧ 내용(e,c) ∧ 통지사항(c,입금계좌) ∧ 전(a,e)",
+   "tgt": "입금계좌번호, 계좌명 등 입금계좌 관련 사항",
+   "tgt_class": "record",
+   "obj": "채무자 통지",
+   "obj_class": "proceeding",
+   "exempt": "∃ b. 통지필요면제동의(b) ∧ 행위자(b,채무자)",
+   "note": "입금계좌 관련 세부 항목 열거",
+   "id": "A6.N3",
+   "src": "L010910.A6.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "k",
+    "a"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채무발생계약(k,b) ∧ ∃ r. 기한이익규정(r) ∧ 대상(r,k) ∧ 기한이익상실(a,b)",
+   "act": "∃ e c. 서면통지(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 내용(e,c) ∧ 즉시통지(a,e)",
+   "tgt": "기한이익 상실 사실",
+   "tgt_class": "record",
+   "obj": "채무자 통지",
+   "obj_class": "proceeding",
+   "note": "제1항 준용 여부 불명확 (원문 '제1항에도 불구하고'): 제1항 통지 의무 배제 취지",
+   "id": "A6.N4",
+   "src": "L010910.A6.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "k",
+    "a"
+   ],
+   "subject": "채권추심자(x)",
+   "cond": "채무발생계약(k,b) ∧ 계속적서비스공급계약(k) ∧ 계속적서비스계약해지(a,k)",
+   "act": "∃ e c. 서면통지(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 내용(e,c) ∧ 즉시통지(a,e)",
+   "tgt": "계약 해지 사실",
+   "tgt_class": "record",
+   "obj": "채무자 통지",
+   "obj_class": "proceeding",
+   "note": "계속적 서비스 계약 해지 시 즉시 통지",
+   "id": "A6.N5",
+   "src": "L010910.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 채권추심자(x) ↔ (대부업자(x) ∨ 대부중개업자(x) ∨ 불법사금융업자(x) ∨ 불법사금융중개업자(x) ∨ 여신금융기관(x) ∨ 금전대여채권자(x) ∨ 상행위금전채권양수(x) ∨ 추심대가자(x) ∨ 추심수임자(x))",
+   "tgt": "채권추심자",
+   "tgt_class": "body",
+   "obj": "채권추심자",
+   "obj_class": "act",
+   "note": "정의 슬롯",
+   "id": "A2.N1",
+   "src": "L010910.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 채무자(x) ↔ 자연인(x) ∧ ∃ y. 채무(y) ∧ 채무자(x,y)",
+   "tgt": "채무자",
+   "tgt_class": "person",
+   "obj": "채무자",
+   "obj_class": "person",
+   "note": "정의 슬롯",
+   "id": "A2.N2",
+   "src": "L010910.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 관계인(x) ↔ ∃ d. 채무자(d) ∧ (동거생계(x,d) ∨ 친족(x,d) ∨ 같은장소근무(x,d))",
+   "tgt": "관계인",
+   "tgt_class": "person",
+   "obj": "관계인",
+   "obj_class": "person",
+   "note": "정의 슬롯",
+   "id": "A2.N3",
+   "src": "L010910.A2.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ e. 채권추심(e) ↔ (소재파악(e) ∨ 재산조사(e) ∨ 변제요구(e) ∨ 변제수령(e))",
+   "tgt": "채권추심 행위",
+   "tgt_class": "act",
+   "obj": "채권추심",
+   "obj_class": "act",
+   "note": "정의 슬롯",
+   "id": "A2.N4",
+   "src": "L010910.A2.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 개인정보(x) ↔ 개인정보(x)",
+   "tgt": "개인정보",
+   "tgt_class": "personal_data",
+   "obj": "개인정보",
+   "obj_class": "personal_data",
+   "note": "외부 정의 인용 슬롯; 「개인정보 보호법」 정의를 그대로 받음",
+   "id": "A2.N5",
+   "src": "L010910.A2.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 신용정보(x) ↔ 신용정보(x)",
+   "tgt": "신용정보",
+   "tgt_class": "record",
+   "obj": "신용정보",
+   "obj_class": "record",
+   "note": "외부 정의 인용 슬롯; 「신용정보의 이용 및 보호에 관한 법률」 정의를 그대로 받음",
+   "id": "A2.N6",
+   "src": "L010910.A2.I6"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

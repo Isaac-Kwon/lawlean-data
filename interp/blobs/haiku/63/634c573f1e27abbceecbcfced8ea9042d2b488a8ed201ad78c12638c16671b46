@@ -1,0 +1,2836 @@
+{
+ "law": "L014474",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "매매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A563",
+   "gloss": "x 는 매매계약"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A5",
+   "gloss": "x 는 상인 y 의 영업"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "선하증권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A852",
+   "gloss": "x 는 선하증권"
+  },
+  {
+   "name": "가상자산",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014474.A2.I1",
+   "gloss": "x 는 경제적 가치를 지니고 전자적으로 거래·이전될 수 있는 전자적 증표(그 권리 포함)이며 단서의 제외 대상이 아닌 것",
+   "params": [
+    "x"
+   ],
+   "def": "전자증표(x) ∧ ¬ 제외대상(x)"
+  },
+  {
+   "name": "전자증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A2.I1",
+   "gloss": "x 는 경제적 가치를 지니고 전자적으로 거래 또는 이전될 수 있는 전자적 증표"
+  },
+  {
+   "name": "제외대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A2.I1",
+   "gloss": "x 는 단서 각 목의 어느 하나에 해당하는 것 (교환 불가 사용처 제한 증표, 게임물 결과물, 선불전자지급수단·전자화폐, 전자등록주식등, 전자어음, 전자선하증권, 한국은행 전자화폐, 대통령령으로 정하는 것)"
+  },
+  {
+   "name": "가상자산사업자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014474.A2.I2",
+   "gloss": "x 는 가상자산과 관련하여 매매·교환·이전·보관관리·중개알선대행 행위를 영업으로 하는 자",
+   "params": [
+    "x"
+   ],
+   "def": "∃ v. 가상자산관련영업(x,v)"
+  },
+  {
+   "name": "가상자산관련영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A2.I2",
+   "gloss": "x 가 가상자산 관련 행위 v 를 영업으로 함"
+  },
+  {
+   "name": "이용자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014474.A3",
+   "gloss": "x 는 가상자산사업자를 통하여 가상자산을 매매·교환·이전 또는 보관·관리하는 자",
+   "params": [
+    "x"
+   ],
+   "def": "∃ y. 가상자산사업자(y) ∧ 이용(x,y)"
+  },
+  {
+   "name": "이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A3",
+   "gloss": "x 가 사업자 y 를 통하여 가상자산 거래·보관을 하는 관계"
+  },
+  {
+   "name": "가상자산시장",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014474.A2.I4",
+   "gloss": "x 는 가상자산의 매매 또는 가상자산 간 교환을 할 수 있는 시장",
+   "params": [
+    "x"
+   ],
+   "def": "시장(x) ∧ 거래가능(x)"
+  },
+  {
+   "name": "시장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A2.I4",
+   "gloss": "x 는 시장"
+  },
+  {
+   "name": "거래가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A2.I4",
+   "gloss": "x 에서 가상자산의 매매 또는 교환이 가능함"
+  },
+  {
+   "name": "매도매수행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A2.I2.S1",
+   "gloss": "x 는 가상자산을 매도·매수하는 행위"
+  },
+  {
+   "name": "교환행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A2.I2.S2",
+   "gloss": "x 는 가상자산을 다른 가상자산과 교환하는 행위"
+  },
+  {
+   "name": "이전행위",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "가상자산을 이전하는 행위 중 대통령령으로 정하는 행위",
+   "src": "L014474.A2.I2.S3"
+  },
+  {
+   "name": "보관관리행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A2.I2.S4",
+   "gloss": "x 는 가상자산을 보관 또는 관리하는 행위"
+  },
+  {
+   "name": "중개대행행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A2.I2.S5",
+   "gloss": "x 는 매매·교환 행위를 중개·알선하거나 대행하는 행위"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 수사기관 (검사·사법경찰관리)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A234",
+   "gloss": "x 는 고발"
+  },
+  {
+   "name": "조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P1",
+   "gloss": "x 는 금융위원회가 취할 수 있는 시정명령·경고·주의·정지·고발 등 조치"
+  },
+  {
+   "name": "위반사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A15.P1",
+   "gloss": "e 는 사건 e 가 이 법 또는 명령·처분의 위반임을 가리키는 사실, x 는 위반 주체"
+  },
+  {
+   "name": "이해관계자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014474.A15.P1",
+   "see": "대통령령으로 정하는 이해관계자 (위임)",
+   "gloss": "x 는 대통령령으로 정하는 이해관계자"
+  },
+  {
+   "name": "임직원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A15.P2",
+   "gloss": "x 는 가상자산사업자 y 의 임직원"
+  },
+  {
+   "name": "시정명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P1.I1",
+   "gloss": "x 는 위반행위 시정명령 조치"
+  },
+  {
+   "name": "경고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P1.I2",
+   "gloss": "x 는 경고 조치"
+  },
+  {
+   "name": "주의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P1.I3",
+   "gloss": "x 는 주의 조치"
+  },
+  {
+   "name": "영업정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A15.P1.I4",
+   "gloss": "x 는 사업자 y 의 영업 전부 또는 일부 정지 조치"
+  },
+  {
+   "name": "통보고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P1.I5",
+   "gloss": "x 는 수사기관에의 통보 또는 고발 조치"
+  },
+  {
+   "name": "해임권고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P2.I1",
+   "gloss": "x 는 임원에 대한 해임권고"
+  },
+  {
+   "name": "직무정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A15.P2.I1",
+   "gloss": "x 는 임원 y 에 대한 6개월 이내 직무정지"
+  },
+  {
+   "name": "면직요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P2.I2",
+   "gloss": "x 는 직원에 대한 면직요구 또는 정직요구"
+  },
+  {
+   "name": "문책요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P2.I3",
+   "gloss": "x 는 임직원에 대한 주의·경고 또는 문책요구"
+  },
+  {
+   "name": "청문",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014474.A15.P3",
+   "see": "행정절차법 L001362.A2.I5",
+   "gloss": "x 는 청문"
+  },
+  {
+   "name": "처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A15.P3",
+   "gloss": "x 는 제2항에 따른 해임권고 또는 면직요구에 해당하는 처분"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "가상자산관련위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A5.P1",
+   "gloss": "x 는 가상자산 관련 위원회"
+  },
+  {
+   "name": "자문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A5.P1",
+   "gloss": "x 는 가상자산시장 및 가상자산사업자 정책·제도 사항의 자문"
+  },
+  {
+   "name": "설치운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A5.P1",
+   "gloss": "사건 e 는 주체 x 가 위원회를 설치ㆍ운영하는 행위"
+  },
+  {
+   "name": "위원회구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014474.A5.P2",
+   "instrument": "대통령령",
+   "what": "가상자산 관련 위원회의 구성 및 운영 등에 관한 필요한 사항"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "사고",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014474.A8",
+   "gloss": "해킹ㆍ전산장애 등 대통령령으로 정하는 사고",
+   "params": [
+    "x"
+   ],
+   "def": "사고형(x)"
+  },
+  {
+   "name": "사고형",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014474.A8",
+   "instrument": "대통령령",
+   "what": "해킹ㆍ전산장애 등 사고의 범위"
+  },
+  {
+   "name": "책임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A8",
+   "gloss": "x 가 사고 y 에 따라 지는 책임"
+  },
+  {
+   "name": "가입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A8",
+   "gloss": "x 가 보험 또는 공제 y 에 가입함"
+  },
+  {
+   "name": "적립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A8",
+   "gloss": "x 가 준비금 y 를 적립함"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L014474.A8",
+   "phrase": "필요한 조치",
+   "gloss": "x 가 y 를 위해 취하는 필요한 조치"
+  },
+  {
+   "name": "고시기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A8",
+   "gloss": "금융위원회가 정하여 고시하는 기준 x"
+  },
+  {
+   "name": "가상자산거래",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A9.P1",
+   "gloss": "x 는 가상자산거래의 내용"
+  },
+  {
+   "name": "거래내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A9.P1",
+   "gloss": "c 는 사건 e 의 거래내용"
+  },
+  {
+   "name": "추적검색가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A9.P1",
+   "gloss": "기록 r 로 거래내용 c 를 추적·검색할 수 있다"
+  },
+  {
+   "name": "정정확인가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A9.P1",
+   "gloss": "기록 r 로 거래내용 c 의 오류를 확인·정정할 수 있다"
+  },
+  {
+   "name": "가상자산거래기록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A9.P1",
+   "gloss": "x 는 가상자산거래기록"
+  },
+  {
+   "name": "거래관계종료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A9.P1",
+   "gloss": "거래관계 g 가 종료되었다"
+  },
+  {
+   "name": "보존기간15년",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A9.P1",
+   "gloss": "기록 r 을 종료 시점부터 15년간 보존"
+  },
+  {
+   "name": "보존",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A9.P1",
+   "gloss": "행위자 x 가 기록 r 을 보존한다"
+  },
+  {
+   "name": "종류방법파기",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "가상자산거래기록의 종류, 보관방법, 파기절차·방법",
+   "src": "L014474.A9.P2"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "손해배상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 손해 y 의 배상 (배상 행위·채무)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "차단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A11.P1",
+   "gloss": "사건 e 로 개체 y 의 입금·출금을 막음"
+  },
+  {
+   "name": "입출금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A11.P1",
+   "gloss": "x 는 이용자의 가상자산에 관한 입금 또는 출금"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L014474.A11.P1",
+   "instrument": "대통령령",
+   "what": "입금·출금 차단의 정당한 사유",
+   "gloss": "c 는 사건 e 의 차단에 대해 대통령령이 정한 정당한 사유에 해당"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A11.P2",
+   "gloss": "사건 e 는 이용자에게 차단 사유를 미리 알리는 행위"
+  },
+  {
+   "name": "사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A11.P2",
+   "gloss": "x 는 차단의 사유"
+  },
+  {
+   "name": "차단사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A11.P2",
+   "gloss": "x 는 입금·출금 차단이라는 사실"
+  },
+  {
+   "name": "보고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A11.P2",
+   "gloss": "사건 e 는 금융위원회에 알리는 행위"
+  },
+  {
+   "name": "금융위원회",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L014474",
+   "gloss": "금융위원회"
+  },
+  {
+   "name": "즉시",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L014474.A11.P2",
+   "phrase": "즉시",
+   "gloss": "행위 a 로부터 사건 e 까지 시간 불확정 (즉시)"
+  },
+  {
+   "name": "미리",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L014474.A11.P2",
+   "phrase": "미리",
+   "gloss": "사건 e 가 차단 사건 a 보다 앞섬 (미리)"
+  },
+  {
+   "name": "위반행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A11.P3",
+   "gloss": "x 는 제1항을 위반한 행위"
+  },
+  {
+   "name": "위반자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A11.P3",
+   "gloss": "x 는 제1항을 위반한 자"
+  },
+  {
+   "name": "형성가격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A11.P3",
+   "gloss": "가격 c 는 위반행위 a 로 인하여 형성된 가격"
+  },
+  {
+   "name": "거래",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A11.P3",
+   "gloss": "사건 e 는 가상자산 거래"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A11.P3",
+   "gloss": "사건 e 는 가상자산 거래의 위탁"
+  },
+  {
+   "name": "손해배상책임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A11.P3",
+   "gloss": "x 가 y 에 대해 손해배상 책임을 짐"
+  },
+  {
+   "name": "손해배상청구권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A11.P4",
+   "gloss": "x 가 가진 손해배상청구권 (행사 대상)"
+  },
+  {
+   "name": "시효소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A11.P4",
+   "gloss": "손해배상청구권 c 가 시효로 소멸함 (사건 e)"
+  },
+  {
+   "name": "시효기간",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L014474.A11.P4",
+   "phrase": "2년간 또는 5년간",
+   "gloss": "권리 c 의 행사 없는 기간 (2년 또는 5년)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "이상거래",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014474.A12.P1",
+   "instrument": "대통령령",
+   "what": "가격이나 거래량이 비정상적으로 변동하는 거래 등 이상거래의 범위",
+   "gloss": "x 는 대통령령으로 정하는 이상거래"
+  },
+  {
+   "name": "감시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A12.P1",
+   "gloss": "e 는 개체 y 를 상시 감시하는 사건"
+  },
+  {
+   "name": "비정상변동",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L014474.A12.P1",
+   "phrase": "비정상적으로 변동하는",
+   "gloss": "x 는 가격이나 거래량이 비정상적으로 변동하는 거래"
+  },
+  {
+   "name": "가상자산시장개설운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A12.P1",
+   "gloss": "x 는 가상자산시장을 개설·운영하는 가상자산사업자"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A12.P2",
+   "gloss": "e 는 사실을 상대에게 알리는 사건"
+  },
+  {
+   "name": "위반의심",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A12.P2",
+   "gloss": "x 는 제10조를 위반한 사항이 있다고 의심되는 사실 i"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A12.P2",
+   "gloss": "x 는 제1항에 따른 업무를 수행하는 중인 가상자산사업자"
+  },
+  {
+   "name": "혐의충분증명",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L014474.A12.P2",
+   "phrase": "제10조를 위반한 혐의가 충분히 증명된 경우",
+   "gloss": "i 는 제10조 위반 혐의가 충분히 증명된 경우"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L014474.A12.P2",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이 이루어짐"
+  },
+  {
+   "name": "고시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A12.P2",
+   "gloss": "x 는 금융위원회가 정하여 고시하는 경우(조건 표지)"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A12.P2",
+   "gloss": "e 는 사실을 수사기관에 신고하는 사건"
+  },
+  {
+   "name": "금융감독원장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014474.A12.P2",
+   "see": "금융위원회의 설치 등에 관한 법률 제24조제1항"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A18",
+   "gloss": "x 는 이 법에 따른 업무의 일부"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014474.A18",
+   "instrument": "대통령령",
+   "what": "위탁의 방법과 범위",
+   "gloss": "대통령령으로 정하는 바에 따라 위탁이 허용되는 업무 범위"
+  },
+  {
+   "name": "목적선언",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474",
+   "gloss": "x 는 이 법의 목적 선언 조문"
+  },
+  {
+   "name": "자산보호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474",
+   "gloss": "x 는 가상자산 이용자 자산의 보호에 관한 사항"
+  },
+  {
+   "name": "권익보호",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474",
+   "gloss": "x 는 가상자산 이용자의 권익 보호"
+  },
+  {
+   "name": "거래질서확립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474",
+   "gloss": "x 는 가상자산시장의 투명하고 건전한 거래질서 확립"
+  },
+  {
+   "name": "국외행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A3",
+   "gloss": "x 는 국외에서 이루어진 행위이다"
+  },
+  {
+   "name": "국내효과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A3",
+   "gloss": "x 행위의 효과가 국내에 미친다"
+  },
+  {
+   "name": "법적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A3",
+   "gloss": "이 법을 x 에 적용한다"
+  },
+  {
+   "name": "정의된가상자산사업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014474.A2.I2",
+   "see": "L014474.A2.I2",
+   "gloss": "x 는 가상자산사업자로 정의된 자"
+  },
+  {
+   "name": "다른법률특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A4",
+   "gloss": "c 는 다른 법률에서 가상자산 및 가상자산사업자에 관하여 특별히 정한 사항"
+  },
+  {
+   "name": "이법규율",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A4",
+   "gloss": "c 는 이 법에서 정하는 바에 따라 규율되는 사항"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A13.P1",
+   "gloss": "x 가 y 를 감독한다"
+  },
+  {
+   "name": "명하다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014474.A13.P2",
+   "gloss": "x 가 y 에게 z 를 명한다"
+  },
+  {
+   "name": "준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A13.P1",
+   "gloss": "x 가 y 를 적절히 준수한다"
+  },
+  {
+   "name": "보고요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014474.A13.P3",
+   "gloss": "x 가 y 에게 z 를 요구한다"
+  },
+  {
+   "name": "증표표시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A13.P4",
+   "gloss": "x 가 y 에게 자신의 권한 증표를 내보인다"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L014474.A13.P2"
+  },
+  {
+   "name": "필요하다고인정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하다고 인정되는 경우",
+   "src": "L014474.A13.P3"
+  },
+  {
+   "name": "물건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A98",
+   "gloss": "x 는 물건 (유체물 및 전기 기타 관리할 수 있는 자연력)"
+  },
+  {
+   "name": "조사하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A14.P1",
+   "gloss": "x 가 y 를 조사하는 행위"
+  },
+  {
+   "name": "요구하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A14.P2",
+   "gloss": "x 가 y 에게 사항을 요구하는 행위"
+  },
+  {
+   "name": "조사사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A14.P2",
+   "gloss": "x 는 조사 대상이 되는 사항"
+  },
+  {
+   "name": "위반혐의자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A14.P1",
+   "gloss": "x 는 위반혐의가 있는 자 또는 그 밖의 관계자"
+  },
+  {
+   "name": "위반사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A14.P1",
+   "gloss": "x 는 이 법 또는 명령·처분을 위반한 사항"
+  },
+  {
+   "name": "건전거래질서",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "건전한 거래질서",
+   "src": "L014474.A14.P1",
+   "gloss": "건전한 거래질서를 위하여 필요하다고 인정되는 경우의 불확정 개념"
+  },
+  {
+   "name": "이용자보호",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "이용자 보호",
+   "src": "L014474.A14.P1",
+   "gloss": "이용자 보호를 위하여 필요하다고 인정되는 경우의 불확정 개념"
+  },
+  {
+   "name": "제10조위반사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A14.P3",
+   "gloss": "x 는 제10조를 위반한 사항"
+  },
+  {
+   "name": "영치하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A14.P3.I1",
+   "gloss": "x 가 y 를 영치하는 행위"
+  },
+  {
+   "name": "출입하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A14.P3.I2",
+   "gloss": "x 가 y 의 사무소 또는 사업장에 출입하는 행위"
+  },
+  {
+   "name": "자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A14.P4",
+   "gloss": "x 가 y 에게 조사에 필요한 자료를 제출하는 행위"
+  },
+  {
+   "name": "증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A14.P5",
+   "gloss": "x 는 조사 권한을 표시하는 증표"
+  },
+  {
+   "name": "보이다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A14.P5",
+   "gloss": "x 가 y 를 상대방에게 내보이는 행위"
+  },
+  {
+   "name": "공표하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A14.P6",
+   "gloss": "x 가 y 를 공표하는 행위"
+  },
+  {
+   "name": "보고하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A14.P7",
+   "gloss": "x 가 y 를 금융위원회에 보고하는 행위"
+  },
+  {
+   "name": "조사결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A14.P7",
+   "gloss": "x 는 제1항에 따른 조사 결과"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "추징",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A48",
+   "gloss": "x 는 몰수할 수 없을 때의 추징"
+  },
+  {
+   "name": "회피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A49",
+   "gloss": "x 는 사건 y 의 회피"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소의 제기"
+  },
+  {
+   "name": "위반이익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A17.P1",
+   "gloss": "c 는 위반행위 k 로 얻은 이익(미실현 이익 포함)"
+  },
+  {
+   "name": "회피손실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A17.P1",
+   "gloss": "c 는 위반행위 k 로 인하여 회피한 손실액"
+  },
+  {
+   "name": "과징금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A17.P1",
+   "gloss": "x 는 과징금"
+  },
+  {
+   "name": "과징금부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A17.P1",
+   "gloss": "사건 e 는 과징금 c 의 부과"
+  },
+  {
+   "name": "벌금부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A17.P2",
+   "gloss": "사건 k 로 제19조에 따라 벌금을 부과받음"
+  },
+  {
+   "name": "동일위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A17.P2",
+   "gloss": "사건 k 와 사건 j 는 동일한 위반행위"
+  },
+  {
+   "name": "벌금상당액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A17.P2",
+   "gloss": "c 는 벌금에 상당하는 금액(몰수·추징 포함)"
+  },
+  {
+   "name": "수사자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A17.P3",
+   "gloss": "x 는 수사 관련 자료(공소제기·공소유지 관련 포함)"
+  },
+  {
+   "name": "필요범위",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하다고 인정되는 범위",
+   "src": "L014474.A17.P3"
+  },
+  {
+   "name": "준용규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "자본시장과 금융투자업에 관한 법률 제431조·제434조·제434조의2·제434조의4",
+   "src": "L014474.A17.P4"
+  },
+  {
+   "name": "과징금절차기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "과징금의 부과 절차 및 기준",
+   "src": "L014474.A17.P5"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "이용자명부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A7.P1",
+   "gloss": "x 는 이용자의 주소 및 성명, 위탁 가상자산의 종류 및 수량, 가상자산주소를 기재한 명부"
+  },
+  {
+   "name": "작성비치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A7.P1",
+   "gloss": "사업자 x 가 명부 r 을 작성하여 비치함"
+  },
+  {
+   "name": "위탁받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A7.P1",
+   "gloss": "사업자 x 가 이용자 y 로부터 가상자산 보관을 위탁받음"
+  },
+  {
+   "name": "가상자산보관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A7.P1",
+   "gloss": "사업자 x 가 가상자산 i 를 보관함"
+  },
+  {
+   "name": "자기가상자산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A7.P2",
+   "gloss": "가상자산 i 가 사업자 x 자신의 가상자산임"
+  },
+  {
+   "name": "분리보관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A7.P2",
+   "gloss": "가상자산 i 와 j 를 서로 분리하여 보관함"
+  },
+  {
+   "name": "실질보유",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014474.A7.P2",
+   "gloss": "사업자 x 가 이용자 y 의 위탁 가상자산 c 와 동일 종류·수량의 가상자산을 실질적으로 보유함"
+  },
+  {
+   "name": "동일종류수량",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A7.P2",
+   "gloss": "가상자산 c 와 i 가 종류와 수량에서 같음"
+  },
+  {
+   "name": "인터넷분리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A7.P3",
+   "gloss": "가상자산 i 를 인터넷과 분리하여 보관함"
+  },
+  {
+   "name": "안전보관",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "안전하게",
+   "src": "L014474.A7.P3",
+   "gloss": "가상자산 i 를 안전하게 보관함"
+  },
+  {
+   "name": "대통령령비율이상",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보관 가상자산 중 인터넷과 분리하여 보관할 비율",
+   "src": "L014474.A7.P3"
+  },
+  {
+   "name": "보안기준충족기관",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "가상자산 위탁 보관이 허용되는 보안기준 충족 기관",
+   "src": "L014474.A7.P4"
+  },
+  {
+   "name": "위탁보관",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014474.A7.P4",
+   "gloss": "사업자 x 가 가상자산 i 를 기관 y 에 위탁하여 보관하게 함"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "합병",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A174",
+   "gloss": "x 는 회사의 합병"
+  },
+  {
+   "name": "결의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A368",
+   "gloss": "x 는 회의체 y 의 결의"
+  },
+  {
+   "name": "예치금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P1",
+   "gloss": "x 는 이용자로부터 가상자산의 매매·매매의 중개·그 밖의 영업행위와 관련하여 예치받은 금전"
+  },
+  {
+   "name": "고유재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P1",
+   "gloss": "x 는 가상자산사업자의 고유재산"
+  },
+  {
+   "name": "분리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P1",
+   "gloss": "사건 e 는 예치금을 고유재산과 분리하는 행위"
+  },
+  {
+   "name": "신탁",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010513.A9.P24",
+   "see": "자본시장과 금융투자업에 관한 법률 L010513.A9.P24",
+   "gloss": "사건 e 는 예치금을 신탁 방식으로 맡김"
+  },
+  {
+   "name": "예치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P1",
+   "gloss": "사건 e 는 예치금을 관리기관에 예치함"
+  },
+  {
+   "name": "관리기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014474.A6.P1",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x) ∧ 공신력있는기관(x)",
+   "gloss": "x 는 은행 등 대통령령으로 정하는 공신력 있는 기관"
+  },
+  {
+   "name": "공신력있는기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014474.A6.P1",
+   "instrument": "대통령령",
+   "what": "은행 등 공신력 있는 기관의 범위"
+  },
+  {
+   "name": "예치방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014474.A6.P1",
+   "instrument": "대통령령",
+   "what": "예치 또는 신탁의 방법"
+  },
+  {
+   "name": "관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P1",
+   "gloss": "사건 e 는 예치금을 관리하는 행위"
+  },
+  {
+   "name": "재산표시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P2",
+   "gloss": "사건 e 는 예치금이 이용자의 재산이라는 뜻을 밝히는 행위"
+  },
+  {
+   "name": "압류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P3",
+   "gloss": "사건 e 는 관리기관 예치금을 압류(가압류 포함)함"
+  },
+  {
+   "name": "양도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P3",
+   "gloss": "사건 e 는 관리기관 예치금을 양도함"
+  },
+  {
+   "name": "담보제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P3",
+   "gloss": "사건 e 는 관리기관 예치금을 담보로 제공함"
+  },
+  {
+   "name": "양도담보허용사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014474.A6.P3",
+   "instrument": "대통령령",
+   "what": "예치금 양도·담보 제공이 허용되는 경우"
+  },
+  {
+   "name": "사업자신고말소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P4.I1",
+   "gloss": "x 가 가상자산사업자 신고가 말소된 상태"
+  },
+  {
+   "name": "해산합병결의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P4.I2",
+   "gloss": "x 가 해산·합병의 결의를 한 상태"
+  },
+  {
+   "name": "파산선고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P4.I3",
+   "gloss": "x 가 파산선고를 받은 상태"
+  },
+  {
+   "name": "우선지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P4",
+   "gloss": "사건 e 는 관리기관이 이용자에게 예치금을 우선하여 지급하는 행위"
+  },
+  {
+   "name": "지급방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014474.A6.P4",
+   "instrument": "대통령령",
+   "what": "예치금 우선 지급의 방법과 절차"
+  },
+  {
+   "name": "이용자청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A6.P4",
+   "gloss": "사건 e 는 이용자의 청구"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1",
+   "gloss": "x 는 과태료"
+  },
+  {
+   "name": "예치금관리위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1.I1",
+   "gloss": "x 는 제6조를 위반하여 이용자의 예치금을 적법하게 관리하지 아니한 자"
+  },
+  {
+   "name": "가상자산보관위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1.I2",
+   "gloss": "x 는 제7조를 위반하여 이용자의 가상자산을 적법하게 보관하지 아니한 자"
+  },
+  {
+   "name": "보험준비금위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1.I3",
+   "gloss": "x 는 제8조를 위반하여 보험·공제 가입 또는 준비금 적립 등 필요한 조치를 하지 아니한 자"
+  },
+  {
+   "name": "거래기록위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1.I4",
+   "gloss": "x 는 제9조를 위반하여 가상자산거래기록을 생성·보존 또는 파기하지 아니한 자"
+  },
+  {
+   "name": "보고위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1.I5",
+   "gloss": "x 는 제11조제2항에 따른 보고를 하지 아니하거나 거짓으로 보고한 자"
+  },
+  {
+   "name": "이상거래조치위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1.I6",
+   "gloss": "x 는 제12조제1항을 위반하여 이상거래에 대해 적절한 조치를 취하지 아니한 자"
+  },
+  {
+   "name": "통보보고위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1.I7",
+   "gloss": "x 는 제12조제2항에 따른 통보·보고를 하지 아니하거나 거짓으로 통보·보고한 자"
+  },
+  {
+   "name": "검사조사명령거부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A22.P1.I8",
+   "gloss": "x 는 제13조부터 제15조까지에 따른 검사·조사·명령·요구에 따르지 아니하거나 거부·방해 또는 기피한 자"
+  },
+  {
+   "name": "과태료부과징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A22.P2",
+   "gloss": "사건 e 는 주체 x 가 과태료를 부과·징수하는 행위"
+  },
+  {
+   "name": "과태료부과방법절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "과태료의 부과·징수 방법 및 절차"
+  },
+  {
+   "name": "취득재산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A20.P1",
+   "gloss": "c 는 행위 k 로 취득한 재산"
+  },
+  {
+   "name": "제공재산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A20.P2",
+   "gloss": "c 는 행위 k 를 위하여 제공하였거나 제공하려 한 재산"
+  },
+  {
+   "name": "몰수가능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L014474.A20.P1",
+   "phrase": "몰수할 수 없는 경우"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "대표자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A21",
+   "gloss": "x 는 법인 y 의 대표자"
+  },
+  {
+   "name": "사용인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A21",
+   "gloss": "x 는 법인 또는 개인 y 의 사용인 또는 종업원"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A21",
+   "gloss": "행위 a 는 법인 또는 개인 y 의 업무에 관한 것이다"
+  },
+  {
+   "name": "위반행위19",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A21",
+   "gloss": "x 는 제19조 각 호에 해당하는 위반행위"
+  },
+  {
+   "name": "벌금형과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A21",
+   "gloss": "사건 e 는 법인 또는 개인 y 에게 해당 조문의 벌금형을 과하는 것이다"
+  },
+  {
+   "name": "상당한주의감독",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L014474.A21",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한 경우",
+   "gloss": "개인 또는 법인 y 가 위반행위 방지를 위해 해당 업무에 관하여 상당한 주의와 감독을 게을리하지 아니함"
+  },
+  {
+   "name": "요구자료범위",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한 최소한의 범위",
+   "src": "L014474.A16",
+   "gloss": "c 는 해당 가상자산사업자의 업무부담을 고려하여 필요한 최소한의 범위로 한정된 자료"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "특수관계인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A542_8",
+   "gloss": "x 는 y 의 특수관계인"
+  },
+  {
+   "name": "미공개중요정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A10.P1",
+   "gloss": "x 는 가상자산에 관한 미공개중요정보"
+  },
+  {
+   "name": "직무관련인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P1.I1",
+   "gloss": "x 가 직무와 관련하여 정보 y 를 알게 됨"
+  },
+  {
+   "name": "성황오인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P2",
+   "gloss": "사건 e 가 가상자산 매매가 성황을 이루고 있는 듯이 잘못 알게 함"
+  },
+  {
+   "name": "그릇된판단목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P2",
+   "gloss": "x 가 타인 y 에게 그릇된 판단을 하게 할 목적을 가짐"
+  },
+  {
+   "name": "매매유인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P3",
+   "gloss": "사건 e 는 매매를 유인할 목적으로 성황 오인 또는 시세를 변동·고정시키는 매매"
+  },
+  {
+   "name": "부정수단기교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014474.A10.P4.I1",
+   "gloss": "x 는 부정한 수단·계획·기교"
+  },
+  {
+   "name": "거짓표시재산이익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P4.I2",
+   "gloss": "사건 e 는 거짓 또는 중요사항 누락 문서로 재산상 이익을 얻고자 함"
+  },
+  {
+   "name": "거짓시세이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P4.I3",
+   "gloss": "사건 e 는 거래 유인 목적으로 거짓 시세를 이용함"
+  },
+  {
+   "name": "예외지급수단반대급부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P5.I1",
+   "gloss": "x 가 재화·서비스 지급수단 가상자산을 발행하여 약속된 제공을 하고 반대급부로 가상자산을 취득함"
+  },
+  {
+   "name": "불가피취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P5.I2",
+   "gloss": "x 가 가상자산 특성상 불가피하게 가상자산을 취득함"
+  },
+  {
+   "name": "절차방법준수",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "불가피 취득 시 불공정거래 방지·이해상충 방지 절차와 방법",
+   "src": "L014474.A10.P5.I2"
+  },
+  {
+   "name": "위반손해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014474.A10.P6",
+   "gloss": "사건 e 는 위반행위로 이용자가 입은 손해"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "∃ s. 가상자산사업자(s) ∧ 위반사실(e,s)",
+   "act": "∃ c. 조치(c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "위반행위",
+   "tgt_class": "act",
+   "obj": "조치",
+   "obj_class": "measure",
+   "note": "조치 항목 1–5호는 선택지, 상세는 원자로 기록",
+   "id": "A15.N1",
+   "src": "L014474.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "∃ s. 가상자산사업자(s) ∧ 임직원(e,s)",
+   "act": "∃ c. 조치(c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "임직원",
+   "tgt_class": "person",
+   "obj": "조치",
+   "obj_class": "measure",
+   "note": "구분에 따른 조치: 임원(해임권고·직무정지), 직원(면직·정직요구), 임직원(주의·경고·문책요구)",
+   "id": "A15.N2",
+   "src": "L014474.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "∃ d. 처분(d) ∧ 해임권고또는면직요구(d)",
+   "act": "∃ e2. 실시(e2) ∧ 행위자(e2,x) ∧ 대상(e2,d)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "처분",
+   "obj_class": "measure",
+   "id": "A15.N3",
+   "src": "L014474.A15.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설치운영(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 가상자산관련위원회(y) ∧ 자문(y)",
+   "tgt": "가상자산 관련 위원회",
+   "tgt_class": "body",
+   "obj": "가상자산시장",
+   "obj_class": "act",
+   "note": "이 법 또는 다른 법령에 따른 가상자산시장·가상자산사업자 정책·제도 자문 목적",
+   "id": "A5.N1",
+   "src": "L014474.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "e"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "사고(s) ∧ 책임(x,s)",
+   "act": "∃ g. 고시기준(g) ∧ ∃ o. (가입(x,o) ∨ 적립(x,o)) ∧ 필요조치(e,x)",
+   "tgt": "책임 이행을 위한 보험·공제 가입 또는 준비금 적립",
+   "tgt_class": "measure",
+   "obj": "가상자산사업자",
+   "obj_class": "body",
+   "note": "규칙판정=delegation 의 사고 범위는 sym 에서 사고(s) 로 위임 처리; 보험·공제 가입과 준비금 적립은 선택적 대안이므로 ∨ 로 묶음",
+   "id": "A8.N1",
+   "src": "L014474.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "g",
+    "c"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "가상자산거래(c) ∧ 거래관계종료(g,c)",
+   "act": "∃ e. 보존(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 가상자산거래기록(r) ∧ 추적검색가능(r,c) ∧ 정정확인가능(r,c) ∧ 보존기간15년(e,r)",
+   "tgt": "가상자산거래기록",
+   "tgt_class": "record",
+   "obj": "가상자산거래",
+   "obj_class": "record",
+   "note": "거래관계 종료 시점을 기산점으로 15년 보존",
+   "id": "A9.N1",
+   "src": "L014474.A9.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "이용자(y) ∧ 입출금(i) ∧ 대상(e,i)",
+   "act": "차단(e,i) ∧ 행위자(e,x) ∧ ¬ 정당한사유(e,i)",
+   "tgt": "입금 또는 출금",
+   "tgt_class": "act",
+   "obj": "가상자산",
+   "obj_class": "personal_data",
+   "exempt": "∃ c. 정당한사유(c,e)",
+   "note": "정당한 사유는 대통령령 위임",
+   "id": "A11.N1",
+   "src": "L014474.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "y",
+    "a"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "이용자(y) ∧ 입출금(i) ∧ 차단(a,i) ∧ 행위자(a,x) ∧ 대상(a,i)",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 사유(c) ∧ 미리(e,a)",
+   "tgt": "차단 사유",
+   "tgt_class": "record",
+   "obj": "가상자산",
+   "obj_class": "personal_data",
+   "note": "병렬 1/2 — 차단 사건 a 가 전제",
+   "id": "A11.N2",
+   "src": "L014474.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e",
+    "c"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "차단(a,i) ∧ 행위자(a,x)",
+   "act": "∃ e c. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,금융위원회) ∧ 내용(e,c) ∧ 차단사실(c) ∧ 즉시(a,e)",
+   "tgt": "차단 사실",
+   "tgt_class": "record",
+   "obj": "가상자산",
+   "obj_class": "personal_data",
+   "note": "병렬 2/2 — 차단 사건 a 가 전제",
+   "id": "A11.N3",
+   "src": "L014474.A11.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "k"
+   ],
+   "subject": "위반자(x)",
+   "cond": "위반행위(e) ∧ 행위자(e,x) ∧ 형성가격(c,e)",
+   "act": "∃ g. 거래(g,c) ∧ 손해배상책임(x,g)",
+   "tgt": "손해",
+   "tgt_class": "money",
+   "obj": "가상자산",
+   "obj_class": "personal_data",
+   "note": "손해배상 책임 선언",
+   "id": "A11.N4",
+   "src": "L014474.A11.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "손해배상청구권(x,c)",
+   "cond": "시효기간(e,c)",
+   "act": "시효소멸(e,c)",
+   "tgt": "손해배상청구권",
+   "tgt_class": "right",
+   "obj": "가상자산",
+   "obj_class": "personal_data",
+   "note": "시효 소멸 선언",
+   "id": "A11.N5",
+   "src": "L014474.A11.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "가상자산시장개설운영(x,k)",
+   "cond": "이상거래(i) ∧ 감시(a,k) ∧ 대상(a,i)",
+   "act": "∃ e. 취하다(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "적절한 조치",
+   "tgt_class": "measure",
+   "obj": "이상거래",
+   "obj_class": "act",
+   "note": "skip 아님; 규칙판정 delegation 이나 내용은 대통령령 위임+금융위원회 고시에 따른 조치 의무",
+   "id": "A12.N1",
+   "src": "L014474.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "a"
+   ],
+   "subject": "업무수행(x,i)",
+   "cond": "위반의심(x,i)",
+   "act": "∃ f c. 통보(f) ∧ 행위자(f,x) ∧ 상대방(f,금융위원회) ∧ 내용(f,c) ∧ 지체없이(a,f)",
+   "tgt": "위반 의심 사실",
+   "tgt_class": "record",
+   "obj": "제10조 위반 사항",
+   "obj_class": "act",
+   "exempt": "혐의충분증명(i) ∧ 고시(x) ∧ ∃ g. 신고(g) ∧ 행위자(g,x) ∧ 상대방(g,수사기관) ∧ 대상(g,i)",
+   "note": "단서는 통보 대신 수사기관 신고 및 보고로 갈음하는 예외로 구성; 수사기관 신고·보고 의무는 exempt 조건 하 별도 규범으로 두지 않고 act 로 함께 기술",
+   "id": "A12.N2",
+   "src": "L014474.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "업무(y) ∧ 위탁가능(y)",
+   "act": "∃ e. 위탁(e,y) ∧ 행위자(e,x) ∧ 상대방(e,금융감독원장) ∧ 대상(e,y)",
+   "tgt": "업무의 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "위탁의 구체적 방법은 대통령령 위임",
+   "id": "A18.N1",
+   "src": "L014474.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적선언(x) ∧ (자산보호(x) ∧ 권익보호(x) ∧ 거래질서확립(x))",
+   "tgt": "가상자산 이용자의 권익",
+   "tgt_class": "right",
+   "obj": "가상자산 이용자 자산 보호와 불공정거래행위 규제",
+   "obj_class": "act",
+   "note": "목적 조항으로 의무·권한을 만들지 않는 선언 규범",
+   "id": "A1.N1",
+   "src": "L014474.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "국외행위(e) ∧ 국내효과(e)",
+   "act": "법적용(e)",
+   "tgt": "국외에서 이루어진 행위",
+   "tgt_class": "act",
+   "obj": "가상자산 이용자 보호 등에 관한 법률",
+   "obj_class": "rule",
+   "note": "적용 범위를 선언하는 조항. 규율 대상 행위의 장소·효과 요건만 규정하며 수범자 의무는 없다.",
+   "id": "A3.N1",
+   "src": "L014474.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ c. ¬ 다른법률특별규정(c) → 이법규율(c)",
+   "tgt": "가상자산 및 가상자산사업자에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "가상자산",
+   "obj_class": "act",
+   "note": "원문 '가상자산 및 가상자산사업자에 관하여' 의 대상 범위를 vars c 로 옮김; 적용 주체는 명시되지 않아 subject 는 ⊤",
+   "id": "A4.N1",
+   "src": "L014474.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "가상자산사업자(y)",
+   "act": "감독(x,y) ∧ 준수(y,처분(y))",
+   "tgt": "명령 및 처분 준수 여부",
+   "tgt_class": "measure",
+   "obj": "가상자산사업자",
+   "obj_class": "personal_data",
+   "note": "[병렬 1/2] 선언적 감독 권한 서술",
+   "id": "A13.N1",
+   "src": "L014474.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "가상자산사업자(y)",
+   "act": "검사(x,y)",
+   "tgt": "업무와 재산상황",
+   "tgt_class": "record",
+   "obj": "가상자산사업자",
+   "obj_class": "personal_data",
+   "note": "[병렬 2/2]",
+   "id": "A13.N2",
+   "src": "L014474.A13.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "필요한경우(x) ∧ (가상자산사업자(y) ∨ ∃ b. 이해관계자(b) ∧ 상대(b,y))",
+   "act": "명하다(x,y,z)",
+   "tgt": "필요한 조치",
+   "tgt_class": "measure",
+   "obj": "가상자산사업자",
+   "obj_class": "body",
+   "exempt": "¬ 필요한경우(x)",
+   "note": "대통령령으로 정하는 이해관계자는 위임 사항",
+   "id": "A13.N3",
+   "src": "L014474.A13.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "필요하다고인정(x) ∧ 검사(x,y)",
+   "act": "∃ e. 보고요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "업무 또는 재산에 관한 보고 및 자료제출",
+   "tgt_class": "record",
+   "obj": "가상자산사업자",
+   "obj_class": "body",
+   "id": "A13.N4",
+   "src": "L014474.A13.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "∃ z. 검사를하는자(x) ∧ 권한(z)",
+   "cond": "검사(x,y)",
+   "act": "증표표시(x,y)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "관계자",
+   "obj_class": "body",
+   "id": "A13.N5",
+   "src": "L014474.A13.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "⊤",
+   "act": "고시(x,y)",
+   "tgt": "검사 방법·절차 및 조치기준",
+   "tgt_class": "rule",
+   "obj": "검사업무",
+   "obj_class": "rule",
+   "id": "A13.N6",
+   "src": "L014474.A13.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "(위반사항(y) ∨ 이용자보호(z) ∨ 건전거래질서(z)) ∧ 위반혐의자(z)",
+   "act": "∃ e. 명하다(e,x) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "보고 또는 자료 제출",
+   "tgt_class": "record",
+   "obj": "위반혐의자",
+   "obj_class": "body",
+   "note": "장부·서류 조사를 금융감독원장에게 하게 하는 별도 권한은 본 슬롯 범위 밖",
+   "id": "A14.N1",
+   "src": "L014474.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "위반혐의자(y) ∧ 조사사항(y)",
+   "act": "∃ e. 요구하다(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,조사사항)",
+   "tgt": "조사사항 관련 진술서",
+   "tgt_class": "record",
+   "obj": "조사사항",
+   "obj_class": "proceeding",
+   "id": "A14.N2",
+   "src": "L014474.A14.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "위반혐의자(y) ∧ 조사사항(y)",
+   "act": "∃ e. 요구하다(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,조사사항)",
+   "tgt": "조사사항 관련 출석",
+   "tgt_class": "act",
+   "obj": "조사사항",
+   "obj_class": "proceeding",
+   "id": "A14.N3",
+   "src": "L014474.A14.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "위반혐의자(y) ∧ 조사사항(y)",
+   "act": "∃ e. 요구하다(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,조사사항)",
+   "tgt": "장부·서류 등 물건",
+   "tgt_class": "record",
+   "obj": "조사사항",
+   "obj_class": "proceeding",
+   "id": "A14.N4",
+   "src": "L014474.A14.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "제10조위반사항(y)",
+   "act": "∃ e. 영치하다(e,y) ∧ 행위자(e,x)",
+   "tgt": "제출된 장부·서류 등 물건",
+   "tgt_class": "record",
+   "obj": "제10조위반사항",
+   "obj_class": "proceeding",
+   "id": "A14.N5",
+   "src": "L014474.A14.P3.I1"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "제10조위반사항(y)",
+   "act": "∃ e. 출입하다(e,y) ∧ 행위자(e,x)",
+   "tgt": "업무·장부·서류 등 물건",
+   "tgt_class": "record",
+   "obj": "제10조위반사항",
+   "obj_class": "proceeding",
+   "id": "A14.N6",
+   "src": "L014474.A14.P3.I2"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "∃ b. 제3항제2호에따라조사(b) ∧ 조사자(x,b)",
+   "cond": "증표(y) ∧ 권한표시(y,x)",
+   "act": "∃ e. 보이다(e,y) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 관계자(z)",
+   "tgt": "증표",
+   "tgt_class": "record",
+   "obj": "관계자",
+   "obj_class": "body",
+   "id": "A14.N8",
+   "src": "L014474.A14.P5"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "금융감독원장(x)",
+   "cond": "조사결과(y)",
+   "act": "∃ e. 보고하다(e,y) ∧ 행위자(e,x) ∧ 상대방(e,금융위원회)",
+   "tgt": "조사 결과",
+   "tgt_class": "record",
+   "obj": "조사결과",
+   "obj_class": "proceeding",
+   "id": "A14.N10",
+   "src": "L014474.A14.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "위반자(k) ∧ 위반행위(k) ∧ 위반이익(c,k)",
+   "act": "∃ e. 과징금부과(e,c) ∧ 행위자(e,x) ∧ 상대방(e,k)",
+   "tgt": "과징금",
+   "tgt_class": "money",
+   "obj": "과징금",
+   "obj_class": "money",
+   "note": "2배 상한 및 단서(40억원 이하) 포함; 단서는 회피손실·산정곤란 조건으로 별도 분기",
+   "id": "A17.N1",
+   "src": "L014474.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "∃ e. 과징금부과(e,c) ∧ 벌금부과(j,k) ∧ 동일위반(k,j)",
+   "act": "∃ f. 과징금부과(f,c) ∧ 행위자(f,x) ∧ 대상(f,k)",
+   "tgt": "과징금",
+   "tgt_class": "money",
+   "obj": "과징금",
+   "obj_class": "money",
+   "note": "취소 또는 벌금상당액 제외 가능",
+   "id": "A17.N2",
+   "src": "L014474.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "∃ b. 검찰총장(b) ∧ 행위자(x,b)",
+   "cond": "∃ e. 과징금부과(e,k) ∧ 수사자료(i) ∧ 필요범위(i)",
+   "act": "∃ e. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,금융위원회) ∧ 대상(e,i)",
+   "tgt": "수사 관련 자료",
+   "tgt_class": "record",
+   "obj": "과징금",
+   "obj_class": "money",
+   "id": "A17.N3",
+   "src": "L014474.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i",
+    "r"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "위탁받음(x,y) ∧ 가상자산보관(x,i) ∧ 이용자명부(r)",
+   "act": "작성비치(x,r)",
+   "tgt": "이용자명부",
+   "tgt_class": "record",
+   "obj": "이용자명부",
+   "obj_class": "record",
+   "note": "기재 사항 1~3호는 명부 내용으로 포함",
+   "id": "A7.N1",
+   "src": "L014474.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "j"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "자기가상자산(x,i) ∧ 가상자산보관(x,j)",
+   "act": "분리보관(i,j)",
+   "tgt": "가상자산",
+   "tgt_class": "measure",
+   "obj": "가상자산",
+   "obj_class": "measure",
+   "id": "A7.N2",
+   "src": "L014474.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i",
+    "c"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "위탁받음(x,y) ∧ 가상자산보관(x,i) ∧ 동일종류수량(c,i)",
+   "act": "실질보유(x,y,c)",
+   "tgt": "가상자산",
+   "tgt_class": "measure",
+   "obj": "가상자산",
+   "obj_class": "measure",
+   "id": "A7.N3",
+   "src": "L014474.A7.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "가상자산보관(x,i) ∧ 대통령령비율이상(x,i)",
+   "act": "인터넷분리(x,i) ∧ 안전보관(x,i)",
+   "tgt": "가상자산",
+   "tgt_class": "measure",
+   "obj": "가상자산",
+   "obj_class": "measure",
+   "id": "A7.N4",
+   "src": "L014474.A7.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "가상자산보관(x,i) ∧ 보안기준충족기관(y)",
+   "act": "위탁보관(x,i,y)",
+   "tgt": "가상자산",
+   "tgt_class": "measure",
+   "obj": "가상자산",
+   "obj_class": "measure",
+   "id": "A7.N5",
+   "src": "L014474.A7.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "f",
+    "k",
+    "e"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "예치금(i) ∧ 고유재산(i) ∧ 관리기관(f) ∧ 예치방법(k)",
+   "act": "∃ e g. 분리(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 관리(g) ∧ 행위자(g,x) ∧ 대상(g,i) ∧ 상대방(g,f) ∧ 내용(g,k)",
+   "tgt": "예치금",
+   "tgt_class": "money",
+   "obj": "예치금",
+   "obj_class": "money",
+   "id": "A6.N1",
+   "src": "L014474.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "f"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "예치금(i) ∧ 관리기관(f) ∧ ∃ g. (예치(g) ∨ 신탁(g)) ∧ 행위자(g,x) ∧ 대상(g,i) ∧ 상대방(g,f)",
+   "act": "∃ e c. 재산표시(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "재산 뜻",
+   "tgt_class": "record",
+   "obj": "예치금",
+   "obj_class": "money",
+   "id": "A6.N2",
+   "src": "L014474.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "y",
+    "i",
+    "f"
+   ],
+   "subject": "누구든지(y)",
+   "cond": "예치금(i) ∧ 관리기관(f) ∧ ∃ g. (예치(g) ∨ 신탁(g)) ∧ 대상(g,i) ∧ 상대방(g,f)",
+   "act": "∃ e. 압류(e) ∧ 행위자(e,y) ∧ 대상(e,i)",
+   "tgt": "예치금",
+   "tgt_class": "money",
+   "obj": "예치금",
+   "obj_class": "money",
+   "id": "A6.N3",
+   "src": "L014474.A6.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "f"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "예치금(i) ∧ 관리기관(f) ∧ ∃ g. (예치(g) ∨ 신탁(g)) ∧ 행위자(g,x) ∧ 대상(g,i) ∧ 상대방(g,f)",
+   "act": "∃ e. (양도(e) ∨ 담보제공(e)) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "예치금",
+   "tgt_class": "money",
+   "obj": "예치금",
+   "obj_class": "money",
+   "exempt": "양도담보허용사유(x)",
+   "id": "A6.N4",
+   "src": "L014474.A6.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "f",
+    "x",
+    "i",
+    "y",
+    "j"
+   ],
+   "subject": "관리기관(f)",
+   "cond": "(사업자신고말소(x) ∨ 해산합병결의(x) ∨ 파산선고(x)) ∧ 예치금(i) ∧ ∃ g. (예치(g) ∨ 신탁(g)) ∧ 행위자(g,y) ∧ 대상(g,i) ∧ 상대방(g,f) ∧ 이용자청구(j) ∧ 행위자(j,y) ∧ 대상(j,i)",
+   "act": "∃ e. 우선지급(e) ∧ 행위자(e,f) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 내용(e,지급방법)",
+   "tgt": "예치금",
+   "tgt_class": "money",
+   "obj": "예치금",
+   "obj_class": "money",
+   "id": "A6.N5",
+   "src": "L014474.A6.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "금융위원회(x)",
+   "cond": "과태료부과방법절차(e)",
+   "act": "∃ e. 과태료부과징수(e,x)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "과태료의 부과·징수 주체와 방법은 대통령령에 위임됨",
+   "id": "A22.N9",
+   "src": "L014474.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "a",
+    "x"
+   ],
+   "subject": "법인(y)",
+   "cond": "대표자(x,y) ∨ 대리인(x,y) ∨ 사용인(x,y) ∧ 업무관련(a,y) ∧ 위반행위19(a)",
+   "act": "벌금형과(e,y)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "법인",
+   "obj_class": "body",
+   "exempt": "상당한주의감독(y,a)",
+   "note": "양벌규정: 행위자 처벌 외에 법인 또는 개인에게 벌금형을 과함. 단서 예외는 exempt로 표현",
+   "id": "A21.N1",
+   "src": "L014474.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "한국은행(x)",
+   "cond": "∃ b. 금융통화위원회(b) ∧ 필요하다고인정(b) ∧ 자료제출필요(x)",
+   "act": "∃ e. 자료제출요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y) ∧ 가상자산사업자(y)",
+   "tgt": "자료제출",
+   "tgt_class": "proceeding",
+   "obj": "가상자산사업자",
+   "obj_class": "body",
+   "note": "금융통화위원회 의결 주체를 명시적으로 한국은행 권한 행사의 조건으로 둠",
+   "id": "A16.N1",
+   "src": "L014474.A16"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "∃ b. 요구하는자료(b)",
+   "cond": "∃ e. 자료제출요구(e) ∧ 상대방(e,y) ∧ 가상자산사업자(y) ∧ 업무부담(c,y)",
+   "act": "요구자료범위(c)",
+   "tgt": "요구 자료",
+   "tgt_class": "record",
+   "obj": "요구자료범위",
+   "obj_class": "record",
+   "note": "요구자료를 해당 사업자 업무부담을 고려한 필요최소 범위로 한정하여야 한다는 의무",
+   "id": "A16.N2",
+   "src": "L014474.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "다음각호의어느하나에해당하는자(x)",
+   "cond": "미공개중요정보(i) ∧ 직무관련인지(x,i)",
+   "act": "∃ e. 이용(e,i) ∧ 행위자(e,x)",
+   "tgt": "미공개중요정보",
+   "tgt_class": "record",
+   "obj": "가상자산에 관한 미공개중요정보",
+   "obj_class": "record",
+   "note": "제1호~제7호 자격 중 직무관련인지 대표로 표기; 타인 이용 하게 함은 별도 행위로 표현 생략",
+   "id": "A10.N1",
+   "src": "L014474.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "그릇된판단목적(x,e)",
+   "act": "∃ e. 성황오인(e,e) ∧ 행위자(e,x)",
+   "tgt": "가상자산 매매",
+   "tgt_class": "act",
+   "obj": "가상자산 매매",
+   "obj_class": "act",
+   "id": "A10.N2",
+   "src": "L014474.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "⊤",
+   "act": "∃ e. 매매유인(e,e) ∧ 행위자(e,x)",
+   "tgt": "가상자산 매매 또는 시세",
+   "tgt_class": "act",
+   "obj": "가상자산 매매",
+   "obj_class": "act",
+   "id": "A10.N3",
+   "src": "L014474.A10.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "⊤",
+   "act": "∃ e. 부정수단기교(e) ∧ 행위자(e,x)",
+   "tgt": "부정한 수단·계획·기교",
+   "tgt_class": "act",
+   "obj": "가상자산 매매·거래",
+   "obj_class": "act",
+   "id": "A10.N4",
+   "src": "L014474.A10.P4.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "⊤",
+   "act": "∃ e. 거짓표시재산이익(e,e) ∧ 행위자(e,x)",
+   "tgt": "거짓 또는 누락 문서",
+   "tgt_class": "record",
+   "obj": "재산상 이익",
+   "obj_class": "money",
+   "id": "A10.N5",
+   "src": "L014474.A10.P4.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "⊤",
+   "act": "∃ e. 거짓시세이용(e,e) ∧ 행위자(e,x)",
+   "tgt": "거짓 시세",
+   "tgt_class": "record",
+   "obj": "가상자산 거래",
+   "obj_class": "act",
+   "id": "A10.N6",
+   "src": "L014474.A10.P4.I3"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "⊤",
+   "act": "∃ e. 위탁수탁(e,e) ∧ 행위자(e,x)",
+   "tgt": "위탁·수탁 행위",
+   "tgt_class": "act",
+   "obj": "부정거래 행위",
+   "obj_class": "act",
+   "id": "A10.N7",
+   "src": "L014474.A10.P4.I4"
+  },
+  {
+   "slot": "N8",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "가상자산사업자(x)",
+   "cond": "¬ (예외지급수단반대급부(x,e) ∨ (불가피취득(x,e) ∧ 절차방법준수(e)))",
+   "act": "∃ e. 거래(e,e) ∧ 행위자(e,x)",
+   "tgt": "자기·특수관계인 발행 가상자산 거래",
+   "tgt_class": "act",
+   "obj": "가상자산 거래",
+   "obj_class": "act",
+   "exempt": "예외지급수단반대급부(x,e) ∨ (불가피취득(x,e) ∧ 절차방법준수(e))",
+   "id": "A10.N8",
+   "src": "L014474.A10.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "∃ b. 제1항부터(b) ∧ 위반한자(b,x)",
+   "cond": "위반손해(e,e)",
+   "act": "∃ e. 손해배상책임(x,e)",
+   "tgt": "이용자 손해",
+   "tgt_class": "money",
+   "obj": "손해배상 책임",
+   "obj_class": "money",
+   "id": "A10.N9",
+   "src": "L014474.A10.P6"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A20.P1",
+   "src": "L014474.A20.P1",
+   "sort": "몰수",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "∃ k. 취득재산(c,k) ∧ 행위자(k,x)",
+   "cap": []
+  },
+  {
+   "id": "A20.P1.추징",
+   "src": "L014474.A20.P1",
+   "sort": "추징",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "∃ k. 취득재산(c,k) ∧ 행위자(k,x) ∧ ¬몰수가능(c)",
+   "cap": []
+  },
+  {
+   "id": "A20.P2",
+   "src": "L014474.A20.P2",
+   "sort": "몰수",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "∃ k. 제공재산(c,k) ∧ 행위자(k,x)",
+   "cap": []
+  },
+  {
+   "id": "A20.P2.추징",
+   "src": "L014474.A20.P2",
+   "sort": "추징",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "자(x)",
+   "trigger": "∃ k. 제공재산(c,k) ∧ 행위자(k,x) ∧ ¬몰수가능(c)",
+   "cap": []
+  },
+  {
+   "id": "A21.N1",
+   "src": "L014474.A21",
+   "sort": "벌금",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "법인(y)",
+   "trigger": "위반행위19(a) ∧ 업무관련(a,y)",
+   "cap": []
+  }
+ ],
+ "deemings": []
+}

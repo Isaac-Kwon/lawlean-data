@@ -1,0 +1,2305 @@
+{
+ "law": "L009351",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "소싸움경기",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009351",
+   "gloss": "x 는 소싸움경기",
+   "params": [
+    "x"
+   ],
+   "def": "소싸움(x)"
+  },
+  {
+   "name": "허가받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A6.P1",
+   "gloss": "x 가 농림축산식품부장관의 허가를 받아 소싸움경기를 시행하는 것"
+  },
+  {
+   "name": "농림축산식품부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A6.P1",
+   "gloss": "x 는 농림축산식품부장관"
+  },
+  {
+   "name": "경기시행자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009351.A6.P2",
+   "gloss": "x 는 소싸움경기의 시행허가를 받은 지방자치단체",
+   "params": [
+    "x"
+   ],
+   "def": "지방자치단체(x) ∧ 허가받다(x,허가)"
+  },
+  {
+   "name": "개최계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A6.P2",
+   "gloss": "x 는 소싸움경기 개최계획서"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A6.P2",
+   "gloss": "사건 e 는 농림축산식품부장관이 개최계획서를 승인하는 행위"
+  },
+  {
+   "name": "매년계획서작성",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009351.A6.P2",
+   "instrument": "대통령령",
+   "what": "매년 계획서 작성의 방법과 절차"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "미성년자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "우권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A23",
+   "gloss": "x 는 소싸움경기 투표권(우권)"
+  },
+  {
+   "name": "발매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A23.P1",
+   "gloss": "x 가 y 에게 우권을 발매한다"
+  },
+  {
+   "name": "구매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A23.P2",
+   "gloss": "x 가 우권 y 를 구매하거나 알선한다"
+  },
+  {
+   "name": "양도받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A23.P2",
+   "gloss": "x 가 우권 y 를 양도받는다"
+  },
+  {
+   "name": "미성년자자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A23.P2.I1",
+   "gloss": "x 는 경기 시행자의 임직원"
+  },
+  {
+   "name": "관계공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A23.P2.I1",
+   "gloss": "x 는 경기 시행자가 지방자치단체인 경우의 관계 공무원"
+  },
+  {
+   "name": "감독지위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A23.P2.I2",
+   "gloss": "x 는 소싸움경기 시행에 관하여 감독의 지위에 있는 사람"
+  },
+  {
+   "name": "심판",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009351.A2.I6",
+   "gloss": "x 는 심판"
+  },
+  {
+   "name": "조교사",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009351.A2.I5",
+   "gloss": "x 는 조교사"
+  },
+  {
+   "name": "싸움소관리원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A23.P2.I4",
+   "gloss": "x 는 조교사 등이 고용하여 싸움소를 관리하는 사람"
+  },
+  {
+   "name": "수탁사업자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009351.A16.P2",
+   "gloss": "x 는 수탁사업자"
+  },
+  {
+   "name": "종사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A23.P2.I6",
+   "gloss": "x 는 그 밖에 소싸움경기에 종사하는 사람"
+  },
+  {
+   "name": "범위",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제2항제2호·제5호·제6호에 해당하는 자의 범위",
+   "src": "L009351.A23.P3"
+  },
+  {
+   "name": "이익금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A15.P1",
+   "gloss": "x 는 매 사업연도 결산상 이익금"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A15.P1",
+   "gloss": "사건 e 에서 행위자가 대상을 용도에 쓴다"
+  },
+  {
+   "name": "축산발전기금출연",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A15.P1.I1",
+   "gloss": "x 는 축산법 제44조 축산발전기금에의 출연 용도"
+  },
+  {
+   "name": "투자적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A15.P1.I2",
+   "gloss": "x 는 소싸움경기의 유지ㆍ확장을 위한 투자적립금 용도"
+  },
+  {
+   "name": "지역개발사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A15.P1.I3",
+   "gloss": "x 는 농림축산식품부장관이 정하는 지역개발사업 용도"
+  },
+  {
+   "name": "배분사용사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009351.A15.P2",
+   "instrument": "대통령령",
+   "what": "이익금의 배분 및 사용 등에 필요한 사항"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "미수범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A25",
+   "gloss": "x 는 실행에 착수하여 결과가 발생하지 아니한 범죄"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A26.P1.I1",
+   "gloss": "x 가 조문 L009351.A22 를 위반한다 (x 는 사람, i 는 위반 행위)"
+  },
+  {
+   "name": "지방자치단체위반제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A26.P1.I1",
+   "gloss": "x 가 지방자치단체가 아니다 (괄호 단서)"
+  },
+  {
+   "name": "도박",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A26.P1.I2",
+   "gloss": "x 가 사건 e 에서 소싸움경기에 관하여 영리 목적으로 도박을 한다"
+  },
+  {
+   "name": "방조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A26.P1.I2",
+   "gloss": "x 가 사건 e 에서 도박을 방조한다"
+  },
+  {
+   "name": "상대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A26.P1.I3",
+   "gloss": "x 가 제2호 행위(i)의 상대가 되었다"
+  },
+  {
+   "name": "제23조제2항해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A26.P1.I3",
+   "gloss": "x 가 조문 L009351.A23.P2 각 호 중 하나에 해당한다"
+  },
+  {
+   "name": "미수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A26.P2",
+   "gloss": "x 가 제1항 범죄의 미수범이다"
+  },
+  {
+   "name": "처벌",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A26.P2",
+   "gloss": "x 가 사건 e 에서 처벌받는다"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "투표방법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A8.P1",
+   "gloss": "x 는 소싸움경기 투표방법"
+  },
+  {
+   "name": "투표방법종류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A8.P1",
+   "gloss": "x 는 투표방법의 종류 y"
+  },
+  {
+   "name": "위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "농림축산식품부령",
+   "what": "투표적중의 결정, 실시방법 등 필요한 사항",
+   "src": "L009351.A8.P2"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "우권발매금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A14.P1",
+   "gloss": "x 는 우권 발매금액"
+  },
+  {
+   "name": "손실보전준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A14.P1",
+   "gloss": "x 는 경기 시행자 y 의 손실보전준비금"
+  },
+  {
+   "name": "적립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A14.P1",
+   "gloss": "사건 e: 행위자 x 가 손실보전준비금을 적립"
+  },
+  {
+   "name": "손실보전충당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A14.P2",
+   "gloss": "사건 e: 행위자 x 가 손실보전준비금을 손실보전에 충당하려 함"
+  },
+  {
+   "name": "농림축산식품부장관승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A14.P2",
+   "gloss": "사건 e: 농림축산식품부장관이 충당을 승인"
+  },
+  {
+   "name": "농림축산식품부령으로정하는바에따라",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "농림축산식품부령",
+   "what": "손실보전준비금 적립의 방법과 절차"
+  },
+  {
+   "name": "재원조성목적",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한 재원을 조성하기 위하여",
+   "src": "L009351.A7.P1",
+   "gloss": "e 가 농촌지역 개발 및 축산업 발전 등에 필요한 재원 조성을 위한 것"
+  },
+  {
+   "name": "우권발매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A7.P1",
+   "gloss": "e 는 사건 c 인 우권의 발매"
+  },
+  {
+   "name": "발매방법사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "우권의 단위투표금액 및 발매방법 등에 관하여 필요한 사항",
+   "src": "L009351.A7.P2"
+  },
+  {
+   "name": "발매금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A13",
+   "gloss": "x 는 우권의 발매금액"
+  },
+  {
+   "name": "운영경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A13",
+   "gloss": "x 는 소싸움경기 개최에 따른 운영경비 등으로 쓰이는 금액"
+  },
+  {
+   "name": "거두어들임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A13",
+   "gloss": "사건 e 에서 시행자가 금액 c 를 거두어들인다"
+  },
+  {
+   "name": "비율",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009351.A13",
+   "instrument": "농림축산식품부장관 고시(정하는 비율)",
+   "what": "발매금액에 곱하는 비율"
+  },
+  {
+   "name": "발매비율상한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A13",
+   "gloss": "금액 c 는 발매금액 m 의 100분의 20을 넘지 않는다"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A16.P1",
+   "gloss": "x 가 사업 i 를 개인 y 에게 위탁하는 행위"
+  },
+  {
+   "name": "효율적수행필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009351.A16.P1",
+   "phrase": "효율적 수행을 위하여 필요하다고 인정하면"
+  },
+  {
+   "name": "사업일부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A16.P1",
+   "gloss": "c 는 소싸움경기사업의 일부 (우권 판매, 경기장 운영·관리, 홍보 등)"
+  },
+  {
+   "name": "공정건전범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009351.A16.P1",
+   "phrase": "경기의 공정성과 건전성을 벗어나지 아니하는 범위에서"
+  },
+  {
+   "name": "승인단체개인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A16.P1",
+   "gloss": "y 는 농림축산식품부장관의 승인을 받은 단체 또는 개인"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A16.P1",
+   "gloss": "y 가 사업 i 를 운영하는 행위"
+  },
+  {
+   "name": "해제사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A16.P2",
+   "gloss": "y 에 대해 사유 c 가 성립 (I1~I3 중 하나)"
+  },
+  {
+   "name": "부정위탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A16.P2.I1",
+   "gloss": "y 가 거짓 또는 부정한 방법으로 위탁을 받거나 위탁사업을 한 경우"
+  },
+  {
+   "name": "계속시행불능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009351.A16.P2.I2",
+   "phrase": "사정 변경으로 위탁사업을 계속 시행하기 불가능하거나 현저히 공익을 해칠 우려가 있다고 인정되는 경우"
+  },
+  {
+   "name": "법령처분위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A16.P2.I3",
+   "gloss": "y 가 이 법 또는 이 법에 따른 명령·처분을 위반한 경우"
+  },
+  {
+   "name": "경비지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A16.P3",
+   "gloss": "x 가 수탁사업자 y 에게 위탁운영 경비 c 를 지급하는 행위"
+  },
+  {
+   "name": "싸움소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A2.I3",
+   "gloss": "x 는 소싸움경기 출전 목적으로 등록된 소"
+  },
+  {
+   "name": "공정운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A18.P1",
+   "gloss": "e 는 소싸움경기 c 의 공정한 운영 상태"
+  },
+  {
+   "name": "질서유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A18.P1",
+   "gloss": "e 는 소싸움경기장 c 의 질서유지 상태"
+  },
+  {
+   "name": "필요한조치",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한 조치",
+   "src": "L009351.A18.P1"
+  },
+  {
+   "name": "등록사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A10.P1",
+   "gloss": "c 는 제10조제1항에 따른 싸움소 등록사항"
+  },
+  {
+   "name": "수집분석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A18.P2",
+   "gloss": "e 는 싸움소 정보 c 를 수집ㆍ분류ㆍ분석한 행위"
+  },
+  {
+   "name": "정보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A18.P2",
+   "gloss": "e 는 정보 c 를 일반인이 이용할 수 있도록 제공한 행위"
+  },
+  {
+   "name": "경기시행전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A18.P2",
+   "gloss": "사건 a 는 사건 e 보다 앞선다 (소싸움경기 시행 전)"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "소싸움경기허가자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A6.P1",
+   "gloss": "x 는 지방자치단체로서 농림축산식품부장관의 허가를 받아 소싸움경기를 시행하는 자"
+  },
+  {
+   "name": "허가받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A6.P1",
+   "gloss": "x 가 사건 e 에서 허가 또는 변경허가를 받음"
+  },
+  {
+   "name": "허가받지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P1",
+   "gloss": "x 가 i 에 대해 허가를 받지 아니함"
+  },
+  {
+   "name": "허가거짓",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P1",
+   "gloss": "x 가 i 에 대해 거짓으로 허가를 받음"
+  },
+  {
+   "name": "승인받지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A6.P2",
+   "gloss": "x 가 i 에 대해 승인을 받지 아니함"
+  },
+  {
+   "name": "승인거짓",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A6.P2",
+   "gloss": "x 가 i 에 대해 거짓으로 승인을 받음"
+  },
+  {
+   "name": "등록받지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A10.P1",
+   "gloss": "x 가 i 에 대해 등록을 받지 아니함"
+  },
+  {
+   "name": "등록거짓",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A10.P1",
+   "gloss": "x 가 i 에 대해 거짓으로 등록을 받음"
+  },
+  {
+   "name": "면허받지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A10.P6",
+   "gloss": "x 가 i 에 대해 면허를 받지 아니함"
+  },
+  {
+   "name": "면허거짓",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A10.P6",
+   "gloss": "x 가 i 에 대해 거짓으로 면허를 받음"
+  },
+  {
+   "name": "보고불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A21.P2",
+   "gloss": "x 가 사건 k 에 관한 보고를 하지 아니하거나 거짓 보고를 함"
+  },
+  {
+   "name": "검사거부방해기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A21.P2",
+   "gloss": "x 가 장관 또는 소속 공무원의 검사를 거부·방해·기피함"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A32.P2",
+   "gloss": "과태료 f 를 대상자 x 에게 부과·징수함"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A32.P1",
+   "gloss": "x 는 과태료"
+  },
+  {
+   "name": "대통령령에의해",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009351.A32.P2",
+   "instrument": "대통령령",
+   "what": "과태료 부과·징수 방법"
+  },
+  {
+   "name": "소싸움활성화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A1",
+   "gloss": "x 는 전통적으로 내려오는 소싸움을 활성화하는 목적 대상(법의 목적 선언)"
+  },
+  {
+   "name": "시행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A6",
+   "gloss": "x 는 소싸움경기 시행자 (지방자치단체, 제6조)"
+  },
+  {
+   "name": "중장기계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A3.P1",
+   "gloss": "x 는 소싸움경기 활성화를 위한 중장기종합발전계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A3.P1",
+   "gloss": "행위자 x 가 계획 y 를 수립하는 행위 (사건)"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A3.P1",
+   "gloss": "행위자 x 가 계획 y 를 시행하는 행위 (사건)"
+  },
+  {
+   "name": "심의위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A3.P2",
+   "gloss": "x 는 소싸움경기활성화 심의위원회"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A3.P2",
+   "gloss": "행위자 x 가 심의위원회 y 를 소속으로 두는 행위 (사건)"
+  },
+  {
+   "name": "조례위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "심의위원회의 기능·구성 및 운영 등에 관하여 필요한 사항",
+   "src": "L009351.A3.P3"
+  },
+  {
+   "name": "경기운영정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A5",
+   "gloss": "x 는 소싸움경기의 경기 운영 및 방법 등을 정하는 때"
+  },
+  {
+   "name": "생명안전우선고려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009351.A5",
+   "phrase": "우선적으로 고려",
+   "gloss": "e 가 싸움소 c 의 생명과 안전을 우선적으로 고려하는 사건"
+  },
+  {
+   "name": "규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A17",
+   "gloss": "x 는 소싸움경기의 시행에 필요한 규정"
+  },
+  {
+   "name": "시행필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A17",
+   "gloss": "x 는 소싸움경기의 시행에 필요한 것으로 인정됨 (y: 사항)"
+  },
+  {
+   "name": "법률사항외",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009351",
+   "gloss": "x 는 이 법에서 정하는 사항이 아님"
+  },
+  {
+   "name": "재물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A346",
+   "gloss": "x 는 재물 (관리할 수 있는 동력은 재물로 본다: 형법 제346조)"
+  },
+  {
+   "name": "부정청탁",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009351.A25.P1.I1",
+   "phrase": "부정한 청탁",
+   "gloss": "x 는 업무에 관한 부정한 청탁"
+  },
+  {
+   "name": "수수요구약속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A25.P1.I1",
+   "gloss": "행위 e 는 대상 c 를 수수·요구 또는 약속한 것"
+  },
+  {
+   "name": "제공요구약속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A25.P1.I2",
+   "gloss": "행위 e 는 재물·이익의 제3자 제공을 하게 하거나 그 제공을 요구·약속한 것"
+  },
+  {
+   "name": "제3자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A25.P1.I2",
+   "gloss": "x 는 행위자 자신이 아닌 제3자"
+  },
+  {
+   "name": "재물이익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A25.P1.I1",
+   "gloss": "x 는 재물 또는 재산상의 이익"
+  },
+  {
+   "name": "부정한행위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009351.A25.P2",
+   "phrase": "부정한 행위",
+   "gloss": "행위 a 가 제1항제1호의 죄를 저지른 뒤의 부정한 행위"
+  },
+  {
+   "name": "제1항제1호죄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A25.P2",
+   "gloss": "x 가 제1항제1호의 죄를 저지름"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "병과가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A29",
+   "gloss": "c 는 사건 k 에 대해 징역형과 벌금형을 함께 부과할 수 있는 상태"
+  },
+  {
+   "name": "제26조제1항위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A29",
+   "gloss": "x 가 제26조제1항 각 호의 어느 하나에 해당하는 행위를 한 사건 k"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "추징",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A48",
+   "gloss": "x 는 몰수할 수 없을 때의 추징"
+  },
+  {
+   "name": "재산상이익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A347",
+   "gloss": "x 는 재산상의 이익"
+  },
+  {
+   "name": "재물부과대상",
+   "arity": 1,
+   "kind": "def",
+   "src": "L009351.A31",
+   "params": [
+    "x"
+   ],
+   "def": "재물(x) ∧ (재물(x) ∧ (제25조관련(x) ∨ 제27조관련(x)))",
+   "gloss": "제25조 및 제27조에 따른 재물"
+  },
+  {
+   "name": "제25조관련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A25",
+   "gloss": "x 는 제25조(부정 청탁 재물·이익 수수·제공)에 따른 재물 또는 재산상의 이익"
+  },
+  {
+   "name": "제27조관련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A27",
+   "gloss": "x 는 제25조에 따른 재물 또는 재산상의 이익을 약속·제공하거나 제공 의사를 표시한 자와 관련된 재물"
+  },
+  {
+   "name": "몰수불가능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009351.A31",
+   "arity_note": "x 개체, i 재물",
+   "phrase": "재물을 몰수하는 것이 불가능하거나",
+   "params": [
+    "x",
+    "i"
+   ],
+   "gloss": "재물 i 를 몰수하는 것이 불가능한 사정"
+  },
+  {
+   "name": "재산상이익취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A31",
+   "gloss": "x 가 재산상의 이익을 취득한 사실"
+  },
+  {
+   "name": "가액",
+   "arity": 2,
+   "kind": "measure",
+   "src": "L009351.A31",
+   "gloss": "재산상 이익 또는 재물의 가액(價額), 원 단위"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "소싸움경기장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A9.P1",
+   "gloss": "x 는 소싸움경기장"
+  },
+  {
+   "name": "설치허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P1",
+   "gloss": "사건 e 에서 행위자가 개체 y 에 대하여 설치허가를 받는다"
+  },
+  {
+   "name": "설치요건충족",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L009351.A9.P1",
+   "instrument": "대통령령",
+   "what": "소싸움경기장 설치 요건"
+  },
+  {
+   "name": "변경허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P1",
+   "gloss": "사건 e 에서 행위자가 개체 y 에 대하여 변경허가를 받는다"
+  },
+  {
+   "name": "경미사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L009351.A9.P1",
+   "instrument": "농림축산식품부령",
+   "what": "경미한 변경 사항의 범위"
+  },
+  {
+   "name": "허가고려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L009351.A9.P2",
+   "phrase": "인접성 및 전국 소싸움경기장의 적정 규모 등을 종합적으로 고려",
+   "gloss": "사건 e 에서 장관이 허가 판단 시 개체 y 를 종합적으로 고려한다"
+  },
+  {
+   "name": "설비부적합지장",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009351.A9.P3",
+   "phrase": "설비가 적합하지 아니하여 질서·안전 유지나 공정성 확보에 지장이 있다고 인정",
+   "gloss": "x 의 설비가 적합하지 아니하여 지장이 있다고 인정됨"
+  },
+  {
+   "name": "설비변경조치명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P3",
+   "gloss": "사건 e 에서 행위자가 상대방에게 설비 변경 등 조치를 명한다"
+  },
+  {
+   "name": "설치허가취소사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L009351.A9.P4",
+   "phrase": "허가받은 날부터 1년 이내에 정당한 사유 없이 설치를 시작하지 아니함",
+   "gloss": "x 가 허가받은 날부터 1년 이내에 정당한 사유 없이 설치를 시작하지 아니하였음"
+  },
+  {
+   "name": "허가취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P4",
+   "gloss": "사건 e 에서 행위자가 개체 y 의 허가를 취소한다"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P4",
+   "gloss": "사건 e 에서 행위자가 청문을 실시한다"
+  },
+  {
+   "name": "입장료징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P5",
+   "gloss": "사건 e 에서 행위자가 입장자로부터 입장료를 징수한다"
+  },
+  {
+   "name": "소싸움경기개최",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A9.P5",
+   "gloss": "x 가 개체 y 의 소싸움경기를 개최한다"
+  },
+  {
+   "name": "운영계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A20.P1",
+   "gloss": "x 는 다음 연도 소싸움경기 시행에 관한 운영계획"
+  },
+  {
+   "name": "수입지출예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A20.P1",
+   "gloss": "x 는 다음 연도 소싸움경기 시행에 관한 수입지출예산서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A20.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 작성한다"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A20.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 변경한다"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A20.P2",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 제출한다"
+  },
+  {
+   "name": "결산보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A20.P2",
+   "gloss": "x 는 결산보고서"
+  },
+  {
+   "name": "시행실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A20.P2",
+   "gloss": "x 는 소싸움경기 시행실적"
+  },
+  {
+   "name": "사업연도종료후2개월이내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A20.P2",
+   "gloss": "사건 e 가 사업연도 종료 후 2개월 이내에 일어난다 (a 는 사업연도 종료 사건)"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "우권유사물",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A22",
+   "gloss": "c 는 우권 또는 이와 유사한 것으로, 사건 e 로 발매된 것"
+  },
+  {
+   "name": "적중자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A22",
+   "gloss": "y 는 소싸움 결과의 적중자"
+  },
+  {
+   "name": "소싸움경기시행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A22",
+   "gloss": "e 는 소싸움경기를 시행하는 사건"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "환급금반환",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009351.A11.P3",
+   "gloss": "e 는 시행자 x 가 우권 구매자 y 에게 발매금액 c 를 되돌려주는 사건"
+  },
+  {
+   "name": "환급금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A11.P2",
+   "gloss": "c 는 우권 i 에 대한 환급금액"
+  },
+  {
+   "name": "권면금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A11.P2",
+   "gloss": "d 는 우권 i 의 권면금액"
+  },
+  {
+   "name": "권면금액미달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A11.P2",
+   "gloss": "환급금액 c 가 우권 i 의 권면금액보다 적음"
+  },
+  {
+   "name": "적중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A11.P1",
+   "gloss": "y 가 우권 i 의 결과를 적중시킴"
+  },
+  {
+   "name": "적중자없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A11.P3",
+   "gloss": "경기 k 에서 결과를 적중시킨 사람이 없음"
+  },
+  {
+   "name": "반올림",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A11.P4",
+   "gloss": "c 를 10원 미만 반올림하여 계산함"
+  },
+  {
+   "name": "시효소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A11.P5",
+   "gloss": "채권 c 가 지급 개시일부터 1년간 행사되지 않아 소멸함"
+  },
+  {
+   "name": "지급개시일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A11.P5",
+   "gloss": "a 는 채권 c 의 지급 개시일"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "환급금 지급 및 반환 방법",
+   "src": "L009351.A11.P1"
+  },
+  {
+   "name": "복지안전조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A19.P1",
+   "gloss": "c 는 종사자 y 의 복지와 안전을 위한 조치"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한",
+   "src": "L009351.A19.P1",
+   "gloss": "조치가 복지와 안전 확보에 필요하다는 불확정 개념"
+  },
+  {
+   "name": "복지안전사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항 복지와 안전을 위한 조치 등에 관하여 필요한 사항",
+   "src": "L009351.A19.P2"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "무효사유발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A12.P1",
+   "gloss": "사건 s 는 제1항 각 호 사유 중 하나의 발생이며 x 는 그 투표"
+  },
+  {
+   "name": "투표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A12.P1",
+   "gloss": "x 는 소싸움경기에 대한 투표"
+  },
+  {
+   "name": "구매금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009351.A12.P2",
+   "gloss": "x 는 우권의 구매금액"
+  },
+  {
+   "name": "청구권행사기간1년",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009351.A12.P3",
+   "gloss": "y 의 청구권이 발매일 d 부터 1년간 행사되지 아니함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "⊤",
+   "act": "허가받다(x,허가)",
+   "tgt": "소싸움경기 시행허가",
+   "tgt_class": "measure",
+   "obj": "소싸움경기",
+   "obj_class": "act",
+   "note": "선언적 규정: 시행 주체와 허가 요건을 밝힘",
+   "id": "A6.N1",
+   "src": "L009351.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "개최계획서(p) ∧ 작성(x,p)",
+   "act": "∃ e. 승인(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "개최계획서",
+   "tgt_class": "record",
+   "obj": "소싸움경기",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "대통령령에 따른 매년 작성 절차는 위임(매년계획서작성)으로 처리",
+   "id": "A6.N2",
+   "src": "L009351.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "미성년자자(y)",
+   "act": "∃ e. 발매(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "우권",
+   "tgt_class": "money",
+   "obj": "우권",
+   "obj_class": "money",
+   "note": "발매 대상 우권은 사건 e 의 내용",
+   "id": "A23.N1",
+   "src": "L009351.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "(임직원(x) ∨ 관계공무원(x) ∨ 감독지위(x) ∨ 심판(x) ∨ 조교사(x) ∨ 싸움소관리원(x) ∨ 수탁사업자(x) ∨ 종사자(x))",
+   "cond": "우권(y)",
+   "act": "¬(구매(x,y) ∨ 양도받음(x,y))",
+   "tgt": "우권",
+   "tgt_class": "money",
+   "obj": "우권",
+   "obj_class": "money",
+   "note": "구매·알선 또는 양도받음 금지; 제2항 각 호 주체 집합을 논리합으로 표현",
+   "id": "A23.N2",
+   "src": "L009351.A23.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "이익금(i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 사용(e,i)",
+   "act": "∃ u. (축산발전기금출연(u) ∨ 투자적립금(u) ∨ 지역개발사업(u)) ∧ 내용(e,u)",
+   "tgt": "이익금",
+   "tgt_class": "money",
+   "obj": "이익금",
+   "obj_class": "money",
+   "note": "각 호 용도는 선택적 나열; 사건 e 의 용도 u 는 호 중 하나",
+   "id": "A15.N1",
+   "src": "L009351.A15.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 투표방법종류(x,y) → 투표방법(y)",
+   "tgt": "투표방법",
+   "tgt_class": "act",
+   "obj": "소싸움경기 투표방법",
+   "obj_class": "act",
+   "note": "단승식·시간적중 단승식·복수경기승식·시간적중 복수경기승식·특별투표 적중식 5종으로 한다",
+   "id": "A8.N1",
+   "src": "L009351.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "우권발매금액(i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ e. 적립(e) ∧ 행위자(e,x) ∧ 내용(e,i)",
+   "tgt": "손실보전준비금",
+   "tgt_class": "measure",
+   "obj": "손실보전준비금",
+   "obj_class": "money",
+   "note": "적립 한도 100분의 1 은 우권 발매금액 기준; 방법은 위임",
+   "id": "A14.N1",
+   "src": "L009351.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "∃ e0. 손실보전충당(e0) ∧ 행위자(e0,x)",
+   "act": "∃ e. 농림축산식품부장관승인(e) ∧ 대상(e,x)",
+   "tgt": "승인",
+   "tgt_class": "proceeding",
+   "obj": "손실보전준비금",
+   "obj_class": "money",
+   "note": "제1항에 따른 준비금을 충당하려는 경우에 한함",
+   "id": "A14.N2",
+   "src": "L009351.A14.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "재원조성목적(e,x) ∧ 우권(c)",
+   "act": "∃ e c. 우권발매(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "소싸움경기 투표권",
+   "tgt_class": "right",
+   "obj": "소싸움경기 투표권",
+   "obj_class": "right",
+   "note": "'재원조성목적' 은 축산업 발전 등 불확정 개념을 포함하므로 ot 로 둠",
+   "id": "A7.N1",
+   "src": "L009351.A7.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "발매금액(e) ∧ 운영경비(c)",
+   "act": "∃ e. 거두어들임(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "운영경비 금액",
+   "tgt_class": "money",
+   "obj": "발매금액",
+   "obj_class": "money",
+   "note": "비율은 위임된 비율을 따른다",
+   "id": "A13.N1",
+   "src": "L009351.A13"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "m"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "거두어들임(c,x) ∧ 발매금액(m)",
+   "act": "¬ 발매비율상한(c,m)",
+   "tgt": "거두는 금액",
+   "tgt_class": "money",
+   "obj": "발매금액",
+   "obj_class": "money",
+   "id": "A13.N2",
+   "src": "L009351.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "효율적수행필요(x,i) ∧ 사업일부(i) ∧ 공정건전범위(i)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 승인단체개인(y)",
+   "tgt": "소싸움경기사업의 일부",
+   "tgt_class": "proceeding",
+   "obj": "소싸움경기사업",
+   "obj_class": "act",
+   "note": "농림축산식품부장관 승인 전제는 cond 에 암묵",
+   "id": "A16.N1",
+   "src": "L009351.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "수탁사업자(y) ∧ 해제사유(y,c)",
+   "act": "∃ e. 해제(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "위탁",
+   "tgt_class": "act",
+   "obj": "위탁",
+   "obj_class": "act",
+   "id": "A16.N2",
+   "src": "L009351.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "수탁사업자(y) ∧ 경비지급(x,y,c)",
+   "act": "∃ e. 경비지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "위탁운영 경비",
+   "tgt_class": "money",
+   "obj": "위탁운영",
+   "obj_class": "act",
+   "id": "A16.N3",
+   "src": "L009351.A16.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "소싸움경기(x)",
+   "act": "∃ e c. 필요한조치(e,c) ∧ 행위자(e,x) ∧ 공정운영(e,c) ∧ 질서유지(e,c)",
+   "tgt": "조치",
+   "tgt_class": "measure",
+   "obj": "소싸움경기장",
+   "obj_class": "act",
+   "note": "주체 x 는 경기 시행자로 조건을 한정 (소싸움경기 대상 시행)",
+   "id": "A18.N1",
+   "src": "L009351.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "싸움소(i) ∧ 등록사항(i,i) ∧ 경기시행전(a,a)",
+   "act": "∃ e c. 수집분석(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 정보제공(e,c)",
+   "tgt": "싸움소 정보와 자료",
+   "tgt_class": "record",
+   "obj": "싸움소",
+   "obj_class": "record",
+   "note": "위의 등록사항 조건은 제10조제1항 참조; 수집분석과 제공을 같은 사건 c 로 묶음",
+   "id": "A18.N2",
+   "src": "L009351.A18.P2"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "농림축산식품부장관(x) ∨ 지방자치단체장(x)",
+   "cond": "과태료(f) ∧ 대통령령에의해(f)",
+   "act": "∃ e. 과태료부과(e,f) ∧ 행위자(e,x)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "부과·징수 주체는 농림축산식품부장관 또는 지방자치단체의 장",
+   "id": "A32.N7",
+   "src": "L009351.A32.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "소싸움활성화(x)",
+   "tgt": "소싸움",
+   "tgt_class": "act",
+   "obj": "소싸움경기",
+   "obj_class": "act",
+   "note": "목적 선언 — 의무·권한 아님; 동사 목적으로한다 대상은 농촌지역 개발·축산발전 촉진 (별도 술어로 표현 가능하나 원문 목적 구조를 그대로 둠)",
+   "id": "A1.N1",
+   "src": "L009351.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "시행자(x)",
+   "cond": "중장기계획(p)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "중장기종합발전계획",
+   "tgt_class": "record",
+   "obj": "중장기종합발전계획",
+   "obj_class": "record",
+   "note": "시행자 신분은 제6조 참조",
+   "id": "A3.N1",
+   "src": "L009351.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "시행자(x)",
+   "cond": "심의위원회(d)",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "심의위원회",
+   "tgt_class": "body",
+   "obj": "심의위원회",
+   "obj_class": "body",
+   "note": "계획 주요 사항 심의 목적",
+   "id": "A3.N2",
+   "src": "L009351.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "∃ b. 소싸움경기시행자(b) ∧ 행위자(e,b)",
+   "cond": "경기운영정함(e) ∧ 싸움소(c)",
+   "act": "생명안전우선고려(e,c)",
+   "tgt": "싸움소의 생명과 안전",
+   "tgt_class": "personal_data",
+   "obj": "싸움소",
+   "obj_class": "act",
+   "note": "수범자 '경기 운영 및 방법 등을 정하는 자'는 원문에 명시되지 않아 소싸움경기시행자로 추정함",
+   "id": "A5.N1",
+   "src": "L009351.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "법률사항외(r) ∧ 시행필요(r,r)",
+   "act": "∃ r2. 규정(r2) ∧ 시행필요(r2,r2) ∧ 행위자(r2,x)",
+   "tgt": "규정",
+   "tgt_class": "rule",
+   "obj": "소싸움경기 시행 규정",
+   "obj_class": "rule",
+   "note": "허용(permission) 규범; 규정 제정 권한을 가짐. 대상 규정의 범위는 '이 법 외의 사항'과 '시행에 필요한 것'으로 제한",
+   "id": "A17.N1",
+   "src": "L009351.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "법원(x)",
+   "cond": "제26조제1항위반(k)",
+   "act": "병과가능(x,k)",
+   "tgt": "징역형과 벌금형의 병과",
+   "tgt_class": "measure",
+   "obj": "징역형과 벌금형",
+   "obj_class": "money",
+   "note": "병과 주체는 명시되지 않음; 법원으로 추정하지 않으면 subject 재검토 필요",
+   "id": "A29.N1",
+   "src": "L009351.A29"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "재물부과대상(i) ∧ 재물(i)",
+   "cond": "재물부과대상(i)",
+   "act": "몰수(i)",
+   "tgt": "재물",
+   "tgt_class": "record",
+   "obj": "재물",
+   "obj_class": "money",
+   "exempt": "몰수불가능(x,i)",
+   "alt": "몰수불가능(x,i) ∧ 재산상이익취득(x) ∧ ∃ e. 추징(e) ∧ 대상(e,i)",
+   "note": "단서 '재물을 몰수하는 것이 불가능하거나 재산상의 이익을 취득한 경우에는 그 가액을 추징한다' 를 alt 로 옮김. 주체 x 는 원문에 명시 없어 암묵적 결속.",
+   "id": "A31.N1",
+   "src": "L009351.A31"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "시행자(x)",
+   "cond": "소싸움경기장(g) ∧ 설치요건충족(x,g)",
+   "act": "∃ e. 설치허가(e,g) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "tgt": "설치 허가",
+   "tgt_class": "measure",
+   "obj": "소싸움경기장",
+   "obj_class": "act",
+   "id": "A9.N1",
+   "src": "L009351.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "시행자(x)",
+   "cond": "소싸움경기장(g)",
+   "act": "∃ e. 변경허가(e,g) ∧ 행위자(e,x) ∧ 대상(e,g)",
+   "exempt": "경미사항(g)",
+   "tgt": "변경 허가",
+   "tgt_class": "measure",
+   "obj": "소싸움경기장",
+   "obj_class": "act",
+   "note": "경미사항은 면제; 허가 절차는 N1 준용",
+   "id": "A9.N2",
+   "src": "L009351.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "∃ e. 설치허가(e,g) ∧ 행위자(e,x)",
+   "act": "허가고려(e,g)",
+   "tgt": "허가 판단 고려사항",
+   "tgt_class": "act",
+   "obj": "소싸움경기장",
+   "obj_class": "act",
+   "id": "A9.N3",
+   "src": "L009351.A9.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "g",
+    "s"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "소싸움경기장(g) ∧ 설비부적합지장(g) ∧ 시행자(s)",
+   "act": "∃ e. 설비변경조치명령(e,s) ∧ 행위자(e,x) ∧ 상대방(e,s)",
+   "tgt": "설비 변경 조치",
+   "tgt_class": "measure",
+   "obj": "소싸움경기장",
+   "obj_class": "act",
+   "id": "A9.N4",
+   "src": "L009351.A9.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "설치허가취소사유(g)",
+   "act": "∃ e. 허가취소(e,g) ∧ 행위자(e,x)",
+   "tgt": "설치 허가",
+   "tgt_class": "measure",
+   "obj": "소싸움경기장",
+   "obj_class": "act",
+   "id": "A9.N5",
+   "src": "L009351.A9.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "농림축산식품부장관(x)",
+   "cond": "∃ e. 허가취소(e,g) ∧ 행위자(e,x)",
+   "act": "∃ f. 청문실시(f,g) ∧ 행위자(f,x)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "소싸움경기장",
+   "obj_class": "act",
+   "note": "허가취소 이전 청문 필요",
+   "id": "A9.N6",
+   "src": "L009351.A9.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "시행자(x)",
+   "cond": "∃ e. 소싸움경기개최(e,x)",
+   "act": "∃ f. 입장료징수(f,p) ∧ 행위자(f,x) ∧ 대상(f,p)",
+   "tgt": "입장료",
+   "tgt_class": "money",
+   "obj": "소싸움경기장",
+   "obj_class": "act",
+   "note": "입장 사람 p, 세부는 농림축산식품부령 위임",
+   "id": "A9.N7",
+   "src": "L009351.A9.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시행자(x)",
+   "cond": "운영계획(y) ∧ 수입지출예산서(y)",
+   "act": "∃ e. 작성(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "운영계획 및 수입지출예산서",
+   "tgt_class": "record",
+   "obj": "소싸움경기 시행",
+   "obj_class": "act",
+   "note": "매 연도 말까지 승인을 받아야 하는 의무는 N1 뒤쪽 문장으로 이어지나 별도 슬롯이 없어 N1 에 포함하지 않음",
+   "id": "A20.N1",
+   "src": "L009351.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시행자(x)",
+   "cond": "변경(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "act": "⊤",
+   "tgt": "운영계획 및 수입지출예산서",
+   "tgt_class": "record",
+   "obj": "소싸움경기 시행",
+   "obj_class": "act",
+   "note": "승인 규정이 변경에도 같다는 선언",
+   "id": "A20.N2",
+   "src": "L009351.A20.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "a"
+   ],
+   "subject": "시행자(x)",
+   "cond": "시행실적(y) ∧ 결산보고서(y) ∧ 사업연도종료후2개월이내(e,a)",
+   "act": "∃ e2. 제출(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,농림축산식품부장관) ∧ 대상(e2,y)",
+   "tgt": "시행실적 및 결산보고서",
+   "tgt_class": "record",
+   "obj": "소싸움경기 시행",
+   "obj_class": "act",
+   "id": "A20.N3",
+   "src": "L009351.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y",
+    "f"
+   ],
+   "subject": "¬ 경기시행자(x)",
+   "cond": "⊤",
+   "act": "(∃ e c. 발매(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 우권유사물(c,e)) ∨ (∃ e y c. 소싸움경기시행(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 적중자(y) ∧ 내용(e,c) ∧ 금전(c))",
+   "tgt": "우권 또는 이와 유사한 것 또는 금전",
+   "tgt_class": "right",
+   "obj": "소싸움경기",
+   "obj_class": "act",
+   "note": "두 행위 중 하나라도 하면 금지 (발매 또는 적중자 금전 지급 소싸움경기 시행)",
+   "id": "A22.N1",
+   "src": "L009351.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "c"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "우권(i) ∧ 구매(y,i) ∧ 적중(y,i) ∧ 발매금액(c,i)",
+   "act": "∃ e. 환급금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "환급금",
+   "tgt_class": "money",
+   "obj": "환급금",
+   "obj_class": "money",
+   "note": "지급 방법은 대통령령으로 위임",
+   "id": "A11.N1",
+   "src": "L009351.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "i",
+    "c",
+    "d"
+   ],
+   "subject": "⊤",
+   "cond": "환급금액(c,i) ∧ 권면금액(d,i) ∧ 권면금액미달(c,i)",
+   "act": "∃ e. 환급금액(e) ∧ 내용(e,d)",
+   "tgt": "환급금액",
+   "tgt_class": "money",
+   "obj": "환급금",
+   "obj_class": "money",
+   "id": "A11.N2",
+   "src": "L009351.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "i",
+    "c"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "적중자없음(k) ∧ 우권(i) ∧ 발매금액(c,i)",
+   "act": "∀ y. 구매(y,i) → ∃ e. 환급금반환(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "발매금액",
+   "tgt_class": "money",
+   "obj": "발매금액",
+   "obj_class": "money",
+   "note": "반환 방법은 대통령령으로 위임",
+   "id": "A11.N3",
+   "src": "L009351.A11.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "환급금지급(c)",
+   "act": "반올림(c,x)",
+   "tgt": "환급금",
+   "tgt_class": "money",
+   "obj": "환급금",
+   "obj_class": "money",
+   "note": "이익금·손실금은 시행자의 수입·지출로 계산",
+   "id": "A11.N4",
+   "src": "L009351.A11.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "c",
+    "a"
+   ],
+   "subject": "⊤",
+   "cond": "지급개시일(a,c)",
+   "act": "시효소멸(c,a)",
+   "tgt": "채권",
+   "tgt_class": "right",
+   "obj": "환급금채권",
+   "obj_class": "right",
+   "id": "A11.N5",
+   "src": "L009351.A11.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "경기시행자(x)",
+   "cond": "종사자(y) ∧ 복지안전조치(c,y) ∧ 필요(c)",
+   "act": "∃ e. 조치(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c)",
+   "tgt": "복지와 안전을 위한 조치",
+   "tgt_class": "measure",
+   "obj": "심판 및 조교사 등 종사자",
+   "obj_class": "person",
+   "note": "심판 및 조교사와 그 밖의 종사자 전체를 y 로 둠; '필요한' 은 open texture",
+   "id": "A19.N1",
+   "src": "L009351.A19.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "투표(x)",
+   "cond": "∃ s. 무효사유발생(s,x)",
+   "act": "무효(x)",
+   "tgt": "투표",
+   "tgt_class": "act",
+   "obj": "투표",
+   "obj_class": "act",
+   "note": "투표는 우권 발매 후 해당 경기에 사유가 발생하면 무효",
+   "id": "A12.N1",
+   "src": "L009351.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "x",
+    "e"
+   ],
+   "subject": "우권소지(y) ∧ 무효(x)",
+   "cond": "⊤",
+   "act": "∃ e. 반환청구(e) ∧ 행위자(e,y) ∧ 상대방(e,시행자) ∧ 대상(e,구매금액)",
+   "tgt": "구매금액 반환",
+   "tgt_class": "money",
+   "obj": "구매금액",
+   "obj_class": "money",
+   "note": "제1항에 따라 무효로 되는 우권을 소지한 사람",
+   "id": "A12.N2",
+   "src": "L009351.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "d"
+   ],
+   "subject": "청구권(y)",
+   "cond": "우권발매일(y,d)",
+   "act": "시효소멸(y) ↔ 청구권행사기간1년(y,d)",
+   "tgt": "청구권",
+   "tgt_class": "right",
+   "obj": "청구권",
+   "obj_class": "right",
+   "note": "우권 발매일부터 1년간 행사하지 아니하면 시효 소멸",
+   "id": "A12.N3",
+   "src": "L009351.A12.P3"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A26.P1",
+   "src": "L009351.A26.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "위반(x,i) ∨ (도박(x,i) ∨ 방조(x,i)) ∨ (상대(x,i) ∧ 제23조제2항해당(x))",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A32.P1.I1",
+   "src": "L009351.A32.P1.I1",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관 또는 지방자치단체의 장",
+   "mandatory": true,
+   "subject": "소싸움경기허가자(x)",
+   "trigger": "@unlicensed[A9.N1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A32.P1.I2",
+   "src": "L009351.A32.P1.I2",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관 또는 지방자치단체의 장",
+   "mandatory": true,
+   "subject": "소싸움경기허가자(x)",
+   "trigger": "@unlicensed[A6.N2](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A32.P1.I3",
+   "src": "L009351.A32.P1.I3",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관 또는 지방자치단체의 장",
+   "mandatory": true,
+   "subject": "소싸움경기허가자(x)",
+   "trigger": "@unlicensed[A9.N1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A32.P1.I4",
+   "src": "L009351.A32.P1.I4",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관 또는 지방자치단체의 장",
+   "mandatory": true,
+   "subject": "소싸움경기허가자(x)",
+   "trigger": "@unlicensed[A10.N1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A32.P1.I5",
+   "src": "L009351.A32.P1.I5",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관 또는 지방자치단체의 장",
+   "mandatory": true,
+   "subject": "소싸움경기허가자(x)",
+   "trigger": "@unlicensed[A10.N6](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A32.P1.I6",
+   "src": "L009351.A32.P1.I6",
+   "sort": "과태료",
+   "imposer": "농림축산식품부장관 또는 지방자치단체의 장",
+   "mandatory": true,
+   "subject": "소싸움경기허가자(x)",
+   "trigger": "@breach[A21.N2](x,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A25.P1",
+   "src": "L009351.A25.P1",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "심판(x) ∨ 조교사(x) ∨ 싸움소관리원(x)",
+   "trigger": "∃ i. 행위(i) ∧ 부정청탁(i) ∧ (수수요구약속(i,c) ∨ 제공요구약속(i,c))",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5
+    }
+   ]
+  },
+  {
+   "id": "A25.P2",
+   "src": "L009351.A25.P2",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "심판(x) ∨ 조교사(x) ∨ 싸움소관리원(x)",
+   "trigger": "∃ a. 부정한행위(a,x) ∧ 제1항제1호죄(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 7
+    }
+   ]
+  },
+  {
+   "id": "A28.N1",
+   "src": "L009351.A28",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 위반(x) → ⊤",
+   "trigger": "∃ i. @breach[A23.N1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

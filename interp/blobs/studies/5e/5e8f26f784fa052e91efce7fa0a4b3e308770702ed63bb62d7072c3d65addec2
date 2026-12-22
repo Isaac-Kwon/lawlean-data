@@ -1,0 +1,32 @@
+import json, sys, collections
+run = sys.argv[1]
+def load(p): return {json.loads(l)["pid"]: json.loads(l) for l in open(p, encoding="utf-8") if l.strip()}
+def kappa(pairs):
+    n=len(pairs); po=sum(a==b for a,b in pairs)/n
+    ca=collections.Counter(a for a,_ in pairs); cb=collections.Counter(b for _,b in pairs)
+    pe=sum(ca[k]*cb[k] for k in set(ca)|set(cb))/n/n
+    return round(po,4), round((po-pe)/(1-pe),4)
+TOP={}
+for k in ["fallback_inability","officeholder_incapacity","personal_incapacity","unknown_or_unascertainable","time_bound_inability","payment_or_performance_default","undertaking_failure","object_or_system_failure","necessity_or_futility_test","excuse_for_inability"]: TOP[k]="A"
+for k in ["numeric_ceiling","engineered_impossibility"]: TOP[k]="B"
+for k in ["class_or_definition_descriptor","legal_bar_reference"]: TOP[k]="C"
+TOP["quoted_or_record_content"]="D"
+top=lambda k: TOP.get(k,"E")
+pairs=[]; act=[]; bnd=[]
+for p in ["o05","o07","o33","o36"]:
+    A=load(f"{run}/labels/{p}.labels.jsonl"); B=load(f"{run}/labels/x_{p}.labels.jsonl")
+    for pid in A:
+        a,b=A[pid],B[pid]; pairs.append((a["kind"],b["kind"]))
+        if a["kind"]==b["kind"]=="fallback_inability": act.append((a["actor"],b["actor"]))
+        if a["kind"]==b["kind"]=="numeric_ceiling": bnd.append((a["bound_on"],b["bound_on"]))
+conf=collections.Counter((a,b) for a,b in pairs if a!=b)
+res={"n":len(pairs),"kind":kappa(pairs),"top_group":kappa([(top(a),top(b)) for a,b in pairs]),
+     "actor_when_both_fallback":kappa(act) if act else None,"bound_on_when_both_ceiling":kappa(bnd) if bnd else None,
+     "top_confusions":[[f"{a} -> {b}",n] for (a,b),n in conf.most_common(15)]}
+pk=collections.defaultdict(lambda:[0,0])
+for a,b in pairs:
+    for k in {a,b}: pk[k][1]+=1
+    if a==b: pk[a][0]+=1
+res["per_kind_agree"]={k:f"{v[0]}/{v[1]}" for k,v in sorted(pk.items(),key=lambda x:-x[1][1])}
+json.dump(res,open(f"{run}/agreement.json","w",encoding="utf-8"),ensure_ascii=False,indent=1)
+print(json.dumps(res,ensure_ascii=False,indent=1))

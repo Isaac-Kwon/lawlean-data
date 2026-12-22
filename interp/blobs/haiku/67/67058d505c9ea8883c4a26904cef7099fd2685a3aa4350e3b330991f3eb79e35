@@ -1,0 +1,923 @@
+{
+ "law": "L000235",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "보건환경연구원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A1",
+   "gloss": "x 는 보건환경연구원"
+  },
+  {
+   "name": "목적달성",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000235.A1",
+   "phrase": "이바지함",
+   "gloss": "x 가 국민보건 증진 등 목적에 이바지함"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "업무수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5.P1",
+   "gloss": "x 는 연구원이 제5조제1항 각 호의 업무를 수행하는 것"
+  },
+  {
+   "name": "감염병검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5.P1.I1",
+   "gloss": "x 는 감염병에 대한 진단·검사·시험·조사·연구"
+  },
+  {
+   "name": "의약품검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5.P1.I2",
+   "gloss": "x 는 제2호에 열거된 제품·물질에 대한 검사·시험·조사·연구"
+  },
+  {
+   "name": "환경검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5.P1.I3",
+   "gloss": "x 는 제3호에 열거된 환경 매체·오염물질에 대한 검사·시험·조사·연구"
+  },
+  {
+   "name": "재난예방조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5.P1.I4",
+   "gloss": "x 는 보건·환경 관련 사회재난·자연재난 예방을 위한 조사·연구"
+  },
+  {
+   "name": "기술지도점검",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5.P1.I5",
+   "gloss": "x 는 관할구역 보건·환경 관련 기관 검사업무의 기술적 지도·점검"
+  },
+  {
+   "name": "검사요원훈련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5.P1.I6",
+   "gloss": "x 는 관할구역 보건·환경 관련 기관 검사요원의 훈련"
+  },
+  {
+   "name": "장관지정검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5.P1.I7",
+   "gloss": "x 는 공중보건 향상·환경보전을 위해 기후에너지환경부장관·식품의약품안전처장·질병관리청장이 필요하다고 인정하는 검사·시험·조사·연구"
+  },
+  {
+   "name": "시료채취범위",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "제1항 각 호 업무 수행 시 시료 채취 등의 범위와 절차, 관할구역 보건·환경 관련 기관의 범위"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "재난",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009640.A3.I1",
+   "gloss": "x 는 국민의 생명·신체·재산과 국가에 피해를 주는 재난 (재난 및 안전관리 기본법 제3조제1호)",
+   "see": "L009640.A3.I1"
+  },
+  {
+   "name": "보건환경연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5_2.P1",
+   "gloss": "x 는 보건·환경 분야 각종 재난과 안전의 종합적이고 선제적인 대응을 위한 연구"
+  },
+  {
+   "name": "협의회구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A5_2.P1",
+   "gloss": "사건 e 는 주체 x 가 보건·환경연구협의회(협의회)를 구성하는 행위"
+  },
+  {
+   "name": "협의회운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A5_2.P1",
+   "gloss": "사건 e 는 주체 x 가 협의회를 운영하는 행위"
+  },
+  {
+   "name": "협의회",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "y"
+   ],
+   "def": "보건환경연구협의회(y)",
+   "src": "L000235.A5_2.P1",
+   "gloss": "y 는 보건·환경연구협의회(협의회)"
+  },
+  {
+   "name": "보건환경연구협의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5_2.P1",
+   "gloss": "y 는 보건·환경연구협의회"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5_2.P2",
+   "gloss": "y 는 협의회의 구성 및 운영 등에 필요한 사항"
+  },
+  {
+   "name": "조례",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A5_2.P2",
+   "gloss": "y 는 해당 지방자치단체의 조례"
+  },
+  {
+   "name": "조례위임",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "협의회의 구성 및 운영 등에 필요한 사항",
+   "src": "L000235.A5_2.P2",
+   "gloss": "필요사항을 해당 지방자치단체의 조례로 정하도록 위임"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "연구원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A2.P1",
+   "gloss": "x 는 보건환경연구원 (이 법에 따라 설치된 기관)"
+  },
+  {
+   "name": "원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A6.P1",
+   "gloss": "x 는 연구원의 원장"
+  },
+  {
+   "name": "지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A3",
+   "gloss": "x 는 연구원의 지원(支院)"
+  },
+  {
+   "name": "지원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A6.P4",
+   "gloss": "x 는 지원의 지원장"
+  },
+  {
+   "name": "보건환경학식경험자",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000235.A6.P2",
+   "phrase": "보건ㆍ환경 분야에 관한 학식과 경험이 풍부한 사람"
+  },
+  {
+   "name": "임명",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000235.A6.P2",
+   "gloss": "x 가 사람 y 를 직위 z 에 임명한다"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A3",
+   "gloss": "x 는 시ㆍ도지사"
+  },
+  {
+   "name": "명받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A6.P3",
+   "gloss": "x 가 y 의 명을 받는다"
+  },
+  {
+   "name": "업무총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A6.P3",
+   "gloss": "x 가 y 를 총괄한다"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A6.P3",
+   "gloss": "x 가 y 를 지휘ㆍ감독한다"
+  },
+  {
+   "name": "소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A6.P3",
+   "gloss": "y 는 x 의 소속 공무원"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A3",
+   "gloss": "x 가 y 를 설치한다"
+  },
+  {
+   "name": "관련인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A7",
+   "gloss": "x 는 보건 및 환경 분야 관련인(의사·치과의사·한의사·수의사·약사 등)"
+  },
+  {
+   "name": "시설이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A7",
+   "gloss": "사건 e 는 연구원이 상대방에게 그 시설을 이용하게 하는 행위"
+  },
+  {
+   "name": "의뢰",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A7",
+   "gloss": "사건 e 는 타인으로부터 실험 또는 검사의 의뢰를 받는 행위"
+  },
+  {
+   "name": "실험검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A7",
+   "gloss": "x 는 보건 및 환경에 관한 실험 또는 검사"
+  },
+  {
+   "name": "시설이용자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A8.P1",
+   "gloss": "x 는 연구원 시설을 이용하는 자"
+  },
+  {
+   "name": "검사의뢰자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A8.P1",
+   "gloss": "x 는 실험 또는 검사를 연구원에 의뢰한 자"
+  },
+  {
+   "name": "수수료실비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A8.P1",
+   "gloss": "c 는 수수료 또는 실비"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "보조",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000235.A9",
+   "gloss": "x 가 y 에게 c 에 해당하는 비용의 일부를 보조하는 행위"
+  },
+  {
+   "name": "연구원지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A9",
+   "gloss": "y 는 연구원 및 지원 (연구원의 설치·운영과 연구사업)"
+  },
+  {
+   "name": "연구사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A9",
+   "gloss": "y 는 연구사업"
+  },
+  {
+   "name": "예산범위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000235.A9",
+   "phrase": "예산의 범위에서",
+   "gloss": "보조가 예산의 범위 안에서 이루어짐 (금액 상한 불확정)"
+  },
+  {
+   "name": "필요비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A9",
+   "gloss": "c 는 y 에 필요한 비용"
+  },
+  {
+   "name": "연구원업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A5.P1",
+   "gloss": "e 는 연구원 업무 k 에 관한 사항"
+  },
+  {
+   "name": "기술지도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A10.P1",
+   "gloss": "e 는 사건 k 에 관한 기술지도"
+  },
+  {
+   "name": "기술지도받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A10.P1",
+   "gloss": "x 가 사건 e 에서 기술지도를 받음"
+  },
+  {
+   "name": "식품의약품안전처",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A10.P1",
+   "gloss": "x 는 식품의약품안전처"
+  },
+  {
+   "name": "질병관리청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A10.P1",
+   "gloss": "x 는 질병관리청"
+  },
+  {
+   "name": "국립환경연구원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A10.P1",
+   "gloss": "x 는 국립환경연구원"
+  },
+  {
+   "name": "기술지도사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000235.A10.P2",
+   "instrument": "기후에너지환경부장관·식품의약품안전처장·질병관리청장 정함",
+   "what": "제1항 기술지도에 관하여 필요한 사항"
+  },
+  {
+   "name": "기후에너지환경부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A10.P2",
+   "gloss": "x 는 기후에너지환경부장관"
+  },
+  {
+   "name": "식품의약품안전처장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A10.P2",
+   "gloss": "x 는 식품의약품안전처장"
+  },
+  {
+   "name": "질병관리청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A10.P2",
+   "gloss": "x 는 질병관리청장"
+  },
+  {
+   "name": "조제",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000235.A10.P1",
+   "see": "L001783.A2.I11",
+   "gloss": "약사법 정의어"
+  },
+  {
+   "name": "식품",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000235.A10.P1",
+   "see": "L001805.A2.I1",
+   "gloss": "식품위생법 정의어"
+  },
+  {
+   "name": "지원설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A3",
+   "gloss": "사건 e 로 주체 x 가 지원(支院) y 를 설치한다"
+  },
+  {
+   "name": "관할구역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A3",
+   "gloss": "x 의 관할구역 안에 있는 지역 y"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000235.A3",
+   "phrase": "필요하다고 인정하면"
+  },
+  {
+   "name": "조례설치수단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A3",
+   "gloss": "사건 e 가 해당 지방자치단체의 조례로 이루어짐"
+  },
+  {
+   "name": "유사명칭사용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A4",
+   "gloss": "x 가 보건환경연구원 또는 이와 유사한 명칭을 사용함"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000235.A11.P1",
+   "gloss": "x 는 과태료"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A11.P1",
+   "gloss": "사건 e 로 개체 x 에게 과태료가 부과됨"
+  },
+  {
+   "name": "과태료부과징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000235.A11.P2",
+   "gloss": "사건 e 는 주체 x 가 과태료를 부과ㆍ징수하는 행위"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "보건환경연구원(x)",
+   "tgt": "보건환경연구원",
+   "tgt_class": "body",
+   "obj": "보건환경연구원",
+   "obj_class": "body",
+   "note": "설치 선언: 이 법에 따라 보건환경연구원을 설치한다는 구성적 규정",
+   "id": "A1.N1",
+   "src": "L000235.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 감염병검사(e) ∧ 행위자(e,x)",
+   "tgt": "감염병 검사·시험·조사·연구",
+   "tgt_class": "act",
+   "obj": "감염병",
+   "obj_class": "personal_data",
+   "note": "대상은 감염병(L001792 정의어)",
+   "id": "A5.N1",
+   "src": "L000235.A5.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 의약품검사(e) ∧ 행위자(e,x)",
+   "tgt": "의약품 등 검사·시험·조사·연구",
+   "tgt_class": "act",
+   "obj": "의약품",
+   "obj_class": "act",
+   "id": "A5.N2",
+   "src": "L000235.A5.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 환경검사(e) ∧ 행위자(e,x)",
+   "tgt": "환경 매체 등 검사·시험·조사·연구",
+   "tgt_class": "act",
+   "obj": "환경",
+   "obj_class": "act",
+   "id": "A5.N3",
+   "src": "L000235.A5.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 재난예방조사(e) ∧ 행위자(e,x)",
+   "tgt": "보건·환경 재난 예방 조사·연구",
+   "tgt_class": "act",
+   "obj": "재난",
+   "obj_class": "act",
+   "id": "A5.N4",
+   "src": "L000235.A5.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 기술지도점검(e) ∧ 행위자(e,x)",
+   "tgt": "관할구역 기관 검사업무 지도·점검",
+   "tgt_class": "act",
+   "obj": "관할구역 보건·환경 관련 기관",
+   "obj_class": "body",
+   "id": "A5.N5",
+   "src": "L000235.A5.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 검사요원훈련(e) ∧ 행위자(e,x)",
+   "tgt": "관할구역 기관 검사요원 훈련",
+   "tgt_class": "person",
+   "obj": "관할구역 보건·환경 관련 기관",
+   "obj_class": "body",
+   "id": "A5.N6",
+   "src": "L000235.A5.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "∃ m. 장관지정검사(e) ∧ 행위자(e,x)",
+   "act": "∃ e. 장관지정검사(e) ∧ 행위자(e,x)",
+   "tgt": "장관 지정 검사·시험·조사·연구",
+   "tgt_class": "act",
+   "obj": "공중보건·환경보전",
+   "obj_class": "act",
+   "id": "A5.N7",
+   "src": "L000235.A5.P1.I7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "보건환경연구(e)",
+   "act": "∃ e. 협의회구성(e,x) ∨ 협의회운영(e,x)",
+   "tgt": "보건환경연구협의회",
+   "tgt_class": "body",
+   "obj": "협의회",
+   "obj_class": "body",
+   "note": "구성하여 운영할 수 있다 — 구성·운영 중 하나를 선택 가능한 허용",
+   "id": "A5_2.N1",
+   "src": "L000235.A5_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "연구원(x)",
+   "cond": "⊤",
+   "act": "∃ p. 원장(p) ∧ 소속(p,x) ∧ 공무원(p) → ⊤",
+   "tgt": "공무원",
+   "tgt_class": "body",
+   "obj": "연구원",
+   "obj_class": "body",
+   "note": "연구원에 원장 1명과 필요한 공무원을 둔다는 구성 규정",
+   "id": "A6.N1",
+   "src": "L000235.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "보건환경학식경험자(y)",
+   "act": "임명(x,y,원장)",
+   "tgt": "원장",
+   "tgt_class": "person",
+   "obj": "원장",
+   "obj_class": "body",
+   "note": "원장 임명 자격과 임명권자",
+   "id": "A6.N2",
+   "src": "L000235.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "p",
+    "x"
+   ],
+   "subject": "원장(p)",
+   "cond": "∃ s. 시도지사(s) ∧ 명받음(p,s)",
+   "act": "∀ y. 연구원업무(y) → 업무총괄(p,y)",
+   "tgt": "연구원의 업무",
+   "tgt_class": "act",
+   "obj": "연구원",
+   "obj_class": "body",
+   "note": "관할 시ㆍ도지사의 명을 받아 업무를 총괄",
+   "id": "A6.N3",
+   "src": "L000235.A6.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "p",
+    "y"
+   ],
+   "subject": "원장(p)",
+   "cond": "소속(y,연구원) ∧ 공무원(y)",
+   "act": "지휘감독(p,y)",
+   "tgt": "소속 공무원",
+   "tgt_class": "person",
+   "obj": "연구원",
+   "obj_class": "body",
+   "note": "소속 공무원을 지휘ㆍ감독",
+   "id": "A6.N4",
+   "src": "L000235.A6.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "보건환경학식경험자(y)",
+   "act": "임명(x,y,지원장)",
+   "tgt": "지원장",
+   "tgt_class": "person",
+   "obj": "지원장",
+   "obj_class": "body",
+   "note": "제3조에 따라 설치된 지원의 지원장 임명",
+   "id": "A6.N5",
+   "src": "L000235.A6.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "연구원(x)",
+   "cond": "∃ p. 실험검사(p) ∧ 관련인(y)",
+   "act": "시설이용(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,p)",
+   "tgt": "시설",
+   "tgt_class": "record",
+   "obj": "연구원",
+   "obj_class": "body",
+   "note": "의뢰받은 실험·검사를 할 수 있다는 부분은 N3 로 별도 표현",
+   "id": "A7.N1",
+   "src": "L000235.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "연구원(x)",
+   "cond": "(시설이용자(y) ∨ 검사의뢰자(y)) ∧ 수수료실비(c)",
+   "act": "∃ e. 받음(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "수수료 또는 실비",
+   "tgt_class": "money",
+   "obj": "수수료",
+   "obj_class": "money",
+   "id": "A8.N1",
+   "src": "L000235.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "연구원지원(y) ∧ 필요비용(c,y) ∧ 예산범위(x,c)",
+   "act": "∃ e. 보조(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "비용의 일부",
+   "tgt_class": "money",
+   "obj": "연구원 및 지원",
+   "obj_class": "body",
+   "note": "연구사업도 y 에 포함될 수 있음 (원문상 연구원 및 지원의 설치·운영과 연구사업)",
+   "id": "A9.N1",
+   "src": "L000235.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "연구원(x)",
+   "cond": "연구원업무(e,k)",
+   "act": "∃ a b. 식품의약품안전처(a) ∧ 질병관리청(b) ∧ 기술지도받음(e,x) ∧ 행위자(e,a) ∧ 행위자(e,b)",
+   "tgt": "기술지도",
+   "tgt_class": "act",
+   "obj": "연구원업무",
+   "obj_class": "act",
+   "note": "기술지도 기관 셋 중 국립환경연구원 포함 여부는 원문 구조상 불명확, 셋 모두 기술지도자로 기록",
+   "id": "A10.N1",
+   "src": "L000235.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 기술지도사항(e) ∧ 행위자(e,x)",
+   "tgt": "기술지도사항",
+   "tgt_class": "rule",
+   "obj": "기술지도",
+   "obj_class": "act",
+   "note": "주체는 기후에너지환경부장관·식품의약품안전처장·질병관리청장 중 하나",
+   "id": "A10.N2",
+   "src": "L000235.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "j",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "관할구역(x,j) ∧ 필요인정(x)",
+   "act": "∃ e y. 지원설치(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 조례설치수단(e,j) ∧ 지원(y)",
+   "tgt": "지원(支院)",
+   "tgt_class": "body",
+   "obj": "연구원",
+   "obj_class": "body",
+   "note": "인구수·업무량·지역적 여건은 고려 요소로 필요인정(x)에 포함된 open_texture; 수단은 해당 지방자치단체의 조례",
+   "id": "A3.N1",
+   "src": "L000235.A3"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "f"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "과태료(f)",
+   "act": "과태료부과징수(e,f) ∧ 행위자(e,x) ∧ 대상(e,f)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "제1항에 따른 과태료의 부과ㆍ징수 주체는 시ㆍ도지사",
+   "id": "A11.N2",
+   "src": "L000235.A11.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A11.P1",
+   "src": "L000235.A11.P1",
+   "sort": "과태료",
+   "imposer": "시ㆍ도지사",
+   "mandatory": true,
+   "subject": "∃ e. 행위자(e,x)",
+   "trigger": "@breach[A4.N1](x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 1000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}
