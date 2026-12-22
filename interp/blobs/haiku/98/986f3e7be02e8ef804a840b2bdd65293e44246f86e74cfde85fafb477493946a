@@ -1,0 +1,2441 @@
+{
+ "law": "L000875",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "두다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A8.P1",
+   "gloss": "x 가 기관 y 에 구성원을 둔다 (두는 것)"
+  },
+  {
+   "name": "이사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A8.P2",
+   "gloss": "x 는 대학병원의 이사장"
+  },
+  {
+   "name": "서울대총장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A8.P2",
+   "gloss": "x 는 서울대학교 총장"
+  },
+  {
+   "name": "당연직이사",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "이사(x) ∧ ∃ p. 당연직사유(x,p)",
+   "src": "L000875.A8.P2",
+   "gloss": "당연직 이사 (정의어)"
+  },
+  {
+   "name": "당연직사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A8.P2",
+   "gloss": "x 가 당연직 이사가 되는 사유 p (제2항 각 호)"
+  },
+  {
+   "name": "교육부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A8.P2",
+   "gloss": "x 는 교육부장관"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A8.P2",
+   "gloss": "x 가 y 를 임명한다"
+  },
+  {
+   "name": "추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A8.P2",
+   "gloss": "기관 x 가 y 를 추천한다"
+  },
+  {
+   "name": "외부인사",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "병원 경영에 관한 지식과 경험이 풍부한 외부 인사",
+   "src": "L000875.A8.P2",
+   "gloss": "병원 경영 지식·경험이 풍부한 외부 인사 (불확정)"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A8.P2",
+   "gloss": "집합 x 에 y 가 포함된다"
+  },
+  {
+   "name": "연임가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A8.P3",
+   "gloss": "x 는 연임할 수 있다"
+  },
+  {
+   "name": "퇴직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A8.P7",
+   "gloss": "x 가 당연히 퇴직한다"
+  },
+  {
+   "name": "결격사유",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L001719.A33",
+   "src": "L000875.A8.P6",
+   "gloss": "x 가 공무원 결격사유 p 에 해당한다"
+  },
+  {
+   "name": "대학병원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A8.P6",
+   "gloss": "x 는 대학병원장"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A6",
+   "gloss": "x 는 대학병원이 한다고 정해진 사업"
+  },
+  {
+   "name": "대학병원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000875.A2",
+   "gloss": "서울대학교병원을 가리키는 정의어"
+  },
+  {
+   "name": "임상교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A6.I1",
+   "gloss": "x 는 서울대학교 의학계 학생에 대한 임상교육 사업"
+  },
+  {
+   "name": "수련훈련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A6.I2",
+   "gloss": "x 는 전공의 수련과 의료 요원 훈련 사업"
+  },
+  {
+   "name": "의학계연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A6.I3",
+   "gloss": "x 는 의학계 관련 연구 사업"
+  },
+  {
+   "name": "융합의학교육연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A6.I3_2",
+   "gloss": "x 는 융합의학의 교육 및 연구 사업"
+  },
+  {
+   "name": "임상연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A6.I4",
+   "gloss": "x 는 임상연구 사업"
+  },
+  {
+   "name": "진료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A6.I5",
+   "gloss": "x 는 진료사업"
+  },
+  {
+   "name": "공공보건의료사업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L002019.A2.I2",
+   "see": "공공보건의료에 관한 법률 제2조제2호",
+   "gloss": "x 는 공공보건의료에 관한 법률상 공공보건의료사업"
+  },
+  {
+   "name": "국민보건향상사업",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000875.A6.I7",
+   "phrase": "국민보건 향상에 필요한 사업"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "기본시설설비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A14.P1",
+   "gloss": "x 는 대학병원의 기본 시설ㆍ설비 등에 해당하는 목적"
+  },
+  {
+   "name": "출연금지급",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000875.A14.P1",
+   "gloss": "사건 e 에서 정부 x 가 대학병원 i 에 출연금을 지급한다"
+  },
+  {
+   "name": "출연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A14.P1",
+   "gloss": "c 는 출연금(出捐金)"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000875.A14.P2",
+   "phrase": "예산의 범위에서"
+  },
+  {
+   "name": "의학계교육연구경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A14.P2",
+   "gloss": "c 는 대학병원의 의학계 교육 및 연구에 드는 경비"
+  },
+  {
+   "name": "운영시설경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A14.P3",
+   "gloss": "c 는 대학병원의 운영비 및 시설ㆍ설비에 드는 경비"
+  },
+  {
+   "name": "차관원리금상환경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A14.P3",
+   "gloss": "c 는 차관(借款)의 원리금 상환 경비"
+  },
+  {
+   "name": "부족",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000875.A14.P3",
+   "phrase": "부족한 경우"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A17",
+   "gloss": "x 는 대학병원의 사업계획서"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A17",
+   "gloss": "x 는 대학병원의 예산서"
+  },
+  {
+   "name": "사업연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A17",
+   "gloss": "x 는 사업연도"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A17",
+   "gloss": "e 는 사업계획서·예산서를 변경하려는 행위 (사건 e, 개체 x)"
+  },
+  {
+   "name": "대학병원원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A10.P1",
+   "gloss": "x 는 대학병원의 원장"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A1",
+   "gloss": "x 가 y 를 설치한다 (이 법이 서울대학교병원을 설치)"
+  },
+  {
+   "name": "도모",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A1",
+   "gloss": "x 가 y 를 도모한다 (의학 발전)"
+  },
+  {
+   "name": "기여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A1",
+   "gloss": "x 가 y 에 기여한다 (국민보건 향상)"
+  },
+  {
+   "name": "서울대학교병원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A1",
+   "gloss": "x 는 서울대학교병원이다"
+  },
+  {
+   "name": "의학발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A1",
+   "gloss": "x 는 의학 발전이다"
+  },
+  {
+   "name": "국민보건향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A1",
+   "gloss": "x 는 국민보건 향상이다"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A3.P1",
+   "gloss": "x 는 대학병원으로서 성립한 상태"
+  },
+  {
+   "name": "주된사무소소재지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A3.P1",
+   "gloss": "x 의 주된 사무소 소재지 등기 장소 y"
+  },
+  {
+   "name": "분원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A3.P3",
+   "gloss": "y 는 대학병원 x 의 분원"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L000875.A3.P3"
+  },
+  {
+   "name": "등기사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "설립등기와 그 밖의 등기에 필요한 사항",
+   "src": "L000875.A3.P2"
+  },
+  {
+   "name": "분원설치정관",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "정관",
+   "what": "분원을 둘 때의 방법",
+   "src": "L000875.A3.P3"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "정관포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A4.P1",
+   "gloss": "c 는 대학병원 정관에 포함되어야 하는 사항 항목"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I1",
+   "gloss": "c 는 목적에 관한 사항"
+  },
+  {
+   "name": "명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I2",
+   "gloss": "c 는 명칭에 관한 사항"
+  },
+  {
+   "name": "소재지사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I3",
+   "gloss": "c 는 주된 사무소의 소재지에 관한 사항"
+  },
+  {
+   "name": "사업사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I4",
+   "gloss": "c 는 사업에 관한 사항"
+  },
+  {
+   "name": "의학계교육연구사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I5",
+   "gloss": "c 는 의학계의 교육ㆍ연구에 관한 사항"
+  },
+  {
+   "name": "이사회사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I6",
+   "gloss": "c 는 이사회에 관한 사항"
+  },
+  {
+   "name": "임직원사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I7",
+   "gloss": "c 는 임원 및 직원에 관한 사항"
+  },
+  {
+   "name": "조직사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I8",
+   "gloss": "c 는 조직에 관한 사항"
+  },
+  {
+   "name": "자산회계사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I9",
+   "gloss": "c 는 자산 및 회계에 관한 사항"
+  },
+  {
+   "name": "정관변경사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I10",
+   "gloss": "c 는 정관 변경에 관한 사항"
+  },
+  {
+   "name": "공고사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I11",
+   "gloss": "c 는 공고에 관한 사항"
+  },
+  {
+   "name": "해산사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P1.I12",
+   "gloss": "c 는 해산에 관한 사항"
+  },
+  {
+   "name": "정관변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P2",
+   "gloss": "e 는 대학병원 정관의 변경 행위"
+  },
+  {
+   "name": "교육부장관인가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A4.P2",
+   "gloss": "e 는 교육부장관의 인가"
+  },
+  {
+   "name": "대학병원지정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A2",
+   "gloss": "x 는 이 법에 따라 지정된 대학병원이다"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A5",
+   "gloss": "x 가 명칭 c 를 사용한다"
+  },
+  {
+   "name": "서울대학교병원명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A5",
+   "gloss": "c 는 서울대학교병원 또는 이와 유사한 명칭이다"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "공공보건의료기관의무",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L002019.A7",
+   "see": "L002019.A7",
+   "gloss": "x 는 공공보건의료에 관한 법률 제7조의 의무를 지는 공공보건의료기관의 의무 내용"
+  },
+  {
+   "name": "공공보건의료",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L002019.A2.I1",
+   "see": "L002019.A2.I1",
+   "gloss": "x 는 공공보건의료에 관한 법률 제2조 제1호의 공공보건의료"
+  },
+  {
+   "name": "양질",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000875.A7.P2",
+   "phrase": "양질의",
+   "gloss": "x 는 양질의 공공보건의료 (불확정 개념)"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A7.P2",
+   "gloss": "사건 e 는 개체 c 를 제공하는 행위"
+  },
+  {
+   "name": "시책수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A7_2.P1",
+   "gloss": "c 는 사건 e 에서 세워지는 시책"
+  },
+  {
+   "name": "시책추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A7_2.P1",
+   "gloss": "c 는 사건 e 에서 추진되는 시책"
+  },
+  {
+   "name": "전문인력양성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A7_2.P2",
+   "gloss": "x 가 양성하는 융합의학 전문인력 사건 e"
+  },
+  {
+   "name": "융합의학전문인력",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "융합의학(x) ∧ 전문인력(x)",
+   "src": "L000875.A7_2.P1"
+  },
+  {
+   "name": "양성지원촉진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A7_2.P1",
+   "gloss": "e 는 융합의학 전문인력의 양성을 지원 및 촉진하기 위한 활동"
+  },
+  {
+   "name": "융합의학",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000875.A6.I3_2",
+   "src": "L000875.A7_2.P2",
+   "gloss": "x 는 융합의학"
+  },
+  {
+   "name": "전문인력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A7_2.P2",
+   "gloss": "x 는 전문인력"
+  },
+  {
+   "name": "심의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A9.P2",
+   "gloss": "c 는 이사회가 심의하는 사항"
+  },
+  {
+   "name": "사업예산결산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A9.P2.I3",
+   "gloss": "c 는 사업계획 및 예산ㆍ결산에 관한 사항"
+  },
+  {
+   "name": "재산처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A9.P2.I4",
+   "gloss": "c 는 재산의 취득 및 처분에 관한 사항"
+  },
+  {
+   "name": "공공보건계획사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A9.P2.I5",
+   "gloss": "c 는 공공보건의료계획의 수립 및 시행결과에 관한 사항"
+  },
+  {
+   "name": "중요사항",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000875.A9.P2.I6",
+   "phrase": "그 밖의 중요한 사항"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A9.P3",
+   "gloss": "y 는 이사회 x 를 구성하는 이사장과 이사"
+  },
+  {
+   "name": "운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000875.A9.P4",
+   "instrument": "대통령령",
+   "what": "이사회의 운영에 필요한 사항"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A11.P1",
+   "gloss": "x 는 대학병원의 의료 요원 또는 직원"
+  },
+  {
+   "name": "둠",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A11.P1",
+   "gloss": "x 가 y 를 둔다(배치한다)"
+  },
+  {
+   "name": "임면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A11.P2",
+   "gloss": "x 가 y 를 임용하거나 면직한다"
+  },
+  {
+   "name": "정관정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A11.P2",
+   "gloss": "임면은 정관으로 정하는 바에 따른다는 위임 관계"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "임상교수요원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A11_2.P1",
+   "gloss": "x 는 임상교수요원"
+  },
+  {
+   "name": "임용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A11_2.P3",
+   "gloss": "x 를 y 로 임용하는 행위의 사건 관계"
+  },
+  {
+   "name": "국립학교교원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000899.A3",
+   "gloss": "x 는 고등교육법 제3조의 국립학교 교원"
+  },
+  {
+   "name": "근무경력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A11_2.P3",
+   "gloss": "x 가 y 에서 임상교수요원으로 근무한 경력"
+  },
+  {
+   "name": "직명자격",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000875.A11_2.P2",
+   "instrument": "고등교육법 제16조",
+   "what": "임상교수요원의 직명 및 자격"
+  },
+  {
+   "name": "정관사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000875.A11_2.P4",
+   "instrument": "정관",
+   "what": "임용기간, 임용절차 및 보수"
+  },
+  {
+   "name": "회계연도적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A15",
+   "gloss": "정부의 회계연도가 대학병원 x 의 사업연도에 적용됨"
+  },
+  {
+   "name": "회계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A16",
+   "gloss": "x 는 대학병원의 회계"
+  },
+  {
+   "name": "원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A16",
+   "gloss": "x 는 원장 (L000875.A10.P1)"
+  },
+  {
+   "name": "회계관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A16",
+   "gloss": "사건 e: 원장 x 가 대학병원 y 의 회계를 관리한다"
+  },
+  {
+   "name": "감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A19",
+   "gloss": "x 가 y 를 감독한다 (x=교육부장관, y=대학병원)"
+  },
+  {
+   "name": "보고서류제출명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A19",
+   "gloss": "x 가 y 에게 필요한 사항의 보고나 서류 제출을 명할 수 있다"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A20",
+   "gloss": "규정 r 이 개체 y 에 준용된다 (민법 재단법인 규정을 대학병원에 적용)"
+  },
+  {
+   "name": "민법재단법인규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001706.A43",
+   "gloss": "민법 중 재단법인에 관한 규정 (준용 대상 집합)"
+  },
+  {
+   "name": "특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A20",
+   "gloss": "r 은 이 법에서 따로 규정한 것 (준용에서 제외되는 규정)"
+  },
+  {
+   "name": "겸직가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A12.P1",
+   "gloss": "x 는 개체 i 의 직무를 겸할 수 있다 (x 는 서울대학교 교원)"
+  },
+  {
+   "name": "서울대교원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A12.P1",
+   "gloss": "x 는 서울대학교에 근무하는 교원"
+  },
+  {
+   "name": "대학병원직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A12.P1",
+   "gloss": "i 는 대학병원의 직무"
+  },
+  {
+   "name": "사업필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A12.P1",
+   "gloss": "대학병원이 제6조의 사업을 하기 위하여 필요한 경우 (조건 불확정)"
+  },
+  {
+   "name": "허가",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000875.A12.P2",
+   "gloss": "사건 e 에서 총장 x 가 원장 요청에 따라 교원의 겸직 i 를 허가"
+  },
+  {
+   "name": "겸직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A12.P2",
+   "gloss": "교원 x 의 대학병원 직무 겸직 i"
+  },
+  {
+   "name": "총장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A12.P2",
+   "gloss": "x 는 서울대학교 총장"
+  },
+  {
+   "name": "직무보수사항",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "서울대학교 교원의 겸직 직무 및 보수에 관한 사항",
+   "src": "L000875.A12.P3"
+  },
+  {
+   "name": "세입세출결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A18",
+   "gloss": "c 는 세입ㆍ세출결산서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A18",
+   "gloss": "사건 e 에서 x 가 결산서 c 를 작성한다"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A18",
+   "gloss": "사건 e 에서 x 가 결산서를 제출한다"
+  },
+  {
+   "name": "다음연도2월말일까지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A18",
+   "gloss": "사건 e 가 다음 연도 2월 말일까지 이루어진다"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000875.A13",
+   "gloss": "x 는 대학병원의 설립 및 운영을 위하여 필요하다고 판단된 상황 (원문 '필요하면')",
+   "phrase": "필요하면"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A13",
+   "gloss": "x 는 국유재산 (물품 포함)"
+  },
+  {
+   "name": "무상양여",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000875.A13",
+   "gloss": "사건 e: 행위자 x 가 대상 c 를 상대방 y 에게 무상으로 양여"
+  },
+  {
+   "name": "대부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000875.A13",
+   "gloss": "사건 e: 행위자 x 가 대상 c 를 상대방 y 에게 대부"
+  },
+  {
+   "name": "대학병원운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A13",
+   "gloss": "x 는 대학병원의 설립 또는 운영 행위"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P2",
+   "gloss": "x 가 대학병원 y 를 대표한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P2",
+   "gloss": "x 가 대학병원 y 의 업무를 총괄한다"
+  },
+  {
+   "name": "추천받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P3",
+   "gloss": "기관 x 가 원장 후보 y 를 추천한다"
+  },
+  {
+   "name": "제청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P3",
+   "gloss": "교육부장관 x 가 원장 후보 y 를 제청한다"
+  },
+  {
+   "name": "직무수행불능",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부득이한 사유로 직무를 수행할 수 없을 때",
+   "gloss": "x 가 부득이한 사유로 원장 직무를 수행할 수 없다"
+  },
+  {
+   "name": "직무대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P5",
+   "gloss": "x 가 원장 y 의 직무를 대행한다"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "직무 대행자의 순서",
+   "src": "L000875.A10.P5"
+  },
+  {
+   "name": "본인의사반대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P6",
+   "gloss": "원장 x 의 해임이 본인 의사에 반한다"
+  },
+  {
+   "name": "해임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P6",
+   "gloss": "x 가 원장 y 를 해임한다"
+  },
+  {
+   "name": "해임사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P6.I1",
+   "gloss": "사유 k 는 원장 x 의 해임사유이다 (제6항 각 호)"
+  },
+  {
+   "name": "법명령정관위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P6.I1",
+   "gloss": "x 가 이 법 또는 명령이나 정관을 위반한다"
+  },
+  {
+   "name": "회계부정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A10.P6.I2",
+   "gloss": "k 는 회계부정이다"
+  },
+  {
+   "name": "중대",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "중대한",
+   "gloss": "k 는 중대한 (과실 등의 정도)"
+  },
+  {
+   "name": "운영지장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P6.I2",
+   "gloss": "사유 k 가 대학병원 운영에 지장을 준다"
+  },
+  {
+   "name": "심신장애",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A10.P6.I3",
+   "gloss": "x 는 심신 장애 상태이다"
+  },
+  {
+   "name": "직무수행곤란",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "직무수행이 매우 곤란하게 되거나 불가능하게 된",
+   "gloss": "x 의 직무수행이 매우 곤란하거나 불가능하다"
+  },
+  {
+   "name": "의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P7",
+   "gloss": "이사회 x 가 사항 y 를 의결한다"
+  },
+  {
+   "name": "찬성정수3분의2",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A10.P7",
+   "gloss": "x 의 찬성 이사 수가 이사 정수의 3분의 2 이상이다"
+  },
+  {
+   "name": "건의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A10.P7",
+   "gloss": "x 가 y 에 대해 해임을 건의한다"
+  },
+  {
+   "name": "위반한자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A21.P1",
+   "gloss": "x 는 제5조를 위반한 자"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000875.A5",
+   "gloss": "x 가 명칭 c 를 사용한다"
+  },
+  {
+   "name": "유사명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A5",
+   "gloss": "c 는 서울대학교병원 또는 이와 유사한 명칭이다"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000875.A21.P1",
+   "gloss": "c 는 과태료 (500만원 이하)"
+  },
+  {
+   "name": "부과",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000875.A21.P1",
+   "gloss": "사건 e 에서 x 가 대상 c 에 과태료를 부과한다"
+  },
+  {
+   "name": "부과징수",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000875.A21.P2",
+   "gloss": "사건 e 에서 교육부장관 x 가 과태료 c 를 부과ㆍ징수한다"
+  },
+  {
+   "name": "대통령령위임과태료",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000875.A21.P2",
+   "instrument": "대통령령",
+   "what": "과태료의 부과ㆍ징수 방법"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "⊤",
+   "act": "∃ n. 이사9명(x,n) ∧ ∃ m. 감사1명(x,m)",
+   "tgt": "이사 9명과 감사 1명",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "구성 선언",
+   "id": "A8.N1",
+   "src": "L000875.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "서울대총장(x)",
+   "act": "이사장(x)",
+   "tgt": "이사장",
+   "tgt_class": "body",
+   "obj": "이사장",
+   "obj_class": "body",
+   "note": "이사장 = 서울대 총장 (당연직)",
+   "id": "A8.N2",
+   "src": "L000875.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "추천(이사회,y) ∧ 당연직이사아님(y)",
+   "act": "임명(x,y)",
+   "tgt": "외부 이사",
+   "tgt_class": "body",
+   "obj": "이사",
+   "obj_class": "body",
+   "note": "외부 이사 임명 절차",
+   "id": "A8.N3",
+   "src": "L000875.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사회(x)",
+   "cond": "이사(y) ∧ ¬당연직이사(y)",
+   "act": "∃ y. 외부인사(y) ∧ 포함(x,y)",
+   "tgt": "외부 인사 1명 이상",
+   "tgt_class": "body",
+   "obj": "이사",
+   "obj_class": "body",
+   "id": "A8.N4",
+   "src": "L000875.A8.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "당연직이사아닌이사(x)",
+   "cond": "⊤",
+   "act": "연임가능(x)",
+   "tgt": "임기 연임",
+   "tgt_class": "right",
+   "obj": "이사",
+   "obj_class": "body",
+   "note": "임기 3년, 각각 연임 가능",
+   "id": "A8.N5",
+   "src": "L000875.A8.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "추천(이사회,y) ∧ 감사(y)",
+   "act": "임명(x,y)",
+   "tgt": "감사",
+   "tgt_class": "body",
+   "obj": "감사",
+   "obj_class": "body",
+   "id": "A8.N6",
+   "src": "L000875.A8.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "감사(x)",
+   "cond": "⊤",
+   "act": "∃ y. 대학병원(y) ∧ 감사행위(x,y)",
+   "tgt": "회계 및 업무",
+   "tgt_class": "record",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "id": "A8.N7",
+   "src": "L000875.A8.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "결격사유자(x)",
+   "cond": "∃ p. 결격사유(x,p)",
+   "act": "¬(당연직이사아닌이사(x) ∨ 감사(x) ∨ 대학병원장(x))",
+   "tgt": "임명 자격",
+   "tgt_class": "body",
+   "obj": "이사 감사 대학병원장",
+   "obj_class": "body",
+   "note": "국가공무원법 제33조 결격사유",
+   "id": "A8.N8",
+   "src": "L000875.A8.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "당연직이사아닌이사(x) ∨ 감사(x) ∨ 대학병원장(x)",
+   "cond": "결격사유(x,p)",
+   "act": "퇴직(x)",
+   "tgt": "직위",
+   "tgt_class": "body",
+   "obj": "이사 감사 대학병원장",
+   "obj_class": "body",
+   "note": "당연 퇴직",
+   "id": "A8.N9",
+   "src": "L000875.A8.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "⊤",
+   "act": "∀ y. 사업(y) → 사업(y)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "사업",
+   "obj_class": "act",
+   "note": "열거된 사업 각각은 임상교육·수련훈련·의학계연구·융합의학교육연구·임상연구·진료·공공보건의료사업·국민보건향상사업 중 하나이며, 대학병원이 이를 한다",
+   "id": "A6.N1",
+   "src": "L000875.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "대학병원(i) ∧ 기본시설설비(c)",
+   "act": "∃ e. 출연금지급(e,x,i) ∧ 대상(e,c)",
+   "tgt": "출연금",
+   "tgt_class": "money",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "정부 x 는 대한민국 정부(L001444.A66 정부 정의) 로 읽는다",
+   "id": "A14.N1",
+   "src": "L000875.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "대학병원(i)",
+   "cond": "의학계교육연구경비(c) ∧ 예산범위(c)",
+   "act": "정부(x) ∧ 보조(x,c)",
+   "tgt": "의학계 교육 및 연구 경비",
+   "tgt_class": "money",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "'정부가 보조한다'는 기관 행위의 서술형이며 보조 의무·권한의 구별은 원문상 불분명",
+   "id": "A14.N2",
+   "src": "L000875.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "d"
+   ],
+   "subject": "대학병원(i)",
+   "cond": "(운영시설경비(c) ∨ 차관원리금상환경비(d))",
+   "act": "충당(c,수익) ∧ 충당(d,수익)",
+   "tgt": "운영비 및 경비 상환",
+   "tgt_class": "money",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "exempt": "부족(c) ∧ 정부(x) ∧ 보조가능(x,c)",
+   "note": "단서는 정부의 보조 가능성을 정하는 예외이므로 exempt 로 표시하였으나 보조 가능은 may 규범이다",
+   "id": "A14.N3",
+   "src": "L000875.A14.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "s",
+    "e"
+   ],
+   "subject": "대학병원원장(x)",
+   "cond": "사업연도(d)",
+   "act": "∃ e2 g. 작성(e2) ∧ 행위자(e2,x) ∧ 대상(e2,g) ∧ 사업계획서(g) ∧ 시기(e2,d) ∧ 방법(e2,대통령령) ∧ 예산서(h) ∧ 내용(e2,h) ∧ ∃ e3. 보고(e3) ∧ 행위자(e3,x) ∧ 상대방(e3,교육부장관) ∧ 대상(e3,g) ∧ 대상(e3,h)",
+   "tgt": "사업계획서·예산서",
+   "tgt_class": "record",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "'대통령령으로 정하는 바에 따라'는 방법 위임; 방법(e2,대통령령)은 위임 기호로 취급",
+   "id": "A17.N1",
+   "src": "L000875.A17"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "대학병원원장(x)",
+   "cond": "변경(e) ∧ 행위자(e,x)",
+   "act": "⊤",
+   "tgt": "사업계획서·예산서",
+   "tgt_class": "record",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "'또한 같다': 변경의 경우에도 N1 의 작성·보고 의무가 적용된다는 준용 취지",
+   "id": "A17.N2",
+   "src": "L000875.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ b. 서울대학교병원(b) ∧ 설치(x,b)",
+   "tgt": "서울대학교병원",
+   "tgt_class": "body",
+   "obj": "서울대학교병원",
+   "obj_class": "body",
+   "note": "이 법이 서울대학교병원을 설치한다는 설치 선언",
+   "id": "A1.N1",
+   "src": "L000875.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "서울대학교병원",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "법인 지위를 부여하는 선언적 규정으로, 주체는 서울대학교병원 자체이다",
+   "id": "A2.N1",
+   "src": "L000875.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "주된사무소소재지(x,e)",
+   "act": "∃ e. 설립등기(e) ∧ 행위자(e,x)",
+   "tgt": "설립등기",
+   "tgt_class": "record",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "설립등기를 함으로써 성립한다는 효과를 성립 술어로 표현",
+   "id": "A3.N1",
+   "src": "L000875.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "필요한경우(x)",
+   "act": "∃ y. 분원(x,y)",
+   "tgt": "분원",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "정관으로 정하는 바에 따른 권한. 분원설치정관 위임 적용",
+   "id": "A3.N3",
+   "src": "L000875.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "목적(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N1",
+   "src": "L000875.A4.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "명칭(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N2",
+   "src": "L000875.A4.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "소재지사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N3",
+   "src": "L000875.A4.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "사업사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N4",
+   "src": "L000875.A4.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "의학계교육연구사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N5",
+   "src": "L000875.A4.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "이사회사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N6",
+   "src": "L000875.A4.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "임직원사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N7",
+   "src": "L000875.A4.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "조직사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N8",
+   "src": "L000875.A4.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "자산회계사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N9",
+   "src": "L000875.A4.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "정관변경사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N10",
+   "src": "L000875.A4.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "공고사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N11",
+   "src": "L000875.A4.P1.I11"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "정관포함(c)",
+   "act": "해산사항(c)",
+   "tgt": "정관 사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N12",
+   "src": "L000875.A4.P1.I12"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "∃ e. 정관변경(e) ∧ 행위자(e,x)",
+   "act": "∃ b. 교육부장관(b) ∧ 행위자(e,b) ∧ 교육부장관인가(e)",
+   "tgt": "정관 변경",
+   "tgt_class": "act",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N13",
+   "src": "L000875.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "∃ z. 대학병원(z) ∧ z = x",
+   "cond": "명칭(c) ∧ 서울대학교병원명칭(c)",
+   "act": "사용(x,c)",
+   "tgt": "명칭",
+   "tgt_class": "record",
+   "obj": "서울대학교병원",
+   "obj_class": "body",
+   "exempt": "대학병원지정(x)",
+   "note": "주체는 이 법에 따른 대학병원이 아닌 자(¬대학병원지정(x)) 로 읽힘; 예외 식은 준수 조건을 뒤집은 것",
+   "id": "A5.N1",
+   "src": "L000875.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "⊤",
+   "act": "이행(e,x) ∧ 공공보건의료기관의무(e)",
+   "tgt": "공공보건의료기관의 의무",
+   "tgt_class": "rule",
+   "obj": "공공보건의료기관의무",
+   "obj_class": "rule",
+   "note": "의무 내용은 공공보건의료에 관한 법률 제7조 참조(규칙 판정 결과 반영)",
+   "id": "A7.N1",
+   "src": "L000875.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "국민(y)",
+   "act": "∃ e. 제공(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 공공보건의료(c) ∧ 양질(c)",
+   "tgt": "양질의 공공보건의료",
+   "tgt_class": "act",
+   "obj": "공공보건의료",
+   "obj_class": "act",
+   "note": "제2항 전단 제공 의무, 후단 노력 의무는 별도 슬롯 없이 동일 조문 내 병렬 — 노력 의무는 N3 으로 보충 필요",
+   "id": "A7.N2",
+   "src": "L000875.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 시책수립(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 양성지원촉진(e,c) ∧ 시책추진(e,c) ∧ 행위자(e,x)",
+   "tgt": "시책",
+   "tgt_class": "measure",
+   "obj": "융합의학 전문인력 양성",
+   "obj_class": "act",
+   "note": "정부 = L001444.A66 정의 기호(정부), 행위는 시책 수립·추진 두 동사를 모두 포함",
+   "id": "A7_2.N1",
+   "src": "L000875.A7_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "⊤",
+   "act": "∃ e y. 전문인력양성(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 융합의학전문인력(y)",
+   "tgt": "융합의학 전문인력",
+   "tgt_class": "person",
+   "obj": "융합의학 전문인력 양성",
+   "obj_class": "act",
+   "note": "대학병원은 정의어(L000875.A2), 융합의학은 정의어(L000875.A6.I3_2)",
+   "id": "A7_2.N2",
+   "src": "L000875.A7_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 이사회(b) ∧ 두다(b)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "id": "A9.N1",
+   "src": "L000875.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "정관변경(c)",
+   "act": "심의사항(x,c)",
+   "tgt": "정관 변경에 관한 사항",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A9.N2",
+   "src": "L000875.A9.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "조직사항(c)",
+   "act": "심의사항(x,c)",
+   "tgt": "조직에 관한 사항",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A9.N3",
+   "src": "L000875.A9.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "사업예산결산(c)",
+   "act": "심의사항(x,c)",
+   "tgt": "사업계획 및 예산ㆍ결산",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A9.N4",
+   "src": "L000875.A9.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "재산처분(c)",
+   "act": "심의사항(x,c)",
+   "tgt": "재산의 취득 및 처분",
+   "tgt_class": "money",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A9.N5",
+   "src": "L000875.A9.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "공공보건계획사항(c)",
+   "act": "심의사항(x,c)",
+   "tgt": "공공보건의료계획 수립 및 시행결과",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "「공공보건의료에 관한 법률」 제8조 참조",
+   "id": "A9.N6",
+   "src": "L000875.A9.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "이사회(x)",
+   "cond": "중요사항(c)",
+   "act": "심의사항(x,c)",
+   "tgt": "그 밖의 중요한 사항",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A9.N7",
+   "src": "L000875.A9.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사회(x)",
+   "cond": "⊤",
+   "act": "구성(x,y) ↔ (이사장(y) ∨ 이사(y))",
+   "tgt": "이사장과 이사",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A9.N8",
+   "src": "L000875.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "⊤",
+   "act": "∃ z. 직원(z) ∧ 둠(x,z)",
+   "tgt": "의료 요원과 직원",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "id": "A11.N1",
+   "src": "L000875.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "정관정함(x,y)",
+   "tgt": "의료 요원과 직원의 임면",
+   "tgt_class": "act",
+   "obj": "정관",
+   "obj_class": "rule",
+   "note": "임면 방식을 정관에 위임한 선언 규정",
+   "id": "A11.N2",
+   "src": "L000875.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "사업(i,x)",
+   "act": "∃ e c. 임상교수요원(c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "임상교수요원",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "두다의 주체·목적어 결속 명시",
+   "id": "A11_2.N1",
+   "src": "L000875.A11_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "대학병원(x)",
+   "cond": "⊤",
+   "act": "회계연도적용(x,정부)",
+   "tgt": "사업연도",
+   "tgt_class": "rule",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "법정 기준 선언이며 행위 주체가 없는 선언적 조문",
+   "id": "A15.N1",
+   "src": "L000875.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "대학병원(y) ∧ 정관정함(x,y)",
+   "act": "∃ e. 회계관리(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "대학병원의 회계",
+   "tgt_class": "record",
+   "obj": "회계",
+   "obj_class": "money",
+   "note": "정관으로 정하는 바에 따라 관리한다는 위임 조건부 선언. 정관의 구체 내용은 위임 대상이며 여기서 정하지 않음.",
+   "id": "A16.N1",
+   "src": "L000875.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "대학병원(y)",
+   "act": "감독(x,y)",
+   "tgt": "대학병원",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "id": "A19.N1",
+   "src": "L000875.A19"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "대학병원(y)",
+   "act": "보고서류제출명령(x,y)",
+   "tgt": "보고 또는 서류 제출",
+   "tgt_class": "record",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "명할 수 있다 — 권한(power)",
+   "id": "A19.N2",
+   "src": "L000875.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "대학병원(y)",
+   "act": "∀ r. 민법재단법인규정(r) ∧ ¬ 특별규정(r) → 준용대상(r,y)",
+   "tgt": "민법 재단법인 규정",
+   "tgt_class": "rule",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "mutatis: 준용은 대학병원에 맞게 읽힌다; 예외 규정 외 민법 재단법인 규정 전체를 적용",
+   "id": "A20.N1",
+   "src": "L000875.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "서울대교원(x)",
+   "cond": "∃ b. 사업필요(b) ∧ 대학병원직무(i)",
+   "act": "겸직가능(x,i)",
+   "tgt": "대학병원의 직무",
+   "tgt_class": "record",
+   "obj": "겸직",
+   "obj_class": "body",
+   "note": "조건 사업필요 는 제6조 사업을 가리키며 불확정",
+   "id": "A12.N1",
+   "src": "L000875.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "총장(x)",
+   "cond": "∃ c. 원장(c) ∧ 겸직(y,i)",
+   "act": "∃ e. 허가(e,x,y,i)",
+   "tgt": "교원의 겸직",
+   "tgt_class": "proceeding",
+   "obj": "겸직",
+   "obj_class": "body",
+   "note": "원장의 요청이 선행 조건으로 쓰임",
+   "id": "A12.N2",
+   "src": "L000875.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "사업연도(e) ∧ 세입세출결산서(c)",
+   "act": "∃ e2. 작성(e2,c) ∧ 행위자(e2,x) ∧ 대상(e2,c) ∧ 제출(e2,c) ∧ 다음연도2월말일까지(e2) ∧ 교육부장관(y) ∧ 상대방(e2,y)",
+   "tgt": "세입ㆍ세출결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "note": "사업연도마다 작성하고 다음 연도 2월 말일까지 교육부장관에게 제출 (단일 슬롯 통합)",
+   "id": "A18.N1",
+   "src": "L000875.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "k"
+   ],
+   "subject": "정부(x)",
+   "cond": "필요(k) ∧ 대학병원운영(k) ∧ 국유재산(c) ∧ 대상(k,c)",
+   "act": "∃ e. 무상양여(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 내용(e,k)",
+   "tgt": "국유재산",
+   "tgt_class": "measure",
+   "obj": "국유재산",
+   "obj_class": "measure",
+   "alt": "∃ e. 대부(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 내용(e,k)",
+   "note": "원문 '양여하거나 대부할 수 있다' 는 하나의 허용 규범의 선택지. 상대방 y 는 대학병원으로 원문 '대학병원에'에서 결속",
+   "id": "A13.N1",
+   "src": "L000875.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ x. 원장(x) ∧ 두다(대학병원,x)",
+   "tgt": "원장",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "note": "1명 두는 수량 제약은 표현하지 않음",
+   "id": "A10.N1",
+   "src": "L000875.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "원장(x)",
+   "cond": "대학병원(b)",
+   "act": "대표(x,b)",
+   "tgt": "대학병원",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "id": "A10.N2",
+   "src": "L000875.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "원장(x)",
+   "cond": "대학병원(b)",
+   "act": "총괄(x,b)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "id": "A10.N3",
+   "src": "L000875.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "원장(x)",
+   "cond": "추천받다(b,x) ∧ 제청(c,x)",
+   "act": "임명(대통령,x)",
+   "tgt": "원장",
+   "tgt_class": "body",
+   "obj": "대학병원",
+   "obj_class": "body",
+   "id": "A10.N4",
+   "src": "L000875.A10.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "임기",
+   "tgt_class": "act",
+   "obj": "원장",
+   "obj_class": "body",
+   "note": "임기 3년, 연임은 1회 한정",
+   "id": "A10.N5",
+   "src": "L000875.A10.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "직무수행불능(y) ∧ 원장(y)",
+   "act": "직무대행(x,y)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "원장",
+   "obj_class": "body",
+   "alt": "대통령령위임(x)",
+   "id": "A10.N6",
+   "src": "L000875.A10.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "본인의사반대(y,x)",
+   "act": "¬해임(y,x)",
+   "tgt": "원장",
+   "tgt_class": "body",
+   "obj": "원장",
+   "obj_class": "body",
+   "exempt": "∃ k. 해임사유(k,x) ∧ (법명령정관위반(x,k) ∨ (회계부정(k) ∧ 운영지장(k,x) ∧ (고의(x,k) ∨ (중대(k) ∧ 과실(x,k)))) ∨ 직무수행곤란(x))",
+   "id": "A10.N7",
+   "src": "L000875.A10.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "k"
+   ],
+   "subject": "이사회(b)",
+   "cond": "해임사유(k,x) ∧ 원장(x) ∧ 의결(b,k) ∧ 찬성정수3분의2(b)",
+   "act": "∃ e. 건의(e) ∧ 행위자(e,b) ∧ 대상(e,x)",
+   "tgt": "해임건의",
+   "tgt_class": "act",
+   "obj": "원장",
+   "obj_class": "body",
+   "id": "A10.N8",
+   "src": "L000875.A10.P7"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "과태료(c)",
+   "act": "∃ e. 부과징수(e,x,c)",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "대통령령으로 정하는 바에 따라 — 위임 부분은 delegated 로 분리",
+   "id": "A21.N2",
+   "src": "L000875.A21.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A21.P1",
+   "src": "L000875.A21.P1",
+   "sort": "과태료",
+   "imposer": "교육부장관",
+   "mandatory": true,
+   "subject": "∀ x. 위반한자(x) → ⊤",
+   "trigger": "∀ x i k a. @breach[A5.N1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A11_2.P3",
+   "src": "L000875",
+   "as": "서울대학교의 교원으로 근무한 것",
+   "who": "∀ y. 근무경력(y,x) → 교원근무(y)",
+   "scope": {
+    "uids": [
+     "L000875.A11_2.P1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

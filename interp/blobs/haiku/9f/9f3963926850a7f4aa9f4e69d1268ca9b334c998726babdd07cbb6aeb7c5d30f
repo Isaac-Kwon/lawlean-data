@@ -1,0 +1,760 @@
+{
+ "law": "L002031",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "비영리민간단체",
+   "arity": 1,
+   "kind": "def",
+   "src": "L002031.A2",
+   "gloss": "x 는 영리가 아닌 공익활동을 주된 목적으로 하는 민간단체로서 아래 요건을 갖춘 단체",
+   "params": [
+    "x"
+   ],
+   "def": "민간단체(x) ∧ 공익활동주목적(x) ∧ 불특정수혜(x) ∧ 비이익분배(x) ∧ ¬정당지지주목적(x) ∧ ¬교리전파주목적(x) ∧ 구성원100인이상(x) ∧ 공익활동실적1년이상(x) ∧ (법인(x) ∨ 대표자관리인있음(x))"
+  },
+  {
+   "name": "민간단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2",
+   "gloss": "x 는 민간단체"
+  },
+  {
+   "name": "공익활동주목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2",
+   "gloss": "x 는 영리가 아닌 공익활동을 주된 목적으로 수행한다"
+  },
+  {
+   "name": "불특정수혜",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2.I1",
+   "gloss": "x 의 사업의 직접 수혜자가 불특정 다수이다"
+  },
+  {
+   "name": "비이익분배",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2.I2",
+   "gloss": "x 는 구성원 상호간에 이익분배를 하지 아니한다"
+  },
+  {
+   "name": "정당지지주목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2.I3",
+   "gloss": "x 는 사실상 특정정당 또는 선출직 후보를 지지ㆍ지원 또는 반대하는 것을 주된 목적으로 한다"
+  },
+  {
+   "name": "교리전파주목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2.I3",
+   "gloss": "x 는 특정 종교의 교리전파를 주된 목적으로 설립ㆍ운영된다"
+  },
+  {
+   "name": "구성원100인이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2.I4",
+   "gloss": "x 는 상시 구성원수가 100인 이상이다"
+  },
+  {
+   "name": "공익활동실적1년이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2.I5",
+   "gloss": "x 는 최근 1년 이상 공익활동실적이 있다"
+  },
+  {
+   "name": "대표자관리인있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A2.I6",
+   "gloss": "x 는 법인이 아닌 경우 대표자 또는 관리인이 있다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "등록신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A4.P1",
+   "gloss": "사건 e 로 개체 y 가 등록을 신청한 행위"
+  },
+  {
+   "name": "공익활동주관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A4.P1",
+   "gloss": "x 가 단체 y 의 주된 공익활동을 주관한다"
+  },
+  {
+   "name": "등록신청수리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A4.P1",
+   "gloss": "사건 e 로 등록신청 k 를 수리한다"
+  },
+  {
+   "name": "등록완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A4.P2",
+   "gloss": "x 가 단체 y 를 등록한 상태가 되었다"
+  },
+  {
+   "name": "등록변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A4.P2",
+   "gloss": "x 가 단체 y 의 등록을 변경하였다"
+  },
+  {
+   "name": "게재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A4.P2",
+   "gloss": "사건 e 로 등록 사실을 관보 또는 공보에 게재한다"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "사업보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A9.P1",
+   "gloss": "x 는 사업보고서"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A8",
+   "gloss": "x 는 사업계획서"
+  },
+  {
+   "name": "사업완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A9.P1",
+   "gloss": "x 가 사업 i 를 완료함"
+  },
+  {
+   "name": "사업평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A9.P2",
+   "gloss": "사건 e 는 사업 k 에 대한 평가 실시"
+  },
+  {
+   "name": "평가결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A9.P2",
+   "gloss": "x 는 평가결과"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A9.P2",
+   "gloss": "사건 e 는 내용 c 의 공개(인터넷 홈페이지 등)"
+  },
+  {
+   "name": "사업보고서주요내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A9.P2",
+   "gloss": "c 는 사업보고서의 주요 내용(사업추진실적, 사업성과, 사업비 지출내역 등)"
+  },
+  {
+   "name": "행정안전부령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "행정안전부령",
+   "what": "사업 평가, 사업보고서 및 평가결과의 공개 등에 필요한 사항",
+   "src": "L002031.A9.P3"
+  },
+  {
+   "name": "사업추진실적",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "사업추진실적",
+   "src": "L002031.A9.P2"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "등록비영리민간단체",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L002031.A6.P1",
+   "gloss": "x 는 이 법에 따라 등록한 비영리민간단체"
+  },
+  {
+   "name": "공익사업추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A6.P1",
+   "gloss": "x 가 사건 e 로 공익사업을 추진함"
+  },
+  {
+   "name": "보조금교부신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A8",
+   "gloss": "x 가 보조금을 교부받고자 함 (i 는 보조금 교부의 대상이 되는 사업)"
+  },
+  {
+   "name": "회계연도2월말",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A8",
+   "gloss": "x 는 해당 회계연도의 2월 말일 (제출기한)"
+  },
+  {
+   "name": "제출기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L002031.A8",
+   "gloss": "x 는 행정안전부장관, 시ㆍ도지사 또는 특례시의 장"
+  },
+  {
+   "name": "제출",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L002031.A8",
+   "gloss": "사건 e 에서 x 가 y 에게 사업계획서 c 를 제출함"
+  },
+  {
+   "name": "말소가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A4_2.P1",
+   "gloss": "x 는 등록을 말소할 수 있는 요건(비영리민간단체 요건 미충족)이 갖추어진 등록"
+  },
+  {
+   "name": "말소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A4_2.P1",
+   "gloss": "x 는 등록 말소 처분"
+  },
+  {
+   "name": "청문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A4_2.P3",
+   "gloss": "x 는 행정절차법에 따른 청문"
+  },
+  {
+   "name": "말소하려함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A4_2.P3",
+   "gloss": "x 가 등록 말소를 하려는 상태"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L002031.A4_2.P2",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "고유활동영역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A3",
+   "gloss": "c 는 단체 x 의 고유한 활동영역"
+  },
+  {
+   "name": "공익활동",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A3",
+   "gloss": "e 는 단체 x 가 참여하는 공익활동"
+  },
+  {
+   "name": "창의성전문성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A3",
+   "gloss": "c 는 공익활동 e 에서 발휘되는 창의성과 전문성"
+  },
+  {
+   "name": "적극노력",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "적극 노력하여야 한다",
+   "src": "L002031.A3"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "환수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A12.P1",
+   "gloss": "x 가 개체 i 를 환수한다 (수범자 x 행정기관, 대상 i 보조금)"
+  },
+  {
+   "name": "허위기재부정교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A12.P1",
+   "gloss": "단체 x 가 사업계획서에 허위 사실을 기재하거나 부정한 방법으로 보조금 i 를 교부받았다"
+  },
+  {
+   "name": "용도외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A12.P1",
+   "gloss": "단체 x 가 교부받은 보조금 i 를 사업계획서 기재 용도 외 다른 용도에 사용했다"
+  },
+  {
+   "name": "반환기한경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A12.P2",
+   "gloss": "단체 x 가 보조금 i 를 기한 내에 반환하지 아니했다"
+  },
+  {
+   "name": "강제징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A12.P2",
+   "gloss": "행정기관 x 가 미반환 보조금 i 를 국세강제징수 또는 지방세체납처분의 예에 따라 징수한다"
+  },
+  {
+   "name": "보조금",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000729.A2.I1",
+   "see": "보조금 관리에 관한 법률 L000729.A2.I1",
+   "gloss": "국가 외의 자가 수행하는 사무 또는 사업에 지원되는 금전"
+  },
+  {
+   "name": "행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A12.P1",
+   "gloss": "행정안전부장관, 시ㆍ도지사, 특례시의 장"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L002031.A12.P2",
+   "phrase": "기한내에",
+   "gloss": "반환 기한 내 (사건 a 에서 e 까지)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "감면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002031.A10",
+   "gloss": "e 는 개체 y 에 대한 조세 감면 조치(사건), c 는 그 감면 대상 조세"
+  },
+  {
+   "name": "조세",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002031.A10",
+   "gloss": "x 는 조세 (조세특례제한법 및 기타 조세에 관한 법령상의 조세)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "비영리민간단체(x)",
+   "cond": "지원받고자함(x)",
+   "act": "∃ e. 등록신청(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 공익활동주관(y,x)",
+   "tgt": "등록 신청",
+   "tgt_class": "proceeding",
+   "obj": "비영리민간단체",
+   "obj_class": "body",
+   "note": "상대(수신 기관)는 주된 공익활동을 주관하는 중앙행정기관의 장, 시ㆍ도지사, 특례시의 장 중 하나",
+   "id": "A4.N1",
+   "src": "L002031.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "중앙행정기관의장(x) ∨ 시도지사(x) ∨ 특례시장(x)",
+   "cond": "등록신청수리가능(k,x)",
+   "act": "∃ e. 등록신청수리(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "등록 신청",
+   "tgt_class": "proceeding",
+   "obj": "비영리민간단체",
+   "obj_class": "body",
+   "note": "등록 수리 의무, 수리는 재량 없는 의무로 규정",
+   "id": "A4.N2",
+   "src": "L002031.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "중앙행정기관의장(x) ∨ 시도지사(x) ∨ 특례시장(x)",
+   "cond": "등록완료(x,y)",
+   "act": "∃ e1 e2. 게재(e1) ∧ 행위자(e1,x) ∧ 대상(e1,y) ∧ 통지(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,행정안전부장관) ∧ 대상(e2,y)",
+   "tgt": "등록 사실",
+   "tgt_class": "record",
+   "obj": "비영리민간단체",
+   "obj_class": "body",
+   "id": "A4.N3",
+   "src": "L002031.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "중앙행정기관의장(x) ∨ 시도지사(x) ∨ 특례시장(x)",
+   "cond": "등록변경(x,y)",
+   "act": "⊤",
+   "tgt": "등록 변경",
+   "tgt_class": "record",
+   "obj": "비영리민간단체",
+   "obj_class": "body",
+   "note": "N3 의 게재·통지 의무가 변경 시에도 동일하게 적용됨을 선언",
+   "id": "A4.N4",
+   "src": "L002031.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "등록비영리민간단체(x)",
+   "cond": "사업(i) ∧ 사업완료(x,i) ∧ 사업계획서(s) ∧ 사업계획에따름(s,i)",
+   "act": "∃ d. 사업보고서(d) ∧ 작성(x,d) ∧ 기한내(a,d) ∧ ∃ e. 제출(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ ∃ y. 장(y) ∧ 상대방(e,y)",
+   "tgt": "사업보고서",
+   "tgt_class": "record",
+   "obj": "사업보고서",
+   "obj_class": "record",
+   "note": "기한: 다음 회계연도 1월 31일까지, 기한내 는 시간 불확정이 아닌 확정 기한",
+   "id": "A9.N1",
+   "src": "L002031.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "d",
+    "i"
+   ],
+   "subject": "장(y)",
+   "cond": "사업보고서(d) ∧ 제출받음(y,d) ∧ 사업(i)",
+   "act": "∃ e. 사업평가(e) ∧ 행위자(e,y) ∧ 대상(e,i)",
+   "tgt": "사업",
+   "tgt_class": "proceeding",
+   "obj": "사업보고서",
+   "obj_class": "record",
+   "id": "A9.N2",
+   "src": "L002031.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "i",
+    "e"
+   ],
+   "subject": "장(y)",
+   "cond": "사업(i) ∧ 사업평가(e) ∧ 행위자(e,y) ∧ 대상(e,i)",
+   "act": "∃ f c. 공개(f) ∧ 행위자(f,y) ∧ 내용(f,c) ∧ 사업보고서주요내용(c,i) ∧ 평가결과(c) ∧ 인터넷홈페이지이용(f)",
+   "tgt": "사업보고서 주요 내용과 평가결과",
+   "tgt_class": "record",
+   "obj": "사업보고서",
+   "obj_class": "record",
+   "id": "A9.N3",
+   "src": "L002031.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "e",
+    "y"
+   ],
+   "subject": "등록비영리민간단체(x)",
+   "cond": "공익사업추진(x,i) ∧ 보조금교부신청(x,i)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 사업계획서(c) ∧ 제출기관(y) ∧ 회계연도2월말(e)",
+   "tgt": "사업계획서",
+   "tgt_class": "record",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "사업계획서 기재사항(목적·내용·소요경비·기타)은 원문 열거를 그대로 사업계획서 속성으로 둠; 제출 기한 회계연도2월말은 사건 e 의 시한으로 처리",
+   "id": "A8.N1",
+   "src": "L002031.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "중앙행정기관장(x) ∨ 시도지사(x) ∨ 특례시장(x)",
+   "cond": "등록(r) ∧ 등록됨(r) ∧ ¬ 요건충족(r)",
+   "act": "∃ e. 말소(e) ∧ 행위자(e,x) ∧ 대상(e,r)",
+   "tgt": "등록",
+   "tgt_class": "record",
+   "obj": "등록",
+   "obj_class": "record",
+   "id": "A4_2.N1",
+   "src": "L002031.A4_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "중앙행정기관장(x) ∨ 시도지사(x) ∨ 특례시장(x)",
+   "cond": "등록(r) ∧ 말소(r)",
+   "act": "⊤",
+   "tgt": "말소 사실",
+   "tgt_class": "record",
+   "obj": "등록",
+   "obj_class": "record",
+   "id": "A4_2.N2",
+   "src": "L002031.A4_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "e"
+   ],
+   "subject": "중앙행정기관장(x) ∨ 시도지사(x) ∨ 특례시장(x)",
+   "cond": "등록(r) ∧ 말소(r) ∧ 행위자(e,x) ∧ 대상(e,r)",
+   "act": "∃ g. 게재(g) ∧ 행위자(g,x) ∧ 대상(g,r) ∧ 지체없이(e,g) ∧ ∃ t. 통지(t) ∧ 행위자(t,x) ∧ 상대방(t,행정안전부장관) ∧ 내용(t,r)",
+   "tgt": "말소 사실",
+   "tgt_class": "record",
+   "obj": "등록",
+   "obj_class": "record",
+   "id": "A4_2.N3",
+   "src": "L002031.A4_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "중앙행정기관장(x) ∨ 시도지사(x) ∨ 특례시장(x)",
+   "cond": "등록(r) ∧ 말소하려함(x)",
+   "act": "∃ e. 청문(e) ∧ 행위자(e,x) ∧ 대상(e,r)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "등록",
+   "obj_class": "record",
+   "note": "말소하려함 술어는 말소 의사를 나타내는 원문 조건을 단순화한 것",
+   "id": "A4_2.N4",
+   "src": "L002031.A4_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "u",
+    "c",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "비영리민간단체(u) ∧ 고유활동영역(c,u)",
+   "act": "존중(x,c) ∧ ∃ e. 공익활동(e,u) ∧ 창의성전문성(c,e) ∧ 적극노력(x)",
+   "tgt": "비영리민간단체 고유 활동영역",
+   "tgt_class": "act",
+   "obj": "비영리민간단체",
+   "obj_class": "body",
+   "note": "원문은 존중·발휘·참여 노력을 한 문장으로 묶음. 법적 주체는 국가 또는 지방자치단체, 위의 세 절을 하나의 의무 규범으로 옮김.",
+   "id": "A3.N1",
+   "src": "L002031.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "행정기관(x)",
+   "cond": "보조금(i) ∧ 허위기재부정교부(x,i)",
+   "act": "∃ e. 환수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "양태는 환수한다(선언). 주체가 단체인 것이 아니라 단체에 대한 환수 권한이므로 정확한 kind 는 power 로도 볼 수 있음",
+   "id": "A12.N1",
+   "src": "L002031.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "행정기관(x)",
+   "cond": "보조금(i) ∧ 용도외사용(x,i)",
+   "act": "∃ e. 환수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "'또한 같다'는 N1 의 효과(환수)를 용도 외 사용 경우로 확장하는 준용 관계",
+   "id": "A12.N2",
+   "src": "L002031.A12.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "행정기관(x)",
+   "cond": "보조금(i) ∧ 환수(a) ∧ 행위자(a,x) ∧ 대상(a,i) ∧ ∃ b. 비영리민간단체(b) ∧ 반환기한경과(b,i)",
+   "act": "∃ e. 강제징수(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "미반환 보조금",
+   "tgt_class": "money",
+   "obj": "보조금",
+   "obj_class": "money",
+   "note": "조건의 단체 b 는 반환 의무자이며 x 와 같은 개체가 아님 — 결속 관계 명시 필요",
+   "id": "A12.N3",
+   "src": "L002031.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "기관(x)",
+   "cond": "등록비영리민간단체(y)",
+   "act": "∃ e. 감면(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 조세(c)",
+   "tgt": "조세",
+   "tgt_class": "money",
+   "obj": "조세",
+   "obj_class": "money",
+   "note": "수범자 x 는 원문에 명시되지 않아 기관으로 가정함. 감면 근거는 조세특례제한법 및 기타 조세에 관한 법령",
+   "id": "A10.N1",
+   "src": "L002031.A10"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

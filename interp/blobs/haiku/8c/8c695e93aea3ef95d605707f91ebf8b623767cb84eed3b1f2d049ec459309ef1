@@ -1,0 +1,2882 @@
+{
+ "law": "L001118",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "상속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A997",
+   "gloss": "x 는 상속 (사망으로 개시)"
+  },
+  {
+   "name": "상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A1000",
+   "gloss": "x 는 상속 y 의 상속인"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "상고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A422",
+   "gloss": "x 는 상고"
+  },
+  {
+   "name": "재심",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A451",
+   "gloss": "x 는 재심"
+  },
+  {
+   "name": "비상상고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A441",
+   "gloss": "x 는 비상상고"
+  },
+  {
+   "name": "보상청구가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A2",
+   "gloss": "x 는 이 법 제2조에 따라 보상을 청구할 수 있는 자"
+  },
+  {
+   "name": "청구하지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A3.P1",
+   "gloss": "x 가 보상 청구를 하지 아니한 상태(사건 e 기준이 아니라 상태 술어)"
+  },
+  {
+   "name": "보상청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A3.P1",
+   "gloss": "x 가 보상을 청구하는 사건 e 의 주체/목적 관계 (상속인에 의한 청구)"
+  },
+  {
+   "name": "사망시무죄간주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A3.P2",
+   "gloss": "x 에 대하여 재심 또는 비상상고에서 무죄재판이 있었던 경우 그 무죄재판 효과가 사망한 때로 간주되는 대상"
+  },
+  {
+   "name": "무죄재판확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A8",
+   "gloss": "c 는 무죄재판이 확정된 사실"
+  },
+  {
+   "name": "확정사실인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A8",
+   "gloss": "a 는 사건 c 의 확정 사실을 안 사건"
+  },
+  {
+   "name": "청구기간내",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001118.A8",
+   "phrase": "보상청구는 무죄재판이 확정된 사실을 안 날부터 3년, 무죄재판이 확정된 때부터 5년 이내에",
+   "gloss": "사건 e 가 확정 사실 인지 시점 a 와 확정 시점 로부터 기간 내에 이루어짐"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소기각",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A327",
+   "gloss": "x 는 공소기각의 판결·결정"
+  },
+  {
+   "name": "구금보상청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A26.P1",
+   "gloss": "x 는 구금에 대한 보상의 청구(권리)"
+  },
+  {
+   "name": "면소공소기각확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A26.P1.I1",
+   "gloss": "x 는 면소 또는 공소기각의 재판이 확정된 사건"
+  },
+  {
+   "name": "무죄재판현저사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001118.A26.P1.I1",
+   "phrase": "무죄재판을 받을 만한 현저한 사유가 있었을 경우"
+  },
+  {
+   "name": "치료감호기각확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A26.P1.I2",
+   "gloss": "x 는 치료감호사건이 범죄 불성립 또는 증명 없음으로 청구기각 확정된 사건"
+  },
+  {
+   "name": "재심형초과집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A26.P1.I3",
+   "gloss": "x 는 재심 선고형을 초과하여 집행된 구금"
+  },
+  {
+   "name": "구금일수간주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A26.P1",
+   "gloss": "c 는 구금일수로 간주되는 일수 k"
+  },
+  {
+   "name": "재량기각",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A26.P3",
+   "gloss": "x 는 법원 재량으로 청구 y 의 전부 또는 일부를 기각할 수 있는 권한"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "무죄재판등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A1",
+   "gloss": "x 는 형사소송 절차에서 무죄재판 등을 받은 자"
+  },
+  {
+   "name": "형사보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A1",
+   "gloss": "x 에 대한 형사보상(정당한 보상)"
+  },
+  {
+   "name": "명예회복",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A1",
+   "gloss": "x 에 대한 실질적 명예회복"
+  },
+  {
+   "name": "목적달성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A1",
+   "gloss": "이 법의 목적이 달성됨"
+  },
+  {
+   "name": "재량기각가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A4",
+   "gloss": "x 는 법원, c 는 보상청구 중 기각할 수 있는 부분 (재량에 따른 기각 권한)"
+  },
+  {
+   "name": "제외사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A4",
+   "gloss": "c 는 사유, i 는 보상청구의 원인이 되는 사건 — 제4조 각 호의 사유가 성립함"
+  },
+  {
+   "name": "무죄재판",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A4",
+   "gloss": "c 는 재판, y 는 그 재판을 받은 자"
+  },
+  {
+   "name": "재량사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A4",
+   "gloss": "c 는 제외사유 c 에 해당하는 사실 — 재량기각의 조건 (세부 요건은 각 호 참조)"
+  },
+  {
+   "name": "재량재판",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A4",
+   "gloss": "c 는 재판, i 는 그 재판이 종결시킨 형사사건 (1개 재판이 여러 부분을 다룬 경우 포함)"
+  },
+  {
+   "name": "무죄재판법원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A7",
+   "gloss": "법원 b 가 재판 r 을 한 법원이다"
+  },
+  {
+   "name": "보상청구대상법원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A7",
+   "gloss": "법원 b 에 대하여 보상청구 c 를 하는 관계"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "재판서등본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A9.P1",
+   "gloss": "x 는 재판서의 등본"
+  },
+  {
+   "name": "확정증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A9.P1",
+   "gloss": "x 는 그 재판의 확정증명서"
+  },
+  {
+   "name": "보상청구서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A9.P1",
+   "gloss": "x 는 보상청구서"
+  },
+  {
+   "name": "첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A9.P1",
+   "gloss": "사건 e 로 문서 y 가 보상청구서 x 에 첨부됨"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A9.P1",
+   "gloss": "사건 e 로 문서 y 가 법원에 제출됨"
+  },
+  {
+   "name": "기재사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A9.P2",
+   "gloss": "x 는 보상청구서에 적어야 할 사항 y"
+  },
+  {
+   "name": "등록기준지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A9.P2.I1",
+   "gloss": "x 는 사람 y 의 등록기준지"
+  },
+  {
+   "name": "성명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A9.P2.I1",
+   "gloss": "x 는 사람 y 의 성명"
+  },
+  {
+   "name": "생년월일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A9.P2.I1",
+   "gloss": "x 는 사람 y 의 생년월일"
+  },
+  {
+   "name": "청구원인사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A9.P2.I2",
+   "gloss": "x 는 청구 y 의 원인이 된 사실"
+  },
+  {
+   "name": "청구액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A9.P2.I2",
+   "gloss": "x 는 청구 y 의 청구액"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "상속인보상청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A10",
+   "gloss": "x 는 보상을 청구하는 상속인이다"
+  },
+  {
+   "name": "소명자료제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A10",
+   "gloss": "x 가 사건 e 에서 본인과 같은 순위 상속인 유무를 소명할 수 있는 자료를 제출했다"
+  },
+  {
+   "name": "동순위상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A10",
+   "gloss": "y 는 본인 x 와 같은 순위의 상속인이다"
+  },
+  {
+   "name": "같은순위상속인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A11.P1",
+   "gloss": "x 는 보상청구 자격이 있는 같은 순위의 상속인"
+  },
+  {
+   "name": "공동청구인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A11.P2",
+   "gloss": "y 는 청구 e 의 공동청구인으로서 절차에 참가"
+  },
+  {
+   "name": "다른같은순위상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A11.P3",
+   "gloss": "y 는 x 외의 같은 순위 상속인으로 청구 가능한 자"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "청구취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A12.P1",
+   "gloss": "x 가 사건 e 로 보상청구를 취소함"
+  },
+  {
+   "name": "동의",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001118.A12.P1",
+   "gloss": "y 가 사건 e 의 청구취소에 동의함 (x 는 행위자)"
+  },
+  {
+   "name": "보상청구권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A12.P2",
+   "gloss": "x 는 보상청구권자"
+  },
+  {
+   "name": "재청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A12.P2",
+   "gloss": "x 가 사건 e 로 보상을 다시 청구함"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "대리인을통한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A13",
+   "gloss": "x 를 대리인 y 를 통하여 할 수 있는 청구"
+  },
+  {
+   "name": "송달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A174",
+   "gloss": "x 는 송달"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "합의부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 합의부"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "보상결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A14.P3",
+   "gloss": "x 는 법원 y 가 한 보상결정"
+  },
+  {
+   "name": "정본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A14.P4",
+   "gloss": "x 는 결정의 정본"
+  },
+  {
+   "name": "합의부재판",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A14.P1",
+   "gloss": "사건 e 는 법원 합의부가 한 재판"
+  },
+  {
+   "name": "의견청취",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001118.A14.P2",
+   "gloss": "사건 e 는 법원 x 가 검사·청구인 y 의 의견을 들은 것"
+  },
+  {
+   "name": "시한내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "6개월 이내",
+   "src": "L001118.A14.P3",
+   "gloss": "사건 a 는 보상청구 접수 후 6개월 이내"
+  },
+  {
+   "name": "직권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법원의 직권 (당사자의 신청 없이)"
+  },
+  {
+   "name": "보상청구원인사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A15",
+   "gloss": "x 는 보상청구의 원인이 된 사실 (구금일수 또는 형 집행의 내용)"
+  },
+  {
+   "name": "구금일수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A15",
+   "gloss": "x 는 구금일수"
+  },
+  {
+   "name": "형집행내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A15",
+   "gloss": "x 는 형 집행의 내용"
+  },
+  {
+   "name": "청구원인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A15",
+   "gloss": "x 는 보상청구의 원인"
+  },
+  {
+   "name": "사실조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A15",
+   "gloss": "사건 e 는 개체 y 에 대한 조사이다"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "각하결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A16",
+   "gloss": "c 는 사건 e 에서 청구 x 를 각하하는 결정"
+  },
+  {
+   "name": "절차하자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A16",
+   "gloss": "x 의 청구 절차가 법령이 정한 방식을 위반하고 보정할 수 없음"
+  },
+  {
+   "name": "보정불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A16",
+   "gloss": "x 는 보정할 수 없는 상태"
+  },
+  {
+   "name": "보정명령불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A16",
+   "gloss": "청구인 x 가 법원의 보정명령 i 에 따르지 아니함"
+  },
+  {
+   "name": "기간도과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A16",
+   "gloss": "청구 x 가 제8조 보상청구기간이 지난 후에 청구됨"
+  },
+  {
+   "name": "이유있음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001118.A17",
+   "phrase": "이유 있을 때"
+  },
+  {
+   "name": "이유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001118.A17",
+   "phrase": "이유 없을 때"
+  },
+  {
+   "name": "청구기각결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A17",
+   "gloss": "x 는 청구기각의 결정"
+  },
+  {
+   "name": "같은순위공동결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A18",
+   "gloss": "사건 e 는 같은 순위 상속인 x 모두에게 미치는 결정 효과"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "보상금지급청구제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A21_2.P1",
+   "gloss": "c 는 개체 x 가 공소청 주체에게 보상금 지급청구서를 제출한 사건"
+  },
+  {
+   "name": "보상금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A21_2.P1",
+   "gloss": "x 는 보상금"
+  },
+  {
+   "name": "지급기한내지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A21_2.P1",
+   "gloss": "사건 e 가 청구에 대한 보상금 지급으로서 제출일로부터 3개월 이내에 이루어진 지급"
+  },
+  {
+   "name": "지급기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A21_2.P1",
+   "gloss": "x 에 대한 보상금 지급 기한 (제출일 기준 3개월)"
+  },
+  {
+   "name": "미지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A21_2.P2",
+   "gloss": "x 에 대한 보상금이 제1항 기한까지 지급되지 아니한 상태"
+  },
+  {
+   "name": "지연일수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A21_2.P2",
+   "gloss": "d 는 보상금 x 의 기한 다음 날부터 지급일까지의 지연 일수"
+  },
+  {
+   "name": "법정이율",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001706.A379",
+   "gloss": "민법 제379조의 법정이율 (연 5푼)"
+  },
+  {
+   "name": "지연이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A21_2.P2",
+   "gloss": "c 는 보상금 x 에 대하여 지연 일수와 법정이율에 따라 산정된 지연이자"
+  },
+  {
+   "name": "제출일기준",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A21_2.P1",
+   "gloss": "사건 e 의 날짜 기준이 청구서 제출일임을 나타내는 관계"
+  },
+  {
+   "name": "보상금수급자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A22",
+   "gloss": "x 는 보상금을 받을 수 있는 자"
+  },
+  {
+   "name": "여러명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A22",
+   "gloss": "보상금을 받을 수 있는 자가 여러 명인 경우"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A22",
+   "gloss": "e 는 x 에게 보상금을 지급하는 사건"
+  },
+  {
+   "name": "효력발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A22",
+   "gloss": "e 의 효력이 모든 수급자에게 발생함"
+  },
+  {
+   "name": "보상청구권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A23",
+   "gloss": "x 는 형사보상 청구권(보상청구권)이다"
+  },
+  {
+   "name": "보상금지급청구권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A23",
+   "gloss": "x 는 보상금 지급청구권이다"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A23",
+   "gloss": "행위자 x 가 권리 y 를 양도하는 행위"
+  },
+  {
+   "name": "압류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A23",
+   "gloss": "행위자 x 가 권리 y 를 압류하는 행위"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A25",
+   "gloss": "x 는 확정된 재판 결정"
+  },
+  {
+   "name": "보상결정요지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A25",
+   "gloss": "x 는 보상결정의 요지"
+  },
+  {
+   "name": "관보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A25",
+   "gloss": "x 는 관보 게재 매체"
+  },
+  {
+   "name": "일간신문",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A25",
+   "gloss": "x 는 일간신문 게재 매체"
+  },
+  {
+   "name": "신청인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A25",
+   "gloss": "x 는 공시를 신청한 보상결정 수령자"
+  },
+  {
+   "name": "보상청구기각결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A25",
+   "gloss": "x 는 제6조제2항 전단 이유로 보상청구를 기각하는 결정"
+  },
+  {
+   "name": "공시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A25",
+   "gloss": "e 는 사건 k 의 요지를 매체 c 에 공시하는 행위"
+  },
+  {
+   "name": "게재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A25",
+   "gloss": "e 는 결정 k 의 요지를 관보에 게재하는 행위"
+  },
+  {
+   "name": "2주일내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "2주일 내에",
+   "src": "L001118.A25",
+   "gloss": "a 는 e 를 2주일 내에 한다"
+  },
+  {
+   "name": "신청일30일내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "신청일부터 30일 이내에",
+   "src": "L001118.A25",
+   "gloss": "a 는 e 를 신청일부터 30일 이내에 한다"
+  },
+  {
+   "name": "보상금액",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L001118.A6",
+   "gloss": "x 의 금액 (원)"
+  },
+  {
+   "name": "소명자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A31.P2",
+   "gloss": "x 는 소명을 위하여 제출되는 자료"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "무죄재판서게재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A32.P1",
+   "gloss": "x 는 확정된 무죄재판서를 법무부 인터넷 홈페이지에 게재한 행위"
+  },
+  {
+   "name": "청구인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A30",
+   "gloss": "y 는 사건 i 의 무죄재판서 게재를 청구한 피고인(청구인)"
+  },
+  {
+   "name": "무죄재판사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A30",
+   "gloss": "i 는 무죄재판을 받아 확정된 사건"
+  },
+  {
+   "name": "서면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A33.P1",
+   "gloss": "e 는 서면으로 이루어진 통지 사건"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001118.A33.P1",
+   "phrase": "지체 없이",
+   "gloss": "a 에서 e 까지 지체 없이 이루어짐"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A33.P1",
+   "gloss": "e 는 청구인에게 사실을 알리는 통지 사건"
+  },
+  {
+   "name": "대통령령세부사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001118.A33.P2",
+   "instrument": "대통령령",
+   "what": "청구에 따른 집행절차 등에 관한 세부사항"
+  },
+  {
+   "name": "피고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소송 y 의 피고"
+  },
+  {
+   "name": "피고인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A15",
+   "gloss": "x 는 사건 y 의 피고인"
+  },
+  {
+   "name": "재판서게재청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A34.P1",
+   "gloss": "c 는 사건 k 의 확정 재판서 게재 청구"
+  },
+  {
+   "name": "확정사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A34.P1",
+   "gloss": "k 는 확정된 사건"
+  },
+  {
+   "name": "재판서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A34.P1",
+   "gloss": "d 는 재판서"
+  },
+  {
+   "name": "무죄재판서게재청구규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A34.P2",
+   "gloss": "r 은 무죄재판사건 피고인의 무죄재판서 게재 청구에 관한 규정"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "사형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 사형"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "과료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 과료"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "추징",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A48",
+   "gloss": "x 는 몰수할 수 없을 때의 추징"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "구금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A5",
+   "gloss": "x 는 구금 (구금에 대한 보상의 원인)"
+  },
+  {
+   "name": "보상청구원인발생연도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P1",
+   "gloss": "y 는 보상청구의 원인이 발생한 연도"
+  },
+  {
+   "name": "일급최저임금",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001118.A5.P1",
+   "see": "최저임금법",
+   "gloss": "m 은 연도 y 의 최저임금법에 따른 일급 최저임금액"
+  },
+  {
+   "name": "보상금상한비율",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001118.A5.P1",
+   "instrument": "대통령령",
+   "what": "1일당 보상금의 상한 금액 비율",
+   "gloss": "대통령령으로 정하는 금액 이하의 비율"
+  },
+  {
+   "name": "보상산정고려사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P2",
+   "gloss": "c 는 법원이 보상금액 산정 시 고려해야 할 사항 s"
+  },
+  {
+   "name": "구금기간장단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P2.I1",
+   "gloss": "c 의 구금 종류 및 기간의 장단"
+  },
+  {
+   "name": "재산상손실정신적고통",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P2.I2",
+   "gloss": "c 는 구금기간 중 재산상 손실·이익 상실·정신적 고통·신체 손상"
+  },
+  {
+   "name": "수사기관고의과실",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001118.A5.P2.I3",
+   "gloss": "기관 g 의 고의 또는 과실 유무 (사건 c)"
+  },
+  {
+   "name": "무죄재판실질사정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P2.I4",
+   "gloss": "c 는 무죄재판의 실질적 이유가 된 사정"
+  },
+  {
+   "name": "보상산정관련사정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P2.I5",
+   "gloss": "c 는 보상금액 산정과 관련되는 기타 사정"
+  },
+  {
+   "name": "사형집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A5.P3",
+   "gloss": "x 는 사형 집행"
+  },
+  {
+   "name": "집행전구금보상금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P3",
+   "gloss": "m 은 사형 집행 전 구금에 대한 보상금"
+  },
+  {
+   "name": "추가보상금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P3",
+   "gloss": "m 은 3천만원 이내에서 법원이 인정하는 추가 금액"
+  },
+  {
+   "name": "사망재산손실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P3",
+   "gloss": "l 은 본인 사망으로 인한 재산상 손실액 (증명됨)"
+  },
+  {
+   "name": "벌금과료집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A5.P4",
+   "gloss": "x 는 벌금 또는 과료 집행"
+  },
+  {
+   "name": "징수금액",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P4",
+   "gloss": "m 은 이미 징수한 벌금·과료 금액"
+  },
+  {
+   "name": "법정이율이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P4",
+   "gloss": "이자 m 은 징수금 c 에 민법 제379조 법정이율을 적용한 금액"
+  },
+  {
+   "name": "노역장유치집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A5.P5",
+   "gloss": "x 는 노역장유치 집행"
+  },
+  {
+   "name": "몰수집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A5.P6",
+   "gloss": "x 는 몰수 집행"
+  },
+  {
+   "name": "몰수물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A5.P6",
+   "gloss": "x 는 몰수물"
+  },
+  {
+   "name": "처분완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A5.P6",
+   "gloss": "x 는 이미 처분된 몰수물"
+  },
+  {
+   "name": "시가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P6",
+   "gloss": "v 는 보상결정 시점의 몰수물 시가"
+  },
+  {
+   "name": "추징금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A5.P7",
+   "gloss": "m 은 추징금 액수"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "증거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A288",
+   "gloss": "x 는 증거"
+  },
+  {
+   "name": "자백",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A288",
+   "gloss": "x 는 상대방 주장 사실에 대한 자백 (형사소송법의 자백과 같은 기호, 효과는 법률마다)"
+  },
+  {
+   "name": "사법경찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관"
+  },
+  {
+   "name": "피의자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A200",
+   "gloss": "x 는 사건 y 의 피의자"
+  },
+  {
+   "name": "불기소처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A258",
+   "gloss": "x 는 불기소처분"
+  },
+  {
+   "name": "피의자구금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A27.P1",
+   "gloss": "x 는 피의자로서 구금되었던 자"
+  },
+  {
+   "name": "불기소처분받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A27.P1",
+   "gloss": "x 가 사건 y 에 관하여 검사로부터 불기소처분을 받음"
+  },
+  {
+   "name": "불송치결정받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A27.P1",
+   "gloss": "x 가 사건 y 에 관하여 사법경찰관으로부터 불송치결정을 받음"
+  },
+  {
+   "name": "보상사유있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A27.P1",
+   "gloss": "구금 이후 불기소·불송치의 사유가 있음"
+  },
+  {
+   "name": "종국적처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A27.P1",
+   "gloss": "처분이 종국적인 것"
+  },
+  {
+   "name": "형사소송247조처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A27.P1",
+   "gloss": "형사소송법 제247조에 따른 처분"
+  },
+  {
+   "name": "거짓자백",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A27.P2.I1",
+   "gloss": "x 가 수사 또는 재판을 그르칠 목적으로 사건 y 에 관하여 거짓 자백을 함"
+  },
+  {
+   "name": "유죄증거조작",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A27.P2.I1",
+   "gloss": "x 가 다른 유죄의 증거를 만듦"
+  },
+  {
+   "name": "구금인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A27.P2.I1",
+   "gloss": "x 가 y 의 구금으로 인정됨"
+  },
+  {
+   "name": "구금중수사범죄성립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A27.P2.I2",
+   "gloss": "구금기간 중 사실 y 에 관하여 수사가 이루어지고 범죄가 성립함"
+  },
+  {
+   "name": "사회질서위배",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "선량한 풍속이나 그 밖에 사회질서에 위배된다고 인정할 특별한 사정",
+   "src": "L001118.A27.P2.I3"
+  },
+  {
+   "name": "심의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A27.P3",
+   "gloss": "x 는 피의자보상심의회"
+  },
+  {
+   "name": "지방공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A27.P3",
+   "gloss": "x 는 지방공소청"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A27.P4",
+   "gloss": "법무부장관이 심의회를 지휘·감독함"
+  },
+  {
+   "name": "심의회운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "심의회의 관할·구성·운영, 그 밖에 필요한 사항"
+  },
+  {
+   "name": "군사법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A110",
+   "gloss": "x 는 군사법원"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A29.P1",
+   "gloss": "x 는 y 에 관한 이 장의 규정을 준용받는 대상"
+  },
+  {
+   "name": "무죄확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A29.P1",
+   "gloss": "x 는 무죄재판을 받아 확정된 사건의 피고인"
+  },
+  {
+   "name": "특별규정있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A29.P1",
+   "gloss": "이 장에 피의자보상에 관한 특별한 규정이 있음"
+  },
+  {
+   "name": "성질반함",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001118.A29.P1",
+   "phrase": "그 성질에 반하지 아니하는 범위",
+   "gloss": "준용이 그 성질에 반하지 않는 범위 (불확정)"
+  },
+  {
+   "name": "군사법원무죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A29.P2.I1",
+   "gloss": "x 는 군사법원에서 무죄재판을 받아 확정된 자"
+  },
+  {
+   "name": "군사법원재판",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A29.P2.I2",
+   "gloss": "x 는 군사법원에서 제26조제1항 각 호의 재판을 받은 자 (y 는 그 재판)"
+  },
+  {
+   "name": "군검찰공소불제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A29.P2.I3",
+   "gloss": "x 는 군검사로부터 공소를 제기하지 아니하는 처분을 받은 자"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "피의자보상청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A28.P1",
+   "gloss": "x 가 사건 e 로 피의자보상을 청구함"
+  },
+  {
+   "name": "피의자보상청구자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A28.P1",
+   "gloss": "x 는 피의자보상을 청구하려는 자"
+  },
+  {
+   "name": "불송치결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A28.P1",
+   "gloss": "x 는 사법경찰관의 불송치결정"
+  },
+  {
+   "name": "사실증명서류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A28.P2",
+   "gloss": "c 는 사건 y 의 불기소처분 또는 불송치결정을 받은 사실을 증명하는 서류"
+  },
+  {
+   "name": "고지또는통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A28.P3",
+   "gloss": "사건 e 로 y 가 불기소처분 또는 불송치결정의 고지 또는 통지를 받음"
+  },
+  {
+   "name": "행정심판청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A28.P4",
+   "gloss": "x 가 심의회 결정에 대해 행정심판을 청구함 (행정심판법)"
+  },
+  {
+   "name": "행정소송제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A28.P4",
+   "gloss": "x 가 심의회 결정에 대해 행정소송을 제기함 (행정소송법)"
+  },
+  {
+   "name": "심의회결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A28.P4",
+   "gloss": "x 는 심의회의 보상결정"
+  },
+  {
+   "name": "보상결정송달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A28.P5",
+   "gloss": "사건 e 로 심의회 보상결정이 x 에게 송달됨"
+  },
+  {
+   "name": "보상금지급청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A28.P5",
+   "gloss": "x 가 사건 e 로 보상금 지급을 청구함"
+  },
+  {
+   "name": "권리상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A28.P5",
+   "gloss": "x 가 보상금 지급청구권을 상실함"
+  },
+  {
+   "name": "이내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "3년 이내 / 2년 이내",
+   "src": "L001118.A28.P3"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "청구접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A32.P1",
+   "gloss": "사건 e 는 청구 c 를 받음"
+  },
+  {
+   "name": "무죄재판서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A30",
+   "gloss": "x 는 무죄재판서"
+  },
+  {
+   "name": "송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A32.P1",
+   "gloss": "사건 e 로 확정재판기록 c 가 지방공소청에 송부됨"
+  },
+  {
+   "name": "삭제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A32.P2",
+   "gloss": "사건 e 로 무죄재판서 중 일부 c 가 삭제됨"
+  },
+  {
+   "name": "삭제원함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A32.P2.I1",
+   "gloss": "청구인 y 가 일부 내용 삭제를 명시적으로 원함"
+  },
+  {
+   "name": "공개우려",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001118.A32.P2.I2",
+   "phrase": "명예나 사생활의 비밀 또는 생명ㆍ신체의 안전이나 생활의 평온을 현저히 해칠 우려가 있는 경우"
+  },
+  {
+   "name": "의사확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A32.P3",
+   "gloss": "사건 e 로 청구인 y 의 의사를 서면으로 확인함"
+  },
+  {
+   "name": "의사확인불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A32.P3",
+   "gloss": "소재불명 등으로 청구인의 의사를 확인할 수 없음"
+  },
+  {
+   "name": "가족대신",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A32.P3",
+   "gloss": "사건 e 로 가족 y 의 서면 의사확인이 청구인 의사확인을 대신함"
+  },
+  {
+   "name": "게재기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A32.P4",
+   "gloss": "x 는 무죄재판서 게재기간"
+  },
+  {
+   "name": "게재기간길이",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A32.P4",
+   "gloss": "게재기간 x 의 길이가 y 년임 (y 는 기간 수량)"
+  },
+  {
+   "name": "무죄재판서게재청구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001118.A30",
+   "gloss": "x 가 사건 k 의 무죄재판서 게재를 기관 c 에 청구함"
+  },
+  {
+   "name": "무죄재판서제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A30",
+   "gloss": "x 는 무죄재판사건 k 의 무죄재판서를 게재 대상으로 하는 자"
+  },
+  {
+   "name": "준용대상규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A35",
+   "gloss": "x 는 이 장의 규정 중 준용되는 규정"
+  },
+  {
+   "name": "군사법원무죄확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001118.A35.I1",
+   "gloss": "x 는 군사법원에서 무죄재판을 받아 확정된 자"
+  },
+  {
+   "name": "군사법원재판대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001118.A35.I2",
+   "gloss": "x 는 군사법원에서 y 재판(제26조제1항 각 호)을 받은 자"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "상속인(x,y)",
+   "cond": "사망(y) ∧ 보상청구가능(y) ∧ ¬∃ e0. 청구(e0) ∧ 행위자(e0,y) ∧ 대상(e0,y)",
+   "act": "∃ e. 청구(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "보상 청구",
+   "tgt_class": "proceeding",
+   "obj": "보상청구",
+   "obj_class": "right",
+   "note": "x 가 y 의 상속인이라는 관계는 조건에 명시되지 않아 상속인(x,y) 로 묶었다. 상속 관계 자체는 L001118 외부 정의(상속인) 로 보완 필요.",
+   "id": "A3.N1",
+   "src": "L001118.A3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "a",
+    "e"
+   ],
+   "subject": "보상청구(x)",
+   "cond": "무죄재판확정(c) ∧ 확정사실인지(a,c)",
+   "act": "∃ e. 청구(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 청구기간내(e,a)",
+   "tgt": "보상청구",
+   "tgt_class": "proceeding",
+   "obj": "형사보상청구",
+   "obj_class": "proceeding",
+   "note": "기간 3년·5년 중 먼저 도래하는 것 기준이라는 해석은 원문에 없음; 문언상 두 기한 모두 충족해야 하는지 판단 불명확",
+   "id": "A8.N1",
+   "src": "L001118.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "국가(x)",
+   "cond": "(면소공소기각확정(k) ∧ 무죄재판현저사유(k)) ∨ (치료감호기각확정(k)) ∨ (재심형초과집행(k))",
+   "act": "구금보상청구(k)",
+   "tgt": "구금에 대한 보상 청구",
+   "tgt_class": "right",
+   "obj": "구금에 대한 보상",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "구금 보상청구권은 피청구인인 국가에 대하여 발생",
+   "id": "A26.N1",
+   "src": "L001118.A26.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법원(x)",
+   "cond": "재심형초과집행(y)",
+   "act": "재량기각(x,y)",
+   "tgt": "보상청구의 전부 또는 일부",
+   "tgt_class": "proceeding",
+   "obj": "구금에 대한 보상",
+   "obj_class": "money",
+   "note": "제1항제3호 보상청구에 한함",
+   "id": "A26.N4",
+   "src": "L001118.A26.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "무죄재판등(x)",
+   "act": "형사보상(x) ∧ 명예회복(x)",
+   "tgt": "정당한 보상과 실질적 명예회복",
+   "tgt_class": "right",
+   "obj": "형사보상 및 명예회복",
+   "obj_class": "right",
+   "note": "목적 선언: 법은 방법과 절차를 규정함으로써 이 목적에 이바지함",
+   "id": "A1.N1",
+   "src": "L001118.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "법원(x)",
+   "cond": "재량사유(c,i)",
+   "act": "재량기각가능(x,c)",
+   "tgt": "보상청구의 전부 또는 일부",
+   "tgt_class": "right",
+   "obj": "보상청구",
+   "obj_class": "right",
+   "note": "재량사유는 각 호의 사유 중 하나에 해당하는 경우의 포괄 술어. 개별 호 조건은 vocab 상 세부 술어로 분해 필요하나 이 슬롯은 권한 자체만 기계화",
+   "id": "A4.N1",
+   "src": "L001118.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "b"
+   ],
+   "subject": "보상청구(x)",
+   "cond": "무죄재판(r) ∧ 무죄재판법원(b,r)",
+   "act": "∃ e. 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,r)",
+   "tgt": "보상청구",
+   "tgt_class": "proceeding",
+   "obj": "보상청구",
+   "obj_class": "proceeding",
+   "note": "보상청구의 상대방은 무죄재판을 한 법원이다. 청구의 제기 행위를 사건 e 로 표현",
+   "id": "A7.N1",
+   "src": "L001118.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "r",
+    "d",
+    "e"
+   ],
+   "subject": "청구자(x)",
+   "cond": "보상청구(e,x) ∧ 재판서등본(r) ∧ 확정증명서(d)",
+   "act": "∃ b. 보상청구서(b) ∧ ∃ e2. 첨부(e2,r) ∧ 첨부(e2,d) ∧ 대상(e2,b) ∧ ∃ e3. 제출(e3,b) ∧ 행위자(e3,x) ∧ 상대방(e3,법원)",
+   "tgt": "확정증명서",
+   "tgt_class": "record",
+   "obj": "보상청구서",
+   "obj_class": "record",
+   "note": "재판서등본 r 과 확정증명서 d 를 모두 첨부",
+   "id": "A9.N1",
+   "src": "L001118.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "i"
+   ],
+   "subject": "청구자(x)",
+   "cond": "보상청구서(b) ∧ 기재사항(b,i)",
+   "act": "∃ p. 등록기준지(i,p) ∨ 주소(i,p) ∨ 성명(i,p) ∨ 생년월일(i,p)",
+   "tgt": "청구자 인적사항",
+   "tgt_class": "record",
+   "obj": "보상청구서",
+   "obj_class": "record",
+   "id": "A9.N2",
+   "src": "L001118.A9.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "i"
+   ],
+   "subject": "청구자(x)",
+   "cond": "보상청구서(b) ∧ 기재사항(b,i)",
+   "act": "청구원인사실(i,b) ∨ 청구액(i,b)",
+   "tgt": "청구 원인 사실과 청구액",
+   "tgt_class": "record",
+   "obj": "보상청구서",
+   "obj_class": "record",
+   "id": "A9.N3",
+   "src": "L001118.A9.P2.I2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "상속인보상청구(x)",
+   "cond": "⊤",
+   "act": "∃ c. 소명자료제출(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 대상(e,c) ∧ 동순위상속인(c,x)",
+   "tgt": "소명 자료",
+   "tgt_class": "record",
+   "obj": "상속인 유무",
+   "obj_class": "proceeding",
+   "note": "조건 '본인과의 관계와 같은 순위 상속인 유무'는 소명 대상 내용으로 처리; 제출 주체는 상속인, 상대방은 원문에 없어 생략",
+   "id": "A10.N1",
+   "src": "L001118.A10"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "같은순위상속인(y)",
+   "cond": "보상청구(e,i) ∧ 행위자(e,x) ∧ 상속인외(y,x)",
+   "act": "∃ p. 참가(p) ∧ 행위자(p,y) ∧ 대상(p,e)",
+   "tgt": "절차 참가",
+   "tgt_class": "proceeding",
+   "obj": "보상청구",
+   "obj_class": "proceeding",
+   "note": "공동청구인 지위로 참가",
+   "id": "A11.N2",
+   "src": "L001118.A11.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "법원(x)",
+   "cond": "다른같은순위상속인(y,x) ∧ 청구가능(y,i) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,y)",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 보상청구있음(c,i) ∧ 지체없이(a,e)",
+   "tgt": "보상청구 사실",
+   "tgt_class": "record",
+   "obj": "보상청구",
+   "obj_class": "proceeding",
+   "note": "'지체 없이'는 timely 불확정 개념",
+   "id": "A11.N3",
+   "src": "L001118.A11.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "같은순위상속인(x,y)",
+   "cond": "보상청구(e) ∧ 행위자(e,x) ∧ 청구취소(e,e)",
+   "act": "∀ y. ¬(같은순위상속인(x,y) ∧ 동의(e,y))",
+   "tgt": "보상청구",
+   "tgt_class": "right",
+   "obj": "보상청구",
+   "obj_class": "right",
+   "exempt": "∀ y. ¬(같은순위상속인(x,y) ∧ 동의(e,y))",
+   "note": "나머지 모두의 동의가 없으면 취소 금지. 'x' 는 청구한 상속인",
+   "id": "A12.N1",
+   "src": "L001118.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "보상청구권자(x)",
+   "cond": "청구취소(e,x)",
+   "act": "¬ ∃ e2. 재청구(e2,x)",
+   "tgt": "보상청구",
+   "tgt_class": "right",
+   "obj": "보상청구",
+   "obj_class": "right",
+   "id": "A12.N2",
+   "src": "L001118.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보상청구(x)",
+   "cond": "대리인(y,x)",
+   "act": "대리인을통한(x,y)",
+   "tgt": "보상청구",
+   "tgt_class": "right",
+   "obj": "보상청구",
+   "obj_class": "right",
+   "note": "대리인 y 는 행정절차법 L001362.A12 의 대리인 정의를 빌려 쓴다고 본다; 본인 x 의 대리인으로서 청구를 대신함",
+   "id": "A13.N1",
+   "src": "L001118.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "보상청구(c)",
+   "cond": "보상청구(c)",
+   "act": "∃ e. 합의부재판(e,x) ∧ 대상(e,c)",
+   "tgt": "보상청구",
+   "tgt_class": "proceeding",
+   "obj": "보상청구",
+   "obj_class": "proceeding",
+   "id": "A14.N1",
+   "src": "L001118.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "법원(x)",
+   "cond": "보상청구(c) ∧ 대상(e,c)",
+   "act": "∃ e2 y. 의견청취(e2,x,y) ∧ 대상(e2,c) ∧ ∃ d. 결정(d) ∧ 대상(d,c) ∧ 행위자(d,x)",
+   "tgt": "결정",
+   "tgt_class": "measure",
+   "obj": "보상청구",
+   "obj_class": "proceeding",
+   "id": "A14.N2",
+   "src": "L001118.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "법원(x)",
+   "cond": "보상청구(c) ∧ 행위자(a,x) ∧ 대상(a,c)",
+   "act": "∃ d. 보상결정(d,x) ∧ 대상(d,c) ∧ 시한내(a,d)",
+   "tgt": "보상결정",
+   "tgt_class": "measure",
+   "obj": "보상청구",
+   "obj_class": "proceeding",
+   "id": "A14.N3",
+   "src": "L001118.A14.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "법원(x)",
+   "cond": "결정(d) ∧ 행위자(d,x)",
+   "act": "∃ e y. 송달(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 상대방(e,y) ∧ 청구인(y)",
+   "tgt": "결정의 정본",
+   "tgt_class": "record",
+   "obj": "결정",
+   "obj_class": "measure",
+   "note": "검사에게 송달하는 부분 포함; 청구인·검사 상대방 대등 취급",
+   "id": "A14.N4",
+   "src": "L001118.A14.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "법원(x)",
+   "cond": "청구원인(f) ∧ (구금일수(f) ∨ 형집행내용(f))",
+   "act": "∃ e. 사실조사(e,f) ∧ 행위자(e,x) ∧ 직권(e)",
+   "tgt": "보상청구의 원인이 된 사실",
+   "tgt_class": "record",
+   "obj": "청구",
+   "obj_class": "proceeding",
+   "note": "직권 수행은 사건 e 의 속성으로 표현; 조사 방법·기간은 원문에 없음",
+   "id": "A15.N1",
+   "src": "L001118.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "법원(x)",
+   "cond": "보상청구(c) ∧ (절차하자(x,c) ∧ ¬보정가능(c) ∨ ∃ p. 청구인(p,c) ∧ 보정명령불이행(p,c) ∨ 기간도과(x,c))",
+   "act": "∃ e d. 각하결정(d,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,d)",
+   "tgt": "보상청구",
+   "tgt_class": "proceeding",
+   "obj": "보상청구",
+   "obj_class": "proceeding",
+   "note": "조건의 세 호는 선언적 나열; 기간도과 는 제8조 기간 참조",
+   "id": "A16.N1",
+   "src": "L001118.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "보상결정기관(x)",
+   "cond": "보상청구(c) ∧ 이유있음(c)",
+   "act": "∃ d. 보상결정(d) ∧ 대상(d,c)",
+   "tgt": "보상결정",
+   "tgt_class": "measure",
+   "obj": "보상의 청구",
+   "obj_class": "proceeding",
+   "id": "A17.N1",
+   "src": "L001118.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "보상결정기관(x)",
+   "cond": "보상청구(c) ∧ 이유없음(c)",
+   "act": "∃ d. 청구기각결정(d) ∧ 대상(d,c)",
+   "tgt": "청구기각의 결정",
+   "tgt_class": "measure",
+   "obj": "보상의 청구",
+   "obj_class": "proceeding",
+   "id": "A17.N2",
+   "src": "L001118.A17.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "i"
+   ],
+   "subject": "공소청(x)",
+   "cond": "보상금지급청구제출(c,i) ∧ 대상(c,x)",
+   "act": "∃ e. 보상금지급(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 지급기한내지급(e,c)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "제출일로부터 3개월 이내 지급; 기한 기산점은 제출일 (제출일기준)",
+   "id": "A21_2.N1",
+   "src": "L001118.A21_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d",
+    "e"
+   ],
+   "subject": "공소청(x)",
+   "cond": "미지급(i) ∧ 기한(i,x)",
+   "act": "∃ c. 지연이자(c,i) ∧ 행위자(c,x) ∧ 내용(c,d) ∧ 지연일수(d,i) ∧ 법정이율(e)",
+   "tgt": "지연이자",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "「민법」 제379조 법정이율 적용; 제1항 기한 초과 지연 일수에 대하여",
+   "id": "A21_2.N2",
+   "src": "L001118.A21_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "x",
+    "y"
+   ],
+   "subject": "보상금수급자(x)",
+   "cond": "여러명(x)",
+   "act": "∀ y. 보상금수급자(y) → ∃ e. 지급(e,x) ∧ 효력발생(e,y)",
+   "tgt": "보상금 지급",
+   "tgt_class": "act",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "1명에 대한 지급의 효력이 나머지 모두에게 미친다는 선언",
+   "id": "A22.N1",
+   "src": "L001118.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "⊤",
+   "cond": "보상청구권(r)",
+   "act": "∃ e. 양도(e) ∧ 행위자(e,x) ∧ 대상(e,r)",
+   "tgt": "보상청구권",
+   "tgt_class": "right",
+   "obj": "보상청구권",
+   "obj_class": "right",
+   "alt": "¬ 양도(x,r) ∧ ¬ 압류(x,r)",
+   "note": "양도·압류 금지를 한 조문에서 함께 규정; 행위자 x 는 특정 주체가 아니라 모든 자",
+   "id": "A23.N1",
+   "src": "L001118.A23"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "r"
+   ],
+   "subject": "⊤",
+   "cond": "보상금지급청구권(r)",
+   "act": "∃ e. 양도(e) ∧ 대상(e,r) ∧ ¬ 가능(e)",
+   "tgt": "보상금 지급청구권",
+   "tgt_class": "right",
+   "obj": "보상금 지급청구권",
+   "obj_class": "right",
+   "note": "N1 의 금지가 보상금 지급청구권에도 같다는 준용 선언. 독립 규범이 아니라 N1 과 동일 내용",
+   "id": "A23.N2",
+   "src": "L001118.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "c"
+   ],
+   "subject": "법원(x)",
+   "cond": "보상결정(k) ∧ 확정(k)",
+   "act": "∃ c. 관보(c) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c) ∧ 2주일내(x,e)",
+   "tgt": "보상결정의 요지",
+   "tgt_class": "record",
+   "obj": "보상결정",
+   "obj_class": "record",
+   "id": "A25.N1",
+   "src": "L001118.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "법원(x)",
+   "cond": "보상결정(k) ∧ 확정(k) ∧ 신청(s) ∧ 신청인(y) ∧ 신청인요청(s,y)",
+   "act": "∃ c. 일간신문(c) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c) ∧ 신청일30일내(x,e)",
+   "tgt": "보상결정의 요지",
+   "tgt_class": "record",
+   "obj": "보상결정",
+   "obj_class": "record",
+   "note": "두 종류 이상의 일간신문에 각각 한 번씩; 신청인이 선택",
+   "id": "A25.N2",
+   "src": "L001118.A25.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "r"
+   ],
+   "subject": "청구인(x)",
+   "cond": "청구(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 무죄재판서(r) ∧ 제30조청구(e)",
+   "act": "∃ c. 확정증명서(c) ∧ 첨부(c,e) ∧ 제출(e,c)",
+   "tgt": "재판서 등본과 확정증명서",
+   "tgt_class": "record",
+   "obj": "무죄재판서 게재 청구",
+   "obj_class": "proceeding",
+   "note": "재판서 등본 첨부 부분은 별도 위치 표기 생략",
+   "id": "A31.N1",
+   "src": "L001118.A31.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "상속인(x)",
+   "cond": "상속인청구(e) ∧ 행위자(e,x)",
+   "act": "⊤",
+   "tgt": "보상",
+   "tgt_class": "act",
+   "obj": "무죄재판서 게재",
+   "obj_class": "proceeding",
+   "note": "보상을 게재로 읽는 치환 규정(의미 치환)",
+   "id": "A31.N3",
+   "src": "L001118.A31.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "d"
+   ],
+   "subject": "상속인(x)",
+   "cond": "상속인청구(e) ∧ 행위자(e,x) ∧ 같은순위상속인다수(e) ∧ 상대방(e,y)",
+   "act": "∃ c. 소명자료(c) ∧ 동의(y,e) ∧ 제출(x,c)",
+   "tgt": "동의 소명 자료",
+   "tgt_class": "record",
+   "obj": "무죄재판서 게재 청구",
+   "obj_class": "proceeding",
+   "note": "상속인 모두의 동의 소명 의무",
+   "id": "A31.N4",
+   "src": "L001118.A31.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "a"
+   ],
+   "subject": "개인정보처리자(x)",
+   "cond": "무죄재판사건(i) ∧ 무죄재판서게재(x) ∧ 행위자(a,x) ∧ 대상(a,i)",
+   "act": "∃ y. 청구인(y,i) ∧ ∃ e. 통지(e) ∧ 서면(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 지체없이(a,e)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "무죄재판서",
+   "obj_class": "record",
+   "note": "x 는 무죄재판서를 게재한 지방공소청 측 주체로 추정, 원문 주체 명시 없음",
+   "id": "A33.N1",
+   "src": "L001118.A33.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "d"
+   ],
+   "subject": "면소공소기각확정(x,k)",
+   "cond": "확정사건(k) ∧ 재판서(d) ∧ 대상(d,k)",
+   "act": "∃ e. 재판서게재청구(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "재판서",
+   "tgt_class": "record",
+   "obj": "재판서",
+   "obj_class": "record",
+   "id": "A34.N1",
+   "src": "L001118.A34.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "m"
+   ],
+   "subject": "법원(x)",
+   "cond": "구금(c) ∧ 구금일수(c,m)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,m) ∧ 보상금(m) ∧ 보상금상한비율(c,m)",
+   "tgt": "보상금",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "최저임금 하한·대통령령 상한은 delegated 로 위임",
+   "id": "A5.N1",
+   "src": "L001118.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "s"
+   ],
+   "subject": "법원(x)",
+   "cond": "보상산정고려사항(c,s)",
+   "act": "∃ e. 고려(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "산정 고려 사항",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A5.N2",
+   "src": "L001118.A5.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "s"
+   ],
+   "subject": "법원(x)",
+   "cond": "구금기간장단(c,s)",
+   "act": "∃ e. 고려(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "산정 고려 사항",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A5.N3",
+   "src": "L001118.A5.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "s"
+   ],
+   "subject": "법원(x)",
+   "cond": "재산상손실정신적고통(c,s)",
+   "act": "∃ e. 고려(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "산정 고려 사항",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A5.N4",
+   "src": "L001118.A5.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g",
+    "c",
+    "s"
+   ],
+   "subject": "법원(x)",
+   "cond": "수사기관고의과실(c,g,s)",
+   "act": "∃ e. 고려(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "산정 고려 사항",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A5.N5",
+   "src": "L001118.A5.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "s"
+   ],
+   "subject": "법원(x)",
+   "cond": "무죄재판실질사정(c,s)",
+   "act": "∃ e. 고려(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "산정 고려 사항",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A5.N6",
+   "src": "L001118.A5.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "s"
+   ],
+   "subject": "법원(x)",
+   "cond": "보상산정관련사정(c,s)",
+   "act": "∃ e. 고려(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "산정 고려 사항",
+   "tgt_class": "record",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A5.N7",
+   "src": "L001118.A5.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "m"
+   ],
+   "subject": "법원(x)",
+   "cond": "사형집행(c) ∧ 집행전구금보상금(c,m)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,m) ∧ 추가보상금(c,m)",
+   "tgt": "추가 보상금",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "법원이 타당하다고 인정하는 금액, 3천만원 이내 (open_texture)",
+   "id": "A5.N8",
+   "src": "L001118.A5.P3"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "l"
+   ],
+   "subject": "법원(x)",
+   "cond": "사형집행(c) ∧ 사망재산손실(c,l)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,l)",
+   "tgt": "사망 재산 손실액",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A5.N9",
+   "src": "L001118.A5.P4"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "m"
+   ],
+   "subject": "법원(x)",
+   "cond": "벌금과료집행(c) ∧ 징수금액(c,m)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,m) ∧ 법정이율이자(m,c)",
+   "tgt": "징수금액 및 법정이율 이자",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "note": "징수일 다음날~보상결정일 일수, 민법 제379조 법정이율",
+   "id": "A5.N10",
+   "src": "L001118.A5.P5"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "t"
+   ],
+   "subject": "법원(x)",
+   "cond": "몰수집행(c) ∧ 몰수물(t)",
+   "act": "∃ e. 반환(e) ∧ 행위자(e,x) ∧ 대상(e,t)",
+   "tgt": "몰수물",
+   "tgt_class": "measure",
+   "obj": "몰수물",
+   "obj_class": "measure",
+   "id": "A5.N12",
+   "src": "L001118.A5.P6"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "t",
+    "v"
+   ],
+   "subject": "법원(x)",
+   "cond": "몰수집행(c) ∧ 몰수물(t) ∧ 처분완료(t) ∧ 시가(v,t)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,v)",
+   "tgt": "몰수물 시가",
+   "tgt_class": "money",
+   "obj": "보상금",
+   "obj_class": "money",
+   "id": "A5.N13",
+   "src": "L001118.A5.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "피의자구금(x) ∧ (불기소처분받음(x,y) ∨ 불송치결정받음(x,y))",
+   "cond": "¬보상사유있음(x,y) ∧ 종국적처분(y) ∧ ¬형사소송247조처분(y)",
+   "act": "∃ e b. 보상청구(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 국가(b)",
+   "tgt": "구금에 대한 보상 청구",
+   "tgt_class": "right",
+   "obj": "피의자보상",
+   "obj_class": "right",
+   "exempt": "보상사유있음(x,y) ∨ ¬종국적처분(y) ∨ 형사소송247조처분(y)",
+   "id": "A27.N1",
+   "src": "L001118.A27.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "∃ b. 국가(b)",
+   "cond": "∃ y. (거짓자백(x,y) ∨ 유죄증거조작(x,y) ∨ 구금중수사범죄성립(y,x) ∨ 사회질서위배(x,i)) ∧ 구금인정(x,y)",
+   "act": "∃ e b. 지급(e) ∧ 행위자(e,b) ∧ 대상(e,x) ∧ 국가(b)",
+   "tgt": "피의자보상 전부 또는 일부",
+   "tgt_class": "money",
+   "obj": "피의자보상",
+   "obj_class": "money",
+   "id": "A27.N2",
+   "src": "L001118.A27.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "심의회(x)",
+   "cond": "⊤",
+   "act": "∃ b. 법무부장관(b) ∧ 지휘감독(b,x)",
+   "tgt": "심의회",
+   "tgt_class": "body",
+   "obj": "심의회",
+   "obj_class": "body",
+   "id": "A27.N4",
+   "src": "L001118.A27.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "¬ 특별규정있음(x) ∧ ¬ 성질반함(x) ∧ 무죄확정(y)",
+   "act": "준용대상(x,y)",
+   "tgt": "이 장의 규정",
+   "tgt_class": "rule",
+   "obj": "피의자보상",
+   "obj_class": "act",
+   "note": "준용 대상 식은 규칙 분해 힌트에 따른 근사; 특정 기관 상수 대신 변수로 표현",
+   "id": "A29.N1",
+   "src": "L001118.A29.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "피의자보상청구자(x)",
+   "cond": "∃ z. (불기소처분(y) ∨ 불송치결정(y)) ∧ 지방공소청(z)",
+   "act": "∃ b. 심의회(b) ∧ 피의자보상청구(e,x) ∧ 상대방(e,b) ∧ 대상(e,y)",
+   "tgt": "피의자보상 청구",
+   "tgt_class": "proceeding",
+   "obj": "피의자보상",
+   "obj_class": "proceeding",
+   "note": "청구 상대 심의회의 지방공소청 소속 관계는 조건에 암묵적으로 둠",
+   "id": "A28.N1",
+   "src": "L001118.A28.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "피의자보상청구자(x)",
+   "cond": "피의자보상청구(e,x)",
+   "act": "보상청구서(c) ∧ 사실증명서류(c,e) ∧ 제출(e,c)",
+   "tgt": "보상청구서 및 증명서류",
+   "tgt_class": "record",
+   "obj": "피의자보상",
+   "obj_class": "proceeding",
+   "id": "A28.N2",
+   "src": "L001118.A28.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "a"
+   ],
+   "subject": "피의자보상청구자(x)",
+   "cond": "고지또는통지(a,x)",
+   "act": "피의자보상청구(e,x) ∧ 이내(e,a)",
+   "tgt": "피의자보상 청구",
+   "tgt_class": "proceeding",
+   "obj": "피의자보상",
+   "obj_class": "proceeding",
+   "id": "A28.N3",
+   "src": "L001118.A28.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "∃ b. 심의회결정(b) ∧ 상대방(x,b)",
+   "cond": "심의회결정(e)",
+   "act": "행정심판청구(e,x) ∨ 행정소송제기(e,x)",
+   "tgt": "행정심판 또는 행정소송",
+   "tgt_class": "proceeding",
+   "obj": "심의회 결정",
+   "obj_class": "measure",
+   "id": "A28.N4",
+   "src": "L001118.A28.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "피의자보상청구자(x)",
+   "cond": "보상결정송달(e,x) ∧ ¬ 보상금지급청구(e,x) ∧ 이내(e,x)",
+   "act": "권리상실(x)",
+   "tgt": "보상금 지급청구권",
+   "tgt_class": "right",
+   "obj": "피의자보상",
+   "obj_class": "proceeding",
+   "id": "A28.N5",
+   "src": "L001118.A28.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "청구를받은자(x)",
+   "cond": "청구(i) ∧ 청구접수(a,i) ∧ 행위자(a,x)",
+   "act": "∃ e c. 게재(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 무죄재판서(c) ∧ 지체없이(a,e)",
+   "exempt": "⊥",
+   "tgt": "무죄재판서",
+   "tgt_class": "record",
+   "obj": "무죄재판서",
+   "obj_class": "record",
+   "alt": "∃ j. 송부(j,k) ∧ 기한내(e,j,1개월)",
+   "note": "단서는 기산점 변경(송부일)으로 alt 에 표현",
+   "id": "A32.N1",
+   "src": "L001118.A32.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "무죄재판서게재자(x)",
+   "cond": "(삭제원함(i,x) ∨ 공개우려(i))",
+   "act": "∃ c. 삭제(c) ∧ 대상(c,i) ∧ 게재(c)",
+   "tgt": "무죄재판서 일부",
+   "tgt_class": "record",
+   "obj": "무죄재판서",
+   "obj_class": "record",
+   "id": "A32.N2",
+   "src": "L001118.A32.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "무죄재판서게재자(x)",
+   "cond": "삭제원함(i,x)",
+   "act": "∃ e. 의사확인(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "exempt": "의사확인불능(i)",
+   "alt": "∃ e y. 가족대신(e,y) ∧ 행위자(e,x) ∧ 가족(y,i)",
+   "tgt": "청구인의 의사",
+   "tgt_class": "right",
+   "obj": "무죄재판서",
+   "obj_class": "record",
+   "id": "A32.N3",
+   "src": "L001118.A32.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "게재대상(x)",
+   "cond": "⊤",
+   "act": "게재기간(x) ∧ 게재기간길이(x,1)",
+   "tgt": "게재기간",
+   "tgt_class": "record",
+   "obj": "무죄재판서",
+   "obj_class": "record",
+   "id": "A32.N4",
+   "src": "L001118.A32.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "무죄재판사건(k) ∧ 피고인(x,k) ∧ 확정(k)",
+   "cond": "무죄재판확정(k) ∧ ∃ d. 기간(d) ∧ 청구기간내(d,k)",
+   "act": "∃ e. 무죄재판서게재청구(e,x,k,c)",
+   "tgt": "무죄재판서 게재",
+   "tgt_class": "record",
+   "obj": "무죄재판서",
+   "obj_class": "record",
+   "note": "청구 상대 기관 c 는 해당 사건을 기소한 검사가 소속된 지방공소청(지청 포함)",
+   "id": "A30.N1",
+   "src": "L001118.A30"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "L001118.A3.P2",
+   "src": "L001118",
+   "as": "사망한 때에 무죄재판이 있었던 것",
+   "who": "사망시무죄간주(x)",
+   "scope": {
+    "uids": [
+     "L001118.A3.P2"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A26.P1.deem",
+   "src": "L001118.A26.P1",
+   "as": "구금일수",
+   "who": "재심형초과집행(x)",
+   "scope": {
+    "uids": [
+     "L001118.A5.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L001118.A11.P1",
+   "src": "L001118",
+   "as": "보상청구를 한 것",
+   "who": "같은순위상속인(x)",
+   "scope": {
+    "uids": [
+     "L001118.A11.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A18",
+   "src": "L001118",
+   "as": "같은 순위 상속인 전원에 대하여 한 것",
+   "who": "같은순위상속인(x)",
+   "scope": {
+    "uids": [
+     "L001118.A17"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L001118.A31.P2",
+   "src": "L001118",
+   "as": "보상을 게재로 본다",
+   "who": "보상(x)",
+   "scope": {
+    "uids": [
+     "L001118.A31.P2"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

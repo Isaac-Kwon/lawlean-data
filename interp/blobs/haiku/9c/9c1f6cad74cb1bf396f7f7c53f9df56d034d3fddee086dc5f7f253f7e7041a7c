@@ -1,0 +1,1603 @@
+{
+ "law": "L013993",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "도급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A664",
+   "gloss": "x 는 도급계약"
+  },
+  {
+   "name": "수급인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A664",
+   "gloss": "x 는 도급 y 의 수급인"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "여객",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A148",
+   "gloss": "x 는 여객운송 y 의 여객"
+  },
+  {
+   "name": "항공기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A896",
+   "gloss": "x 는 항공기 (상법상: 영리를 목적으로 운항에 사용하는 항공기)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "중대산업재해",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "산업재해(x) ∧ ∃ e. 사망자발생(e,x)",
+   "src": "L013993.A2.I2",
+   "gloss": "x 는 산업재해 중 사망자 1명 이상 등 가목~다목 결과를 야기한 재해"
+  },
+  {
+   "name": "중대시민재해",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "시민재해원인(x) ∧ ¬ 중대산업재해(x)",
+   "src": "L013993.A2.I3",
+   "gloss": "x 는 결함을 원인으로 가목~다목 결과를 야기한 재해(중대산업재해 제외)"
+  },
+  {
+   "name": "산업재해",
+   "arity": 1,
+   "kind": "ext",
+   "see": "산업안전보건법 L001766.A2.I1",
+   "src": "L013993.A2.I2",
+   "gloss": "x 는 노무제공자가 업무로 인해 사망·부상·질병에 걸린 재해"
+  },
+  {
+   "name": "사망자발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A2.I2.S1",
+   "gloss": "e 로 사망자가 1명 이상 발생한 재해 x"
+  },
+  {
+   "name": "중상부상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A2.I2.S2",
+   "gloss": "동일 사고로 6개월 이상 치료가 필요한 부상자가 2명 이상 발생한 재해"
+  },
+  {
+   "name": "직업성질병",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "급성중독 등 직업성 질병의 범위",
+   "src": "L013993.A2.I2.S3"
+  },
+  {
+   "name": "시민재해원인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I3",
+   "gloss": "x 는 특정 원료·제조물·공중이용시설·공중교통수단의 설계·제조·설치·관리상 결함에 기인한 재해"
+  },
+  {
+   "name": "공중이용시설",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "시설(x) ∧ 대통령령으로정한규모(x) ∧ ¬ 소상공인사업(x) ∧ ¬ 교육시설(x)",
+   "src": "L013993.A2.I4",
+   "gloss": "x 는 목록 시설 중 규모·면적 등 대통령령 기준에 맞는 시설"
+  },
+  {
+   "name": "소상공인사업",
+   "arity": 1,
+   "kind": "ext",
+   "see": "소상공인 보호 및 지원에 관한 법률 제2조",
+   "src": "L013993.A2.I4"
+  },
+  {
+   "name": "교육시설",
+   "arity": 1,
+   "kind": "ext",
+   "see": "교육시설 등의 안전 및 유지관리 등에 관한 법률 L013614.A2.I1",
+   "src": "L013993.A2.I4"
+  },
+  {
+   "name": "공중교통수단",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "도시철도차량(x) ∨ 철도차량동력객차(x) ∨ 노선여객승합자동차(x) ∨ 여객선(x) ∨ 항공운송항공기(x)",
+   "src": "L013993.A2.I5",
+   "gloss": "x 는 불특정다수인이 이용하는 목록 시설 중 하나"
+  },
+  {
+   "name": "제조물",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "동산(x) ∧ ∃ e. 제조가공(e,x)",
+   "src": "L013993.A2.I6",
+   "gloss": "x 는 제조되거나 가공된 동산"
+  },
+  {
+   "name": "종사자",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "근로자(x) ∨ 노무제공자(x,y) ∨ 재도급관계자(x,y)",
+   "src": "L013993.A2.I7",
+   "gloss": "x 는 사업 y 의 종사자"
+  },
+  {
+   "name": "사업주",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ s. 사업(s) ∧ 영위(x,s) ∨ ∃ y s. 노무제공(y,x) ∧ 사업(s) ∧ 영위(x,s)",
+   "src": "L013993.A2.I8",
+   "gloss": "x 는 자신의 사업을 영위하거나 타인 노무를 제공받아 사업하는 자"
+  },
+  {
+   "name": "경영책임자등",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "사업대표총괄자(x) ∨ 기관장(x)",
+   "src": "L013993.A2.I9",
+   "gloss": "x 는 사업을 대표·총괄하는 자 또는 지정 공공기관·지방공기업·중앙행정기관 등의 장"
+  },
+  {
+   "name": "사업대표총괄자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I9.S1",
+   "gloss": "x 는 사업을 대표하고 총괄하는 권한과 책임이 있는 사람 또는 이에 준하여 안전보건 업무를 담당하는 사람"
+  },
+  {
+   "name": "기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I9.S2",
+   "gloss": "x 는 중앙행정기관·지방자치단체·지방공기업·지정 공공기관의 장"
+  },
+  {
+   "name": "노무제공자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A2.I7.S2",
+   "gloss": "x 는 사업 y 의 수행을 위해 계약 형식과 무관하게 대가를 목적으로 노무를 제공하는 자"
+  },
+  {
+   "name": "재도급관계자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A2.I7.S3",
+   "gloss": "x 는 여러 차례 도급 중 각 단계의 수급인 또는 가목·나목 관계자 (y 는 사업)"
+  },
+  {
+   "name": "사업이여러차례도급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I7.S3"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I8",
+   "gloss": "x 는 사업"
+  },
+  {
+   "name": "영위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A2.I8",
+   "gloss": "x 가 사업 s 를 자신의 것으로 경영"
+  },
+  {
+   "name": "노무제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A2.I8",
+   "gloss": "y 가 x 에게 노무를 제공"
+  },
+  {
+   "name": "근로자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "근로기준법 L001872.A2.P1.I1",
+   "src": "L013993.A2.I7.S1"
+  },
+  {
+   "name": "시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I4",
+   "gloss": "x 는 목록의 시설"
+  },
+  {
+   "name": "대통령령으로정한규모",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "공중이용시설의 규모·면적 기준",
+   "src": "L013993.A2.I4"
+  },
+  {
+   "name": "도시철도차량",
+   "arity": 1,
+   "kind": "ext",
+   "see": "도시철도법 L001751.A2.I2",
+   "src": "L013993.A2.I5.S1"
+  },
+  {
+   "name": "철도차량동력객차",
+   "arity": 1,
+   "kind": "ext",
+   "see": "철도산업발전기본법 L009536.A3.I4",
+   "src": "L013993.A2.I5.S2"
+  },
+  {
+   "name": "노선여객승합자동차",
+   "arity": 1,
+   "kind": "ext",
+   "see": "여객자동차 운수사업법 시행령 L004175.A3.I1.S4",
+   "src": "L013993.A2.I5.S3"
+  },
+  {
+   "name": "여객선",
+   "arity": 1,
+   "kind": "ext",
+   "see": "해운법 L001743.A2.I1_2",
+   "src": "L013993.A2.I5.S4"
+  },
+  {
+   "name": "항공운송항공기",
+   "arity": 1,
+   "kind": "ext",
+   "see": "항공사업법 L012523.A2.I7",
+   "src": "L013993.A2.I5.S5"
+  },
+  {
+   "name": "제조가공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A2.I6",
+   "gloss": "e 는 객체 x 를 제조하거나 가공하는 사건"
+  },
+  {
+   "name": "부상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I2.S2"
+  },
+  {
+   "name": "질병자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I3.S3"
+  },
+  {
+   "name": "사고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I2.S2"
+  },
+  {
+   "name": "유해요인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I2.S3"
+  },
+  {
+   "name": "결함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I3"
+  },
+  {
+   "name": "치료필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A2.I2.S2",
+   "gloss": "x 가 y 기간 이상 치료를 필요로 함"
+  },
+  {
+   "name": "정당한이유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L013993.A2.I2"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "안전보건조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A4.P1",
+   "gloss": "x 는 종사자의 안전·보건상 유해 또는 위험을 방지하기 위한 조치"
+  },
+  {
+   "name": "사업장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A4.P1",
+   "gloss": "x 는 사업 또는 사업장"
+  },
+  {
+   "name": "실질지배",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A4.P1",
+   "gloss": "x 가 사업장 y 를 실질적으로 지배·운영·관리함"
+  },
+  {
+   "name": "재해예방체계",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013993.A4.P1.I1",
+   "phrase": "재해예방에 필요한 인력 및 예산 등 안전보건관리체계의 구축 및 그 이행",
+   "gloss": "x 가 y 에 대해 재해예방 관리체계를 구축·이행함"
+  },
+  {
+   "name": "재발방지대책",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013993.A4.P1.I2",
+   "phrase": "재해 발생 시 재발방지 대책의 수립 및 그 이행",
+   "gloss": "x 가 재해 y 에 대해 재발방지 대책을 수립·이행함"
+  },
+  {
+   "name": "명령이행",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013993.A4.P1.I3",
+   "phrase": "중앙행정기관·지방자치단체가 관계 법령에 따라 개선, 시정 등을 명한 사항의 이행",
+   "gloss": "x 가 y 의 시정·개선 명령을 이행함"
+  },
+  {
+   "name": "의무이행관리",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013993.A4.P1.I4",
+   "phrase": "안전·보건 관계 법령에 따른 의무이행에 필요한 관리상의 조치",
+   "gloss": "x 가 안전·보건 관계 법령상 의무이행을 위한 관리조치를 함"
+  },
+  {
+   "name": "구체사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항제1호·제4호의 조치에 관한 구체적인 사항",
+   "gloss": "제1항제1호·제4호 조치의 구체적 사항"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "중대산업재해발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A8.P1",
+   "gloss": "x 에게 중대산업재해가 발생했다 (x 는 법인 또는 기관)"
+  },
+  {
+   "name": "안전보건교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A8.P1",
+   "gloss": "x 는 안전보건교육"
+  },
+  {
+   "name": "안전보건교육이수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A8.P1",
+   "gloss": "x 가 교육 y 를 이수함"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A8.P2",
+   "gloss": "x 는 과태료"
+  },
+  {
+   "name": "안전보건교육미이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A8.P2",
+   "gloss": "x 가 교육 y 를 이행하지 않음"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L013993.A8.P2",
+   "gloss": "x 의 y 불이행에 정당한 사유가 있음"
+  },
+  {
+   "name": "교육시행방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "안전보건교육 이수 방법",
+   "src": "L013993.A8.P1",
+   "gloss": "대통령령이 정하는 교육 이수 방법"
+  },
+  {
+   "name": "과태료부과처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A8.P3",
+   "gloss": "과태료 부과·징수 처분"
+  },
+  {
+   "name": "고용노동부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A8.P3",
+   "gloss": "x 는 고용노동부장관"
+  },
+  {
+   "name": "과태료부과방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "과태료 부과·징수 방법",
+   "src": "L013993.A8.P3",
+   "gloss": "대통령령이 정하는 부과·징수 방법"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "의무위반발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A13.P1",
+   "gloss": "c 는 사건 k 가 제4조 의무를 위반하여 발생함을 나타내는 중대산업재해 사건"
+  },
+  {
+   "name": "발생사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A13.P1",
+   "gloss": "c 는 사건 k 의 발생 사실 (사업장 명칭, 발생 일시와 장소, 재해의 내용 및 원인 등)"
+  },
+  {
+   "name": "공표방법기준절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013993.A13.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 공표의 방법, 기준 및 절차 등"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "범죄사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001671.A323",
+   "gloss": "x 는 사건 y 의 범죄사실"
+  },
+  {
+   "name": "형확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A12",
+   "gloss": "x 는 범죄의 형이 확정된 상태"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A12",
+   "gloss": "x 는 관계 행정기관의 장"
+  },
+  {
+   "name": "법무부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A12",
+   "gloss": "x 는 법무부장관"
+  },
+  {
+   "name": "중대재해범죄",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ a. (범죄(x) ∧ a = a) ∨ 범죄(x)",
+   "src": "L013993.A12",
+   "gloss": "x 는 제6조, 제7조, 제10조 또는 제11조에 따른 범죄 (참조 조문에서 열거된 범죄 유형의 합)"
+  },
+  {
+   "name": "상시근로자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A3",
+   "gloss": "x 는 상시 근로자이다"
+  },
+  {
+   "name": "사업자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A3",
+   "gloss": "x 는 사업 또는 사업장 y 의 사업주이다"
+  },
+  {
+   "name": "경영책임자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013993.A2.I9",
+   "params": [
+    "x"
+   ],
+   "def": "경영책임자등(x)"
+  },
+  {
+   "name": "적용제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A3",
+   "gloss": "x 에게 이 장의 규정이 적용되지 아니한다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "위반행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A11",
+   "gloss": "x 는 제10조에 해당하는 위반행위"
+  },
+  {
+   "name": "행위자벌",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A11",
+   "gloss": "x 가 행위자 a 를 벌함"
+  },
+  {
+   "name": "양벌대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A11",
+   "gloss": "y 는 업무 관련 위반행위의 행위자 x 의 소속 법인 또는 기관"
+  },
+  {
+   "name": "제10조해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A11",
+   "gloss": "행위 e 가 제10조 위반에 해당"
+  },
+  {
+   "name": "상당주의감독",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "src": "L013993.A11"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "중대재해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I1",
+   "gloss": "x 는 중대재해"
+  },
+  {
+   "name": "예방",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A16.P1",
+   "gloss": "x 가 y 를 예방하는 행위"
+  },
+  {
+   "name": "안전건강확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A16.P1",
+   "gloss": "x 가 y(시민·종사자)의 안전과 건강을 확보하는 것"
+  },
+  {
+   "name": "종합예방대책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A16.P1.I1",
+   "gloss": "x 는 중대재해의 종합적인 예방대책"
+  },
+  {
+   "name": "발생원인분석",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A16.P1.I1",
+   "gloss": "x 는 중대재해 발생원인 분석"
+  },
+  {
+   "name": "안전보건관리체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A16.P1.I2",
+   "gloss": "x 는 안전보건관리체계"
+  },
+  {
+   "name": "구축지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A16.P1.I2",
+   "gloss": "x 가 y 의 안전보건관리체계 구축을 지원하는 행위"
+  },
+  {
+   "name": "기술지도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A16.P1.I3",
+   "gloss": "x 가 y 의 중대재해 예방을 위해 기술 지원 및 지도를 하는 행위"
+  },
+  {
+   "name": "교육홍보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A16.P1.I4",
+   "gloss": "x 는 이 법 목적 달성을 위한 교육 및 홍보"
+  },
+  {
+   "name": "예산범위지원",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L013993.A16.P2",
+   "gloss": "x 가 y 에 대해 사업 비용 c 의 일부를 예산 범위에서 지원하는 행위"
+  },
+  {
+   "name": "예방사업비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A16.P2",
+   "gloss": "x 는 중대재해 예방사업에 소요되는 비용"
+  },
+  {
+   "name": "상임위보고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L013993.A16.P3",
+   "gloss": "x 가 y(국회 소관 상임위원회)에 보고하는 행위"
+  },
+  {
+   "name": "반기별",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A16.P3",
+   "gloss": "e 가 반기 단위로 이루어지는 사건"
+  },
+  {
+   "name": "소요",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001692.A115",
+   "gloss": "x 는 소요(형법)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "징역형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A10.P1",
+   "gloss": "x 는 징역형에 처해진다"
+  },
+  {
+   "name": "벌금형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A10.P1",
+   "gloss": "x 는 벌금형에 처해진다"
+  },
+  {
+   "name": "병과가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A10.P1",
+   "gloss": "x 에 대해 징역과 벌금을 함께 부과할 수 있다"
+  },
+  {
+   "name": "제3자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A5",
+   "gloss": "x 는 사업주나 법인 또는 기관이 도급·용역·위탁 등을 맡긴 제3자"
+  },
+  {
+   "name": "도급용역위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L013993.A5",
+   "gloss": "사건 e 에서 a 가 b 에게 도급·용역·위탁 등을 행함"
+  },
+  {
+   "name": "실질지배책임",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "실질적으로 지배·운영·관리하는 책임",
+   "src": "L013993.A5",
+   "gloss": "x 가 시설·장비·장소 y 에 대하여 실질적으로 지배·운영·관리하는 책임이 있음"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A1",
+   "gloss": "x 는 이 법의 목적 선언에 해당하는 내용"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A6.P1",
+   "gloss": "x 가 사건 k 에 관해 제4조 또는 제5조를 위반함"
+  },
+  {
+   "name": "중대산업재해가목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I2.S1",
+   "gloss": "k 는 사망자 1명 이상이 발생한 중대산업재해"
+  },
+  {
+   "name": "중대산업재해나목다목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A2.I2.S2",
+   "gloss": "k 는 제2조제2호나목 또는 다목의 중대산업재해"
+  },
+  {
+   "name": "재범",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A6.P3",
+   "gloss": "x 가 형 확정 후 5년 이내에 다시 제1항 또는 제2항의 죄를 저지름 (사건 k)"
+  },
+  {
+   "name": "제6조해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A6",
+   "gloss": "행위 e 가 제6조에 해당하는 위반행위"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "배상책임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A15.P1",
+   "gloss": "x 가 사건 k 에 대해 배상책임을 짐"
+  },
+  {
+   "name": "중대과실",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013993.A15.P1",
+   "phrase": "중대한 과실"
+  },
+  {
+   "name": "배상액상한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A15.P1",
+   "gloss": "배상액 c 가 손해액의 5배를 넘지 않음"
+  },
+  {
+   "name": "배상액고려사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013993.A15.P2",
+   "gloss": "배상액 결정 시 고려되는 사항 c (목록 항목 고려)"
+  },
+  {
+   "name": "재산상태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A15.P2.I6",
+   "gloss": "x 는 사업주나 법인 또는 기관의 재산상태"
+  },
+  {
+   "name": "피해구제재발방지노력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A15.P2.I7",
+   "gloss": "x 는 사업주나 법인 또는 기관의 피해구제 및 재발방지 노력의 정도"
+  },
+  {
+   "name": "피해규모",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A15.P2.I3",
+   "gloss": "x 는 의무위반행위로 인하여 발생한 피해의 규모"
+  },
+  {
+   "name": "경제적이익",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A15.P2.I4",
+   "gloss": "x 는 의무위반행위로 인하여 사업주나 법인 또는 기관이 취득한 경제적 이익"
+  },
+  {
+   "name": "위반기간횟수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A15.P2.I5",
+   "gloss": "x 는 의무위반행위의 기간·횟수 등"
+  },
+  {
+   "name": "위반행위종류내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A15.P2.I2",
+   "gloss": "x 는 의무위반행위의 종류 및 내용"
+  },
+  {
+   "name": "고의중과실정도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013993.A15.P2.I1",
+   "gloss": "x 는 고의 또는 중대한 과실의 정도"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "사업주(x) ∨ 경영책임자등(x)",
+   "cond": "사업장(i) ∧ 실질지배(x,i) ∧ 종사자(k) ∧ 위험(a)",
+   "act": "∃ e. 안전보건조치(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,a) ∧ (재해예방체계(e,i) ∨ 재발방지대책(e,i) ∨ 명령이행(e,i) ∨ 의무이행관리(e,i))",
+   "tgt": "안전·보건상 유해·위험",
+   "tgt_class": "act",
+   "obj": "사업장",
+   "obj_class": "body",
+   "note": "주체는 any_of(사업주, 경영책임자등) 선택적 — 원문상 '사업주 또는 경영책임자등' 중 각자 또는 한 명인지 불명확; 위험·조치의 특성 및 규모 고려는 open_texture 로 남김",
+   "id": "A4.N1",
+   "src": "L013993.A4.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "경영책임자등(x) ∧ 중대산업재해발생(i) ∧ 행위자(i,x)",
+   "cond": "중대산업재해발생(x)",
+   "act": "∃ e. 안전보건교육이수(x,e) ∧ 교육시행방법(e)",
+   "tgt": "안전보건교육",
+   "tgt_class": "record",
+   "obj": "안전보건교육",
+   "obj_class": "act",
+   "note": "주체 x 는 법인 또는 기관 및 그 경영책임자등, 교육이수 방법은 대통령령",
+   "id": "A8.N1",
+   "src": "L013993.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "경영책임자등(x)",
+   "cond": "안전보건교육미이행(x,e) ∧ ¬정당한사유(x,e)",
+   "act": "⊤",
+   "tgt": "과태료",
+   "tgt_class": "money",
+   "obj": "과태료",
+   "obj_class": "money",
+   "note": "제재 조문: 과태료 부과 근거",
+   "id": "A8.N2",
+   "src": "L013993.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "고용노동부장관(x)",
+   "cond": "중대산업재해(k) ∧ 의무위반발생(k) ∧ 사업장(c)",
+   "act": "∃ e. 공표(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,k) ∧ 발생사실(k,c)",
+   "tgt": "발생사실",
+   "tgt_class": "record",
+   "obj": "중대산업재해",
+   "obj_class": "proceeding",
+   "note": "공표 대상 사업장 c 는 사건 k 에 결속된 것으로 해석; 재량적 권한",
+   "id": "A13.N1",
+   "src": "L013993.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "법무부장관(x)",
+   "cond": "중대재해범죄(i) ∧ 형확정(i) ∧ 범죄사실(i,e)",
+   "act": "∃ c. 관계행정기관장(c) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 대상(e,i)",
+   "tgt": "범죄사실",
+   "tgt_class": "record",
+   "obj": "범죄사실",
+   "obj_class": "record",
+   "note": "참조 조문(제6조, 제7조, 제10조, 제11조) 의 범죄 중 형이 확정된 것에 한함. 통보 행위 자체는 사건 e 로 표현; 범죄사실(i,e) 는 vocab 의 기본 어휘 사용",
+   "id": "A12.N1",
+   "src": "L013993.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사업자(x,y) ∧ 상시근로자수미만(y,5)",
+   "cond": "개인사업주(x)",
+   "act": "적용제외(x)",
+   "tgt": "이 장의 규정",
+   "tgt_class": "rule",
+   "obj": "중대산업재해 처벌 규정",
+   "obj_class": "rule",
+   "note": "'상시 근로자가 5명 미만' 은 사업 또는 사업장 기준이며 개인사업주 한정 조건과 결합. 경영책임자등에게도 동일 적용 — 상대 관계는 subject 로 표현 불충분, issues 참조",
+   "id": "A3.N1",
+   "src": "L013993.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "양벌대상(x,y)",
+   "cond": "∃ z. 경영책임자등(z) ∧ 행위자(e,z) ∧ 위반행위(e) ∧ 제10조해당(e,e)",
+   "act": "∃ f. 벌금형(f) ∧ 상대방(f,y) ∧ 과한다(f)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "벌금",
+   "obj_class": "money",
+   "exempt": "상당주의감독(y,e)",
+   "note": "구분 1호·2호 벌금 상한은 별도 cap 으로 표현",
+   "id": "A11.N1",
+   "src": "L013993.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ c. 종합예방대책(c) ∧ 발생원인분석(c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "종합 예방대책",
+   "tgt_class": "record",
+   "obj": "중대재해",
+   "obj_class": "act",
+   "id": "A16.N1",
+   "src": "L013993.A16.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "사업주(y) ∨ 법인(y) ∨ 기관(y)",
+   "act": "구축지원(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,안전보건관리체계)",
+   "tgt": "안전보건관리체계 구축",
+   "tgt_class": "act",
+   "obj": "사업주 법인 기관",
+   "obj_class": "body",
+   "id": "A16.N2",
+   "src": "L013993.A16.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "사업주(y) ∨ 법인(y) ∨ 기관(y)",
+   "act": "기술지도(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,중대재해)",
+   "tgt": "중대재해 예방 기술 지원",
+   "tgt_class": "act",
+   "obj": "사업주 법인 기관",
+   "obj_class": "body",
+   "id": "A16.N3",
+   "src": "L013993.A16.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "교육홍보(e) ∧ 행위자(e,x)",
+   "tgt": "교육 및 홍보",
+   "tgt_class": "act",
+   "obj": "이 법의 목적 달성",
+   "obj_class": "act",
+   "id": "A16.N4",
+   "src": "L013993.A16.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "(사업주(y) ∨ 법인(y) ∨ 기관(y)) ∧ 예방사업비용(c)",
+   "act": "예산범위지원(e,x,y,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "예방사업 비용 일부",
+   "tgt_class": "money",
+   "obj": "중대재해 예방사업",
+   "obj_class": "act",
+   "id": "A16.N5",
+   "src": "L013993.A16.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "반기별(e)",
+   "act": "∃ y. 국회(y) ∧ 상임위보고(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,예방현황)",
+   "tgt": "조치 이행 및 지원 현황",
+   "tgt_class": "record",
+   "obj": "중대재해 예방",
+   "obj_class": "act",
+   "id": "A16.N6",
+   "src": "L013993.A16.P3"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "사업주(x) ∨ 경영책임자등(x)",
+   "cond": "∃ c. 징역형(c) ∧ 벌금형(c)",
+   "act": "병과가능(x)",
+   "tgt": "징역과 벌금",
+   "tgt_class": "measure",
+   "obj": "징역",
+   "obj_class": "measure",
+   "note": "이 경우 = 제1항 본문 제재가 부과되는 경우",
+   "id": "A10.N2",
+   "src": "L013993.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e",
+    "y"
+   ],
+   "subject": "사업주(x) ∨ 경영책임자등(x)",
+   "cond": "∃ a. (사업주(a) ∨ 법인(a) ∨ 기관(a)) ∧ 도급용역위탁(e,a,p) ∧ 제3자(p) ∧ 실질지배책임(x,y)",
+   "act": "∀ w. 종사자(w) → ¬ 중대산업재해발생(e,w) ∧ ∃ f. 안전보건조치(f,x)",
+   "tgt": "제4조의 조치",
+   "tgt_class": "measure",
+   "obj": "중대산업재해",
+   "obj_class": "act",
+   "note": "단서(실질적 지배·운영·관리 책임이 있는 경우에 한정)를 cond 에 반영. 주체(사업주/법인/기관)의 선택적 해석은 원문상 명확하지 않음; 실질지배책임 판단은 open texture",
+   "id": "A5.N1",
+   "src": "L013993.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ b. 이(b) ∧ 목적(x) ∧ 대상(x,b)",
+   "tgt": "생명과 신체 보호",
+   "tgt_class": "right",
+   "obj": "중대재해 예방",
+   "obj_class": "act",
+   "note": "목적 선언이므로 규범 효력 없음. 수범자 없음.",
+   "id": "A1.N1",
+   "src": "L013993.A1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "사업주(x) ∨ 경영책임자등(x)",
+   "cond": "위반(x,k) ∧ 중대산업재해가목(k)",
+   "act": "병과가능(x,k)",
+   "tgt": "징역과 벌금",
+   "tgt_class": "measure",
+   "obj": "벌금",
+   "obj_class": "money",
+   "id": "A6.N2",
+   "src": "L013993.A6.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "경영책임자등(x)",
+   "cond": "양벌대상(x,y) ∧ 제6조해당(e,x)",
+   "act": "∃ c. 벌금형(c,y)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "법인 또는 기관",
+   "obj_class": "body",
+   "exempt": "상당주의감독(x,y)",
+   "note": "제6조 위반행위자 벌은 별도; 벌금액 구분은 I1·I2 로 분리",
+   "id": "A7.N1",
+   "src": "L013993.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "c"
+   ],
+   "subject": "(사업주(x) ∨ 경영책임자등(x)) ∨ 법인또는기관(x)",
+   "cond": "∃ k. 중대재해(k) ∧ 위반(x,k) ∧ (고의(x,k) ∨ 중대과실(x))",
+   "act": "∃ e. 배상책임(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 배상액상한(c,k)",
+   "tgt": "손해",
+   "tgt_class": "money",
+   "obj": "배상책임",
+   "obj_class": "money",
+   "exempt": "상당주의감독(x,k)",
+   "note": "조건 중 사업주 또는 경영책임자등 및 법인·기관 주체 구분은 정의어에 따름",
+   "id": "A15.N1",
+   "src": "L013993.A15.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "c"
+   ],
+   "subject": "법원(c)",
+   "cond": "⊤",
+   "act": "배상액고려사항(c,고의중과실정도)",
+   "tgt": "배상액 결정 사항",
+   "tgt_class": "record",
+   "obj": "배상책임",
+   "obj_class": "money",
+   "note": "목록 항목 N2~N8 은 배상액 고려사항 열거",
+   "id": "A15.N3",
+   "src": "L013993.A15.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "c"
+   ],
+   "subject": "법원(c)",
+   "cond": "⊤",
+   "act": "배상액고려사항(c,위반행위종류내용)",
+   "tgt": "배상액 결정 사항",
+   "tgt_class": "record",
+   "obj": "배상책임",
+   "obj_class": "money",
+   "id": "A15.N4",
+   "src": "L013993.A15.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "c"
+   ],
+   "subject": "법원(c)",
+   "cond": "⊤",
+   "act": "배상액고려사항(c,피해규모)",
+   "tgt": "배상액 결정 사항",
+   "tgt_class": "record",
+   "obj": "배상책임",
+   "obj_class": "money",
+   "id": "A15.N5",
+   "src": "L013993.A15.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "c"
+   ],
+   "subject": "법원(c)",
+   "cond": "⊤",
+   "act": "배상액고려사항(c,경제적이익)",
+   "tgt": "배상액 결정 사항",
+   "tgt_class": "record",
+   "obj": "배상책임",
+   "obj_class": "money",
+   "id": "A15.N6",
+   "src": "L013993.A15.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "c"
+   ],
+   "subject": "법원(c)",
+   "cond": "⊤",
+   "act": "배상액고려사항(c,위반기간횟수)",
+   "tgt": "배상액 결정 사항",
+   "tgt_class": "record",
+   "obj": "배상책임",
+   "obj_class": "money",
+   "id": "A15.N7",
+   "src": "L013993.A15.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "c"
+   ],
+   "subject": "법원(c)",
+   "cond": "⊤",
+   "act": "배상액고려사항(c,재산상태)",
+   "tgt": "배상액 결정 사항",
+   "tgt_class": "record",
+   "obj": "배상책임",
+   "obj_class": "money",
+   "id": "A15.N8",
+   "src": "L013993.A15.P2.I7"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A8.P2",
+   "src": "L013993",
+   "sort": "과태료",
+   "imposer": "고용노동부장관",
+   "mandatory": true,
+   "subject": "경영책임자등(x)",
+   "trigger": "@breach[A8.N1](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 50000000
+    }
+   ]
+  },
+  {
+   "id": "A10.P1",
+   "src": "L013993.A10.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사업주(x) ∨ 경영책임자등(x)",
+   "trigger": "∃ r. 중대시민재해(r) ∧ 이르게하다(x,r) ∧ @breach[A9.N1](x,r)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 1000000000
+    }
+   ]
+  },
+  {
+   "id": "A10.P2",
+   "src": "L013993.A10.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사업주(x) ∨ 경영책임자등(x)",
+   "trigger": "∃ r. 중대시민재해(r) ∧ 이르게하다(x,r) ∧ @breach[A9.N1](x,r)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 100000000
+    }
+   ]
+  },
+  {
+   "id": "A6.P1",
+   "src": "L013993.A6.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 사업주(b) ∧ 위반(b,k)",
+   "trigger": "∃ b. 사업주(b) ∧ 위반(b,k) ∧ 중대산업재해가목(k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 1000000000
+    }
+   ]
+  },
+  {
+   "id": "A6.P2",
+   "src": "L013993.A6.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 사업주(b) ∧ 위반(b,k)",
+   "trigger": "∃ b. 사업주(b) ∧ 위반(b,k) ∧ 중대산업재해나목다목(k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 100000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

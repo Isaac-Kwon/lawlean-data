@@ -1,0 +1,745 @@
+{
+ "law": "L001135",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "미수범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A25",
+   "gloss": "x 는 실행에 착수하여 결과가 발생하지 아니한 범죄"
+  },
+  {
+   "name": "누범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A35",
+   "gloss": "x 는 누범"
+  },
+  {
+   "name": "공동범행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A2.P2",
+   "gloss": "x 는 2명 이상이 공동하여 범한 죄의 행위자"
+  },
+  {
+   "name": "가중대상죄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A2.P2",
+   "gloss": "c 는 제2항 각 호에 열거된 죄(형법 해당 조항)이고 i 는 그 호 번호에 해당하는 조항 집합의 원소"
+  },
+  {
+   "name": "가중형",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A2.P2",
+   "gloss": "형 f 는 형법 각 해당 조항에서 정한 형의 2분의 1까지 가중된 형"
+  },
+  {
+   "name": "누범가중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A2.P3",
+   "gloss": "x 가 이 법을 위반하여 2회 이상 징역형을 받은 후 다시 제2항 각 호 죄를 범하여 누범으로 처벌됨"
+  },
+  {
+   "name": "누범처벌구간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A2.P3",
+   "gloss": "i 호 구분에 따라 적용되는 징역 기간 구간 (1호 7년 이하, 2호 1년 이상 12년 이하, 3호 2년 이상 20년 이하)"
+  },
+  {
+   "name": "상습특수범미수범포함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A2.P3",
+   "gloss": "c 는 형법 해당 조항의 상습범, 특수범, 상습특수범 및 그 미수범을 포함하는 범죄"
+  },
+  {
+   "name": "형법260제3항적용배제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A2.P4",
+   "gloss": "제2항과 제3항의 경우 형법 제260조제3항 적용 배제 대상"
+  },
+  {
+   "name": "형법283제3항적용배제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A2.P4",
+   "gloss": "제2항과 제3항의 경우 형법 제283조제3항 적용 배제 대상"
+  },
+  {
+   "name": "미수범처벌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A6",
+   "gloss": "x 는 미수범으로서 처벌받는 범죄 (실행 착수 후 결과 미발생)"
+  },
+  {
+   "name": "제외범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A6",
+   "gloss": "x 는 미수범 처벌 제외 대상 죄 (형법 제136조 등 열거)"
+  },
+  {
+   "name": "주거침입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A319",
+   "gloss": "x 는 주거침입죄"
+  },
+  {
+   "name": "누범처벌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A3.P4",
+   "gloss": "x 는 이 법 위반으로 2회 이상 징역형을 받은 뒤 다시 범하여 누범으로 처벌되는 자"
+  },
+  {
+   "name": "특수범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A3.P4.I1",
+   "gloss": "c 는 형법 특수폭행·특수협박·특수주거침입·특수손괴 등 특수범죄 유형"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "유기징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A42",
+   "gloss": "x 는 유기징역"
+  },
+  {
+   "name": "가중대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A5.P1",
+   "gloss": "c 는 사건 k 로 가중되는 죄 (단체 이용 범죄)"
+  },
+  {
+   "name": "단체이용범죄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A5.P1",
+   "gloss": "y 는 x 가 제4조제1항 단체 또는 집단을 이용하여 범하게 한 죄 c"
+  },
+  {
+   "name": "형장단기가중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A5.P1",
+   "gloss": "사건 e 는 죄 c 에 대한 형의 장기 및 단기를 2분의 1까지 가중하는 것"
+  },
+  {
+   "name": "자금제공",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001135.A5.P2",
+   "gloss": "사건 e 는 x 가 단체 또는 집단 g 의 구성ㆍ유지를 위하여 자금 m 을 제공한 것"
+  },
+  {
+   "name": "제4조단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A4.P1",
+   "gloss": "x 는 제4조제1항의 단체 또는 집단 (범죄를 목적으로 하는 단체)"
+  },
+  {
+   "name": "유기징역3년이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A5.P2",
+   "gloss": "형 h 는 3년 이상의 유기징역"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A1",
+   "gloss": "x 는 법 y 의 목적 조문이다"
+  },
+  {
+   "name": "폭력행위등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A1",
+   "gloss": "x 는 폭력행위 등에 해당하는 행위이다"
+  },
+  {
+   "name": "처벌대상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A1",
+   "gloss": "x 는 집단적 또는 상습적으로 폭력행위 등을 범하거나 흉기 등을 휴대하여 폭력행위 등을 범한 사람 등이다"
+  },
+  {
+   "name": "위법성조각사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 위법성 조각 사유 (정당행위·정당방위·긴급피난·자구행위·승낙)"
+  },
+  {
+   "name": "위해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A8.P1",
+   "gloss": "c 는 사람 y 에게 가해진 위해"
+  },
+  {
+   "name": "방위행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A8.P1",
+   "gloss": "a 는 위해 c 를 예방하거나 방위하기 위한 행위 e"
+  },
+  {
+   "name": "정도초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A8.P2",
+   "gloss": "방위 행위 e 가 그 정도를 초과함"
+  },
+  {
+   "name": "공포경악흥분당황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A8.P3",
+   "gloss": "행위 e 가 야간·불안한 상태에서 공포·경악·흥분 또는 당황으로 인한 것임"
+  },
+  {
+   "name": "죄범함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A8.P1",
+   "gloss": "x 가 이 법에 규정된 죄 c 를 범함"
+  },
+  {
+   "name": "감경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A8.P2",
+   "gloss": "형 f 를 감경함 (행위자 x 에 대해)"
+  },
+  {
+   "name": "체포",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 체포 행위 (사람의 신체를 구속하는 강제처분)"
+  },
+  {
+   "name": "범인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A151",
+   "gloss": "x 는 범죄 y 의 범인"
+  },
+  {
+   "name": "뇌물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A129",
+   "gloss": "x 는 뇌물"
+  },
+  {
+   "name": "사법경찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관"
+  },
+  {
+   "name": "사법경찰관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관 또는 사법경찰리"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "죄범",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A9",
+   "gloss": "사람 x 가 죄 c 를 범함 (이 법에 규정된 죄)"
+  },
+  {
+   "name": "이법죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A9",
+   "gloss": "c 는 이 법(폭력행위 등 처벌에 관한 법률)에 규정된 죄"
+  },
+  {
+   "name": "수사안함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A9",
+   "gloss": "사법경찰관리 x 가 범인 y 를 수사하지 아니함 (정황상 해당 죄 범인)"
+  },
+  {
+   "name": "범인알고체포안함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A9",
+   "gloss": "x 가 범인 y 를 알면서 체포하지 아니함"
+  },
+  {
+   "name": "정보누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A9",
+   "gloss": "x 가 수사상 정보 i 를 누설함"
+  },
+  {
+   "name": "도주용이",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001135.A9",
+   "gloss": "x 가 정보 i 누설로 범인 y 의 도주를 용이하게 함"
+  },
+  {
+   "name": "수수요구약속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A9",
+   "gloss": "x 가 뇌물 b 를 수수·요구 또는 약속함"
+  },
+  {
+   "name": "제1항죄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A9",
+   "gloss": "x 가 제1항에 해당하는 죄 c 를 범함"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "보고안함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A10.P1",
+   "gloss": "x 가 범죄 발생 사실 k 를 자신에게 보고하지 아니함"
+  },
+  {
+   "name": "수사게을리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A10.P1",
+   "gloss": "x 가 수사를 게을리함"
+  },
+  {
+   "name": "부적당함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A10.P1",
+   "gloss": "x 가 사법경찰관리 y 로서 부적당하다고 인정됨"
+  },
+  {
+   "name": "범죄발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A10.P1",
+   "gloss": "k 는 제2조부터 제6조까지의 범죄가 발생한 사건"
+  },
+  {
+   "name": "요구함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A10.P1",
+   "gloss": "사건 e 로 징계·해임·교체임용을 요구함"
+  },
+  {
+   "name": "행정처분함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A10.P2",
+   "gloss": "사건 e 로 임명권자가 사법경찰관리에 대해 행정처분을 함"
+  },
+  {
+   "name": "통보함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A10.P2",
+   "gloss": "사건 e 로 관할 지방공소청장에게 사실을 통보함"
+  },
+  {
+   "name": "임명권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A10.P1",
+   "gloss": "x 는 사법경찰관리의 임명권자"
+  },
+  {
+   "name": "지방공소청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001135.A10.P1",
+   "gloss": "x 는 관할 지방공소청장"
+  },
+  {
+   "name": "제1항요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001135.A10.P2",
+   "gloss": "사건 e 로 임명권자 b 가 제1항의 요구를 받음"
+  },
+  {
+   "name": "이주이내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "2주일 이내",
+   "gloss": "사건 a 이후 사건 e 는 2주일 이내에 일어남"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "f"
+   ],
+   "subject": "공동범행(x)",
+   "cond": "가중대상죄(c,f)",
+   "act": "가중형(f,c) ∧ 형감경(f)",
+   "tgt": "형",
+   "tgt_class": "money",
+   "obj": "형",
+   "obj_class": "measure",
+   "note": "선언적 규정 — 가중 상한 1/2 이내",
+   "id": "A2.N1",
+   "src": "L001135.A2.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "i"
+   ],
+   "subject": "공동범행(x)",
+   "cond": "누범가중(x,c)",
+   "act": "누범처벌구간(c,i)",
+   "tgt": "징역형",
+   "tgt_class": "measure",
+   "obj": "형",
+   "obj_class": "measure",
+   "note": "선언적 규정 — 가중처벌 구간 정의",
+   "id": "A2.N2",
+   "src": "L001135.A2.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공동범행(x)",
+   "cond": "형법260제3항적용배제(c) ∨ 형법283제3항적용배제(c)",
+   "act": "¬ 적용(c)",
+   "tgt": "형법 제260조제3항",
+   "tgt_class": "rule",
+   "obj": "형법 적용",
+   "obj_class": "rule",
+   "note": "형법 제260조제3항 및 제283조제3항의 적용을 배제",
+   "id": "A2.N3",
+   "src": "L001135.A2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "미수범(x) ∧ ¬ 제외범죄(x)",
+   "act": "⊤",
+   "tgt": "미수범",
+   "tgt_class": "act",
+   "obj": "미수범",
+   "obj_class": "act",
+   "note": "선언적 규정: 제2조·제3조·제4조제2항·제5조의 미수범은 처벌한다는 취지; 제외범죄 목록은 형법 열거 죄명",
+   "id": "A6.N1",
+   "src": "L001135.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "누범처벌(x)",
+   "cond": "누범처벌(x)",
+   "act": "∃ k. 특수범죄(k) ∧ 가중형(k,x)",
+   "tgt": "징역형",
+   "tgt_class": "measure",
+   "obj": "누범",
+   "obj_class": "act",
+   "note": "가중 구분은 각 호 참조; 슬롯 본문은 선언적 가중처벌 규정",
+   "id": "A3.N1",
+   "src": "L001135.A3.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "k"
+   ],
+   "subject": "사람(x)",
+   "cond": "제4조단체(k) ∧ 단체이용범죄(x,c) ∧ 범죄(c)",
+   "act": "∃ e. 형장단기가중(e,c) ∧ 행위자(e,x)",
+   "tgt": "죄에 대한 형의 장기 및 단기",
+   "tgt_class": "measure",
+   "obj": "단체 이용 범죄",
+   "obj_class": "act",
+   "note": "가중 비율 2분의 1은 수량 measure 로 처리",
+   "id": "A5.N1",
+   "src": "L001135.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g",
+    "m",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "제4조단체(g) ∧ ¬ 구성원(x,g) ∧ 자금제공(e,x,g) ∧ 대상(e,m)",
+   "act": "∃ h. 유기징역3년이상(h) ∧ 행위자(e,x)",
+   "tgt": "자금 제공",
+   "tgt_class": "money",
+   "obj": "단체 또는 집단",
+   "obj_class": "body",
+   "note": "sanction 슬롯; 형은 sanctions 에서 처리",
+   "id": "A5.N2",
+   "src": "L001135.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(e,x) ∧ 처벌대상자(x)",
+   "tgt": "처벌",
+   "tgt_class": "act",
+   "obj": "폭력행위 등 처벌",
+   "obj_class": "act",
+   "note": "목적 선언 조문; 처벌은 목적 대상이며 규범적 의무 아님",
+   "id": "A1.N1",
+   "src": "L001135.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "죄범함(x,c) ∧ 위해(c,y) ∧ 사람(y) ∧ 행위(e) ∧ 행위자(e,x)",
+   "act": "방위행위(e,c)",
+   "tgt": "위해",
+   "tgt_class": "act",
+   "obj": "위해",
+   "obj_class": "act",
+   "exempt": "⊤",
+   "note": "'벌하지 아니한다' 는 위법성 조각 효과; 기호화는 방위행위 성립 조건으로 표현",
+   "id": "A8.N1",
+   "src": "L001135.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "f"
+   ],
+   "subject": "사람(x)",
+   "cond": "방위행위(e,c) ∧ 정도초과(e) ∧ 형(f)",
+   "act": "감경(x,f)",
+   "tgt": "형",
+   "tgt_class": "measure",
+   "obj": "형",
+   "obj_class": "measure",
+   "note": "감경 대상 형 f 는 제1항 행위자의 형",
+   "id": "A8.N2",
+   "src": "L001135.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "방위행위(e,c) ∧ 정도초과(e) ∧ 공포경악흥분당황(e) ∧ 행위자(e,x)",
+   "act": "위법성조각사유(e)",
+   "tgt": "행위",
+   "tgt_class": "act",
+   "obj": "행위",
+   "obj_class": "act",
+   "note": "'벌하지 아니한다' 를 위법성 조각 사유로 표현",
+   "id": "A8.N3",
+   "src": "L001135.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "지방공소청장(x)",
+   "cond": "관할(x,k) ∧ 범죄발생(k) ∧ (보고안함(x,k) ∨ 수사게을리(x) ∨ 부적당함(x,y)) ∧ 사법경찰관리(y)",
+   "act": "∃ e b. 요구함(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 임명권자(b) ∧ 대상(e,y)",
+   "tgt": "징계·해임·교체임용 요구",
+   "tgt_class": "measure",
+   "obj": "사법경찰관리",
+   "obj_class": "person",
+   "note": "관할 지방공소청장은 행정상 요구권자; 제2조부터 제6조까지 범죄 한정",
+   "id": "A10.N1",
+   "src": "L001135.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "b",
+    "a",
+    "y",
+    "e0"
+   ],
+   "subject": "임명권자(b)",
+   "cond": "제1항요구(e0,b) ∧ 사법경찰관리(y)",
+   "act": "∃ e1 e2 z. 행정처분함(e1) ∧ 행위자(e1,b) ∧ 대상(e1,y) ∧ 이주이내(e0,e1) ∧ 통보함(e2) ∧ 행위자(e2,b) ∧ 상대방(e2,z) ∧ 지방공소청장(z)",
+   "tgt": "행정처분 후 사실 통보",
+   "tgt_class": "record",
+   "obj": "사법경찰관리",
+   "obj_class": "person",
+   "id": "A10.N2",
+   "src": "L001135.A10.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A5.P2",
+   "src": "L001135",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A5.N2](x,g,m,e)",
+   "cap": []
+  },
+  {
+   "id": "A9.P1",
+   "src": "L001135.A9",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사법경찰관리(x)",
+   "trigger": "@breach[A9.N1](x,y,i,c)",
+   "cap": []
+  },
+  {
+   "id": "A9.P2",
+   "src": "L001135.A9",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[A9.N2](x,b,c)",
+   "cap": []
+  }
+ ],
+ "deemings": []
+}

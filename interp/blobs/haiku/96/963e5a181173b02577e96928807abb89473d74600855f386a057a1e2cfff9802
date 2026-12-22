@@ -1,0 +1,2829 @@
+{
+ "law": "L014895",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "영장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A12",
+   "gloss": "x 는 법관이 발부한 영장"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "범인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001692.A151",
+   "gloss": "x 는 범죄 y 의 범인"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "범인은닉",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A151",
+   "gloss": "x 는 범인은닉죄"
+  },
+  {
+   "name": "위증죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A152",
+   "gloss": "x 는 위증죄"
+  },
+  {
+   "name": "증거인멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A155",
+   "gloss": "x 는 증거인멸죄"
+  },
+  {
+   "name": "장물죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A362",
+   "gloss": "x 는 장물죄"
+  },
+  {
+   "name": "장물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A362",
+   "gloss": "x 는 장물"
+  },
+  {
+   "name": "회피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A49",
+   "gloss": "x 는 사건 y 의 회피"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "증거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A288",
+   "gloss": "x 는 증거"
+  },
+  {
+   "name": "감정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A333",
+   "gloss": "x 는 감정"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "고소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A223",
+   "gloss": "x 는 고소 (피해자 등의 범죄사실 신고와 소추 요구)"
+  },
+  {
+   "name": "고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A234",
+   "gloss": "x 는 고발"
+  },
+  {
+   "name": "수사대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A2.P1",
+   "gloss": "x 는 이 법에 따른 특별검사의 수사대상 사건"
+  },
+  {
+   "name": "관련사건",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "y",
+    "z"
+   ],
+   "def": "∃ c. 수사대상(c) ∧ 관련(y,z,c)",
+   "src": "L014895.A2.P3",
+   "gloss": "y 는 수사대상 사건 c 와 관련된 사건 z"
+  },
+  {
+   "name": "관련",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014895.A2.P3",
+   "gloss": "y 가 z 와 사건 c 에 관련됨"
+  },
+  {
+   "name": "특별검사수사방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A2.P2",
+   "gloss": "x 가 특별검사 수사를 방해하거나 지장을 줌 (사건 e)"
+  },
+  {
+   "name": "직무회피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A2.P2",
+   "gloss": "x 가 사건 k 에 관하여 직무수행을 회피함"
+  },
+  {
+   "name": "공정직무곤란",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "공정한 직무수행이 곤란하다고 판단되는 경우",
+   "src": "L014895.A2.P2"
+  },
+  {
+   "name": "공직자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A2.P2",
+   "gloss": "x 는 제1항의 수사대상이 되는 공직자"
+  },
+  {
+   "name": "대상사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A2.P1.I1",
+   "gloss": "사건 k 가 제1호 채수근 해병 사망 사건 등 수사대상 호에 해당"
+  },
+  {
+   "name": "범인은닉증거인멸위증허위감정통역장물죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A2.P3.I1",
+   "gloss": "x 는 범인은닉죄·증거인멸죄·위증죄·허위감정통역죄·장물에 관한 죄 또는 그 본범의 죄"
+  },
+  {
+   "name": "공통증거범죄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A2.P3.I2",
+   "gloss": "범죄 x 가 수사사건과 영장 확보 증거물을 공통으로 함"
+  },
+  {
+   "name": "처분범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A2.P3.I3",
+   "gloss": "x 는 범죄수익의 원인 또는 처분으로 인한 형법 제129·133·355·356조의 죄"
+  },
+  {
+   "name": "동일목적범죄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A2.P3.I4",
+   "gloss": "범죄 x 가 사건 k 와 1개 목적을 위해 동시 또는 수단결과 관계로 행해짐"
+  },
+  {
+   "name": "의혹사건고소고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A2.P3.I5",
+   "gloss": "x 는 제1항제1호~제7호 의혹사건과 관련된 고소 또는 고발 사건"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "예비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 예비"
+  },
+  {
+   "name": "특별검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A4",
+   "gloss": "x 는 특별검사"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A4",
+   "gloss": "사건 e 로 개체 y 를 특별검사로 임명"
+  },
+  {
+   "name": "결격사유해당",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014895.A4",
+   "params": [
+    "x"
+   ],
+   "def": "대한민국국민아님(x) ∨ 공무원(x) ∨ 전직공무원1년이내(x) ∨ 정당당적보유(x) ∨ 선거후보등록(x) ∨ 국가공무원법33조해당(x)"
+  },
+  {
+   "name": "대한민국국민아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A4.I1",
+   "gloss": "x 는 대한민국 국민이 아니다"
+  },
+  {
+   "name": "전직공무원1년이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A4.I3",
+   "gloss": "x 는 특별검사 임명일 전 1년 이내에 공무원(제2호의 직)에 있었다"
+  },
+  {
+   "name": "정당당적보유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A4.I4",
+   "gloss": "x 는 정당의 당적을 가졌거나 가졌던 자"
+  },
+  {
+   "name": "선거후보등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A4.I5",
+   "gloss": "x 는 공직선거법에 따른 선거에 후보자(예비후보자 포함)로 등록한 사람"
+  },
+  {
+   "name": "국가공무원법33조해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A4.I6",
+   "gloss": "x 는 국가공무원법 제33조 각 호의 어느 하나에 해당하는 자"
+  },
+  {
+   "name": "정치적중립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895",
+   "gloss": "x 는 정치적으로 중립을 지키는 상태이다"
+  },
+  {
+   "name": "독립직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895",
+   "gloss": "x 가 개체 k 와 무관하게 자신의 직무를 독립하여 수행한다"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895",
+   "gloss": "x 는 특별검사의 직무이다"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "사법경찰관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A197",
+   "gloss": "x 는 사법경찰관"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "특별검사보후보자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A7.P1",
+   "gloss": "x 는 특별검사 보 임명을 위해 선정된 후보자"
+  },
+  {
+   "name": "특별검사보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A7.P1",
+   "gloss": "x 는 특별검사보"
+  },
+  {
+   "name": "특별수사관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A7.P3",
+   "gloss": "x 는 특별수사관"
+  },
+  {
+   "name": "파견검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A7.P2",
+   "gloss": "x 는 특별검사 측에 파견된 검사"
+  },
+  {
+   "name": "재직연수충족",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014895.A7.P1",
+   "see": "L001710.A42.P1",
+   "gloss": "x 는 법원조직법 제42조제1항 각 호의 직에 7년 이상 재직한 사람"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A7.P1",
+   "gloss": "e 는 사건 k 의 임명을 대통령에게 요청하는 행위"
+  },
+  {
+   "name": "통지기한내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "요청을 받은 날로부터 3일 이내에",
+   "src": "L014895.A7.P1",
+   "gloss": "사건 a 로부터 e 가 3일 이내에 이루어짐"
+  },
+  {
+   "name": "임명불이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A7.P1",
+   "gloss": "대통령이 특별검사보 임명을 하지 아니함"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A7.P2",
+   "gloss": "x 가 y 에 대해 지휘·감독을 행함"
+  },
+  {
+   "name": "공소유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A7.P2",
+   "gloss": "x 가 사건 k 의 공소를 유지함"
+  },
+  {
+   "name": "사법경찰관직무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A7.P4",
+   "gloss": "x 가 사건 k 수사 범위에서 사법경찰관 직무를 수행"
+  },
+  {
+   "name": "사건범위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A2.P1",
+   "gloss": "사건 k 가 제2조제1항 각 호의 수사대상"
+  },
+  {
+   "name": "최소인원유지",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "최소한의 범위",
+   "src": "L014895.A7.P6",
+   "gloss": "인원 y 를 최소한의 범위로 유지함"
+  },
+  {
+   "name": "업무보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A7.P6",
+   "gloss": "y 가 특별검사 업무를 보조함"
+  },
+  {
+   "name": "수사완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A7.P6",
+   "gloss": "사건 k 의 수사가 완료됨"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "처리보고대상사건",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014895.A11",
+   "params": [
+    "k"
+   ],
+   "def": "∃ e. 사건(k) ∧ 제2조대상(k,e)",
+   "gloss": "k 는 제2조제1항 각 호의 사건"
+  },
+  {
+   "name": "공소불제기결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A11",
+   "gloss": "a 는 사건 k 에 대해 공소를 제기하지 아니하는 결정"
+  },
+  {
+   "name": "공소제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A11",
+   "gloss": "a 는 사건 k 에 대해 공소를 제기한 것"
+  },
+  {
+   "name": "판결확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A11",
+   "gloss": "사건 k 의 판결이 확정된 것 (a 는 그 확정 사건)"
+  },
+  {
+   "name": "제2조대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A2.P1",
+   "gloss": "k 는 제2조제1항 각 호의 수사대상 사건 (e 는 해당 호의 사건)"
+  },
+  {
+   "name": "보고기한",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L014895.A11",
+   "phrase": "10일 이내",
+   "gloss": "사건 a 에 대해 10일 이내에 보고"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "사건대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A2",
+   "gloss": "x 는 제2조제1항 각 호의 사건 (특별검사 수사대상 사건)"
+  },
+  {
+   "name": "수사과정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A12",
+   "gloss": "x 는 피의사실 외의 수사과정"
+  },
+  {
+   "name": "언론브리핑",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A12",
+   "gloss": "사건 e 는 사건 c 에 대한 언론브리핑 실시 행위"
+  },
+  {
+   "name": "국민알권리보장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A12",
+   "gloss": "x 는 국민의 알권리 보장 목적"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "보수대우준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A13.P1",
+   "gloss": "x 의 보수와 대우가 y 의 예에 준한다"
+  },
+  {
+   "name": "경비지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A13.P4",
+   "gloss": "정부 x 가 사건 e 에서 경비 c 를 지급한다"
+  },
+  {
+   "name": "장비제공요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A13.P5",
+   "gloss": "특별검사 x 가 사건 e 에서 장비 제공을 기관 y 에 요청한다"
+  },
+  {
+   "name": "요청받은기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A13.P5",
+   "gloss": "x 는 장비 제공 요청을 받은 기관"
+  },
+  {
+   "name": "정당한사유부재",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L014895.A13.P5",
+   "gloss": "정당한 사유가 없다는 불확정 개념"
+  },
+  {
+   "name": "광역공소청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A13.P1",
+   "gloss": "x 는 광역공소청장"
+  },
+  {
+   "name": "지방공소청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A13.P2",
+   "gloss": "x 는 지방공소청장"
+  },
+  {
+   "name": "별정직국가공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A13.P3",
+   "gloss": "x 는 3급부터 5급까지 상당의 별정직 국가공무원"
+  },
+  {
+   "name": "해임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A15",
+   "gloss": "x 가 y 를 해임한다"
+  },
+  {
+   "name": "결격사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A15.P1.I1",
+   "gloss": "x 에게 결격사유가 있다"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A15.P1.I3",
+   "gloss": "x 가 규정 y 를 위반한다"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A15.P2",
+   "gloss": "x 가 y 에게 통보한다"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A15.P2",
+   "gloss": "규정 x 를 y 에 준용한다"
+  },
+  {
+   "name": "파견공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A15.P4",
+   "gloss": "x 는 파견공무원"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L014895.A15.P2",
+   "gloss": "사건 a 로부터 e 까지 지체 없이"
+  },
+  {
+   "name": "제외사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A15.P1",
+   "gloss": "x 는 해임 제외 사유 (다음 각 호의 경우)"
+  },
+  {
+   "name": "직무수행필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A15.P4",
+   "gloss": "x 는 직무수행을 위하여 필요한 때"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "파면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A16",
+   "gloss": "x 는 파면되는 자 (파면 처분을 받는 신분)"
+  },
+  {
+   "name": "탄핵",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A16",
+   "gloss": "e 는 x 에 대한 탄핵 (파면 사유를 이루는 선고 사건)"
+  },
+  {
+   "name": "금고이상형선고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A16",
+   "gloss": "e 는 x 가 금고 이상의 형을 선고받는 사건"
+  },
+  {
+   "name": "기일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A165",
+   "gloss": "x 는 기일"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A17",
+   "gloss": "e 는 사항 c 를 대통령에게 서면으로 보고하는 사건"
+  },
+  {
+   "name": "비용활동사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A17",
+   "gloss": "x 는 비용지출 및 활동내역 등에 관한 사항"
+  },
+  {
+   "name": "업무서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A17",
+   "gloss": "x 는 특별검사가 보관하는 업무 관련 서류 등"
+  },
+  {
+   "name": "인계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A17",
+   "gloss": "e 는 업무서류 c 를 검찰총장에게 넘기는 사건"
+  },
+  {
+   "name": "중간보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A17",
+   "gloss": "e 는 공소제기일까지의 비용활동사항 c 를 대통령에게 서면으로 중간보고하는 사건"
+  },
+  {
+   "name": "10일이내",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L014895.A17",
+   "phrase": "10일 이내"
+  },
+  {
+   "name": "군사법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A110",
+   "gloss": "x 는 군사법원"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "전속관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A31",
+   "gloss": "x 는 사건 y 의 전속관할"
+  },
+  {
+   "name": "재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판 (판결·결정·명령)"
+  },
+  {
+   "name": "합의부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 합의부"
+  },
+  {
+   "name": "재판권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A18.P1",
+   "gloss": "x 법원이 사건 y 에 대해 재판권을 가진다"
+  },
+  {
+   "name": "특별검사사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A18.P1",
+   "gloss": "x 는 이 법에 따라 특별검사가 공소를 제기하거나 공소유지를 위해 이첩받은 사건"
+  },
+  {
+   "name": "제1심재판",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A18.P2",
+   "gloss": "x 는 사건 y 에 관한 제1심 재판"
+  },
+  {
+   "name": "서울중앙지방법원합의부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A18.P2",
+   "gloss": "x 는 서울중앙지방법원 합의부"
+  },
+  {
+   "name": "방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A20",
+   "gloss": "x 가 사건 e 로 특별검사등의 직무수행을 방해함"
+  },
+  {
+   "name": "특별검사등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A8.P1",
+   "gloss": "x 는 특별검사등"
+  },
+  {
+   "name": "위계",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L014895.A20",
+   "phrase": "위계"
+  },
+  {
+   "name": "위력",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L014895.A20",
+   "phrase": "위력"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A20",
+   "gloss": "e 는 특별검사등의 직무수행"
+  },
+  {
+   "name": "비밀누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A21.P1",
+   "gloss": "x 가 사건 e 로 비밀 i 를 누설함"
+  },
+  {
+   "name": "수사내용누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A21.P2",
+   "gloss": "x 가 사건 e 로 수사내용 i 를 공표하거나 누설함"
+  },
+  {
+   "name": "정보보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A21.P3",
+   "gloss": "x 가 사건 e 로 정보 i 를 소속 기관에 보고함"
+  },
+  {
+   "name": "직무보조자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A21.P1",
+   "gloss": "x 는 특별검사의 직무보조를 위하여 채용된 자"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "직무보조채용자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A22",
+   "gloss": "x 는 특별검사의 직무보조를 위하여 채용된 자"
+  },
+  {
+   "name": "벌칙적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A22",
+   "gloss": "e 는 x 에 대하여 「형법」이나 그 밖의 법률에 따른 벌칙을 적용하는 사건"
+  },
+  {
+   "name": "목적규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A1",
+   "gloss": "x 는 이 법의 목적을 선언하는 조항"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "소환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A6.P2",
+   "gloss": "x 가 y 를 소환한다"
+  },
+  {
+   "name": "조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A6.P2",
+   "gloss": "x 가 y 를 조사한다"
+  },
+  {
+   "name": "직무범위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A6.P1",
+   "gloss": "x 는 특별검사의 직무범위에 속한다"
+  },
+  {
+   "name": "수사협조요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014895.A6.P3",
+   "gloss": "x 가 y 에게 사건 z 관련 자료 제출 등 수사협조를 요청한다"
+  },
+  {
+   "name": "파견요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A6.P4",
+   "gloss": "x 가 y 에게 소속 공무원 파견근무를 요청한다"
+  },
+  {
+   "name": "파견인원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A6.P5",
+   "gloss": "x 는 전체 파견인원이다"
+  },
+  {
+   "name": "고위공직자범죄수사처파견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A6.P5",
+   "gloss": "x 는 고위공직자범죄수사처에서 파견받은 인원이다"
+  },
+  {
+   "name": "요청이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A6.P6",
+   "gloss": "x 가 y 요청에 따른다"
+  },
+  {
+   "name": "징계절차개시요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014895.A6.P6",
+   "gloss": "x 가 y 에게 z 에 대한 징계절차 개시를 요청한다"
+  },
+  {
+   "name": "관계기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A6.P3",
+   "gloss": "x 는 관계 기관의 장이다"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "준비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A9.P1",
+   "gloss": "x 는 특별검사의 수사 준비 활동"
+  },
+  {
+   "name": "준비기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P1",
+   "gloss": "x 가 임명 후 준비기간 (임명일부터 20일 이내)"
+  },
+  {
+   "name": "신속증거수집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P1",
+   "gloss": "사건 k 에 대해 증거 멸실을 막기 위한 신속한 증거 수집 필요"
+  },
+  {
+   "name": "수사진행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P1",
+   "gloss": "x 가 사건 k 에 대해 준비기간 중에도 수사를 진행하는 것"
+  },
+  {
+   "name": "공소결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P2",
+   "gloss": "x 가 사건 k 에 대해 공소제기 여부를 결정한 것"
+  },
+  {
+   "name": "수사기간연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P3",
+   "gloss": "x 의 수사기간 연장 (1회 30일)"
+  },
+  {
+   "name": "연장횟수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P3",
+   "gloss": "수사기간 연장 횟수 (2회 한정)"
+  },
+  {
+   "name": "사유보고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014895.A9.P3",
+   "gloss": "x 가 y(대통령·국회)에게 서면으로 사유 z 를 보고하는 것"
+  },
+  {
+   "name": "연장사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P3",
+   "gloss": "c 는 수사 완료 또는 공소결정이 기간 내에 곤란한 사유"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P4",
+   "gloss": "대통령 y 가 특별검사 x 의 추가 연장을 승인한 것"
+  },
+  {
+   "name": "추가연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P4",
+   "gloss": "대통령 승인 후 1회 30일 추가 연장"
+  },
+  {
+   "name": "승인요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P5",
+   "gloss": "특별검사가 보고·승인요청을 한 것 (수사기간 만료 3일 전까지)"
+  },
+  {
+   "name": "승인통지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014895.A9.P5",
+   "gloss": "대통령 y 가 특별검사 x 에게 승인 여부를 통지한 것"
+  },
+  {
+   "name": "통지불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P5",
+   "gloss": "대통령이 승인 여부를 통지하지 않은 상태"
+  },
+  {
+   "name": "배당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P7",
+   "gloss": "사법경찰관 y 가 사건 k 를 배당받은 것"
+  },
+  {
+   "name": "혐의인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P7",
+   "gloss": "사건 k 에 범죄 혐의가 있다고 인정되는 것"
+  },
+  {
+   "name": "송치",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014895.A9.P7",
+   "gloss": "사법경찰관 x 가 사건 k 를 지방공소청장 y 에게 송치한 것"
+  },
+  {
+   "name": "처리보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P8",
+   "gloss": "사건 처리보고 (제11조 준용)"
+  },
+  {
+   "name": "국가수사본부장",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000992.A16",
+   "src": "L014895.A9.P6"
+  },
+  {
+   "name": "여부결정불가",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "결정하기 어려운 경우",
+   "src": "L014895.A9.P3"
+  },
+  {
+   "name": "여부결정미완",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P6",
+   "gloss": "사건 k 의 공소제기 여부를 결정하지 못한 상태"
+  },
+  {
+   "name": "수사미완",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A9.P3",
+   "gloss": "사건 k 의 수사를 기간 내에 완료하지 못한 상태"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L014895.A14.P1",
+   "phrase": "정당한 사유",
+   "gloss": "x 에게 퇴직을 막을 정당한 사유가 있다"
+  },
+  {
+   "name": "퇴직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A14.P1",
+   "gloss": "사건 e 로 x 가 직을 떠남"
+  },
+  {
+   "name": "사퇴서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A14.P2",
+   "gloss": "c 는 특별검사가 퇴직 의사를 적어 낸 서면"
+  },
+  {
+   "name": "후임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A14.P2",
+   "gloss": "x 가 y 의 뒤를 잇는 특별검사"
+  },
+  {
+   "name": "승계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A14.P2",
+   "gloss": "x 가 y 의 직무를 넘겨받음"
+  },
+  {
+   "name": "수사기간산입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A14.P3",
+   "gloss": "기간 t 가 수사기간에 산입됨"
+  },
+  {
+   "name": "퇴직당연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A14.P4",
+   "gloss": "사건 e 로 x 가 별도 처분 없이 당연히 퇴직함"
+  },
+  {
+   "name": "결정공소불제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A14.P4",
+   "gloss": "사건 e 에서 x 가 공소를 제기하지 아니하는 결정을 함"
+  },
+  {
+   "name": "국회의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A3.P1",
+   "gloss": "x 는 국회의장"
+  },
+  {
+   "name": "후보자추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A3.P2",
+   "gloss": "사건 e 는 특별검사 임명을 위한 후보자추천 의뢰"
+  },
+  {
+   "name": "서면요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A3.P1",
+   "gloss": "사건 e 는 서면으로 한 요청"
+  },
+  {
+   "name": "교섭단체의석최다단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A3.P2",
+   "gloss": "x 는 더불어민주당과 비교섭단체 중 의석수가 가장 많은 단체"
+  },
+  {
+   "name": "법원직재직자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A3.P3",
+   "gloss": "x 는 법원조직법 제42조제1항 각 호의 직에 15년 이상(합산 가능) 있던 사람"
+  },
+  {
+   "name": "연장자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A3.P5",
+   "gloss": "x 는 추천후보자 중 연장자"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "재판장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A135",
+   "gloss": "x 는 재판부 y 의 재판장"
+  },
+  {
+   "name": "공소제기재판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A10.P1",
+   "gloss": "x 는 특별검사가 공소제기한 사건의 재판"
+  },
+  {
+   "name": "우선신속",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "다른 재판에 우선하여 신속히",
+   "src": "L014895.A10.P1"
+  },
+  {
+   "name": "선고기한",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "6개월 이내 / 3개월 이내",
+   "src": "L014895.A10.P1",
+   "gloss": "사건 a 로부터 판결 선고 e 까지의 기간 제한"
+  },
+  {
+   "name": "기간7일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A10.P2",
+   "gloss": "x 는 형사소송법 해당 조문의 기간을 7일로 하는 기간"
+  },
+  {
+   "name": "심리공개",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014895.A10.P3",
+   "gloss": "x 는 제2조제1항 사건 재판의 심리와 판결을 공개함"
+  },
+  {
+   "name": "중계신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A10.P4",
+   "gloss": "x 가 재판 k 의 중계를 신청함"
+  },
+  {
+   "name": "중계허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A10.P4",
+   "gloss": "재판장 x 가 재판 k 의 중계를 허가함"
+  },
+  {
+   "name": "특별한사정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사정",
+   "src": "L014895.A10.P4"
+  },
+  {
+   "name": "중계불허",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A10.P4",
+   "gloss": "재판장 x 가 결정으로 재판 k 의 중계를 불허함"
+  },
+  {
+   "name": "불허이유선고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A10.P4",
+   "gloss": "x 가 불허의 이유를 밝혀 선고함"
+  },
+  {
+   "name": "재판기록속기녹음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A10.P5",
+   "gloss": "재판 k 의 심리 전부를 속기하고 녹음 또는 영상녹화함"
+  },
+  {
+   "name": "비식별조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014895.A10.P6",
+   "gloss": "x 가 재판 k 의 내용에 대해 비식별조치를 함"
+  },
+  {
+   "name": "책임면제",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "민사상ㆍ형사상 책임을 지지 아니한다",
+   "src": "L014895.A10.P6",
+   "gloss": "x 가 재판 k 의 중계와 관련하여 민사상·형사상 책임을 지지 아니함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ c. 수사대상(c) → 대상사건(c,c)",
+   "tgt": "수사대상 사건",
+   "tgt_class": "proceeding",
+   "obj": "수사대상",
+   "obj_class": "proceeding",
+   "note": "수사대상은 제1호~제8호 사건 및 관련 사건으로 한정",
+   "id": "A2.N1",
+   "src": "L014895.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공직자(x)",
+   "cond": "수사대상(e) ∧ 특별검사수사방해(x,e)",
+   "act": "⊥",
+   "tgt": "특별검사 수사",
+   "tgt_class": "proceeding",
+   "obj": "특별검사 수사",
+   "obj_class": "proceeding",
+   "note": "방해하거나 지장을 주는 행위 금지",
+   "id": "A2.N2",
+   "src": "L014895.A2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공직자(x)",
+   "cond": "수사대상(k) ∧ 공정직무곤란(x,k)",
+   "act": "직무회피(x,k)",
+   "tgt": "직무수행",
+   "tgt_class": "act",
+   "obj": "특별검사 수사",
+   "obj_class": "proceeding",
+   "note": "공정한 직무수행이 곤란하다고 판단되는 경우에 한함",
+   "id": "A2.N3",
+   "src": "L014895.A2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "결격사유해당(x)",
+   "cond": "결격사유해당(x)",
+   "act": "∃ e y. 임명(e) ∧ 행위자(e,y) ∧ 대상(e,x) ∧ 내용(e,특별검사)",
+   "tgt": "특별검사 임명",
+   "tgt_class": "body",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "임명권자가 결격자를 특별검사로 임명하는 행위 금지; 주체 명시 없어 vars 의 행위자는 임명권자로 암묵 결속",
+   "id": "A4.N1",
+   "src": "L014895.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "⊤",
+   "act": "정치적중립(x)",
+   "tgt": "정치적 중립",
+   "tgt_class": "act",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "정치적으로 중립을 지켜야 한다 — 의무 양태",
+   "id": "A5.N1",
+   "src": "L014895.A5"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "직무(k)",
+   "act": "독립직무수행(x,k)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "독립하여 직무를 수행한다 — 직무 수행 권한·독립성 선언",
+   "id": "A5.N2",
+   "src": "L014895.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "재직연수충족(y)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,y)",
+   "tgt": "대통령",
+   "tgt_class": "body",
+   "obj": "특별검사보",
+   "obj_class": "body",
+   "note": "8명 후보자 선정 요청 (권한)",
+   "id": "A7.N1",
+   "src": "L014895.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "대통령(x)",
+   "cond": "∃ e. 요청(e) ∧ 상대방(e,x) ∧ 대상(e,y) ∧ 통지기한내(a,e)",
+   "act": "∃ z. 임명(e,z) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 특별검사보(z)",
+   "tgt": "특별검사보 후보자 4명",
+   "tgt_class": "body",
+   "obj": "특별검사보",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L014895.A7.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "특별검사보(x)",
+   "cond": "사건범위(k)",
+   "act": "∃ e. 지휘감독(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "특별수사관·파견공무원",
+   "tgt_class": "body",
+   "obj": "특별검사보",
+   "obj_class": "body",
+   "id": "A7.N4",
+   "src": "L014895.A7.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "파견검사(x)",
+   "cond": "사건범위(k)",
+   "act": "∃ e. 공소유지(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "공소유지",
+   "tgt_class": "proceeding",
+   "obj": "공소",
+   "obj_class": "proceeding",
+   "note": "법정에서 공소유지",
+   "id": "A7.N5",
+   "src": "L014895.A7.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "필요(x)",
+   "act": "∃ e. 임명(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 특별수사관(y)",
+   "tgt": "특별수사관",
+   "tgt_class": "body",
+   "obj": "특별수사관",
+   "obj_class": "body",
+   "note": "50명 이내",
+   "id": "A7.N6",
+   "src": "L014895.A7.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "특별수사관(x)",
+   "cond": "사건범위(k)",
+   "act": "∃ e. 사법경찰관직무(e,k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "사법경찰관 직무",
+   "tgt_class": "act",
+   "obj": "사법경찰관",
+   "obj_class": "body",
+   "id": "A7.N7",
+   "src": "L014895.A7.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "수사완료(k) ∧ 공소유지필요(k)",
+   "act": "∀ y. 업무보조(y,x) → 최소인원유지(y)",
+   "tgt": "업무보조 인원",
+   "tgt_class": "body",
+   "obj": "업무보조 인원",
+   "obj_class": "body",
+   "id": "A7.N9",
+   "src": "L014895.A7.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "처리보고대상사건(k) ∧ 사건(k) ∧ (공소불제기결정(a,k) ∨ 공소제기(a,k) ∨ 판결확정(a,k)) ∧ 행위자(a,x)",
+   "act": "∃ e1 d. 보고(e1) ∧ 행위자(e1,x) ∧ 상대방(e1,d) ∧ 대상(e1,k) ∧ 내용(e1,a) ∧ 보고기한(a,e1) ∧ ∀ y. 대통령(y) → ∃ e2. 보고(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 대상(e2,k) ∧ 내용(e2,a) ∧ 보고기한(a,e2)",
+   "tgt": "사건 처리 결과",
+   "tgt_class": "record",
+   "obj": "사건",
+   "obj_class": "proceeding",
+   "note": "국회에 대한 보고도 동일 구조로 병렬(대통령과 국회 모두). 서면 방식은 act 의 보고 방식으로 간주; 기한 기산점은 보고기한 술어가 사건 a 와 행위 e 사이 간격을 규정",
+   "id": "A11.N1",
+   "src": "L014895.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "사건대상(c) ∧ 수사과정(c)",
+   "act": "∃ e. 언론브리핑(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "언론브리핑",
+   "tgt_class": "act",
+   "obj": "수사과정",
+   "obj_class": "record",
+   "exempt": "피의사실(c)",
+   "note": "'국민의 알권리 보장을 위하여' 는 목적 조건으로 원자 국민알권리보장 에 묶음; 피의사실 외 수사과정만 대상",
+   "id": "A12.N1",
+   "src": "L014895.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "광역공소청장(y)",
+   "act": "보수대우준용(x,y)",
+   "tgt": "특별검사의 보수와 대우",
+   "tgt_class": "right",
+   "obj": "보수와 대우",
+   "obj_class": "right",
+   "id": "A13.N1",
+   "src": "L014895.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "특별검사보(x)",
+   "cond": "지방공소청장(y)",
+   "act": "보수대우준용(x,y)",
+   "tgt": "특별검사보의 보수와 대우",
+   "tgt_class": "right",
+   "obj": "보수와 대우",
+   "obj_class": "right",
+   "id": "A13.N2",
+   "src": "L014895.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "특별수사관(x)",
+   "cond": "별정직국가공무원(y)",
+   "act": "보수대우준용(x,y)",
+   "tgt": "특별수사관의 보수와 대우",
+   "tgt_class": "right",
+   "obj": "보수와 대우",
+   "obj_class": "right",
+   "id": "A13.N3",
+   "src": "L014895.A13.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "경비지급(e,c) ∧ 행위자(e,x)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "특별검사 직무수행 경비",
+   "obj_class": "money",
+   "id": "A13.N4",
+   "src": "L014895.A13.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 장비제공요청(e,y) ∧ 행위자(e,x)",
+   "tgt": "장비의 제공",
+   "tgt_class": "act",
+   "obj": "사무실과 통신시설 등 장비",
+   "obj_class": "record",
+   "id": "A13.N5",
+   "src": "L014895.A13.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "요청받은기관(x)",
+   "cond": "정당한사유부재(x)",
+   "act": "⊤",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "장비 제공 요청",
+   "obj_class": "proceeding",
+   "exempt": "정당한사유부재(x)",
+   "id": "A13.N6",
+   "src": "L014895.A13.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "대통령(x)",
+   "cond": "¬ 제외사유(y)",
+   "act": "해임(x,y)",
+   "tgt": "특별검사 또는 특별검사보",
+   "tgt_class": "body",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "exempt": "결격사유(y) ∨ (∃ z. 요청(z,y))",
+   "note": "예외는 각 호 열거 사유",
+   "id": "A15.N1",
+   "src": "L014895.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "대통령(x)",
+   "cond": "∃ z. 해임(x,z) ∧ 특별검사(z)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 지체없이(a,e)",
+   "tgt": "국회 통보",
+   "tgt_class": "record",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "id": "A15.N2",
+   "src": "L014895.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "y"
+   ],
+   "subject": "대통령(x)",
+   "cond": "∃ z. 해임(x,z) ∧ 특별검사(z)",
+   "act": "∃ w. 임명(x,w) ∧ 특별검사(w) ∧ 후임(w)",
+   "tgt": "후임 특별검사",
+   "tgt_class": "body",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "id": "A15.N3",
+   "src": "L014895.A15.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "대통령(x)",
+   "cond": "(∃ w. 사망(w) ∧ 특별검사보(w)) ∨ (∃ z. 해임(x,z) ∧ 특별검사보(z))",
+   "act": "∃ w. 임명(x,w) ∧ 특별검사보(w) ∧ 후임(w)",
+   "tgt": "후임 특별검사보",
+   "tgt_class": "body",
+   "obj": "특별검사보",
+   "obj_class": "body",
+   "exempt": "∃ z. 해임(x,z) ∧ 특별검사보(z) ∧ 요청(z,x)",
+   "id": "A15.N5",
+   "src": "L014895.A15.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "직무수행필요(x)",
+   "act": "(∃ w. 해임(x,w) ∧ 특별수사관(w)) ∨ (∃ w. 요청(x,w) ∧ 파견공무원(w))",
+   "tgt": "특별수사관 또는 파견공무원 교체",
+   "tgt_class": "body",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "id": "A15.N6",
+   "src": "L014895.A15.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "특별검사(x) ∨ 특별검사보(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "파면",
+   "tgt_class": "measure",
+   "obj": "신분보장",
+   "obj_class": "right",
+   "note": "파면은 탄핵 또는 금고 이상의 형 선고가 있는 경우에만 가능하다는 제한 규정; 위 어휘 중 탄핵·금고이상형선고 사건을 exempt 로 사용",
+   "id": "A16.N1",
+   "src": "L014895.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "공소불제기결정(k,x) ∨ 판결확정(k,x)",
+   "act": "∃ e c. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,대통령) ∧ 내용(e,c) ∧ 비용활동사항(c)",
+   "tgt": "비용지출 및 활동내역 등에 관한 사항",
+   "tgt_class": "record",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "규칙판정 skip 대상이 아니므로 declaration 으로 표시; 실질은 보고 의무",
+   "id": "A17.N1",
+   "src": "L014895.A17"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "공소불제기결정(k,x) ∨ 판결확정(k,x)",
+   "act": "∃ e c. 인계(e) ∧ 행위자(e,x) ∧ 상대방(e,검찰총장) ∧ 내용(e,c) ∧ 업무서류(c)",
+   "tgt": "업무 관련 서류 등",
+   "tgt_class": "record",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "exempt": "공소제기(k,x) ∧ ¬(판결확정(k,x))",
+   "note": "단서는 중간보고 의무이며 인계 의무에 대한 면제가 아님; exempt 는 본 조 단서 해석상 공소제기 경우 인계 시점 차이를 나타내나 원문상 인계 면제 규정 없음",
+   "id": "A17.N2",
+   "src": "L014895.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법원(x)",
+   "cond": "특별검사사건(y)",
+   "act": "재판권(x,y)",
+   "tgt": "재판권",
+   "tgt_class": "right",
+   "obj": "사건",
+   "obj_class": "proceeding",
+   "exempt": "⊥",
+   "note": "「군사법원법」 적용 배제는 군사법원(L001444.A110 등)에 대한 override 관계로 표시",
+   "id": "A18.N1",
+   "src": "L014895.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "법원(x)",
+   "cond": "특별검사사건(y) ∧ 제1심재판(x,y)",
+   "act": "∃ b. 서울중앙지방법원합의부(b) ∧ 관할(b,y) ∧ 전속관할(b,y)",
+   "tgt": "제1심 재판",
+   "tgt_class": "proceeding",
+   "obj": "사건",
+   "obj_class": "proceeding",
+   "note": "전속관할 규정은 재판관할 설정(constitutive)으로 처리",
+   "id": "A18.N2",
+   "src": "L014895.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 목적규정(x)",
+   "cond": "목적규정(x)",
+   "act": "⊤",
+   "tgt": "진상규명",
+   "tgt_class": "act",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "목적 선언만 있고 규범적 의무는 없다. 식의 '이 법' 은 ∃ b. 이(b) 로 바꾸었다",
+   "id": "A1.N1",
+   "src": "L014895.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "사람(y) ∧ ¬ (∃ k. 관련사건(y,k))",
+   "act": "소환(x,y) ∨ 조사(x,y)",
+   "tgt": "자",
+   "tgt_class": "person",
+   "obj": "직무범위",
+   "obj_class": "act",
+   "note": "직무범위 이탈 금지; 관련되지 아니하는 자에 한함",
+   "id": "A6.N1",
+   "src": "L014895.A6.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "∃ b. 관계기관장(b) ∧ 관련사건(k,z) ∧ 직무범위(x)",
+   "act": "수사협조요청(x,b,k)",
+   "tgt": "수사기록 및 증거 등 자료",
+   "tgt_class": "record",
+   "obj": "수사협조",
+   "obj_class": "act",
+   "note": "관계 기관 장 대상; 필요한 경우 요건 포함",
+   "id": "A6.N2",
+   "src": "L014895.A6.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "∃ b. 관계기관장(b) ∧ 직무범위(x)",
+   "act": "파견요청(x,b)",
+   "tgt": "소속 공무원 파견근무",
+   "tgt_class": "body",
+   "obj": "파견근무",
+   "obj_class": "act",
+   "exempt": "¬ 파견검사(x)",
+   "note": "단서: 파견검사 30명, 파견검사 제외 파견공무원 60명 이내",
+   "id": "A6.N3",
+   "src": "L014895.A6.P4"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "b"
+   ],
+   "subject": "관계기관장(b)",
+   "cond": "파견인원(b)",
+   "act": "고위공직자범죄수사처파견(b)",
+   "tgt": "파견인원 10분의 1 이상",
+   "tgt_class": "body",
+   "obj": "파견근무",
+   "obj_class": "act",
+   "note": "전체 파견인원의 10분의 1 이상",
+   "id": "A6.N4",
+   "src": "L014895.A6.P5"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "관계기관장(b)",
+   "cond": "요청이행(b,y)",
+   "act": "요청이행(b,y)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "요청",
+   "obj_class": "act",
+   "note": "제3항 및 제4항 요청에 반드시 따라야 함",
+   "id": "A6.N5",
+   "src": "L014895.A6.P6"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "z"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "관계기관장(b) ∧ ¬ 요청이행(b,x)",
+   "act": "징계절차개시요청(x,b,z)",
+   "tgt": "징계절차 개시",
+   "tgt_class": "proceeding",
+   "obj": "징계",
+   "obj_class": "measure",
+   "id": "A6.N6",
+   "src": "L014895.A6.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "임명(i,x) ∧ ∃ t. 기간(t) ∧ 준비기간(t,x)",
+   "act": "준비(i)",
+   "tgt": "수사 준비 활동",
+   "tgt_class": "act",
+   "obj": "준비기간",
+   "obj_class": "proceeding",
+   "exempt": "신속증거수집(k) ∧ 수사진행(x,k)",
+   "note": "제1항 단서는 준비기간 중 수사진행 허용 예외",
+   "id": "A9.N1",
+   "src": "L014895.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "대상사건(k,x)",
+   "act": "수사완료(k)",
+   "tgt": "수사",
+   "tgt_class": "proceeding",
+   "obj": "수사기간",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2",
+   "id": "A9.N2",
+   "src": "L014895.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "대상사건(k,x) ∧ 수사완료(k)",
+   "act": "공소결정(x,k)",
+   "tgt": "공소제기 여부",
+   "tgt_class": "record",
+   "obj": "수사기간",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2",
+   "id": "A9.N3",
+   "src": "L014895.A9.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "수사미완(k,x) ∨ 여부결정불가(k,x)",
+   "act": "수사기간연장(x,k) ∧ 연장횟수(x,k)",
+   "tgt": "수사기간",
+   "tgt_class": "proceeding",
+   "obj": "수사기간",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2: 1회 30일, 2회 한정",
+   "id": "A9.N4",
+   "src": "L014895.A9.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "z"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "수사기간연장(x,k) ∧ 연장사유(z,k)",
+   "act": "∃ y. 대통령(y) ∧ 사유보고(x,y,z) ∧ ∃ w. 국회(w) ∧ 사유보고(x,w,z)",
+   "tgt": "사유 보고",
+   "tgt_class": "record",
+   "obj": "수사기간",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2: 서면 보고",
+   "id": "A9.N5",
+   "src": "L014895.A9.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "수사미완(k,x) ∨ 여부결정불가(k,x)",
+   "act": "∃ y. 대통령(y) ∧ 사유보고(x,y,k)",
+   "tgt": "사유",
+   "tgt_class": "record",
+   "obj": "수사기간",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2",
+   "id": "A9.N6",
+   "src": "L014895.A9.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "대통령(y) ∧ 승인(y,x)",
+   "act": "추가연장(x,k)",
+   "tgt": "수사기간",
+   "tgt_class": "proceeding",
+   "obj": "수사기간",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2: 1회 30일 한정",
+   "id": "A9.N7",
+   "src": "L014895.A9.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "수사기간연장(x,k)",
+   "act": "승인요청(x,k)",
+   "tgt": "보고·승인요청",
+   "tgt_class": "record",
+   "obj": "수사기간",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2: 수사기간 만료 3일 전까지",
+   "id": "A9.N8",
+   "src": "L014895.A9.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "k"
+   ],
+   "subject": "대통령(y)",
+   "cond": "추가연장(x,k) ∧ 승인요청(x,k)",
+   "act": "승인통지(y,x,k)",
+   "tgt": "승인 여부",
+   "tgt_class": "record",
+   "obj": "수사기간",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2",
+   "id": "A9.N9",
+   "src": "L014895.A9.P5"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "대상사건(k,x) ∧ 여부결정미완(k,x)",
+   "act": "인계(x,k,y) ∧ 국가수사본부장(y)",
+   "tgt": "사건",
+   "tgt_class": "record",
+   "obj": "사건",
+   "obj_class": "proceeding",
+   "note": "다른 법률에 우선 적용",
+   "id": "A9.N11",
+   "src": "L014895.A9.P6"
+  },
+  {
+   "slot": "N13",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "k"
+   ],
+   "subject": "사법경찰관(y)",
+   "cond": "배당(k,y)",
+   "act": "수사완료(k)",
+   "tgt": "수사",
+   "tgt_class": "proceeding",
+   "obj": "사건",
+   "obj_class": "proceeding",
+   "note": "병렬 1/2",
+   "id": "A9.N13",
+   "src": "L014895.A9.P7"
+  },
+  {
+   "slot": "N14",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "k",
+    "z"
+   ],
+   "subject": "사법경찰관(y)",
+   "cond": "배당(k,y) ∧ 혐의인정(k,y)",
+   "act": "송치(y,k,z) ∧ 지방공소청장(z)",
+   "tgt": "사건",
+   "tgt_class": "record",
+   "obj": "사건",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2: 지체 없이",
+   "id": "A9.N14",
+   "src": "L014895.A9.P7"
+  },
+  {
+   "slot": "N15",
+   "kind": "declaration",
+   "vars": [
+    "z",
+    "k"
+   ],
+   "subject": "지방공소청장(z)",
+   "cond": "송치(y,k,z)",
+   "act": "공소결정(z,k) ∧ 공소유지(z,k)",
+   "tgt": "공소제기 여부",
+   "tgt_class": "record",
+   "obj": "사건",
+   "obj_class": "proceeding",
+   "id": "A9.N15",
+   "src": "L014895.A9.P8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "¬ 정당한사유(x)",
+   "act": "¬ ∃ e. 퇴직(e) ∧ 행위자(e,x)",
+   "tgt": "퇴직",
+   "tgt_class": "act",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "정당한 사유 없으면 퇴직 불가",
+   "id": "A14.N1",
+   "src": "L014895.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "특별검사(x)",
+   "cond": "∃ e0. 퇴직(e0) ∧ 행위자(e0,x)",
+   "act": "∃ c. 사퇴서(c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "퇴직 의사",
+   "tgt_class": "record",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "퇴직 의사는 서면으로",
+   "id": "A14.N2",
+   "src": "L014895.A14.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "a"
+   ],
+   "subject": "대통령(x)",
+   "cond": "∃ s. 사망(s) ∨ ∃ c. 사퇴서(c)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,국회) ∧ 내용(e,c) ∧ 지체없이(a,e)",
+   "tgt": "사퇴 또는 사망 사실",
+   "tgt_class": "record",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "id": "A14.N3",
+   "src": "L014895.A14.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "대통령(x)",
+   "cond": "∃ s. 사망(s) ∨ ∃ c. 사퇴서(c)",
+   "act": "∃ e z. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 후임(z,y) ∧ 특별검사(z)",
+   "tgt": "후임 특별검사",
+   "tgt_class": "body",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "제3조 임명절차에 따름 (참조)",
+   "id": "A14.N4",
+   "src": "L014895.A14.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "∃ z. 후임(z,y) ∧ 특별검사(z) ∧ 임명(e,z)",
+   "act": "승계(x,y)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "id": "A14.N5",
+   "src": "L014895.A14.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "t"
+   ],
+   "subject": "⊤",
+   "cond": "사퇴서제출기간(t)",
+   "act": "¬ 수사기간산입(t)",
+   "tgt": "수사기간",
+   "tgt_class": "measure",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "id": "A14.N6",
+   "src": "L014895.A14.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "특별검사등(x)",
+   "cond": "∃ e0. 결정공소불제기(e0,x) ∨ 판결확정(x)",
+   "act": "∃ e. 퇴직당연(e,x)",
+   "tgt": "퇴직",
+   "tgt_class": "act",
+   "obj": "특별검사등",
+   "obj_class": "body",
+   "id": "A14.N7",
+   "src": "L014895.A14.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "국회의장(x)",
+   "cond": "∃ s. 수사대상(i) ∧ 대상사건(s,i)",
+   "act": "∃ e. 서면요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,특별검사)",
+   "tgt": "특별검사 임명 요청",
+   "tgt_class": "proceeding",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "시행일부터 2일 이내; 1명 임명 요청",
+   "id": "A3.N1",
+   "src": "L014895.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "대통령(x)",
+   "cond": "∃ r. 요청받음(r,x)",
+   "act": "∃ e. 후보자추천(e) ∧ 행위자(e,x) ∧ 상대방(e,교섭단체의석최다단체) ∧ 수단(e,서면)",
+   "tgt": "후보자추천의뢰",
+   "tgt_class": "proceeding",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "요청받은 날로부터 2일 이내",
+   "id": "A3.N2",
+   "src": "L014895.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국회의장(x)",
+   "cond": "∃ b. 대통령(b) ∧ 의뢰미이행(b)",
+   "act": "∃ e. 후보자추천(e) ∧ 행위자(e,x) ∧ 지체없이(a,e)",
+   "tgt": "후보자추천의뢰",
+   "tgt_class": "proceeding",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "id": "A3.N3",
+   "src": "L014895.A3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "교섭단체의석최다단체(x)",
+   "cond": "∃ r. 후보자추천의뢰받음(r,x)",
+   "act": "∃ e. 추천(e) ∧ 행위자(e,x) ∧ 상대방(e,대통령) ∧ 대상(e,법원직재직자) ∧ 수단(e,서면)",
+   "tgt": "특별검사후보자",
+   "tgt_class": "body",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "의뢰받은 날로부터 5일 이내, 각 1명씩 2명",
+   "id": "A3.N4",
+   "src": "L014895.A3.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "대통령(x)",
+   "cond": "∃ r. 추천받음(r,x)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,특별검사)",
+   "tgt": "특별검사",
+   "tgt_class": "body",
+   "obj": "특별검사",
+   "obj_class": "body",
+   "note": "추천받은 날부터 3일 이내",
+   "id": "A3.N5",
+   "src": "L014895.A3.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "재판장(x)",
+   "cond": "공소제기재판(k)",
+   "act": "우선신속(k)",
+   "tgt": "재판",
+   "tgt_class": "proceeding",
+   "obj": "재판",
+   "obj_class": "proceeding",
+   "id": "A10.N1",
+   "src": "L014895.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "재판장(x)",
+   "cond": "공소제기재판(k)",
+   "act": "∃ e. 선고기한(k,e)",
+   "tgt": "판결 선고",
+   "tgt_class": "proceeding",
+   "obj": "재판",
+   "obj_class": "proceeding",
+   "note": "제1심 6개월 / 제2·3심 3개월 기한",
+   "id": "A10.N2",
+   "src": "L014895.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "⊤",
+   "cond": "공소제기재판(k)",
+   "act": "기간7일(k)",
+   "tgt": "기간",
+   "tgt_class": "rule",
+   "obj": "재판",
+   "obj_class": "proceeding",
+   "note": "형사소송법 제361조 등 기간은 7일",
+   "id": "A10.N3",
+   "src": "L014895.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "법원(x)",
+   "cond": "재판(k) ∧ 사건대상(k)",
+   "act": "심리공개(k)",
+   "tgt": "심리와 판결",
+   "tgt_class": "proceeding",
+   "obj": "재판",
+   "obj_class": "proceeding",
+   "id": "A10.N4",
+   "src": "L014895.A10.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "재판장(x)",
+   "cond": "재판(k) ∧ (∃ e. 중계신청(e,k))",
+   "exempt": "∃ b. 특별한사정(b)",
+   "act": "중계허가(x,k)",
+   "tgt": "중계",
+   "tgt_class": "proceeding",
+   "obj": "재판",
+   "obj_class": "proceeding",
+   "note": "신청이 있으면 특별한 사정 없으면 허가; 단서 불허 가능",
+   "id": "A10.N5",
+   "src": "L014895.A10.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "법원(x)",
+   "cond": "재판(k)",
+   "act": "∃ e. 재판기록속기녹음(e,k)",
+   "tgt": "심리 전부",
+   "tgt_class": "record",
+   "obj": "재판",
+   "obj_class": "proceeding",
+   "id": "A10.N6",
+   "src": "L014895.A10.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "재판장(x)",
+   "cond": "재판(k) ∧ 중계(k)",
+   "act": "¬ 비식별조치(x,k)",
+   "tgt": "비식별조치",
+   "tgt_class": "record",
+   "obj": "재판",
+   "obj_class": "proceeding",
+   "id": "A10.N7",
+   "src": "L014895.A10.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공무원(x)",
+   "cond": "중계(k) ∧ 관련(x,k)",
+   "exempt": "∃ g. 고의(g) ∧ 과실(g)",
+   "act": "책임면제(x,k)",
+   "tgt": "민사상·형사상 책임",
+   "tgt_class": "money",
+   "obj": "재판",
+   "obj_class": "proceeding",
+   "id": "A10.N8",
+   "src": "L014895.A10.P6"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A20.N1",
+   "src": "L014895.A20",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 방해자(x)",
+   "trigger": "∃ e c. 방해(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ (위계(e) ∨ 위력(e))",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5
+    }
+   ]
+  },
+  {
+   "id": "A21.P1",
+   "src": "L014895.A21.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "특별검사등(x) ∨ 파견공무원(x) ∨ 직무보조자(x)",
+   "trigger": "@breach[A8.N1](x,i,k,a)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A21.P2",
+   "src": "L014895.A21.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "특별검사등(x) ∨ 파견공무원(x) ∨ 직무보조자(x)",
+   "trigger": "@breach[A8.N2](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  },
+  {
+   "id": "A21.P3",
+   "src": "L014895.A21.P3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "파견공무원(x)",
+   "trigger": "@breach[A8.N3](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 3000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A22",
+   "src": "L014895.A22",
+   "as": "공무원",
+   "who": "∀ x. (특별검사등(x) ∨ 직무보조채용자(x)) → 공무원(x)",
+   "scope": {
+    "allPenal": true
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A9.P5",
+   "src": "L014895",
+   "as": "승인",
+   "who": "대통령(y)",
+   "scope": {
+    "uids": [
+     "L014895.A9.P5"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A3.P5",
+   "src": "L014895.A3.P5",
+   "as": "특별검사로 임명된 것",
+   "who": "연장자(x)",
+   "scope": {
+    "uids": [
+     "L014895.A3.P5"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

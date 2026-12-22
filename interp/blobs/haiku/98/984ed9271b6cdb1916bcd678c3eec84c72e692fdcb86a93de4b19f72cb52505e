@@ -1,0 +1,3329 @@
+{
+ "law": "L001863",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "해저광물",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001863.A2.I1",
+   "params": [
+    "x"
+   ],
+   "def": "천연자원(x) ∧ 대륙붕부존(x)",
+   "gloss": "x 는 대한민국 대륙붕에 부존하는 석유·천연가스 등 천연자원"
+  },
+  {
+   "name": "천연자원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2.I1",
+   "gloss": "x 는 천연자원"
+  },
+  {
+   "name": "대륙붕부존",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2.I1",
+   "gloss": "x 는 대한민국 대륙붕에 부존한다"
+  },
+  {
+   "name": "해저광업",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001863.A2.I2",
+   "params": [
+    "x"
+   ],
+   "def": "∃ m. 해저광물(m) ∧ 탐사채취(x,m) ∨ 부속사업(x,m)",
+   "gloss": "x 는 해저광물 탐사·채취와 이에 부속되는 사업"
+  },
+  {
+   "name": "탐사채취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2.I2",
+   "gloss": "x 는 y 를 탐사·채취한다"
+  },
+  {
+   "name": "부속사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2.I2",
+   "gloss": "x 는 y 에 부속되는 사업(가공·수송·저장)이다"
+  },
+  {
+   "name": "해저광물개발구역",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A2.I3",
+   "instrument": "대통령령",
+   "what": "해저광물개발구역으로 정하는 해저구역",
+   "gloss": "x 는 대통령령으로 정하는 해저구역"
+  },
+  {
+   "name": "해저광업권",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001863.A2.I4",
+   "params": [
+    "x"
+   ],
+   "def": "권리(x) ∧ ∃ g. 해저광구(g) ∧ 등록구역(x,g) ∧ 탐사취득권(x,g)",
+   "gloss": "x 는 개발구역 등록 해저광구에서 해저광물을 탐사·채취·취득하는 권리"
+  },
+  {
+   "name": "해저광구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2.I4",
+   "gloss": "x 는 해저광업권이 등록된 일정한 해저의 구역"
+  },
+  {
+   "name": "등록구역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2.I4",
+   "gloss": "x 는 개발구역 y 에 등록한 해저광구이다"
+  },
+  {
+   "name": "탐사취득권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2.I4",
+   "gloss": "권리 x 는 광구 y 에서 해저광물을 탐사·채취·취득할 힘이다"
+  },
+  {
+   "name": "해저조광권",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001863.A2.I5",
+   "params": [
+    "x"
+   ],
+   "def": "권리(x) ∧ ∃ g. 국가소유해저광구(g) ∧ 설정행위권(x,g) ∧ 탐사취득권(x,g)",
+   "gloss": "x 는 설정행위로 국가 소유 해저광구에서 해저광물을 탐사·채취·취득하는 권리"
+  },
+  {
+   "name": "국가소유해저광구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2.I5",
+   "gloss": "x 는 국가 소유인 해저광구이다"
+  },
+  {
+   "name": "설정행위권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2.I5",
+   "gloss": "권리 x 는 설정행위에 의하여 광구 y 에 설정된 것이다"
+  },
+  {
+   "name": "해저조광구",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001863.A2.I6",
+   "params": [
+    "x"
+   ],
+   "def": "해저광구(x) ∧ ∃ r. 해저조광권(r) ∧ 설정구역(r,x)",
+   "gloss": "x 는 해저광구 중 해저조광권이 설정된 구역"
+  },
+  {
+   "name": "설정구역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2.I6",
+   "gloss": "권리 x 가 구역 y 에 설정되어 있다"
+  },
+  {
+   "name": "출원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A12.P1",
+   "gloss": "c 는 행위자 x 가 상부장관에게 한 출원 사건 e 의 내용"
+  },
+  {
+   "name": "탐사권설정허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A12.P1",
+   "gloss": "a 는 탐사권 설정허가 행정처분 사건, k 는 탐사권의 설정"
+  },
+  {
+   "name": "첨부서류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A12.P2",
+   "gloss": "d 는 출원 시 첨부해야 하는 서류, i 는 출원 사건"
+  },
+  {
+   "name": "해저구역도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A12.P2.I1",
+   "gloss": "d 는 탐사하려는 구역을 명시한 해저구역도"
+  },
+  {
+   "name": "탐사계획서자금계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A12.P2.I2",
+   "gloss": "d 는 탐사계획서 및 자금계획서"
+  },
+  {
+   "name": "장비명세서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A12.P2.I3",
+   "gloss": "d 는 탐사에 필요한 주요 장비의 명세서"
+  },
+  {
+   "name": "대통령령서류",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "그 밖에 필요한 서류의 종류",
+   "src": "L001863.A12.P2.I4"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A12.P3",
+   "gloss": "a 는 재정경제부장관 및 외교부장관과의 협의 사건, k 는 탐사권의 설정허가"
+  },
+  {
+   "name": "영리목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A34",
+   "gloss": "x 가 영리를 목적으로 하지 아니함 (원문: 영리를 목적으로 하지 아니하고)"
+  },
+  {
+   "name": "탐사채취자",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001863.A34",
+   "instrument": "대통령령",
+   "what": "해저광물을 탐사하거나 채취하는 자로서 대통령령으로 정하는 자의 범위 (L005603 에서 정함)"
+  },
+  {
+   "name": "법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A34",
+   "gloss": "x 에 대하여 이 법 l 을 적용함"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "산업통상부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A3.P3",
+   "gloss": "x 는 산업통상부장관"
+  },
+  {
+   "name": "경계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A3.P1",
+   "gloss": "x 는 해저광구 또는 해저조광구의 경계"
+  },
+  {
+   "name": "위치형태",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A3.P2",
+   "instrument": "대통령령",
+   "what": "해저광구의 위치 및 형태 (경도·위도 기준)"
+  },
+  {
+   "name": "유망광구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A3.P4",
+   "gloss": "x 는 유망광구 (경제적 가치 있는 해저광물 채취 가능성이 높은 해저광구)"
+  },
+  {
+   "name": "유망광구지정사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A3.P6",
+   "instrument": "대통령령",
+   "what": "유망광구의 지정 및 공표에 필요한 사항"
+  },
+  {
+   "name": "분할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A3.P3",
+   "gloss": "사건 e 에서 해저광구 y 를 둘 이상으로 분할"
+  },
+  {
+   "name": "설정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A3.P3",
+   "gloss": "사건 e 에서 해저조광권 y 를 설정"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A3.P4",
+   "gloss": "사건 e 에서 해저광구 y 를 유망광구로 지정"
+  },
+  {
+   "name": "공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A3.P4",
+   "gloss": "사건 e 에서 대상 y 를 공표"
+  },
+  {
+   "name": "설정허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A3.P5",
+   "gloss": "사건 e 에서 개체 y 에 해저조광권 설정허가가 있음"
+  },
+  {
+   "name": "우선지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A3.P5",
+   "gloss": "사건 e 에서 자 y 에게 자금을 우선적으로 지원"
+  },
+  {
+   "name": "유망광구내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A3.P5",
+   "gloss": "개체 x 가 유망광구 y 안에 있음"
+  },
+  {
+   "name": "출원인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A13",
+   "gloss": "x 는 탐사권 출원인이다"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3.P1",
+   "gloss": "x 는 해저광물 관련 위원회이다"
+  },
+  {
+   "name": "위원회심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A13",
+   "gloss": "사건 e 로 위원회가 출원에 대해 심의한다"
+  },
+  {
+   "name": "탐사적합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A13",
+   "gloss": "x 는 해저광물을 탐사하기에 적합하다고 인정된다"
+  },
+  {
+   "name": "재력기술장비충분",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "탐사업무를 수행할 재력, 기술능력 및 보유(保有)장비가 충분하다고 인정되는",
+   "src": "L001863.A13.I1",
+   "gloss": "x 가 탐사업무 수행의 재력·기술능력·보유장비가 충분하다고 인정되는 자이다"
+  },
+  {
+   "name": "합리적탐사가능",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "합리적으로 해저광물을 탐사할 수 있다고 인정되는",
+   "src": "L001863.A13.I2",
+   "gloss": "x 가 합리적으로 해저광물을 탐사할 수 있다고 인정되는 자이다"
+  },
+  {
+   "name": "등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A20.P1",
+   "gloss": "e 는 사건 x 가 산업통상부장관에게 하는 등록"
+  },
+  {
+   "name": "허가받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A20.P1",
+   "gloss": "x 가 허가 i 를 받음 (제9조·제10조제2항·제12조제1항·제14조제1항의 허가)"
+  },
+  {
+   "name": "허가날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A20.P1",
+   "gloss": "사건 a 는 허가 i 를 받은 날"
+  },
+  {
+   "name": "등록기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A20.P1",
+   "gloss": "사건 e 가 허가날 a 로부터 30일 이내에 이루어짐"
+  },
+  {
+   "name": "등록사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A20.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 등록에 필요한 사항"
+  },
+  {
+   "name": "탐사권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A5",
+   "gloss": "x 는 탐사권이다"
+  },
+  {
+   "name": "채취권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A5",
+   "gloss": "x 는 채취권이다"
+  },
+  {
+   "name": "종류구분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A5",
+   "gloss": "x 는 y 의 종류 중 하나로 구분된다"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "포괄승계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A7",
+   "gloss": "x 의 권리·의무가 승계인 y 에게 포괄적으로 넘어감"
+  },
+  {
+   "name": "해저조광권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A7",
+   "gloss": "x 는 이 법에 따라 해저조광권을 가진 자"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "탐사채취설정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A21.P1",
+   "gloss": "x 는 탐사권 또는 채취권의 설정ㆍ변경ㆍ이전이나 존속기간의 연장 행위"
+  },
+  {
+   "name": "해저광업원부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A21.P1",
+   "gloss": "x 는 해저광업원부"
+  },
+  {
+   "name": "효력발생",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A21.P1",
+   "gloss": "x 의 효력이 발생함"
+  },
+  {
+   "name": "등기갈음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A21.P2",
+   "gloss": "x 의 등록은 y 등기를 갈음함"
+  },
+  {
+   "name": "채취권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A31",
+   "gloss": "x 는 제15조에 따라 채취권 설정 허가를 받은 자"
+  },
+  {
+   "name": "허가받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A15",
+   "gloss": "x 가 제15조에 따른 채취권 설정 허가를 받았다, i 는 그 해저광물"
+  },
+  {
+   "name": "채취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A31",
+   "gloss": "x 가 해저광물 i 를 채취했다"
+  },
+  {
+   "name": "천연가스",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2.I1",
+   "gloss": "i 는 천연가스인 해저광물"
+  },
+  {
+   "name": "가스도매사업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001851.A2",
+   "see": "도시가스사업법",
+   "gloss": "x 는 도시가스사업법에 따른 가스도매사업자"
+  },
+  {
+   "name": "도시가스사업자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001851.A2.I2",
+   "see": "도시가스사업법",
+   "gloss": "x 는 도시가스사업법에 따른 도시가스사업자"
+  },
+  {
+   "name": "가스공급시설설치자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A31",
+   "gloss": "x 는 가스공급시설을 설치한 자 (도시가스사업자·가스도매사업자 제외)"
+  },
+  {
+   "name": "자가소비천연가스수입자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A31",
+   "gloss": "x 는 자기가 소비할 목적으로 천연가스를 수입하는 자"
+  },
+  {
+   "name": "판매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A31",
+   "gloss": "x 가 y 에게 천연가스를 판매하는 행위"
+  },
+  {
+   "name": "도시가스사업법제3조제1항적용",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001851.A3.P1",
+   "see": "도시가스사업법",
+   "gloss": "i 에 도시가스사업법 제3조제1항이 적용됨"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "청문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A32_2",
+   "gloss": "사건 e 가 개체 c 에 대한 청문임"
+  },
+  {
+   "name": "탐사권취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A32_2",
+   "gloss": "개체 x 의 탐사권 또는 채취권을 취소하는 처분 사건"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A32_2",
+   "gloss": "행정청 x 가 사건 e 로 청문을 실시함"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "탐사기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A15.P1",
+   "gloss": "x 는 탐사기간 중"
+  },
+  {
+   "name": "성실탐사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A15.P1",
+   "gloss": "x 가 탐사업무를 성실히 수행하였다"
+  },
+  {
+   "name": "발견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A15.P1",
+   "gloss": "x 가 해저광물 y 를 발견하였다"
+  },
+  {
+   "name": "경제적가치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A15.P1",
+   "gloss": "x 는 경제적 가치가 있다"
+  },
+  {
+   "name": "채취업무수행가능",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "채취업무를 충분히 수행할 수 있다고 인정",
+   "src": "L001863.A15.P1",
+   "gloss": "x 가 채취업무를 충분히 수행할 수 있다고 인정된다"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A15.P1",
+   "gloss": "사건 e 로 채취권 설정을 허가한다"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "x 가 서류 i 의 내용을 바꾼 사건"
+  },
+  {
+   "name": "탐사권설정허가자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "x 는 탐사권의 설정허가를 받은 자"
+  },
+  {
+   "name": "채취권설정허가자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "x 는 채취권의 설정허가를 받은 자"
+  },
+  {
+   "name": "탐사서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "i 는 제12조제2항제2호부터 제4호까지의 서류 중 하나"
+  },
+  {
+   "name": "채취서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "i 는 제14조제2항제2호부터 제4호까지의 서류 중 하나"
+  },
+  {
+   "name": "신고필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "c 는 제1항 및 제2항에 따른 신고에 필요한 사항"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863",
+   "instrument": "산업통상부령",
+   "what": "신고에 필요한 사항"
+  },
+  {
+   "name": "탐사채취취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2.I4",
+   "gloss": "x 가 z(해저광구)에서 해저광물을 탐사·채취 및 취득함"
+  },
+  {
+   "name": "가지다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A4.P1",
+   "gloss": "x 가 y 를 가짐 (권리 귀속)"
+  },
+  {
+   "name": "해저광업권설정출원등록",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A4.P2",
+   "instrument": "대통령령",
+   "what": "해저광업권의 설정출원 및 등록에 관한 사항"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "허가대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A16",
+   "gloss": "x 는 탐사권 설정 또는 채취권 설정에 대한 허가 신청의 대상이 되는 허가"
+  },
+  {
+   "name": "조건부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A16",
+   "gloss": "x 가 허가 y 에 조건을 붙인다"
+  },
+  {
+   "name": "부담부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A16",
+   "gloss": "x 가 허가 y 에 부담을 붙인다"
+  },
+  {
+   "name": "조광료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A18.P1",
+   "gloss": "x 는 조광료 채무 객체"
+  },
+  {
+   "name": "부과기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "조광료의 부과기준",
+   "src": "L001863.A18.P2",
+   "gloss": "대통령령으로 정하는 조광료 부과기준"
+  },
+  {
+   "name": "납부시기",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "조광료의 납부시기",
+   "src": "L001863.A18.P2",
+   "gloss": "대통령령으로 정하는 조광료 납부시기"
+  },
+  {
+   "name": "소유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A17_2",
+   "gloss": "x 가 대상 자료 y 를 소유한다"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A17_2",
+   "gloss": "x 는 탐사ㆍ채취 또는 지질조사와 관련된 자료"
+  },
+  {
+   "name": "해저광업활동",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001863.A2.I2",
+   "see": "해저광업",
+   "gloss": "사건 a 는 해저광업 활동으로서 행위자 x 가 수행한 것"
+  },
+  {
+   "name": "취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A17_2",
+   "gloss": "x 가 자료 y 를 해저광업활동 중 취득한다"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A6.P1",
+   "gloss": "e 는 x 가 권리 y 를 넘기는 양도 행위"
+  },
+  {
+   "name": "권리목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A6.P1",
+   "gloss": "x 를 다른 권리의 목적으로 설정하는 행위 (질권·담보 등)"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A6.P1",
+   "gloss": "e 는 산업통상부장관이 행위 y 를 인가하는 사건"
+  },
+  {
+   "name": "자격적합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A6.P2",
+   "gloss": "x 가 제11조·제13조·제15조제1항의 자격 및 기준에 적합함"
+  },
+  {
+   "name": "재정경제부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A6.P2",
+   "gloss": "x 는 재정경제부장관"
+  },
+  {
+   "name": "외교부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A6.P2",
+   "gloss": "x 는 외교부장관"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "효력있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A8",
+   "gloss": "c 는 행위 e 의 효력이 개체 y 에 대하여 미친다"
+  },
+  {
+   "name": "해저조광권자되려는자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A8",
+   "gloss": "x 는 해저조광권자가 되려는 자"
+  },
+  {
+   "name": "토지소유자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L009295.A2.I4",
+   "gloss": "공익사업에 필요한 토지의 소유자"
+  },
+  {
+   "name": "이해관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A8",
+   "gloss": "x 는 이 법에 따른 행위에 이해관계가 있는 자"
+  },
+  {
+   "name": "승계인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A8",
+   "gloss": "y 는 x 의 승계인"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "향유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A11",
+   "gloss": "x 는 권리 y 를 향유한다"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "취소권행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A32",
+   "gloss": "c 는 사건 k 에서의 탐사권 또는 채취권 취소 행위"
+  },
+  {
+   "name": "탐사권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A14",
+   "gloss": "x 는 탐사권자"
+  },
+  {
+   "name": "출원누락",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A14",
+   "gloss": "x 가 제14조제1항에 따른 채취권 설정 출원을 하지 아니함"
+  },
+  {
+   "name": "부담불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A16",
+   "gloss": "x 가 제16조에 따른 조건 또는 부담을 이행하지 아니함"
+  },
+  {
+   "name": "조광료미납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A18",
+   "gloss": "x 가 제18조에 따른 조광료를 1년 이상 내지 아니함"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A33",
+   "gloss": "c 는 조문 k 를 이 법에 맞게 필요한 읽기 변경을 두고 준용하는 관계"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "탐사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A36",
+   "gloss": "x 가 개체 i 를 탐사하였다"
+  },
+  {
+   "name": "기일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A165",
+   "gloss": "x 는 기일"
+  },
+  {
+   "name": "포기서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19.P1",
+   "gloss": "c 는 사건 e 로 제출된 해저조광권 포기서이다"
+  },
+  {
+   "name": "해저조광권설정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19.P1",
+   "gloss": "x 가 해저조광구 g 에 대해 해저조광권을 설정받았다"
+  },
+  {
+   "name": "포기구역",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19.P1",
+   "gloss": "r 은 포기하려는 해저조광권의 구역이다"
+  },
+  {
+   "name": "포기일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19.P1",
+   "gloss": "d 는 포기서에 적힌 포기일이다"
+  },
+  {
+   "name": "소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19.P2",
+   "gloss": "사건 a 로 해저조광권 r 이 소멸하였다"
+  },
+  {
+   "name": "등록말소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19.P3",
+   "gloss": "사건 e 로 해저조광권 r 의 등록이 말소되었다"
+  },
+  {
+   "name": "대통령령으로정하는바",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A19.P3",
+   "instrument": "대통령령",
+   "what": "해저조광권 등록 말소의 방법"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A26.P1",
+   "gloss": "사건 e 는 행위자 x 가 y(자료취득현황·진행상황)를 산업통상부장관에게 보고하는 것이다"
+  },
+  {
+   "name": "진행상황",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A26.P1",
+   "gloss": "c 는 개체 i 에 관한 해저광업활동의 진행상황"
+  },
+  {
+   "name": "자료취득현황",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A26.P1",
+   "gloss": "c 는 제17조의2 자료의 취득현황"
+  },
+  {
+   "name": "확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A26.P2",
+   "gloss": "사건 e 는 행위자 x 가 진행상황·취득현황을 확인하는 것이다"
+  },
+  {
+   "name": "현장조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A26.P2",
+   "gloss": "사건 e 는 행위자 x 가 공무원 y 에게 하게 하는 현장조사이다"
+  },
+  {
+   "name": "참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A26.P2",
+   "gloss": "개체 y 가 현장조사 e 에 참여한다"
+  },
+  {
+   "name": "전문가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A26.P2",
+   "gloss": "x 는 관련 전문가"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하면",
+   "src": "L001863.A26.P2",
+   "gloss": "산업통상부장관이 전문가 참여가 필요하다고 인정하는 상태"
+  },
+  {
+   "name": "조사계획통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A26.P3",
+   "gloss": "사건 e 는 행위자 x 가 조사를 받을 자 y 에게 조사계획을 알리는 것이다"
+  },
+  {
+   "name": "조사계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A26.P3",
+   "gloss": "c 는 일시·이유·내용 등을 포함한 조사계획이다"
+  },
+  {
+   "name": "조사받을자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A26.P3",
+   "gloss": "x 는 조사를 받을 자"
+  },
+  {
+   "name": "긴급",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "긴급한 경우",
+   "src": "L001863.A26.P3",
+   "gloss": "현장조사가 긴급한 경우"
+  },
+  {
+   "name": "목적달성불가",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "조사 목적을 달성할 수 없다고 인정되는 경우",
+   "src": "L001863.A26.P3",
+   "gloss": "사전 통지 시 자료 파기 우려 등으로 조사 목적 달성이 불가능하다고 인정되는 상태"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보고 및 조사에 필요한 사항",
+   "src": "L001863.A26.P4"
+  },
+  {
+   "name": "증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A26.P5",
+   "gloss": "사건 e 는 행위자 x 가 권한을 표시하는 증표를 상대방 y 에게 보여 주는 것이다"
+  },
+  {
+   "name": "관계인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 L009295.A2.I5",
+   "src": "L001863.A26.P5",
+   "gloss": "x 는 관계인"
+  },
+  {
+   "name": "조사공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A26.P5",
+   "gloss": "x 는 제2항에 따라 조사를 하는 공무원"
+  },
+  {
+   "name": "존속기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A9.P1",
+   "gloss": "x 는 탐사권의 존속기간"
+  },
+  {
+   "name": "설정일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A9.P1",
+   "gloss": "사건 a 는 탐사권 x 의 설정일"
+  },
+  {
+   "name": "초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A9.P1",
+   "gloss": "기간 x 가 기간 y 를 초과함"
+  },
+  {
+   "name": "십년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A9.P1",
+   "gloss": "x 는 10년"
+  },
+  {
+   "name": "불가항력",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001863.A9.P1",
+   "phrase": "불가항력"
+  },
+  {
+   "name": "탐사불능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001863.A9.P1",
+   "phrase": "불가항력으로 인하여 해저광물의 탐사가 불가능하였을 때"
+  },
+  {
+   "name": "연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A9.P1",
+   "gloss": "사건 e 로 존속기간 y 가 연장됨"
+  },
+  {
+   "name": "상당기간",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001863.A9.P1",
+   "phrase": "그에 상당하는 기간"
+  },
+  {
+   "name": "연장기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A9.P2",
+   "instrument": "대통령령",
+   "what": "탐사권 존속기간 연장의 기준"
+  },
+  {
+   "name": "연장차수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A9.P2",
+   "gloss": "사건 e 가 몇 차례째 연장인지"
+  },
+  {
+   "name": "전체존속기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A9.P2",
+   "gloss": "존속기간 x 가 연장기간을 포함한 전체 기간 y"
+  },
+  {
+   "name": "본문범위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A9.P2",
+   "gloss": "제1항 본문에 따른 존속기간 범위 y 의 상한"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_2.P1",
+   "gloss": "x 는 해저광물자원개발 기본계획"
+  },
+  {
+   "name": "수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2_2.P1",
+   "gloss": "사건 e 에서 기본계획 c 를 수립·시행함"
+  },
+  {
+   "name": "포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2_2.P2",
+   "gloss": "기본계획 c 에 항목 j 가 포함됨"
+  },
+  {
+   "name": "정책목표방향",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_2.P2.I1",
+   "gloss": "x 는 해저광물자원개발정책의 목표 및 방향에 관한 사항"
+  },
+  {
+   "name": "추진체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_2.P2.I2",
+   "gloss": "x 는 해저광물자원개발의 추진체계에 관한 사항"
+  },
+  {
+   "name": "지질광구정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_2.P2.I3",
+   "gloss": "x 는 해저광물자원개발에 필요한 지질·광구 등에 관한 정보의 수집·관리 및 기술연구에 관한 사항"
+  },
+  {
+   "name": "재원투자계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_2.P2.I4",
+   "gloss": "x 는 해저광물자원개발에 필요한 재원의 조달 및 투자계획에 관한 사항"
+  },
+  {
+   "name": "인력국제협력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_2.P2.I5",
+   "gloss": "x 는 해저광물자원개발에 필요한 전문인력의 양성 및 국제협력에 관한 사항"
+  },
+  {
+   "name": "기타개발사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A2_2.P2.I6",
+   "instrument": "대통령령",
+   "what": "해저광물자원의 이용·관리 및 개발·진흥에 관한 사항"
+  },
+  {
+   "name": "기본계획사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A2_2.P4",
+   "instrument": "대통령령",
+   "what": "기본계획의 수립·변경 및 시행에 필요한 사항"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2_2.P3",
+   "gloss": "사건 e 에서 위원회가 기본계획 c 를 심의함"
+  },
+  {
+   "name": "해저광물자원개발심의위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "x 는 해저광물자원개발심의위원회"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_2.P3",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "합리적개발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "사건 e 는 개체 x 를 합리적으로 개발하는 행위이다"
+  },
+  {
+   "name": "산업발전이바지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "사건 e 는 산업 발전에 이바지하는 결과이다 (목적)"
+  },
+  {
+   "name": "이법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863",
+   "gloss": "x 는 이 법 (해저광물자원 개발법) 자체이다"
+  },
+  {
+   "name": "해저광물발견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A14.P1",
+   "gloss": "x 가 경제적 가치가 있는 해저광물 k 를 발견함"
+  },
+  {
+   "name": "경제적가치해저광물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A14.P1",
+   "gloss": "k 는 경제적인 가치가 있는 해저광물"
+  },
+  {
+   "name": "보고기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A14.P1",
+   "gloss": "사건 e 가 사건 a 로부터 7일 이내에 이루어짐"
+  },
+  {
+   "name": "출원기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A14.P1",
+   "gloss": "사건 e 가 탐사권 존속기간 종료 3개월 전까지 이루어짐"
+  },
+  {
+   "name": "채취권설정허가받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A14.P1",
+   "gloss": "x 가 채취권 설정 허가를 받음 (k: 채취권)"
+  },
+  {
+   "name": "첨부서류제출",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001863.A14.P2",
+   "gloss": "사건 e 로 출원 i 에 서류 d 를 첨부함"
+  },
+  {
+   "name": "탐사보고서결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A14.P2.I2",
+   "gloss": "d 는 해저광물 탐사보고서와 탐사 경비 결산서"
+  },
+  {
+   "name": "채취계획자금계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A14.P2.I3",
+   "gloss": "d 는 해저광물채취계획서 및 자금계획서"
+  },
+  {
+   "name": "기타서류",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "출원 시 첨부할 그 밖의 서류 종류",
+   "src": "L001863.A14.P2.I4"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "원상회복",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A548",
+   "gloss": "x 는 해제로 인한 원상회복"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "인공구조물등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1",
+   "gloss": "x 는 해저조광구에 설치한 인공구조물, 시설물, 그 밖의 장비"
+  },
+  {
+   "name": "효력소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1",
+   "gloss": "x 의 해저조광권 효력이 소멸됨"
+  },
+  {
+   "name": "수거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1",
+   "gloss": "사건 e 로 개체 y 를 수거함"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1",
+   "gloss": "산업통상부장관이 사건 e 로 행위 y 를 승인함"
+  },
+  {
+   "name": "이전사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1.I1",
+   "gloss": "사건 e 로 개체 y 를 새 해저조광권자에게 이전함"
+  },
+  {
+   "name": "귀속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1.I2",
+   "gloss": "사건 e 로 개체 y 를 국가에 귀속시킴"
+  },
+  {
+   "name": "사용계속필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1.I2",
+   "gloss": "x 의 인공구조물등을 계속 사용할 필요가 있음"
+  },
+  {
+   "name": "전환사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1.I3",
+   "gloss": "사건 e 로 개체 y 를 포집·수송·저장·활용 시설로 전환하여 사용함"
+  },
+  {
+   "name": "해상풍력전환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1.I4",
+   "gloss": "사건 e 로 개체 y 를 해상풍력발전사업 관련 시설로 전환하여 사용함"
+  },
+  {
+   "name": "개발사업활용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1.I5",
+   "gloss": "x 가 에너지·자원 개발사업으로 활용될 필요가 있음"
+  },
+  {
+   "name": "미이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P2",
+   "gloss": "x 가 y 를 이행하지 아니함"
+  },
+  {
+   "name": "기간1년이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A19_2.P2",
+   "gloss": "x 는 1년 이내의 기간"
+  },
+  {
+   "name": "대집행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P3",
+   "gloss": "사건 e 로 행정대집행법에 따라 y 에 필요한 조치를 함"
+  },
+  {
+   "name": "공익목적인정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A19_2.P4",
+   "gloss": "x 에 탄소중립 실현·해양환경 보전 등 공익적 목적이 인정됨"
+  },
+  {
+   "name": "사정변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A19_2.P4",
+   "gloss": "x 는 면제 당시의 사정 변경"
+  },
+  {
+   "name": "면제기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A19_2.P4",
+   "instrument": "대통령령",
+   "what": "면제기준"
+  },
+  {
+   "name": "원상회복기한정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A19_2.P4",
+   "gloss": "사건 e 로 원상회복에 기한 y 를 정함"
+  },
+  {
+   "name": "해저조광권소멸시점",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A19_2.P1",
+   "gloss": "x 는 해저조광권 효력이 소멸된 시점"
+  },
+  {
+   "name": "위원회구성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "x 는 위원장 1명을 포함하여 15명 이내의 위원으로 구성되는 해저광물자원개발심의위원회이다"
+  },
+  {
+   "name": "위원회위원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "x 는 위원회의 위원장이다"
+  },
+  {
+   "name": "위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "x 는 위원회의 위원이다"
+  },
+  {
+   "name": "임기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "x 는 위촉 위원의 임기(2년)이다"
+  },
+  {
+   "name": "실무위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "x 는 위원회에 두는 실무위원회이다"
+  },
+  {
+   "name": "심의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "사항 y 는 위원회가 심의하는 사항 x 이다"
+  },
+  {
+   "name": "위촉위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "x 는 제4항제2호에 따라 위원장이 위촉한 위원이다"
+  },
+  {
+   "name": "지명위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A2_3",
+   "gloss": "x 는 제4항제1호에 따라 소속 기관장이 지명한 공무원이다"
+  },
+  {
+   "name": "초과기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A10.P1",
+   "gloss": "기간 x 가 기간 y 를 초과함"
+  },
+  {
+   "name": "채취권존속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001863.A10.P1",
+   "gloss": "x 는 채취권의 존속기간"
+  },
+  {
+   "name": "채취권설정일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A10.P1",
+   "gloss": "사건 a 는 채취권 x 의 설정일"
+  },
+  {
+   "name": "불가항력생산불능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001863.A10.P2",
+   "phrase": "불가항력으로 인하여 해저광물의 생산이 불가능하였을 때"
+  },
+  {
+   "name": "존속기간연장허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A10.P2",
+   "gloss": "사건 e 로 채취권 존속기간 y 의 연장을 허가함"
+  },
+  {
+   "name": "연장위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001863.A10.P2",
+   "instrument": "대통령령",
+   "what": "존속기간 연장의 방법(대통령령으로 정하는 바에 따른 절차)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "타인토지사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A30.P1",
+   "gloss": "x 가 타인의 토지 y 를 사용함"
+  },
+  {
+   "name": "타인토지수용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A30.P1",
+   "gloss": "x 가 타인의 토지 y 를 수용함"
+  },
+  {
+   "name": "필요탐사채취",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001863.A30.P1",
+   "phrase": "필요할 때",
+   "gloss": "해저광물을 탐사 또는 채취하기 위하여 필요한 상태"
+  },
+  {
+   "name": "인정받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A30.P1",
+   "gloss": "사건 e 로 x 가 산업통상부장관의 인정을 받음"
+  },
+  {
+   "name": "사업인정보다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A30.P2",
+   "gloss": "사건 e 의 인정을 공익사업법 제20조제1항의 사업인정으로 봄"
+  },
+  {
+   "name": "공익사업법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001863.A30.P2",
+   "gloss": "개체 y(토지 사용·수용)에 공익사업을 위한 토지 등의 취득 및 보상에 관한 법률을 적용함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "탐사권설정자(x)",
+   "cond": "탐사권설정희망(x)",
+   "act": "∃ e c. 출원(e) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 내용(e,c) ∧ 탐사권설정허가(c,k)",
+   "tgt": "설정허가 출원",
+   "tgt_class": "proceeding",
+   "obj": "탐사권",
+   "obj_class": "right",
+   "note": "탐사권설정자 등 주체 용어는 원문에 정의 없음",
+   "id": "A12.N1",
+   "src": "L001863.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "출원자(x)",
+   "cond": "출원(i) ∧ 행위자(i,x)",
+   "act": "첨부서류(i,d) ∧ 해저구역도(d)",
+   "tgt": "해저구역도",
+   "tgt_class": "record",
+   "obj": "출원 서류",
+   "obj_class": "record",
+   "note": "목록 항목 N2",
+   "id": "A12.N2",
+   "src": "L001863.A12.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "출원자(x)",
+   "cond": "출원(i) ∧ 행위자(i,x)",
+   "act": "첨부서류(i,d) ∧ 탐사계획서자금계획서(d)",
+   "tgt": "탐사계획서 및 자금계획서",
+   "tgt_class": "record",
+   "obj": "출원 서류",
+   "obj_class": "record",
+   "note": "목록 항목 N3",
+   "id": "A12.N3",
+   "src": "L001863.A12.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "출원자(x)",
+   "cond": "출원(i) ∧ 행위자(i,x)",
+   "act": "첨부서류(i,d) ∧ 장비명세서(d)",
+   "tgt": "주요 장비의 명세서",
+   "tgt_class": "record",
+   "obj": "출원 서류",
+   "obj_class": "record",
+   "note": "목록 항목 N4",
+   "id": "A12.N4",
+   "src": "L001863.A12.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "출원자(x)",
+   "cond": "출원(i) ∧ 행위자(i,x)",
+   "act": "첨부서류(i,d) ∧ 대통령령서류(d)",
+   "tgt": "대통령령으로 정하는 서류",
+   "tgt_class": "record",
+   "obj": "출원 서류",
+   "obj_class": "record",
+   "note": "위임 항목, 내용은 대통령령에 따름",
+   "id": "A12.N5",
+   "src": "L001863.A12.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "탐사권설정허가(k) ∧ 허가(a) ∧ 행위자(a,x)",
+   "act": "∃ e b. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,k) ∧ (재정경제부장관(b) ∨ 외교부장관(b))",
+   "tgt": "재정경제부장관 및 외교부장관",
+   "tgt_class": "body",
+   "obj": "탐사권 설정허가",
+   "obj_class": "proceeding",
+   "note": "협의 상대는 두 기관 모두",
+   "id": "A12.N6",
+   "src": "L001863.A12.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "해저광구(x)",
+   "cond": "⊤",
+   "act": "∃ e. 정하다(e) ∧ 행위자(e,x) ∧ 대상(e,x) ∧ 경계(x)",
+   "tgt": "경계",
+   "tgt_class": "record",
+   "obj": "해저광구",
+   "obj_class": "record",
+   "note": "직선으로 정하고 해저 경계선 바로 아래를 한계로 한다는 서술; 해저조광구 포함",
+   "id": "A3.N1",
+   "src": "L001863.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "해저광구(i)",
+   "act": "∃ e. 분할(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "해저광구",
+   "tgt_class": "record",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "alt": "⊥",
+   "note": "분할 후 해저조광권 설정 가능 (may)",
+   "id": "A3.N3",
+   "src": "L001863.A3.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "해저광구(i) ∧ 경제적가치(i)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 공표(e)",
+   "tgt": "해저광구",
+   "tgt_class": "record",
+   "obj": "유망광구",
+   "obj_class": "record",
+   "note": "경제적 가치 있는 해저광물 채취 가능성이 높은 해저광구를 유망광구로 지정·공표",
+   "id": "A3.N4",
+   "src": "L001863.A3.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "유망광구(i) ∧ 설정허가(a) ∧ 대상(a,i) ∧ 자(y) ∧ 유망광구내(y,i)",
+   "act": "∃ e. 우선지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "자금",
+   "tgt_class": "money",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "note": "제4항 유망광구에서 설정허가를 받은 자에게 우선적으로 자금 지원 (may)",
+   "id": "A3.N5",
+   "src": "L001863.A3.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "∃ e0. 출원(e0) ∧ 행위자(e0,y) ∧ 탐사적합(y,y)",
+   "act": "∃ e c. 탐사권설정허가(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "탐사권",
+   "tgt_class": "right",
+   "obj": "탐사권",
+   "obj_class": "right",
+   "note": "위원회 심의 및 각 호 기준 충족 판단을 조건으로 함; 호 안 불확정 개념은 vocab 에 별도 정의",
+   "id": "A13.N1",
+   "src": "L001863.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "허가받음(x,i)",
+   "cond": "허가날(a,i)",
+   "act": "∃ e. 등록(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 산업통상부장관(y) ∧ 내용(e,i) ∧ 등록기한(e,a)",
+   "tgt": "등록",
+   "tgt_class": "proceeding",
+   "obj": "허가",
+   "obj_class": "right",
+   "id": "A20.N1",
+   "src": "L001863.A20.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "해저조광권(x)",
+   "cond": "⊤",
+   "act": "종류구분(x,탐사권) ∨ 종류구분(x,채취권)",
+   "tgt": "해저조광권",
+   "tgt_class": "right",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "note": "해저조광권의 종류를 탐사권·채취권 두 가지로 정하는 구성적 규정",
+   "id": "A5.N1",
+   "src": "L001863.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해저조광권자(x)",
+   "cond": "⊤",
+   "act": "포괄승계(x,y)",
+   "tgt": "권리·의무",
+   "tgt_class": "right",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "note": "승계 대상은 이 법에 규정된 해저조광권자의 권리·의무 전부; 승계인 y 는 원문에 명시되지 않음",
+   "id": "A7.N1",
+   "src": "L001863.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "탐사채취설정(x) ∧ 등록(e,x) ∧ 해저광업원부(e)",
+   "act": "효력발생(x)",
+   "tgt": "효력",
+   "tgt_class": "act",
+   "obj": "탐사권 또는 채취권의 설정ㆍ변경ㆍ이전",
+   "obj_class": "right",
+   "note": "등록이 효력발생의 요건(constitutive)임을 선언",
+   "id": "A21.N1",
+   "src": "L001863.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "∃ x. 등록(e,x) ∧ 등기(y)",
+   "act": "등기갈음(e,y)",
+   "tgt": "등기",
+   "tgt_class": "record",
+   "obj": "등록",
+   "obj_class": "record",
+   "note": "제1항의 등록이 등기를 대신함 (대체 효력)",
+   "id": "A21.N2",
+   "src": "L001863.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "채취권자(x)",
+   "cond": "허가받다(x,i) ∧ 채취(x,i) ∧ 천연가스(i) ∧ (가스도매사업자(y) ∨ 도시가스사업자(y) ∨ (가스공급시설설치자(y) ∧ 자가소비천연가스수입자(y)))",
+   "act": "판매(x,y)",
+   "tgt": "천연가스",
+   "tgt_class": "act",
+   "obj": "해저광물",
+   "obj_class": "act",
+   "note": "주체 x 와 상대 y 가 같은 사건 e 로 묶이지 않은 채 두 변수로 기술",
+   "id": "A31.N1",
+   "src": "L001863.A31"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "채취권자(x)",
+   "cond": "판매(x,y) ∧ 천연가스(i) ∧ 채취(x,i)",
+   "act": "¬ 도시가스사업법제3조제1항적용(i,i)",
+   "tgt": "도시가스사업법 제3조제1항",
+   "tgt_class": "rule",
+   "obj": "도시가스사업법 제3조제1항",
+   "obj_class": "rule",
+   "note": "'이 경우' 가 N1 의 판매 경우를 가리킴; 적용 대상 인자는 원문상 불명확하여 i 를 임시 사용",
+   "id": "A31.N2",
+   "src": "L001863.A31"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "t"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "탐사권취소(e,t)",
+   "act": "∃ c. 청문(c) ∧ 행위자(c,x) ∧ 대상(c,t) ∧ 청문실시(c,x)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "탐사권 또는 채취권",
+   "obj_class": "right",
+   "note": "청문은 취소 처분에 선행해야 하는 절차. 이 정도 청문 자체의 시점·절차는 원문에 없음",
+   "id": "A32_2.N1",
+   "src": "L001863.A32_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "출원(e,i) ∧ 출원인(i) ∧ 행위자(e,i)",
+   "act": "∃ b. 위원회심의(b,e)",
+   "tgt": "출원",
+   "tgt_class": "proceeding",
+   "obj": "채취권 설정 허가",
+   "obj_class": "measure",
+   "exempt": "¬(성실탐사(i,a) ∧ 발견(i,y) ∧ 경제적가치(y))",
+   "note": "N1·N2 는 허가의 요건 병렬 조건",
+   "id": "A15.N1",
+   "src": "L001863.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "출원(e,i) ∧ 출원인(i) ∧ 행위자(e,i)",
+   "act": "허가(e,i) ∧ 채취업무수행가능(i,e)",
+   "tgt": "채취권 설정",
+   "tgt_class": "right",
+   "obj": "채취권 설정 허가",
+   "obj_class": "measure",
+   "note": "'경우에만' 은 허가가 위 요건 충족에 한정됨을 뜻함",
+   "id": "A15.N2",
+   "src": "L001863.A15.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "허가(e,x)",
+   "act": "∃ e1 e2 e3. 협의(e1,x) ∧ 대상(e1,재정경제부장관) ∧ 협의(e2,x) ∧ 대상(e2,외교부장관) ∧ 협의(e3,x) ∧ 대상(e3,해양수산부장관)",
+   "tgt": "협의",
+   "tgt_class": "act",
+   "obj": "채취권 설정 허가",
+   "obj_class": "measure",
+   "id": "A15.N3",
+   "src": "L001863.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "탐사권설정허가자(x)",
+   "cond": "탐사서류(i) ∧ 변경(a,i) ∧ 행위자(a,x)",
+   "act": "∃ b. 산업통상부장관(b) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,a)",
+   "tgt": "변경 사실",
+   "tgt_class": "record",
+   "obj": "서류",
+   "obj_class": "record",
+   "note": "산업통상부장관 은 기관 기호 누락 시 vocab 필요",
+   "id": "A17.N1",
+   "src": "L001863.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "채취권설정허가자(x)",
+   "cond": "채취서류(i) ∧ 변경(a,i) ∧ 행위자(a,x)",
+   "act": "∃ b. 산업통상부장관(b) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,a)",
+   "tgt": "변경 사실",
+   "tgt_class": "record",
+   "obj": "서류",
+   "obj_class": "record",
+   "note": "산업통상부장관 은 기관 기호 누락 시 vocab 필요",
+   "id": "A17.N2",
+   "src": "L001863.A17.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "국가(x)",
+   "cond": "해저광업권(r)",
+   "act": "가지다(x,r)",
+   "tgt": "해저광업권",
+   "tgt_class": "right",
+   "obj": "해저광업권",
+   "obj_class": "right",
+   "exempt": "¬ 국가(x)",
+   "note": "국가만 가질 수 있다: 국가 외 주체는 해저광업권을 가질 수 없음 (허용 범위 한정)",
+   "id": "A4.N1",
+   "src": "L001863.A4.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "허가대상(y)",
+   "act": "조건부과(x,y) ∨ 부담부과(x,y)",
+   "tgt": "허가",
+   "tgt_class": "measure",
+   "obj": "조건과 부담",
+   "obj_class": "measure",
+   "note": "탐사권 설정 또는 채취권 설정에 대한 허가에 한정; '붙일 수 있다'는 재량적 권한",
+   "id": "A16.N1",
+   "src": "L001863.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g",
+    "m",
+    "e"
+   ],
+   "subject": "해저조광권자(x)",
+   "cond": "해저조광구(g) ∧ 해저광물(m) ∧ 채취(e,x,g,m)",
+   "act": "∃ f. 조광료(f) ∧ 산업통상부장관(f) ∧ 행위자(e,x) ∧ 대상(e,f)",
+   "tgt": "조광료",
+   "tgt_class": "money",
+   "obj": "조광료",
+   "obj_class": "money",
+   "note": "산업통상부장관은 납부 상대방으로 act 에 함께 기록",
+   "id": "A18.N1",
+   "src": "L001863.A18.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "해저조광권자(x)",
+   "cond": "자료(y) ∧ 취득(x,y)",
+   "act": "소유(국가,y)",
+   "tgt": "자료",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "해저광업활동 중 취득이라는 조건을 cond 에 포함하지 않고 취득(x,y) 에 흡수함; 국가는 상수가 아니므로 국가 식별 술어 필요 시 국가(·) 사용",
+   "id": "A17_2.N1",
+   "src": "L001863.A17_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "r",
+    "y"
+   ],
+   "subject": "해저조광권(x)",
+   "cond": "해저조광권(x) ∧ 권리(r)",
+   "act": "∃ e. 권리목적(e,x) ∧ 행위자(e,y) ∧ 대상(e,x)",
+   "tgt": "해저조광권",
+   "tgt_class": "right",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "exempt": "∃ e. 양도(e,x) ∧ ∃ b. 산업통상부장관(b) ∧ 인가(e,b) ∧ 대상(e,x)",
+   "note": "주체 x 는 권리 객체이며 행위자는 y(행위하는 자)로 둔다",
+   "id": "A6.N1",
+   "src": "L001863.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "a",
+    "b"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "산업통상부장관(x) ∧ 해저조광권(a) ∧ 자격적합(a,b)",
+   "act": "∃ e. 인가(e,x) ∧ 대상(e,a)",
+   "tgt": "양도 인가",
+   "tgt_class": "measure",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "note": "조건은 제1항 양도 인가 상황과 제11·13·15조 자격 기준 적합성",
+   "id": "A6.N2",
+   "src": "L001863.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "산업통상부장관(x) ∧ 해저조광권(a) ∧ ∃ e. 인가(e,x) ∧ 대상(e,a)",
+   "act": "∃ e. 협의(e,x) ∧ ∃ b. 재정경제부장관(b) ∧ 상대방(e,b) ∧ ∃ c. 외교부장관(c) ∧ 상대방(e,c)",
+   "tgt": "양도 인가 협의",
+   "tgt_class": "proceeding",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "note": "'이 경우'는 제2항 전단의 인가 상황을 가리킴",
+   "id": "A6.N3",
+   "src": "L001863.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "행위(e) ∧ 이법에따름(e)",
+   "act": "∀ y. (해저조광권자되려는자(y) ∨ 해저조광권자(y) ∨ (∃ x. (토지소유자(x) ∨ 이해관계인(x)) ∧ 승계인(y,x))) → 효력있음(e,y)",
+   "tgt": "행위에 대한 효력",
+   "tgt_class": "act",
+   "obj": "행위",
+   "obj_class": "act",
+   "note": "효력의 승계 자체를 선언하는 조문으로 수범자 없는 선언(declaration)",
+   "id": "A8.N1",
+   "src": "L001863.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "법인(x)",
+   "cond": "해저조광권(y) ∧ 향유(x,y)",
+   "act": "⊤",
+   "tgt": "해저조광권",
+   "tgt_class": "right",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "note": "법인만 향유할 수 있다 — 자격 제한. 향유 주체는 법인에 한정되고, 법인 아닌 자는 향유할 수 없다는 배타적 자격 규정.",
+   "id": "A11.N1",
+   "src": "L001863.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "(탐사권자(y) ∨ 채취권자(y)) ∧ (출원누락(y,k) ∨ 부담불이행(y,k) ∨ 조광료미납(y,k))",
+   "act": "∃ e. 취소권행사(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "탐사권 또는 채취권",
+   "tgt_class": "right",
+   "obj": "탐사권 또는 채취권",
+   "obj_class": "right",
+   "note": "각 호 OR. 'y'는 탐사권자 또는 채취권자인 권리자, k 는 해당 권리",
+   "id": "A32.N1",
+   "src": "L001863.A32"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ c. 준용(x,c)",
+   "tgt": "광산안전법",
+   "tgt_class": "rule",
+   "obj": "해저광물",
+   "obj_class": "act",
+   "exempt": "∃ d. 규정(d) ∧ 이법규정(d)",
+   "note": "'광산안전법' 준용은 이 법에 규정된 사항을 제외하고 적용된다. 필요한 읽기 변경의 구체 내용은 원문에 없음",
+   "id": "A33.N1",
+   "src": "L001863.A33"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "g",
+    "d",
+    "e"
+   ],
+   "subject": "해저조광권자(x)",
+   "cond": "해저조광권설정(x,g) ∧ 해저조광구(g) ∧ 해저조광권(r) ∧ 포기구역(r,g) ∧ 포기하려는(x,r)",
+   "act": "∃ e c. 포기서제출(c,e) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 내용(e,c) ∧ 포기일(c,d) ∧ 포기구역(c,r)",
+   "tgt": "포기서",
+   "tgt_class": "record",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "note": "포기일·포기구역을 구체적으로 적도록 하는 수단 요건은 포기서 내용 조건으로 처리",
+   "id": "A19.N1",
+   "src": "L001863.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "r",
+    "d"
+   ],
+   "subject": "⊤",
+   "cond": "∃ e c. 포기서제출(c,e) ∧ 포기일(c,d) ∧ 포기구역(c,r)",
+   "act": "∀ s. 해저조광권(s) ∧ 포기구역(s,r) → 소멸(s,d)",
+   "tgt": "해저조광권",
+   "tgt_class": "right",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "id": "A19.N2",
+   "src": "L001863.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "k"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "∃ k. 소멸(r,k) ∧ 해저조광권(r)",
+   "act": "∃ e. 등록말소(e,r) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 대통령령으로정하는바(e)",
+   "tgt": "등록",
+   "tgt_class": "record",
+   "obj": "해저조광권",
+   "obj_class": "right",
+   "note": "대통령령 위임 방법은 delegated 기호로 처리",
+   "id": "A19.N3",
+   "src": "L001863.A19.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "해저조광권자(x)",
+   "cond": "자료취득현황(y,x) ∧ 진행상황(y,x)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 내용(e,y)",
+   "tgt": "진행상황",
+   "tgt_class": "record",
+   "obj": "해저광업활동",
+   "obj_class": "act",
+   "note": "제17조의2 자료는 참조로 연결",
+   "id": "A26.N1",
+   "src": "L001863.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "확인(e,y) ∧ 행위자(e,x)",
+   "act": "∃ e2. 현장조사(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 대상(e2,진행상황)",
+   "tgt": "현장조사",
+   "tgt_class": "measure",
+   "obj": "해저광업활동",
+   "obj_class": "act",
+   "id": "A26.N2",
+   "src": "L001863.A26.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "z",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "필요인정(x) ∧ 현장조사(e) ∧ 행위자(e,x)",
+   "act": "∃ w. 전문가(w) ∧ 참여(w,e)",
+   "tgt": "관련 전문가",
+   "tgt_class": "person",
+   "obj": "현장조사",
+   "obj_class": "proceeding",
+   "id": "A26.N3",
+   "src": "L001863.A26.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "현장조사(e) ∧ 행위자(e,x) ∧ 기한(e,7일전)",
+   "act": "∀ y. 조사받을자(y) → ∃ e2 c. 조사계획통지(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 내용(e2,c) ∧ 조사계획(c)",
+   "tgt": "조사계획",
+   "tgt_class": "record",
+   "obj": "현장조사",
+   "obj_class": "proceeding",
+   "exempt": "긴급(e) ∨ 목적달성불가(e)",
+   "note": "단서 주체는 조사 자체",
+   "id": "A26.N4",
+   "src": "L001863.A26.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "조사공무원(x)",
+   "cond": "권한(y) ∧ 증표(y)",
+   "act": "∀ z. 관계인(z) → ∃ e2. 증표(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,z) ∧ 내용(e2,y)",
+   "tgt": "증표",
+   "tgt_class": "record",
+   "obj": "현장조사",
+   "obj_class": "proceeding",
+   "id": "A26.N6",
+   "src": "L001863.A26.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "a",
+    "k"
+   ],
+   "subject": "탐사권(x)",
+   "cond": "존속기간(k) ∧ 설정일(a,x)",
+   "act": "¬ (∃ t. 기간(t) ∧ 초과(k,t) ∧ 십년(t))",
+   "tgt": "탐사권의 존속기간",
+   "tgt_class": "right",
+   "obj": "탐사권",
+   "obj_class": "right",
+   "exempt": "불가항력(a) ∧ 탐사불능(a) ∧ ∃ e. 허가(e,k) ∧ 연장(e,k) ∧ ∃ b. 산업통상부장관(b) ∧ 행위자(e,b) ∧ 상당기간(e,k)",
+   "note": "제1항 본문의 10년 상한과 단서 허가",
+   "id": "A9.N1",
+   "src": "L001863.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "e",
+    "k"
+   ],
+   "subject": "산업통상부장관(y)",
+   "cond": "탐사권(x) ∧ 존속기간(k) ∧ 연장기준(g) ∧ 연장차수(e,n) ∧ 행위자(e,y)",
+   "act": "∃ e. 허가(e,k) ∧ 행위자(e,y) ∧ 대상(e,k) ∧ 내용(e,n)",
+   "tgt": "탐사권 존속기간 연장",
+   "tgt_class": "proceeding",
+   "obj": "탐사권",
+   "obj_class": "right",
+   "id": "A9.N2",
+   "src": "L001863.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "k",
+    "b"
+   ],
+   "subject": "탐사권(x)",
+   "cond": "연장(e,k) ∧ 본문범위(k,b)",
+   "act": "¬ (∃ t. 전체존속기간(k,t) ∧ 초과(t,b))",
+   "tgt": "전체 존속기간",
+   "tgt_class": "record",
+   "obj": "탐사권",
+   "obj_class": "right",
+   "note": "제1항 본문에 따른 존속기간 범위 상한을 넘지 못함",
+   "id": "A9.N3",
+   "src": "L001863.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "∃ e. 수립시행(e,c) ∧ 행위자(e,x)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "해저광물자원개발 기본계획",
+   "obj_class": "record",
+   "note": "목적 조건(효율적·합리적 개발을 위하여)은 open_texture 로 두지 않고 생략",
+   "id": "A2_2.N1",
+   "src": "L001863.A2_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "∀ j. 포함사항(c,j) → 정책목표방향(j) ∨ 추진체계(j) ∨ 지질광구정보(j) ∨ 재원투자계획(j) ∨ 인력국제협력(j) ∨ 기타개발사항(j)",
+   "tgt": "기본계획 포함사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A2_2.N3",
+   "src": "L001863.A2_2.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "j"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "기본계획(c) ∧ 포함사항(c,j)",
+   "act": "정책목표방향(j) ∨ 추진체계(j) ∨ 지질광구정보(j) ∨ 재원투자계획(j) ∨ 인력국제협력(j) ∨ 기타개발사항(j)",
+   "tgt": "기본계획 포함사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A2_2.N4",
+   "src": "L001863.A2_2.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "포함사항(c,재원투자계획)",
+   "tgt": "재원투자계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A2_2.N5",
+   "src": "L001863.A2_2.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "포함사항(c,인력국제협력)",
+   "tgt": "인력국제협력",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A2_2.N6",
+   "src": "L001863.A2_2.P2.I5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "포함사항(c,기타개발사항)",
+   "tgt": "기타개발사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A2_2.N7",
+   "src": "L001863.A2_2.P2.I6"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "e2",
+    "w"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "기본계획(c) ∧ (∃ e. 수립시행(e,c) ∨ 변경(e,c))",
+   "act": "∃ e2 w. 관계중앙행정기관장(w) ∧ 협의(e2,w) ∧ 대상(e2,c) ∧ 행위자(e2,x) ∧ ∃ e3 v. 해저광물자원개발심의위원회(v) ∧ 심의(e3,c) ∧ 행위자(e3,v)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "협의 후 심의 순서는 원문 순서이며 시간 순서는 주석으로 둠",
+   "id": "A2_2.N8",
+   "src": "L001863.A2_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "∃ e. 합리적개발(e,x) ∧ 산업발전이바지(e,x)",
+   "tgt": "해저광물",
+   "tgt_class": "act",
+   "obj": "해저광물",
+   "obj_class": "act",
+   "note": "목적 선언 조문이므로 declaration; 이 법(x)은 법령 자체를 가리키는 변수 x. 대한민국 영토·부속도서·대륙붕 등 적용 범위 술어는 원문 명사구로 cond 에 넣을 수 있으나, 목적 선언이라 조건 없이 둠",
+   "id": "A1.N1",
+   "src": "L001863.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e"
+   ],
+   "subject": "탐사권자(x)",
+   "cond": "해저광물발견(x,k) ∧ 경제적가치해저광물(k)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 보고기한(e,a)",
+   "tgt": "발견 사실",
+   "tgt_class": "record",
+   "obj": "해저광물",
+   "obj_class": "record",
+   "note": "원문 '보고하고'는 N2 와 병렬이므로 선언적으로 표시",
+   "id": "A14.N1",
+   "src": "L001863.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "탐사권자(x)",
+   "cond": "해저광물발견(x,k) ∧ 경제적가치해저광물(k)",
+   "act": "∃ e. 출원(e) ∧ 행위자(e,x) ∧ 상대방(e,산업통상부장관) ∧ 대상(e,k) ∧ 출원기한(e,k)",
+   "tgt": "채취권 설정 출원",
+   "tgt_class": "proceeding",
+   "obj": "채취권",
+   "obj_class": "right",
+   "id": "A14.N2",
+   "src": "L001863.A14.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "탐사권자(x)",
+   "cond": "출원(i) ∧ 행위자(i,x)",
+   "act": "첨부서류제출(e,i,d) ∧ 해저구역도(d)",
+   "tgt": "해저구역도",
+   "tgt_class": "record",
+   "obj": "출원",
+   "obj_class": "proceeding",
+   "id": "A14.N3",
+   "src": "L001863.A14.P2.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "탐사권자(x)",
+   "cond": "출원(i) ∧ 행위자(i,x)",
+   "act": "첨부서류제출(e,i,d) ∧ 탐사보고서결산서(d)",
+   "tgt": "탐사보고서 및 결산서",
+   "tgt_class": "record",
+   "obj": "출원",
+   "obj_class": "proceeding",
+   "id": "A14.N4",
+   "src": "L001863.A14.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "탐사권자(x)",
+   "cond": "출원(i) ∧ 행위자(i,x)",
+   "act": "첨부서류제출(e,i,d) ∧ 채취계획자금계획서(d)",
+   "tgt": "채취계획서 및 자금계획서",
+   "tgt_class": "record",
+   "obj": "출원",
+   "obj_class": "proceeding",
+   "id": "A14.N5",
+   "src": "L001863.A14.P2.I3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "탐사권자(x)",
+   "cond": "출원(i) ∧ 행위자(i,x)",
+   "act": "첨부서류제출(e,i,d) ∧ 기타서류(d)",
+   "tgt": "그 밖의 서류",
+   "tgt_class": "record",
+   "obj": "출원",
+   "obj_class": "proceeding",
+   "id": "A14.N6",
+   "src": "L001863.A14.P2.I4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "g",
+    "a"
+   ],
+   "subject": "해저조광권자(x)",
+   "cond": "해저조광구(g) ∧ 인공구조물등(a) ∧ 설치(x,a,g) ∧ 효력소멸(g)",
+   "act": "∃ e. 수거(e) ∧ 행위자(e,x) ∧ 대상(e,a) ∧ 원상회복(e,g)",
+   "tgt": "해저조광구 원상회복",
+   "tgt_class": "act",
+   "obj": "해저조광구",
+   "obj_class": "act",
+   "exempt": "∃ e. 승인(e) ∧ 행위자(e,산업통상부장관) ∧ 내용(e,x) ∧ 해당사유(e)",
+   "note": "단서 호 1~5 는 면제 사유로 exempt 에 통합",
+   "id": "A19_2.N1",
+   "src": "L001863.A19_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "해저조광권자(y) ∧ 원상회복미이행(y,g)",
+   "act": "∃ e t. 명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,t) ∧ 기간1년이내(t)",
+   "tgt": "원상회복 명령",
+   "tgt_class": "measure",
+   "obj": "원상회복",
+   "obj_class": "act",
+   "id": "A19_2.N2",
+   "src": "L001863.A19_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "원상회복명령수령(y) ∧ 명령불이행(y)",
+   "act": "∃ e2. 대집행(e2) ∧ 행위자(e2,x) ∧ 대상(e2,y)",
+   "tgt": "원상회복 조치",
+   "tgt_class": "measure",
+   "obj": "원상회복",
+   "obj_class": "act",
+   "id": "A19_2.N3",
+   "src": "L001863.A19_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "g",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "공익목적인정(g) ∧ 승인(g)",
+   "act": "∃ e. 면제(e) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "원상회복 의무",
+   "tgt_class": "right",
+   "obj": "원상회복",
+   "obj_class": "act",
+   "id": "A19_2.N4",
+   "src": "L001863.A19_2.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "g",
+    "a"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "사정변경(g) ∧ 필요(g)",
+   "act": "∃ e t. 원상회복기한정함(e) ∧ 행위자(e,x) ∧ 대상(e,t)",
+   "tgt": "원상회복 명령 기한",
+   "tgt_class": "measure",
+   "obj": "원상회복",
+   "obj_class": "act",
+   "id": "A19_2.N5",
+   "src": "L001863.A19_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "심의사항(s,x) ∧ 기본계획수립변경(s)",
+   "tgt": "기본계획의 수립 및 변경",
+   "tgt_class": "act",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A2_3.N1",
+   "src": "L001863.A2_3.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "심의사항(s,x) ∧ 해저광구설정(s)",
+   "tgt": "해저광구의 설정",
+   "tgt_class": "act",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A2_3.N2",
+   "src": "L001863.A2_3.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "심의사항(s,x) ∧ 유망광구지정공표자금지원(s)",
+   "tgt": "유망광구의 지정·공표 및 자금 지원",
+   "tgt_class": "act",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "제3조제4항 참조",
+   "id": "A2_3.N3",
+   "src": "L001863.A2_3.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "심의사항(s,x) ∧ 해저조광권설정존속연장허가(s)",
+   "tgt": "해저조광권의 설정 및 존속기간 연장 허가",
+   "tgt_class": "proceeding",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A2_3.N4",
+   "src": "L001863.A2_3.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "심의사항(s,x) ∧ 토지수용사용(s)",
+   "tgt": "토지의 수용 또는 사용",
+   "tgt_class": "act",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A2_3.N5",
+   "src": "L001863.A2_3.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "심의사항(s,x) ∧ 해저조광권취소(s)",
+   "tgt": "해저조광권의 취소",
+   "tgt_class": "measure",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A2_3.N6",
+   "src": "L001863.A2_3.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "위원회(x)",
+   "cond": "∃ b. 산업통상부장관(b) ∧ 인정(b,s)",
+   "act": "심의사항(s,x)",
+   "tgt": "산업통상부장관이 심의 필요를 인정하는 사항",
+   "tgt_class": "act",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "인정 주체는 산업통상부장관(불확정 인정 요건)",
+   "id": "A2_3.N7",
+   "src": "L001863.A2_3.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "위원회구성(x)",
+   "tgt": "위원장 1명 포함 15명 이내 위원",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A2_3.N8",
+   "src": "L001863.A2_3.P2"
+  },
+  {
+   "slot": "N9",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "위원회(x)",
+   "cond": "위원회위원장(b) ∧ 위원장관계(b,x)",
+   "act": "∃ c. 산업통상부차관(c) ∧ 지위(b,c)",
+   "tgt": "위원장의 지위",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "산업통상부의 차관이 위원장이 됨",
+   "id": "A2_3.N9",
+   "src": "L001863.A2_3.P3"
+  },
+  {
+   "slot": "N10",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "∀ p. 위원회위원(p,x) → (지명위원(p) ∨ 위촉위원(p))",
+   "tgt": "위원의 구성",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A2_3.N10",
+   "src": "L001863.A2_3.P4"
+  },
+  {
+   "slot": "N11",
+   "kind": "constitutive",
+   "vars": [
+    "p"
+   ],
+   "subject": "위촉위원(p)",
+   "cond": "위촉위원(p)",
+   "act": "임기(p,2년)",
+   "tgt": "임기 2년",
+   "tgt_class": "right",
+   "obj": "위촉위원",
+   "obj_class": "body",
+   "id": "A2_3.N11",
+   "src": "L001863.A2_3.P5"
+  },
+  {
+   "slot": "N12",
+   "kind": "permission",
+   "vars": [
+    "p"
+   ],
+   "subject": "위촉위원(p)",
+   "cond": "위촉위원(p)",
+   "act": "연임(p)",
+   "tgt": "연임",
+   "tgt_class": "right",
+   "obj": "위촉위원",
+   "obj_class": "body",
+   "id": "A2_3.N12",
+   "src": "L001863.A2_3.P5"
+  },
+  {
+   "slot": "N13",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "f"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "실무위원회(f) ∧ 설치(x,f)",
+   "tgt": "실무위원회",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "업무의 효율적 수행 목적",
+   "id": "A2_3.N13",
+   "src": "L001863.A2_3.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "a",
+    "k"
+   ],
+   "subject": "채취권자(x)",
+   "cond": "채취권설정일(a,k) ∧ 채취권존속(k)",
+   "act": "¬ 초과기간(k,삼십년)",
+   "tgt": "채취권의 존속기간",
+   "tgt_class": "right",
+   "obj": "채취권",
+   "obj_class": "right",
+   "note": "30년 상한; 주체는 원문상 채취권 존속기간(권리) 자체",
+   "id": "A10.N1",
+   "src": "L001863.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "채취권존속(k) ∧ 연장위임사항(k)",
+   "act": "∃ e. 존속기간연장허가(e,k) ∧ 행위자(e,x)",
+   "exempt": "⊥",
+   "alt": "∃ e. 존속기간연장허가(e,k) ∧ 행위자(e,x) ∧ 연장차수(e,이회) ∧ 연장기간(e,오년씩)",
+   "tgt": "존속기간 연장",
+   "tgt_class": "measure",
+   "obj": "채취권",
+   "obj_class": "right",
+   "note": "제1항 존속기간 연장 허가; 5년씩 두 차례 한도. 불가항력 단서는 별도 연장 근거로 act 에 포함 필요 — 아래 note 참조. 단서 연장은 상당기간을 허가하는 별도 permission 으로 보아야 하나 슬롯 수 제약상 N2 에 병합",
+   "id": "A10.N2",
+   "src": "L001863.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "해저조광권자(x)",
+   "cond": "해저광물(e) ∧ 필요탐사채취(e)",
+   "act": "타인토지사용(x,y) ∨ 타인토지수용(x,y)",
+   "tgt": "타인의 토지",
+   "tgt_class": "right",
+   "obj": "해저조광권자",
+   "obj_class": "right",
+   "id": "A30.N1",
+   "src": "L001863.A30.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "해저조광권자(x)",
+   "cond": "∃ y. 타인토지사용(x,y) ∨ 타인토지수용(x,y)",
+   "act": "∃ g. 산업통상부장관(g) ∧ 인정받음(e,x) ∧ 대상(e,g)",
+   "tgt": "산업통상부장관의 인정",
+   "tgt_class": "measure",
+   "obj": "해저조광권자",
+   "obj_class": "right",
+   "id": "A30.N2",
+   "src": "L001863.A30.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "e"
+   ],
+   "subject": "산업통상부장관(g)",
+   "cond": "인정받음(e,x)",
+   "act": "사업인정보다(e,e)",
+   "tgt": "사업인정",
+   "tgt_class": "measure",
+   "obj": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+   "obj_class": "rule",
+   "id": "A30.N3",
+   "src": "L001863.A30.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "y"
+   ],
+   "subject": "공익사업법(f)",
+   "cond": "타인토지사용(x,y) ∨ 타인토지수용(x,y)",
+   "act": "공익사업법적용(f,y)",
+   "tgt": "타인 토지의 사용 또는 수용",
+   "tgt_class": "right",
+   "obj": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률",
+   "obj_class": "rule",
+   "id": "A30.N4",
+   "src": "L001863.A30.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A36",
+   "src": "L001863.A36",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. (탐사권설정허가(x) → ⊥)",
+   "trigger": "∃ i. 해저광물(i) ∧ ¬ 탐사권설정허가(x) ∧ 탐사(x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

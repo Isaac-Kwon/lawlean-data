@@ -1,0 +1,659 @@
+{
+ "law": "L000892",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "과정별시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A5.P1",
+   "gloss": "x 는 제5조제1항 각 호의 과정별 시험(교양과정·전공기초과정·전공심화과정 인정시험, 학위취득 종합시험)"
+  },
+  {
+   "name": "응시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A5.P1",
+   "gloss": "x 가 시험 i 에 응시하다"
+  },
+  {
+   "name": "학위취득종합시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A5.P1.I4",
+   "gloss": "x 는 학위취득 종합시험"
+  },
+  {
+   "name": "응시자격자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A5.P1",
+   "gloss": "x 는 제1항 단서에서 말하는 일정한 학력이나 자격이 있는 사람"
+  },
+  {
+   "name": "시험과목면제",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000892.A5.P1",
+   "gloss": "x 에 대해 시험 i 또는 시험과목 j 를 면제하다 (대통령령에 따른 면제 결정)"
+  },
+  {
+   "name": "시험과목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A5.P2",
+   "gloss": "x 는 과정별 시험과목"
+  },
+  {
+   "name": "교육부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A5.P2",
+   "gloss": "x 는 교육부장관"
+  },
+  {
+   "name": "과정별시험과목결정",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000892.A5.P2",
+   "gloss": "x 가 과정별 시험과목 i 를 정하다"
+  },
+  {
+   "name": "수수료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A5.P3",
+   "gloss": "x 는 교육부령으로 정하는 시험 응시 수수료"
+  },
+  {
+   "name": "납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A5.P3",
+   "gloss": "x 가 수수료 i 를 내다"
+  },
+  {
+   "name": "응시사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A5.P3",
+   "gloss": "x 는 제1항에 따른 시험에 응시하는 사람"
+  },
+  {
+   "name": "교육부령",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000892.A5.P3",
+   "see": "교육부령",
+   "gloss": "x 는 교육부령"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항 단서 학력·자격 기준 및 면제 방법",
+   "src": "L000892.A5.P1"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "합격자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A6.P1",
+   "gloss": "x 는 학위취득 종합시험에 합격한 사람"
+  },
+  {
+   "name": "학위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A2",
+   "gloss": "x 는 학위"
+  },
+  {
+   "name": "수여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A6.P1",
+   "gloss": "사건 e 에서 학위가 수여됨"
+  },
+  {
+   "name": "학위증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A6.P2",
+   "gloss": "x 는 합격증명, 학위증명 등 증명서"
+  },
+  {
+   "name": "발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A6.P2",
+   "gloss": "사건 e 에서 증명서가 발급됨"
+  },
+  {
+   "name": "발급수수료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A6.P2",
+   "gloss": "x 는 증명서 발급수수료"
+  },
+  {
+   "name": "학사관리사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000892.A6.P3",
+   "instrument": "대통령령",
+   "what": "학위 수여와 그 밖의 학사 관리에 필요한 사항"
+  },
+  {
+   "name": "발급사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000892.A6.P2",
+   "instrument": "교육부령",
+   "what": "증명서 발급(발급수수료 포함)에 필요한 사항"
+  },
+  {
+   "name": "학위취득시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A3.P1",
+   "gloss": "x 는 독학자에 대한 학위취득시험(시험)"
+  },
+  {
+   "name": "시험실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A3.P1",
+   "gloss": "사건 e 로 개체 x 가 시험을 실시함"
+  },
+  {
+   "name": "시험실시사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000892.A3.P2",
+   "instrument": "대통령령",
+   "what": "시험의 실시에 필요한 사항"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "응시정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A5_2.P1",
+   "gloss": "사건 e 는 개체 y 의 시험 또는 시험과목 응시를 정지시키는 처분"
+  },
+  {
+   "name": "응시무효",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A5_2.P1",
+   "gloss": "사건 e 는 개체 y 의 시험 또는 시험과목 응시를 무효로 하는 처분"
+  },
+  {
+   "name": "응시자격정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A5_2.P1",
+   "gloss": "사건 e 는 개체 y 의 해당 시험 또는 시험과목 응시자격을 정지하는 처분"
+  },
+  {
+   "name": "부정행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A5_2.P1",
+   "gloss": "행위 a 는 개체 x 의 시험 부정행위"
+  },
+  {
+   "name": "허위기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A5_2.P1",
+   "gloss": "사건 a 는 개체 x 가 응시원서 등에 응시자격 사항을 거짓으로 적은 행위"
+  },
+  {
+   "name": "처분일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A5_2.P1",
+   "gloss": "사건 e 의 처분이 있은 날 (기한 기산점)"
+  },
+  {
+   "name": "세부기준절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000892.A5_2.P3",
+   "instrument": "대통령령",
+   "what": "부정행위자 등에 대한 조치의 세부기준ㆍ절차"
+  },
+  {
+   "name": "독학자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A1",
+   "gloss": "x 는 독학자(獨學者)"
+  },
+  {
+   "name": "학사학위취득기회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A1",
+   "gloss": "기회 c 는 독학자 x 에게 학사학위 취득의 기회"
+  },
+  {
+   "name": "평생교육이념",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A1",
+   "gloss": "x 는 평생교육의 이념"
+  },
+  {
+   "name": "자아실현",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A1",
+   "gloss": "x 는 개인의 자아실현"
+  },
+  {
+   "name": "국가사회발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A1",
+   "gloss": "x 는 국가ㆍ사회의 발전"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A1",
+   "gloss": "이 법 x 의 목적이 사건 e 의 내용 c 이다"
+  },
+  {
+   "name": "응시자격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A4.P1",
+   "gloss": "x 는 시험에 응시할 수 있는 사람"
+  },
+  {
+   "name": "학력인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000892.A4.P1",
+   "phrase": "고등학교 졸업이나 이와 같은 수준 이상의 학력이 있다고 인정된"
+  },
+  {
+   "name": "시험응시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A4.P1",
+   "gloss": "x 가 시험 i 에 응시한다"
+  },
+  {
+   "name": "응시자격위임",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L000892.A4.P2",
+   "instrument": "대통령령",
+   "what": "제5조제1항에 따른 과정별 인정시험의 응시자격"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A7",
+   "gloss": "x 는 독학에 의한 학위취득에 관한 업무 (시험 실시, 학사 관리 등)"
+  },
+  {
+   "name": "소속기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A7",
+   "gloss": "x 는 교육부장관 소속 기관의 장"
+  },
+  {
+   "name": "국립학교장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000892.A7",
+   "gloss": "x 는 국립학교(전문대학과 고등학교 이하 각급학교 제외)의 장"
+  },
+  {
+   "name": "위임방식절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000892.A7",
+   "instrument": "대통령령",
+   "what": "업무 위임의 방식과 절차"
+  },
+  {
+   "name": "편의제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000892.A2",
+   "gloss": "사건 e 에서 국가 x 가 독학자 y 에게 편의를 제공함"
+  },
+  {
+   "name": "필요한편의",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000892.A2",
+   "phrase": "필요한 편의",
+   "gloss": "c 는 독학자 y 의 학사학위 취득에 필요한 편의 (불확정 개념)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "응시사람(x)",
+   "cond": "과정별시험(i) ∧ 응시(x,i)",
+   "act": "∀ j. 과정별시험(j) → ∃ e. 응시(e,j) ∧ 행위자(e,x)",
+   "tgt": "과정별 시험",
+   "tgt_class": "proceeding",
+   "obj": "과정별 시험",
+   "obj_class": "proceeding",
+   "note": "'제4호 응시 시 제1~3호 모두 거쳐야 함'을 한 규범으로 묶음, N2 와 병렬",
+   "id": "A5.N1",
+   "src": "L000892.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "응시사람(x)",
+   "cond": "학위취득종합시험(i) ∧ 응시(x,i) ∧ ¬ 응시자격자(x)",
+   "act": "∀ j. 과정별시험(j) → ∃ e. 응시(e,j) ∧ 행위자(e,x)",
+   "exempt": "응시자격자(x)",
+   "tgt": "과정별 시험",
+   "tgt_class": "proceeding",
+   "obj": "과정별 시험",
+   "obj_class": "proceeding",
+   "note": "병렬 2/2 — 단서가 면제 예외로 걸림",
+   "id": "A5.N2",
+   "src": "L000892.A5.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "⊤",
+   "act": "∀ j. 과정별시험과목(j) → ∃ e. 과정별시험과목결정(e,x,j)",
+   "tgt": "과정별 시험과목",
+   "tgt_class": "record",
+   "obj": "과정별 시험과목",
+   "obj_class": "record",
+   "id": "A5.N3",
+   "src": "L000892.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "응시사람(x)",
+   "cond": "수수료(k)",
+   "act": "∃ e. 납부(e,x,k) ∧ 행위자(e,x)",
+   "tgt": "수수료",
+   "tgt_class": "money",
+   "obj": "수수료",
+   "obj_class": "money",
+   "note": "수수료 금액은 교육부령 위임",
+   "id": "A5.N4",
+   "src": "L000892.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "학위취득종합시험(y) ∧ 합격자(y)",
+   "act": "∃ e. 수여(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "학위",
+   "tgt_class": "record",
+   "obj": "학위",
+   "obj_class": "record",
+   "note": "고등교육법 제35조제1항 적용 배제는 overrides 관계로 처리",
+   "id": "A6.N1",
+   "src": "L000892.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "국가평생교육진흥원장(x)",
+   "cond": "학위취득종합시험(y) ∧ 합격자(y)",
+   "act": "∃ e. 발급(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 학위증명서(c)",
+   "tgt": "증명서",
+   "tgt_class": "record",
+   "obj": "증명서",
+   "obj_class": "record",
+   "note": "합격증명, 학위증명, 그 밖에 필요한 증명서 발급",
+   "id": "A6.N2",
+   "src": "L000892.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 시험실시(e,x)",
+   "tgt": "학위취득시험",
+   "tgt_class": "proceeding",
+   "obj": "학위취득시험",
+   "obj_class": "proceeding",
+   "note": "교육부장관 기호는 어휘에 없으므로 주체 술어로 보완 필요",
+   "id": "A3.N1",
+   "src": "L000892.A3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "(부정행위(a,y) ∨ 허위기재(a,y)) ∧ 행위자(a,y)",
+   "act": "∃ e. (응시정지(e,y) ∨ 응시무효(e,y)) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "시험 응시",
+   "tgt_class": "proceeding",
+   "obj": "시험",
+   "obj_class": "proceeding",
+   "note": "'그 시험 또는 시험과목 응시를 정지시키거나 무효로 하고'의 병렬 중 정지 또는 무효 택일로 읽음",
+   "id": "A5_2.N1",
+   "src": "L000892.A5_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "(부정행위(a,y) ∨ 허위기재(a,y)) ∧ 행위자(a,y) ∧ ∃ d. 처분일(d,e)",
+   "act": "∃ e. 응시자격정지(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 기간(e,3년이내)",
+   "tgt": "응시자격",
+   "tgt_class": "right",
+   "obj": "시험 응시자격",
+   "obj_class": "proceeding",
+   "note": "처분일로부터 3년 범위 내 재량적 정지",
+   "id": "A5_2.N2",
+   "src": "L000892.A5_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 목적(e,x) ∧ 내용(e,c) ∧ (자아실현(c) ∧ 국가사회발전(c))",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "목적",
+   "obj_class": "act",
+   "note": "목적 선언 조문으로 규범력은 없음; 이 법의 목적을 구성하는 선언",
+   "id": "A1.N1",
+   "src": "L000892.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "⊤",
+   "act": "응시자격(x) → 학력인정(x)",
+   "tgt": "응시자격",
+   "tgt_class": "right",
+   "obj": "시험",
+   "obj_class": "proceeding",
+   "note": "응시 가능 요건으로서 학력 인정을 요구",
+   "id": "A4.N1",
+   "src": "L000892.A4.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "u",
+    "y"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "위임방식절차(u)",
+   "act": "∃ e. 위임(e) ∧ 행위자(e,x) ∧ 대상(e,u) ∧ 상대방(e,y) ∧ (소속기관장(y) ∨ 국립학교장(y))",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "대통령령에 따른 위임 방식·절차는 위임방식절차로 위임된 사항",
+   "id": "A7.N1",
+   "src": "L000892.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "독학자(y)",
+   "act": "∃ e c. 편의제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 필요한편의(c,y)",
+   "tgt": "필요한 편의",
+   "tgt_class": "act",
+   "obj": "독학자",
+   "obj_class": "person",
+   "note": "학위취득에 필요한 편의 제공 의무; 편의의 구체적 범위는 원문에 없음",
+   "id": "A2.N1",
+   "src": "L000892.A2"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

@@ -1,0 +1,835 @@
+{
+ "law": "L000007",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "정부대표로행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A2",
+   "gloss": "x 가 정부를 대표하여 행위 e 를 함"
+  },
+  {
+   "name": "제1조행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A2",
+   "gloss": "e 는 제1조에 규정된 행위 (교섭·국제회의 참석·조약 서명 등)"
+  },
+  {
+   "name": "이법또는타법률허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A2",
+   "gloss": "x 가 행위 e 를 함에 이 법 또는 다른 법률에 따른 근거가 있음"
+  },
+  {
+   "name": "조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 헌법에 의해 체결·공포된 조약"
+  },
+  {
+   "name": "외교부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A3",
+   "gloss": "x 는 외교부장관"
+  },
+  {
+   "name": "정부대표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A1",
+   "gloss": "x 는 정부대표"
+  },
+  {
+   "name": "교섭",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A3",
+   "gloss": "사건 e 가 개체 y 와의 교섭 행위"
+  },
+  {
+   "name": "외국정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A3",
+   "gloss": "x 는 외국정부"
+  },
+  {
+   "name": "국제기구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A3",
+   "gloss": "x 는 국제기구"
+  },
+  {
+   "name": "국제회의참석",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A3",
+   "gloss": "사건 e 는 국제회의 참석"
+  },
+  {
+   "name": "조약서명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A3",
+   "gloss": "사건 e 는 조약의 서명 또는 가서명"
+  },
+  {
+   "name": "재외공관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A4",
+   "gloss": "x 는 특명전권대사인 대한민국 재외공관의 장"
+  },
+  {
+   "name": "신임장접수국",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A4",
+   "gloss": "y 는 신임장을 접수한 외국정부 또는 국제기구"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "국무회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A88",
+   "gloss": "x 는 국무회의"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000007.A5_2",
+   "phrase": "필요하다고 인정하는 경우",
+   "gloss": "x 는 대외직명 지정이 필요하다고 인정되는 상황이다"
+  },
+  {
+   "name": "외교부장관제청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A5_2",
+   "gloss": "사건 e 로 외교부장관이 대외직명 지정을 제청한다"
+  },
+  {
+   "name": "국무회의심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A5_2",
+   "gloss": "사건 e 로 국무회의가 대외직명 지정안을 심의한다"
+  },
+  {
+   "name": "대외직명지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A5_2",
+   "gloss": "사건 e 로 대상자 y 에 대외직명 c 를 지정한다"
+  },
+  {
+   "name": "정부대표특별사절",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000007.A1",
+   "see": "L000007.A1",
+   "gloss": "x 는 정부대표 또는 특별사절이다"
+  },
+  {
+   "name": "대외직명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A5_2",
+   "gloss": "c 는 특명전권대사 또는 대사의 대외직명이다"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "외교교섭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A6",
+   "gloss": "x 는 정부대표가 진행하는 외교교섭"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A6",
+   "gloss": "사건 e 에서 행위자가 대상을 지휘·감독한다"
+  },
+  {
+   "name": "경제조정사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A6",
+   "gloss": "x 는 국내 주재 외국 또는 국제경제기관과의 경제조정 사무"
+  },
+  {
+   "name": "의견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A6",
+   "gloss": "x 는 외교부장관의 의견"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A6",
+   "gloss": "사건 e 에서 행위자가 대상의 의견을 듣는다"
+  },
+  {
+   "name": "특별사절",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A1",
+   "gloss": "x 는 특별사절 (법 제1조 정의)"
+  },
+  {
+   "name": "수석정부대표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A7.P1",
+   "gloss": "x 는 수석정부대표 (서열을 정하고 지명된 정부대표)"
+  },
+  {
+   "name": "수석특별사절",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A7.P1",
+   "gloss": "x 는 수석특별사절 (서열을 정하고 지명된 특별사절)"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A7.P1",
+   "gloss": "사건 e 에서 x 가 y 를 임명함"
+  },
+  {
+   "name": "서열",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A7.P1",
+   "gloss": "사건 e 에서 x 들 사이의 서열을 정함"
+  },
+  {
+   "name": "지명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A7.P1",
+   "gloss": "사건 e 에서 x 가 y 를 수석으로 지명함"
+  },
+  {
+   "name": "정부대표단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A7.P2",
+   "gloss": "x 는 정부대표단"
+  },
+  {
+   "name": "특별사절단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A7.P2",
+   "gloss": "x 는 특별사절단"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A7.P2",
+   "gloss": "x 가 y 를 대표함"
+  },
+  {
+   "name": "직무수행불능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000007.A8",
+   "phrase": "부득이한 사유로 직무를 수행할 수 없을 때"
+  },
+  {
+   "name": "직무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A8",
+   "gloss": "w 는 x 의 직무"
+  },
+  {
+   "name": "직무대행",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000007.A8",
+   "gloss": "y 가 x 의 직무 w 를 대행한다"
+  },
+  {
+   "name": "서열후순위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A8",
+   "gloss": "y 는 x 의 다음 서열이다"
+  },
+  {
+   "name": "수행원임명",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000007.A9",
+   "gloss": "사건 e 로 개체 y 를 수행원으로 임명 (필요 인정 시)"
+  },
+  {
+   "name": "사무보좌",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A9",
+   "gloss": "y 가 정부대표 또는 특별사절 x 의 사무를 보좌"
+  },
+  {
+   "name": "수행원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A10.P1",
+   "gloss": "x 는 정부대표 또는 특별사절의 수행원"
+  },
+  {
+   "name": "임무종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A10.P1",
+   "gloss": "x 가 담당한 임무가 종료되었다"
+  },
+  {
+   "name": "직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A10.P1",
+   "gloss": "x 가 직 y 를 가진다"
+  },
+  {
+   "name": "해임됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A10.P1",
+   "gloss": "x 가 직 y 에서 해임되었다"
+  },
+  {
+   "name": "다른법률특별규정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "다른 법률에 특별한 규정이 있는 경우",
+   "src": "L000007.A10.P1",
+   "gloss": "다른 법률에 특별한 규정이 있다"
+  },
+  {
+   "name": "효력상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A10.P2",
+   "gloss": "x 가 효력을 잃는다"
+  },
+  {
+   "name": "국무총리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A86",
+   "gloss": "x 는 국무총리"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "정부대표임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A11.P1",
+   "gloss": "c 는 사건 e 에서 정부대표 y 를 임명하는 행위"
+  },
+  {
+   "name": "통상교섭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A11.P1",
+   "gloss": "x 는 「통상조약의 체결절차 및 이행에 관한 법률」 제2조제1호에 따른 통상조약의 체결을 목적으로 하는 교섭"
+  },
+  {
+   "name": "산업통상부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A11.P1.I1",
+   "gloss": "x 는 산업통상부장관"
+  },
+  {
+   "name": "본문해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A11.P1.I1",
+   "gloss": "x 는 제5조제1항 본문에 해당하는 경우"
+  },
+  {
+   "name": "단서해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A11.P1.I2",
+   "gloss": "x 는 제5조제1항 단서에 해당하는 경우"
+  },
+  {
+   "name": "제청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A11.P1.I2",
+   "gloss": "사건 e 에서 x 가 y 에 관하여 제청하는 행위"
+  },
+  {
+   "name": "전권위임장신임장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000007.A11.P2",
+   "gloss": "x 는 전권 위임장 또는 신임장"
+  },
+  {
+   "name": "서명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A11.P2",
+   "gloss": "사건 e 에서 x 가 문서 y 에 서명하는 행위"
+  },
+  {
+   "name": "부서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A11.P2",
+   "gloss": "사건 e 에서 x 가 문서 y 에 부서하는 행위"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A11.P3",
+   "gloss": "사건 e 에서 x 가 y 에게 지휘·감독의 내용을 통보하는 행위"
+  },
+  {
+   "name": "문안합의가서명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000007.A11.P4",
+   "gloss": "사건 e 에서 x 가 통상조약 문안에 합의하거나 가서명하는 행위"
+  },
+  {
+   "name": "미리",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L000007.A11.P3",
+   "phrase": "미리",
+   "gloss": "사건 a 가 사건 e 보다 앞서 이루어짐"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "제1조행위(e) ∧ 정부대표로행위(x,e) ∧ ¬ 이법또는타법률허용(x,e)",
+   "act": "⊥",
+   "tgt": "정부를 대표한 행위",
+   "tgt_class": "act",
+   "obj": "정부",
+   "obj_class": "body",
+   "note": "금지 조문: 대표 행위의 근거가 법률에 없으면 금지",
+   "id": "A2.N1",
+   "src": "L000007.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "∃ e. (교섭(e) ∨ 국제회의참석(e) ∨ 조약서명(e)) ∧ 행위자(e,x)",
+   "act": "정부대표(x)",
+   "tgt": "정부대표",
+   "tgt_class": "body",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "id": "A3.N1",
+   "src": "L000007.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "재외공관장(x)",
+   "cond": "∃ y. 신임장접수국(y) ∧ ∃ e. 교섭(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "act": "정부대표(x)",
+   "tgt": "정부대표",
+   "tgt_class": "right",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "note": "교섭 시 정부대표가 된다는 자동 효과(constitutive)",
+   "id": "A4.N1",
+   "src": "L000007.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c",
+    "a"
+   ],
+   "subject": "대통령(x)",
+   "cond": "정부대표특별사절(y) ∧ 필요인정(y) ∧ ∃ p. 외교부장관(p) ∧ 외교부장관제청(e,p) ∧ 국무회의심의(e,y)",
+   "act": "대외직명지정(e,y) ∧ 대외직명(c) ∧ 내용(e,c) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "대외직명",
+   "tgt_class": "record",
+   "obj": "정부대표 또는 특별사절",
+   "obj_class": "body",
+   "note": "제청·심의는 cond 의 선행 절차로 두었다; 지정 행위 자체는 act",
+   "id": "A5_2.N1",
+   "src": "L000007.A5_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "x",
+    "y"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "외교교섭(y)",
+   "act": "∃ e. 지휘감독(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "외교교섭",
+   "tgt_class": "proceeding",
+   "obj": "외교교섭",
+   "obj_class": "proceeding",
+   "id": "A6.N1",
+   "src": "L000007.A6"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "z",
+    "y"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "경제조정사무(y)",
+   "act": "∃ e. 의견청취(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 의견(z)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "경제조정사무",
+   "obj_class": "act",
+   "note": "경제조정 사무 관련 외교부장관 의견 청취 의무; 주체는 외교부장관으로 해석",
+   "id": "A6.N2",
+   "src": "L000007.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "정부대표(x) ∨ 특별사절(x)",
+   "cond": "∃ z. (정부대표(z) ∨ 특별사절(z)) ∧ 임명(e,x)",
+   "act": "∃ e2 e3. 서열(e2,x) ∧ 지명(e3,x) ∧ 수석정부대표(y) ∨ 수석특별사절(y)",
+   "tgt": "수석정부대표 또는 수석특별사절",
+   "tgt_class": "body",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "note": "2명 이상 임명 조건을 cond 에서 ∃ z 로 근사; 수량 조건 정확화 필요",
+   "id": "A7.N1",
+   "src": "L000007.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "수석정부대표(x) ∨ 수석특별사절(x)",
+   "cond": "⊤",
+   "act": "지휘감독(x,y) ∧ (정부대표(y) ∨ 특별사절(y))",
+   "tgt": "다른 정부대표 또는 특별사절",
+   "tgt_class": "body",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "note": "주체 each/one 불명확, 원문은 수석이 지휘ㆍ감독하는 것으로 읽음",
+   "id": "A7.N2",
+   "src": "L000007.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "수석정부대표(x) ∨ 수석특별사절(x)",
+   "cond": "⊤",
+   "act": "대표(x,y) ∧ (정부대표단(y) ∨ 특별사절단(y))",
+   "tgt": "정부대표단 또는 특별사절단",
+   "tgt_class": "body",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "note": "주체 선택적(any_of) 여부 원문 불명확",
+   "id": "A7.N3",
+   "src": "L000007.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "w"
+   ],
+   "subject": "정부대표(y) ∨ 특별사절(y)",
+   "cond": "(수석정부대표(x) ∨ 수석특별사절(x)) ∧ 직무수행불능(x) ∧ 직무(w,x) ∧ 서열후순위(y,x)",
+   "act": "직무대행(y,x,w)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "note": "다음 서열의 정부대표 또는 특별사절이 직무를 대행한다는 자동 효과",
+   "id": "A8.N1",
+   "src": "L000007.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "필요인정(x) ∧ ∃ p. (정부대표(p) ∨ 특별사절(p)) ∧ 사무보좌(y,p)",
+   "act": "∃ e. 수행원임명(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y)",
+   "tgt": "수행원",
+   "tgt_class": "person",
+   "obj": "수행원",
+   "obj_class": "body",
+   "note": "고문·전문위원·보좌관 등 수행원 범주의 임명 권한",
+   "id": "A9.N1",
+   "src": "L000007.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부대표(x) ∨ 특별사절(x) ∨ 수행원(x)",
+   "cond": "임무종료(x) ∧ ¬ 다른법률특별규정(x)",
+   "act": "해임됨(x,e)",
+   "tgt": "그 직",
+   "tgt_class": "body",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "exempt": "다른법률특별규정(x)",
+   "note": "수행원 해임 조건의 주체 연결은 원문상 암묵적",
+   "id": "A10.N1",
+   "src": "L000007.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "정부대표(x) ∨ 특별사절(x)",
+   "cond": "대외직명지정(x,d) ∧ ∃ e. 해임됨(x,e)",
+   "act": "효력상실(d)",
+   "tgt": "대외직명의 지정",
+   "tgt_class": "measure",
+   "obj": "대외직명",
+   "obj_class": "record",
+   "id": "A10.N2",
+   "src": "L000007.A10.P2"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부대표(x)",
+   "cond": "통상교섭(x) ∧ 본문해당(x)",
+   "act": "∃ e. 정부대표임명(e,x) ∧ 행위자(e,외교부장관)",
+   "tgt": "정부대표",
+   "tgt_class": "person",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "note": "산업통상부장관의 요청에 따라 외교부장관이 임명",
+   "id": "A11.N2",
+   "src": "L000007.A11.P1.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부대표(x)",
+   "cond": "통상교섭(x) ∧ 단서해당(x)",
+   "act": "∃ e. 정부대표임명(e,x) ∧ 행위자(e,대통령) ∧ 제청(e,국무총리)",
+   "tgt": "정부대표",
+   "tgt_class": "person",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "note": "산업통상부장관의 제청으로 국무총리를 거쳐 대통령이 임명",
+   "id": "A11.N3",
+   "src": "L000007.A11.P1.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "정부대표(x)",
+   "cond": "전권위임장신임장(x)",
+   "act": "∃ e. 서명(e,대통령) ∧ 부서(e,국무총리) ∧ 부서(e,산업통상부장관)",
+   "tgt": "전권 위임장 또는 신임장",
+   "tgt_class": "record",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "id": "A11.N4",
+   "src": "L000007.A11.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "외교부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 서명(e,x)",
+   "tgt": "전권 위임장 또는 신임장",
+   "tgt_class": "record",
+   "obj": "정부대표",
+   "obj_class": "body",
+   "note": "국제관례에 따름",
+   "id": "A11.N5",
+   "src": "L000007.A11.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "통상교섭(i) ∧ 정부대표(i)",
+   "act": "∃ e. 지휘감독(e,x) ∧ 대상(e,i)",
+   "tgt": "정부대표의 통상교섭",
+   "tgt_class": "proceeding",
+   "obj": "통상교섭",
+   "obj_class": "act",
+   "note": "제6조 전단에도 불구하고",
+   "id": "A11.N6",
+   "src": "L000007.A11.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "지휘감독(e,x)",
+   "act": "∃ f. 통보(f,x) ∧ 상대방(f,외교부장관) ∧ 내용(f,e) ∧ 미리(f,e)",
+   "tgt": "지휘·감독의 내용",
+   "tgt_class": "record",
+   "obj": "지휘·감독",
+   "obj_class": "act",
+   "id": "A11.N7",
+   "src": "L000007.A11.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "문안합의가서명(e,x)",
+   "act": "∃ f. 의견청취(f,x) ∧ 대상(f,외교부장관) ∧ 미리(f,e)",
+   "tgt": "외교부장관의 의견",
+   "tgt_class": "act",
+   "obj": "통상조약 문안",
+   "obj_class": "act",
+   "id": "A11.N8",
+   "src": "L000007.A11.P4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}
