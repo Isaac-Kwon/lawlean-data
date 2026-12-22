@@ -1,0 +1,215 @@
+# NOTES — 대한민국헌법 제4장 정부 (제66조–제100조) in Lean 4 (no-harness)
+
+Input: `data/legalize-kr/kr/대한민국헌법/헌법.md` (헌법 제10호), `KRConst/Base.lean`, `NOTES_Base.md`, `prompt.md`.
+Output: `KRConst/Government.lean` (module `KRConst.Government`, imports `KRConst.Base` only) and this file.
+No other workspace file was read (the directory listing of this run directory and `manifest.json` were seen). No web access. No other agent's module was read.
+
+## Status
+
+- Check: `lake env lean KRConst/Government.lean` from the project directory → exit 0, no errors, no warnings, no output (about 7 s).
+- `sorry`: 0. `axiom` declarations: 0. (The word "axiom" occurs once, in the header comment.)
+- `#print axioms` (run through `lake env lean --stdin` on the file plus the commands; nothing left in the file) on `chapter4_satisfiable`, `Toy.chapter4`, `Toy.constitution`, `no_two_winners`, `arrest_under_lapsed_order`, `no_derogating_measure`, `civilian_military_trial_after_lifting`, `president_serves_once`, `term_lengths`, `martial_law_checklist`, `ministry_head_soldier_must_be_discharged`, `lift_demand_with_300_seats`: each reports `[propext]` and nothing else. No `Classical.choice`, no `Quot.sound`, no `sorryAx`. `omega` was avoided for that reason.
+- Size: 2266 lines. 71 paragraph-level fields (41 for Arts. 66–85, 30 for Arts. 86–100), 5 bridge fields, 87 theorems (5 on readings, 65 consequences, 17 in and around the model), one model.
+- Vocabulary added: `Office` 6, `Role` 9, `GStatus` 4, `GFeature` 55, `Agenda` 17, `MartialSubject` 7, `GDuty` 11, `OathItem` 6, `GTask` 7, `GPower` 16, `GMatter` 16, `Body` 6, `ElectoralPrinciple` 4.
+
+## 1. How the chapter is modelled
+
+**Same embedding as Base, extended.** `GovPolity extends KRConst.Polity`. Base's types are reused: persons, acts, statutes, international norms. Every act of the President or of the Government is a Base `Act`, so Arts. 1–39 apply to it as they stand (`P.conforms`, `P.Statutory`, `P.restricts`, Base's `Feature`s). New kinds and qualities of acts are a second predicate `gact : Act → GFeature → Prop`, because Base's `Feature` is closed.
+
+**Three objects are new.**
+- `Election` (presidential only): day, candidates, votes, electorate, winner, the tie-breaking sitting of the National Assembly, and what triggered it (`onExpiryOf`, `onVacancyAt`).
+- `Tenure`: one term of one person in one `Office`, with `start`, `expiry`, and the election or act of appointment it rests on. `P.lawful τ` is to a term what `P.conforms a` is to an act; `P.validElection e` likewise for an election.
+- `incumbent p o`: who holds which office at the moment under consideration (a snapshot, like Base's statuses).
+
+**Patterns.**
+
+| Text pattern | Rendering |
+|---|---|
+| "…의 동의를 얻어", "…의 제청으로", "심의를 거쳐야 한다", "문서로써 … 부서한다", "지체없이 국회에 보고/통고" | condition of the act conforming: `… → P.conforms a → P.gact a .x` |
+| "대통령은 …한다 / 할 수 있다" (a competence) | `P.gmay w`, plus, where the text ties the act to an organ or to conditions, "an act of that kind conforms only if …" |
+| "…책무를 진다", "보좌하며", "겸할 수 없다" | `P.gduty p d` for the incumbent |
+| "…로 정한다", "법률이 정하는 바에 의하여" | `P.GByStatute m` (same shape as Base's `ByStatute`, over `GMatter`) |
+| "둔다" / "둘 수 있다" | `P.mustHave b` / `P.mayHave b`, summarised by `Body.mandatory` |
+| term lengths and re-appointment | `TermOf o n`, `NoSecondTerm o`, `NoThirdTerm o` over `Tenure` |
+| numbers (15–30, 5–11, 1/3, majority, 40 years, 40–70 days, 60 days) | arithmetic on `Nat` |
+
+**Time.** Days. Years are added with an uninterpreted calendar function `P.addYears` (no leap-year arithmetic is assumed; the model uses `t + 365 * n`).
+
+**Art. 89.** The 17 items are `Agenda`. `GFeature.agendaItem` maps the kinds of act that an item names outright (대통령령안, 조약안, 국민투표안, 선전·강화, 긴급명령·처분, 계엄과 그 해제, 영전수여, 사면·감형·복권, 정당해산의 제소, 임시회 집회의 요구) to that item; everything else comes in through `P.onAgenda a k`.
+
+**Emergency orders as statutes.** Base's `Statutory a` needs a `Law` in force. Art. 76 gives an order "법률의 효력". This is rendered by `orderAsLaw a l`: a conforming order has an image `l : Law` that is in force exactly while the order has effect (`art76_force`). So Base's `Law` now ranges over Acts of the National Assembly and images of emergency orders. See §5 and §6.
+
+**Bridges (`GovBridges`), outside `Chapter4`.** (1) Base's feature "비상계엄이 선포된 경우" (27②) holds only while emergency martial law in the sense of Art. 77 runs. (2) An incumbent has a lawful term. (3) An incumbent of an office of this chapter is a 공무원 (Art. 7). (4) A treaty "헌법에 의하여 체결·공포된" (6①) was concluded by a conforming act. (5) A dissolution "정부의 제소" (8④) rests on a conforming action of the Government. Only theorems that take `B : GovBridges P` assume them.
+
+**Model.** `Toy.gov` has 5 persons (civilian under arrest, soldier, President, Prime Minister, a member of the State Council), 9 acts, 3 terms, 1 election, 2 statutes. Six acts conform (warranted arrest, proclamation of emergency martial law, a special measure on Government powers, an emergency order, two appointments); three do not (torture, censorship as a special measure, an arrest resting only on the lapsed emergency order). The Base part is rebuilt (Base's two-act model is too small) and `Constitution`, `Bridges`, `Chapter4`, `GovBridges` are all proved for it (`chapter4_satisfiable`). In the model no decree, ordinance, pardon, treaty, referendum, head of ministry or audit term exists, so the rules on those hold vacuously there. Consistency only; nothing about independence of the fields.
+
+## 2. Readings chosen, article by article
+
+| Art. | Reading chosen | Alternatives not chosen |
+|---|---|---|
+| 66① | Two positions of the incumbent (`headOfState`, `representsStateAbroad`). | Content for "원수" (e.g. a rank above the other organs). |
+| 66② | Four duties of the incumbent. No act is tested against them. | A source of power (emergency prerogative); a standard for impeachment. |
+| 66③ | A duty of the incumbent, alongside the State task of Art. 4. | — |
+| 66④ | A bare attribution (`executiveInGovernment`) plus the position `headOfGovernment`. | Exclusive: an exercise of executive power conforms only if attributable to the Government. Not chosen because Chapters 7 and 8 (election commissions, local government) exercise administration outside "정부". |
+| 67① | A lawful presidential term rests on a valid election won by its holder. A valid election observes all four principles. The winner is a candidate whom no candidate outpolls (plurality), which ② presupposes but no sentence states. | Principles as mere programme; absolute-majority or run-off systems left to statute under ⑤. |
+| 67② | On a tie at the top: public sitting, more than half of the seats present, and the winner outpolls every other tied candidate there. "다수표" = most votes. | "다수표" = majority of those present. Assembly vote open to candidates who were not tied. |
+| 67③ | Sole candidate: `electorate ≤ 3 × votes`. | Threshold over votes cast rather than over the electorate (the text says 선거권자 총수). |
+| 67④ | Stated for the winner: eligible for the National Assembly, and 40 years reached by election day. | For every candidate (`Reading.Art67_4Candidates`, proved to imply the chosen field). |
+| 68① | The successor election on expiry is valid only if held 70 to 40 days before the day of expiry; plus a task to hold it. | The window as a directory time limit that does not affect validity. |
+| 68② | Election within 60 days from the day of the event, not before it. All three triggers (궐위; death of the President-elect; loss of qualification) are one relation `onVacancyAt`. | — |
+| 69 | A duty to take the oath. The six items are data (`OathItem`); three repeat duties of 66②③ (`oath_echoes_art66`). | The oath as a condition of taking office; the oath's items as binding duties of their own (I recall 헌재 2004. 5. 14. 2004헌나1 treating "성실한 직책수행" as a constitutional duty that is not justiciable in impeachment — unverified). |
+| 70 | Every lawful presidential term lasts five years from its start; of two terms of one person the later is not lawful (no second term at all). | Bar on consecutive terms only (`Reading.Art70ConsecutiveOnly`, implied by the chosen reading). A successor after a vacancy serving the remainder only (excluded by `successor_after_vacancy_serves_five_years`). |
+| 71 | The Prime Minister is first (`lineRank = 0`), the other members follow in the statutory order. A person acts for the President if and only if the office is vacant or the President is unable, and that person is the first in line who is in a position to act. | Only-if. Limits on what an acting President may do. Who finds "사고" is not modelled. |
+| 72 | A competence; a call conforms only as an act of the President on an important policy of the listed kind. "필요하다고 인정할 때" is discretion and has no formal content. | A referendum on the President's own confidence as a permitted subject (I recall 2004헌나1 rejecting it — unverified). Binding force of the result: not modelled. |
+| 73 | Three competences, exclusive: such an act conforms only as an act of the President. | Not exclusive. The consent of the National Assembly (Art. 60) is outside this module. |
+| 74① | Position `commanderInChief`; an act of supreme command conforms only as an act of the President resting on a statute. | "헌법과 법률이 정하는 바에 의하여" as a reference without a reservation to statute. |
+| 75 | A decree conforms only as an act of the President, resting on a statute in force, and either under a delegation "구체적으로 범위를 정하여" or as needed to enforce a statute. | Enforcement decrees without a `Statutory` requirement. The ban on blanket delegation is a quality of the delegating statute; here it is a feature of the decree. |
+| 76① | Six cumulative conditions, for the disposition and for the order alike (act of the President; crisis; urgency for security or public order; no time to await the Assembly; minimal; fiscal or economic subject). | "최소한으로 필요한" attaching to the disposition only. Unavailable whenever the Assembly is in session (I recall 헌재 1996. 2. 29. 93헌마186 — unverified). |
+| 76② | Four cumulative conditions. No minimality condition, because the text has none. | Minimality carried over from ①. |
+| 76 "법률의 효력" | `art76_force`: image among Base's `Law`s, in force exactly while the order has effect; a conforming measure has effect on the day it is made. | `Reading.OrdersAreNotStatutes` ("법률" in Arts. 12, 37② means Acts of the Assembly only); shown to leave no conforming order. |
+| 76③ | The report is a condition of the measure conforming. Approval governs effect only. | Report as a separate duty whose breach leaves the measure intact. |
+| 76④ | From the day approval fails, the measure has no effect and no statute stands displaced by the order. Nothing is said about the time before (the text says "그때부터"). | Retroactive loss of effect. Failure by silence or by the end of the session: `approvalFailedAt` is a primitive and does not decide this. |
+| 76⑤ | A duty to promulgate once the outcome (approval or failure) exists. | — |
+| 77① | A proclamation conforms only as an act of the President, in the stated situation, with the stated need, on a statutory basis. | — |
+| 77② | Exactly one of the two kinds. | — |
+| 77③ | A special measure conforms only on a statutory basis, while a conforming, unlifted emergency proclamation runs, and only on a listed subject. The list is exhaustive (the National Assembly's powers are outside it). The field lifts no rule of Arts. 1–39. | Derogation from 12③, 16, 21②, 27 (`Reading.DerogatingMeasureExists`, shown to have no instance under Base). "선포된 때" as a matter of fact whether or not the proclamation conforms (`Reading.Art77_3Literal`, implied by the chosen field). |
+| 77④ | Notification is a condition of the proclamation conforming. | A separate duty. |
+| 77⑤ | If more than half of the seats vote for the demand, the President must lift (`mustLift`). No time limit, because the text has none. | The demand itself ends the effect of martial law. |
+| 78 | A competence plus a reservation to statute. Dismissal is not modelled separately. | — |
+| 79 | Clemency conforms only as an act of the President on a statutory basis; a general amnesty also needs the Assembly's consent. | — |
+| 80 | An award conforms only as an act of the President on a statutory basis. | — |
+| 81 | A competence. Not treated as a "국법상 행위" (an oral statement cannot meet Art. 82). | — |
+| 82 | Every act of the President under national law conforms only if written and countersigned by the Prime Minister and the ministers concerned. Acts of an acting President count as acts of the President. | Countersignature as a duty of the countersigners that does not affect the act. 2문 as adding something to 1문 (under this reading it does not: `art82_second_sentence_follows_from_first`). |
+| 83 | A duty of the incumbent; and an appointment of a sitting President as Prime Minister, member of the State Council or head of ministry does not conform. | — |
+| 84 | Only "소추" (Base's `Feature.prosecution`), only while in office, only charges other than insurrection or treason. | `Reading.Art84Wide`: arrest, detention, search, seizure, interrogation, conviction, punishment as well (implies the chosen field). Trials on charges brought before taking office: not decided by the chosen field. |
+| 86① | A lawful term rests on a conforming appointment; the appointment conforms only as an act of the President with the Assembly's consent. | Consent after the fact; an acting Prime Minister without consent. |
+| 86③, 87④ | If the appointee is a 군인 (Base's `soldier`), the appointee has left active duty. | "군인" as active-duty personnel only, so that the clause is a flat bar. |
+| 87③ | A competence of the Prime Minister. Not binding on the President. | — |
+| 88② | 15 to 30 members besides the President and the Prime Minister; membership is exactly those three groups. The count is a primitive number, not derived from `incumbent`. | Prime Minister counted among the 15–30. |
+| 89 | An act under an item conforms only if the State Council has deliberated. The outcome of the deliberation does not bind. | Deliberation as internal procedure whose omission leaves the act valid. |
+| 90② | Whoever chairs is the immediately preceding President, or, if there is none, a person the President designates. | — |
+| 91① | The council must exist. "국무회의의 심의에 앞서" is not turned into a condition of any act. | Prior consultation as compulsory. |
+| 94 | A lawful term rests on a conforming appointment, by the President, on the Prime Minister's recommendation, of a person who is a member of the State Council. | Membership acquired by the same act. |
+| 95 | An ordinance conforms only if issued by the right organ, within its jurisdiction, and either on delegation or ex officio. | Ex officio ordinances limited to enforcement (that follows from 37② where rights are restricted: `ex_officio_ordinance_needs_statute`). |
+| 97 | The Board must exist, stands under the President, and bears three tasks. | Independence in its functions: not in the text of the Constitution; not modelled. |
+| 98 | 5 to 11 commissioners, chair included. Four-year terms. A third term in the same office is not lawful. Chair and commissioner are counted as separate offices. | Terms as commissioner counting against terms as chair. |
+| 99 | Two tasks of the Board. | — |
+
+Arts. 67⑤, 74②, 79③, 85, 90③, 91③, 92②, 93②, 96, 100 are reservations to statute and are rendered directly.
+
+## 3. Assumptions
+
+1. **One predicate of conformity**, as in Base. A missing countersignature, a missing deliberation, a missing notification and a missing substantive condition all give "does not conform"; void, voidable and merely irregular are not told apart.
+2. **Snapshots.** `incumbent`, `assemblySeats`, `councillorCount`, `commissionerCount`, `vacant`, `incapacitated` describe one moment. `Tenure` carries time; the two are linked only by the bridge `incumbent_has_tenure`.
+3. **`presidentialAct` covers acts done by one who acts for the President** (71). The exclusivity rules (73, 74①, 75, 76, 77, 79, 80) therefore do not shut out an acting President.
+4. **Elections.** Presidential only; one poll; votes are numbers; invalid ballots and turnout are not modelled; one electorate figure per election.
+5. **"Runs".** Martial law runs from a conforming proclamation until a day `liftedAt`. The act of lifting (`liftingOfMartialLaw`) and the fact `liftedAt` are not linked.
+6. **Flat deontics**, as in Base: `gduty`, `gowes`, `gmay`, `mustLift`, `mustPromulgateOutcome` are unrelated primitives.
+7. **Statute as one notion.** `GByStatute` has Base's shape. `Statutory a` means resting on a `Law` in force on the day of the act; after this module, `Law` includes images of emergency orders.
+8. **Qualifiers without formal content:** "성실한", "필요하다고 인정할 때", "중요한", "지체없이", "국민 앞에 엄숙히", "매년", "차년도".
+9. **Not formalised at all:** what the advisory councils advise on; 91① sequence; 86② "대통령의 명을 받아"; 88① which policies are "중요한"; 89 16호 and 97 "법률이 정한" (folded into `onAgenda` and `GMatter.boardOfAudit`); dismissal under 78; the effect of 87③.
+10. **Other modules.** Arts. 60 (consent to treaties and to war), 62, 63 (removal recommendation by the Assembly), 65 (impeachment: suspension of powers bears on 71; removal bears on 68②), 104, 111 (appointments by the President), 110④ (military trials under emergency martial law) meet this chapter. I did not read the other modules; the natural joints are `GFeature.assemblyConsent`, `approvedByAssembly`, `liftVotes`, `assemblySeats`, `vacant`, `incapacitated`, and the bridge `martial_trial`.
+
+## 4. Theorems of note
+
+Inside the chapter:
+- `no_two_winners`: 67①② leave at most one winner (two winners would each have to outpoll the other in the Assembly).
+- `sole_candidate_below_third_has_no_winner`, `tie_needs_assembly_quorum`: outcomes with no winner at all.
+- `president_serves_once`, `successor_after_vacancy_serves_five_years`, `regular_election_precedes_expiry`, `late_vacancy_election_invalid`.
+- `available_prime_minister_acts`, `councillor_waits_for_prime_minister`, `no_acting_president_without_cause`.
+- Checklists: `martial_law_checklist` (ten conditions from 77①②④, 82, 89 5호), `emergency_order_checklist`, `decree_checklist`, `declaration_of_war_checklist`, `general_amnesty_checklist`, `supreme_command_checklist`, `prime_minister_needs_assembly_consent`.
+- `assembly_is_beyond_special_measures`, `no_special_measure_after_lifting`, `no_special_measure_under_guard_martial_law`, `special_measure_needs_conforming_proclamation`, `undeliberated_martial_law`, `unnotified_martial_law`, `lifting_needs_state_council`, `lift_demand_with_300_seats` (151 votes).
+- `ministry_head_soldier_must_be_discharged`: 94 with 87④ extends the bar on active-duty soldiers to heads of ministries, which no paragraph states.
+- `art82_second_sentence_follows_from_first`: 82 2문 is redundant under the reading chosen.
+- `term_lengths`, `body_status`, `every_gmatter_by_statute`, `every_power_granted`, `every_gtask_owed`, `agenda_count`.
+
+With Arts. 1–39:
+- `arrest_under_lapsed_order` (12① × 76④): an arrest after approval of an emergency order has failed, with no other basis, does not conform. Instance in the model: `Toy.late_arrest_does_not_conform`.
+- `order_in_effect_is_a_statutory_basis` (12①, 37② × 76): while the order has effect it can carry what is reserved to statute.
+- `no_derogating_measure`, `martial_censorship_does_not_conform`, `martial_arrest_still_needs_warrant` (12③, 21② × 77③).
+- `civilian_military_trial_after_lifting` (27② × 77).
+- `emergency_measure_bound_by_art37`, `ex_officio_ordinance_needs_statute` (37② × 76, 95).
+- `office_right_without_eligibility` (25 × 67④).
+- `aggressive_war_cannot_be_declared` (5① × 73), `command_cannot_breach_neutrality` (5② × 74①), `unification_referendum_bound_by_art4` (4 × 72), `honour_cannot_carry_privilege` (11③ × 80).
+- `duly_concluded_treaty_checklist` (6① × 73, 82, 89 3호), `party_dissolution_rests_on_deliberated_petition` (8④ × 89 14호), `office_holders_serve_whole_people` (7① × the offices of this chapter).
+
+Model facts: `chapter4_satisfiable`; the winner there has 3 votes out of an electorate of 10, below the third that 67③ demands of a sole candidate; `Toy.pm_appointment_without_deliberation` (the appointment of a Prime Minister is not an item of Art. 89).
+
+## 5. Points worth a second look
+
+Review candidates, not errors.
+
+**Tensions with Arts. 1–39**
+1. **77③ against 12③, 16, 21②, 27.** 77③ allows "특별한 조치" on the warrant system and on the freedoms of speech, press, assembly and association. Base states 21② and 12③ without exception, so with Base as it is a special measure that is censorship, a licensing of assembly, or a warrantless arrest outside the proviso never conforms (`no_derogating_measure`). Either 77③ is read as a derogation, and then Base's fields for 12③, 16, 21② need a carve-out of the kind Base gave 29①, or 77③ only permits measures within those rules, and then it adds little. Base's header already flags this. The statute as I remember it (계엄법 제9조) goes further than the list of 77③ (거주·이전, 단체행동) — from memory, unverified.
+2. **76 against 37②, 12①, 13①, 23③, 38.** These reserve matters to "법률". An emergency order can meet them only if it counts as one. Chosen here: it does, through `orderAsLaw`. This widens the meaning of Base's `Law` ("statutes in the formal sense" in Base's docstring). `Reading.orders_not_statutes_empties_art76` shows the two cannot both be kept. Whether an order can create crimes (13①) or taxes (38) is thereby answered yes, without separate thought.
+3. **76④ "그때부터" against 13①.** Acts done under the order before approval failed keep their effect. A punishment imposed in that interval for conduct that only the order made criminal is not addressed by either text.
+4. **84 against 11①, 27⑤, 30.** A person-based bar to prosecution. Base reads 11① as "differentiation needs a reasonable ground" for acts; 84 is itself the Constitution, so no conflict arises formally, but victims' procedural rights (27⑤) are suspended for the term without mention.
+5. **67④, 70, 86③, 87④ against 25 and 39②.** Every citizen holds 공무담임권 (25), yet a citizen under 40 cannot be elected, a former President cannot stand again, and an active-duty soldier cannot be appointed. These limits come from the Constitution itself and do not pass through 37② (`office_right_without_eligibility`). Whether the bar on active-duty soldiers is a "불이익한 처우" on account of military service (39②) is not decided.
+6. **72 and the rights catalogue.** A referendum presupposes a right to vote in it. Base's `Right` has `vote` (선거권, 24) and no 국민투표권; Base reads "참정권" in 13② as Arts. 24 and 25 only.
+7. **71 against 1②.** Base requires every conforming act to be democratically legitimated. An acting President is not elected; legitimation runs through the Assembly's consent to the Prime Minister (86①), and through nothing at all for a member of the State Council (87①).
+8. **73 against 5①**, **74① against 5②**, **80 against 11③**: the Base rule cuts the power down in each case (theorems above).
+9. **66② "영토의 보전", 66③, 69 against 3 and 4.** Territory is the whole peninsula (3); the President must preserve it (66②) and pursue peaceful unification (66③, 69, 4).
+10. **78 against 7②.** "임면" includes dismissal; 7② guarantees the status of officials by statute. Only the reservation to statute is modelled.
+11. **79 against 27 and 11①.** Clemency undoes final judgments case by case; a special pardon needs no consent of the Assembly (79② covers general amnesty only).
+
+**Tensions and gaps inside the chapter**
+- 76① has "최소한으로 필요한"; 76② does not. 76① requires only that there be no time to wait for the Assembly; 76② that it cannot meet.
+- 77④ says "지체없이"; 77⑤ sets no time for the lifting. The lifting is itself an item for the State Council (89 5호; `lifting_needs_state_council`), so the duty of 77⑤ depends on a body that needs a quorum.
+- 77③ lists the powers of "정부나 법원" and not those of the National Assembly, while 77⑤ depends on the Assembly being able to vote (`assembly_is_beyond_special_measures`). I recall this point being central in 헌재 2025. 4. 4. 2024헌나8 — unverified.
+- 67③ sets a floor of one third of the electorate for a sole candidate; with two or more candidates any plurality wins (model: 3 of 10).
+- 67② gives no rule if the Assembly's vote is tied too, or if it lacks the quorum; 67③ gives none if the sole candidate falls short. In each case there is no winner and the text is silent (68② covers death and loss of qualification of a President-elect, not the absence of one).
+- 68② does not cover "사고"; 71 covers both 궐위 and 사고 but names no one to establish either.
+- 71 gives the order of succession and no limit on the powers of the person acting.
+- 82: the Prime Minister's own appointment is an act of the President and needs the Prime Minister's countersignature; 87①, 94: no member of the State Council and no head of ministry can be appointed while there is no Prime Minister to recommend.
+- 83 names three offices and leaves the rest to statute; the chair of the Board of Audit is not named.
+- 86③ and 87④ say nothing of heads of ministries; the gap closes through 94 (`ministry_head_soldier_must_be_discharged`).
+- 88② with 94: at most 30 heads of ministries. Not proved; counting is not modelled.
+- 89 16호 lists the Prosecutor General, the chiefs of staff, university presidents and ambassadors, but not the Prime Minister, members of the State Council or the chair of the Board of Audit.
+- 90: the council is optional, yet its chair is fixed by the Constitution.
+- 95 gives ordinance power to the Prime Minister and heads of ministries only; it sets no rank between 총리령 and 부령.
+- 97 places the Board "대통령 소속하에" while it audits the administration the President heads.
+- 70 "중임할 수 없다" and 98 "1차에 한하여 중임할 수 있다" use the same word; it is read the same way in both (any further term, consecutive or not).
+- 69: the oath repeats 66②③, 4, 9, 10; no consequence is attached to not taking it.
+- 66④ "정부" against Chapter IV's own heading, where 정부 comprises the President and the 행정부.
+
+**Redundancy under the chosen readings (machine-checked)**
+- 82 2문 follows from 82 1문.
+- The consecutive-term bar follows from 70.
+- `Reading.Art77_3Literal` follows from the chosen 77③; `Reading.Art67_4Candidates` and `Reading.Art84Wide` each imply the chosen field.
+
+**Limits of this formalisation**
+- Many fields are thin (a named competence or duty asserted). They record the norm.
+- `art67_1` (third part) and the carve-in of acting Presidents into `presidentialAct` are interpretation written into fields.
+- `available` and `lineRank` in 71 are devices of mine; the text only gives an order.
+- The model is small and makes most predicates constant.
+
+## 6. The five readings I am least sure of
+
+1. **Art. 77③ does not derogate from Arts. 12③, 16, 21②, 27.** I kept Base's fields untouched, so special measures remain subject to every rule of Arts. 1–39. The more common reading is that 77③ is an express constitutional authorisation to depart from the warrant rule and from 21②. Under that reading Base needs carve-outs, and `no_derogating_measure` would become false.
+2. **Art. 76 "법률의 효력" through an image among Base's `Law`s, with the report as a condition of conformity.** Three choices at once: orders count as "법률" for every reservation to statute in Arts. 1–39; a measure that is not reported does not conform at all; and "승인을 얻지 못한 때" is left as a primitive, so silence of the Assembly is not decided.
+3. **Art. 84 covers prosecution only.** The field says nothing about arrest, search, interrogation, or the continuation of a trial on charges brought before the term. `Reading.Art84Wide` is the other candidate. The wording "소추" supports the narrow reading; the purpose of the clause may not.
+4. **Art. 71 as an if-and-only-if with `available`, and acts of an acting President counted as acts of the President.** The text neither says who decides that the President is unable nor what an acting President may do; the formalisation gives the acting President every power, including 76 and 77.
+5. **Art. 67: plurality read into ①, "다수표" as plurality in ②, ④ for the winner only, and "no winner" as the outcome where ② or ③ fails.** Each follows the wording as I read it, but the plurality rule in particular is stated nowhere in the Constitution (it is statute law).
+
+Close behind: 82 and 89 as conditions of conformity for every act concerned (rather than internal procedure); 77 "runs" requiring a conforming proclamation; 70 applied to a successor after a vacancy; 66④ as a bare attribution; 86③ "군인" tied to Base's `soldier` plus a discharge status; 98 counting chair and commissioner as separate offices.
+
+## 7. Open questions
+
+1. Does 77③ authorise measures that 12③, 16 and 21② otherwise forbid, and if so which of those rules yield?
+2. Does an emergency order count as "법률" for 12①, 13①, 23③, 37②, 38, 59?
+3. Does approval under 76③ fail by silence, and when?
+4. Is the report of 76③ (the notification of 77④) a condition of validity?
+5. Does 84 bar investigation, or the continuation of a pending trial?
+6. Who establishes "사고" under 71, and may an acting President use 72, 76, 77, 79?
+7. What happens when an election has no winner (67② without quorum or with a second tie; 67③ below one third)?
+8. Does a missing countersignature (82) or a missing deliberation (89) make the act void?
+9. Is the list of subjects in 77③ exhaustive?
+10. By when must the President lift martial law after a demand under 77⑤, and does the demand itself end anything?
+11. Is the Prime Minister's recommendation (87①, 94) or removal proposal (87③) binding in any way?
+12. Is the result of a referendum under 72 binding?
+13. Do terms as commissioner count against terms as chair under 98?
+14. Does "행정권" in 66④ exclude administration by bodies outside Chapter IV?
+
+## 8. Case numbers and outside law
+
+Every case number and statute article in this file is cited from memory and is unverified: 헌재 2004헌나1, 헌재 93헌마186, 헌재 2024헌나8, 계엄법 제9조. None was used as a premise in `Government.lean`; they informed the choice among readings only. Others that I recall as relevant and did not rely on (all unverified): 헌재 1995. 1. 20. 94헌마246 (limitation period during a President's term, Art. 84); 헌재 2014. 12. 19. 2013헌다1 (State Council deliberation of a dissolution petition in the President's absence, Art. 89 14호); 대법원 1997. 4. 17. 96도3376 전원합의체 (review of a proclamation of emergency martial law); 헌재 1998. 7. 14. 98헌라1 (acting Prime Minister without consent, Art. 86①).

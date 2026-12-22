@@ -1,0 +1,55 @@
+# Gold chain for 종합소득 (global income tax): judge notes
+
+Date: 2026-12-22. Judge: Fable 5.2 (claude-fable-5-2). Blind: yes.
+Output: `gold_fable.tsv` (68 rows: the 30 listed quantities, plus 38 added rows).
+
+## Method
+
+- I built the chain from the statute text only. I did not open any tax_chain output or the code under `lawlean/lawlean/tax/`.
+- I started from 법 제14조 and 제15조, which give the order of the computation, and followed each reference forward to the unit that fixes the amount.
+- For each quantity I recorded the defining unit, its inputs, the operation, the delegation to the decree, and other laws that the text points to.
+- I added a row when a listed quantity needs an amount that the list lacks. Added rows say "added" in the note column.
+- After filling the table I checked by script that every cited article and paragraph of 법, 령 and 규칙 exists in the files used (479 references, 0 missing). The script checks existence, not meaning.
+- These rows are review material. Where a reading is open, the note says so. Nothing here is a finding against the law, and nothing here is tax advice.
+
+## What I read
+
+- 소득세법 법률, in-force text at 2026-12-09 (시행 2026-07-01): `data/collection/inforce-20261209/kr/소득세법/법률.md`. This is the text behind every "법" unit in the table.
+- 소득세법 법률, pinned text (시행 2027-09-09): `data/legalize-kr/kr/소득세법/법률.md`. I read this first, then compared it with the in-force text article by article.
+- 소득세법 시행령 and 시행규칙: pinned files under `data/legalize-kr/kr/소득세법/`.
+- 국세기본법 법률 (pinned; no in-force copy was supplied): 제47조, 제47조의2 to 제47조의5, 제49조, and headings.
+- 조세특례제한법 법률: 제132조 in full, other articles by heading only.
+- 지방세법 법률: outside the stated scope. I read 제85조, 제91조 to 제95조 and 제103조의13 only to locate 개인지방소득세, because 소득세법 does not define it.
+- Read in full: 법 제14조 to 제21조, 제24조 to 제33조, 제37조, 제39조, 제41조 to 제47조의2, 제50조 to 제65조 (most), 제76조, 제77조, 제80조, 제82조, 제85조, 제86조, 제127조 to 제129조. Read in part: 법 제34조, 제35조, 제52조, 제59조의4, 제69조, 제81조 to 제81조의14 (headings), and the 양도소득 chapter.
+
+## Differences between the two versions of the Act that touch the chain
+
+- 법 제17조제3항: the added dividend amount is 100분의 10 in force and 100분의 11 in the pinned text (2027.1.1).
+- 법 제21조제1항제27호, 제37조제1항제3호 and 제5항 to 제7항, 제64조의3제2항, 제84조제3호, 제127조제1항제6호다목: the 가상자산 rules exist only in the pinned text (2027.1.1).
+- 법 제88조, 제89조, 제95조: one law name changes (2027.9.9). No amount changes.
+- All other units cited in the table read the same in both versions.
+
+## Main uncertainties
+
+1. 기납부세액 does not appear in 법, 령 or 규칙. I built that node from the five items of 법 제76조제3항. The word is probably a form label.
+2. 납부할 세액 has two readings: with or without 가산세. 법 제76조 is worded without it. 법 제85조제4항 and 국세기본법 제47조제3항 point the other way.
+3. The place of the loss offset (법 제45조) is open: inside each income amount, inside 종합소득금액, or as a step before 과세표준.
+4. 법 제15조 does not list every unit that acts on the tax: 제56조의3 (a credit) and 제81조의14 (a penalty) are outside its lists.
+5. 조세특례제한법 deductions, credits and reductions act as overlays. 소득세법 names them only in general terms (법 제51조의3제3항제5호, 제59조의5제2항, 제61조), so their amounts are not in this chain.
+6. 개인지방소득세 is defined in 지방세법, not in 소득세법. It has its own rate table on the same tax base.
+7. The gross-up of dividends (법 제17조제3항) and the limit of the dividend credit (법 제56조제4항) do not use the same wording for the part above 2천만원.
+8. Open texture: "일반적으로 용인되는 통상적인 것" for 필요경비, and "수입할 금액" for 총수입금액.
+9. Several long units were read only in part. The note column says where.
+
+## How to read the chain
+
+1. For each of the six income types, start from 총수입금액 (법 제24조). Tax-exempt and separately taxed amounts stay out (법 제12조, 제14조제3항).
+2. Turn receipts into an income amount per type. Interest and dividends: the receipts themselves, plus the added dividend amount. Business and other income: receipts minus 필요경비. Earned income: 총급여액 minus 근로소득공제. Pension income: 총연금액 minus 연금소득공제.
+3. Add the six income amounts, after the loss offset of 법 제45조. The sum is 종합소득금액 (법 제14조제2항).
+4. Subtract 종합소득공제 (법 제50조, 제51조, 제51조의3, 제51조의4, 제52조), and the 조세특례제한법 income deductions. The result is 종합소득과세표준.
+5. Apply 기본세율 (법 제55조제1항). The result is 종합소득산출세액. 법 제62조 to 제64조 can replace it with a comparison amount.
+6. Subtract 세액공제 and 감면세액, within the limits of 법 제61조. The result is 종합소득 결정세액 (법 제15조제2호). 법 제64조의2 to 제64조의4 give optional or separate amounts.
+7. Add 가산세. The result is 종합소득 총결정세액 (법 제15조제3호).
+8. Subtract the amounts already paid: 중간예납세액, 토지등 매매차익예정신고 산출세액, 수시부과세액, 원천징수세액, 납세조합 징수세액 (법 제76조제3항). The result is the amount to pay at the final return. If it is negative, it is a refund (법 제85조제4항).
+9. 개인지방소득세 runs beside this chain on the same tax base, under 지방세법.
+10. The four 양도 terms in the list belong to the 양도소득 chapter. That chapter is computed apart from 종합소득 (법 제92조제1항).

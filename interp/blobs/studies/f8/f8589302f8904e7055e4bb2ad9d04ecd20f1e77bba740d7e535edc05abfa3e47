@@ -1,0 +1,192 @@
+# Effect of the seed relations on the holder survey candidates
+
+Run `20261222-154945-term_relations-286f`. Input: the 63 candidates of `out/runs/20261222-153656-holders-6122/candidates.tsv` (50 in force at the pin date, 13 not yet in force), all read. Judgements: the `samples_judged_fable.tsv` of holders-3874 and holders-6464, joined by unit pair; where both judged a pair, the later run counts.
+
+Method: every candidate was read with its two units; the holder of each side was assigned a term of `seed_terms.tsv` (17 candidates needed a phrase term anchored to the unit, 11 anchors, set by reading). `scripts/apply_seed.py` then only resolves, joins and counts, with the rules of `DESIGN.md` section 5. Row-level result: `candidates_tagged.tsv`; counts: `effect_counts.json`.
+
+Findings are review candidates. `explained_by_relation` means: the relation between the two holder terms is recorded and known, read as written. It does not mean the difference in holders is intended.
+
+## 1. Totals
+
+| Outcome | Candidates | In force | Not yet in force |
+|---|---|---|---|
+| `explained_by_relation`, status statutory | 10 | 10 | 0 |
+| `explained_by_relation`, status inferred | 44 | 31 | 13 |
+| `open_relation` (disputed or unknown relation applies) | 9 | 9 | 0 |
+| `no_relation` | 0 | 0 | 0 |
+| Total | 63 | 50 | 13 |
+
+Limits of these numbers:
+
+- **`no_relation` is 0 by construction.** The seed was written after reading these 63 candidates, so it covers them. On new candidates the rate will be lower; the mechanical pass in section 6 gives a first idea (111 of 475 low-priority rows hit a term outside the seed).
+- **44 of the 54 rest on at least one `inferred` relation**, that is on this agent's reading (for example 국민 ⊂ 누구든지, 사업주 and 근로자 disjoint within one law). They become firm only when the relation is confirmed: 25 inferred relations and rules cover all 44 rows.
+- The status of a row is the weakest status on its derivation. A row with three statutory steps and one inferred step counts as inferred (rank 23).
+
+Class effect of the 54 explained rows (side A relative to side B):
+
+| Effect | Rows | of which statutory |
+|---|---|---|
+| `narrower` (A inside B) | 15 | 3 |
+| `wider` (B inside A) | 11 | 4 |
+| `co_holder:distinct` (list pair; the extra holder is disjoint from the common holders) | 14 | 0 |
+| `co_holder:distinct` + `overlap` | 2 | 0 |
+| `overlap` | 5 | 0 |
+| `distinct` | 4 | 2 |
+| `same_class` | 3 | 1 |
+
+## 2. Pairs judged worth_review
+
+11 of the 63 candidates carry the judgement worth_review.
+
+### 2.1 Stay open: 7
+
+| Rank | Units | Holders | Open relation | Why it stays |
+|---|---|---|---|---|
+| 11 | 헌법 12④ 본문 / 단서 | 누구든지 (arrested or detained) ~ 형사피고인 | TR-0059 disputed; TR-0139 treaty placeholder | two readings: the proviso names the accused only (disjoint at each time), or it reaches the suspect in custody (overlap over time) |
+| 17 | 헌법 11① 1문 / 2문 | 모든 국민 ~ 누구든지 | TR-0136 unknown | read as written; extension to every person waits for the treaty review |
+| 18 | 헌법 12① 1문 / 2문 | 모든 국민 ~ 누구든지 | TR-0137 unknown | same |
+| 25 | 헌법 12① / 12④ | 모든 국민 ~ 누구든지 | TR-0137 unknown | same |
+| 41 | 헌법 12② / 12④ | 모든 국민 ~ 누구든지 | TR-0138 unknown | same |
+| 32 | 상훈법 1 / 2 | 국민이나 외국인 ~ 국민 (+ 우방국 국민) | TR-0022 unknown | 우방국 is not defined; whether 우방국 국민 is a subset of 외국인 or only overlaps it is not in the text |
+| 53 | 헌법 27④ / 28 | 형사피고인 ~ 형사피의자 또는 형사피고인 | TR-0060 disputed; TR-0140 treaty placeholder | 27④ names the accused only; narrow and wide reading both recorded |
+
+For rows 17 and 18 the plain class relation 국민 ⊂ 누구든지 (TR-0045) would explain the pair. The open treaty relation scoped to the unit is checked first, so the rows stay.
+
+### 2.2 Become explained: 4
+
+| Rank | Units | Holders | Relation | Status | Remark |
+|---|---|---|---|---|---|
+| 1 | 가족관계등록법 35① / 35② | 재외국민 ~ 국민 | TR-0035 equal: "대한민국의 국민이 있는 지역" of 35② = 재외국민 of 제4조의2 | inferred | `same_class`. Evidence is the amendment history (run `20261222-154943-law_history-8476`): 34 and 35① read "외국에 있는 대한민국 국민" until 2015-06-30, the 2015 amendment put 재외국민 there and left 35② as it was. Needs the owner's confirmation (DESIGN Q3) |
+| 19 | 가족관계등록법 34 / 35② | 재외국민 ~ 국민 | TR-0035 | inferred | same |
+| 8 | 헌법 39① / 39② | 모든 국민 ~ 누구든지 | TR-0066: the 누구든지 of 39② is whoever performs military duty, a subset of 국민 (39①, 병역법 3①) | inferred | `wider`. The inferred step is the reading that only 국민 bear the duty |
+| 26 | 근로기준법 74⑥ / 74⑨ | 사업주 ~ 사용자 | TR-0075: 사업주 ⊂ 사용자 by the definition in 2① 2호 | statutory | `narrower`. The relation is certain; the finding is not removed by it: one paragraph of the article binds the narrower class while its siblings bind 사용자. Proposed to keep it in the queue with a `sibling_outlier` hint (DESIGN Q2). Rank 47 (74⑥ / 74⑧, not judged) is the same case |
+
+So of the 11 worth_review pairs, 7 stay as open relations, 3 are explained only through an inferred relation, and 1 is explained by a statutory relation that describes the finding without settling it.
+
+## 3. Pairs judged deliberate
+
+37 candidates. 36 would be tagged `explained_by_relation`, 1 stays open.
+
+| Group | Ranks | Relations | Status |
+|---|---|---|---|
+| 공직선거법 15, 16: 국민 ~ 주민 (the 주민 of 16③ are 국민 on the resident register) | 3, 54 | TR-0043 | statutory |
+| 출입국관리법 시행규칙 77: 외국인 ~ 국민 (defined as complements) | 7 | TR-0010 | statutory |
+| 인신매매방지법 4: 범죄피해자 ~ 피해자 (범죄피해자 defined inside 피해자) | 9 | TR-0069 | statutory |
+| 주민등록법 10 / 10의2: 주민 (재외국민 excluded) ~ 재외국민 | 43 | TR-0041 | statutory |
+| 재외국민등록법 2 / 3: 국민 who must register ~ 재외국민 | 48 | TR-0033 | statutory |
+| 누구든지 ~ 국민 (one sentence written for anyone, the other for 국민) | 2, 20, 21, 29, 49, 51, 52 | TR-0045 | inferred |
+| 주민등록법: 주민 / 재외국민 ~ 누구든지 | 22, 23 | TR-0040, TR-0037, TR-0044; TR-0028, TR-0025, TR-0045 | inferred (statutory steps plus one inferred) |
+| 외국인 ~ 누구든지 (출입국관리법, 제주특별법) | 6, 30, 31 | TR-0013, TR-0046 | inferred |
+| 누구든지 ~ 피고; 개인 ~ 누구든지 | 4, 14 | RULE-TOP; TR-0005, TR-0044 | inferred |
+| 헌법: 국민 ~ 형사피고인 / 형사피의자 / 피해자 (a status any 국민 may hold) | 5, 12, 24, 33, 42 | TR-0062, TR-0063, TR-0064 | inferred |
+| 헌법 27③ / 27⑤: 형사피고인 ~ 형사피해자 | 57 | TR-0061 | inferred |
+| List pairs: 국가, 지방자치단체, 사업자 (환경정책기본법, 환경영향평가법) | 34, 35 | TR-0106, TR-0107, TR-0111, TR-0007, TR-0121, TR-0122 | inferred |
+| List pairs: 사업주 / 사용자 with 근로자 (장애인고용법, 국민연금법, 보험료징수법) | 36, 37, 38, 40, 45 | TR-0086, TR-0095, TR-0087 | inferred |
+| List pairs: 영업자 with 종업원 (축산물위생관리법, 식품위생법) | 39, 58, 62 | TR-0116, TR-0117 | inferred |
+
+Stays open although judged deliberate: rank 16 (헌법 12④ 단서 ~ 12⑤, 형사피고인 ~ 누구든지). It turns on the same disputed relation TR-0059 as rank 11, so the layer keeps both together.
+
+Reading of this result: the judgement "deliberate" and the tag "explained" agree in 36 of 37 cases, and in each the tag names the relation that makes the pair unremarkable. Only 6 of the 36 rest on statutory relations alone.
+
+## 4. Noise and unjudged
+
+- Noise, 1 row (rank 55, 환경정책기본법 1 / 2①): tagged explained (inferred). The purpose clause was read as a holder by the survey; the term layer does not see that. The relation tag is no check of the extraction.
+- Unjudged, 14 rows: 13 explained (statutory: 15, 47, 63; inferred: 10, 13, 27, 44, 46, 50, 56, 59, 60, 61), 1 open (rank 28, 헌법 12① 2문 / 12②, TR-0138).
+
+## 5. Where the open rows are
+
+All 9 open rows are in force: 8 in 헌법 (제11조, 제12조, 제27조 with 제28조), 1 in 상훈법. They rest on 8 open relations: 2 disputed (TR-0059, TR-0060) and 6 unknown (TR-0022, and the treaty placeholders TR-0136, TR-0137, TR-0138, with TR-0139 and TR-0140 next to the two disputed ones).
+
+All 13 candidates not yet in force (응급의료법 4, 식품위생법 3, 제주특별법 2, 장애인고용법 2, 보건의료기본법 1, 동물보호법 1) are explained through inferred relations.
+
+## 6. Low-priority rows (mechanical pass, not read)
+
+The 475 rows of `low_priority.tsv` were run through the same join without reading them and without anchors. This is a coverage estimate only.
+
+| `low_reason` | explained (inferred) | no_relation |
+|---|---|---|
+| public | 353 | 92 |
+| union_of_cited | 6 | 18 |
+| effort_vs_ban | 4 | 0 |
+| also_same | 1 | 0 |
+| proviso_member | 0 | 1 |
+| Total | 364 | 111 |
+
+The 353 public rows are pairs over 국가 and 지방자치단체 only and rest on one inferred relation (국가 and 지방자치단체 are distinct bodies). The 111 `no_relation` rows contain terms the seed does not have (정부, 국가기관, 행정기관, 공공기관 and others): the first entries of the relation worklist.
+
+## 7. What this means for the hook
+
+1. The tag separates three situations the survey cannot tell apart today: the relation is known (54), the relation is the open question (9), nothing is recorded (0 here, 111 in the mechanical pass).
+2. The 9 open rows are exactly the ones the direction for this task names as "aligned later" (헌법 12④, the 국민-worded rights of 11 and 12) plus two of the same kind (27④, 상훈법). They keep their place in the review list and now carry the id of the relation they wait for.
+3. Confirming relations is cheaper than judging rows: 25 inferred relations and rules decide 44 rows; TR-0045 alone 9, TR-0046 5.
+4. A statutory relation can describe a finding without disposing of it (근로기준법 74⑥). The hook should not lower such rows on the relation alone.
+
+## Appendix: all 63 candidates
+
+Columns: rank; units; holders as the survey extracted them; survey tag; judgement; outcome / status / effect; relations.
+
+| Rank | Law | Units | Holders | Force | Tag | Judged | Outcome | Relations |
+|---|---|---|---|---|---|---|---|---|
+| 1 | 가족관계의 등록 등에 관한 법률 (L010444) | A35.P1 / A35.P2 | 재외국민 ~ 국민 | in force | - | worth_review | explained_by_relation / inferred / same_class | TR-0035 |
+| 2 | 국민의 형사재판 참여에 관한 법률 (L010458) | A3.P1 / A3.P2 | 누구든지 ~ 국민 | in force | - | deliberate | explained_by_relation / inferred / wider | TR-0045 |
+| 3 | 공직선거법 (L001725) | A16.P2 / A16.P3 | 국민 ~ 주민 | in force | - | deliberate | explained_by_relation / statutory / wider | TR-0043 |
+| 4 | 정보통신망 이용촉진 및 정보보호 등에 … (L000030) | A44_11.P1 / A44_11.P2 | 누구든지 ~ 피고 | in force | - | deliberate | explained_by_relation / inferred / wider | RULE-TOP |
+| 5 | 대한민국헌법 (L001444) | A27.P3 / A27.P3 | 모든 국민 ~ 형사피고인 | in force | - | deliberate | explained_by_relation / inferred / overlap | TR-0062 |
+| 6 | 출입국관리법 (L001707) | A18.P2 / A18.P3 | 외국인 ~ 누구든지 | in force | - | deliberate | explained_by_relation / inferred / narrower | TR-0013; TR-0046 |
+| 7 | 출입국관리법 시행규칙 (L008494) | A77.P4 / A77.P5 | 외국인 ~ 국민 | in force | - | deliberate | explained_by_relation / statutory / distinct | TR-0010 |
+| 8 | 대한민국헌법 (L001444) | A39.P1 / A39.P2 | 모든 국민 ~ 누구든지 | in force | - | worth_review | explained_by_relation / inferred / wider | TR-0066 |
+| 9 | 인신매매등방지 및 피해자보호 등에 관한… (L014071) | A4.P1 / A4.P2 | 범죄피해자 ~ 피해자 | in force | - | deliberate | explained_by_relation / statutory / narrower | TR-0069 |
+| 10 | 출입국관리법 (L001707) | A18.P2 / A18.P4 | 외국인 ~ 누구든지 | in force | - | - | explained_by_relation / inferred / narrower | TR-0013; TR-0046 |
+| 11 | 대한민국헌법 (L001444) | A12.P4 / A12.P4 | 누구든지 ~ 형사피고인 | in force | - | worth_review | open_relation / disputed/unknown | TR-0059; TR-0139 |
+| 12 | 대한민국헌법 (L001444) | A27.P1 / A27.P3 | 모든 국민 ~ 형사피고인 | in force | - | deliberate | explained_by_relation / inferred / overlap | TR-0062 |
+| 13 | 출입국관리법 (L001707) | A18.P2 / A18.P5 | 외국인 ~ 누구든지 | in force | - | - | explained_by_relation / inferred / narrower | TR-0013; TR-0046 |
+| 14 | 정치자금법 (L001721) | A22.P1 / A22.P3 | 개인 ~ 누구든지 | in force | must_vs_ban | deliberate | explained_by_relation / inferred / narrower | TR-0005; TR-0044 |
+| 15 | 공직선거법 (L001725) | A16.P1 / A16.P3 | 국민 ~ 주민 | in force | - | - | explained_by_relation / statutory / wider | TR-0043 |
+| 16 | 대한민국헌법 (L001444) | A12.P4 / A12.P5 | 형사피고인 ~ 누구든지 | in force | - | deliberate | open_relation / disputed/unknown | TR-0059; TR-0139 |
+| 17 | 대한민국헌법 (L001444) | A11.P1 / A11.P1 | 모든 국민 ~ 누구든지 | in force | - | worth_review | open_relation / unknown | TR-0136 |
+| 18 | 대한민국헌법 (L001444) | A12.P1 / A12.P1 | 모든 국민 ~ 누구든지 | in force | - | worth_review | open_relation / unknown | TR-0137 |
+| 19 | 가족관계의 등록 등에 관한 법률 (L010444) | A34 / A35.P2 | 재외국민 ~ 국민 | in force | - | worth_review | explained_by_relation / inferred / same_class | TR-0035 |
+| 20 | 환경분쟁 조정 및 환경피해 구제 등에 … (L000170) | A26.P4 / A27.P1 | 누구든지 ~ 국민 | in force | - | deliberate | explained_by_relation / inferred / wider | TR-0045 |
+| 21 | 응급의료에 관한 법률 (L000218) | A4.P1 / A5.P1 | 모든 국민 ~ 누구든지 | not yet | - | deliberate | explained_by_relation / inferred / narrower | TR-0045 |
+| 22 | 주민등록법 (L001655) | A10.P1 / A10.P2 | 주민 ~ 누구든지 | in force | must_vs_ban | deliberate | explained_by_relation / inferred / narrower | TR-0040; TR-0037; TR-0044 |
+| 23 | 주민등록법 (L001655) | A10_2.P1 / A10_2.P2 | 재외국민 ~ 누구든지 | in force | must_vs_ban | deliberate | explained_by_relation / inferred / narrower | TR-0028; TR-0025; TR-0045 |
+| 24 | 대한민국헌법 (L001444) | A27.P2 / A27.P3 | 국민 ~ 형사피고인 | in force | - | deliberate | explained_by_relation / inferred / overlap | TR-0062 |
+| 25 | 대한민국헌법 (L001444) | A12.P1 / A12.P4 | 모든 국민 ~ 누구든지 | in force | - | worth_review | open_relation / unknown | TR-0137 |
+| 26 | 근로기준법 (L001872) | A74.P6 / A74.P9 | 사업주 ~ 사용자 | in force | - | worth_review | explained_by_relation / statutory / narrower | TR-0075 |
+| 27 | 출입국관리법 (L001707) | A7.P2 / A7.P4 | 외국인 ~ 국민 | in force | both_defined | - | explained_by_relation / inferred / wider | TR-0020 |
+| 28 | 대한민국헌법 (L001444) | A12.P1 / A12.P2 | 누구든지 ~ 모든 국민 | in force | - | - | open_relation / unknown | TR-0138 |
+| 29 | 보건의료기본법 (L002029) | A14.P2 / A14.P3 | 누구든지 ~ 모든 국민 | not yet | - | deliberate | explained_by_relation / inferred / wider | TR-0045 |
+| 30 | 제주특별자치도 설치 및 국제자유도시 조… (L010162) | A198.P2 / A199.P1 | 외국인 ~ 누구든지 | not yet | - | deliberate | explained_by_relation / inferred / narrower | TR-0046 |
+| 31 | 제주특별자치도 설치 및 국제자유도시 조… (L010162) | A198.P2 / A199.P2 | 외국인 ~ 누구든지 | not yet | - | deliberate | explained_by_relation / inferred / narrower | TR-0046 |
+| 32 | 상훈법 (L001427) | A1 / A2 | 국민이나 외국인 ~ 국민 | in force | - | worth_review | open_relation / unknown | TR-0022 |
+| 33 | 대한민국헌법 (L001444) | A28 / A29.P1 | 형사피의자 또는 형사피고인 ~ 국민 | in force | - | deliberate | explained_by_relation / inferred / overlap | TR-0063; TR-0062 |
+| 34 | 환경영향평가법 (L002016) | A3.P1 / A3.P2 | 국가, 지방자치단체 및 사업자 ~ 국가, 지방자치단체, 사업자 및 국민 | in force | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct co_holder:overlap | TR-0007; TR-0122; TR-0111; TR-0121 |
+| 35 | 환경정책기본법 (L000173) | A8.P2 / A8.P3 | 사업자 ~ 국가, 지방자치단체 및 사업자 | in force | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0107; TR-0106 |
+| 36 | 장애인고용촉진 및 직업재활법 (L001763) | A5_2.P1 / A5_2.P2 | 사업주 ~ 사업주 및 근로자 | not yet | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0086 |
+| 37 | 장애인고용촉진 및 직업재활법 (L001763) | A5_2.P2 / A5_2.P3 | 사업주 및 근로자 ~ 사업주 | not yet | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0086 |
+| 38 | 국민연금법 (L001781) | A8.P1 / A8.P2 | 근로자와 사용자 ~ 근로자 | in force | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0095 |
+| 39 | 축산물 위생관리법 (L001507) | A29.P1 / A29.P2 | 영업자 및 종업원 ~ 영업자 | in force | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0116 |
+| 40 | 고용보험 및 산업재해보상보험의 보험료징… (L009589) | A5.P2 / A5.P3 | 사업주와 근로자 ~ 사업주 | in force | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0087 |
+| 41 | 대한민국헌법 (L001444) | A12.P2 / A12.P4 | 모든 국민 ~ 누구든지 | in force | - | worth_review | open_relation / unknown | TR-0138 |
+| 42 | 대한민국헌법 (L001444) | A21.P1 / A21.P4 | 모든 국민 ~ 피해자 | in force | - | deliberate | explained_by_relation / inferred / overlap | TR-0064 |
+| 43 | 주민등록법 (L001655) | A10.P1 / A10_2.P1 | 주민 ~ 재외국민 | in force | class_split | deliberate | explained_by_relation / statutory / distinct | TR-0041 |
+| 44 | 고용보험 및 산업재해보상보험의 보험료징… (L009589) | A5.P2 / A5.P4 | 사업주와 근로자 ~ 사업주 | in force | list_subset | - | explained_by_relation / inferred / co_holder:distinct | TR-0087 |
+| 45 | 고용보험 및 산업재해보상보험의 보험료징… (L009589) | A5.P1 / A5.P3 | 사업주와 근로자 ~ 사업주 | in force | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0087 |
+| 46 | 축산물 위생관리법 (L001507) | A29.P1 / A29.P3 | 영업자 및 종업원 ~ 영업자 | in force | list_subset | - | explained_by_relation / inferred / co_holder:distinct | TR-0116 |
+| 47 | 근로기준법 (L001872) | A74.P6 / A74.P8 | 사업주 ~ 사용자 | in force | - | - | explained_by_relation / statutory / narrower | TR-0075 |
+| 48 | 재외국민등록법 (L000001) | A2 / A3 | 국민 ~ 재외국민 | in force | - | deliberate | explained_by_relation / statutory / same_class | TR-0033 |
+| 49 | 응급의료에 관한 법률 (L000218) | A4.P1 / A5.P2 | 모든 국민 ~ 누구든지 | not yet | - | deliberate | explained_by_relation / inferred / narrower | TR-0045 |
+| 50 | 응급의료에 관한 법률 (L000218) | A4.P2 / A5.P1 | 모든 국민 ~ 누구든지 | not yet | - | - | explained_by_relation / inferred / narrower | TR-0045 |
+| 51 | 응급의료에 관한 법률 (L000218) | A4.P2 / A5.P2 | 모든 국민 ~ 누구든지 | not yet | - | deliberate | explained_by_relation / inferred / narrower | TR-0045 |
+| 52 | 동물보호법 (L000412) | A3 / A4.P6 | 누구든지 ~ 모든 국민 | not yet | - | deliberate | explained_by_relation / inferred / wider | TR-0045 |
+| 53 | 대한민국헌법 (L001444) | A27.P4 / A28 | 형사피고인 ~ 형사피의자 또는 형사피고인 | in force | - | worth_review | open_relation / disputed/unknown | TR-0060; TR-0140 |
+| 54 | 공직선거법 (L001725) | A15.P1 / A16.P3 | 국민 ~ 주민 | in force | - | deliberate | explained_by_relation / statutory / wider | TR-0043 |
+| 55 | 환경정책기본법 (L000173) | A1 / A2.P1 | 국민 ~ 국가, 지방자치단체, 사업자 및 국민 | in force | - | noise | explained_by_relation / inferred / co_holder:distinct co_holder:overlap | TR-0007; TR-0122; TR-0108; TR-0121 |
+| 56 | 출입국관리법 (L001707) | A6.P1 / A7.P4 | 국민 ~ 국민 | in force | both_defined | - | explained_by_relation / inferred / distinct | TR-0020; TR-0010 |
+| 57 | 대한민국헌법 (L001444) | A27.P3 / A27.P5 | 형사피고인 ~ 형사피해자 | in force | - | deliberate | explained_by_relation / inferred / distinct | TR-0061 |
+| 58 | 식품위생법 (L001805) | A48.P5 / A48.P9 | 영업자와 종업원 ~ 영업자 | not yet | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0117 |
+| 59 | 고용보험 및 산업재해보상보험의 보험료징… (L009589) | A5.P1 / A5.P4 | 사업주와 근로자 ~ 사업주 | in force | list_subset | - | explained_by_relation / inferred / co_holder:distinct | TR-0087 |
+| 60 | 환경정책기본법 (L000173) | A2.P1 / A2.P2 | 국가, 지방자치단체, 사업자 및 국민 ~ 국가와 지방자치단체 | in force | list_subset | - | explained_by_relation / inferred / co_holder:distinct | TR-0107; TR-0106; TR-0007; TR-0122; TR-0121 |
+| 61 | 식품위생법 (L001805) | A48.P5 / A48.P10 | 영업자와 종업원 ~ 영업자 | not yet | list_subset | - | explained_by_relation / inferred / co_holder:distinct | TR-0117 |
+| 62 | 식품위생법 (L001805) | A48.P2 / A48.P5 | 영업자 ~ 영업자와 종업원 | not yet | list_subset | deliberate | explained_by_relation / inferred / co_holder:distinct | TR-0117 |
+| 63 | 재외국민의 가족관계등록 창설, 가족관계… (L001170) | A2.I1 / A3.P1 | 국민 ~ 재외국민 | in force | - | - | explained_by_relation / statutory / wider | TR-0026 |

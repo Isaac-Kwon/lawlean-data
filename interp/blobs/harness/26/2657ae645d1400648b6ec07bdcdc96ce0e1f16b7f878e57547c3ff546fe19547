@@ -1,0 +1,662 @@
+code 헌법
+chunk constitution-002
+
+# 제2장 국민의 권리와 의무 (제10조 ~ 제39조).
+# Form of a unit = the form of its first clause; a later clause with another form is named in its own reading.
+# Holder = the subject the text itself names ("모든 국민" = national, "누구든지" = person). Wider holders are readings.
+# Case numbers in a basis are cited from the interpreter's memory and are marked "case no. unverified".
+
+# Words that hand-written Lean already has (reused, never redeclared).
+word 기본권 reuse Lawlean.Base.«기본권» "a basic right of the Constitution"
+word 인간의존엄 reuse Lawlean.Base.«인간의존엄» "dignity and worth as a human being (제10조)"
+word 평등권 reuse Lawlean.Base.«평등권» "equality before the law (제11조)"
+word 신체의자유 reuse Lawlean.Base.«신체의자유» "freedom of the body (제12조)"
+word 적법절차 reuse Lawlean.Base.«적법절차» "due process (적법한 절차, 제12조)"
+word 영장 reuse Lawlean.Base.«영장» "a warrant issued by a judge"
+word 체포 reuse Lawlean.Base.«체포» "arrest"
+word 구속 reuse Lawlean.Base.«구속» "detention"
+word 압수 reuse Lawlean.Base.«압수» "seizure"
+word 수색 reuse Lawlean.Base.«수색» "search"
+word 변호인의조력 reuse Lawlean.Base.«변호인의조력» "assistance of counsel (제12조제4항)"
+word 진술거부권 reuse Lawlean.Base.«진술거부권» "the right not to be made to state against oneself (제12조제2항)"
+word 현행범인 reuse Lawlean.Constitution.«현행범인» "a person caught in the act (제12조제3항 단서)"
+word 도피염려 reuse Lawlean.Constitution.«도피염려» "a risk of flight (제12조제3항 단서); open texture"
+word 증거인멸염려 reuse Lawlean.Constitution.«증거인멸염려» "a risk that evidence is destroyed (제12조제3항 단서); open texture"
+word 검사 reuse Lawlean.Base.«검사» "a public prosecutor"
+word 법관 reuse Lawlean.Base.«법관» "a judge"
+word 법원 reuse Lawlean.Base.«법원» "a court"
+word 군사법원 reuse Lawlean.Base.«군사법원» "a military court"
+word 거주이전의자유 reuse Lawlean.Base.«거주이전의자유» "freedom of residence and movement (제14조)"
+word 직업선택의자유 reuse Lawlean.Base.«직업선택의자유» "freedom to choose an occupation (제15조)"
+word 주거의자유 reuse Lawlean.Base.«주거의자유» "freedom of the home (제16조)"
+word 사생활의비밀 reuse Lawlean.Base.«사생활의비밀» "secrecy and freedom of private life (제17조)"
+word 통신의비밀 reuse Lawlean.Base.«통신의비밀» "secrecy of correspondence (제18조)"
+word 양심의자유 reuse Lawlean.Base.«양심의자유» "freedom of conscience (제19조)"
+word 종교의자유 reuse Lawlean.Base.«종교의자유» "freedom of religion (제20조)"
+word 표현의자유 reuse Lawlean.Base.«표현의자유» "freedom of speech and the press (언론ㆍ출판의 자유, 제21조)"
+word 집회결사의자유 reuse Lawlean.Base.«집회결사의자유» "freedom of assembly and association (제21조)"
+word 학문예술의자유 reuse Lawlean.Base.«학문예술의자유» "freedom of scholarship and the arts (제22조)"
+word 재산권 reuse Lawlean.Base.«재산권» "the right of property (제23조)"
+word 공용수용 reuse Lawlean.Base.«공용수용» "taking of property for public necessity (제23조제3항)"
+word 선거권 reuse Lawlean.Base.«선거권» "the right to vote (제24조)"
+word 공무담임권 reuse Lawlean.Base.«공무담임권» "the right to hold public office (제25조)"
+word 청원권 reuse Lawlean.Base.«청원권» "the right of petition (제26조)"
+word 재판청구권 reuse Lawlean.Base.«재판청구권» "the right to a trial (제27조)"
+word 무죄추정 reuse Lawlean.Base.«무죄추정» "the presumption of innocence (제27조제4항)"
+word 유죄판결확정 reuse Lawlean.Constitution.«유죄판결확정» "a judgment of guilt has become final (제27조제4항)"
+word 형사보상청구권 reuse Lawlean.Base.«형사보상청구권» "the claim to compensation after detention (제28조)"
+word 국가배상청구권 reuse Lawlean.Base.«국가배상청구권» "the claim to damages from the State (제29조)"
+word 범죄피해자구조청구권 reuse Lawlean.Base.«범죄피해자구조청구권» "relief for victims of crime (제30조)"
+word 교육을받을권리 reuse Lawlean.Base.«교육을받을권리» "the right to receive education (제31조)"
+word 근로의권리 reuse Lawlean.Base.«근로의권리» "the right to work (제32조)"
+word 근로3권 reuse Lawlean.Base.«근로3권» "the three labour rights (제33조)"
+word 인간다운생활 reuse Lawlean.Base.«인간다운생활» "a life worthy of a human being (제34조)"
+word 환경권 reuse Lawlean.Base.«환경권» "the environmental right (제35조)"
+word 기본권제한 reuse Lawlean.Base.«기본권제한» "a limitation of a basic right (제37조제2항)"
+word 납세의무 reuse Lawlean.Base.«납세의무» "the duty to pay taxes (제38조)"
+word 국방의무 reuse Lawlean.Base.«국방의무» "the duty of national defence (제39조)"
+word 군인 reuse Lawlean.Foundation.«군인» "a soldier"
+word 군무원 reuse Lawlean.Foundation.«군무원» "a civilian employee of the armed forces"
+word 경찰공무원 reuse Lawlean.Foundation.«경찰공무원» "a police officer"
+word 근로자 reuse Lawlean.Foundation.«근로자» "a worker"
+word 형사피해자 reuse Lawlean.Foundation.«형사피해자» "a victim of a crime (제27조제5항)"
+word 공공단체 reuse Lawlean.Foundation.«공공단체» "a public body (제29조)"
+word 친족 reuse Lawlean.Base.«친족» "a relative"
+word 혼인 reuse Lawlean.Base.«혼인» "marriage"
+word 가족 reuse Lawlean.Base.«가족» "family"
+
+# Words first used here.
+word 행복추구권 RightToPursueHappiness "the right to pursue happiness (제10조); open texture"
+word 불가침의기본적인권 InviolableFundamentalHumanRights "the human rights the State must confirm and guarantee (제10조)"
+word 차별 Discrimination "different treatment that the Constitution rules out (제11조제1항); open texture"
+word 사회적신분 SocialStatus "a listed ground of discrimination (제11조제1항); open texture"
+word 사회적특수계급 SpecialSocialClass "a privileged caste (제11조제2항)"
+word 영전 Honours "decorations and other honours (제11조제3항)"
+word 특권 Privilege "an advantage attached to a status or an honour (제11조제3항)"
+word 고문 Torture "torture (제12조제2항)"
+word 심문 Interrogation "questioning by an authority (제12조제1항)"
+word 처벌 Punishment "punishment (제12조제1항, 제13조제1항); how far it reaches beyond criminal penalties is open"
+word 보안처분 SecurityMeasure "a preventive measure against a person other than a penalty (제12조제1항)"
+word 강제노역 ForcedLabour "labour imposed against a person's will (제12조제1항)"
+word 적부심사 DetentionReview "review by a court of whether an arrest or detention is lawful (제12조제6항)"
+word 피고인의자백 DefendantConfession "the confession of the accused (제12조제7항)"
+word 정식재판 FormalTrial "a full trial, as opposed to summary proceedings (제12조제7항)"
+word 소추 Prosecution "prosecution for a crime (제13조제1항)"
+word 동일한범죄 SameOffence "the same crime, for which no one is punished twice (제13조제1항); open texture"
+word 소급입법 RetroactiveLegislation "legislation that reaches back to past facts (제13조제2항); open texture"
+word 참정권 PoliticalRights "rights to take part in politics (제13조제2항)"
+word 불이익한처우 DisadvantageousTreatment "treatment to a person's disadvantage (제13조제3항, 제39조제2항); open texture"
+word 국교 StateReligion "a religion of the State (제20조제2항)"
+word 검열 Censorship "review of expression before it is made public (제21조제2항); open texture"
+word 허가 Licence "permission by an authority that is needed before an act (제21조제2항); open texture"
+word 명예 Reputation "the honour or reputation of a person (제21조제4항)"
+word 공중도덕 PublicMorals "public morals (제21조제4항); open texture"
+word 사회윤리 SocialEthics "social ethics (제21조제4항); open texture"
+word 공공복리 PublicWelfare "the public welfare (제23조제2항, 제37조제2항); open texture"
+word 공공필요 PublicNecessity "public necessity that allows a taking (제23조제3항); open texture"
+word 정당한보상 JustCompensation "just compensation (제23조제3항, 제28조); open texture"
+word 정당한배상 JustDamages "just damages for an unlawful official act (제29조제1항); open texture"
+word 신속한재판 SpeedyTrial "a trial without undue delay (제27조제3항); open texture"
+word 공개재판 PublicTrial "a trial open to the public (제27조제3항)"
+word 상당한이유 ReasonableGround "a reasonable ground (제27조제3항); open texture"
+word 비상계엄 EmergencyMartialLaw "emergency martial law (제27조제2항, 제77조)"
+word 군용물 MilitarySupplies "military supplies (제27조제2항); open texture"
+word 의무교육 CompulsoryEducation "education that parents must let their children receive (제31조)"
+word 무상 FreeOfCharge "without charge (제31조제3항); what costs it covers is open"
+word 대학의자율성 UniversityAutonomy "the autonomy of universities (제31조제4항)"
+word 평생교육 LifelongEducation "lifelong education (제31조제5항)"
+word 적정임금 FairWage "a fair wage (제32조제1항); open texture"
+word 최저임금제 MinimumWageSystem "the minimum wage system (제32조제1항)"
+word 근로조건 WorkingConditions "conditions of work (제32조제3항, 제33조제1항)"
+word 근로의의무 DutyToWork "the duty to work (제32조제2항)"
+word 특별한보호 SpecialProtection "special protection of the work of women and of the young (제32조제4항, 제5항); open texture"
+word 국가유공자 PersonOfNationalMerit "a person of distinguished service to the State (제32조제6항)"
+word 단결권 RightToOrganise "the right of workers to organise (제33조)"
+word 단체교섭권 RightToCollectiveBargaining "the right to bargain collectively (제33조)"
+word 단체행동권 RightToCollectiveAction "the right to act collectively (제33조)"
+word 주요방위산업체 MajorDefenceEnterprise "a major defence industry enterprise designated by statute (제33조제3항)"
+word 사회보장 SocialSecurity "social security (제34조제2항)"
+word 사회복지 SocialWelfare "social welfare (제34조제2항)"
+word 생활능력 EarningCapacity "the capacity to make a living (제34조제5항); open texture"
+word 재해 Disaster "a disaster (제34조제6항)"
+word 환경보전 EnvironmentalConservation "conservation of the environment (제35조제1항)"
+word 개인의존엄 IndividualDignity "the dignity of the individual as a basis of marriage and family (제36조제1항)"
+word 양성의평등 EqualityOfTheSexes "equality of the two sexes (제36조제1항)"
+word 모성 Motherhood "motherhood (제36조제2항)"
+word 보건 Health "health, for which nationals are protected by the State (제36조제3항)"
+word 질서유지 MaintenanceOfOrder "the keeping of public order (제37조제2항); open texture"
+word 필요한경우 CaseOfNecessity "the case in which a limitation is necessary (제37조제2항); open texture"
+word 본질적인내용 EssentialContent "the core of a freedom or right that no limitation may touch (제37조제2항); open texture"
+word 병역의무 MilitaryServiceDuty "the duty of military service (제39조제2항)"
+
+article A10 HumanDignity
+  unit: A10 | right | holder=national
+  reading: - | First sentence (right, holder national): every national has dignity and worth as a human being and the right to pursue happiness.
+  reading: - | Second sentence (stateDuty): the State must confirm and guarantee the inviolable fundamental human rights that "개인" has. The subject changes from "모든 국민" to "개인" inside the article.
+  assumption: DignityIsEnforceableRight | The first sentence gives a basic right a person can rely on (for example a general right of personality and of self-determination), not only a guiding value. | Constitutional Court practice derives such rights from 제10조. | The sentence states the highest value of the Constitution; rights come only from the specific articles.
+  assumption: HappinessIsGeneralFreedom | The right to pursue happiness is a general freedom of action that applies where no specific freedom does; it is a freedom from interference and not a claim to benefits. | Constitutional Court practice (헌재 89헌마204, 93헌가14, case nos. unverified). | It is a programme without a content of its own; or: it includes claims to state benefits.
+  assumption: StateMustProtectAgainstThirdParties | The second sentence founds a duty of the State to protect basic rights also against harm from private persons; courts check only whether protection is clearly insufficient. | "보장할 의무를 진다" read as more than a duty not to infringe; Constitutional Court practice (헌재 2008헌마419, case no. unverified). | The State must only refrain from infringing.
+  assumption: ForeignersHoldDignity | The first sentence also protects foreigners, as a right of human beings. | The second sentence says "개인"; Constitutional Court practice on rights of human beings (헌재 93헌마120, 99헌마494, case nos. unverified). Hand-written as Lawlean.Constitution.foreignerDignity. | On the wording "모든 국민" only nationals are holders.
+  question: Do juristic persons hold any right from 제10조 (for example a right of personality of a company)?
+  question: From when and until when is a human being a holder (the unborn, the embryo, the dead)? The text is silent.
+  candidate: drafting | The first sentence names "모든 국민", the second "개인". The text does not say whether the two circles differ; the difference is the main textual support for extending the article beyond nationals.
+  precedent: 인간으로서의 존엄과 가치 | Which treatment by the State (conditions of confinement, forced disclosure, forced apology) goes against dignity.
+  precedent: 행복을 추구할 권리 | Which unnamed freedoms it covers (self-determination, freedom of contract, general freedom of action) and when a specific right displaces it.
+  precedent: 보장할 의무 | When a lack of protective legislation or action breaches the State's duty.
+  formal:
+    /-- Readings that extend 제10조 beyond its text holder (hand-written, reused). -/
+    def HumanDignity.holderReadings : List HolderReading := [Lawlean.Constitution.foreignerDignity]
+
+article A11 EqualityBeforeLaw
+  unit: A11.P1 | right | holder=national
+  unit: A11.P2 | prohibition
+  unit: A11.P3 | effect
+  reading: P1 | First sentence (right, holder national): all nationals are equal before the law.
+  reading: P1 | Second sentence (protection, holder person: "누구든지"): no one is discriminated against on the ground of sex, religion or social status in any area of political, economic, social or cultural life.
+  reading: P2 | No system of privileged caste is recognised, and none may be created in any form.
+  reading: P3 | An honour such as a decoration has effect only for the person who received it; no privilege goes with it.
+  assumption: EqualityBindsLegislature | "법 앞에 평등" binds the content of statutes as well as their application. | Established reading; otherwise an unequal statute applied equally would satisfy the clause. | Only equal application of the law is required.
+  assumption: EqualityIsRelative | The clause forbids different treatment without a reasonable ground and allows different treatment with one; a stricter test applies where the Constitution itself demands equality or where a basic right is seriously affected. | Constitutional Court practice (헌재 98헌마363, case no. unverified). | Every different treatment on a listed ground is forbidden.
+  assumption: GroundsAreIllustrative | The list "성별ㆍ종교 또는 사회적 신분" gives examples; other grounds (age, disability, region) are covered too. | Prevailing reading; hand-written as Lawlean.Constitution.A11.P1.illustrative. | The list is closed (Lawlean.Constitution.A11.P1.exhaustive); or: the listed grounds call for stricter review.
+  assumption: SocialStatusIncludesAcquired | "사회적 신분" covers a lasting social position that a person acquired later (for example a person with a criminal record), not only a status by birth. | Constitutional Court practice (헌재 93헌바43, case no. unverified). | Only a status fixed by birth is meant.
+  question: The first sentence names nationals, the second "누구든지". Do foreigners hold the general equality right of the first sentence?
+  question: Does the ban on discrimination bind private persons (employers, schools), directly or through statute?
+  question: Does the clause allow, or require, measures in favour of a disadvantaged group?
+  candidate: drafting | The holder changes inside 제11조제1항 from "모든 국민" to "누구든지". Whether the change is meant is not said.
+  candidate: drafting | 제11조제1항 says "차별을 받지 아니한다" without a qualifier; 제32조제4항 says "부당한 차별". The text does not tell whether the two standards differ. | A32.P4
+  candidate: tension | 제11조제3항 rules out any privilege that follows an honour; 제32조제6항 gives persons of national merit priority in work. How the two fit is left to interpretation. | A32.P6
+  precedent: 사회적 신분 | Whether a given position (occupation, record, family relation, residence) is a social status.
+  precedent: 차별 | Which ground makes a different treatment reasonable, and which test (arbitrariness or proportionality) applies.
+  precedent: 사회적 특수계급 | Whether a hereditary advantage created by statute comes close to a privileged caste.
+  precedent: 특권 | Which benefit attached to an honour or to service counts as a privilege.
+  formal:
+    /-- The two readings of the listed grounds (hand-written, reused); the first is the one chosen here. -/
+    def EqualityBeforeLaw.groundsReadings : List Lawlean.Constitution.GroundsReading :=
+      [Lawlean.Constitution.A11.P1.illustrative, Lawlean.Constitution.A11.P1.exhaustive]
+
+article A12 PersonalLiberty
+  unit: A12.P1 | right | holder=national
+  unit: A12.P2 | protection | holder=national
+  unit: A12.P3 | stateDuty
+  unit: A12.P4 | right | holder=person
+  unit: A12.P5 | protection | holder=person
+  unit: A12.P6 | right | holder=person
+  unit: A12.P7 | prohibition
+  reading: P1 | First sentence (right, holder national): every national has freedom of the body.
+  reading: P1 | Second sentence, first half (protection, holder person, by statute): no one is arrested, detained, subjected to seizure or search, or interrogated except under a statute.
+  reading: P1 | Second sentence, second half (protection, holder person, by statute): no one is punished, placed under a security measure or made to do forced labour except under a statute and due process. On the wording "적법한 절차" is attached to this half only.
+  reading: P2 | No national is tortured, and none is forced to make a statement against himself or herself in criminal matters. The holder named is "모든 국민", not "누구든지".
+  reading: P3 | Main clause (stateDuty): for an arrest, detention, seizure or search, a warrant issued by a judge on the request of a prosecutor must be shown, under due process. Hand-written: Lawlean.Constitution.A12.P3.met.
+  reading: P3 | Proviso (power): a warrant may be requested afterwards in two cases: the person is caught in the act; or the offence carries a maximum penalty of three years or more and there is a risk of flight or of destruction of evidence.
+  reading: P4 | Main clause (right, holder person): anyone arrested or detained has the right to the assistance of counsel at once.
+  reading: P4 | Proviso (stateDuty, as statute provides): when a criminal defendant cannot find counsel, the State assigns one as statute provides. The wording names "형사피고인" only.
+  reading: P5 | First sentence (protection, holder person): no one is arrested or detained without being told the reason and the right to counsel.
+  reading: P5 | Second sentence (stateDuty, as statute provides): the family and other persons named by statute must be told the reason, time and place without delay.
+  reading: P6 | Anyone arrested or detained has the right to ask a court to review whether it is lawful. No "법률이 정하는 바에 의하여" is attached; the procedure is in statute (형사소송법 제214조의2, 인신보호법).
+  reading: P7 | A confession of the accused may not be used as evidence of guilt or as a ground of punishment in two cases: it is found not to have been made freely (torture, violence, threat, unduly long detention, deceit or other means); or, in a formal trial, it is the only evidence against the accused. Statutory counterparts: 형사소송법 제309조, 제310조.
+  assumption: DueProcessIsGeneral | Due process is a general principle for all state action that burdens a person, not only for the three measures named in the second half of 제12조제1항 and not only for criminal procedure. | Constitutional Court practice (헌재 92헌가8, case no. unverified); 제12조제3항 names due process for warrants as well. | On the wording due process is required only for punishment, security measures and forced labour.
+  assumption: SelfIncriminationCoversAllProceedings | "형사상 자기에게 불리한 진술" is protected in any proceeding (administrative, legislative) in which the statement could lead to criminal liability, and "진술" means a communication of thought, not a bodily sample. | Constitutional Court practice (헌재 96헌가11, case no. unverified). | The protection applies only inside criminal proceedings.
+  assumption: RiskConditionOnlyForSecondCase | In the proviso of 제12조제3항 the risk of flight or of destruction of evidence is a condition of the second case only; being caught in the act is enough by itself. | Sentence structure "…인 경우와 …죄를 범하고 …염려가 있을 때에는"; hand-written as Lawlean.Constitution.A12.P3.exception. | The risk condition applies to both cases.
+  assumption: LaterWarrantIsRequired | In the cases of the proviso a warrant must still be requested afterwards; "청구할 수 있다" allows the delay, not the absence of a warrant. | Reading of the proviso as an exception to the timing only; hand-written theorem Lawlean.Constitution.A12.P3.exception_still_needs_request. | "할 수 있다" leaves the later request optional, for example when the person is released soon.
+  assumption: WarrantRuleIsForCriminalCompulsion | 제12조제3항 governs compulsory measures of criminal investigation and trial; whether administrative detention needs a judge's warrant is not decided by this reading. | The paragraph names the prosecutor and the offence; the Constitutional Court reviewed immigration detention without settling whether a judge's warrant is required (헌재 2020헌가1, case no. unverified). | Every physical compulsion by any authority needs a judge's warrant.
+  assumption: CounselRightBeyondCustody | The right to counsel also belongs to suspects and defendants who are not in custody. | Constitutional Court practice derives it from 제12조제4항 with the rule of law (헌재 2000헌마138, case no. unverified). | On the wording only a person arrested or detained holds the right.
+  assumption: DetentionIncludesAdministrative | "구속" in 제12조제4항 and 제6항 covers deprivation of liberty by administrative authorities (for example in immigration control), not only in criminal procedure. | Constitutional Court practice after a change of position (헌재 2014헌마346, case no. unverified). | Only arrest and detention in criminal procedure are meant.
+  question: Do foreigners hold the protections of 제12조제2항, which names "모든 국민" while the neighbouring paragraphs name "누구든지"?
+  question: Who is a "검사" for the request of a warrant: only a prosecutor of the prosecution service, or any official whom a statute gives that function?
+  question: Is the confession of a co-defendant a "피고인의 자백" that needs other evidence under 제12조제7항?
+  xref: 위임 | L001671.A33 | 제12조제4항 단서: counsel assigned by the State, as statute provides
+  xref: 위임 | L001671.A87 | 제12조제5항 제2문: the persons to be notified are named by statute
+  candidate: drafting | 제12조제2항 names "모든 국민" as holder; 제1항 제2문, 제4항, 제5항 and 제6항 name "누구든지". On the wording the ban on torture has the narrower holder.
+  candidate: gap | The proviso of 제12조제4항 names the "형사피고인" only. A suspect in custody who cannot find counsel is not named; statute extends assigned counsel to some suspects. | L001671.A33, L001671.A214_2
+  candidate: tension | 제12조제7항 excludes a confession when it "is found" not to have been made freely; 형사소송법 제309조 excludes it already when there is reason to doubt that it was. The statute is wider than the constitutional wording. | L001671.A309
+  candidate: tension | 제12조제3항 단서 says a warrant "may be requested afterwards"; the statute on urgent arrest requires a detention warrant to be requested within a fixed time only if the person is to be kept. Whether the Constitution requires a later warrant in every case merits a second look. | L001671.A200_3, L001671.A200_4
+  precedent: 적법한 절차 | Which steps (notice, hearing, a neutral decision maker) a given measure needs.
+  precedent: 현행범인 | How close in time and place the act must be.
+  precedent: 도피 또는 증거인멸의 염려 | Which facts show the risk.
+  precedent: 즉시 | Whether a delay or a limit of meetings with counsel is compatible with "즉시 변호인의 조력".
+  precedent: 지체없이 | How soon the family must be told.
+  precedent: 구속의 부당한 장기화 | When the length of detention makes a confession inadmissible.
+  precedent: 정식재판 | Whether summary proceedings may rest a conviction on a confession alone.
+  formal:
+    /-- 제12조제3항 as formalised by hand (reused): the warrant rule is met for one measure. -/
+    def PersonalLiberty.warrantRuleMet : Pred := Lawlean.Constitution.A12.P3.met
+    /-- 제12조제7항 as a procedural consequence of the torture ban of 제12조제2항 (hand-written, reused). -/
+    def PersonalLiberty.confessionExclusion : Consequence := Lawlean.Constitution.A12.P7.consequence
+
+article A13 NoRetroactivityAndDoubleJeopardy
+  unit: A13.P1 | protection | holder=national
+  unit: A13.P2 | protection | holder=national
+  unit: A13.P3 | protection | holder=national
+  reading: P1 | First half: no national is prosecuted for an act that was not a crime under the statute in force when it was done. Hand-written: Lawlean.Constitution.A13.P1.prosecutable. Statutory counterpart: 형법 제1조제1항.
+  reading: P1 | Second half: no national is punished twice for the same crime.
+  reading: P2 | No national has political rights limited or property rights taken away by retroactive legislation.
+  reading: P3 | No national suffers disadvantageous treatment because of an act of a relative that is not his or her own act.
+  assumption: RetroactivityBarCoversPunishment | The first half bars retroactive punishment and a heavier penalty than the one in force at the time of the act, not only prosecution. | Read with 제12조제1항 (punishment only under statute); principle of legality of crimes and penalties. | On the wording "소추되지 아니하며" only prosecution is barred.
+  assumption: RetroactivityBarIsSubstantive | The first half concerns whether and how an act is punishable; a later change of procedural rules such as limitation periods is judged by the protection of legitimate trust, not by this clause. | Constitutional Court practice (헌재 96헌가2, case no. unverified). | A later extension of a limitation period is also barred.
+  assumption: PunishedMeansCriminalPenalty | "처벌" in the second half means a criminal penalty imposed by the State; an administrative fine, a surcharge, a disciplinary measure or a security measure next to a penalty is not a second punishment. | Constitutional Court practice (헌재 92헌바38, case no. unverified). | Every sanction of punitive character counts.
+  assumption: OnlyTrueRetroactivityBarred | 제13조제2항 bars statutes that change the legal effect of facts already completed; a statute on facts still in progress is judged by the protection of trust, and even the first kind is allowed in narrow cases. | Constitutional Court practice on true and quasi retroactivity (case numbers not cited). | Every statute with any backward effect on property or political rights is barred.
+  assumption: KinshipAsSoleGround | 제13조제3항 bars a disadvantage that rests only on the kinship; a rule that rests on the person's own responsibility or on a close link of interest is outside it. | Constitutional Court practice (헌재 2005헌마19, case no. unverified). | Any disadvantage triggered by a relative's act is barred.
+  question: Does the second half of 제13조제1항 also bar a second trial after a final acquittal, or only a second punishment? The wording says "처벌".
+  question: Is a preventive measure with penal weight (confinement after the sentence, electronic monitoring) "punishment" for the bar on retroactivity?
+  question: Does a conviction abroad count for "거듭 처벌"?
+  candidate: drafting | 제13조제2항 says "제한" for political rights and "박탈" for property rights. On the wording a retroactive limitation of property short of taking it away is not named.
+  candidate: drafting | The holder in all three paragraphs is "모든 국민", while 제12조 mostly names "누구든지" for guarantees in criminal procedure.
+  precedent: 동일한 범죄 | When two proceedings concern the same crime (same facts, same legal interest).
+  precedent: 처벌 | Which sanctions count as punishment for the two bars of 제13조제1항.
+  precedent: 소급입법 | Which backward-looking statutes are allowed, and for what reasons.
+  precedent: 불이익한 처우 | Which disadvantages linked to a relative's act are covered.
+  formal:
+    /-- 제13조제1항 전단 as formalised by hand (reused): the act was a crime under the norms in force when it was done. -/
+    def NoRetroactivityAndDoubleJeopardy.prosecutable := @Lawlean.Constitution.A13.P1.prosecutable
+
+article A14 FreedomOfResidence
+  unit: A14 | right | holder=national
+  reading: - | Every national is free to choose and change the place of residence and to move.
+  assumption: ResidenceFreedomIncludesLeavingAndReturning | The freedom covers leaving the country, staying abroad and returning, as well as movement inside the country. | Constitutional Court practice; the wording has no territorial limit. | Only residence and movement inside the country are covered.
+  question: Does the freedom include giving up Korean nationality?
+  question: Foreigners are not named; is their entry and stay only a matter of statute and treaty (제6조제2항)?
+  precedent: 거주ㆍ이전 | Whether a limit on travel abroad, on passports or on moving into a regulated area touches the freedom.
+
+article A15 FreedomOfOccupation
+  unit: A15 | right | holder=national
+  reading: - | Every national is free to choose an occupation.
+  assumption: OccupationFreedomIncludesExercise | The freedom covers choosing, carrying on and changing an occupation, running a business and competing; limits on the carrying on are reviewed less strictly than limits on the choice. | Constitutional Court practice (헌재 92헌마80, case no. unverified); the wording names only "선택". | Only the choice of an occupation is protected.
+  question: Do juristic persons hold the freedom, and do foreigners?
+  precedent: 직업 | Which activity is an occupation (lasting, a means of living) and whether a licence or qualification rule is a limit on choice or on exercise.
+
+article A16 InviolabilityOfHome
+  unit: A16 | protection | holder=national
+  reading: - | First sentence (protection, holder national): the freedom of the home of every national is not infringed.
+  reading: - | Second sentence (stateDuty): for a seizure or search of a home, a warrant issued by a judge on the request of a prosecutor must be shown. Unlike 제12조제3항 the sentence has no proviso and does not mention due process.
+  assumption: HomeSearchExceptionAllowed | A search of a home without a prior warrant is allowed in narrow urgent cases although the second sentence has no proviso. | Constitutional Court practice (헌재 2015헌바370, case no. unverified). Hand-written as Lawlean.Constitution.A16.withProviso. | On the wording there is no exception (Lawlean.Constitution.A16.textOnly).
+  question: Is "주거" only a dwelling, or also business premises, a hotel room, a vehicle?
+  question: Does the warrant rule cover entry by administrative authorities for inspection?
+  xref: 특칙 | A12.P3 | the warrant rule for the home, stated without the proviso
+  candidate: drafting | The second sentence repeats the warrant rule of 제12조제3항 for the home without "적법한 절차에 따라" and without the proviso. The text does not tell whether the omission is meant. | A12.P3
+  precedent: 주거 | Which spaces count as a home.
+  precedent: 영장 | Whether an urgent search of a home without a prior warrant can stand, and on which conditions.
+  formal:
+    /-- The two readings of the home search rule (hand-written, reused); the first is the one chosen here. -/
+    def InviolabilityOfHome.homeSearchReadings : List Lawlean.Constitution.HomeSearchReading :=
+      [Lawlean.Constitution.A16.withProviso, Lawlean.Constitution.A16.textOnly]
+
+article A17 PrivacyOfPrivateLife
+  unit: A17 | protection | holder=national
+  reading: - | The secrecy and the freedom of the private life of every national are not infringed.
+  assumption: PrivacyIncludesControlOfPersonalData | The clause is one basis of a person's right to decide on the disclosure and use of his or her personal data. | Constitutional Court practice derives that right from 제17조 together with 제10조 (헌재 99헌마513, case no. unverified). | The clause protects only seclusion and secrecy; control of data is an unlisted right under 제37조제1항.
+  question: Does the clause bind private persons (press, employers), directly or through statute?
+  precedent: 사생활 | How far the private life of a public figure, or conduct in a public place, is protected.
+
+article A18 SecrecyOfCorrespondence
+  unit: A18 | protection | holder=national
+  reading: - | The secrecy of the correspondence of every national is not infringed.
+  assumption: CorrespondenceIncludesTrafficData | The protection covers the content of a communication and also the facts about it (who, when, where, how long), and every means of communication. | Constitutional Court practice on communication records and location data (헌재 2012헌마191, case no. unverified). | Only the content is protected.
+  question: Does the clause also protect the freedom to communicate, apart from secrecy?
+  precedent: 통신 | Which media and which data are covered, and how far the letters and calls of prisoners or soldiers are protected.
+
+article A19 FreedomOfConscience
+  unit: A19 | right | holder=national
+  reading: - | Every national has freedom of conscience.
+  assumption: ConscienceIsSeriousMoralDecision | "양심" is a serious decision about right and wrong that a person cannot act against without harm to his or her personality; a mere opinion or knowledge of a fact is not conscience. | Constitutional Court practice (헌재 96헌가11, 2002헌가1, case nos. unverified). | The word also covers world view, thought and belief in general.
+  assumption: ConscienceIncludesActingOnIt | The freedom covers forming a conscience (not open to limitation) and also not being forced to act against it (open to limitation under 제37조제2항). | Constitutional Court practice on refusal of military service (헌재 2011헌바379, case no. unverified). | Only the inner freedom is protected.
+  question: Can a juristic person rely on the freedom?
+  precedent: 양심 | Whether a given refusal (military service, a forced statement or apology, an oath) rests on conscience.
+
+article A20 FreedomOfReligion
+  unit: A20.P1 | right | holder=national
+  unit: A20.P2 | prohibition
+  reading: P1 | Every national has freedom of religion.
+  reading: P2 | First clause (prohibition): no state religion is recognised.
+  reading: P2 | Second clause (declaration): religion and politics are separate.
+  assumption: ReligionFreedomIncludesPractice | The freedom covers belief (not open to limitation), worship, assembly, mission and religious teaching, and the freedom to have no religion. | Common reading; the wording does not divide the freedom. | Only belief is protected; practice falls under other freedoms.
+  assumption: SeparationBindsState | The separation clause binds the State: it may not favour or burden a particular religion, and it may not take part in religious activity. | The clause stands beside the ban on a state religion. | The clause also forbids religious bodies and clergy to take part in politics.
+  question: Is equal support for all religions, or support for religious buildings as cultural heritage, compatible with separation?
+  precedent: 국교 | Which state acts amount to treating a religion as official.
+  precedent: 종교와 정치의 분리 | Whether public funding or a public duty with a religious side keeps the separation.
+
+article A21 FreedomOfExpressionAndAssembly
+  unit: A21.P1 | right | holder=national
+  unit: A21.P2 | prohibition
+  unit: A21.P3 | delegation | reservation=byStatute
+  unit: A21.P4 | limitation
+  reading: P1 | Every national has freedom of speech and the press and freedom of assembly and association.
+  reading: P2 | Licensing or censorship of speech and the press, and licensing of assembly and association, are not recognised. Hand-written: Lawlean.Constitution.A21.P2.bars.
+  reading: P3 | The standards for communication and broadcasting facilities and what is needed to secure the function of newspapers are set by statute.
+  reading: P4 | First sentence (limitation): speech and the press must not infringe the honour or rights of others or public morals or social ethics.
+  reading: P4 | Second sentence (right of the injured person): when speech or the press has infringed the honour or rights of another, the injured person may claim compensation for the damage. Statutory counterparts: 민법 제750조, 제751조, 제764조.
+  assumption: CensorshipIsPriorAdministrativeReview | "검열" is review of content by an administrative authority before publication, with a ban on what was not approved and means to enforce it; such review is ruled out without weighing under 제37조제2항. | Constitutional Court practice (헌재 93헌가13, case no. unverified). | Prior restraint by a court also counts; or: the ban can be weighed like any other limitation.
+  assumption: LicensingIsGeneralPriorBan | "허가" of an assembly is a general ban that an authority lifts at its discretion; a duty to give notice, or a rule on time and place set in the statute itself, is not licensing as such. | Constitutional Court practice, with divided opinions (헌재 2008헌가25, case no. unverified). | Any rule that makes an assembly depend on prior approval is licensing.
+  assumption: FourthParagraphLimitsButDoesNotExclude | The first sentence of 제21조제4항 states a limit and a responsibility; expression that goes against it still falls under 제21조제1항 and its limitation is judged under 제37조제2항. | Constitutional Court practice after a change of position (헌재 2006헌바109, case no. unverified). | Such expression is outside the protection of 제21조제1항.
+  assumption: ExpressionCoversAllMedia | "언론ㆍ출판" covers every means of expressing and spreading thought (speech, print, broadcasting, the internet, symbols, advertising) and anonymous expression. | Constitutional Court practice; the purpose of the freedom. | Only the press and publishing in the narrow sense are meant.
+  question: Do juristic persons (media companies) and foreigners hold the freedoms?
+  question: The claim of 제21조제4항 제2문 runs against a private speaker. Does the Constitution here bind private persons directly?
+  xref: 특칙 | A37.P2 | 제21조제2항 rules out licensing and censorship whatever the general limitation clause would allow
+  xref: 위임 | L001604.A1 | 신문 등의 진흥에 관한 법률, for the function of newspapers
+  candidate: drafting | The first sentence of 제21조제4항 lists honour, rights, public morals and social ethics; the second gives a claim only for honour or rights. For public morals and social ethics the text names no consequence. | A21.P4
+  candidate: gap | 제21조제2항 names licensing and censorship for speech and the press but only licensing for assembly and association. | A21.P2
+  precedent: 검열 | Whether a given prior review (films, advertising, broadcasting, games) by a body close to the administration is censorship.
+  precedent: 허가 | Whether a notice duty or a ban by time and place works as licensing of assemblies.
+  precedent: 타인의 명예나 권리 | How honour is weighed against expression on matters of public interest.
+  precedent: 공중도덕이나 사회윤리 | Which expression (obscene, hateful) may be limited on this ground.
+  precedent: 신문의 기능 | Which rules on ownership or market share of newspapers serve it.
+  formal:
+    /-- 제21조제2항 as formalised by hand (reused): a restriction that licenses or censors expression is barred outright. -/
+    def FreedomOfExpressionAndAssembly.licensingBar : Lawlean.Constitution.Restriction → Prop :=
+      Lawlean.Constitution.A21.P2.bars
+
+article A22 FreedomOfScholarshipAndArts
+  unit: A22.P1 | right | holder=national
+  unit: A22.P2 | guarantee | reservation=byStatute
+  reading: P1 | Every national has freedom of scholarship and of the arts.
+  reading: P2 | The rights of authors, inventors, scientists and engineers, and artists are protected by statute.
+  assumption: CreatorsRightsShapedByStatute | 제22조제2항 obliges the legislature to protect these rights and leaves their content to statute; it gives no claim to a particular right before a statute does. | "법률로써 보호한다". | The paragraph itself gives creators a right of constitutional rank that statute only limits.
+  question: Does the freedom of scholarship include teaching in schools below the university?
+  question: Is the autonomy of universities part of 제22조제1항 or only of 제31조제4항?
+  xref: 위임 | L000798.A1 | 저작권법
+  xref: 위임 | L001455.A1 | 특허법
+  precedent: 학문 | Whether teaching and the choice of teaching material are protected as scholarship.
+  precedent: 예술 | Where art ends for the purpose of rules on obscenity or youth protection.
+
+article A23 PropertyRight
+  unit: A23.P1 | guarantee | holder=national
+  unit: A23.P2 | limitation
+  unit: A23.P3 | limitation | reservation=byStatute
+  reading: P1 | First sentence (guarantee, holder national): the property rights of all nationals are guaranteed.
+  reading: P1 | Second sentence (delegation, by statute): their content and limits are set by statute.
+  reading: P2 | The exercise of property rights must fit the public welfare.
+  reading: P3 | Taking, use or restriction of property for public necessity, and the compensation for it, are done by statute, and just compensation must be paid.
+  assumption: PropertyIsShapedByStatute | The legislature defines what property is; it is bound by the guarantee of private property as an institution and by proportionality. | First and second sentence of 제23조제1항 read together; Constitutional Court practice (헌재 88헌가13, case no. unverified). | Property is a right that exists before statute, and every statutory rule on it is a limitation.
+  assumption: SocialDutyIsLegal | 제23조제2항 is a legal limit that allows statutes to burden owners without compensation, more strongly for land. | Constitutional Court practice (헌재 89헌마214, case no. unverified). | The paragraph is an ethical appeal to owners.
+  assumption: ContentRulesAndTakingsAreSeparate | A statute that defines content and limits (제1항, 제2항) and a taking (제3항) are different kinds of act; a content rule that burdens an owner too heavily is unconstitutional until the legislature adds relief, and is not a taking that calls for compensation under 제3항. | Constitutional Court practice (헌재 89헌마214, case no. unverified). | An excessive restriction turns into a taking, and compensation is owed under 제3항 directly or by analogy (the line taken in ordinary court case law).
+  assumption: JustCompensationIsFull | "정당한 보상" in 제23조제3항 is full compensation of the objective value of the property. | Constitutional Court practice (헌재 89헌마107, case no. unverified). | Appropriate compensation below full value is enough.
+  question: If a statute allows a taking and is silent on compensation, is the statute unconstitutional, or does 제23조제3항 itself give a claim to compensation?
+  question: Which positions are "재산권" (public-law entitlements such as pensions, an expected profit, a business as a whole)?
+  question: Do juristic persons and foreigners hold the guarantee? The text names "모든 국민".
+  xref: 위임 | L001706.A211 | 민법: the content of ownership "within the limits of statute"
+  xref: 위임 | L009295.A1 | 공익사업을 위한 토지 등의 취득 및 보상에 관한 법률
+  candidate: drafting | 제23조제2항 and 제37조제2항 say "공공복리"; 제23조제3항 says "공공필요". The text does not tell how the two relate. | A37.P2
+  candidate: gap | 제23조제3항 names "제한" among the measures that need compensation, while 제1항 and 제2항 allow limits without compensation. The line between the two is not in the text.
+  precedent: 재산권 | Whether a given position is property.
+  precedent: 공공복리 | How heavy a burden on an owner the social duty carries without compensation.
+  precedent: 공공필요 | Whether a taking for a private developer or a commercial project meets it.
+  precedent: 정당한 보상 | What is compensated (market value, gains from the project, loss of livelihood) and when.
+
+article A24 RightToVote
+  unit: A24 | right | holder=national reservation=asStatuteProvides
+  reading: - | Every national has the right to vote as statute provides.
+  assumption: VotingStatuteMustRealiseRight | "법률이 정하는 바에 의하여" lets statute give the right its concrete shape; it does not let statute withhold the right at will, and an exclusion is judged strictly under 제37조제2항. | Constitutional Court practice (헌재 2004헌마644, case no. unverified); the principles of 제41조제1항 and 제67조제1항. | The right exists only so far as the statute grants it.
+  question: Which elections does the clause cover (national, local, others)?
+  xref: 위임 | L001725.A15 | 공직선거법
+  precedent: 선거권 | Whether an exclusion (prisoners, nationals abroad, age) can stand.
+
+article A25 RightToHoldPublicOffice
+  unit: A25 | right | holder=national reservation=asStatuteProvides
+  reading: - | Every national has the right to hold public office as statute provides.
+  assumption: OfficeRightCoversAccessAndTenure | The right covers standing for election, equal access to appointment, and protection against losing an office without a legal ground; it does not cover promotion or a particular post. | Constitutional Court practice (case numbers not cited). | Only access to office is covered.
+  xref: 위임 | L001725.A16 | 공직선거법: eligibility for election
+  precedent: 공무담임권 | Whether a ground of ineligibility, an age limit or an automatic loss of office can stand.
+
+article A26 RightOfPetition
+  unit: A26.P1 | right | holder=national reservation=asStatuteProvides
+  unit: A26.P2 | stateDuty
+  reading: P1 | Every national has the right to petition a state organ in writing, as statute provides.
+  reading: P2 | The State has the duty to examine petitions.
+  assumption: PetitionDutyIsToExamine | The duty of 제26조제2항 is to receive the petition, examine it and tell the petitioner the outcome; there is no duty to decide as asked. | Wording "심사할 의무"; Constitutional Court practice (헌재 93헌마213, case no. unverified). | The State must give a reasoned decision on the merits.
+  question: Are local governments and public bodies "국가기관" for this clause?
+  xref: 위임 | L001428.A1 | 청원법
+  candidate: gap | 제26조제2항 names a duty to examine and no duty to answer. The duty to notify comes from statute.
+  precedent: 국가기관 | Which bodies must accept petitions.
+
+article A27 RightToTrial
+  unit: A27.P1 | right | holder=national
+  unit: A27.P2 | protection | holder=nonMilitaryNational reservation=asStatuteProvides
+  unit: A27.P3 | right | holder=national
+  unit: A27.P4 | presumption | holder=criminalDefendant
+  unit: A27.P5 | right | holder=crimeVictim reservation=asStatuteProvides
+  reading: P1 | Every national has the right to be tried under statute by a judge whom the Constitution and statute designate.
+  reading: P2 | A national who is not a soldier or a civilian employee of the armed forces is not tried by a military court inside the territory, with two exceptions: cases set by statute among crimes on grave military secrets, sentries, sentry posts, supply of poisonous food and drink, prisoners of war and military supplies; and the case that emergency martial law has been declared.
+  reading: P3 | First sentence (right, holder national): every national has the right to a speedy trial.
+  reading: P3 | Second sentence (right, holder criminalDefendant): a criminal defendant has the right to a public trial without delay unless there is a reasonable ground.
+  reading: P4 | A criminal defendant is presumed innocent until a judgment of guilt is final. Form "presumption" follows the wording "추정된다" (the hand-written clause list classes it as protection). Hand-written: Lawlean.Constitution.A27.P4.presumption.
+  reading: P5 | A victim of a crime may make a statement in the trial of the case, as statute provides.
+  assumption: TrialMeansJudgeDecidesFactAndLaw | 제27조제1항 guarantees at least one instance in which a judge decides fact and law, and a fair procedure; it gives no right to three instances, to the Supreme Court in every case, or to a jury. | Constitutional Court practice (헌재 92헌가11, 2008헌바12, case nos. unverified). | Any access to a court in the shape the statute gives satisfies the clause.
+  assumption: MartialLawExceptionNeedsStatute | Under emergency martial law a military court may try civilians only for the crimes a statute names; the declaration alone does not open every case. | Read with 제110조제4항 and 제77조제3항; 계엄법 names the crimes. On the wording "법률이 정한 경우" is attached to the first exception only. | Once emergency martial law is declared, the protection of 제27조제2항 falls away for every crime.
+  assumption: PresumptionCoversSuspectsAndOtherBurdens | The presumption protects a suspect before the charge as well, and it forbids burdens outside the criminal trial that treat the person as guilty. | Constitutional Court practice (헌재 90헌가48, case no. unverified). | On the wording only a "형사피고인" is protected, and only in the criminal trial.
+  assumption: SpeedyTrialNeedsStatute | The right to a speedy trial gives no claim to a decision within a fixed time unless a statute sets one. | Constitutional Court practice (헌재 98헌마75, case no. unverified). | The clause itself gives a claim against undue delay.
+  question: Outside the territory ("대한민국의 영역 안에서는"), may a civilian national be tried by a military court?
+  question: Who is a "형사피해자": only the holder of the legal interest the offence protects, or anyone harmed by the crime?
+  xref: 위임 | L001623.A2 | 군사법원법: who is subject to military courts
+  xref: 위임 | L001671.A294_2 | 형사소송법: the victim's statement in the trial
+  candidate: drafting | In 제27조제2항 "법률이 정한 경우" qualifies the listed crimes; the martial law exception stands without that qualifier. Whether a statute is still needed is left to reading with 제110조. | A110.P4, A77.P3, L000921.A10
+  candidate: drafting | 제27조제4항 names the "형사피고인" only, while 제28조 names the "형사피의자" as well. On the wording the presumption does not reach a suspect. | A28
+  precedent: 헌법과 법률이 정한 법관 | Whether a decision by someone who is not a judge (an administrative tribunal, a court officer, a summary fine by the police) keeps the right.
+  precedent: 신속한 재판 | When delay breaches the right.
+  precedent: 상당한 이유 | Which grounds justify a closed or delayed trial.
+  precedent: 군용물 | Whether military facilities and equipment of a given kind are military supplies.
+  precedent: 무죄로 추정 | Which burdens before a final conviction (detention, suspension from office, publication of the charge) are compatible with the presumption.
+  formal:
+    /-- 제27조제4항 as formalised by hand (reused): innocence is presumed and rebutted only by a final conviction. -/
+    def RightToTrial.presumptionOfInnocence := Lawlean.Constitution.A27.P4.presumption
+
+article A28 CriminalCompensation
+  unit: A28 | right | holder=arrestee reservation=asStatuteProvides
+  reading: - | A person who was held in custody as a criminal suspect or defendant and then receives a non-prosecution disposition named by statute, or an acquittal, may claim just compensation from the State as statute provides. The record uses the nearest subject class (arrestee); the text's class is "a suspect or defendant who was in custody".
+  assumption: CompensationWithoutFault | The claim does not depend on fault or unlawful conduct of an official; it compensates the loss from custody that proved unfounded. | The text names custody and the outcome only; contrast 제29조제1항 ("불법행위"). | The claim needs unlawful conduct, as state liability does.
+  assumption: CompensationHereMayBeCapped | "정당한 보상" in 제28조 allows the statute to set amounts and upper limits and need not be full compensation in every case. | Constitutional Court practice (헌재 2008헌마514, case no. unverified); "법률이 정하는 바에 의하여". | The phrase means the same full compensation as in 제23조제3항.
+  question: A person acquitted who was never in custody is not named. Is compensation of costs for such a person only a matter of statute?
+  xref: 위임 | L001118.A2 | 형사보상 및 명예회복에 관한 법률: compensation after acquittal
+  xref: 위임 | L001118.A27 | the same statute: compensation for a suspect after non-prosecution
+  candidate: drafting | "정당한 보상" appears in 제23조제3항 and in 제28조. The text does not say whether the standard is the same. | A23.P3
+  precedent: 정당한 보상 | Whether a statutory ceiling or a short time limit for the claim keeps the compensation just.
+  precedent: 법률이 정하는 불기소처분 | Which dispositions of the prosecution open the claim.
+
+article A29 StateLiability
+  unit: A29.P1 | right | holder=national reservation=asStatuteProvides
+  unit: A29.P2 | limitation | reservation=asStatuteProvides
+  reading: P1 | First sentence (right, holder national): a national who suffers damage from an unlawful act of a public official in office may claim just damages from the State or a public body, as statute provides.
+  reading: P1 | Second sentence (effect): in that case the official's own liability is not removed.
+  reading: P2 | A soldier, a civilian employee of the armed forces, a police officer or another person named by statute cannot claim damages for an official's unlawful act for harm suffered in connection with duties such as combat or training; only the compensation set by statute is open. Hand-written: Lawlean.Constitution.A29.rules.
+  assumption: OfficialLiableOnlyForGraveFault | "면제되지 아니한다" leaves room for statute and case law to hold the official personally liable to the victim only for intent or gross negligence. | Supreme Court full bench case law (대법원 95다38677, case no. unverified). | The official is always personally liable beside the State.
+  assumption: ExclusionReadNarrowly | 제29조제2항 excludes only the injured person's own claim where statutory compensation is in fact open; it does not settle recourse among several wrongdoers. | Constitutional Court practice (헌재 93헌바21, case no. unverified); the Supreme Court took a different line on recourse. | The exclusion applies by status and duty alone and reaches every claim that arises from the harm.
+  question: Is a foreigner outside the clause, since the text names "국민"? Statute applies it on reciprocity (국가배상법 제7조).
+  question: What is a "공공단체" beside the State (local governments, other public corporations)?
+  xref: 예외 | A29.P1 | 제29조제2항 takes the claim of 제1항 away for the listed groups
+  xref: 위임 | L001242.A2 | 국가배상법
+  candidate: tension | 제29조제2항 keeps a group of nationals out of the claim that 제29조제1항 gives, at the level of the Constitution itself. Its relation to equality (제11조제1항) is a known point of debate. | A11.P1, A29.P1
+  precedent: 직무상 불법행위 | Which acts are done in office, and whether a failure to act counts.
+  precedent: 정당한 배상 | Whether statutory standards for the amount bind the court.
+  precedent: 전투ㆍ훈련등 직무집행과 관련하여 | Which harm is connected with such duties (accidents in barracks, traffic accidents on duty).
+  formal:
+    /-- 제29조 as defeasible rules (hand-written, reused): 제2항 overrides 제1항 for the listed groups. -/
+    def StateLiability.rules := Lawlean.Constitution.A29.rules
+
+article A30 CrimeVictimRelief
+  unit: A30 | right | holder=national reservation=asStatuteProvides
+  reading: - | A national who suffers harm to life or body from another person's criminal act may receive relief from the State as statute provides. Harm to property is not named.
+  assumption: ReliefIsRightShapedByStatute | "받을 수 있다" gives the victim a right whose conditions and amount the statute sets with wide room; it does not leave relief to the free choice of the authority. | The clause stands among the rights of 제2장; "법률이 정하는 바에 의하여". | The clause is a programme for the legislature without a claim.
+  question: Does the clause cover a crime committed abroad, and a victim who is a foreigner?
+  xref: 위임 | L010109.A16 | 범죄피해자 보호법: conditions of relief payments
+  precedent: 타인의 범죄행위 | Which acts count (negligent offences, acts of a family member, acts without criminal responsibility).
+
+article A31 RightToEducation
+  unit: A31.P1 | right | holder=national
+  unit: A31.P2 | personDuty | holder=national reservation=asStatuteProvides
+  unit: A31.P3 | guarantee
+  unit: A31.P4 | guarantee | reservation=asStatuteProvides
+  unit: A31.P5 | stateDuty
+  unit: A31.P6 | delegation | reservation=byStatute
+  reading: P1 | Every national has the right to receive education equally according to ability.
+  reading: P2 | Every national has the duty to let the children in his or her care receive at least primary education and the education set by statute.
+  reading: P3 | Compulsory education is free of charge.
+  reading: P4 | The independence, professional character and political neutrality of education and the autonomy of universities are guaranteed as statute provides.
+  reading: P5 | The State must promote lifelong education.
+  reading: P6 | The basic matters of the education system (school and lifelong education), its operation, education finance and the status of teachers are set by statute.
+  assumption: EducationRightIsEqualAccess | 제31조제1항 forbids unequal access to education on grounds other than ability and obliges the State to provide schools within its means; it gives no claim to a particular school or programme. | Constitutional Court practice (case numbers not cited). | The paragraph gives a claim to any education a person is able to follow.
+  assumption: ParentsRightIsElsewhere | The right of parents to decide on the education of their children is not in 제31조; it rests on 제36조제1항, 제10조 and 제37조제1항. | Constitutional Court practice (헌재 98헌가16, case no. unverified). | The parents' right is part of 제31조제1항 and 제2항.
+  assumption: FreeCoversEssentialCosts | "무상" covers tuition and the costs without which compulsory education cannot be had; further costs (meals, materials) are for the legislature. | Constitutional Court practice (헌재 2010헌바164, 2010헌바220, case nos. unverified). | Every cost of attending compulsory education must be borne by the State.
+  assumption: UniversityAutonomyIsRight | The autonomy of universities in 제31조제4항 is a basic right of the university, not only an institution the statute shapes. | Constitutional Court practice (헌재 92헌마68, case no. unverified). | It is an institutional guarantee with the content the statute gives.
+  question: "능력" is not defined. Does it mean ability to learn only, with financial means ruled out as a criterion?
+  question: Do children who are not nationals hold the right, and are their parents under the duty?
+  xref: 위임 | L000901.A8 | 교육기본법: the length of compulsory education
+  xref: 위임 | L000901.A1 | 교육기본법, for the basic matters of 제31조제6항
+  candidate: tension | 제31조제3항 guarantees free compulsory education, while the extent of compulsory education above primary school is set by statute (제31조제2항). The statute thus decides how far the constitutional guarantee reaches. | A31.P2
+  precedent: 능력에 따라 균등하게 | Which admission or allocation rules keep equal access.
+  precedent: 무상 | Which costs the State must bear.
+  precedent: 정치적 중립성 | Which political acts of teachers a statute may forbid on this ground.
+  precedent: 대학의 자율성 | How far the State may regulate admission, governance and the choice of a president.
+  precedent: 교원의 지위 | Whether rules on the labour rights of teachers belong to the "basic matters" set by statute.
+
+article A32 RightAndDutyToWork
+  unit: A32.P1 | right | holder=national
+  unit: A32.P2 | personDuty | holder=national
+  unit: A32.P3 | delegation | reservation=byStatute
+  unit: A32.P4 | guarantee
+  unit: A32.P5 | guarantee
+  unit: A32.P6 | guarantee | reservation=asStatuteProvides
+  reading: P1 | First sentence (right, holder national): every national has the right to work.
+  reading: P1 | Second sentence, first half (endeavour): the State strives by social and economic means to promote the employment of workers and to secure fair wages.
+  reading: P1 | Second sentence, second half (stateDuty, as statute provides): the State must run a minimum wage system.
+  reading: P2 | First sentence (personDuty, holder national): every national has the duty to work.
+  reading: P2 | Second sentence (delegation, by statute): the State sets the content and conditions of that duty by statute, following democratic principles.
+  reading: P3 | The standards of working conditions are set by statute so that they secure human dignity.
+  reading: P4 | The work of women is specially protected, and women are not unjustly discriminated against in employment, wages and working conditions.
+  reading: P5 | The work of the young is specially protected.
+  reading: P6 | Persons of national merit, wounded soldiers and police officers, and the bereaved families of soldiers and police officers killed in action are given priority in the opportunity to work, as statute provides.
+  assumption: RightToWorkIsNotClaimToJob | The right to work gives no claim to a job or to payment in place of one; it obliges the State to pursue employment policy and protects a worker's interest in fair conditions of work. | Constitutional Court practice (헌재 2001헌바50, case no. unverified). | The right gives a claim to be given work.
+  assumption: DutyToWorkIsNotCompulsion | The duty to work cannot be enforced by compelling a person to work; 제12조제1항 rules out forced labour except under statute and due process. | Read with 제12조제1항; common doctrinal reading. | A statute may impose work under this paragraph.
+  assumption: PriorityGroupsReadNarrowly | 제32조제6항 names three groups: the person of national merit, the wounded soldier or police officer, and the bereaved family of one killed in action; the family of a living person of merit is not covered. | "의 유가족" is read with "전몰군경" only; Constitutional Court practice after a change of position (헌재 2004헌마675, case no. unverified). | The families of persons of national merit and of the wounded are covered too.
+  question: Do foreign workers hold the part of the right that concerns conditions of work?
+  question: Does "우선적으로 근로의 기회" allow extra points in public examinations, and how many?
+  xref: 위임 | L000129.A1 | 최저임금법
+  xref: 위임 | L001713.A28 | 국가유공자 등 예우 및 지원에 관한 법률: employment support
+  candidate: gap | The duty to work of 제32조제2항 has no stated consequence and stands beside the ban on forced labour in 제12조제1항. What the duty requires is left to statute. | A12.P1
+  candidate: drafting | In 제32조제6항 the words "의 유가족" can be read with all three groups or with the last only. The wording does not settle it.
+  candidate: drafting | 제32조제4항 says "부당한 차별"; 제11조제1항 says "차별" without a qualifier. | A11.P1
+  precedent: 근로의 권리 | Whether a rule on dismissal, on excluded groups of workers or on unpaid work touches the right.
+  precedent: 적정임금 | Whether it adds anything to the minimum wage.
+  precedent: 인간의 존엄성을 보장하도록 | Which statutory standards of work fall short of it.
+  precedent: 특별한 보호 | Whether a protective rule for women or the young has become a disadvantage for them.
+
+article A33 LabourRights
+  unit: A33.P1 | right | holder=worker
+  unit: A33.P2 | right | holder=publicOfficialWorker reservation=asStatuteProvides
+  unit: A33.P3 | limitation | holder=defenseIndustryWorker reservation=asStatuteProvides
+  reading: P1 | Workers have, for the improvement of working conditions, the independent rights to organise, to bargain collectively and to act collectively.
+  reading: P2 | Among workers who are public officials, only those named by statute have the three rights.
+  reading: P3 | The right to collective action of workers in major defence industry enterprises designated by statute may be limited or denied as statute provides.
+  assumption: NoNegativeRightToOrganise | The right to organise does not include a right to stay out of a union; that freedom rests on 제10조 and 제21조제1항. | Constitutional Court practice (헌재 2002헌바95, case no. unverified). | The right to organise includes the right not to join.
+  assumption: GeneralLimitationAlsoApplies | The three rights of workers who are not covered by 제33조제2항 or 제3항 can still be limited under 제37조제2항. | Constitutional Court practice (헌재 2007헌마1359, case no. unverified). | 제33조제2항 and 제3항 list the only groups whose rights may be cut back; for others one of the three rights may not be denied as a whole.
+  assumption: LegislatureChoosesOfficials | 제33조제2항 leaves it to the legislature which officials have the rights, with wide room. | "법률이 정하는 자에 한하여"; Constitutional Court practice (헌재 90헌바27, case no. unverified). | The statute may exclude officials only so far as their functions require.
+  question: Who is a "근로자": also a person seeking work, a dependent contractor, a foreigner without a work permit?
+  question: Does "근로조건의 향상을 위하여" keep collective action for political aims outside the right?
+  xref: 예외 | A33.P1 | 제33조제2항 and 제3항 cut down 제1항 for public officials and for defence industry workers
+  xref: 위임 | L009884.A1 | 공무원의 노동조합 설립 및 운영 등에 관한 법률, which names 제33조제2항
+  xref: 위임 | L010107.A35 | 방위사업법: designation of defence enterprises
+  precedent: 근로자 | Which persons are workers for the three rights.
+  precedent: 자주적인 | Which state rules on unions (registration, recognition as bargaining agent) keep the rights independent.
+  precedent: 주요방위산업체 | Which enterprises and which of their workers may be denied collective action.
+
+article A34 HumaneLivelihood
+  unit: A34.P1 | right | holder=national
+  unit: A34.P2 | endeavour
+  unit: A34.P3 | endeavour
+  unit: A34.P4 | stateDuty
+  unit: A34.P5 | guarantee | holder=national reservation=asStatuteProvides
+  unit: A34.P6 | endeavour
+  reading: P1 | Every national has the right to a life worthy of a human being.
+  reading: P2 | The State has the duty to strive to advance social security and social welfare.
+  reading: P3 | The State must strive to improve the welfare and the rights of women.
+  reading: P4 | The State has the duty to carry out policies for the welfare of the old and the young.
+  reading: P5 | Persons with a physical disability and nationals who cannot make a living because of illness, old age or other reasons are protected by the State as statute provides. Whether "생활능력이 없는" also qualifies the first group is not decided here (see the question).
+  reading: P6 | The State must strive to prevent disasters and to protect nationals from their dangers.
+  assumption: MinimumOfMaterialLife | 제34조제1항 gives at most a claim to the minimum of material conditions for a human life; more needs a statute, and a court asks only whether the State did nothing or clearly too little. | Constitutional Court practice (헌재 94헌마33, case no. unverified). | The paragraph is a programme without a claim; or: it gives a full claim to adequate social benefits.
+  question: In 제34조제5항, does "생활능력이 없는" also qualify "신체장애자", or is every person with a physical disability covered?
+  question: Does 제34조제6항 give a person a claim to protection from a particular danger?
+  xref: 위임 | L001973.A1 | 국민기초생활 보장법
+  candidate: drafting | The verbs differ: "노력할 의무를 진다" (제2항), "노력하여야 한다" (제3항, 제6항), "실시할 의무를 진다" (제4항). Whether the differences mark different strengths of duty is not said.
+  candidate: drafting | 제34조제5항 names "신체장애자"; a mental disability is not named, and falls under the paragraph only through "기타의 사유".
+  precedent: 인간다운 생활 | Whether a given level of benefits meets the minimum.
+  precedent: 생활능력이 없는 | Who counts as unable to make a living.
+  precedent: 재해 | Whether a failure of the State to prevent or respond to a disaster breaches the duty.
+
+article A35 EnvironmentalRight
+  unit: A35.P1 | right | holder=national
+  unit: A35.P2 | delegation | reservation=byStatute
+  unit: A35.P3 | endeavour
+  reading: P1 | First clause (right, holder national): every national has the right to live in a healthy and pleasant environment.
+  reading: P1 | Second clause (endeavour, of the State and of nationals): the State and the nationals must strive to conserve the environment.
+  reading: P2 | The content and the exercise of the environmental right are set by statute.
+  reading: P3 | The State must strive, through housing development policy and other means, so that all nationals can have pleasant housing.
+  assumption: EnvironmentalRightNeedsStatute | 제35조제1항 does not by itself give a private-law claim (for example to stop a neighbour's project); a statute must give the right its content. | Supreme Court case law (대법원 94마2218, case no. unverified); 제35조제2항. | The right can be relied on directly against the State and against private persons.
+  assumption: EnvironmentIncludesLivingConditions | "환경" covers the natural environment and living conditions such as noise, light and air. | Constitutional Court practice (헌재 2006헌마711, case no. unverified). | Only the natural environment is meant.
+  xref: 위임 | L000173.A1 | 환경정책기본법
+  candidate: drafting | The second clause of 제35조제1항 puts an endeavour on "국민" inside an article on a right. The text names no consequence for a national who does not strive.
+  candidate: drafting | 제35조제2항 hands "내용과 행사" of a right to statute, close to 제23조제1항 제2문 for property. How much of the right exists before the statute is left open. | A23.P1
+  precedent: 건강하고 쾌적한 환경 | Which harm (noise, loss of sunlight, pollution) reaches the right.
+  precedent: 쾌적한 주거생활 | Whether housing policy can be measured against the clause.
+
+article A36 MarriageFamilyAndHealth
+  unit: A36.P1 | declaration
+  unit: A36.P2 | endeavour
+  unit: A36.P3 | guarantee | holder=national
+  reading: P1 | First clause (declaration): marriage and family life must be formed and kept on the basis of individual dignity and equality of the sexes.
+  reading: P1 | Second clause (stateDuty): the State guarantees this.
+  reading: P2 | The State must strive to protect motherhood.
+  reading: P3 | Every national is protected by the State in matters of health.
+  assumption: MarriageClauseIsRightAndInstitution | 제36조제1항 gives a freedom to marry and to shape family life, guarantees marriage and family as institutions, and forbids the State to put married persons or families at a disadvantage. | Constitutional Court practice (헌재 2001헌바82, case no. unverified). | The paragraph is a principle for the legislature without a right.
+  assumption: HealthClauseIsDutyToProtect | 제36조제3항 obliges the State to protect health and gives a person at most a claim against clearly insufficient protection. | The wording "보호를 받는다"; Constitutional Court practice (헌재 2008헌마419, case no. unverified). | The paragraph gives a full claim to health care.
+  question: Does "양성의 평등" define marriage as a union of a man and a woman, or does it only require equality inside a marriage? The text does not say.
+  question: Is "가족생활" limited to families based on a legal marriage?
+  question: To whom is "성립되고 유지되어야 하며" addressed: the State, the spouses, or both?
+  candidate: tension | Family-law customs protected as tradition (제9조) can conflict with individual dignity and equality of the sexes. | A9
+  precedent: 개인의 존엄과 양성의 평등 | Which rules of family law (family name, head of family, bars to marriage) are compatible with it.
+  precedent: 모성의 보호 | Whether it gives more than an aim for legislation.
+  precedent: 보건 | When the State's protection of health is clearly insufficient.
+
+article A37 UnenumeratedRightsAndLimitation
+  unit: A37.P1 | guarantee | holder=national
+  unit: A37.P2 | limitation | reservation=byStatute
+  reading: P1 | Freedoms and rights of nationals are not to be neglected because the Constitution does not list them.
+  reading: P2 | First clause (limitation, by statute): all freedoms and rights of nationals may be limited by statute, and only where necessary for national security, the keeping of order or the public welfare. Hand-written: Lawlean.Constitution.A37.P2.permitted.
+  reading: P2 | Second clause (prohibition): even then the essential content of a freedom or right may not be infringed.
+  assumption: UnlistedRightsAreEnforceable | 제37조제1항 lets courts recognise basic rights that the Constitution does not name, usually together with 제10조. | Constitutional Court practice. | The paragraph is a reminder for interpretation and creates no right.
+  assumption: NecessityMeansProportionality | "필요한 경우에 한하여" requires proportionality: a legitimate aim, a suitable means, the least restrictive means and a fair balance. | Constitutional Court practice (헌재 88헌가13, 89헌가95, case nos. unverified). | Necessity is a judgment of the legislature that a court checks only for plain unreasonableness.
+  assumption: ByStatuteIncludesDelegatedRules | "법률로써" is met by a statute and also by a lower rule made under a specific delegation in a statute, so long as the statute itself decides the essentials. | Read with 제75조 and 제95조; Constitutional Court practice (헌재 98헌바70, case no. unverified). Hand-written as Lawlean.Constitution.A37.P2.delegatedForm. | Only a statute itself can limit a right (Lawlean.Constitution.A37.P2.textForm).
+  assumption: EssentialContentIsSeparateLimit | "본질적인 내용" is a core that no limitation may touch, in addition to proportionality. | The wording "제한하는 경우에도"; Constitutional Court in the land transaction case (헌재 88헌가13, case no. unverified). | The core is whatever is left after proportionate limitation, so the clause adds nothing to proportionality (the line of 헌재 95헌바1, case no. unverified).
+  question: Are there rights that cannot be limited at all (the inner side of conscience and belief), although the text says "모든 자유와 권리"?
+  question: Do social rights and procedural rights fall under the same test as freedoms?
+  question: How do limits stated in the Constitution itself (제21조제4항, 제29조제2항, 제33조제2항) and emergency measures (제76조, 제77조제3항) relate to this clause?
+  candidate: tension | The bar on touching the essential content stands beside limitations that take a right away from a person altogether. Whether such a limitation can be squared with the second clause depends on the reading of "본질적인 내용".
+  candidate: drafting | "질서유지" and "공공복리" overlap; the text does not mark a line between the three purposes.
+  precedent: 필요한 경우 | Whether a given limitation is proportionate.
+  precedent: 본질적인 내용 | What the core of a given right is.
+  precedent: 공공복리 | Which aims count as public welfare.
+  precedent: 법률로써 | How specific a delegation to a decree must be when a right is limited.
+  precedent: 열거되지 아니한 | Which unnamed interests are recognised as rights.
+  formal:
+    /-- The two readings of "법률로써" (hand-written, reused); the first is the one chosen here. -/
+    def UnenumeratedRightsAndLimitation.formReadings : List Lawlean.Constitution.FormReading :=
+      [Lawlean.Constitution.A37.P2.delegatedForm, Lawlean.Constitution.A37.P2.textForm]
+
+article A38 DutyToPayTaxes
+  unit: A38 | personDuty | holder=national reservation=asStatuteProvides
+  reading: - | Every national has the duty to pay taxes as statute provides.
+  assumption: NoTaxWithoutStatute | Read with 제59조 the clause also protects: a tax may be levied only under a statute that sets who is liable, on what, at what rate and how, in clear terms. | 제38조 ("법률이 정하는 바에 의하여") and 제59조; Constitutional Court practice on legality of taxation. | The clause states a duty only; the protective side rests on 제59조 alone.
+  question: Foreigners and juristic persons are taxed by statute although the text names "모든 국민". Does their duty rest on this clause or on statute alone?
+  question: Do charges that are not taxes (levies, social insurance contributions) fall under the clause?
+  xref: 위임 | L001586.A1 | 국세기본법
+  precedent: 납세의 의무 | Whether a tax statute with backward effect, or one that taxes without regard to ability to pay, is compatible with the clause and with 제11조.
+
+article A39 DutyOfNationalDefence
+  unit: A39.P1 | personDuty | holder=national reservation=asStatuteProvides
+  unit: A39.P2 | protection | holder=person
+  reading: P1 | Every national has the duty of national defence as statute provides.
+  reading: P2 | No one suffers disadvantageous treatment because of having carried out the duty of military service.
+  assumption: DefenceDutyIsWiderThanMilitaryService | "국방의 의무" covers military service and also other duties for defence (reserve forces, civil defence, cooperation with military operations). | Constitutional Court practice; 제39조제2항 uses the narrower word "병역의무". | Only military service is meant.
+  assumption: DisadvantageMeansLegalDisadvantage | "불이익한 처우" is a legal disadvantage imposed because of the service; the factual or economic loss of the time served is not covered, and the paragraph gives no claim to a reward. | Constitutional Court practice (헌재 98헌마363, case no. unverified). | Factual and economic losses count, so the State must make them good.
+  question: May the statute put the duty of military service on men only (병역법 제3조), measured against 제11조제1항?
+  question: How do the duty and the freedom of conscience (제19조) fit together for a person who refuses to bear arms?
+  xref: 위임 | L001622.A3 | 병역법
+  candidate: drafting | 제39조제1항 names "모든 국민" and "국방의 의무"; 제39조제2항 names "누구든지" and "병역의무". The holder and the duty differ between the two paragraphs.
+  precedent: 국방의 의무 | Which burdens a statute may impose under it.
+  precedent: 불이익한 처우 | Whether a rule on pay, seniority, examinations or study that affects those who served is a disadvantage, or a permitted benefit.

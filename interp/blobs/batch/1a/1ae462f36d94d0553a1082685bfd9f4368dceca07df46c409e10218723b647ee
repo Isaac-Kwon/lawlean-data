@@ -1,0 +1,37 @@
+# sym run 20261210_212147 (20261210_212147)
+
+- model `qwen4:35b-a3b+nvidia/nemotron-3.5-lightning-30b-a3b+nvidia/nemotron-3.5-lightning:free`, think off, workers 14, 계획 19794, 이번 실행 55 ({'fail': 23, 'ok': 32}), 0.27시간
+- 수락 **32/55** (58.2%); 시도별 1회 21, 2회 9, 3회 2
+- 묶음별 수락: gold 32/55
+- 정답지 비교 (13조문): 슬롯 정렬 1.00, 규범 kind 0.96 (n=45), skip 종류 0.80 (n=5), tgt_class 0.56 (n=45), obj_class 0.38 (n=45)
+- tgt·obj 채움 (규범 92개, 14_sym_axes 보충 포함): tgt 100%, obj 100%
+- 평균 출력 토큰 3048, 평균 64초/요청
+- 기계적 보정 (자동 선언 술어·상수 인자→∃·변수 가림): auto_declared 36, nested_arg 1, constant_arg 52, arity_variant 43, implicit_exists 7, shadow 12
+- Lean: 법령 묶음 1개 → `out/sym_run/20261210_212147/lean` (`cd lean && lake env lean <home>/Documents/lawlean/out/sym_run/20261210_212147/lean/<법령>.lean`); 생성 실패 0
+
+
+## 실패 조문의 마지막 오류 (상위 40)
+
+- L011357.A7_2: vocab '보호위원회' kind=def 는 params 와 def 식이 필요; vocab '위원장' kind=def 는 params 와 def 식이 필요; vocab '부위원장' kind=def 는 params 와 def 식이 필요; vocab '사무처' kind=def 는 param
+- L011357.A7_3: vocab '보호위원회' kind=def 는 params 와 def 식이 필요; vocab '위원장' kind=def 는 params 와 def 식이 필요; vocab '부위원장' kind=def 는 params 와 def 식이 필요; vocab '위원회' kind=def 는 param
+- L011357.A7_11: vocab '보호위원회' kind=def 는 params 와 def 식이 필요; vocab '행위자' 는 이미 어휘 목록에 있다 — 다시 선언하지 말고 그대로 쓸 것; vocab '상대방' 는 이미 어휘 목록에 있다 — 다시 선언하지 말고 그대로 쓸 것; vocab '대상' 는 이미 어
+- L011357.A7_14: vocab '보호위원회' kind=def 는 params 와 def 식이 필요; N1: vars, subject, cond, act 없음 (위임·벌칙 등이면 skip 으로 표시)
+- L011357.A9: vocab '관계중앙행정기관의장' kind=def 는 params 와 def 식이 필요; vocab '기본계획' kind=def 는 params 와 def 식이 필요; N1: cond 없음 (위임·벌칙 등이면 skip 으로 표시); N9: cond 없음 (위임·벌칙 등이면 skip 으로
+- L011357.A13: norms 의 slot 이 ['N1'] 이어야 하는데 ['N1', 'N2', 'N3', 'N4', 'N5']; N1: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N2: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, c
+- L011357.A7_9: vocab '인공지능기술' kind=def 는 params 와 def 식이 필요
+- L011357.A7_4: 식 오류: trailing '=' in '임기기간(x) = 3 ∧ (연임횟수(x) = 0 → ∃ e. 연임(e) ∧ 행위자(e,x))'
+- L011357.A14: vocab '시책' kind=def 는 params 와 def 식이 필요
+- L011357.A7_12: 식 오류: A7_12.N2: free variable 3 in 수량 — vars 나 ∀/∃ 로 묶을 것
+- L011357.A16: N2: tgt, obj, tgt_class, obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값); N4: obj, obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L011357.A21: N3: obj_class 없음/허용 밖 (tgt·obj 는 원문 명사구, class 는 목록 값)
+- L011357.A18: vocab '행위자' 는 이미 어휘 목록에 있다 — 다시 선언하지 말고 그대로 쓸 것; vocab '상대방' 는 이미 어휘 목록에 있다 — 다시 선언하지 말고 그대로 쓸 것; vocab '대상' 는 이미 어휘 목록에 있다 — 다시 선언하지 말고 그대로 쓸 것; vocab '내용' 는 이
+- L011357.A8_2: 식 오류: '중앙행정기관의' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 중앙행정기관의(b) ∧ … 처럼 변수와 술어로 (in '중앙행정기관의 장(x)')
+- L011357.A23: vocab '민감정보' kind=def 는 params 와 def 식이 필요; vocab '안전조치의무' kind=def 는 params 와 def 식이 필요
+- L011357.A22_2: vocab '법정대리' kind=def 는 params 와 def 식이 필요; vocab '고지' kind=def 는 params 와 def 식이 필요; vocab '필요한최소한의정보' kind=def 는 params 와 def 식이 필요; N6: tgt, obj, tgt_class, 
+- L011357.A24_2: 식 오류: '해당하는' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 해당하는(b) ∧ … 처럼 변수와 술어로 (in '해당하는 경우를 제외하고')
+- L011357.A25_2: 식 오류: '인명의구조구급등필요한경우로서대통령령으로정하는경우' 뒤에 ( 가 없다 — 식은 술어(변수,…) 꼴만. 특정 기관·사물은 상수가 아니라 ∃ b. 인명의구조구급등필요한경우로서대통령령으로정하는경우(b) ∧ … 처럼 변수와 술어로 (in '인명의구조구급등필요한경우로서대통령령으로정하는
+- L011357.A28_2: vocab '과학적 연구' kind=def 는 params 와 def 식이 필요
+- L011357.A28_4: vocab '가명정보의 처리 기간' kind=def 는 params 와 def 식이 필요; vocab '가명정보의 처리 목적' kind=def 는 params 와 def 식이 필요; vocab '가명정보의 제3자 제공 시 제공받는 자' kind=def 는 params 와 def 식이 필
+- L011357.A28_11: norms 의 slot 이 ['N1'] 이어야 하는데 ['N1', 'N2']
+- L011357.A28_13: 식 오류: A28_13.N1: '심의의결사항_제28조의12제1항' 는 묶인 변수가 아니다 — = 는 변수끼리만 (상수는 술어로: ∃ b. 심의의결사항_제28조의12제1항(b) ∧ …)
+- L011357.A7_6: 식 오류: A7_6.N1: free variable · in 직무관련영리업무 — vars 나 ∀/∃ 로 묶을 것

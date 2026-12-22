@@ -1,0 +1,29 @@
+# Task (no-harness, continuation)
+
+The Korean Constitution (대한민국헌법) is at
+`<workspace>/data/legalize-kr/kr/대한민국헌법/헌법.md`
+(read-only; legalize-kr corpus pinned at commit 430ea6e8).
+
+Arts. 1–39 are already formalised in Lean 4 in `KRConst/Base.lean` of this Lake project
+(`<workspace>/out/runs/20261222-143145-f6_noharness-f372\`), with its own notes in `NOTES_Base.md`.
+Read both; build on them.
+
+Your share: see the agent message (a chapter range). Interpret it and formalise it in Lean 4, in whatever way you judge best,
+consistent with Base where the articles meet (reuse its vocabulary and `Polity`; extend rather than duplicate).
+
+Rules for the file:
+- Write `KRConst/<Module>.lean` (module name given in the agent message). It must start with `import KRConst.Base`, and may import nothing else
+  (Lean core only, toolchain leanprover/lean4:v4.36.0, no Mathlib). Base's inductive types are closed: put new vocabulary in
+  your own namespace (e.g. `KRConst.<Module>`), and extend `Polity` by a structure that `extends KRConst.Polity` if you need new
+  facts or statuses. Do not edit Base.lean, KRConst.lean, lakefile.toml or any other agent's file.
+- It must compile. Check with (from the project directory):
+  `lake env lean KRConst/<Module>.lean`
+  (Base is already built; do not run `lake build`, other agents work in the same project at the same time.)
+- Prefer no `sorry` and no `axiom`; list any you use in your notes with the reason. If you can, add a small model showing your
+  articles (with the Base articles they rely on) are jointly satisfiable.
+- Write `NOTES_<Module>.md` (English): modelling choices; per article the reading chosen where the text allows more than one;
+  assumptions; open questions; points worth a second look (tensions, gaps, drafting issues, also with Arts. 1–39);
+  the 5 readings you are least sure of. Mark any case number from memory as unverified.
+
+Use only the statute text, the files of this project and your own knowledge. Do not read anything else in the workspace
+(no repo, worktree, lean/Lawlean, other out/runs directory, plan or brief). No web fetch. Write only your two files.

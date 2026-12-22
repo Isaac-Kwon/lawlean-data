@@ -1,0 +1,141 @@
+{
+ "schema": "lawlean.run/v1",
+ "run_id": "20261222-174000-terms_apply-d136",
+ "stage": {
+  "id": "terms_apply",
+  "version": 1
+ },
+ "origin": "executed",
+ "status": "succeeded",
+ "created_at": "2026-12-22T17:40:00+09:00",
+ "inputs": [
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "terms.tsv",
+   "sha256": "7b641a85107e646021835046a234024133b5c349550f230e08a57b3f70cc86f2",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "relations.jsonl",
+   "sha256": "900f05e41340f3e11235412e0de90bf6d90fe4e268f621ca65f2f9f26a0ee959",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "anchors.tsv",
+   "sha256": "10bb3fe29878ded4d5ad06515640cf244d6addd0b921a88a747420435ac85e51",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "families.tsv",
+   "sha256": "1e84abeb788759d3f7d281cd4d251266fc5febfc07a3b6f074c8d60fa597bee6",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "treaty_units.tsv",
+   "sha256": "6139505673a060acc50976282f0405b4f38f1cce79e61b50b5f5ec250e17e4cc",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "policy.json",
+   "sha256": "a93d8cb8adf42b04034f6c24f79c77bd5920db9aa9f0e9eac8289cc011231843",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-173952-terms_build-34f6",
+   "file": "check.json",
+   "sha256": "b5eb668a836c96f8f41732aea93c695d51cd847901d6951c4872146268db43eb",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-153656-holders-6122",
+   "file": "candidates.tsv",
+   "sha256": "b34978dbfbb3ed68d3b25ccf805eddadfc8c1bc283ffe02eb03503a122f04d0d",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261222-153656-holders-6122",
+   "file": "low_priority.tsv",
+   "sha256": "b4c39d45b61693de1271c31396ee59ad6411cec0c7759e1d782e7855699ac637",
+   "artifact": "terms"
+  }
+ ],
+ "corpus": {
+  "lock_sha256": "b763725ac1c1446b7c6b1cdfc06644d1e05ed3855a86fabe164598a160fac218",
+  "pins": [
+   {
+    "name": "legalize-kr",
+    "commit": "430ea6e88c58155121b8e0ea48b900a0a425aac3"
+   }
+  ]
+ },
+ "params": {
+  "terms_run": "20261222-173952-terms_build-34f6",
+  "holders_run": "20261222-153656-holders-6122"
+ },
+ "code": {
+  "repo": "lawlean",
+  "commit": "e085b067ec24f3a8781c203823f57c395ece3c00",
+  "dirty": true
+ },
+ "model": null,
+ "outputs": [
+  {
+   "path": "candidates.tsv",
+   "artifact": "survey",
+   "sha256": "268467396efa2867fc3ccd2e8007aa16b68eeebf703245f9faf108814f6274a8",
+   "bytes": 45477,
+   "rows": 63
+  },
+  {
+   "path": "low_priority.tsv",
+   "artifact": "survey",
+   "sha256": "744c77fb0933f60f900de50c24d245daf64b9ee0a62d35f227421e33f48e5696",
+   "bytes": 385238,
+   "rows": 475
+  },
+  {
+   "path": "worklist.tsv",
+   "artifact": "terms",
+   "sha256": "075ee16e36a2c119fb7dfdabdc3bcc48b78fbd3ed4996126f120dcda49f0631f",
+   "bytes": 1452,
+   "rows": 16
+  },
+  {
+   "path": "effect_counts.json",
+   "artifact": "terms",
+   "sha256": "86220a69d6e667ee7e82089f941b45050a8c496214063e82d490ab04707d2e4c",
+   "bytes": 1829
+  },
+  {
+   "path": "README.md",
+   "artifact": "doc",
+   "sha256": "eba0977f033277268acdfc4673ff03a118adc0c9d69ec156a3456b809e01318a",
+   "bytes": 1639
+  }
+ ],
+ "parent_runs": [
+  "20261222-153656-holders-6122",
+  "20261222-173952-terms_build-34f6"
+ ],
+ "started_at": "2026-12-22T17:40:00+09:00",
+ "counts": {
+  "unit": "row",
+  "total": 63
+ },
+ "note": "{\"outcomes\": {\"explained_by_relation/statutory\": 10, \"explained_inferred_provisional/inferred\": 47, \"no_relation\": 2, \"open_relation/disputed\": 3, \"open_relation/unknown\": 1}}",
+ "ended_at": "2026-12-22T17:40:00+09:00"
+}

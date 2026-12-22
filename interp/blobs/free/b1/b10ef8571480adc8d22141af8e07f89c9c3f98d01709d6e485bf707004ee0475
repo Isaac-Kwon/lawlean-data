@@ -1,0 +1,248 @@
+{
+  "stage": "f6_noharness",
+  "purpose": "Baseline for F6.7: Fable interprets 헌법 제1-39조 into Lean 4 with no lawlean harness (no brief, IR, vocabulary, generator, Lawlean library), only the pinned statute text and a short task. Compare with runs f6-interpret-1579 / -6f69.",
+  "requested_by": "owner 2026-12-22",
+  "model": "claude-fable-5-2 (Claude Code subagent)",
+  "inputs": [
+    {
+      "path": "data/legalize-kr/kr/대한민국헌법/헌법.md",
+      "corpus": "legalize-kr",
+      "pin": "430ea6e8",
+      "sha256": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb"
+    }
+  ],
+  "lean_toolchain": "leanprover/lean4:v4.36.0 (core only, no imports beyond Lean core)",
+  "prompt": "prompt.md",
+  "outputs": [
+    "Constitution.lean",
+    "NOTES.md"
+  ],
+  "status": "complete",
+  "check": {
+    "compile": "lake env lean, exit 0 (orchestrator re-ran)",
+    "sorry": 0,
+    "axiom": 0,
+    "print_axioms": "propext only"
+  },
+  "lineage": {
+    "schema": "lawlean.nh_lineage/v1",
+    "recorded_at": "2026-12-22T14:44:24",
+    "recorded_by": {
+      "tool": "scripts/codes_free.py record",
+      "code_commit": "8177d9e228aebe26d70d1401959cbad99b5beb02"
+    },
+    "model": "claude-fable-5-2 (Claude Code subagent)",
+    "prompt": {
+      "file": "prompt.md",
+      "sha256": "1215441482899008d2e3bfbd9156706becaf20874c1ce8c0ec4108a48fdfe339",
+      "bytes": 1496
+    },
+    "inputs": [
+      {
+        "path": "data/legalize-kr/kr/대한민국헌법/헌법.md",
+        "corpus": "legalize-kr",
+        "pin": "430ea6e8",
+        "sha256_manifest": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb",
+        "sha256_actual": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb",
+        "verified": true
+      }
+    ],
+    "outputs": [
+      {
+        "file": "Constitution.lean",
+        "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114",
+        "bytes": 92271
+      },
+      {
+        "file": "NOTES.md",
+        "sha256": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe",
+        "bytes": 20616
+      }
+    ],
+    "lean_toolchain": {
+      "declared": "leanprover/lean4:v4.36.0 (core only, no imports beyond Lean core)",
+      "lake_project": "leanprover/lean4:v4.36.0",
+      "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+    },
+    "compile": {
+      "files": 1,
+      "compiled_ok": 1,
+      "relations": 11,
+      "relations_by_kind": {
+        "implies_chosen": 5,
+        "follows_from": 3,
+        "naive_collapses": 1,
+        "naive_fails": 1,
+        "satisfiable": 1
+      },
+      "flags": []
+    },
+    "counts": {
+      "theorems": 49,
+      "defs": 33,
+      "structures": 5,
+      "inductives": 15,
+      "opaque": 0,
+      "axioms": 0,
+      "sorry": 0,
+      "lines": 1651,
+      "files": 1,
+      "satisfiable_theorem": true
+    },
+    "satisfiable": {
+      "present": true,
+      "theorems": [
+        "Constitution.lean:KRConst.satisfiable"
+      ],
+      "consistency": "checked"
+    },
+    "axioms": {
+      "per_theorem": {
+        "KRConst.Reading.art12_3_strict_implies_chosen": [
+          "propext"
+        ],
+        "KRConst.Reading.art16_with_proviso_follows_from_art12_3": [
+          "propext"
+        ],
+        "KRConst.state_owes_every_task": [
+          "propext"
+        ],
+        "KRConst.every_matter_by_statute": [
+          "propext"
+        ],
+        "KRConst.every_institution_guaranteed": [
+          "propext"
+        ],
+        "KRConst.task_counts": [
+          "propext"
+        ],
+        "KRConst.citizen_holds_core_rights": [
+          "propext"
+        ],
+        "KRConst.citizen_duties": [
+          "propext"
+        ],
+        "KRConst.state_must_secure_bodily_liberty": [
+          "propext"
+        ],
+        "KRConst.torture_never_conforms": [
+          "propext"
+        ],
+        "KRConst.arrest_needs_statute_in_force": [
+          "propext"
+        ],
+        "KRConst.warrantless_arrest_minor_offence": [
+          "propext"
+        ],
+        "KRConst.warrantless_arrest_without_risk": [
+          "propext"
+        ],
+        "KRConst.arrest_checklist": [
+          "propext"
+        ],
+        "KRConst.confession_alone_cannot_convict": [
+          "propext"
+        ],
+        "KRConst.involuntary_confession_cannot_punish": [
+          "propext"
+        ],
+        "KRConst.retroactive_prosecution": [
+          "propext"
+        ],
+        "KRConst.no_double_punishment": [
+          "propext"
+        ],
+        "KRConst.no_guilt_by_kinship": [
+          "propext"
+        ],
+        "KRConst.censorship_never_justified": [
+          "propext"
+        ],
+        "KRConst.restriction_needs_statute": [
+          "propext"
+        ],
+        "KRConst.restriction_needs_aim": [
+          "propext"
+        ],
+        "KRConst.essence_is_untouchable": [
+          "propext"
+        ],
+        "KRConst.dissolution_needs_constitutional_court": [
+          "propext"
+        ],
+        "KRConst.loyal_party_cannot_be_dissolved": [
+          "propext"
+        ],
+        "KRConst.expropriation_needs_just_compensation": [
+          "propext"
+        ],
+        "KRConst.civilian_outside_military_court": [
+          "propext"
+        ],
+        "KRConst.soldier_has_no_state_compensation": [
+          "propext"
+        ],
+        "KRConst.off_duty_harm_is_compensable": [
+          "propext"
+        ],
+        "KRConst.unnamed_official_has_no_labour_rights": [
+          "propext"
+        ],
+        "KRConst.ordinary_worker_holds_labour_rights": [
+          "propext"
+        ],
+        "KRConst.dwelling_search_needs_warrant": [
+          "propext"
+        ],
+        "KRConst.Toy.byStatute": [
+          "propext"
+        ],
+        "KRConst.Toy.guaranteed": [
+          "propext"
+        ],
+        "KRConst.Toy.forbidden": [
+          "propext"
+        ],
+        "KRConst.Toy.general": [
+          "propext"
+        ],
+        "KRConst.Toy.rights": [
+          "propext"
+        ],
+        "KRConst.Toy.constitution": [
+          "propext"
+        ],
+        "KRConst.Toy.bridges": [
+          "propext"
+        ],
+        "KRConst.Toy.naive_art29_fails": [
+          "propext"
+        ],
+        "KRConst.satisfiable": [
+          "propext"
+        ],
+        "KRConst.Reading.art16_literal_implies_chosen": [],
+        "KRConst.Reading.art11_1_absolute_implies_chosen_on_listed": [],
+        "KRConst.Reading.art11_1_absolute_bars_sex_based_protection": [],
+        "KRConst.Reading.art32_6_wide_implies_chosen": [],
+        "KRConst.Reading.art34_5_wide_implies_chosen": [],
+        "KRConst.art37_1_follows_from_art37_2": [],
+        "KRConst.art32_4_second_half_follows_from_art11_1": [],
+        "KRConst.naive_art29_collapses": []
+      },
+      "summary": {
+        "theorems": 49,
+        "without_axioms": 8,
+        "axiom_use": {
+          "propext": 41
+        },
+        "union": [
+          "propext"
+        ],
+        "uses_sorryAx": false
+      },
+      "unresolved": [],
+      "run_errors": []
+    }
+  }
+}

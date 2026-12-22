@@ -1,0 +1,105 @@
+# Gold (Fable, blind) vs rule-built tax chain
+
+Review candidates for either side, not errors. Script: scratchpad txg-compare/compare.py, sha256 `33474910e80063a3d5e4752563392694cec52ad031b2d58e34cf8814cf284da0`. Full detail in compare.json.
+
+## 1. Node mapping
+- Gold rows 68 (30 listed + 38 added); tool nodes 64.
+- Mapped 30 (all by identical id; 0 by Korean name only). These are exactly the 30 listed quantities.
+- Unmapped gold (38): all the "added" rows (total_salary, earned_income_deduction, total_pension_amount, pension_income_deduction, dividend_gross_up, business_loss, carried_forward_loss, personal_deductions, the individual credits, transfer_* etc.). The tool has no node for them.
+- Unmapped tool (34): all `term:소득세법:*` nodes outside the 6 listed terms (e.g. 추가납부세액, 과세기준금액, 표준세액공제, 가업상속공제, 적용세율). Gold has no row for them.
+- Consequence: "all mapped quantities" equals the 30 listed, so the two edge scores below are identical. 109 of 157 gold edges touch an unmapped node and cannot be matched.
+
+## 2. defined_at agreement (30 mapped, article level: law + article, paragraph ignored because tool anchors are mostly headings)
+- exact 3, overlap 18, disjoint 3, tool empty 6, gold empty 0.
+- Law-level only (법 articles): exact 8, overlap 13, disjoint 1, empty 8.
+- Disjoint: interim_prepayment (gold 법 제65/68/86 vs tool 령 제123/124), withholding_tax (gold 법 제127/129/130/148 vs tool 규칙/령/법 제128), 간접투자외국법인세액 (gold 법 제57조의2 vs tool 령/규칙 only).
+- Tool empty (no defined_at): aggregate_determined_tax, aggregate_total_determined_tax, ad_hoc_assessed_tax, prepaid_tax, tax_payable, local_income_tax. Gold defines the first two at 법 제15조제2호/제3호.
+
+## 3. Edges (input -> quantity)
+Counted tool kind: `operation` edges that have a non-null result, operand -> result, self loops dropped (61 distinct pairs). Reference, delegation and overlay edges not counted; 236 operation edges with no result are not counted either. Gold: any gold node id found in the `inputs` column (157 pairs). Both restricted to pairs with both ends mapped (gold 48, tool 43, true positives 14).
+
+| scope | precision | recall | F1 |
+|---|---|---|---|
+| 30 listed | 0.326 | 0.292 | 0.308 |
+| all mapped (same 30) | 0.326 | 0.292 | 0.308 |
+| listed, tool without weak-alias operands | 0.317 | 0.271 | 0.292 |
+
+Patterns: (a) the tool takes the six income amounts as operands of 종합소득과세표준 (법 제14조제2항 unit) and never emits the aggregate_income_amount step that gold has. (b) Tool operand lists are unit-wide, so credits/expenses/incomes attach to aggregate_computed_tax, penalty_tax, etc. when they merely occur in the same sentence. (c) Tool has no result edges into prepaid_tax, tax_payable, tax_credits, tax_reductions, withholding_tax, which gold builds from 법 제76조제3항 and 제15조.
+
+### False positives (tool edge, not in gold; 29 total, first 40, most supporting units first)
+- necessary_expenses -> aggregate_computed_tax  (tool units: L001565.A59_4.P4, L001565.A59_4.P8, L001565.A69.P3)
+- tax_credits -> aggregate_computed_tax  (tool units: L001565.A59_4.P4, L001565.A59_4.P8, L001565.A61.P2)
+- aggregate_taxable_income -> dividend_income_amount  (tool units: L007507.A13.P3, L007507.A14.P3)
+- term:소득세법:간접투자외국법인세액 -> term:소득세법:원천징수세율  (tool units: L003956.A189_2.P2, L003956.A189_2.P3)
+- business_income_amount -> aggregate_computed_tax  (tool units: L001565.A59_4.P4, L001565.A59_4.P8)
+- other_income_amount -> aggregate_determined_tax  (tool units: L001565.A64_3)
+- withholding_tax -> term:소득세법:원천징수세율  (tool units: L003956.A187_3.P2)
+- aggregate_taxable_income -> aggregate_determined_tax  (tool units: L001565.A64_3)
+- aggregate_computed_tax -> penalty_tax  (tool units: L001565.A81_5)
+- term:소득세법:실지거래가액 -> necessary_expenses  (tool units: L001565.A97.P2.I1)
+- interest_income_amount -> aggregate_taxable_income  (tool units: L001565.A14.P2)
+- earned_income_amount -> aggregate_taxable_income  (tool units: L001565.A14.P2)
+- pension_income_amount -> aggregate_taxable_income  (tool units: L001565.A14.P2)
+- aggregate_income_amount -> aggregate_computed_tax  (tool units: L001565.A64.P1)
+- aggregate_income_amount -> penalty_tax  (tool units: L001565.A81_5)
+- term:소득세법:양도가액 -> necessary_expenses  (tool units: L001565.A118_4.P1)
+- term:소득세법:원천징수세율 -> aggregate_computed_tax  (tool units: L001565.A61.P2)
+- other_income_amount -> aggregate_taxable_income  (tool units: L001565.A14.P2)
+- tax_reductions -> term:소득세법:공제한도금액  (tool units: L001565.A57.P1)
+- necessary_expenses -> aggregate_income_amount  (tool units: L003956.A118_7.P4)
+- tax_credits -> penalty_tax  (tool units: L001565.A128_2)
+- tax_reductions -> aggregate_computed_tax  (tool units: L001565.A104.P5)
+- tax_credits -> aggregate_income_amount  (tool units: L003956.A118_7.P4)
+- aggregate_determined_tax -> penalty_tax  (tool units: L001565.A81_5)
+- aggregate_income_amount -> business_income_amount  (tool units: L001565.A64_2.P2)
+- gross_receipts -> term:소득세법:양도가액  (tool units: L001565.A92.P2.I1)
+- dividend_income_amount -> aggregate_taxable_income  (tool units: L001565.A14.P2)
+- necessary_expenses -> term:소득세법:양도가액  (tool units: L001565.A92.P2.I1)
+- business_income_amount -> aggregate_taxable_income  (tool units: L001565.A14.P2)
+
+### False negatives (gold edge, not in tool; 34 total, first 40)
+- basic_rate_schedule -> ad_hoc_assessed_tax
+- gross_receipts -> ad_hoc_assessed_tax
+- necessary_expenses -> ad_hoc_assessed_tax
+- tax_reductions -> aggregate_determined_tax
+- business_income_amount -> aggregate_income_amount
+- dividend_income_amount -> aggregate_income_amount
+- earned_income_amount -> aggregate_income_amount
+- interest_income_amount -> aggregate_income_amount
+- other_income_amount -> aggregate_income_amount
+- pension_income_amount -> aggregate_income_amount
+- gross_receipts -> dividend_income_amount
+- gross_receipts -> interest_income_amount
+- aggregate_taxable_income -> local_income_tax
+- gross_receipts -> necessary_expenses
+- gross_receipts -> penalty_tax
+- ad_hoc_assessed_tax -> prepaid_tax
+- interim_prepayment -> prepaid_tax
+- withholding_tax -> prepaid_tax
+- aggregate_computed_tax -> tax_credits
+- aggregate_determined_tax -> tax_payable
+- aggregate_total_determined_tax -> tax_payable
+- penalty_tax -> tax_payable
+- prepaid_tax -> tax_payable
+- aggregate_computed_tax -> tax_reductions
+- aggregate_income_amount -> tax_reductions
+- business_income_amount -> tax_reductions
+- earned_income_amount -> tax_reductions
+- term:소득세법:실지거래가액 -> term:소득세법:양도가액
+- term:소득세법:양도가액 -> term:소득세법:양도소득과세표준
+- basic_rate_schedule -> term:소득세법:원천징수세율
+- basic_rate_schedule -> withholding_tax
+- gross_receipts -> withholding_tax
+- term:소득세법:간접투자외국법인세액 -> withholding_tax
+- term:소득세법:원천징수세율 -> withholding_tax
+
+## 4. Operation, delegated_to, overlays (30 mapped)
+- Operation family (gold text keywords vs tool operation kinds of edges resulting in the node): exact 3, overlap 11, disjoint 5, tool has no operation for the node 11. Disjoint: aggregate_income_amount (gold sum; tool cap), 양도가액, 원천징수세율 (gold table/rate; tool formula/divide/sum), 실지거래가액, 간접투자외국법인세액 (gold "other"). The gold keyword classifier is crude.
+- delegated_to (lower-rule articles; tool = delegation edges from the node's 법 defining articles): overlap 3 (gross_receipts, necessary_expenses, dividend_income_amount), disjoint 3 (tax_credits, penalty_tax, 양도가액), tool none while gold has some 17, both none 7, exact 0. Tool delegation targets are paragraph-matched and from heading anchors only, so they are partial.
+- Overlays: gold has an overlay entry for 25 of 30 nodes, tool has overlay edges for 4: both 4, gold only 21, tool only 0, neither 5. Gold mentions 조세특례제한법 for 14 nodes; tool has 조세특례제한법 overlay edges for 2 (both 2). Gold overlays also name 비과세 and other laws, which the tool does not model.
+
+## 5. Tool checks vs gold
+- dangling_quantity (3): aggregate_determined_tax, aggregate_total_determined_tax, tax_payable. Gold defines the first two at 법 제15조제2호/제3호 (so the tool's "no definition" is a heading/phrase-matching gap). For tax_payable gold says 법 제76조제1항, 제3항 and the phrase itself only at 법 제77조/령 제140조, plus an open reading on 가산세 (notes, uncertainty 2). Candidate stands in part.
+- delegated_but_missing (6): 법 제12조 제3호 (two 대통령령 phrases): gold has earned_income_amount delegations from 법 제12조 (tool miss may be citation form). 법 제97조제2항 (x2): gold lists transfer_necessary_expenses delegation (note-level in tool). 법 제57조의2제2항제2호 and 법 제126조제1항제2호: gold has no matching row (the first is only partly covered by 간접투자외국법인세액 delegated_to).
+- cycle (2): aggregate_taxable_income <-> dividend_income_amount; necessary_expenses <-> 양도가액. Gold has neither pair as edges in either direction (acyclic). Evidence units of the first: 법 제14조제2항, 규칙 제13조제3항, 제14조제3항; of the second: 법 제92조제2항제1호, 제118조의4제1항. Both look like co-occurrence in one unit rather than a computation loop.
+- conflicting_definitions (14): mostly `대통령령으로 정하는 ...` / `재정경제부령으로 정하는 ...` phrases (not quantities). Only 추가납부세액 and 과세기준금액 are tool nodes; gold has no 추가납부세액 row and mentions 과세기준금액 only inside notes (종합과세기준금액, 법 제20조의3). No gold counterpart to judge.

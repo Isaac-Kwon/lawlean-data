@@ -1,0 +1,222 @@
+# Task: interpret 헌법 (L001444), chunk constitution-002, articles A10..A39 (30 live articles)
+
+Write the interpretation IR to `<workspace>/out/runs/20261222-133854-f6-interpret-6f69/ir/constitution-002.codes` (create the file, UTF-8, LF line ends). It starts with
+```
+code 헌법
+chunk constitution-002
+```
+No article of this chunk is deleted.
+No article of this chunk starts later than the pin.
+Hand-written Lean already holds the source text of 76 units of this chunk (the build reuses them; write your `unit:` lines as usual).
+
+## IR syntax
+A statement starts at column 0. Its attributes follow on lines indented by exactly two spaces, as `  key: value`. A line indented
+deeper continues the previous value. `#` at the start of a line (after indentation) is a comment. Fields of one attribute
+are separated by ` | `.
+
+```
+word <Korean term> <EnglishName> "short gloss"            # a vocabulary entry the registry lacks
+word <Korean term> reuse <Lean.Name> "short gloss"         # only for a word that already exists in hand-written Lean
+
+article <id> <EnglishDeclarationName>                      # one per live 조; id as in the unit list (A12, A12_2)
+  unit: <unit id> | <form> [| holder=<class> reservation=<kind>]
+  reading: <P1 | P1.I2 | -> | the chosen reading in one or two plain English sentences
+  assumption: <Name> | <the claim, one sentence> | <its basis, plain words> [| <the alternative reading>]
+  question: <a point the text leaves open>
+  xref: <준용|예외|특칙|위임|대항> | <target unit id> [| note]
+  candidate: <tension|gap|drafting|other> | <what you see and why it merits a second look> [| related unit ids]
+  precedent: <open-texture word> | <what a court decision would settle>
+  formal: <optional Lean lines, see below>
+```
+
+Rules the build checks:
+1. Every unit with text (article, 항, 호, 목) of an article needs one `unit:` line (ids without the `L...` prefix: `A3`, `A3.P1`, `A3.P1.I2`, `A3.P1.I2.S1`). A unit without text of its own (a 조 heading above its 항) may be left out.
+2. `form` is one of: declaration, right, protection, stateDuty, endeavour, personDuty, guarantee, prohibition, delegation, effect, limitation, power, obligation, permission, definition, deeming, presumption, procedure, sanction, constitutive, container. It is the surface form read off the wording (a 의무 "하여야 한다" is obligation or stateDuty; "…할 수 있다" is permission or power; "…란 …를 말한다" is definition). `holder` (the subject the text itself names, for rights, protections and personal duties) is one of: legalSubject, person, juristicPerson, national, foreigner, overseasNational, nonMilitaryNational, publicOfficial, soldier, militaryCivilian, policeOfficer, worker, publicOfficialWorker, defenseIndustryWorker, criminalSuspect, criminalDefendant, crimeVictim, arrestee, publicAuthority, state, localGovernment, publicBody. `reservation` is `asStatuteProvides` ("법률이 정하는 바에 의하여"), `byStatute` ("법률로 정한다") or `none`.
+3. Every article needs at least one `reading:`. The part is the 항/호/목 the reading is about (`P2`, `P1.I3`), or `-` for the whole 조. Write one reading per statement that carries meaning; do not summarise a 조 in one line when its 항 say different things.
+4. `assumption:` names (UpperCamelCase English, one per contested point) become Lean names, so they must be unique inside the article.
+5. `xref:` targets must exist. Use a full id (`L001706.A750`) for another code, a short id for this code. Targets in a later part of this code are allowed; the build marks them pending.
+6. Article names after `article <id>` are UpperCamelCase English (for example `Sovereignty`, `PrivateAutonomy`), unique in the code, and are not romanisations.
+7. `formal:` is optional. Use it only where the text supports a precise structure and where `Lawlean.Foundation` has the building block (`Period`, `Quorum`, `Effect`, `Scope`, `Anchor`, `Subject`; read `lean/Lawlean/Foundation/*.lean` first if you use it). It is plain Lean 4 inside `namespace Lawlean.Codes.<Code>`, opened with `Lawlean Lawlean.Foundation Lawlean.Codes`; it must not contain `sorry`, `axiom`, `import`, `namespace`, `end`, `set_option`, or Korean identifiers. Vocabulary words are opaque predicates `Pred`. If unsure, leave `formal:` out: the record and the readings are the result.
+
+## Vocabulary registry (one meaning per word; use these identifiers, add only what is missing)
+```
+[헌법]
+공무원 = reuse Lawlean.Base.«공무원»  (a public official)
+국가 = reuse Lawlean.Base.«국가»  (the State)
+국가안전보장 = NationalSecurity  (the security of the State (제5조제2항, 제37조제2항); open texture)
+국군 = ArmedForces  (the armed forces of the Republic of Korea)
+국내법 = DomesticLaw  (the law of the Republic of Korea, as opposed to international law)
+국민 = reuse Lawlean.Base.«국민»  (a person holding the nationality of the Republic of Korea)
+국민전체에대한봉사자 = ServantOfTheWholePeople  (what 제7조제1항 calls a public official)
+국제평화 = InternationalPeace  (peace among states)
+민족문화 = NationalCulture  (the culture of the nation; open texture)
+민주공화국 = DemocraticRepublic  (the form of State named in 제1조제1항; its content is not defined in the text)
+민주적기본질서 = DemocraticBasicOrder  (the order a party may not go against (제8조제4항); open texture)
+법률 = reuse Lawlean.Base.«법률»  (a statute passed by the National Assembly)
+복수정당제 = MultiPartySystem  (a system with more than one party)
+부속도서 = AttachedIslands  (the islands that belong to the peninsula; the text has no list)
+영토 = Territory  (the land area of the State (제3조))
+외국인 = reuse Lawlean.Base.«외국인»  (a person who is not a national)
+일반적으로승인된국제법규 = GenerallyRecognizedInternationalLaw  (rules of international law that are generally recognised; open texture)
+자유민주적기본질서 = FreeDemocraticBasicOrder  (the basic order on which unification policy must rest (제4조, 전문); open texture)
+재외국민 = reuse Lawlean.Foundation.«재외국민»  (a national who is abroad)
+전통문화 = TraditionalCulture  (culture handed down from the past; open texture)
+정당 = reuse Lawlean.Base.«정당»  (a political party)
+정부 = reuse Lawlean.Base.«정부»  (the Government (the Executive))
+정치적의사형성 = PoliticalWillFormation  (the forming of the political will of the nationals, in which parties take part)
+정치적중립성 = PoliticalNeutrality  (staying out of party politics (제5조제2항, 제7조제2항, 제31조제4항); open texture)
+조약 = reuse Lawlean.Base.«조약»  (a treaty)
+주권(主權) = Sovereignty  (the supreme power of the State, which 제1조제2항 places with the nationals)
+침략적전쟁 = WarOfAggression  (a war of aggression, which 제5조제1항 renounces; open texture)
+통일 = Unification  (unification of the divided country (제4조))
+한반도 = KoreanPeninsula  (the Korean Peninsula)
+헌법재판소 = reuse Lawlean.Base.«헌법재판소»  (the Constitutional Court)
+```
+
+## Check your file
+After writing, run once (it reads only, writes nothing) and fix what it reports:
+```
+py scripts/codes_build.py check --code 헌법 --ir-file <workspace>/out/runs/20261222-133854-f6-interpret-6f69/ir/constitution-002.codes --chunk constitution-002 --articles A10..A39 --units-dir <workspace>/out/runs/20261222-130211-codes_units-29e6 --no-tui
+```
+Reported items are build rules, not legal findings. When the check is clean, stop.
+
+## The units of this chunk
+Format: `<unit id> | <text>`. Indentation shows 항, 호, 목. `<DELETED>` marks a deleted unit, `<future:...>` one whose text starts later.
+
+```
+## A10  제10조   [제2장 국민의 권리와 의무]
+A10 | 모든 국민은 인간으로서의 존엄과 가치를 가지며, 행복을 추구할 권리를 가진다. 국가는 개인이 가지는 불가침의 기본적 인권을 확인하고 이를 보장할 의무를 진다.
+
+## A11  제11조   [제2장 국민의 권리와 의무]
+  A11.P1 | 모든 국민은 법 앞에 평등하다. 누구든지 성별ㆍ종교 또는 사회적 신분에 의하여 정치적ㆍ경제적ㆍ사회적ㆍ문화적 생활의 모든 영역에 있어서 차별을 받지 아니한다.
+  A11.P2 | 사회적 특수계급의 제도는 인정되지 아니하며, 어떠한 형태로도 이를 창설할 수 없다.
+  A11.P3 | 훈장등의 영전은 이를 받은 자에게만 효력이 있고, 어떠한 특권도 이에 따르지 아니한다.
+
+## A12  제12조   [제2장 국민의 권리와 의무]
+  A12.P1 | 모든 국민은 신체의 자유를 가진다. 누구든지 법률에 의하지 아니하고는 체포ㆍ구속ㆍ압수ㆍ수색 또는 심문을 받지 아니하며, 법률과 적법한 절차에 의하지 아니하고는 처벌ㆍ보안처분 또는 강제노역을 받지 아니한다.
+  A12.P2 | 모든 국민은 고문을 받지 아니하며, 형사상 자기에게 불리한 진술을 강요당하지 아니한다.
+  A12.P3 | 체포ㆍ구속ㆍ압수 또는 수색을 할 때에는 적법한 절차에 따라 검사의 신청에 의하여 법관이 발부한 영장을 제시하여야 한다. 다만, 현행범인인 경우와 장기 3년 이상의 형에 해당하는 죄를 범하고 도피 또는 증거인멸의 염려가 있을 때에는 사후에 영장을 청구할 수 있다.
+  A12.P4 | 누구든지 체포 또는 구속을 당한 때에는 즉시 변호인의 조력을 받을 권리를 가진다. 다만, 형사피고인이 스스로 변호인을 구할 수 없을 때에는 법률이 정하는 바에 의하여 국가가 변호인을 붙인다.
+  A12.P5 | 누구든지 체포 또는 구속의 이유와 변호인의 조력을 받을 권리가 있음을 고지받지 아니하고는 체포 또는 구속을 당하지 아니한다. 체포 또는 구속을 당한 자의 가족등 법률이 정하는 자에게는 그 이유와 일시ㆍ장소가 지체없이 통지되어야 한다.
+  A12.P6 | 누구든지 체포 또는 구속을 당한 때에는 적부의 심사를 법원에 청구할 권리를 가진다.
+  A12.P7 | 피고인의 자백이 고문ㆍ폭행ㆍ협박ㆍ구속의 부당한 장기화 또는 기망 기타의 방법에 의하여 자의로 진술된 것이 아니라고 인정될 때 또는 정식재판에 있어서 피고인의 자백이 그에게 불리한 유일한 증거일 때에는 이를 유죄의 증거로 삼거나 이를 이유로 처벌할 수 없다.
+
+## A13  제13조   [제2장 국민의 권리와 의무]
+  A13.P1 | 모든 국민은 행위시의 법률에 의하여 범죄를 구성하지 아니하는 행위로 소추되지 아니하며, 동일한 범죄에 대하여 거듭 처벌받지 아니한다.
+  A13.P2 | 모든 국민은 소급입법에 의하여 참정권의 제한을 받거나 재산권을 박탈당하지 아니한다.
+  A13.P3 | 모든 국민은 자기의 행위가 아닌 친족의 행위로 인하여 불이익한 처우를 받지 아니한다.
+
+## A14  제14조   [제2장 국민의 권리와 의무]
+A14 | 모든 국민은 거주ㆍ이전의 자유를 가진다.
+
+## A15  제15조   [제2장 국민의 권리와 의무]
+A15 | 모든 국민은 직업선택의 자유를 가진다.
+
+## A16  제16조   [제2장 국민의 권리와 의무]
+A16 | 모든 국민은 주거의 자유를 침해받지 아니한다. 주거에 대한 압수나 수색을 할 때에는 검사의 신청에 의하여 법관이 발부한 영장을 제시하여야 한다.
+
+## A17  제17조   [제2장 국민의 권리와 의무]
+A17 | 모든 국민은 사생활의 비밀과 자유를 침해받지 아니한다.
+
+## A18  제18조   [제2장 국민의 권리와 의무]
+A18 | 모든 국민은 통신의 비밀을 침해받지 아니한다.
+
+## A19  제19조   [제2장 국민의 권리와 의무]
+A19 | 모든 국민은 양심의 자유를 가진다.
+
+## A20  제20조   [제2장 국민의 권리와 의무]
+  A20.P1 | 모든 국민은 종교의 자유를 가진다.
+  A20.P2 | 국교는 인정되지 아니하며, 종교와 정치는 분리된다.
+
+## A21  제21조   [제2장 국민의 권리와 의무]
+  A21.P1 | 모든 국민은 언론ㆍ출판의 자유와 집회ㆍ결사의 자유를 가진다.
+  A21.P2 | 언론ㆍ출판에 대한 허가나 검열과 집회ㆍ결사에 대한 허가는 인정되지 아니한다.
+  A21.P3 | 통신ㆍ방송의 시설기준과 신문의 기능을 보장하기 위하여 필요한 사항은 법률로 정한다.
+  A21.P4 | 언론ㆍ출판은 타인의 명예나 권리 또는 공중도덕이나 사회윤리를 침해하여서는 아니된다. 언론ㆍ출판이 타인의 명예나 권리를 침해한 때에는 피해자는 이에 대한 피해의 배상을 청구할 수 있다.
+
+## A22  제22조   [제2장 국민의 권리와 의무]
+  A22.P1 | 모든 국민은 학문과 예술의 자유를 가진다.
+  A22.P2 | 저작자ㆍ발명가ㆍ과학기술자와 예술가의 권리는 법률로써 보호한다.
+
+## A23  제23조   [제2장 국민의 권리와 의무]
+  A23.P1 | 모든 국민의 재산권은 보장된다. 그 내용과 한계는 법률로 정한다.
+  A23.P2 | 재산권의 행사는 공공복리에 적합하도록 하여야 한다.
+  A23.P3 | 공공필요에 의한 재산권의 수용ㆍ사용 또는 제한 및 그에 대한 보상은 법률로써 하되, 정당한 보상을 지급하여야 한다.
+
+## A24  제24조   [제2장 국민의 권리와 의무]
+A24 | 모든 국민은 법률이 정하는 바에 의하여 선거권을 가진다.
+
+## A25  제25조   [제2장 국민의 권리와 의무]
+A25 | 모든 국민은 법률이 정하는 바에 의하여 공무담임권을 가진다.
+
+## A26  제26조   [제2장 국민의 권리와 의무]
+  A26.P1 | 모든 국민은 법률이 정하는 바에 의하여 국가기관에 문서로 청원할 권리를 가진다.
+  A26.P2 | 국가는 청원에 대하여 심사할 의무를 진다.
+
+## A27  제27조   [제2장 국민의 권리와 의무]
+  A27.P1 | 모든 국민은 헌법과 법률이 정한 법관에 의하여 법률에 의한 재판을 받을 권리를 가진다.
+  A27.P2 | 군인 또는 군무원이 아닌 국민은 대한민국의 영역 안에서는 중대한 군사상 기밀ㆍ초병ㆍ초소ㆍ유독음식물공급ㆍ포로ㆍ군용물에 관한 죄중 법률이 정한 경우와 비상계엄이 선포된 경우를 제외하고는 군사법원의 재판을 받지 아니한다.
+  A27.P3 | 모든 국민은 신속한 재판을 받을 권리를 가진다. 형사피고인은 상당한 이유가 없는 한 지체없이 공개재판을 받을 권리를 가진다.
+  A27.P4 | 형사피고인은 유죄의 판결이 확정될 때까지는 무죄로 추정된다.
+  A27.P5 | 형사피해자는 법률이 정하는 바에 의하여 당해 사건의 재판절차에서 진술할 수 있다.
+
+## A28  제28조   [제2장 국민의 권리와 의무]
+A28 | 형사피의자 또는 형사피고인으로서 구금되었던 자가 법률이 정하는 불기소처분을 받거나 무죄판결을 받은 때에는 법률이 정하는 바에 의하여 국가에 정당한 보상을 청구할 수 있다.
+
+## A29  제29조   [제2장 국민의 권리와 의무]
+  A29.P1 | 공무원의 직무상 불법행위로 손해를 받은 국민은 법률이 정하는 바에 의하여 국가 또는 공공단체에 정당한 배상을 청구할 수 있다. 이 경우 공무원 자신의 책임은 면제되지 아니한다.
+  A29.P2 | 군인ㆍ군무원ㆍ경찰공무원 기타 법률이 정하는 자가 전투ㆍ훈련등 직무집행과 관련하여 받은 손해에 대하여는 법률이 정하는 보상 외에 국가 또는 공공단체에 공무원의 직무상 불법행위로 인한 배상은 청구할 수 없다.
+
+## A30  제30조   [제2장 국민의 권리와 의무]
+A30 | 타인의 범죄행위로 인하여 생명ㆍ신체에 대한 피해를 받은 국민은 법률이 정하는 바에 의하여 국가로부터 구조를 받을 수 있다.
+
+## A31  제31조   [제2장 국민의 권리와 의무]
+  A31.P1 | 모든 국민은 능력에 따라 균등하게 교육을 받을 권리를 가진다.
+  A31.P2 | 모든 국민은 그 보호하는 자녀에게 적어도 초등교육과 법률이 정하는 교육을 받게 할 의무를 진다.
+  A31.P3 | 의무교육은 무상으로 한다.
+  A31.P4 | 교육의 자주성ㆍ전문성ㆍ정치적 중립성 및 대학의 자율성은 법률이 정하는 바에 의하여 보장된다.
+  A31.P5 | 국가는 평생교육을 진흥하여야 한다.
+  A31.P6 | 학교교육 및 평생교육을 포함한 교육제도와 그 운영, 교육재정 및 교원의 지위에 관한 기본적인 사항은 법률로 정한다.
+
+## A32  제32조   [제2장 국민의 권리와 의무]
+  A32.P1 | 모든 국민은 근로의 권리를 가진다. 국가는 사회적ㆍ경제적 방법으로 근로자의 고용의 증진과 적정임금의 보장에 노력하여야 하며, 법률이 정하는 바에 의하여 최저임금제를 시행하여야 한다.
+  A32.P2 | 모든 국민은 근로의 의무를 진다. 국가는 근로의 의무의 내용과 조건을 민주주의원칙에 따라 법률로 정한다.
+  A32.P3 | 근로조건의 기준은 인간의 존엄성을 보장하도록 법률로 정한다.
+  A32.P4 | 여자의 근로는 특별한 보호를 받으며, 고용ㆍ임금 및 근로조건에 있어서 부당한 차별을 받지 아니한다.
+  A32.P5 | 연소자의 근로는 특별한 보호를 받는다.
+  A32.P6 | 국가유공자ㆍ상이군경 및 전몰군경의 유가족은 법률이 정하는 바에 의하여 우선적으로 근로의 기회를 부여받는다.
+
+## A33  제33조   [제2장 국민의 권리와 의무]
+  A33.P1 | 근로자는 근로조건의 향상을 위하여 자주적인 단결권ㆍ단체교섭권 및 단체행동권을 가진다.
+  A33.P2 | 공무원인 근로자는 법률이 정하는 자에 한하여 단결권ㆍ단체교섭권 및 단체행동권을 가진다.
+  A33.P3 | 법률이 정하는 주요방위산업체에 종사하는 근로자의 단체행동권은 법률이 정하는 바에 의하여 이를 제한하거나 인정하지 아니할 수 있다.
+
+## A34  제34조   [제2장 국민의 권리와 의무]
+  A34.P1 | 모든 국민은 인간다운 생활을 할 권리를 가진다.
+  A34.P2 | 국가는 사회보장ㆍ사회복지의 증진에 노력할 의무를 진다.
+  A34.P3 | 국가는 여자의 복지와 권익의 향상을 위하여 노력하여야 한다.
+  A34.P4 | 국가는 노인과 청소년의 복지향상을 위한 정책을 실시할 의무를 진다.
+  A34.P5 | 신체장애자 및 질병ㆍ노령 기타의 사유로 생활능력이 없는 국민은 법률이 정하는 바에 의하여 국가의 보호를 받는다.
+  A34.P6 | 국가는 재해를 예방하고 그 위험으로부터 국민을 보호하기 위하여 노력하여야 한다.
+
+## A35  제35조   [제2장 국민의 권리와 의무]
+  A35.P1 | 모든 국민은 건강하고 쾌적한 환경에서 생활할 권리를 가지며, 국가와 국민은 환경보전을 위하여 노력하여야 한다.
+  A35.P2 | 환경권의 내용과 행사에 관하여는 법률로 정한다.
+  A35.P3 | 국가는 주택개발정책등을 통하여 모든 국민이 쾌적한 주거생활을 할 수 있도록 노력하여야 한다.
+
+## A36  제36조   [제2장 국민의 권리와 의무]
+  A36.P1 | 혼인과 가족생활은 개인의 존엄과 양성의 평등을 기초로 성립되고 유지되어야 하며, 국가는 이를 보장한다.
+  A36.P2 | 국가는 모성의 보호를 위하여 노력하여야 한다.
+  A36.P3 | 모든 국민은 보건에 관하여 국가의 보호를 받는다.
+
+## A37  제37조   [제2장 국민의 권리와 의무]
+  A37.P1 | 국민의 자유와 권리는 헌법에 열거되지 아니한 이유로 경시되지 아니한다.
+  A37.P2 | 국민의 모든 자유와 권리는 국가안전보장ㆍ질서유지 또는 공공복리를 위하여 필요한 경우에 한하여 법률로써 제한할 수 있으며, 제한하는 경우에도 자유와 권리의 본질적인 내용을 침해할 수 없다.
+
+## A38  제38조   [제2장 국민의 권리와 의무]
+A38 | 모든 국민은 법률이 정하는 바에 의하여 납세의 의무를 진다.
+
+## A39  제39조   [제2장 국민의 권리와 의무]
+  A39.P1 | 모든 국민은 법률이 정하는 바에 의하여 국방의 의무를 진다.
+  A39.P2 | 누구든지 병역의무의 이행으로 인하여 불이익한 처우를 받지 아니한다.
+```

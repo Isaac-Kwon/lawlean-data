@@ -1,0 +1,69 @@
+{
+ "stage": "cannot_agree",
+ "purpose": "Second independent Fable labelling of a seeded sample of HS2 packets, to measure label agreement (owner 2026-12-22: 판정을 조금 더).",
+ "source_run": "out/runs/20261222-132046-cannot_study-2c92",
+ "seed": 20261222,
+ "sample": "8 in-force + 2 future packets, random.Random(seed).sample",
+ "packets": [
+  "future03.jsonl",
+  "future06.jsonl",
+  "p06.jsonl",
+  "p13.jsonl",
+  "p14.jsonl",
+  "p31.jsonl",
+  "p32.jsonl",
+  "p34.jsonl",
+  "p35.jsonl",
+  "p48.jsonl"
+ ],
+ "inputs": [
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/future03.jsonl",
+   "sha256": "d134deaea995bede8a4284696c54fe20209fead502d024f492ed2f5aee42f2e5"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/future06.jsonl",
+   "sha256": "1c168b9975016be99506fdbe54558b8d5e423b8f0724e5a661d13c62042d22cb"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/p06.jsonl",
+   "sha256": "3c673e14d03d38c09ca7ab509798b0c2778758c52c24ab58872008c726195a78"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/p13.jsonl",
+   "sha256": "3235b37487dde27013dc1bd5dbf4ae3b944d95036f430700dc48433d16540781"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/p14.jsonl",
+   "sha256": "0eddf4feb91c1967ba49649557512ad2b6e239e8d949417dc6951c9c15d3e1db"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/p31.jsonl",
+   "sha256": "70ef971eed908991d03a8a590b5781968385b172bda118c35776d7b8bff1e2e8"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/p32.jsonl",
+   "sha256": "a038c0842552f494ccbac8d2eccfb43d2d295ac7c77150499749a3552afca2ff"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/p34.jsonl",
+   "sha256": "3bc905e606252f2a0bb1703c88bb4dfd4d585d2c7685121615f6d95b311e09a5"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/p35.jsonl",
+   "sha256": "252911809ef7d175dbd5d540fca64bcbb6ddc4bb5fd4aa861c94060281ce9565"
+  },
+  {
+   "path": "out/runs/20261222-132046-cannot_study-2c92/packets/p48.jsonl",
+   "sha256": "49bd10db7830c9b116e845d4244c0d84bddd7ab8b9fabaa68b665a5163617b37"
+  }
+ ],
+ "prompt": "lane HS prompts/cannot/label.md (same as HS2)",
+ "model": "claude-fable-5-2 (Claude Code subagents, blind to HS2 labels)",
+ "status": "complete",
+ "outputs": [
+  "labels/*.labels.jsonl",
+  "agreement.json"
+ ],
+ "analysis": "agree.py <HS2 labels> <labels> <run>: raw agreement, Cohen kappa per packet, per role/group, confusion"
+}

@@ -1,0 +1,203 @@
+# NOTES — 대한민국헌법 제1조–제130조 및 부칙 as one theory (integration of the five modules)
+
+Source of law: `data/legalize-kr/kr/대한민국헌법/헌법.md` only. Case law appears twice below, from memory, marked unverified, and is not a premise of anything.
+
+## 1. Result
+
+- New file `KRConst/Integration.lean` (3663 lines, 116 theorems, namespace `KRConst.Integration`). `KRConst.lean` now imports it.
+- One module edit: `KRConst/Assembly.lean`, Art. 40 (section 5). `Base`, `Government`, `Courts`, `Economy` are byte-identical to what the chapter agents left.
+- `lake build`: `Build completed successfully (16 jobs)`. No `sorry`, no `axiom` declaration, no `native_decide` in any file of `KRConst/`.
+- `#print axioms KRConst.Integration.satisfiable` → `[propext, Quot.sound]`. Run from a scratch file that imports `KRConst`, through `lake env lean`; nothing was left in the project. The two rules `censorship_rule` and `assembly_licensing_rule`, and what uses them (for example `censorship_needs_running_martial_law`), also use `Classical.choice`: they turn "censorship that is not a special measure does not conform" into "conforming censorship is a special measure".
+- Verdicts in one line each: (a) Art. 40 closure against 76 and 부칙 5 — inconsistent as written; (b) 77③ against 12③, 16, 21② — inconsistent as written; 27② — consistent; (c) Arts. 1–39 without time against 부칙 1 — inconsistent as written; (d) one `conforms` against 107①/113① — needs a bridge; the substantive reading of `conforms` is inconsistent; (e) 8④/111① — needs a bridge; 27②/110④ — consistent; 84/11①/27⑤ — consistent; 71/1② — consistent; (f) duplicate vocabularies — need bridges, then consistent. "Inconsistent" always means: `False` is derived from the readings plus a stated assumption that the other article is not empty (section 3).
+
+## 2. Design
+
+### 2.1 One polity type: `Republic`
+
+`Republic extends KRConst.Polity` and carries four records, `asmX : AssemblyExt toPolity`, `govX : GovExt toPolity`, `crtX : CourtsExt toPolity`, `ecoX : EconomyExt toPolity`. Each record holds the fields that the module's polity structure adds to `Polity`, typed over the sorts of the one Base polity. `R.asm`, `R.gov`, `R.crt`, `R.eco` rebuild the module polities (`Assembly.AssemblyPolity`, `Government.GovPolity`, `Courts.CourtsPolity`, `Economy.EPolity`). `Republic.same_base` proves by `rfl` that all four have `R.toPolity` as their Base part. So an act, a person or a statute of one chapter is the same object in every other chapter, and a module theorem applies to `R.gov` or `R.crt` without transport.
+
+Why not `structure Republic extends AssemblyPolity, GovPolity, CourtsPolity, EPolity`:
+
+- Eight field names are used by two modules with different types: `role`, `bound`, `empowered`, `byPresident`, `promulgated`, `electorate`, `reserved`, `inOffice`. Multiple `extends` fails on these.
+- Two sort names would be merged without any error: `Bill` (a statute bill in Chapter III, a bill to amend the Constitution in Chapter X) and `Tenure` (a term of office in Chapter IV, a farmland tenancy in Chapter IX). The merged theory would have said that 53 and 128–130 speak of the same bills.
+
+Why not a bundle of four module polities with equations between their Base parts: every use of a module theorem on another module's act would need a cast along a propositional equation between structures. With the records over one base the equations hold by definition.
+
+Cost of the choice: the four `…Ext` records repeat the module fields (447 lines, generated from the module files). If a module polity gains or loses a field, `…Ext.polity` stops compiling, so drift is caught by the build and not silently.
+
+`Republic` adds five relations that no single chapter could state: `reviews` (a decision or judgment passes on the constitutionality of a statute), `followsUp` (a judgment given in the case in which the court made the referral), `tries` (the impeachment trial on an Assembly resolution), `disputant` (party to a competence dispute), `petitionReview` (examination of a petition on Government policy).
+
+### 2.2 Two views of the Base polity
+
+Base states Arts. 1–39 of every act. Two chapters cut into that, and neither cut can be made by editing a handful of fields, because the limits apply to all 103 fields at once. They are made as views of the polity:
+
+- `restrict P S`: the same polity with only the acts that satisfy `S`. With `S` = `R.InForce` (done on or after the day of commencement) this is `Economy.EPolity.sinceCommencement` by `rfl`.
+- `qualify P W S A`: the same polity with five features re-read (`qualAct`): a special measure on the warrant system counts as a case of the proviso of 12③ and as an urgent case of 16; a measure on speech and the press is not the "허가나 검열" of 21②; a measure on assembly and association is not the "허가" of 21②. No other feature changes.
+
+`R.core := restrict R.qualified R.InForce` is the polity of which Arts. 1–39 are asserted. `restrict_constitution` and `qualify_constitution` prove that Arts. 1–39 of a polity give Arts. 1–39 of each view (all 103 fields; generated proofs), which is what relates the chosen reading to the modules' reading.
+
+### 2.3 `Constitution`, `Bridges`, `Whole`
+
+```
+structure Constitution (R : Republic) : Prop where
+  rights     : KRConst.Constitution R.core          -- Arts. 1–39 (103 fields)
+  assembly   : Assembly.NationalAssembly R.asm      -- Arts. 40–65 (53)
+  government : Government.Chapter4 R.gov            -- Arts. 66–100 (71)
+  courts     : Courts.Articles R.crt                -- Arts. 101–116 (48)
+  economy    : Economy.Articles R.eco               -- Arts. 117–130, 부칙 (39)
+  joints     : Joints R                             -- 3 clauses that only exist across chapters
+```
+
+`Joints`: `art40_sources` (section 3a), `art89_item15`, `art111_1_item4` (section 6).
+
+`Bridges R` holds what is not text: the five modules' own bridge structures, now over one polity, and 17 new links between words of different modules. `Whole R` is `Constitution R ∧ Bridges R`. Theorems take `Constitution` and, where they need a link, `Bridges`, so each statement shows whether it rests on text alone. `satisfiable` proves `Whole` in one model.
+
+### 2.4 Vocabulary
+
+Nothing is renamed in the modules. `StateOrgan` (20 organs) is one list with maps from `Assembly.Organ`, `Government.Body` and to/from `Courts.Organ`. `Post` (19 posts) is one list of offices with injective maps from `Government.Office` and `Courts.Office` whose images are disjoint; `Post.ofRole` says which posts a role word of Chapter III covers ("법관" in 65① covers 대법원장, 대법관 and 법관). `R.inPost p q` reads each post off the module that states its rules. `StatuteMatter` joins the five lists of matters left to statute; `every_matter_for_statute` is the five module theorems as one statement over 81 matters.
+
+## 3. Tensions
+
+Each item: text, what the modules had, verdict with the theorem, chosen reading, the other reading and how the two relate.
+
+### (a) Art. 40 as a closure, against Art. 76 and 부칙 제5조 — inconsistent as written
+
+Text. 40: "입법권은 국회에 속한다." 76①②: the President may issue "법률의 효력을 가지는 명령". 부칙 5: "이 헌법시행 당시의 법령과 조약은 이 헌법에 위배되지 아니하는 한 그 효력을 지속한다."
+
+Modules. Assembly put a closure inside `art40`: every `Law` in force is what a bill became. Government gives each conforming emergency order an image in `Law` (`orderAsLaw`) that is in force while the order has effect (`art76_force`). Economy keeps pre-1988 statutes in force as `Law`s.
+
+Verdict. `closure_makes_orders_bills`: with the closure, every conforming order with the force of statute has an image that a bill became, that is, an order made because the Assembly could not meet is an Act the Assembly passed. `art40_closure_inconsistent_with_art76`: `False`, given a conforming order with the force of statute none of whose images a bill became. `closure_makes_old_statutes_bills`: the same for 부칙 5 — every statute kept in force went through Art. 53 of a Constitution that did not exist when it was made. Without the non-emptiness assumption there is no contradiction: a polity with no emergency orders and no older statutes satisfies both (the Assembly module's own model is one).
+
+Chosen. `Joints.art40_sources`: a statute in force is what a bill became (40, 53), or the image of an emergency order that has effect that day (76), or a statute that was there at commencement (부칙 5). 40 keeps its content for the first source: `statute_in_force_has_a_source` and `restriction_traces_to_a_source` trace such a statute to a vote of the Assembly.
+
+Other reading. `Reading.Art40Closure`. `closure_implies_sources`; `sources_give_closure_without_orders_and_old_law` (the chosen clause gives the closure back exactly where there are no order images and no older statutes). In the joint model the closure fails (`Model.closure_fails`).
+
+Why. 76 calls the order a norm "법률의 효력을 가지는", and 12① and 37② ask for "법률"; if the order's image were not a `Law`, an arrest under a valid emergency order could never conform. The alternative, a separate sort for order images, would need every "법률" rule of Base restated.
+
+### (b) Art. 77③ against Arts. 12③, 16, 21② and 27 — inconsistent as written (27②: consistent)
+
+Text. 77③: "비상계엄이 선포된 때에는 법률이 정하는 바에 의하여 영장제도, 언론·출판·집회·결사의 자유, 정부나 법원의 권한에 관하여 특별한 조치를 할 수 있다." 12③ and 16 require a judge's warrant; 21②: "허가나 검열 … 은 인정되지 아니한다."
+
+Modules. Base states 12③, 16, 21② without a martial-law exception. Government chose "77③ lifts no rule of Arts. 1–39" and proved `no_derogating_measure`.
+
+Verdict. `art77_3_inconsistent_with_rights_as_written`: `False`, given `Government.Reading.DerogatingMeasureExists` (some conforming special measure is censorship, a licensing of assembly, or an arrest with neither warrant nor proviso ground). `no_derogation_leaves_art77_3_no_room` says the same without `False`: under the modules' reading no conforming act since commencement censors, licenses, or arrests without a warrant outside the proviso, martial law or not. A "special measure on the warrant system" that must satisfy the ordinary warrant rule is not special.
+
+Chosen. The derogation reading, through `qualify` (section 2.2). What yields: the warrant requirement of 12③ and 16, and the ban of 21②, each only for a measure on the matching subject. What does not yield: every other rule of Arts. 1–39, since `qualify` changes no other feature. Shown by theorems for a statutory basis (12①, and 77③'s own "법률이 정하는 바에 의하여"), the notices of 12⑤, 37② (statute, necessity, essence), and that emergency martial law must be running (`warrantless_arrest_under_martial_law`, `censorship_needs_running_martial_law`, `restriction_rule`); for the ban on torture (12②) it follows from the unchanged field without a theorem of its own.
+
+Other readings. `Reading.NoDerogation`, `Reading.RightsAsWritten`. `no_derogation_implies_chosen`, `rights_as_written_imply_chosen`: the integrated reading asks strictly less of Arts. 1–39 than the modules did. Both fail in the joint model (`Model.rights_as_written_fail`), where censorship under martial law conforms.
+
+27②. No tension: the text of 27② already has "비상계엄이 선포된 경우", Base has it as an escape, and Government's bridge `martial_trial` ties the escape to martial law that runs (`civilian_military_trial_needs_running_martial_law`).
+
+"법원의 권한". 77③ also names the powers of the courts. The integration reads no escape from 101① into that: `court_powers_measure_keeps_art101`. This is a choice, not a finding (section 9).
+
+### (c) Arts. 1–39 without a time dimension, against 부칙 제1조 — inconsistent as written
+
+Text. 부칙 1: "이 헌법은 1988년 2월 25일부터 시행한다."
+
+Modules. Base judges acts of any date. Economy has `commenced` and the view `sinceCommencement`, and noted the gap.
+
+Verdict. `untimed_reading_judges_the_past`: untimed, 12⑤ requires the notice of the right to counsel for an arrest made before commencement. `untimed_reading_inconsistent_with_addendum_1`: `False`, given an arrest or detention before commencement that conforms and lacks that notice.
+
+Chosen. Arts. 1–39 are asserted of acts with `R.InForce a` only (`R.core`). The lemmas of Part 5 (`coercion_needs_statute`, `warrant_rule`, …) show the hypothesis `R.InForce a` explicitly.
+
+Other reading. `Reading.Untimed`; `untimed_implies_chosen`. Fails in the joint model, which has a conforming arrest on day 50 without notices.
+
+Limit. Only Arts. 1–39 are cut. The chapter modules' articles are still asserted of all acts (section 9, item 2). For acts before commencement, `conforms` is not constrained by Arts. 1–39 at all; the integration does not say what it means for them. `early_act_under_this_constitution_is_preparatory` restates the proviso of 부칙 1 next to the cut.
+
+### (d) One `conforms`, against Arts. 107① and 113① — needs a bridge; the substantive reading is inconsistent
+
+Text. 107①: "법률이 헌법에 위반되는 여부가 재판의 전제가 된 경우에는 법원은 헌법재판소에 제청하여 그 심판에 의하여 재판한다." 113①: "법률의 위헌결정 … 을 할 때에는 재판관 6인 이상의 찬성이 있어야 한다."
+
+Modules. Base has `conforms` for acts and nothing for statutes. Courts has traits `treatsStatuteAsUnconstitutional` and `contraryToReferralRuling` on a judgment, but no relation from a judgment to the ruling it follows or to the statute. Economy has `contrary : Law → Prop`. Nothing connects the three; "declared unconstitutional" does not exist.
+
+Added. `reviews`, `followsUp`, `Republic.DeclaredUnconstitutional l t` (a conforming decision under 111① 1호 or 5호 on `l` that upholds the challenge, made by day `t`), and the bridges `referral` and `ruling_binds` (what "decides against the ruling on its own referral" means). `declared_unconstitutional_had_six_votes`.
+
+Verdict. With the bridges the chapters agree (model). Read the other way, `Reading.SubstantiveConformity` (a judgment that rests on a statute which is in fact contrary to the Constitution does not conform), they do not: `substantive_conformity_dead_end` — after a ruling with fewer than six votes on a statute that is in fact contrary, the referring court can neither apply the statute (the reading) nor set it aside (107①, 113①); `substantive_conformity_inconsistent` — `False`, given that the court gives some conforming judgment in such a case.
+
+Chosen. Conformity of a judgment is relative to the ruling: `short_ruling_binds_the_court`, `upholding_ruling_binds_the_court`. In the model a judgment applies a statute that is contrary to the Constitution after a 5-to-4 ruling, and conforms.
+
+Other readings. `Reading.DeclarationVoids` (a declared statute is in force no longer) is true in the model but is not a clause of `Constitution`: the text of 107 and 111–113 does not say what a declaration does to the statute; a statute does (헌법재판소법, from memory, not in the corpus used here). `declaration_voids_bars_reliance` shows what it adds to the chosen reading. The converse of 부칙 5 (`Economy.Reading.Add5Converse`: a contrary old statute lapsed at commencement by itself) is kept out for the same reason: `addendum5_converse_splits_from_art113` shows that it would make an arrest under such a statute non-conforming while, after a short ruling, no court may say that the statute is unconstitutional.
+
+### (e) Four smaller meetings
+
+| Pair | Verdict | Theorems | Reading kept / alternative |
+|---|---|---|---|
+| Base `constitutionalCourtJudgment` (8④) and Courts `proceeding` (111①) | needs a bridge | `court_judgment_iff_proceeding`, `party_dissolution_chain` | Bridge `court_decision`; with `art111_1` the two words pick out the same conforming acts. |
+| 27② and 110④ | consistent | `single_instance_not_for_every_group_of_art27_2`, `single_instance_trial_of_civilian` | The lists differ because the questions differ: 27② says when a civilian may come before a military court, 110④ when a trial may end at first instance. 기밀 and 군용물 are in 27② only. "군사에 관한 간첩죄" is in 110④ only; for a civilian it enters 27② through "비상계엄이 선포된 경우". |
+| 84 and 27⑤ | consistent as written | `art84_leaves_victim_without_trial`; `victim_forum_inconsistent_with_art84` | 27⑤ gives a right to be heard "당해 사건의 재판절차에서"; 84 leaves no trial for the term. Read as a guarantee of a forum (`Reading.VictimForum`), 27⑤ contradicts 84. |
+| 84 and 11① | consistent as written | `art84_beside_art11_1`; `art84_under_absolute_equality` | Base reads 11① as "differentiation needs a reasonable ground". Under `KRConst.Reading.Art11_1ListedAbsolute`, and if office counts as 사회적 신분, the bar of 84 spreads to co-accused. That premise is not asserted. |
+| 71 and 1② | consistent as written | `strict_legitimation_disables_acting_councillor`, `prime_minister_has_assembly_legitimation` | `democraticallyLegitimated` is a bare mark in Base. If it is given content (`Reading.LegitimationByElectionOrConsent`), an acting President who is a 국무위원 (appointed without the Assembly's consent, 87①) can do no conforming presidential act, while a Prime Minister can (86①). |
+
+On 84: I recall a Constitutional Court decision that the limitation period does not run during the term (헌재 1995. 1. 20. 94헌마246) — unverified, not used.
+
+### (f) Duplicate vocabularies — need bridges, then consistent
+
+Roles and offices: bridge `roles_are_posts`; `post_holder_is_impeachable`, `president_is_impeachable`, `judge_is_impeachable`. Consent of the Assembly, written three times (`Assembly.Mark`, `Government.GFeature`, `Courts.Trait`): bridges `consent_government`, `consent_courts`; `consent_is_one_notion` shows every such consent is a resolution under 49. Suspension (65③) and incapacity (71): bridge `suspension_is_incapacity`; `suspended_president_is_replaced`. Organs: `StateOrgan` with maps; `presidential_act_organ` is the one link used (`president_cannot_undo_supreme_court`). All bridges hold in the joint model, so the unified vocabulary is consistent.
+
+### Seen, not resolved
+
+- 부칙 6 (an older organ stands in until the new one is set up) against 8④ and 111①: `party_dissolution_chain` requires the Constitutional Court itself, so no stand-in could dissolve a party before the Court existed. Stated in the docstring only.
+- 79 (pardon) against 101② ("최고법원"): `president_cannot_undo_supreme_court` holds for an act marked `setsAsideSupremeCourt`; whether a pardon is such an act is not decided.
+- 126 against 76: `takeover_after_order_lapsed`. Whether an emergency order can be the "법률이 정하는 경우" of 126 at all is taken from (a), not argued separately.
+- 77③ "정부나 법원의 권한" against 101①, 103, 110 (above).
+- 77⑤ and 76③ need a National Assembly that can meet; Government's notes raise this and recall 헌재 2025. 4. 4. 2024헌나8 — unverified there, unverified here, not used.
+
+## 4. The joint model and `satisfiable`
+
+`Model.M : Republic`, all sorts finite: 5 persons (a civilian, a soldier, the President, the Prime Minister, the Chief Justice), 18 acts, 4 statutes (one kept by 부칙 5, one passed as a bill, the image of an emergency order, one old statute that is contrary to the Constitution), 2 Assembly votes, 2 bills, 1 presidential election, 2 terms of office, 1 local government, 1 bill to amend the Constitution; one-element sorts for conduct, party, place, international norm, session, sitting, enterprise, farmland tenure and transitional organ. Days are counted from promulgation (1987-10-29 = `day 0`); commencement is `day 119` (1988-02-25).
+
+Timeline: day 48 presidential election; day 50 an arrest without notices (before commencement); day 119 commencement; days 120–121 Prime Minister and Chief Justice appointed with consent; day 130 arrest on a warrant; day 131 torture (does not conform); day 205 a bill is promulgated, in force day 226; day 300 emergency order, day 305 arrest under it, day 310 approval refused, day 320 arrest under the lapsed order (does not conform); day 400 emergency martial law, day 410 censorship as a special measure, day 420 single-instance military trial of the soldier; day 450 review of the flawed statute, 5 of 9; day 460 the court applies it; day 500 second review, 6 of 9; day 510 the court sets it aside; day 550 competence dispute between the Government and a local government, upheld 5 of 9; day 560 petition on Government policy examined after State Council deliberation; days 600–700 amendment noticed 20 days, carried 200 of 299, referendum 60 of 100 voting with 40 in favour, promulgated.
+
+`Model.whole : Whole M` proves all 317 article fields and every bridge. Most fields are closed by `decide +kernel` over the finite tables; the fields that quantify over all days are proved by hand. `satisfiable` states `∃ R, Whole R ∧ …` with these existence claims: a statute passed by the Assembly, in force, with a conforming act resting on it; a conforming emergency order with an arrest under it and a later refusal of approval; a conforming judgment that sets aside a statute declared unconstitutional; a conforming judgment that applies a contrary statute after a 5-vote ruling; a valid election won by the President in office; an amendment complete, confirmed, changing the President's term, promulgated; a derogating special measure; a conforming arrest before commencement without the 12⑤ notice; a competence dispute upheld with fewer than six votes; a petition review; a single-instance military trial; an act that does not conform; and `¬ Art40Closure`, `¬ RightsAsWritten`, `¬ NoDerogation`, `¬ Untimed`, `¬ SubstantiveConformity`, `¬ Add5Converse`, `DeclarationVoids`.
+
+What the model does not contain: an impeachment, a party dissolution, a treaty, a declaration of war, a takeover of an enterprise, a criminal statute, a local bylaw, an acting President. The theorems on those (`presidential_impeachment_chain`, `party_dissolution_chain`, `declaration_of_war_chain`, `takeover_after_order_lapsed`, `order_lapse_and_pending_trial`) are proved for every model, but their premises are not witnessed in this one.
+
+## 5. Module edits
+
+One, in `KRConst/Assembly.lean`:
+
+| What | Why |
+|---|---|
+| `NationalAssembly.art40`: the conjunct `∀ l t, P.inForceAt l t → ∃ b, P.becomes b l ∧ P.isLaw b` removed. It is now `AssemblyPolity.StatutesFromBills` (an `abbrev`, new). | It blocks integration: with `Government.art76_force` it makes every emergency order an enacted bill (3a). The field sits inside the article structure, so no bridge could take it out. The Assembly notes had foreseen this ("`art40` must be weakened"). |
+| `N.art40.2.2` → `N.art40.2` in `law_was_passed` and `returned_bill_needs_override`. | Follows from the removal. |
+| Hypothesis `(hcl : P.StatutesFromBills)` added to `statute_traces_to_assembly_vote`, `no_prosecution_under_unpromulgated_statute`, `restriction_traces_to_assembly_vote`, `restriction_has_a_quarter_behind_it`. | They used the removed conjunct; they now say so. |
+| Model: `art40` proof shortened; new `Model.closed : polity.StatutesFromBills`; `Assembly.satisfiable` gained the conjunct `P.StatutesFromBills`. | The module's own model still satisfies the closure, and its `satisfiable` now states it. It compiles; its axioms are `[propext]`. |
+
+`NOTES_Assembly.md` was not edited and still describes `art40` with the closure (its rows on Art. 40 and its "least sure" item 2).
+
+## 6. Coverage fixes
+
+- 제89조 제15호. It was covered only as a name: `Government.Agenda.petitionsOnGovernmentPolicy` is in the list of agenda items and `art89` requires deliberation for anything `onAgenda`, but nothing said which acts fall under item 15, and the label drops "정부에 제출 또는 회부된". Added: primitive `Republic.petitionReview` (examination of a petition submitted or referred to the Government and concerning its policy), clause `Joints.art89_item15`, theorem `petition_on_government_policy` (with 26②), and a witness in the model.
+- 제111조 제1항 제4호. It was covered as the constructor `Courts.Proceeding.competenceDispute`, with jurisdiction under `art111_1` and no six-vote rule under 113①, but the three kinds of parties were absent because local governments live in another module. Added: `DisputeParty` (an organ of the State or a local government), primitive `Republic.disputant`, clause `Joints.art111_1_item4` (two different parties), theorem `competence_dispute_decision`, and in the model a dispute between the Government and a local government upheld by five votes.
+
+## 7. Theorems that need two or more chapters
+
+| Theorem | Chapters | Content |
+|---|---|---|
+| `warrantless_arrest_under_martial_law` | II, IV | An arrest without warrant or proviso ground conforms only as a measure on the warrant system: statute, running emergency martial law, and the 12⑤ notices are still required. |
+| `censorship_needs_running_martial_law` | II, IV | Conforming censorship has behind it a standing, conforming proclamation of emergency martial law that was a presidential act, deliberated by the State Council and notified to the Assembly. |
+| `single_instance_trial_of_civilian` | IV, V | Only while emergency martial law runs, before the military court, no death sentence, and only in a case of 110④. |
+| `order_lapse_and_pending_trial` | II, IV | Conduct under an emergency order was a crime when done (13① does not bar the trial), but a punishment imposed after approval was refused, with only the order behind it, does not conform. |
+| `takeover_after_order_lapsed` | IV, IX | The same for 126. |
+| `term_amendment_and_the_incumbent` | IV, X | A promulgated term amendment was adopted and ratified, its promulgation is countersigned, and for the President at proposal nothing changes: five years, no second term. |
+| `chief_justice_appointment` | III, IV, V | In writing, countersigned, on a resolution carried under 49, of a qualified person. |
+| `party_dissolution_chain` | I, IV, VI | The Court itself, six votes, on a Government action deliberated by the State Council, against a party that is against the democratic basic order. |
+| `presidential_impeachment_chain` | III, IV, VI | Two thirds; until a conforming decision exists the first in line acts; removal needs six votes and nothing beyond removal. |
+| `restriction_traces_to_a_source` | II, III, IV, 부칙 | A conforming restriction rests on a statute the Assembly passed, an emergency order in effect, or older law. |
+| `declaration_of_war_chain`, `petition_on_government_policy`, `competence_dispute_decision`, `president_cannot_undo_supreme_court`, `every_matter_for_statute` | several | See the docstrings. |
+
+## 8. What is not integrated
+
+- Time. Only Arts. 1–39 are limited to acts since commencement.
+- `conforms` remains one predicate for conformity to the Constitution, to statute and to a ruling. (d) shows where this bites; a split into several predicates would be a rewrite of all five modules.
+- Statutes have `inForceAt` and, in Economy, `contrary`; ordinances, rules and bylaws are acts, not norms. 107② and the norm hierarchy below statute are as the Courts module left them.
+- The Assembly of Chapter III and "국회" in 76③, 77⑤, 104, 111 meet only through the consent bridges. Approval of emergency orders (76③) and the demand to lift martial law (77⑤) are not tied to `Assembly.Motion`s.
+- Local government (117–118) meets the rest only in `DisputeParty`.
+
+## 9. Five least-sure choices
+
+1. 77③ as a derogation, and its scope. I let it lift the warrant rule of 12③ and 16 and the ban of 21②, and nothing else: not 12①, 12⑤, 12②, 37②, 27, and not 101① for "법원의 권한". The text names subjects, not articles; "영장제도" could be read to reach 12⑤ or 12⑥ as well, and "법원의 권한" could be read to allow moving jurisdiction beyond 110④. The mechanism (a measure counts as a proviso case of 12③) also inherits whatever Base attaches to the proviso, including that Base leaves a later warrant request open.
+2. The cut in time applies to Arts. 1–39 only. The chapter modules judge every act, including those before 1988-02-25, and `conforms` for an early act is left without meaning. A fuller reading would cut every chapter at commencement and treat 부칙 2–4 as the only rules for earlier acts.
+3. Conformity of a judgment follows the Constitutional Court's ruling, not the statute's real compatibility, and a declaration's effect on the statute (`DeclarationVoids`) and the lapse of contrary old law (`Add5Converse`) are kept out of `Constitution`. This makes "a conforming judgment applies an unconstitutional statute" true in the model. `ruling_binds` is a bridge that I wrote, not text; it covers the referring court only, not other courts or later cases.
+4. Art. 40 as "three sources", with order images and pre-1988 statutes as `Law`, and the closure taken out of the Assembly module. The other route was to keep `art40` and make order images a separate sort; that keeps Chapter III untouched but breaks every "법률" rule of Chapter II for emergency orders. Related: under the chosen clause an old statute is a source at any later time, with no condition that it is not contrary.
+5. The role–post bridge and the shape of `Republic`. `roles_are_posts` reads offices at `R.now` and makes "대통령" in 65① exactly the incumbent, so an acting President is not impeachable as President, and "기타 법률이 정한 공무원" is left out. `presidential_act_organ` puts every presidential act under `Courts.Organ.other`. The `…Ext` records are generated copies of the module polities; they are checked by the build but are a second place where a field list lives.

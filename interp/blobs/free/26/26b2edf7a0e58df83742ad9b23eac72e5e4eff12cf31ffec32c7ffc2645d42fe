@@ -1,0 +1,177 @@
+# NOTES — 대한민국헌법 제1조–제39조 in Lean 4 (no-harness baseline)
+
+Input: `data/legalize-kr/kr/대한민국헌법/헌법.md` only (헌법 제10호, 1987-10-29).
+Output: `Constitution.lean` (Lean 4 core, toolchain v4.36.0, no imports).
+No other workspace file was read, apart from `prompt.md` and the `lean-toolchain` line shown by the check command's directory. No web access.
+
+## Status
+
+- Check command: `cd lawlean\lean && lake env lean <run dir>\Constitution.lean` → exit code 0, no errors, no warnings, no output.
+- `sorry`: 0. `axiom` declarations: 0. (The word "axiom" occurs once, in the header comment.)
+- `#print axioms` (run through `lean --stdin`, not left in the file) reports `[propext]` for anything that mentions the large enumerations, and nothing else: no `sorryAx`, no `Classical.choice`, no `Quot.sound`. `propext` is a built-in Lean axiom; it enters through the matchers Lean generates for functions such as `Feature.needsWarrant`. `Polity` itself and the theorems that do not touch those functions depend on no axiom.
+- Size: 103 sentence-level fields (17 for Arts. 1–9, 86 for Arts. 10–39), 49 theorems, one model.
+
+## 1. How the text is modelled
+
+**Shallow embedding over a first-order structure.** A `Polity` interprets a fixed vocabulary: persons, acts of public authority, statutes, conduct, parties, places, international norms. It records facts (`is p .soldier`, `act a .arrest`) and normative statuses (`holds p r`, `duty p d`, `owes t`, `conforms a`). Each paragraph is a proposition about a `Polity`; `Constitution P` is the structure of all of them. Articles are hypotheses of theorems, never axioms.
+
+**Vocabulary as enumerations.** `Status` (33 statuses of a person), `Feature` (69 kinds and qualities of an act), `Right` (40 named rights plus `unenumerated u`), `Duty` (10), `Task` (22 State tasks, each with a `Strength`: effort or binding), `Matter` (29 matters left to statute), `Institution` (5), `Power` (2), `Aim` (3), `Ground`, `Sphere`, `MilitaryOffence`, `PartyFact`, `PartyDuty`. Each constructor carries the Korean phrase it stands for.
+
+**Five sentence patterns.**
+
+| Text pattern | Rendering |
+|---|---|
+| "…받지 아니한다", "인정되지 아니한다", "할 수 없다" | an act of that kind does not conform: `P.Forbidden f`, or `… → ¬ P.conforms a` |
+| "…하여야 한다" as a condition of an act | a conforming act of that kind has the feature: `… → P.conforms a → …` |
+| "모든 국민은 …권리를 가진다" | `∀ p, P.Citizen p → P.holds p r`; situational rights take a status as premise |
+| "국가는 …노력하여야 한다 / 의무를 진다" | `P.owes t`, with the wording strength kept in `Task.strength` |
+| "법률로 정한다", "법률이 정하는 바에 의하여", "법률로써" | `P.ByStatute m`: the legislature must regulate `m`, and an act that rules on `m` conforms only if it rests on a statute in force when it is done |
+
+**Subjects are kept as written.** "모든 국민" → `P.Citizen p`. "누구든지", "…자", and subject-less sentences → every person.
+
+**Special rule before general rule, made explicit.** Where two paragraphs would contradict each other if both were read as unconditional (29①/②, 33①/②/③), the general one is stated with the special class carved out. `naive_art29_collapses` proves why this is needed.
+
+**Alternatives are Lean objects.** Readings not chosen are definitions in `namespace Reading`, with theorems that say how they relate to the chosen field (stronger, weaker, redundant).
+
+**Glue is separate.** Links the text presupposes but does not state (an arrest restricts bodily liberty) sit in `Bridges`, outside `Constitution`; only `arrest_checklist` assumes them.
+
+**Model.** `Toy.polity` has two persons (a civilian under a warranted arrest; a soldier harmed in the line of duty) and two acts (the arrest, which conforms; an act of torture, which does not). `satisfiable` proves `Constitution` and `Bridges` hold there. This rules out a contradiction among the 103 fields. It proves nothing about independence of the fields, and most predicates are constant in the model.
+
+## 2. Readings chosen, article by article
+
+Only articles where the text allows more than one reading are listed with a choice; the rest are rendered directly.
+
+| Art. | Reading chosen | Alternatives not chosen |
+|---|---|---|
+| 1① | Two bare properties, `democratic` and `republic`. | Giving them content (no monarch, elections); that content is in Arts. 40+. |
+| 1② | "모든 권력은 국민으로부터 나온다": a conforming act has democratic legitimation. | A purely declaratory sentence. |
+| 2① | Citizenship is exactly what a statute now in force confers (`↔`). | Nationality that exists before, or apart from, statute. |
+| 2② | A binding State duty plus a statutory mandate. | A duty that exists only as far as statute creates it. |
+| 3 | `territory x ↔ peninsula x ∨ adjacentIsland x`. No claim about effective control. | — |
+| 4 | "지향하며" as an effort duty; "수립하고 추진한다" as binding; every unification policy must be peaceful and based on the free democratic basic order. | The whole article as programme only. |
+| 5② | Mission as a task; "정치적 중립성은 준수된다" as a ban on any act that breaks military neutrality, whoever does it. | A duty of soldiers only; a limit on the purposes for which forces may be used. |
+| 6① | "국내법과 같은 효력": has domestic effect. Rank is not modelled. | Rank equal to statute; rank by subject matter. |
+| 6② | An act that gives a foreigner less than international law and treaties provide does not conform. | Reciprocity; a mere reference to treaties. |
+| 7② | An institutional guarantee (career civil service) plus statutory mandate. | Also a duty of neutrality on each official. |
+| 8① | Freedom of formation held by citizens; the multi-party system as an institution. | Parties themselves as holders. |
+| 8④ | First half gives a power when the ground exists. Second half is exclusive: dissolution conforms only by Constitutional Court judgment, on Government petition, on that ground. | Second half as one way among others; a further proportionality test (said to be required in 헌재 2014. 12. 19. 2013헌다1 — unverified). |
+| 10 | Dignity and pursuit of happiness as two entries in the rights catalogue. 2문 over every person and every right held. | Dignity as a principle, not a right; 2문 limited to a core of "human" rights. |
+| 11① 2문 | "차별" = differentiation without reasonable ground; the three grounds are examples (`Ground.other` is covered); acts of public authority only. | Absolute ban on the three listed grounds (`Reading.Art11_1ListedAbsolute`); exhaustive list; effect between private persons. |
+| 12① 2문 | "적법한 절차" attached only where the text puts it (punishment, security measures, forced labour). | Due process as a general principle for all public acts (헌재 1992. 12. 24. 92헌가8 — unverified). |
+| 12② | Citizens only, because the text says "모든 국민". | Everyone, as a human right. |
+| 12③ | Prior warrant, or one of the two cases of the proviso. Whether a later request is compulsory is left open. Maximum term as a number ≥ 3. | `Reading.Art12_3Strict` (later request compulsory); it implies the chosen field. |
+| 12④ | Right to counsel on arrest or detention, for everyone. State-assigned counsel for a 형사피고인 who cannot retain one. | Extension to suspects and to persons not in custody (헌재 2004. 9. 23. 2000헌마138 — unverified). |
+| 12⑤ 2문 | Notification of the statutory persons as a condition of the arrest conforming. | A separate duty whose breach leaves the arrest intact. |
+| 12⑦ | Applies to a conviction or punishment that rests on the confession. The sole-evidence limb applies only in a 정식재판. | Sole-evidence rule in every procedure. |
+| 13① | First half: prosecution only, citizens only. Second half: the later of two criminal punishments for the same conduct. | Also heavier retroactive penalties; also a bar on a second prosecution; "처벌" as any sanction (헌재 1994. 6. 30. 92헌바38 limits it to criminal punishment — unverified). |
+| 13② | Absolute. "참정권" = Arts. 24 and 25. "소급입법" = genuine retroactivity. | Exceptions for genuine retroactivity (헌재 2011. 3. 31. 2008헌바141 — unverified); referendum rights as 참정권. |
+| 13③ | A disadvantage grounded on a relative's conduct and on none of the person's own. | Any disadvantage in which kinship plays a part. |
+| 16 2문 | Warrant, or an abstract "urgent case" exception that is not in the text. | `Reading.Art16Literal` (no exception; implies the chosen field); `Reading.Art16With12_3Proviso` (proved to follow from 12③ alone). |
+| 20② | Two bans on acts. | A duty on religious bodies as well. |
+| 21② | Absolute; not open to justification under 37② (`censorship_never_justified`). | Licensing and censorship as restrictions subject to 37②. |
+| 21④ | 1문 as a duty of the speaker; 2문 as a claim of the injured person against the publisher. | 1문 as cutting such speech out of 21① (rejected in 헌재 2009. 5. 28. 2006헌바109 — unverified). |
+| 23 | ① right plus statutory definition of content. ② duty of the holder. ③ taking-type acts need public necessity, statute, statutory compensation and just compensation, cumulatively. | "제한" in ③ as every restriction of property; compensation rule as programme. |
+| 24, 25, 26① | Every citizen holds the right; statute shapes it; limits are restrictions under 37②. | The right exists only as far as statute grants it. |
+| 27② | A civilian citizen may be tried by military court within the territory only (a) for a statutory case within the six offence groups, or (b) under declared emergency martial law, for any charge. | (b) limited to the offences of Art. 110④. |
+| 27③ 2문 | "상당한 이유가 없는 한" folded into the content of the right. | A separate justification rule. |
+| 27④ | 형사피고인 only, as written. | Suspects too. |
+| 28 | Anyone ("자") held as suspect or defendant and then cleared. | Citizens only. |
+| 29① | Stated with the class of ② carved out. 2문: the official bears a duty of own liability; its kind and extent are not modelled. | Unconditional ① (`Reading.Art29_1Naive`, shown to collapse); liability only for intent or gross negligence (대법원 1996. 2. 15. 95다38677 전원합의체 — unverified). |
+| 29② | The excluded class has no claim, whether or not statutory compensation is in fact available. | Exclusion only where statutory compensation is available; no exclusion of recourse between joint tortfeasors (헌재 1994. 12. 29. 93헌바21 — unverified). |
+| 31② | Duty of citizens who have a child in their care. | — |
+| 31③ | A binding task. The scope of "무상" is not modelled. | — |
+| 32④ | Protection as a binding task. 후단 as differentiation by sex in employment terms without reasonable ground; this is a special case of 11① (`art32_4_second_half_follows_from_art11_1`). | Binding on private employers. |
+| 32⑥ | "유가족" attaches to 전몰군경 only: three classes. | `Reading.Art32_6Wide` (families of 국가유공자 and 상이군경 too); the narrow reading is said to be that of 헌재 2006. 2. 23. 2004헌마675 — unverified. |
+| 33① | Workers who are not public officials hold all three rights; collective action subject to ③. | ① as covering officials too, with ② as a restriction. |
+| 33② | Only-if: an official who holds any of the three rights is one named by statute. Statute may grant some of the three and not others. | All-or-nothing (`↔`). |
+| 33③ | A statute may take the right of collective action away from a major-defence-industry worker altogether; such a worker then does not hold it. | Non-recognition as a restriction that must still respect the essence under 37②. |
+| 34⑤ | "생활능력이 없는" qualifies 신체장애자 as well. | `Reading.Art34_5Wide` (every disabled citizen). |
+| 35① | Right for citizens; effort duty of the State; effort duty of each citizen. | Right only as far as statute shapes it (35②). |
+| 36① | Institution guaranteed; every act that governs marriage or family must respect individual dignity and equality of the sexes. | Whether "양성" defines who may marry: not encoded either way. |
+| 37① | An unlisted right that a citizen holds has the same shield as a listed one. The text does not say which unlisted rights exist; `Unenumerated` may be empty. | 37① as itself the source of unlisted rights. |
+| 37② | Necessary conditions only: statute in force, necessity for one of three aims, essence intact. | A complete test (`Reading.Art37_2Sufficient`). |
+| 39① | Duty of every citizen; statute shapes it. | — |
+| 39② | Everyone; "불이익한 처우" as a feature of the act. | Whether a missing benefit counts as disadvantage (헌재 1999. 12. 23. 98헌마363 — unverified). |
+
+## 3. Assumptions
+
+1. **One predicate of conformity.** `conforms a` does not separate unconstitutional from unlawful, or void from voidable.
+2. **Public acts only.** `Act` covers acts of public authority. Effect between private persons appears only where the text names a private addressee (21④, 23②, the duties of citizens and parties).
+3. **Natural persons only.** Legal persons and associations other than parties are not modelled.
+4. **One case per person.** Statuses such as `arrested`, `harmedByOfficialTort`, `acquitted` describe a person in the single case under consideration.
+5. **Necessity is one predicate.** `necessaryFor a g` stands for legitimate aim, suitability, least restriction and balance together.
+6. **Time is `Nat`.** A statutory basis counts only if in force at the time of the act (`arrest_needs_statute_in_force`).
+7. **Maximum term.** `maxTermYears` is in whole years; life imprisonment and death count as ≥ 3.
+8. **Flat deontics.** `owes`, `duty`, `holds`, `may`, `mustSecure` are unrelated primitives. No theorem derives a right from a duty or a breach from an omission.
+9. **"The State" is one bearer.** Tasks are not allocated among organs; the armed forces' mission (5②) is filed with the State tasks.
+10. **Both statute patterns are one.** "법률로 정한다" and "법률이 정하는 바에 의하여" both become `ByStatute`. Delegation to lower norms (Art. 75) is outside the range and is covered only by "rests on a statute".
+11. **Qualifiers folded into names.** "즉시", "지체없이", "정당한", "능력에 따라 균등하게", "문서로", "적어도 초등교육", "사회적·경제적 방법으로" have no separate formal content.
+12. **Range.** Preamble, Arts. 40–130 and 부칙 are not formalised.
+
+## 4. Open questions
+
+1. Is ex post warrant request compulsory under 12③ 단서, and does it matter if the person is released first?
+2. Does 16 admit any exception, and if so which: the proviso of 12③, or a narrower urgency test?
+3. Does 29② exclude the claim when no statutory compensation is in fact payable?
+4. Does 33③ authorise a statute to go below the essence that 37② protects, or only up to it?
+5. Do 24 and 25 give a right that statute shapes, or a right that statute grants?
+6. What is the rank of treaties and of generally recognised international rules (6①)?
+7. Are "자유민주적 기본질서" (4) and "민주적 기본질서" (8④) one concept? They are kept as separate vocabulary items here.
+8. Which rights do non-citizens hold? The text gives them 11① 2문, 12①③④⑤⑥, 21④ 2문, 28, 33, 39②; it does not give them 12② or the shield of 37②.
+9. Does 27② allow a military trial of a civilian for any offence once emergency martial law is declared?
+10. Does "제한" in 23③ cover restrictions that 23①② already allow without compensation?
+11. Does 2① leave any nationality outside statute?
+12. How do Arts. 76 and 77③ (outside the range) qualify 12③, 21 and 27?
+
+## 5. Points worth a second look
+
+These are review candidates, not errors.
+
+**Tensions between paragraphs**
+- 29① and 29②: read unconditionally they contradict each other as soon as one person in the class of ② is harmed (`naive_art29_collapses`; `Toy.naive_art29_fails`).
+- 33③ "인정하지 아니할 수 있다" and 37② "본질적인 내용을 침해할 수 없다".
+- 16 2문 (no proviso, no "적법한 절차에 따라") and 12③ (both present).
+- 11① and the sex-specific clauses 32④, 34③, 36②: under an absolute reading of 11① no conforming act could treat women's work differently (`Reading.art11_1_absolute_bars_sex_based_protection`).
+- 32② (duty to work) and 12① (no forced labour without statute and due process).
+- 3 (territory is the whole peninsula) and 4 (unification as a goal).
+- 21④ 1문 (speech "must not" infringe morals or ethics) and 21① with 37② (limits only by statute, only when necessary).
+- 23①② (content and limits by statute, social obligation) and 23③ (restriction with compensation).
+
+**Gaps in the wording**
+- 12② protects "모든 국민" from torture, while the neighbouring paragraphs say "누구든지".
+- 37② shields "국민의" freedoms and rights only.
+- 12④ 단서 and 27④ name the 형사피고인 only; the 형사피의자 appears only in 28.
+- 13① 전단 speaks of prosecution for conduct that was no crime; it is silent on a heavier penalty enacted later.
+- 13② does not define 참정권.
+- 12⑦ limits the sole-confession rule to the 정식재판.
+- 27② is limited to "대한민국의 영역 안에서"; nothing is said for acts abroad.
+- 5② "준수된다" names no addressee.
+- 10 moves from "모든 국민" (1문) to "개인" (2문).
+
+**Redundancy under the chosen readings (machine-checked)**
+- 37① follows from 37② (`art37_1_follows_from_art37_2`).
+- 32④ 후단 follows from 11① 2문 (`art32_4_second_half_follows_from_art11_1`).
+- If 16 2문 only repeats the proviso of 12③, it follows from 12③ (`Reading.art16_with_proviso_follows_from_art12_3`).
+
+**Weight on statute**
+- 29 separate matters in Arts. 1–39 are left to statute (`every_matter_by_statute`). Of 22 State tasks, 10 are worded as effort only (`task_counts`).
+
+**Limits of this formalisation**
+- Many fields are thin: a named predicate asserted of the State. They record the norm; they do not explain it.
+- `Feature.dwellingUrgency` is not in the text. It was added so that the field for 16 is the weakest of the candidate readings.
+- The carve-outs in 29① and 33① are interpretation written into the field, not text.
+- The model shows consistency only.
+
+## 6. The five readings I am least sure of
+
+1. **Art. 16 2문.** The field allows a warrantless search or seizure of a dwelling in an "urgent case". The text has no exception. I recall the Constitutional Court reading in a narrow one (헌재 2018. 4. 26. 2015헌바370 등 — unverified). The literal reading and the 12③-proviso reading are both in `Reading`.
+2. **Art. 12③ 단서.** The field lets the proviso lift the prior-warrant rule without requiring a later request, because "청구할 수 있다" says "may". The more natural purpose-based reading is that the request is deferred, not waived (`Reading.Art12_3Strict`).
+3. **Art. 29①/②.** Three choices at once: ① is given a carve-out the text does not state; ② is read as denying the claim itself; and the exclusion is unconditional, although "법률이 정하는 보상 외에" may presuppose that statutory compensation exists.
+4. **Art. 33③ against Art. 37②.** Non-recognition is modelled as the worker not holding the right, which takes it out of 37② altogether. The other reading keeps the right and tests the statute against the essence clause; under it a total denial might not conform.
+5. **Art. 11① 2문.** "차별" is read as unjustified differentiation, the three grounds as examples, and private conduct as outside. Each of the three steps follows doctrine as I remember it, not the wording, which is unconditional and names three grounds.
+
+Close behind: 32⑥ (scope of "유가족"), 34⑤ (scope of "생활능력이 없는"), 24 and 25 (right shaped or granted by statute), 2① (`↔`), 12② (citizens only).
+
+## 7. Case numbers
+
+Every case number in this file is cited from memory and is unverified: 2013헌다1, 92헌가8, 2000헌마138, 92헌바38, 2008헌바141, 2015헌바370, 2006헌바109, 95다38677, 93헌바21, 2004헌마675, 98헌마363. None was used as a premise in `Constitution.lean`; they informed the choice among readings only.

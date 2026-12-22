@@ -1,0 +1,110 @@
+# HS5 mass labelling: shared rules for all modalities (v1.1)
+
+You label packets of Korean statute clauses. Every packet holds clauses of one modality (obligation, may, prohibition,
+negation, declarative, deeming, presumption). Read this file and the one guide `label_<modality>.md` for your packet. Nothing else.
+
+## 1. The input line
+One JSON per line. Fields:
+- `pid`: the line id. Copy it unchanged.
+- `law`, `kind` (법률, 시행령, 시행규칙, ...), `article` (부칙 marks a supplementary provision).
+- `modality`: what a script inferred from the ending. It knows the surface ending only.
+- `sentence`: the whole sentence. `clause`: the part the script cut out for this hit; its ending may be rewritten
+  (a clause that ends "…하지 아니하고" in the sentence reads "…하지 아니한다." in `clause`).
+- `attached`: the verb the ending attaches to, as the script saw it. `subject`, `condition`: found by particles.
+- `proviso` (after 다만), `negated`, `form` (the matched ending), `joiner` (the connective after a non-final clause).
+- `role`: assertion (last clause), coordinated (earlier clause joined at rule level), condition (earlier clause, then 경우/때/자).
+- `attached_quality`: ok or suspicious.
+
+## 2. How to read a line
+1. Read `sentence` first, then find `clause` in it. The line is about this one hit: the predicate at the end of `clause`.
+   A sentence with two hits comes as two lines; label each by its own `clause` and `attached`.
+2. Decide from `sentence` and `clause`. The script fields are hints, and several are known to be wrong often:
+   - `role=condition` and `role=coordinated` are often wrong (a 하며/하고 rule or a ㆍ-list split is called a condition; a
+     clause before 경우/자 is called coordinated).
+   - `attached_quality` is unreliable in both directions.
+   - `subject` is often empty or the wrong noun.
+   - noun + 하다 in `attached` (서면 하다, 3년 하다, 방법 하다) is a script artifact, yet a real cue: the noun before 하다 tells
+     what the clause fixes (a form, a value, a method).
+3. The deciding cue is usually who the subject or addressee is and what frame the clause stands in (condition head, proviso,
+   부칙, list introducer), not the attached verb. The same verb appears in several senses.
+4. Do not judge whether the rule is good, valid or wise. A line is a review candidate, not an error.
+
+## 3. Fields you write for every line
+### `sense`
+One sense name from your modality guide. Three names exist in every guide:
+- `other`: a readable clause of this modality that fits no sense. Say what it is in `note`.
+- `not_this_modality`: the clause does not have the packet's modality at all (the script misread the ending or the clause
+  belongs to another modality). Add `wrong_modality` to `script_error` and name the true modality in `note`.
+- `unclear`: you cannot read the clause (table fragment, heading, cut inside a parenthesis).
+When two senses fit, use the precedence list of the guide: the first sense on the list that fits wins.
+
+### `actor`
+Who the labelled predicate is about: who must, may or must not act; who does or omits the act; whose status is deemed or
+presumed. Take the type from the sentence, not from `subject`.
+- `state_or_public_body`: the State, the Government, a local government, a ministry or agency or its head named as the
+  authority (장관, 청장, 시ㆍ도지사, 시장ㆍ군수ㆍ구청장, 교육감), a committee as a body, a public institution or statutory
+  corporation doing public tasks (공단, 공사, 기금, 진흥원, 한국은행, 관리기관, 조직위원회), a school or university and its head
+  (학교의 장, 대학의 장), whether public or private.
+- `official_or_office_holder`: a post holder inside a public body or an individual public servant: 공무원, 위원, 위원장,
+  임직원 of a public body, 검사, 사법경찰관, 조사관, 간사, 군인, 교원. Officers of a private body (임원, 이사, 감사, 준법감시인)
+  are not officials: they take the type of their body.
+- `court`: 법원, 재판장, 판사, 법원사무관등, 등기관, 헌법재판소, 집행관.
+- `regulated_status_holder`: the subject noun names a licence, registration, permit, designation, certification or a
+  regulated trade or profession: …업자, …사업자, 허가ㆍ등록ㆍ지정ㆍ인증을 받은 자, 의사, 건축사, 사업시행자, 금융회사,
+  보험회사, 의료기관 and its head, designated 기관; also a member body of a trade or profession set up under a statute
+  (조합, 협회, 중앙회, 공제회, 연합회).
+- `private_person_or_business`: everyone else on the private side: 누구든지, 국민, a party, applicant, owner, creditor,
+  worker, 사업주, 사용자, a company or association under general private law, a person "who wants to" (…하려는 자), and a
+  role defined only by a contract position, size or activity (수급인, 원사업자, 발주자, 가맹본부, 대기업, 중소기업자, 노동조합).
+- `none_or_thing`: no actor: the subject is a thing, amount, period, document, provision, right, effect, or the make-up of a body.
+- `mixed`: two or more of the types above are named together (국가, 지방자치단체 및 사업자; 검사 또는 피고인), or a head of
+  "기관ㆍ시설ㆍ단체" that may be public or private.
+No subject written: infer the actor only when the sentence names it in another clause or phrase (…에게, …로부터, the
+subject of the clause before), or when the act can belong to one type only (허가, 부과, 징수, 재판, 등기); else `none_or_thing`.
+Do not guess from the title of the law. A thing as grammatical subject (열차는, 차량은, 서류는) stays `none_or_thing` even
+if a person stands behind it, unless the sentence names that person.
+Between `regulated_status_holder` and `private_person_or_business`: the first only when the subject noun itself names the
+licence, registration, designation, regulated trade or statute-made member body.
+
+### `clause_function`
+- `rule`: the clause is itself an operative rule: the final clause of the sentence, or an earlier clause coordinated at rule
+  level (…하며, …하고, …하되 followed by another rule).
+- `condition`: the clause is inside the head or trigger of another rule: before 경우, 때, 자, 것, 면, a relative clause on
+  any other noun (…하지 아니한 사람 / 정보 / 금액 / 시설), or a ground item of a penalty or cancellation list ("…하지 아니한 자").
+- `adverbial`: the clause tells how the main predicate is done: "without X" (…하지 아니하고 …할 수 있다), a means or a manner.
+- `embedded`: the clause sits inside a definition, a quoted or amended text, a read-as clause, a heading, a content clause
+  (…한다는 보증, …할 것임을 통보), or a list item that only describes a class of things.
+
+### `script_error`
+A list. Use `["none"]` when nothing is wrong; otherwise list every value that applies:
+- `wrong_modality`: the clause is not of the packet's modality (always with `not_this_modality`; also with the senses a guide marks).
+- `wrong_role`: `role` contradicts your `clause_function`. The script knows two levels only: assertion and coordinated
+  mean "a rule", condition means "not a rule". So role=condition on a `rule`, or role=assertion or coordinated on a
+  `condition`, `adverbial` or `embedded` clause, is `wrong_role`. role=condition on an `adverbial` or `embedded` clause is no error.
+- `bad_attached`: `attached` is not the word the ending attaches to: another clause's verb, a box character, a quote
+  fragment, `(none)` although a verb is there. Not an error: noun + 하다, one member of a ㆍ-compound (수립 for 수립ㆍ시행),
+  a short or conjugated stem of the right verb (보, 거치, 공개해서).
+- `bad_cut`: `clause` is not a readable clause of the sentence. Flag only when it opens with a dangling fragment that
+  cannot start a clause (있는, 되는, 없으면, 자는, 또는, 및, 항 …, or the bare ending 아니 된다), starts inside a parenthesis or
+  quote, is a table cell or heading, or runs over two sentences. A clause that begins at a full word and has only lost its
+  subject, a condition or earlier modifiers is not `bad_cut`.
+- `bad_proviso`: `proviso` is true but the labelled clause is not in a 다만 sentence, or false although it is.
+
+### `note`
+At most 15 words, in English, only when useful: for `other`, `not_this_modality`, `unclear`, and for a real doubt
+between two senses ("or regulated_party_duty"). Otherwise `""`.
+
+## 4. Output
+For each packet `<name>.jsonl` write `labels/<name>.labels.jsonl` in the run directory
+`out/runs/20261222-150659-modal_label-1d65/`. One JSON line per input line, same order, nothing else:
+`{"pid":"<pid>","sense":"<sense>","actor":"<actor>","clause_function":"<function>","script_error":["none"],"note":""}`
+Do not add, skip or reorder lines. The number of output lines must equal the number of input lines.
+
+## 5. What not to do
+- No web access. No other files: only this file, your guide and your packets. Do not open other labellers' output.
+- Judge each line alone. Do not carry a label from a similar line without reading the new sentence.
+- No script, regex or keyword rule may assign a label or a field. A script may only read the packet, show lines and write
+  the labels you decided. A tally of your own output is fine.
+- Do not label by `attached`, `group`, `role` or `subject` alone.
+- Do not quote more than a few words of a sentence in `note`.
+- Do not invent sense names. If nothing fits, use `other` with a note.

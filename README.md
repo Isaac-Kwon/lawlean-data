@@ -32,6 +32,7 @@ laws/<law_uid>/        meta.json, units.jsonl, refs_out.jsonl, lineage.jsonl, ru
                        (with sym results: sym.jsonl, vocab.jsonl; the Lean files are in lawlean-lean)
 index/                 laws.tsv, terms*.tsv, term_uses/, symbols*.tsv, symbol_uses/, edges_summary.tsv
 analyses/              law map, parsing-only analyses, reader bundles, with manifest.json (docs/DATA.md)
+interp/                interpretation outputs per law and producer track, with its own README and provenance
 ```
 
 The format is `lawlean.export/v2`, specified in
@@ -54,6 +55,13 @@ Try it locally:
 python -m http.server 8000
 # http://127.0.0.1:8000/export.json
 ```
+
+## Interpretation outputs
+
+`interp/` holds the outputs of the interpretation step per statute in four producer tracks (harness, batch, haiku,
+free) and a studies section, as content-addressed blobs and stage indexes: [interp/README.md](interp/README.md). It is
+large (about 4.4 GB of text; the Pages site leaves out the raw message batches). Its Lean files (9,749 blobs) are in
+[lawlean-lean](https://github.com/Isaac-Kwon/lawlean-lean) `interp/`. The outputs are model-generated and unchecked.
 
 ## Source, license and caveats
 

@@ -1,0 +1,39 @@
+# sym run 20261210_192139 (20261210_192139)
+
+- model `qwen4:35b-a3b`, think off, workers 8, 계획 19794, 이번 실행 35 ({'ok': 9, 'fail': 26}), 0.30시간
+- 수락 **9/35** (25.7%); 시도별 1회 2, 2회 4, 3회 3
+- 묶음별 수락: gold 9/35
+- 정답지 비교 (4조문): 슬롯 정렬 1.00, 규범 kind 1.00 (n=12), skip 종류 0.00 (n=0), tgt_class 0.08 (n=12), obj_class 0.33 (n=12)
+- tgt·obj 채움 (규범 23개, 14_sym_axes 보충 포함): tgt 100%, obj 100%
+- 평균 출력 토큰 1003, 평균 55초/요청
+- Lean: 법령 묶음 1개 → `out/sym_run/20261210_192139/lean` (`cd lean && lake env lean <home>/Documents/lawlean/out/sym_run/20261210_192139/lean/<법령>.lean`); 생성 실패 0
+
+
+## 실패 조문의 마지막 오류 (상위 40)
+
+- L011357.A6: 식 오류: A6.N2: undeclared symbol 국회 — 어휘 목록에 있는 이름을 쓰거나 vocab 에 새로 선언
+- L011357.A7: 식 오류: def:보호위원회: undeclared symbol 위원회 — 어휘 목록에 있는 이름을 쓰거나 vocab 에 새로 선언
+- L011357.A4: 식 오류: A4.N1: free variable 처리정보제공요구 in 대상 — 상수를 인자로 쓸 수 없다: ∃ b. 처리정보제공요구(b) ∧ 대상(…, b) 처럼 변수와 술어로
+- L011357.A7_4: 식 오류: A7_4.N2: variable ev shadows
+- L011357.A7_2: 식 오류: A7_2.N2: 임원 takes 1 args, got 2
+- L011357.A5: 식 오류: A5.N1: free variable 사생활보호도모시책 in 대상 — 상수를 인자로 쓸 수 없다: ∃ b. 사생활보호도모시책(b) ∧ 대상(…, b) 처럼 변수와 술어로
+- L011357.A2: 식 오류: def:가명처리: 처리 takes 2 args, got 3
+- L011357.A7_3: 식 오류: A7_3.N4: free variable 위원장직무 in 대상 — 상수를 인자로 쓸 수 없다: ∃ b. 위원장직무(b) ∧ 대상(…, b) 처럼 변수와 술어로
+- L011357.A7_13: 식 오류: A7_13.N1: free variable x in 보호위원회 — vars 나 ∀/∃ 로 묶을 것
+- L011357.A7_12: 식 오류: 행위자(…) 의 인자에 식·함수가 있다 ('(') — 인자는 변수만. P(x) 를 인자로 넣지 말고 ∃ y. P(y) ∧ 행위자(…, y) 로 (in '∀ e. 소위원회심의의결(e) ∧ ∃ s. 소위원회(s) ∧ 대상(e,s) ∧ ∃ e2. 행위자(e2,보호위원회(x)) ∧ 
+- L011357.A10: 식 오류: A10.N1: variable e shadows
+- L011357.A7_11: 식 오류: expected ), got '.' in '∃ w1. 위원(w1) ∧ w1 = w ∧ ((∃ b. 배우자(b,w1) ∨ 배우자였던(b,w1)) ∧ ((당사자관계(b,s)) ∨ (공동권리자의무자관계(b,s)))) ∨ ((∃ b. 친족(b,w1) ∨ 친족이었던(b,w1)) ∧ 당
+- L011357.A8_2: 식 오류: A8_2.N1: variable rq shadows
+- L011357.A3: 식 오류: A3.N5: undeclared symbol 관리 — 어휘 목록에 있는 이름을 쓰거나 vocab 에 새로 선언
+- L011357.A13_2: N1: vars, subject, cond 없음 (위임·벌칙 등이면 skip 으로 표시)
+- L011357.A9: 식 오류: A9.N1: variable es shadows
+- L011357.A11: 식 오류: A11.N1: variable e shadows
+- L011357.A12: 식 오류: def:표준지침: undeclared symbol 기준 — 어휘 목록에 있는 이름을 쓰거나 vocab 에 새로 선언
+- L011357.A19: 식 오류: A19.N1: free variable e0 in 제공 — vars 나 ∀/∃ 로 묶을 것
+- L011357.A11_2: 식 오류: A11_2.N1: variable y shadows
+- L011357.A16: 식 오류: 내용(…) 의 인자에 식·함수가 있다 ('(') — 인자는 변수만. P(x) 를 인자로 넣지 말고 ∃ y. P(y) ∧ 내용(…, y) 로 (in '∀ y. 정보주체(y,i) → ∃ e c. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 구체적으로알림
+- L011357.A20_2: 식 오류: A20_2.N1: variable z shadows
+- L011357.A17: 식 오류: 내용(…) 의 인자에 식·함수가 있다 ('(') — 인자는 변수만. P(x) 를 인자로 넣지 말고 ∃ y. P(y) ∧ 내용(…, y) 로 (in '개인정보(i) ∧ ∃ e. 고려(e) ∧ 행위자(e,x) ∧ 내용(e,합리적관련범위(i)) ∧ 내용(e,불이익발생여부(i)) ∧
+- L011357.A15: 식 오류: A15.N1: 법률특별규정 takes 2 args, got 1
+- L011357.A22_2: 식 오류: A22_2.N4: variable e shadows
+- L011357.A20: 식 오류: A20.N1: variable r shadows

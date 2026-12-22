@@ -1,0 +1,40 @@
+import json, os, collections, sys
+run = sys.argv[1]; src = sys.argv[2]
+alias = collections.Counter()
+for l in open(f"{src}/pid_alias.tsv", encoding="utf-8"):
+    p = l.rstrip("\n").split("\t")
+    if len(p) >= 2 and p[0] != "pid": alias[p[1]] += 1
+rows, lab = {}, {}
+for f in sorted(os.listdir(f"{run}/packets")):
+    for l in open(f"{run}/packets/{f}", encoding="utf-8"):
+        o = json.loads(l); rows[o["pid"]] = o
+for f in sorted(os.listdir(f"{run}/labels")):
+    if f.endswith(".labels.jsonl") and not f.startswith("x_"):
+        for l in open(f"{run}/labels/{f}", encoding="utf-8"):
+            l = l.strip()
+            if l: o = json.loads(l); lab[o["pid"]] = o
+missing = [p for p in rows if p not in lab]
+K = collections.Counter(); W = collections.Counter(); byrole = collections.defaultdict(collections.Counter)
+force = collections.defaultdict(collections.Counter); actor = collections.Counter(); bound = collections.Counter()
+for p, o in lab.items():
+    k = o["kind"]; r = rows[p]; w = 1 + alias.get(p, 0)
+    K[k] += 1; W[k] += w; byrole[r.get("role")][k] += 1; force[r.get("force")][k] += 1
+    if o.get("actor"): actor[o["actor"]] += 1
+    if o.get("bound_on"): bound[o["bound_on"]] += 1
+top = {"A_trigger": ["fallback_inability","officeholder_incapacity","personal_incapacity","unknown_or_unascertainable","time_bound_inability","payment_or_performance_default","undertaking_failure","object_or_system_failure","necessity_or_futility_test","excuse_for_inability"],
+       "B_bound_target": ["numeric_ceiling","engineered_impossibility"], "C_descriptor_pointer": ["class_or_definition_descriptor","legal_bar_reference"],
+       "D_mention": ["quoted_or_record_content"]}
+grp = {g: sum(K[k] for k in ks) for g, ks in top.items()}
+grp["E_not_other_or_unreadable"] = sum(v for k, v in K.items() if k.startswith("not_other") or k == "unreadable")
+n = sum(K.values())
+out = {"n_labelled": n, "n_packets_rows": len(rows), "missing": len(missing), "kinds": dict(K.most_common()),
+       "kinds_share": {k: round(v/n, 4) for k, v in K.most_common()}, "kinds_weighted_by_alias": dict(W.most_common()),
+       "top_groups": grp, "by_role": {r: dict(c.most_common()) for r, c in byrole.items()},
+       "by_force": {r: dict(c.most_common()) for r, c in force.items()}, "actor": dict(actor), "bound_on": dict(bound),
+       "not_other": [{"pid": p, "kind": o["kind"], "law": rows[p].get("law"), "article": rows[p].get("article"), "reason": o.get("reason")} for p, o in lab.items() if o["kind"].startswith("not_other")]}
+json.dump(out, open(f"{run}/summary.json","w",encoding="utf-8"), ensure_ascii=False, indent=1)
+with open(f"{run}/labels_merged.jsonl","w",encoding="utf-8") as w:
+    for p, o in lab.items(): w.write(json.dumps({**o, "role": rows[p].get("role"), "group": rows[p].get("group"), "force": rows[p].get("force"), "law": rows[p].get("law")}, ensure_ascii=False)+"\n")
+print(json.dumps({k: out[k] for k in ["n_labelled","missing","top_groups","actor","bound_on"]}, ensure_ascii=False))
+for k, v in K.most_common(): print(f"{k:34} {v:5} {v/n:6.1%}")
+print("not_other:", len(out["not_other"]))

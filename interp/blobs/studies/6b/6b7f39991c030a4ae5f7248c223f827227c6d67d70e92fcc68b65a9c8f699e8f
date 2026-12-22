@@ -1,0 +1,547 @@
+# Seed data for the term-relations layer (task HT). Written by reading; build_seed.py validates and exports it.
+# Term id: <lemma>[#sense][@scope uid]. Scope '*' = all laws.
+
+LH_RUN = "20261222-154943-law_history-8476"
+
+# (id, surfaces, kind, category, relative_to, scope_type, scope, base, restrictor, defined_in, def_form, lex, lex_family, base_symbol, gloss_en, note)
+T = []
+
+
+def t(id, surfaces, kind, category, scope_type="all", scope="*", base="", restrictor="", defined_in="", def_form="none",
+      lex="", lex_family="", base_symbol="", gloss="", note="", relative_to=""):
+    T.append(dict(term_id=id, surface=surfaces, lemma=id.split("@")[0].split("#")[0], sense=(id.split("@")[0].split("#") + [""])[1],
+                  kind=kind, category=category, relative_to=relative_to, scope_type=scope_type, scope=scope, base_term=base,
+                  restrictor=restrictor, defined_in=defined_in, definition_form=def_form, survey_lex=lex, survey_family=lex_family,
+                  base_symbol=base_symbol, gloss_en=gloss, note=note))
+
+
+# ---- persons, nationality ----
+t("사람", "사람", "lexeme", "natural_person", defined_in="L001706.A3", def_form="anchor", base_symbol="Lawlean.Base.«사람»",
+  gloss="natural person", note="민법 제3조 is an anchor, not a definition. Not in the survey lexicon (only '모든 사람').")
+t("누구든지", "누구든지|누구나|어느 누구|누구|어떤 기관이나 개인|어떠한 기관이나 개인", "lexeme", "person_any", lex="누구든지", lex_family="person",
+  gloss="anyone (universal subject)", note="A quantifier, not a class: top of the person lattice in the domain of its sentence. "
+  "Whether it reaches juristic persons depends on the rule. top=true.")
+t("모든 사람", "모든 사람", "alias", "natural_person", base="사람", lex="모든 사람", lex_family="person", gloss="every person")
+t("국민", "국민", "lexeme", "natural_person", defined_in="L001444.A2.P1", def_form="anchor", lex="국민", lex_family="person",
+  base_symbol="Lawlean.Base.«국민»", gloss="national of the Republic of Korea",
+  note="헌법 제2조제1항 leaves the conditions to statute (국적법). After '외국/…국가의' the surface means a foreign national: see '외국 국민'.")
+t("모든 국민", "모든 국민", "alias", "natural_person", base="국민", lex="국민", lex_family="person", gloss="every national")
+t("대한민국의 국민", "대한민국의 국민|대한민국 국민", "alias", "natural_person", base="국민", lex="국민", lex_family="person", gloss="national of the Republic of Korea (full form)")
+t("국민@L001707", "국민", "lexeme", "natural_person", "family", "L001707", defined_in="L001707.A2.I1", def_form="main", lex="국민", lex_family="person",
+  gloss="national (출입국관리법)", note="시행규칙 L008494.A1 restates it as an abbreviation.")
+t("대한민국 국민@L000297", "대한민국 국민", "lexeme", "person_any", "law", "L000297", defined_in="L000297.A2.I1", def_form="main",
+  gloss="Korean national incl. domestic corporations (해외자원개발 사업법)", note="Same surface as the alias of 국민 but includes juristic persons.")
+t("외국인", "외국인", "lexeme", "natural_person", defined_in="L001444.A6.P2", def_form="anchor", lex="외국인", lex_family="foreigner",
+  base_symbol="Lawlean.Base.«외국인»", gloss="person without Korean nationality (generic)")
+t("외국인@L001707", "외국인", "lexeme", "natural_person", "family", "L001707", defined_in="L001707.A2.I2", def_form="main", lex="외국인", lex_family="foreigner",
+  gloss="foreigner (출입국관리법)")
+t("외국인@L001435", "외국인", "lexeme", "natural_person", "law", "L001435", defined_in="L001435.A3.P1", def_form="abbr", lex="외국인", lex_family="foreigner",
+  gloss="foreigner (국적법)")
+t("외국인@L000660", "외국인", "lexeme", "person_any", "law", "L000660", defined_in="L000660.A2.P1.I1", def_form="main", lex="외국인", lex_family="foreigner",
+  gloss="foreign investor class incl. foreign corporations (외국인투자 촉진법)", note="Adopted by reference in at least 7 special-zone acts.")
+t("외국 국민", "외국 국민|…국가의 국민|우방국 국민|당사국의 국민", "lexeme", "natural_person", lex="외국 국민", lex_family="foreigner",
+  gloss="national of a foreign state", note="The survey's /foreign_national holder (holders.foreign_before); the survey folds it into 외국인 with closeness 0.6.")
+t("우방국 국민@L001427.A2", "우방국 국민", "phrase", "natural_person", "unit", "L001427.A2", base="외국 국민", restrictor="우방국",
+  gloss="national of a friendly state (상훈법 제2조)", note="'우방국' has no definition in the pinned corpus (used only in 상훈법 and 군예식령).")
+t("미수교국등 국민@L001707.A7.P4", "…국가의 국민", "phrase", "natural_person", "unit", "L001707.A7.P4", base="외국 국민",
+  restrictor="대한민국과 수교하지 아니한 국가나 법무부장관이 외교부장관과 협의하여 지정한 국가의", gloss="national of a non-recognised or designated state")
+t("재외국민", "재외국민", "lexeme", "natural_person", defined_in="L001444.A2.P2", def_form="anchor", lex="재외국민", lex_family="person",
+  gloss="national abroad (generic, undefined in 헌법)", note="At least five statutory senses with different extensions; never merge them.")
+t("재외국민@L010444", "재외국민", "lexeme", "natural_person", "law", "L010444", defined_in="L010444.A4_2.P1", def_form="abbr", lex="재외국민", lex_family="person",
+  gloss="national residing or staying abroad (가족관계등록법)")
+t("재외국민@L013242", "재외국민", "lexeme", "natural_person", "law", "L013242", defined_in="L013242.A2.I1", def_form="main", lex="재외국민", lex_family="person",
+  gloss="national residing, staying or visiting abroad (영사조력법)")
+t("재외국민@L001999", "재외국민", "lexeme", "natural_person", "law", "L001999", defined_in="L001999.A2.I1", def_form="abbr", lex="재외국민", lex_family="person",
+  gloss="national with foreign permanent residence or residing abroad to settle (재외동포법)")
+t("재외국민@L001170", "재외국민", "lexeme", "natural_person", "law", "L001170", defined_in="L001170.A2.I1", def_form="main", lex="재외국민", lex_family="person",
+  gloss="national registered under 재외국민등록법 (특례법)")
+t("재외국민@L001655", "재외국민", "lexeme", "natural_person", "law", "L001655", defined_in="L001655.A6.P1.I3", def_form="list_item", lex="재외국민", lex_family="person",
+  gloss="returning national abroad who registers residence (주민등록법)")
+t("등록대상 국민@L000001.A2", "대한민국 국민", "phrase", "natural_person", "unit", "L000001.A2", base="국민",
+  restrictor="외국의 일정한 지역에 계속하여 90일을 초과하여 거주하거나 체류할 의사를 가지고 그 지역에 체류하는", gloss="national who must register abroad (재외국민등록법 제2조)")
+t("재외국민@L000001.A3", "재외국민", "phrase", "natural_person", "law", "L000001", base="재외국민", restrictor="제2조에 따른 등록을 하려는",
+  defined_in="L000001.A3", def_form="abbr", lex="재외국민", lex_family="person", gloss="the person to be registered (등록대상자)")
+t("외국에 있는 국민@L010444.A35.P2", "대한민국의 국민", "phrase", "natural_person", "unit", "L010444.A35.P2", base="국민",
+  restrictor="(그가) 있는 지역이 재외공관의 관할에 속하지 아니하는 경우", gloss="national located abroad (가족관계등록법 제35조제2항)",
+  note=f"Wording kept from the 2008 text; 제34조 and 제35조제1항 switched to 재외국민 on 2015-07-01 (run {LH_RUN}).")
+t("주민@L001656", "주민", "lexeme", "person_any", "law", "L001656", defined_in="L001656.A16", def_form="main", lex="주민", lex_family="person",
+  gloss="resident of a local government (지방자치법): anyone with an address in its area")
+t("주민@L001655", "주민", "lexeme", "natural_person", "law", "L001655", defined_in="L001655.A6.P1", def_form="abbr", lex="주민", lex_family="person",
+  gloss="registered-resident class (주민등록법); foreigners excepted")
+t("주민(재외국민 제외)@L001655.A10.P1", "주민(재외국민은 제외한다)", "phrase", "natural_person", "unit", "L001655.A10.P1", base="주민@L001655",
+  restrictor="재외국민은 제외한다", gloss="resident other than a national abroad")
+t("주민등록 주민인 국민@L001725.A16.P3", "주민으로서 18세 이상의 국민", "phrase", "natural_person", "unit", "L001725.A16.P3", base="국민",
+  restrictor="선거일 현재 계속하여 60일 이상 해당 지방자치단체의 관할구역에 주민등록이 되어 있는 주민으로서 18세 이상",
+  gloss="national aged 18+ with 60 days of resident registration (공직선거법 제16조제3항)", note="The survey reads the holder as '주민'; the head noun is 국민.")
+t("개인", "개인", "lexeme", "natural_person", lex="개인", lex_family="person", gloss="individual (natural person)",
+  note="In 양벌규정 '법인 또는 개인' it is the principal of the offender; L002005.A2.I3 defines a narrow sense.")
+t("병역의무 이행자@L001444.A39.P2", "누구든지", "phrase", "natural_person", "unit", "L001444.A39.P2", base="누구든지", restrictor="병역의무의 이행으로 인하여",
+  gloss="anyone who performs military service duty (헌법 제39조제2항)")
+
+# ---- criminal procedure ----
+t("형사피고인@L001444", "형사피고인", "lexeme", "role", "law", "L001444", lex="형사피고인", lex_family="accused", relative_to="case",
+  gloss="criminal defendant (헌법 12④ 단서, 27③④, 28)", note="Not defined in 헌법.")
+t("피고인@L001671", "피고인", "lexeme", "role", "family", "L001671", lex="피고인", lex_family="accused", base_symbol="Lawlean.Base.«피고인»", relative_to="case",
+  gloss="defendant in a criminal case (형사소송법)", note="No definition article in the corpus (terms.jsonl has none).")
+t("형사피의자@L001444", "형사피의자", "lexeme", "role", "law", "L001444", lex="형사피의자", lex_family="accused", relative_to="case",
+  gloss="criminal suspect (헌법 28)")
+t("피의자@L001671", "피의자", "lexeme", "role", "family", "L001671", lex="피의자", lex_family="accused", base_symbol="Lawlean.Base.«피의자»", relative_to="case",
+  gloss="suspect (형사소송법)", note="No definition article in the corpus; 2 laws use it as an abbreviation of longer phrases.")
+t("체포ㆍ구속된 사람@L001444.A12", "누구든지", "phrase", "natural_person", "unit", "L001444.A12", base="누구든지", restrictor="체포 또는 구속을 당한",
+  relative_to="case", gloss="anyone arrested or detained (헌법 12④ 본문, 12⑤, 12⑥)")
+t("체포ㆍ구속된 피의자@L001671", "체포되거나 구속된 피의자", "phrase", "role", "family", "L001671", base="피의자@L001671", restrictor="체포되거나 구속된",
+  defined_in="L001671.A214_2.P10", def_form="phrase", relative_to="case", gloss="arrested or detained suspect")
+t("구속된 피고인@L001671", "피고인이 구속된 때", "phrase", "role", "family", "L001671", base="피고인@L001671", restrictor="구속된",
+  defined_in="L001671.A33.P1.I1", def_form="phrase", relative_to="case", gloss="detained defendant")
+t("피고#civil", "피고", "lexeme", "role", lex="피고", lex_family="accused", base_symbol="Lawlean.Base.«피고»", relative_to="case",
+  gloss="defendant in a civil action", note="The survey lexicon files it under family 'accused'; it is not a criminal status.")
+
+# ---- victims ----
+t("피해자", "피해자", "lexeme", "role", lex="피해자", lex_family="victim", base_symbol="Lawlean.Base.«피해자»", relative_to="event",
+  gloss="victim (generic)", note="22 main-form statutory definitions in the corpus, each tied to one event or offence type: do not merge.")
+t("범죄피해자@L010109", "범죄피해자", "lexeme", "role", "law", "L010109", defined_in="L010109.A3.P1.I1", def_form="main", lex="범죄피해자", lex_family="victim",
+  relative_to="event", gloss="crime victim incl. spouse and close relatives (범죄피해자 보호법)")
+t("범죄피해자@L014071", "범죄피해자", "lexeme", "role", "law", "L014071", defined_in="L014071.A3.P1.I2", def_form="abbr", lex="범죄피해자", lex_family="victim",
+  relative_to="event", gloss="victim of a trafficking offence (인신매매등범죄피해자)")
+t("피해자@L014071", "피해자", "lexeme", "role", "law", "L014071", defined_in="L014071.A3.P1", def_form="abbr", lex="피해자", lex_family="victim",
+  relative_to="event", gloss="trafficking victim under protection (인신매매등피해자)")
+t("형사피해자@L001444", "형사피해자", "lexeme", "role", "law", "L001444", lex="형사피해자", lex_family="victim", relative_to="case",
+  gloss="victim of the crime tried in the case (헌법 27⑤)")
+t("언론ㆍ출판 피해자@L001444.A21.P4", "피해자", "phrase", "role", "unit", "L001444.A21.P4", base="피해자", restrictor="언론ㆍ출판이 (그의) 명예나 권리를 침해한",
+  relative_to="event", gloss="person whose honour or rights a publication infringed (헌법 21④)")
+t("범죄피해 국민@L001444.A30", "국민", "phrase", "natural_person", "unit", "L001444.A30", base="국민",
+  restrictor="타인의 범죄행위로 인하여 생명ㆍ신체에 대한 피해를 받은", relative_to="event", gloss="national harmed in life or body by another's crime (헌법 30)")
+
+# ---- labour ----
+t("근로자", "근로자", "lexeme", "role", lex="근로자", lex_family="worker", relative_to="business", gloss="worker (generic)",
+  note="17 main-form statutory definitions; 9 adopt 근로기준법's by reference.")
+t("노동자", "노동자", "alias", "role", base="근로자", lex="근로자", lex_family="worker", relative_to="business", gloss="worker (other word)")
+t("근로자@L001872", "근로자", "lexeme", "role", "family", "L001872", defined_in="L001872.A2.P1.I1", def_form="main", lex="근로자", lex_family="worker",
+  relative_to="business", gloss="worker (근로기준법)")
+t("근로자@L000143", "근로자", "lexeme", "role", "family", "L000143", defined_in="L000143.A2.I1", def_form="main", lex="근로자", lex_family="worker",
+  gloss="worker (노동조합법): lives on wages or similar income")
+t("근로자@L000130", "근로자", "lexeme", "role", "family", "L000130", defined_in="L000130.A2.I4", def_form="main", lex="근로자", lex_family="worker",
+  gloss="worker (남녀고용평등법): employed or willing to work")
+t("근로자@L001766", "근로자", "lexeme", "role", "family", "L001766", defined_in="L001766.A2.I3", def_form="main_ref", lex="근로자", lex_family="worker", relative_to="business",
+  gloss="worker (산업안전보건법)")
+t("근로자@L009589", "근로자", "lexeme", "role", "family", "L009589", defined_in="L009589.A2.I2", def_form="main_ref", lex="근로자", lex_family="worker", relative_to="business",
+  gloss="worker (보험료징수법)")
+t("근로자@L001760", "근로자", "lexeme", "role", "family", "L001760", defined_in="L001760.A5.I2", def_form="main_ref", lex="근로자", lex_family="worker", relative_to="business",
+  gloss="worker (산업재해보상보험법)")
+t("근로자@L001763", "근로자", "lexeme", "role", "family", "L001763", defined_in="L001763.A2.I5", def_form="main_ref", lex="근로자", lex_family="worker", relative_to="business",
+  gloss="worker (장애인고용법): 근로기준법 worker minus short-hours workers")
+t("근로자@L001781", "근로자", "lexeme", "role", "family", "L001781", defined_in="L001781.A3.P1.I1", def_form="main", lex="근로자", lex_family="worker", relative_to="business",
+  gloss="worker (국민연금법): incl. directors and officers of a corporation")
+t("근로자@L001971", "근로자", "lexeme", "role", "family", "L001971", defined_in="L001971.A3.I1", def_form="main", lex="근로자", lex_family="worker",
+  gloss="worker (국민건강보험법): excl. officials and school staff")
+t("근로자@L001444", "근로자", "lexeme", "role", "law", "L001444", lex="근로자", lex_family="worker", gloss="worker (헌법 32, 33)", note="Not defined in 헌법.")
+t("사용자#employer", "사용자", "lexeme", "role", lex="사용자", lex_family="employer", relative_to="business", gloss="employer (generic)",
+  note="Homonym of 사용자#user. 민법 제756조's 사용자 (Lawlean.Base.«사용자», a relation) is a third, civil-liability sense.")
+t("사용자#employer@L001872", "사용자", "lexeme", "role", "family", "L001872", defined_in="L001872.A2.P1.I2", def_form="main", lex="사용자", lex_family="employer",
+  relative_to="business", gloss="employer side (근로기준법): owner, manager, or person acting for the owner")
+t("사용자#employer@L000143", "사용자", "lexeme", "role", "family", "L000143", defined_in="L000143.A2.I2", def_form="main", lex="사용자", lex_family="employer",
+  relative_to="business", gloss="employer side (노동조합법), incl. a deemed controlling party")
+t("사용자#employer@L001781", "사용자", "lexeme", "role", "family", "L001781", defined_in="L001781.A3.P1.I2", def_form="main", lex="사용자", lex_family="employer",
+  relative_to="business", gloss="employer (국민연금법) = owner of the workplace")
+t("사용자#employer@L001971", "사용자", "lexeme", "role", "family", "L001971", defined_in="L001971.A3.I2", def_form="main", lex="사용자", lex_family="employer",
+  gloss="employer (국민건강보험법): owner, head of agency, school operator")
+t("사용자#user", "사용자", "lexeme", "role", lex="사용자", lex_family="employer", gloss="user of a facility, product or service (generic)",
+  note="The survey rejects it by RE_HOMONYM_USER; when that misses, it lands in family 'employer'.")
+t("사용자#user@L012345", "사용자", "lexeme", "role", "family", "L012345", defined_in="L012345.A2.P1.I6", def_form="main", gloss="tenant-user of an apartment (공동주택관리법)")
+t("사용자#user@L001809", "사용자", "lexeme", "role", "family", "L001809", defined_in="L001809.A2.I28", def_form="main_ref", gloss="user (주택법), by reference")
+t("사용자#user@L001866", "사용자", "lexeme", "role", "family", "L001866", defined_in="L001866.A2.I4", def_form="main", gloss="user of district energy (집단에너지사업법)")
+t("사업주", "사업주", "lexeme", "role", lex="사업주", lex_family="employer", relative_to="business", gloss="business owner who employs (generic)")
+t("고용주@L001622", "고용주", "lexeme", "role", "law", "L001622", defined_in="L001622.A2.P1.I5", def_form="main", lex="사업주", lex_family="employer",
+  gloss="head of an enterprise employing a person liable for service (병역법)", note="The survey lexicon maps 고용주 to canonical 사업주; no relation seeded (worklist).")
+t("사업주@L001872", "사업주", "lexeme", "role", "family", "L001872", lex="사업주", lex_family="employer", relative_to="business",
+  gloss="business owner (근로기준법)", note="Used but not defined; the definition of 사용자 names it as its first member.")
+t("사업주@L001766", "사업주", "lexeme", "role", "family", "L001766", defined_in="L001766.A2.I4", def_form="main", lex="사업주", lex_family="employer", relative_to="business",
+  gloss="business owner who uses workers (산업안전보건법)")
+t("사업주@L001763", "사업주", "lexeme", "role", "family", "L001763", defined_in="L001763.A2.I4", def_form="main", lex="사업주", lex_family="employer", relative_to="business",
+  gloss="business owner who uses or will use workers (장애인고용법)")
+t("사업주@L009589", "사업주", "lexeme", "role", "family", "L009589", lex="사업주", lex_family="employer", relative_to="business",
+  gloss="business owner (보험료징수법)", note="Used but not defined.")
+t("사업주@L013993", "사업주", "lexeme", "role", "law", "L013993", defined_in="L013993.A2.I8", def_form="main", lex="사업주", lex_family="employer",
+  gloss="business owner incl. one without workers (중대재해처벌법)")
+t("중ㆍ소기업 사업주등@L001760.A124", "중ㆍ소기업 사업주등", "phrase", "role", "unit", "L001760.A124", base="사업주", restrictor="중ㆍ소기업 … 및 그 배우자 또는 4촌 이내의 친족",
+  defined_in="L001760.A124.P3", def_form="abbr", gloss="small-business owner and relatives deemed workers (산재보험법 제124조)")
+
+# ---- business ----
+t("사업자", "사업자", "lexeme", "person_any", lex="사업자", lex_family="business", gloss="business operator (generic)", note="18 main-form statutory definitions.")
+t("사업자@L001591", "사업자", "lexeme", "person_any", "family", "L001591", defined_in="L001591.A2.I1", def_form="main", lex="사업자", lex_family="business",
+  gloss="undertaking (공정거래법)")
+t("사업자@L001589", "사업자", "lexeme", "person_any", "family", "L001589", defined_in="L001589.A2.I2", def_form="main", lex="사업자", lex_family="business",
+  gloss="supplier of goods or services (소비자기본법)")
+t("사업자@L001571", "사업자", "lexeme", "person_any", "family", "L001571", defined_in="L001571.A2.I3", def_form="main", lex="사업자", lex_family="business",
+  gloss="independent supplier, for profit or not (부가가치세법)")
+t("사업자@L000173", "사업자", "lexeme", "person_any", "law", "L000173", lex="사업자", lex_family="business", gloss="business operator (환경정책기본법)", note="Used but not defined.")
+t("사업자@L002016", "사업자", "lexeme", "person_any", "law", "L002016", defined_in="L002016.A22.P1", def_form="abbr", lex="사업자", lex_family="business",
+  gloss="proponent of an assessed project (환경영향평가법)", note="The abbreviation is scoped to chapters ('이하 이 장에서'); 제3조 uses the word before it.")
+t("소비자@L001589", "소비자", "lexeme", "person_any", "family", "L001589", defined_in="L001589.A2.I1", def_form="main", lex="소비자", lex_family="consumer",
+  gloss="consumer (소비자기본법)")
+t("영업자", "영업자", "lexeme", "person_any", lex="사업자", lex_family="business", gloss="licensed or registered operator (generic)",
+  note="The survey lexicon maps 영업자 to canonical 사업자; the term layer keeps them apart.")
+t("영업자@L001805", "영업자", "lexeme", "person_any", "family", "L001805", defined_in="L001805.A2.I10", def_form="main", lex="사업자", lex_family="business",
+  relative_to="business", gloss="licensed, reported or registered food business (식품위생법)")
+t("영업자@L001507", "영업자", "lexeme", "person_any", "family", "L001507", defined_in="L001507.A8.P1", def_form="abbr", lex="사업자", lex_family="business",
+  relative_to="business", gloss="licensed or reported livestock-product business (축산물 위생관리법)")
+t("종업원", "종업원", "lexeme", "role", lex="종업원", lex_family="worker", relative_to="business", gloss="employee, staff (generic)")
+t("종업원@L001591", "종업원", "lexeme", "role", "family", "L001591", defined_in="L001591.A2.I1", def_form="abbr", lex="종업원", lex_family="worker", relative_to="business",
+  gloss="person continuously engaged in a company's business other than an officer (공정거래법)")
+t("종업원@L001649", "종업원", "lexeme", "role", "unit", "L001649.A74", defined_in="L001649.A74.I8", def_form="main", lex="종업원", lex_family="worker",
+  relative_to="business", gloss="staff of a business place (지방세법, 주민세)")
+t("종업원@L001507", "종업원", "lexeme", "role", "family", "L001507", lex="종업원", lex_family="worker", relative_to="business", gloss="staff of the operator (축산물 위생관리법)", note="Used but not defined.")
+t("종업원@L001805", "종업원", "lexeme", "role", "family", "L001805", lex="종업원", lex_family="worker", relative_to="business", gloss="staff of the operator (식품위생법)", note="Used but not defined.")
+
+# ---- public bodies, officials ----
+t("국가", "국가", "lexeme", "public_body", lex="국가", lex_family="public", base_symbol="Lawlean.Base.«국가»", gloss="the State")
+t("지방자치단체", "지방자치단체", "lexeme", "public_body", lex="지방자치단체", lex_family="public", base_symbol="Lawlean.Base.«지방자치단체»", gloss="local government (generic)")
+t("지방자치단체@L001656", "지방자치단체", "lexeme", "public_body", "family", "L001656", defined_in="L001656.A2.P1", def_form="main", lex="지방자치단체", lex_family="public",
+  gloss="local government (지방자치법 제2조 kinds)")
+t("지방자치단체@L011170", "지방자치단체", "lexeme", "public_body", "law", "L011170", defined_in="L011170.A2.I3", def_form="main", lex="지방자치단체", lex_family="public",
+  gloss="local government incl. education offices, excl. 제주 (공공감사법)")
+t("공무원", "공무원", "lexeme", "role", defined_in="L001444.A7.P1", def_form="anchor", lex="공무원", lex_family="official", base_symbol="Lawlean.Base.«공무원»",
+  gloss="public official (generic)", note="42 definitions in the corpus, 37 of them abbreviations.")
+t("공무원@L001719", "공무원", "lexeme", "role", "family", "L001719", defined_in="L001719.A2.P1", def_form="abbr", lex="공무원", lex_family="official", gloss="State official (국가공무원법)")
+t("공무원@L001653", "공무원", "lexeme", "role", "family", "L001653", defined_in="L001653.A2.P1", def_form="abbr", lex="공무원", lex_family="official", gloss="local official (지방공무원법)")
+t("공무원@L001242", "공무원", "lexeme", "role", "family", "L001242", defined_in="L001242.A2.P1", def_form="abbr", lex="공무원", lex_family="official",
+  gloss="official or private person entrusted with public duties (국가배상법)")
+t("공무원@L001971", "공무원", "lexeme", "role", "family", "L001971", defined_in="L001971.A3.I4", def_form="main", lex="공무원", lex_family="official",
+  gloss="person regularly engaged in public duties for the State or a local government (국민건강보험법)")
+t("법관", "법관", "lexeme", "role", lex="법관", lex_family="official", base_symbol="Lawlean.Base.«법관»", gloss="judge")
+t("검사#prosecutor", "검사", "lexeme", "role", lex="검사", lex_family="official", base_symbol="Lawlean.Base.«검사»", gloss="public prosecutor")
+t("검사#inspection@L011892", "검사", "lexeme", "non_person", "family", "L011892", defined_in="L011892.A2.I3", def_form="main", gloss="inspection (an act, not a person)",
+  note="Homonym of 검사#prosecutor; the survey rejects it by RE_HOMONYM_INSPECT.")
+
+# ---------------------------------------------------------------------------------------------------------------------
+R = []
+_n = [0]
+
+
+def r(type, a, b, status, src_kind, src_uid, evidence, scope=("all", "*"), strict=None, mode=None, note="", implies=None, group="", **extra):
+    _n[0] += 1
+    d = dict(id=f"TR-{_n[0]:04d}", type=type, a=a, b=b, strict=strict, mode=mode, scope=dict(type=scope[0], uid=scope[1]),
+             source=dict(kind=src_kind, uid=src_uid), status=status, evidence=evidence, note=note, group=group)
+    if implies:
+        d["implies"] = implies
+    d.update(extra)
+    R.append(d)
+    return d["id"]
+
+
+ALL = ("all", "*")
+# ---- A. aliases ----
+r("equal", "모든 국민", "국민", "inferred", "reading", "L001444.A11.P1", "모든 국민은 법 앞에 평등하다.", group="alias",
+  note="Quantified surface of the same class.")
+r("equal", "대한민국의 국민", "국민", "inferred", "reading", "L001444.A2.P1", "대한민국의 국민이 되는 요건은 법률로 정한다.", group="alias")
+r("defined_as", "국민@L001707", "대한민국의 국민", "statutory", "definition", "L001707.A2.I1", "\"국민\"이란 대한민국의 국민을 말한다.",
+  scope=("family", "L001707"), implies="equal", group="nationality")
+r("equal", "모든 사람", "사람", "inferred", "reading", "L000173.A2.P2", "모든 사람들에게 실질적인 참여를 보장하고", group="alias")
+r("equal", "개인", "사람", "inferred", "reading", "L001444.A10", "국가는 개인이 가지는 불가침의 기본적 인권을 확인하고 이를 보장할 의무를 진다.", group="alias",
+  note="Generic sense only; law-specific senses (L002005.A2.I3) are not covered.")
+r("equal", "노동자", "근로자", "inferred", "reading", "L001872.A2.P1.I1", "\"근로자\"란 직업의 종류와 관계없이 임금을 목적으로 사업이나 사업장에 근로를 제공하는 사람을 말한다.",
+  group="alias", note="Follows the survey lexicon; no statute in the seed equates the two words.")
+
+# ---- B. nationality ----
+r("subset", "국민", "사람", "inferred", "reading", "L001435.A2.P1", "다음 각 호의 어느 하나에 해당하는 자는 출생과 동시에 대한민국 국적(國籍)을 취득한다.",
+  strict=True, group="nationality", note="Same content as Lawlean.Base.«국민».isa. No statute says it in so many words.")
+r("defined_as", "외국인@L001707", "사람", "statutory", "definition", "L001707.A2.I2", "\"외국인\"이란 대한민국의 국적을 가지지 아니한 사람을 말한다.",
+  scope=("family", "L001707"), implies="subset", group="nationality", note="Genus named in the definition: 사람. Same wording in 난민법 L011546.A2.I6.")
+r("disjoint", "외국인@L001435", "국민", "statutory", "definition", "L001435.A3.P1", "대한민국의 국민이 아닌 자(이하 \"외국인\"이라 한다)",
+  scope=("law", "L001435"), group="nationality")
+r("disjoint", "국민@L001707", "외국인@L001707", "statutory", "definition", "L001707.A2.I2", "\"외국인\"이란 대한민국의 국적을 가지지 아니한 사람을 말한다.",
+  scope=("family", "L001707"), group="nationality", note="Follows from the two definition items L001707.A2.I1 and L001707.A2.I2 taken together.")
+r("disjoint", "국민", "외국인", "inferred", "reading", "L001435.A11_2.P1", "대한민국의 법령 적용에서 대한민국 국민으로만 처우한다.", group="nationality",
+  note="Generic senses. A dual national is treated as a national only (국적법 제11조의2). Law-specific senses of 외국인 (L000660) differ.")
+r("subset", "외국인", "사람", "inferred", "reading", "L001707.A2.I2", "\"외국인\"이란 대한민국의 국적을 가지지 아니한 사람을 말한다.", strict=True, group="nationality",
+  note="Generic sense read from the most common statutory definition.")
+r("equal", "외국인@L001707", "외국인", "inferred", "reading", "L001707.A2.I2", "\"외국인\"이란 대한민국의 국적을 가지지 아니한 사람을 말한다.", group="nationality")
+r("equal", "외국인@L001435", "외국인", "inferred", "reading", "L001435.A3.P1", "대한민국의 국민이 아닌 자(이하 \"외국인\"이라 한다)", group="nationality")
+r("defined_as", "외국인@L000660", None, "statutory", "definition", "L000660.A2.P1.I1",
+  "\"외국인\"이란 외국의 국적을 가지고 있는 개인, 외국의 법률에 따라 설립된 법인(이하 \"외국법인\"이라 한다) 및 대통령령으로 정하는 국제경제협력기구를 말한다.",
+  scope=("law", "L000660"), group="nationality", note="No genus term; includes juristic persons.")
+r("overlap", "외국인@L000660", "외국인", "inferred", "reading", "L000660.A2.P1.I1", "외국의 법률에 따라 설립된 법인(이하 \"외국법인\"이라 한다)", group="nationality",
+  note="Foreign corporations are in the first and not in the second; a stateless person is in the second and not in the first.")
+r("defined_as", "대한민국 국민@L000297", None, "statutory", "definition", "L000297.A2.I1",
+  "\"대한민국 국민\"이란 대한민국의 국적을 가진 사람과 대한민국 법률에 따라 설립된 법인을 말한다.", scope=("law", "L000297"), group="nationality")
+r("subset", "국민", "대한민국 국민@L000297", "statutory", "definition", "L000297.A2.I1", "대한민국의 국적을 가진 사람과 대한민국 법률에 따라 설립된 법인을 말한다.",
+  scope=("law", "L000297"), strict=True, group="nationality", note="Shows why the surface '대한민국 국민' cannot be one term for all laws.")
+r("overlap", "외국 국민", "외국인", "inferred", "reading", "L001435.A11_2.P1", "대한민국 국적과 외국 국적을 함께 가지게 된 사람", group="nationality",
+  note="A dual national is a foreign national but not an 외국인; a stateless person is an 외국인 but no foreign national. The survey treats the two as one class (closeness 0.6).")
+r("subset", "미수교국등 국민@L001707.A7.P4", "외국인@L001707", "inferred", "reading", "L001707.A7.P4", "외국인입국허가서를 가지고 입국할 수 있다.",
+  scope=("unit", "L001707.A7"), strict=True, group="nationality", note="The provision sits in the article on entry of foreigners and gives them a foreigner entry permit.")
+r("subset", "우방국 국민@L001427.A2", "외국 국민", "inferred", "reading", "L001427.A2", "대한민국 국민이나 우방국 국민으로서", scope=("unit", "L001427.A2"), group="nationality")
+r("unknown", "우방국 국민@L001427.A2", "외국인", "unknown", "reading", "L001427.A2", "대한민국 국민이나 우방국 국민으로서 대한민국에 뚜렷한 공적(功績)을 세운 사람에게 수여한다.",
+  scope=("law", "L001427"), group="nationality", candidates=["subset", "overlap"],
+  note="제1조 says '대한민국 국민이나 외국인'. '우방국' is undefined in the pinned corpus, so the extension of the class in 제2조 cannot be fixed from statute.")
+
+# ---- C. 재외국민 ----
+r("defined_as", "재외국민@L010444", "국민", "statutory", "definition", "L010444.A4_2.P1", "외국에 거주하거나 체류하는 대한민국 국민(이하 \"재외국민\"이라 한다)",
+  scope=("law", "L010444"), implies="subset", group="overseas", note="Added on 2015-07-01 by 법률 제13124호 (run " + LH_RUN + ").")
+r("defined_as", "재외국민@L013242", "국민", "statutory", "definition", "L013242.A2.I1", "\"재외국민\"이란 외국에 거주, 체류 또는 방문하는 대한민국 국민을 말한다.",
+  scope=("law", "L013242"), implies="subset", group="overseas")
+r("defined_as", "재외국민@L001999", "국민", "statutory", "definition", "L001999.A2.I1",
+  "대한민국의 국민으로서 외국의 영주권(永住權)을 취득한 자 또는 영주할 목적으로 외국에 거주하고 있는 자(이하 \"재외국민\"이라 한다)", scope=("law", "L001999"), implies="subset", group="overseas")
+r("defined_as", "재외국민@L001170", "국민", "statutory", "definition", "L001170.A2.I1", "\"재외국민\"이란 대한민국 국민으로서 「재외국민등록법」에 따라 등록된 사람을 말한다.",
+  scope=("law", "L001170"), implies="subset", group="overseas")
+r("includes_by_reference", "재외국민@L001170", "등록대상 국민@L000001.A2", "statutory", "cross_reference", "L001170.A2.I1", "「재외국민등록법」에 따라 등록된 사람",
+  scope=("law", "L001170"), implies="none", modifier="registered", group="overseas",
+  note="The reference is to registration under the other act; whether every registered person is within its 제2조 class is not decided here.")
+r("includes_by_reference", "재외국민@L001655", "재외국민@L001999", "statutory", "cross_reference", "L001655.A6.P1.I3",
+  "재외국민: 「재외동포의 출입국과 법적 지위에 관한 법률」 제2조제1호에 따른 국민으로서 「해외이주법」 제12조에 따른 영주귀국의 신고를 하지 아니한 사람 중 다음 각 목의 어느 하나의 경우",
+  scope=("law", "L001655"), implies="subset", modifier="narrowed", group="overseas")
+r("subset", "재외국민@L010444", "재외국민@L013242", "inferred", "reading", "L013242.A2.I1", "외국에 거주, 체류 또는 방문하는 대한민국 국민", group="overseas",
+  note="'거주하거나 체류하는' against '거주, 체류 또는 방문하는'.")
+r("overlap", "재외국민@L001999", "재외국민@L010444", "inferred", "reading", "L001999.A2.I1", "외국의 영주권(永住權)을 취득한 자", group="overseas",
+  note="A holder of foreign permanent residence who lives in Korea is in the first only; a national on a short stay abroad is in the second only.")
+r("subset", "재외국민", "국민", "inferred", "reading", "L001444.A2.P2", "국가는 법률이 정하는 바에 의하여 재외국민을 보호할 의무를 진다.", group="overseas")
+r("subset", "등록대상 국민@L000001.A2", "국민", "statutory", "text", "L000001.A2", "그 지역에 체류하는 대한민국 국민은 이 법에 따라 등록하여야 한다.",
+  scope=("law", "L000001"), strict=True, group="overseas")
+r("equal", "등록대상 국민@L000001.A2", "재외국민@L000001.A3", "statutory", "cross_reference", "L000001.A3", "제2조에 따른 등록을 하려는 재외국민(이하 \"등록대상자\"라 한다)",
+  scope=("law", "L000001"), group="overseas", note="제3조 names the class of 제2조 with the word 재외국민.")
+r("subset", "외국에 있는 국민@L010444.A35.P2", "국민", "statutory", "text", "L010444.A35.P2", "대한민국의 국민이 있는 지역이 재외공관의 관할에 속하지 아니하는 경우에는",
+  scope=("unit", "L010444.A35"), group="overseas")
+r("equal", "외국에 있는 국민@L010444.A35.P2", "재외국민@L010444", "inferred", "history", "L010444.A35.P2",
+  "대한민국의 국민이 있는 지역이 재외공관의 관할에 속하지 아니하는 경우에는", scope=("law", "L010444"), group="overseas", history_run=LH_RUN,
+  note="Until 2015-06-30 제34조 and 제35조제1항 read '외국에 있는 대한민국 국민'; 법률 제13124호 replaced that with the new abbreviation 재외국민 and left "
+       "제35조제2항 as it was (run " + LH_RUN + ", changes.md). '외국에 있는' and '외국에 거주하거나 체류하는' are read as one class. "
+       "Promote or reject after the owner's check of the full history.")
+
+# ---- D. 주민 ----
+r("defined_as", "주민@L001656", None, "statutory", "definition", "L001656.A16", "지방자치단체의 구역에 주소를 가진 자는 그 지방자치단체의 주민이 된다.", scope=("law", "L001656"), group="resident")
+r("defined_as", "주민@L001655", "사람", "statutory", "definition", "L001655.A6.P1",
+  "30일 이상 거주할 목적으로 그 관할 구역에 주소나 거소(이하 \"거주지\"라 한다)를 가진 다음 각 호의 사람(이하 \"주민\"이라 한다)", scope=("law", "L001655"), implies="subset", group="resident")
+r("disjoint", "주민@L001655", "외국인", "statutory", "text", "L001655.A6.P1", "다만, 외국인은 예외로 한다.", scope=("law", "L001655"), group="resident")
+r("subset", "재외국민@L001655", "주민@L001655", "statutory", "definition", "L001655.A6.P1.I3", "재외국민: 「재외동포의 출입국과 법적 지위에 관한 법률」 제2조제1호에 따른 국민으로서",
+  scope=("law", "L001655"), strict=True, group="resident", note="Third of the three listed kinds of 주민.")
+r("subset", "주민(재외국민 제외)@L001655.A10.P1", "주민@L001655", "statutory", "text", "L001655.A10.P1", "주민(재외국민은 제외한다)은", scope=("law", "L001655"), strict=True, group="resident")
+r("disjoint", "주민(재외국민 제외)@L001655.A10.P1", "재외국민@L001655", "statutory", "text", "L001655.A10.P1", "주민(재외국민은 제외한다)은", scope=("law", "L001655"), group="resident")
+r("overlap", "주민@L001656", "주민@L001655", "inferred", "reading", "L001725.A15.P2.I3", "영주의 체류자격 취득일 후 3년이 경과한 외국인으로서", group="resident",
+  note="지방자치법's 주민 has no nationality limit (some foreigners vote locally); 주민등록법's excepts foreigners and adds persons with a 거소.")
+r("subset", "주민등록 주민인 국민@L001725.A16.P3", "국민", "statutory", "text", "L001725.A16.P3", "주민등록이 되어 있는 주민으로서 18세 이상의 국민은",
+  scope=("law", "L001725"), strict=True, group="resident", note="Strictness (some nationals lack the registration) is inferred.")
+
+# ---- E. universal subject ----
+r("subset", "사람", "누구든지", "inferred", "reading", "L001444.A12.P1", "누구든지 법률에 의하지 아니하고는 체포ㆍ구속ㆍ압수ㆍ수색 또는 심문을 받지 아니하며", group="universal",
+  note="Not strict: in rules that only natural persons can meet, 누구든지 = 사람.")
+r("subset", "국민", "누구든지", "inferred", "reading", "L001444.A11.P1", "누구든지 성별ㆍ종교 또는 사회적 신분에 의하여", strict=True, group="universal",
+  note="Strict because foreigners are persons and not nationals. This one relation meets most 국민 ~ 누구든지 candidates.")
+r("subset", "외국인", "누구든지", "inferred", "reading", "L001707.A18.P3", "누구든지 제1항에 따른 체류자격을 가지지 아니한 사람을 고용하여서는 아니 된다.", strict=True, group="universal")
+
+# ---- F. criminal procedure ----
+r("equal", "형사피고인@L001444", "피고인@L001671", "inferred", "reading", "L001671.A275_2", "피고인은 유죄의 판결이 확정될 때까지는 무죄로 추정된다.", group="criminal",
+  note="형사소송법 제275조의2 restates 헌법 제27조제4항 with 피고인 for 형사피고인.")
+r("equal", "형사피의자@L001444", "피의자@L001671", "inferred", "reading", "L001118.A27.P1", "피의자로서 구금되었던 자 중 검사로부터 불기소처분을 받거나", group="criminal",
+  note="형사보상법 제27조 carries out 헌법 제28조 with 피의자 for 형사피의자.")
+r("disjoint", "피의자@L001671", "피고인@L001671", "inferred", "reading", "L001671.A30.P1", "피고인 또는 피의자는 변호인을 선임할 수 있다.", mode="at_each_time", group="criminal",
+  note="Per case at one point of time: suspect before 공소제기, defendant after (L001671.A246). No statutory definition of either word in the corpus; "
+       "this matches the usual doctrine, to be promoted to 'doctrinal' when a citation is attached.")
+r("overlap", "피의자@L001671", "피고인@L001671", "inferred", "reading", "L001671.A201_2.P8", "제1심까지 효력이 있다.", mode="over_time", group="criminal",
+  note="Over the course of one case the same person is first one, then the other. Does not conflict with the disjointness at each time.")
+r("subset", "체포ㆍ구속된 사람@L001444.A12", "누구든지", "statutory", "text", "L001444.A12.P4", "누구든지 체포 또는 구속을 당한 때에는 즉시 변호인의 조력을 받을 권리를 가진다.",
+  scope=("law", "L001444"), group="criminal")
+r("subset", "체포ㆍ구속된 사람@L001444.A12", "사람", "inferred", "reading", "L001444.A12.P4", "누구든지 체포 또는 구속을 당한 때에는", scope=("law", "L001444"), strict=True, group="criminal",
+  note="Only natural persons are arrested or detained.")
+r("subset", "체포ㆍ구속된 피의자@L001671", "피의자@L001671", "statutory", "text", "L001671.A214_2.P10", "체포되거나 구속된 피의자에게 변호인이 없는 때에는 제33조를 준용한다.", strict=True, group="criminal")
+r("subset", "체포ㆍ구속된 피의자@L001671", "체포ㆍ구속된 사람@L001444.A12", "inferred", "reading", "L001671.A214_2.P10", "체포되거나 구속된 피의자", strict=True, group="criminal")
+r("subset", "구속된 피고인@L001671", "피고인@L001671", "statutory", "text", "L001671.A33.P1.I1", "피고인이 구속된 때", strict=True, group="criminal")
+r("subset", "구속된 피고인@L001671", "체포ㆍ구속된 사람@L001444.A12", "inferred", "reading", "L001671.A33.P1.I1", "피고인이 구속된 때", strict=True, group="criminal")
+r("overlap", "체포ㆍ구속된 사람@L001444.A12", "형사피고인@L001444", "inferred", "reading", "L001671.A33.P2", "법원은 피고인이 빈곤이나 그 밖의 사유로 변호인을 선임할 수 없는 경우에",
+  mode="at_each_time", scope=("law", "L001444"), group="criminal",
+  note="Detained defendants are in both (L001671.A33.P1.I1); arrested suspects only in the first (L001671.A214_2.P10); defendants at liberty only in the second.")
+r("overlap", "국민", "체포ㆍ구속된 사람@L001444.A12", "inferred", "reading", "L001444.A12.P4", "누구든지 체포 또는 구속을 당한 때에는", scope=("law", "L001444"), group="criminal")
+OPEN_12_4 = r("disjoint", "형사피고인@L001444", "체포ㆍ구속된 피의자@L001671", "disputed", "reading", "L001444.A12.P4",
+  "다만, 형사피고인이 스스로 변호인을 구할 수 없을 때에는 법률이 정하는 바에 의하여 국가가 변호인을 붙인다.", scope=("unit", "L001444.A12.P4"), mode="at_each_time", group="criminal",
+  readings=[
+      dict(id="as_written", type="disjoint", mode="at_each_time", holder_effect="the proviso does not reach an arrested or detained suspect",
+           text="형사피고인 is the 피고인 of 형사소송법; in one case at one time a person is a suspect or a defendant, never both. An arrested suspect has the right "
+                "to counsel of the main clause but no State-appointed counsel under the proviso.",
+           support=[dict(uid="L001671.A33.P1", quote="변호인이 없는 때에는 법원은 직권으로 변호인을 선정하여야 한다.", point="국선변호인 of 제33조 is worded for 피고인 only"),
+                    dict(uid="L001671.A201_2.P8", quote="심문할 피의자에게 변호인이 없는 때에는 지방법원판사는 직권으로 변호인을 선정하여야 한다.",
+                         point="statute gives a suspect appointed counsel by a separate rule, which this reading explains"),
+                    dict(uid="L001671.A214_2.P10", quote="체포되거나 구속된 피의자에게 변호인이 없는 때에는 제33조를 준용한다.", point="application by analogy, not direct application")],
+           reported=["헌법재판소 2008. 9. 25. 2007헌마1126 (reported from memory, unverified: no web access)"]),
+      dict(id="over_time", type="overlap", mode="over_time", holder_effect="the proviso is read to reach an arrested or detained suspect who cannot retain counsel",
+           text="The two statuses are stages of one person in one case. Read with the main clause ('누구든지 체포 또는 구속을 당한 때에는 즉시'), the proviso protects the "
+                "person in criminal process, so the suspect in custody falls within its purpose.",
+           support=[dict(uid="L001444.A12.P4", quote="누구든지 체포 또는 구속을 당한 때에는 즉시 변호인의 조력을 받을 권리를 가진다.", point="the main clause has no stage limit"),
+                    dict(uid="L001671.A201_2.P8", quote="제1심까지 효력이 있다.", point="an appointment made at the suspect stage continues into trial")],
+           reported=["헌법재판소 2004. 9. 23. 2000헌마138 (reported from memory, unverified; concerns the right to counsel of a suspect not in custody)"])],
+  note="Owner direction: not settled in the survey; aligned later in the logic layer. The default bundle of the Lean module asserts neither reading.")
+OPEN_27_4 = r("disjoint", "형사피고인@L001444", "형사피의자@L001444", "disputed", "reading", "L001444.A27.P4", "형사피고인은 유죄의 판결이 확정될 때까지는 무죄로 추정된다.",
+  scope=("law", "L001444"), mode="at_each_time", group="criminal",
+  readings=[
+      dict(id="as_written", type="disjoint", mode="at_each_time", holder_effect="guarantees worded for 형사피고인 (27③ 2문, 27④) do not name the suspect",
+           text="The word is read as in 제28조, where 형사피의자 and 형사피고인 are listed side by side as different classes.",
+           support=[dict(uid="L001444.A28", quote="형사피의자 또는 형사피고인으로서 구금되었던 자", point="the two words are alternatives in the next article"),
+                    dict(uid="L001671.A275_2", quote="피고인은 유죄의 판결이 확정될 때까지는 무죄로 추정된다.", point="the statute repeats the narrow wording")],
+           reported=[]),
+      dict(id="wide_sense", type="subset", direction="b_in_a", mode="at_each_time", holder_effect="the presumption of innocence covers the suspect as well",
+           text="In 제27조제4항 the word stands for anyone under criminal suspicion or charge; what holds after indictment holds all the more before it.",
+           support=[dict(uid="L001444.A27.P4", quote="유죄의 판결이 확정될 때까지는", point="the end point is the final judgment; no start point is given")],
+           reported=["헌법재판소 1992. 1. 28. 91헌마111 (reported from memory, unverified)"])],
+  note="Same question as TR for 12④, for the other provisions that name only 형사피고인.")
+r("disjoint", "형사피고인@L001444", "형사피해자@L001444", "inferred", "reading", "L001444.A27.P5", "형사피해자는 법률이 정하는 바에 의하여 당해 사건의 재판절차에서 진술할 수 있다.",
+  mode="at_each_time", scope=("law", "L001444"), group="criminal", note="Per case ('당해 사건'): the accused and the victim of the charged crime are different persons.")
+r("overlap", "국민", "형사피고인@L001444", "inferred", "reading", "L001692.A5", "본법은 대한민국영역외에서 다음에 기재한 죄를 범한 외국인에게 적용한다.", group="criminal",
+  note="Foreigners can be defendants; most nationals are not defendants.")
+r("overlap", "국민", "형사피의자@L001444", "inferred", "reading", "L001692.A5", "본법은 대한민국영역외에서 다음에 기재한 죄를 범한 외국인에게 적용한다.", group="criminal")
+r("overlap", "국민", "언론ㆍ출판 피해자@L001444.A21.P4", "inferred", "reading", "L001444.A21.P4", "언론ㆍ출판이 타인의 명예나 권리를 침해한 때에는 피해자는 이에 대한 피해의 배상을 청구할 수 있다.",
+  scope=("law", "L001444"), group="criminal", note="'타인' is not limited to nationals.")
+r("subset", "병역의무 이행자@L001444.A39.P2", "누구든지", "statutory", "text", "L001444.A39.P2", "누구든지 병역의무의 이행으로 인하여 불이익한 처우를 받지 아니한다.", scope=("law", "L001444"), group="criminal")
+r("subset", "병역의무 이행자@L001444.A39.P2", "국민", "inferred", "reading", "L001622.A3.P1", "대한민국 국민인 남성은 「대한민국헌법」과 이 법에서 정하는 바에 따라 병역의무를 성실히 수행하여야 한다.",
+  scope=("law", "L001444"), group="criminal", note="Only nationals bear the duty (헌법 제39조제1항, 병역법 제3조), so those who perform it are nationals.")
+
+# ---- G. victims ----
+r("defined_as", "범죄피해자@L010109", "사람", "statutory", "definition", "L010109.A3.P1.I1",
+  "\"범죄피해자\"란 타인의 범죄행위로 피해를 당한 사람과 그 배우자(사실상의 혼인관계를 포함한다), 직계친족 및 형제자매를 말한다.", scope=("law", "L010109"), implies="subset", group="victim",
+  note="Includes relatives of the person harmed.")
+r("defined_as", "피해자@L014071", None, "statutory", "definition", "L014071.A3.P1", "다음 각 호의 어느 하나에 해당하는 인신매매등피해자(이하 \"피해자\"라 한다)", scope=("law", "L014071"), group="victim")
+r("subset", "범죄피해자@L014071", "피해자@L014071", "statutory", "definition", "L014071.A3.P1.I2", "인신매매등범죄피해자(이하 \"범죄피해자\"라 한다)", scope=("law", "L014071"), strict=True, group="victim",
+  note="Second of three listed kinds; the third kind excludes the first two (L014071.A3.P1.I3).")
+r("subset", "범죄피해 국민@L001444.A30", "국민", "statutory", "text", "L001444.A30", "타인의 범죄행위로 인하여 생명ㆍ신체에 대한 피해를 받은 국민은", scope=("law", "L001444"), strict=True, group="victim")
+r("subset", "범죄피해 국민@L001444.A30", "범죄피해자@L010109", "inferred", "reading", "L010109.A3.P1.I1", "타인의 범죄행위로 피해를 당한 사람과", strict=True, group="victim",
+  note="The statute is wider in person (relatives; foreigners on reciprocity, L010109.A23) and in harm.")
+r("unknown", "형사피해자@L001444", "범죄피해자@L010109", "unknown", "reading", "L001671.A294_2.P1",
+  "범죄로 인한 피해자 또는 그 법정대리인(피해자가 사망한 경우에는 배우자ㆍ직계친족ㆍ형제자매를 포함한다.", group="victim", candidates=["subset", "overlap"],
+  note="Whether relatives count as 형사피해자 depends on the procedure statute; not decided here.")
+
+# ---- H. labour ----
+r("defined_as", "근로자@L001872", "사람", "statutory", "definition", "L001872.A2.P1.I1", "\"근로자\"란 직업의 종류와 관계없이 임금을 목적으로 사업이나 사업장에 근로를 제공하는 사람을 말한다.",
+  scope=("family", "L001872"), implies="subset", group="labour")
+r("defined_as", "사용자#employer@L001872", None, "statutory", "definition", "L001872.A2.P1.I2",
+  "\"사용자\"란 사업주 또는 사업 경영 담당자, 그 밖에 근로자에 관한 사항에 대하여 사업주를 위하여 행위하는 자를 말한다.", scope=("family", "L001872"), group="labour")
+SUB_OWNER = r("subset", "사업주@L001872", "사용자#employer@L001872", "statutory", "definition", "L001872.A2.P1.I2",
+  "\"사용자\"란 사업주 또는 사업 경영 담당자, 그 밖에 근로자에 관한 사항에 대하여 사업주를 위하여 행위하는 자를 말한다.", scope=("family", "L001872"), strict=True, group="labour",
+  note="The definition lists 사업주 as one of three kinds. Strictness is inferred (the other kinds are not empty: L001872.A115 punishes the acting person and the 사업주 as two persons).")
+r("overlap", "근로자@L001872", "사용자#employer@L001872", "inferred", "reading", "L001872.A2.P1.I2", "그 밖에 근로자에 관한 사항에 대하여 사업주를 위하여 행위하는 자", scope=("family", "L001872"), group="labour",
+  note="A manager who acts for the owner can be a worker toward the owner. Usual doctrine, no citation attached.")
+r("disjoint", "근로자@L001872", "사업주@L001872", "inferred", "reading", "L001872.A2.P1.I1", "임금을 목적으로 사업이나 사업장에 근로를 제공하는 사람", mode="at_each_time", scope=("family", "L001872"), group="labour",
+  note="Within one business.")
+r("includes_by_reference", "근로자@L001766", "근로자@L001872", "statutory", "cross_reference", "L001766.A2.I3", "\"근로자\"란 「근로기준법」 제2조제1항제1호에 따른 근로자를 말한다.",
+  scope=("family", "L001766"), implies="equal", group="labour")
+r("includes_by_reference", "근로자@L009589", "근로자@L001872", "statutory", "cross_reference", "L009589.A2.I2", "\"근로자\"란 「근로기준법」에 따른 근로자를 말한다.",
+  scope=("family", "L009589"), implies="equal", group="labour")
+r("includes_by_reference", "근로자@L001760", "근로자@L001872", "statutory", "cross_reference", "L001760.A5.I2", "각각 「근로기준법」에 따른 \"근로자\"ㆍ\"임금\"ㆍ\"평균임금\"ㆍ\"통상임금\"을 말한다.",
+  scope=("family", "L001760"), implies="equal", group="labour")
+r("includes_by_reference", "근로자@L001763", "근로자@L001872", "statutory", "cross_reference", "L001763.A2.I5",
+  "\"근로자\"란 「근로기준법」 제2조제1항제1호에 따른 근로자를 말한다. 다만, 소정근로시간이 대통령령으로 정하는 시간 미만인 사람(중증장애인은 제외한다)은 제외한다.",
+  scope=("family", "L001763"), implies="subset", modifier="narrowed", group="labour")
+r("defined_as", "사업주@L001766", None, "statutory", "definition", "L001766.A2.I4", "\"사업주\"란 근로자를 사용하여 사업을 하는 자를 말한다.", scope=("family", "L001766"), group="labour")
+r("defined_as", "사업주@L001763", None, "statutory", "definition", "L001763.A2.I4", "\"사업주\"란 근로자를 사용하여 사업을 행하거나 하려는 자를 말한다.", scope=("family", "L001763"), group="labour")
+r("defined_as", "사업주@L013993", None, "statutory", "definition", "L013993.A2.I8", "\"사업주\"란 자신의 사업을 영위하는 자, 타인의 노무를 제공받아 사업을 하는 자를 말한다.", scope=("law", "L013993"), group="labour")
+r("subset", "사업주@L001766", "사업주@L013993", "inferred", "reading", "L013993.A2.I8", "자신의 사업을 영위하는 자, 타인의 노무를 제공받아 사업을 하는 자", strict=True, group="labour",
+  note="The second also covers an owner without workers.")
+r("disjoint", "사업주@L001763", "근로자@L001763", "inferred", "reading", "L001763.A2.I4", "근로자를 사용하여 사업을 행하거나 하려는 자", mode="at_each_time", scope=("family", "L001763"), group="labour",
+  note="Counterpart roles within one business.")
+r("disjoint", "사업주@L009589", "근로자@L009589", "inferred", "reading", "L009589.A5.P1", "「고용보험법」을 적용받는 사업의 사업주와 근로자", mode="at_each_time", scope=("family", "L009589"), group="labour",
+  note="Counterpart roles within one business.")
+r("subset", "중ㆍ소기업 사업주등@L001760.A124", "근로자@L001760", "statutory", "deeming", "L001760.A124.P3", "이 법을 적용할 때에는 근로자로 본다.", scope=("unit", "L001760.A124"), group="labour",
+  note="A deeming rule: in this scope an owner counts as a worker, against the default disjointness. Shows why scope is part of every relation.")
+r("defined_as", "근로자@L000143", None, "statutory", "definition", "L000143.A2.I1", "\"근로자\"라 함은 직업의 종류를 불문하고 임금ㆍ급료 기타 이에 준하는 수입에 의하여 생활하는 자를 말한다.", scope=("family", "L000143"), group="labour")
+r("defined_as", "사용자#employer@L000143", None, "statutory", "definition", "L000143.A2.I2",
+  "\"사용자\"라 함은 사업주, 사업의 경영담당자 또는 그 사업의 근로자에 관한 사항에 대하여 사업주를 위하여 행동하는 자를 말한다.", scope=("family", "L000143"), group="labour")
+r("subset", "근로자@L001872", "근로자@L000143", "inferred", "reading", "L000143.A2.I1", "임금ㆍ급료 기타 이에 준하는 수입에 의하여 생활하는 자", group="labour",
+  note="Usual doctrine holds the 노동조합법 sense to be the wider one; no citation attached.")
+r("defined_as", "근로자@L000130", "사람", "statutory", "definition", "L000130.A2.I4", "\"근로자\"란 사업주에게 고용된 사람과 취업할 의사를 가진 사람을 말한다.", scope=("family", "L000130"), implies="subset", group="labour")
+r("defined_as", "근로자@L001781", None, "statutory", "definition", "L001781.A3.P1.I1",
+  "\"근로자\"란 직업의 종류가 무엇이든 사업장에서 노무를 제공하고 그 대가로 임금을 받아 생활하는 자(법인의 이사와 그 밖의 임원을 포함한다)를 말한다.", scope=("family", "L001781"), group="labour")
+r("defined_as", "사용자#employer@L001781", "사업주", "statutory", "definition", "L001781.A3.P1.I2", "\"사용자(使用者)\"란 해당 근로자가 소속되어 있는 사업장의 사업주를 말한다.",
+  scope=("family", "L001781"), implies="subset", group="labour", note="Here 사용자 is within 사업주; in 근로기준법 it is the other way round.")
+r("disjoint", "사용자#employer@L001781", "근로자@L001781", "inferred", "reading", "L001781.A8.P1", "18세 이상 60세 미만인 근로자와 사용자는 당연히 사업장가입자가 된다.", mode="at_each_time",
+  scope=("family", "L001781"), group="labour", note="Counterpart roles within one workplace.")
+r("defined_as", "근로자@L001971", "사람", "statutory", "definition", "L001971.A3.I1",
+  "\"근로자\"란 직업의 종류와 관계없이 근로의 대가로 보수를 받아 생활하는 사람(법인의 이사와 그 밖의 임원을 포함한다)으로서 공무원 및 교직원을 제외한 사람을 말한다.", scope=("family", "L001971"), implies="subset", group="labour")
+r("disjoint", "근로자@L001971", "공무원@L001971", "statutory", "definition", "L001971.A3.I1", "공무원 및 교직원을 제외한 사람을 말한다.", scope=("family", "L001971"), group="labour")
+r("overlap", "근로자@L001444", "공무원", "inferred", "text", "L001444.A33.P2", "공무원인 근로자는 법률이 정하는 자에 한하여 단결권ㆍ단체교섭권 및 단체행동권을 가진다.", scope=("law", "L001444"), group="labour",
+  note="The text presupposes officials who are workers; that neither class contains the other is inferred. Opposite to the 국민건강보험법 sense, where the two are disjoint.")
+r("defined_as", "사용자#user@L012345", "사람", "statutory", "definition", "L012345.A2.P1.I6", "\"사용자\"란 공동주택을 임차하여 사용하는 사람(임대주택의 임차인은 제외한다) 등을 말한다.",
+  scope=("family", "L012345"), group="labour", note="Homonym of the employer sense. The definition ends in '등', so no subset is implied.")
+r("includes_by_reference", "사용자#user@L001809", "사용자#user@L012345", "statutory", "cross_reference", "L001809.A2.I28", "\"사용자\"란 「공동주택관리법」 제2조제6호에 따른 사용자를 말한다.",
+  scope=("family", "L001809"), implies="equal", group="labour")
+
+# ---- I. business ----
+r("defined_as", "사업자@L001591", None, "statutory", "definition", "L001591.A2.I1", "\"사업자\"란 제조업, 서비스업 또는 그 밖의 사업을 하는 자를 말한다.", scope=("family", "L001591"), group="business")
+r("defined_as", "사업자@L001589", None, "statutory", "definition", "L001589.A2.I2", "\"사업자\"라 함은 물품을 제조(가공 또는 포장을 포함한다. 이하 같다)ㆍ수입ㆍ판매하거나 용역을 제공하는 자를 말한다.", scope=("family", "L001589"), group="business")
+r("subset", "사업자@L001589", "사업자@L001591", "inferred", "reading", "L001591.A2.I1", "제조업, 서비스업 또는 그 밖의 사업을 하는 자", group="business")
+r("defined_as", "사업자@L001571", None, "statutory", "definition", "L001571.A2.I3", "\"사업자\"란 사업 목적이 영리이든 비영리이든 관계없이 사업상 독립적으로 재화 또는 용역을 공급하는 자를 말한다.", scope=("family", "L001571"), group="business")
+r("overlap", "사업자@L001571", "국가", "inferred", "text", "L001571.A3.P1", "개인, 법인(국가ㆍ지방자치단체와 지방자치단체조합을 포함한다)", scope=("family", "L001571"), group="business",
+  note="In the VAT act the State can be a 사업자.")
+r("disjoint", "국가", "사업자@L000173", "inferred", "reading", "L000173.A5", "국가 또는 지방자치단체의 환경보전시책에 참여하고 협력하여야 할 책무를 진다.", scope=("law", "L000173"), group="business",
+  note="In this act the operator is placed opposite the public authorities. Opposite to the VAT sense.")
+r("disjoint", "지방자치단체", "사업자@L000173", "inferred", "reading", "L000173.A5", "국가 또는 지방자치단체의 환경보전시책에 참여하고 협력하여야 할 책무를 진다.", scope=("law", "L000173"), group="business")
+r("overlap", "국민", "사업자@L000173", "inferred", "reading", "L000173.A5", "사업자는 그 사업활동으로부터 발생하는 환경오염 및 환경훼손을 스스로 방지하기 위하여", scope=("law", "L000173"), group="business",
+  note="A national who runs a business is in both.")
+r("overlap", "국가", "사업자@L002016", "inferred", "reading", "L002016.A22.P1", "을 하려는 자(이하 이 장에서 \"사업자\"라 한다)는 환경영향평가를 실시하여야 한다.", scope=("law", "L002016"), group="business",
+  note="'하려는 자' has no private-only limit; public works are assessed projects.")
+r("overlap", "지방자치단체", "사업자@L002016", "inferred", "reading", "L002016.A22.P1", "을 하려는 자(이하 이 장에서 \"사업자\"라 한다)는 환경영향평가를 실시하여야 한다.", scope=("law", "L002016"), group="business")
+r("overlap", "국민", "사업자@L002016", "inferred", "reading", "L002016.A22.P1", "을 하려는 자(이하 이 장에서 \"사업자\"라 한다)는 환경영향평가를 실시하여야 한다.", scope=("law", "L002016"), group="business")
+r("defined_as", "소비자@L001589", None, "statutory", "definition", "L001589.A2.I1", "\"소비자\"라 함은 사업자가 제공하는 물품 또는 용역(시설물을 포함한다. 이하 같다)을 소비생활을 위하여 사용(이용을 포함한다. 이하 같다)하는 자", scope=("family", "L001589"), group="business")
+r("defined_as", "영업자@L001805", None, "statutory", "definition", "L001805.A2.I10",
+  "\"영업자\"란 제37조제1항에 따라 영업허가를 받은 자나 같은 조 제4항에 따라 영업신고를 한 자 또는 같은 조 제5항에 따라 영업등록을 한 자를 말한다.", scope=("family", "L001805"), group="business")
+r("defined_as", "영업자@L001507", None, "statutory", "definition", "L001507.A8.P1", "제22조에 따라 허가를 받거나 제24조에 따라 신고를 한 자(이하 \"영업자\"라 한다)", scope=("family", "L001507"), group="business")
+r("subset", "영업자@L001805", "사업자", "inferred", "reading", "L001805.A2.I10", "영업허가를 받은 자나", strict=True, group="business",
+  note="A licensed operator is a business operator, not the reverse. The survey lexicon gives both the canonical name 사업자.")
+r("disjoint", "영업자@L001507", "종업원@L001507", "inferred", "reading", "L001507.A29.P3", "영업자는 제1항에 따라 건강진단을 받아야 하는 종업원으로서", mode="at_each_time", scope=("family", "L001507"), group="business",
+  note="Within one business: the operator employs the staff.")
+r("disjoint", "영업자@L001805", "종업원@L001805", "inferred", "reading", "L001805.A48.P5", "식품안전관리인증기준적용업소의 영업자와 종업원은", mode="at_each_time", scope=("family", "L001805"), group="business",
+  note="Within one business.")
+r("defined_as", "종업원@L001649", "사람", "statutory", "definition", "L001649.A74.I8", "\"종업원\"이란 사업소에 근무하거나 사업소로부터 급여를 지급받는 임직원, 그 밖의 종사자로서 대통령령으로 정하는 사람을 말한다.",
+  scope=("unit", "L001649.A74"), implies="subset", group="business")
+r("unknown", "종업원", "근로자", "unknown", "reading", "L001591.A2.I1", "종업원(계속하여 회사의 업무에 종사하는 사람으로서 임원 외의 사람을 말한다. 이하 같다)", group="business", candidates=["equal", "subset", "overlap"],
+  note="The survey lexicon puts both in family 'worker'. No statute in the seed relates them.")
+
+# ---- J. public bodies and officials ----
+r("disjoint", "국가", "지방자치단체", "inferred", "reading", "L001656.A3.P1", "지방자치단체는 법인으로 한다.", group="public")
+r("disjoint", "국가", "사람", "inferred", "reading", "L001706.A3", "사람은 생존한 동안 권리와 의무의 주체가 된다.", group="public", note="Different kinds of subject.")
+r("disjoint", "지방자치단체", "사람", "inferred", "reading", "L001656.A3.P1", "지방자치단체는 법인으로 한다.", group="public")
+r("defined_as", "지방자치단체@L001656", None, "statutory", "definition", "L001656.A2.P1", "지방자치단체는 다음의 두 가지 종류로 구분한다.", scope=("family", "L001656"), group="public")
+r("defined_as", "지방자치단체@L011170", None, "statutory", "definition", "L011170.A2.I3",
+  "\"지방자치단체\"란 특별시ㆍ광역시ㆍ도(제주특별자치도를 제외한다. 이하 같다)ㆍ시ㆍ군ㆍ자치구 및 특별시ㆍ광역시ㆍ도의 교육청을 말한다.", scope=("law", "L011170"), group="public")
+r("overlap", "지방자치단체@L011170", "지방자치단체@L001656", "inferred", "reading", "L011170.A2.I3", "제주특별자치도를 제외한다.", group="public",
+  note="The audit act leaves out 제주특별자치도 and adds education offices.")
+r("subset", "공무원", "사람", "inferred", "reading", "L001444.A7.P1", "공무원은 국민전체에 대한 봉사자이며, 국민에 대하여 책임을 진다.", strict=True, group="public", note="Same content as Lawlean.Base.«공무원».isa.")
+r("defined_as", "공무원@L001719", "공무원", "statutory", "definition", "L001719.A2.P1", "국가공무원(이하 \"공무원\"이라 한다)", scope=("family", "L001719"), implies="none", group="public")
+r("subset", "공무원@L001719", "공무원", "inferred", "reading", "L001719.A2.P1", "국가공무원(이하 \"공무원\"이라 한다)", strict=True, group="public")
+r("defined_as", "공무원@L001653", "공무원", "statutory", "definition", "L001653.A2.P1", "지방자치단체의 공무원(지방자치단체가 경비를 부담하는 지방공무원을 말하며, 이하 \"공무원\"이라 한다)", scope=("family", "L001653"), implies="none", group="public")
+r("subset", "공무원@L001653", "공무원", "inferred", "reading", "L001653.A2.P1", "지방자치단체가 경비를 부담하는 지방공무원을 말하며", strict=True, group="public")
+r("disjoint", "공무원@L001719", "공무원@L001653", "inferred", "reading", "L001653.A2.P1", "지방자치단체가 경비를 부담하는 지방공무원을 말하며", group="public")
+r("subset", "공무원", "공무원@L001242", "statutory", "definition", "L001242.A2.P1", "공무원 또는 공무를 위탁받은 사인(이하 \"공무원\"이라 한다)", scope=("family", "L001242"), strict=True, group="public",
+  note="The abbreviation adds private persons entrusted with public duties.")
+r("defined_as", "공무원@L001971", "사람", "statutory", "definition", "L001971.A3.I4", "\"공무원\"이란 국가나 지방자치단체에서 상시 공무에 종사하는 사람을 말한다.", scope=("family", "L001971"), implies="subset", group="public")
+r("subset", "법관", "공무원@L001719", "statutory", "text", "L001719.A2.P2.I2", "특정직공무원: 법관, 검사,", strict=True, group="public")
+r("subset", "검사#prosecutor", "공무원@L001719", "statutory", "text", "L001719.A2.P2.I2", "특정직공무원: 법관, 검사,", strict=True, group="public")
+
+# ---- K. treaty placeholders (task TR) ----
+TREATY_NOTE = ("Placeholder for task TR. Owner direction: 헌법 is read as written (holder = 국민); whether a treaty provision of the same content extends the holder to "
+               "every person is reviewed there. Treaty articles below are candidates recalled from memory, unverified (no web access); TR must check the text, "
+               "reservations, and the domestic rank under 헌법 제6조제1항.")
+TR_RUN = "20261222-154944-treaty_ext-e87b"   # parallel run of task TR, finished after this seed was drafted; read, not re-checked here
+
+
+def tr_link(unit, verdict, provisions):
+    """Pointer to the row of the TR run for the same unit. The verdict is the TR run's, copied as a pointer; status stays unknown until adopted."""
+    return dict(run=TR_RUN, file="extension.jsonl", unit=unit, verdict=verdict, provisions=provisions)
+
+HOOK = [dict(uid="L001444.A6.P1", quote="헌법에 의하여 체결ㆍ공포된 조약과 일반적으로 승인된 국제법규는 국내법과 같은 효력을 가진다."),
+        dict(uid="L001444.A6.P2", quote="외국인은 국제법과 조약이 정하는 바에 의하여 그 지위가 보장된다.")]
+TR_11 = r("extended_by_treaty", "국민", "사람", "unknown", "treaty", "L001444.A11.P1", "모든 국민은 법 앞에 평등하다.", scope=("unit", "L001444.A11.P1"), group="treaty",
+          treaty=dict(task="TR", instrument=None, article=None, candidates_unverified=["ICCPR art. 2(1)", "ICCPR art. 26"]), hook=HOOK, note=TREATY_NOTE,
+          tr_link=tr_link("11-1-s1", "treaty_extends", ["ICCPR 26"]))
+TR_12_1 = r("extended_by_treaty", "국민", "사람", "unknown", "treaty", "L001444.A12.P1", "모든 국민은 신체의 자유를 가진다.", scope=("unit", "L001444.A12.P1"), group="treaty",
+            treaty=dict(task="TR", instrument=None, article=None, candidates_unverified=["ICCPR art. 9(1)"]), hook=HOOK, note=TREATY_NOTE,
+            tr_link=tr_link("12-1-s1", "treaty_extends", ["ICCPR 9(1) first sentence"]))
+TR_12_2 = r("extended_by_treaty", "국민", "사람", "unknown", "treaty", "L001444.A12.P2", "모든 국민은 고문을 받지 아니하며, 형사상 자기에게 불리한 진술을 강요당하지 아니한다.",
+            scope=("unit", "L001444.A12.P2"), group="treaty",
+            treaty=dict(task="TR", instrument=None, article=None, candidates_unverified=["ICCPR art. 7", "ICCPR art. 14(3)(g)", "Convention against Torture art. 2"]), hook=HOOK, note=TREATY_NOTE,
+            tr_link=tr_link("12-2", "treaty_extends", ["ICCPR 7 first sentence", "ICCPR 14(3)(g)", "CAT 2(1)"]))
+TR_12_4 = r("extended_by_treaty", "형사피고인@L001444", "체포ㆍ구속된 피의자@L001671", "unknown", "treaty", "L001444.A12.P4",
+            "다만, 형사피고인이 스스로 변호인을 구할 수 없을 때에는 법률이 정하는 바에 의하여 국가가 변호인을 붙인다.", scope=("unit", "L001444.A12.P4"), group="treaty",
+            treaty=dict(task="TR", instrument=None, article=None, candidates_unverified=["ICCPR art. 14(3)(d) ('everyone charged with a criminal offence')"]), hook=HOOK,
+            note=TREATY_NOTE + " Linked to the disputed relation " + OPEN_12_4 + ".",
+            tr_link=tr_link("12-4-proviso", "treaty_extends (partial)", ["ICCPR 14(3)(d) third sentence", "CRC 40(2)(b)(ii)", "CRC 37(d)"]))
+TR_27_4 = r("extended_by_treaty", "형사피고인@L001444", "형사피의자@L001444", "unknown", "treaty", "L001444.A27.P4",
+            "형사피고인은 유죄의 판결이 확정될 때까지는 무죄로 추정된다.", scope=("unit", "L001444.A27.P4"), group="treaty",
+            treaty=dict(task="TR", instrument=None, article=None, candidates_unverified=["ICCPR art. 14(2)"]), hook=HOOK,
+            note=TREATY_NOTE + " Linked to the disputed relation " + OPEN_27_4 + ".",
+            tr_link=tr_link("27-4", "treaty_extends", ["ICCPR 14(2)", "CRC 40(2)(b)(i)"]))

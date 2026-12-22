@@ -1,0 +1,27 @@
+{
+ "stage": "f6_noharness",
+ "purpose": "Baseline for F6.7: Fable interprets 헌법 제1-39조 into Lean 4 with no lawlean harness (no brief, IR, vocabulary, generator, Lawlean library), only the pinned statute text and a short task. Compare with runs f6-interpret-1579 / -6f69.",
+ "requested_by": "owner 2026-12-22",
+ "model": "claude-fable-5-2 (Claude Code subagent)",
+ "inputs": [
+  {
+   "path": "data/legalize-kr/kr/대한민국헌법/헌법.md",
+   "corpus": "legalize-kr",
+   "pin": "430ea6e8",
+   "sha256": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb"
+  }
+ ],
+ "lean_toolchain": "leanprover/lean4:v4.36.0 (core only, no imports beyond Lean core)",
+ "prompt": "prompt.md",
+ "outputs": [
+  "Constitution.lean",
+  "NOTES.md"
+ ],
+ "status": "complete",
+ "check": {
+  "compile": "lake env lean, exit 0 (orchestrator re-ran)",
+  "sorry": 0,
+  "axiom": 0,
+  "print_axioms": "propext only"
+ }
+}

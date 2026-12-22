@@ -1,0 +1,254 @@
+{
+ "schema": "lawlean.run/v1",
+ "run_id": "20261222-154945-term_relations-286f",
+ "stage": "term_relations",
+ "status": "ok",
+ "started": "2026-12-22T15:49:45+09:00",
+ "finished": "2026-12-22T16:25:31+09:00",
+ "purpose": "HT: design of a term-relations layer (terms, senses, scopes, relations between holder terms with source and status), seed data for the holder terms of the survey, and the effect of the seed on the candidates of holders-6122. Design and seed only; no repository was edited.",
+ "model": "claude-fable-5-2 (Claude Code subagent)",
+ "corpus_pins": {
+  "legalize-kr": "430ea6e8"
+ },
+ "params": {
+  "paths_relative_to": "workspace root",
+  "pin_date": "2026-12-09",
+  "graph_run": "20261213-181706-graph-c2d4",
+  "holders_run": "20261222-153656-holders-6122",
+  "judged_runs": [
+   "20261222-151022-holders-3874",
+   "20261222-152602-holders-6464"
+  ],
+  "web_access": false,
+  "lean_toolchain": "leanprover/lean4:v4.36.0 (sketch/TermsSketch.lean compiled with `lake env lean` against the built Lawlean library; exit 0)",
+  "rerun": [
+   "python scripts/build_seed.py <run dir>",
+   "python scripts/apply_seed.py <run dir>",
+   "python scripts/apply_seed.py <run dir> --selftest"
+  ]
+ },
+ "code": {
+  "lawlean_main_commit": "5ea68d9c112ba6b66bd0e7aa81f8c34de433059b",
+  "holders_worktree_commit": "5f6601da6704a9e31214f65906f189b10f017157",
+  "legalize_kr_commit": "430ea6e88c58155121b8e0ea48b900a0a425aac3"
+ },
+ "counts": {
+  "terms": {
+   "total": 101,
+   "lexeme": 83,
+   "phrase": 14,
+   "alias": 4
+  },
+  "relations": {
+   "total": 140,
+   "by_type": {
+    "subset": 38,
+    "defined_as": 36,
+    "disjoint": 22,
+    "overlap": 18,
+    "equal": 11,
+    "includes_by_reference": 7,
+    "extended_by_treaty": 5,
+    "null": 3
+   },
+   "by_status": {
+    "statutory": 66,
+    "inferred": 64,
+    "unknown": 8,
+    "disputed": 2
+   },
+   "cited_units": 105
+  },
+  "candidates": {
+   "total": 63,
+   "explained_by_relation": 54,
+   "explained_statutory": 10,
+   "explained_inferred": 44,
+   "open_relation": 9,
+   "no_relation": 0
+  },
+  "worth_review": {
+   "total": 11,
+   "stay_open": 7,
+   "explained_inferred": 3,
+   "explained_statutory": 1
+  },
+  "consistency_problems": 0
+ },
+ "inputs": [
+  {
+   "path": "out/runs/20261222-153656-holders-6122/candidates.tsv",
+   "sha256": "b34978dbfbb3ed68d3b25ccf805eddadfc8c1bc283ffe02eb03503a122f04d0d",
+   "use": "holder survey candidates (63 rows), all read; joined"
+  },
+  {
+   "path": "out/runs/20261222-153656-holders-6122/low_priority.tsv",
+   "sha256": "b4c39d45b61693de1271c31396ee59ad6411cec0c7759e1d782e7855699ac637",
+   "use": "475 low-priority rows; mechanical pass only"
+  },
+  {
+   "path": "out/runs/20261222-153656-holders-6122/stats.json",
+   "sha256": "b85032ad37bacb63b530ad74413fe068064456e762620f582cdaf3f025b7fdce",
+   "use": "read"
+  },
+  {
+   "path": "out/runs/20261222-153656-holders-6122/manifest.json",
+   "sha256": "1df703ba97abfc517ca5adf54bbb5d0927f19b9bf3d761958d378972e2b0d974",
+   "use": "read"
+  },
+  {
+   "path": "out/runs/20261222-151022-holders-3874/samples_judged_fable.tsv",
+   "sha256": "07d5d3d1f8deb5eaa20ef5be21b057a70793a21ed105a8a13d035c209ea115c0",
+   "use": "judged samples (70 rows), joined by unit pair"
+  },
+  {
+   "path": "out/runs/20261222-152602-holders-6464/samples_judged_fable.tsv",
+   "sha256": "63280afbe1c6a4874fc16ec520898c8a4e5e4440d67292d33e8484aa05e5b78b",
+   "use": "judged samples (46 rows), joined by unit pair; later run wins"
+  },
+  {
+   "path": ".wt/lawlean-FH/lawlean/survey/holders.py",
+   "sha256": "c5807140b840e4c232343b8d40fa01a4d204ac05dfe862717e6b08b1d2465940",
+   "use": "holder survey code, read only (lexicon, tags)"
+  },
+  {
+   "path": "out/runs/20261213-181706-graph-c2d4/units.jsonl",
+   "sha256": "74fff72a7d756e9b70813a45464a433083f8183ba7e4371e46c260fd4f74ddd5",
+   "use": "pinned statute text by unit; every evidence quote validated against it"
+  },
+  {
+   "path": "out/runs/20261213-181706-graph-c2d4/laws.jsonl",
+   "sha256": "b099263b4ac6fed08769973305b350f9f32e886d2f350e8b503fca24b426b729",
+   "use": "law titles, effective dates (force at pin)"
+  },
+  {
+   "path": "out/runs/20261213-181706-graph-c2d4/terms.jsonl",
+   "sha256": "398bda392b8df2e95d0fe2023001530e40e3641af31b1ce724cfed3bfe61ef84",
+   "use": "definition records; format read for the bulk-import plan"
+  },
+  {
+   "path": "out/runs/20261222-143145-f6_noharness-f372/KRConst/Base.lean",
+   "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114",
+   "use": "KRConst formalisation, read for the bridge design"
+  },
+  {
+   "path": "lawlean/vocab/README.md",
+   "sha256": "ea24be6bbeaf1a07e4ff727b01057a539a81fdaf89e7561213d7743c773bec52",
+   "use": "existing vocab layer"
+  },
+  {
+   "path": "lawlean/vocab/base_terms.txt",
+   "sha256": "792e349bb0e55e5d920c547699d4226030baa7a31cd5ca0a91f202d8fceb77d7",
+   "use": "existing vocab layer"
+  },
+  {
+   "path": "lawlean/vocab/actors.tsv",
+   "sha256": "0170c80b5a924241f53138aac9ae0ebd848a3aa239d7e5a56afcdeb1c188a9c6",
+   "use": "existing vocab layer"
+  },
+  {
+   "path": "lawlean/lean/Lawlean/Core.lean",
+   "sha256": "77bb7ee381ef0b2157aa0297417788480b7d47bcfdb90cb8542cef4334871aad",
+   "use": "Pred / Rel / World / Entity"
+  },
+  {
+   "path": "lawlean/lean/Lawlean/Base/Refine.lean",
+   "sha256": "6fd643f37ed4686696a6c809f27c77ae0c562ffc2df5d3a4adb7369fedb41857",
+   "use": "Refinement modes"
+  },
+  {
+   "path": "lawlean/lean/Lawlean/Base/Common.lean",
+   "sha256": "e10294e5077bb4359f95cf5f7bfcebc40b1e47da188bee49bdf16e8891944ecf",
+   "use": "base symbols"
+  },
+  {
+   "path": "lawlean/lean/Lawlean/Base/Constitution.lean",
+   "sha256": "23946f84a96913efda51f2b5e7d004b5cc09b0956bb7bab7369c157480761e6d",
+   "use": "base symbols"
+  },
+  {
+   "path": "lawlean/lean/Lawlean/Base/CriminalProcedure.lean",
+   "sha256": "aa9d94ce43dff31051e41249b64a34b540de624f95f84bdf619acdd30110f708",
+   "use": "base symbols"
+  },
+  {
+   "path": "lawlean/schemas/run.v1.json",
+   "sha256": "7420565c5a73f9d1f6651aea866071050077d0cf71eb6b15e0a2a5535b7b8324",
+   "use": "run manifest schema, read"
+  },
+  {
+   "path": "out/runs/20261222-154943-law_history-8476/changes.md",
+   "sha256": "19bf01c6199bc7e226edb77120db23d629b7a22e52040e81723e74b4998040da",
+   "use": "amendment history of 가족관계등록법 34-35 (parallel run LH); evidence of TR-0035"
+  },
+  {
+   "path": "out/runs/20261222-154944-treaty_ext-e87b/extension.jsonl",
+   "sha256": "95ed393ef5ec6cdeb8b99bc956cbe79adf292fc4433f7bbbe84ccef9dc90bfc3",
+   "use": "treaty review (parallel run TR); rows of five units copied as pointers (tr_link), not re-checked"
+  }
+ ],
+ "outputs": [
+  {
+   "path": "DESIGN.md",
+   "sha256": "fd4a94e923da0efbf859614b71639bfa1235dd0652b423f3b79f9ee9e50b5919",
+   "bytes": 30319
+  },
+  {
+   "path": "apply_log.txt",
+   "sha256": "8c3844b41d3fafafaf817177d777c5c31de92ee5ab3fd6c1145be8a7e9e85593",
+   "bytes": 13324
+  },
+  {
+   "path": "candidates_tagged.tsv",
+   "sha256": "28c692927078b59fb9a997799db7a302d5dab50d3a09f6804781b4e9aa9792d3",
+   "bytes": 15570
+  },
+  {
+   "path": "effect_counts.json",
+   "sha256": "d76612301e589641b27e6512ca5af902166b6795a861b9fdc4dfea674efc94c6",
+   "bytes": 1332
+  },
+  {
+   "path": "scripts/apply_seed.py",
+   "sha256": "c36c901aced86ae9d00b72e14cecdbde7d26268964caafa254f3997cc4be0e2f",
+   "bytes": 17181
+  },
+  {
+   "path": "scripts/build_seed.py",
+   "sha256": "de8c1b3ce1c337ff7186439576f8f7901bb9cf0d7f17cb23bb2fc27f93853194",
+   "bytes": 4773
+  },
+  {
+   "path": "scripts/seed_data.py",
+   "sha256": "6b7f39991c030a4ae5f7248c223f827227c6d67d70e92fcc68b65a9c8f699e8f",
+   "bytes": 75483
+  },
+  {
+   "path": "seed_relations.jsonl",
+   "sha256": "6e96e59a2b1a0690fe365c0b6aedaa0cb0545dd4a10f8071add15a818e8d7b20",
+   "bytes": 78572
+  },
+  {
+   "path": "seed_terms.tsv",
+   "sha256": "75818f0f2598b320076617664da3efb1b946eb3a826d42b949b9695921aa4bc3",
+   "bytes": 23437
+  },
+  {
+   "path": "sketch/TermsSketch.lean",
+   "sha256": "336b70dd2429a2a327b091f2300957a269996262de06be796f79f225e358e550",
+   "bytes": 5304
+  },
+  {
+   "path": "survey_effect.md",
+   "sha256": "f8589302f8904e7055e4bb2ad9d04ecd20f1e77bba740d7e535edc05abfa3e47",
+   "bytes": 22581
+  }
+ ],
+ "notes": [
+  "The manifest uses the simple form asked for in the task (string stage, purpose, corpus_pins). It is not valid against lawlean/schemas/run.v1.json, which wants stage as an object and other required fields.",
+  "Relations with status inferred are the readings of the model; none is statutory. Court decisions named under readings[].reported are recalled from memory and unverified.",
+  "no_relation = 0 holds by construction: the seed was written after reading the 63 candidates.",
+  "The holder of 17 candidates was assigned a phrase term by reading (11 anchors, constant ANCHORS in scripts/apply_seed.py).",
+  "Evidence quotes were validated as substrings of the unit text of the graph run, which was built from legalize-kr at the pinned commit; data/ was not modified."
+ ]
+}

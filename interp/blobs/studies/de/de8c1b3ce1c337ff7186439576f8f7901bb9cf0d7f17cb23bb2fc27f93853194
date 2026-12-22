@@ -1,0 +1,117 @@
+import os
+# Validates seed_data.py against the pinned graph (units.jsonl, laws.jsonl) and writes seed_terms.tsv / seed_relations.jsonl.
+import csv, json, re, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import seed_data as S
+
+G = os.path.join(os.path.abspath(sys.argv[1]), "..", "20261213-181706-graph-c2d4") + "/"   # sibling run dir of the output dir
+OUT = sys.argv[1]
+PIN_AT = "2026-12-09"
+
+
+def norm(s):
+    return re.sub(r"\s+", " ", s or "").strip()
+
+
+def cited_uids():
+    us = set()
+    for t in S.T:
+        if t["defined_in"]:
+            us.add(t["defined_in"])
+        if t["scope_type"] == "unit":
+            us.add(t["scope"])
+    for r in S.R:
+        us.add(r["source"]["uid"])
+        if r["scope"]["type"] == "unit":
+            us.add(r["scope"]["uid"])
+        for rd in r.get("readings", []):
+            us.update(s["uid"] for s in rd["support"])
+        us.update(h["uid"] for h in r.get("hook", []))
+    return us
+
+
+laws = {}
+for l in open(G + "laws.jsonl", encoding="utf-8"):
+    d = json.loads(l)
+    laws[d["uid"]] = d
+want = cited_uids()
+units = {}
+for l in open(G + "units.jsonl", encoding="utf-8"):
+    i = l.find('"', 9)
+    if l[9:i] in want:
+        d = json.loads(l)
+        units[d["uid"]] = d
+errs = []
+for u in sorted(want - set(units)):
+    errs.append(f"uid not in graph: {u}")
+ids = [t["term_id"] for t in S.T]
+if len(ids) != len(set(ids)):
+    errs.append("duplicate term ids: " + str([i for i in ids if ids.count(i) > 1]))
+idset = set(ids)
+for t in S.T:
+    if t["base_term"] and t["base_term"] not in idset:
+        errs.append(f"term {t['term_id']}: unknown base {t['base_term']}")
+    if t["scope_type"] in ("law", "family") and t["scope"] not in laws:
+        errs.append(f"term {t['term_id']}: unknown law {t['scope']}")
+
+
+def check_quote(where, uid, quote):
+    u = units.get(uid)
+    if not u:
+        return
+    text = norm(u.get("text")) + " " + norm(u.get("title"))
+    if norm(quote) not in text:
+        errs.append(f"{where}: quote not in {uid}: {quote[:50]} ... | unit: {text[:120]}")
+
+
+def force_of(uid):
+    l = laws[uid.split(".")[0]]
+    return "in_force" if (l.get("effective") or "") <= PIN_AT else "not_yet_in_force"
+
+
+for r in S.R:
+    if r["type"] == "unknown":
+        r["type"] = None
+    for k in ("a", "b"):
+        if r[k] is not None and r[k] not in idset:
+            errs.append(f"{r['id']}: unknown term {r[k]}")
+    check_quote(r["id"], r["source"]["uid"], r["evidence"])
+    lu = r["source"]["uid"].split(".")[0]
+    r["source"]["law"] = laws[lu]["title"] if lu in laws else None
+    r["source"]["force_at_pin"] = force_of(r["source"]["uid"]) if lu in laws else None
+    for rd in r.get("readings", []):
+        for s in rd["support"]:
+            check_quote(r["id"] + "/" + rd["id"], s["uid"], s["quote"])
+    for h in r.get("hook", []):
+        check_quote(r["id"] + "/hook", h["uid"], h["quote"])
+    if r["status"] == "statutory" and r["source"]["kind"] in ("reading",):
+        errs.append(f"{r['id']}: statutory status with source kind reading")
+    if r["scope"]["type"] in ("law", "family") and r["scope"]["uid"] not in laws:
+        errs.append(f"{r['id']}: unknown scope law")
+for t in S.T:
+    if t["defined_in"] and t["defined_in"] in units and t["definition_form"] in ("main", "abbr", "main_ref", "list_item"):
+        surf = t["surface"].split("|")[0]
+        if surf not in norm(units[t["defined_in"]].get("text")):
+            errs.append(f"term {t['term_id']}: surface {surf} not in {t['defined_in']}")
+    lu = t["scope"].split(".")[0]
+    t["scope_law"] = laws[lu]["title"] if lu in laws else ""
+    t["force_at_pin"] = force_of(t["scope"]) if lu in laws else ""
+if errs:
+    print("\n".join(errs))
+    print(len(errs), "errors")
+    sys.exit(1)
+
+cols = ["term_id", "surface", "lemma", "sense", "kind", "category", "relative_to", "scope_type", "scope", "scope_law", "force_at_pin", "base_term", "restrictor",
+        "defined_in", "definition_form", "survey_lex", "survey_family", "base_symbol", "gloss_en", "note"]
+with open(OUT + "/seed_terms.tsv", "w", encoding="utf-8", newline="") as fh:
+    w = csv.DictWriter(fh, cols, delimiter="\t", lineterminator="\n")
+    w.writeheader()
+    for t in S.T:
+        w.writerow({c: t.get(c, "") for c in cols})
+with open(OUT + "/seed_relations.jsonl", "w", encoding="utf-8", newline="") as fh:
+    for r in S.R:
+        fh.write(json.dumps(r, ensure_ascii=False) + "\n")
+from collections import Counter
+print("terms", len(S.T), Counter(t["kind"] for t in S.T))
+print("relations", len(S.R), Counter(str(r["type"]) for r in S.R), Counter(r["status"] for r in S.R))
+print("cited units", len(want))

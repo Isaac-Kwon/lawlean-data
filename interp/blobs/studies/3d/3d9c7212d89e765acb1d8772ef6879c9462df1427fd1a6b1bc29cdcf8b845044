@@ -1,0 +1,12 @@
+import json,os,sys,hashlib
+base=os.path.expanduser("~/Documents/lawlean/data/collection/lawgo-api/trty")
+out={}
+for s in sys.argv[1:]:
+    p=f"{base}/{s}.json"
+    if not os.path.exists(p):
+        out[s]=None; continue
+    raw=open(p,"rb").read()
+    d=json.loads(raw)
+    k=list(d.keys())[0]
+    out[s]={"kind":k,"sha256":hashlib.sha256(raw).hexdigest(),"bytes":len(raw),"path":f"~/Documents/lawlean/data/collection/lawgo-api/trty/{s}.json",**d[k]}
+json.dump(out,sys.stdout,ensure_ascii=False)

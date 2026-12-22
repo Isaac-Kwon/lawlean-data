@@ -1,0 +1,50 @@
+{
+ "stage": "f6_compare",
+ "purpose": "Blind pairwise comparison of the F6.7 harness pilot (lane/F6P1 0c21bec, aca45e5) and the no-harness Fable baseline (run f6_noharness-6d71) on 헌법 제1-39조 (owner 2026-12-22).",
+ "seed": 20261222,
+ "assignment": "random.Random(seed).choice -> key/key.json (judge must not read)",
+ "inputs": [
+  {
+   "variant": "harness",
+   "path": ".wt/lawlean-F6P1/lean/Lawlean/Codes/Constitution/Vocab.lean",
+   "sha256": "df27ac7145f74d1c7973722e05b3aec3d1d686ea6304022744a1cd76c8806b3e"
+  },
+  {
+   "variant": "harness",
+   "path": ".wt/lawlean-F6P1/lean/Lawlean/Codes/Constitution/Part001.lean",
+   "sha256": "cab5c484820301ef71985953f74c14c9cd7fc3f340609be6e5dd0381ac8720e0"
+  },
+  {
+   "variant": "harness",
+   "path": ".wt/lawlean-F6P1/lean/Lawlean/Codes/Constitution/Part002.lean",
+   "sha256": "eb851d8ccc1d4660088d9e79283af94e14cd26afd7c8b4bc466ceacb6039faf0"
+  },
+  {
+   "variant": "harness",
+   "path": ".wt/lawlean-F6P1/lean/Lawlean/Codes/Constitution/REVIEW.md",
+   "sha256": "fd04eb66d129d4cc8c81e7622ee21c13da47a40c470cdedd9aa014dd1bd68636"
+  },
+  {
+   "variant": "no_harness",
+   "path": "out/runs/20261222-134814-f6_noharness-6d71/Constitution.lean",
+   "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114"
+  },
+  {
+   "variant": "no_harness",
+   "path": "out/runs/20261222-134814-f6_noharness-6d71/NOTES.md",
+   "sha256": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe"
+  }
+ ],
+ "statute": {
+  "path": "data/legalize-kr/kr/대한민국헌법/헌법.md",
+  "pin": "430ea6e8"
+ },
+ "judge": "sonnet Claude Code subagent, blind",
+ "status": "complete",
+ "outputs": [
+  "verdicts/pass1_*.{jsonl,md} (one judge, partial reading, superseded)",
+  "verdicts/pass2_a*.jsonl (4 judges by article range)",
+  "verdicts/pass2_aggregate.json (aggregate.py, uses key)"
+ ],
+ "note": "Harness side Y omitted the hand-written Lawlean.Constitution definitions its formal: blocks point to (not Fable output); judges scored what was in the folder."
+}

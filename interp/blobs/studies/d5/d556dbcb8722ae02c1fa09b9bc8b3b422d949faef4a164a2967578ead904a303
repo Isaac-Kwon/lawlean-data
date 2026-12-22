@@ -1,0 +1,38 @@
+import json, sys, os, random, hashlib, collections
+src, run = sys.argv[1], sys.argv[2]
+rows = {}
+for f in sorted(os.listdir(f"{src}/packets")):
+    if f.endswith(".jsonl"):
+        for l in open(f"{src}/packets/{f}", encoding="utf-8"):
+            o = json.loads(l); rows[o["pid"]] = o
+other = []
+for l in open(f"{src}/labels_merged.jsonl", encoding="utf-8"):
+    o = json.loads(l)
+    if o["label"] == "other" and o["pid"] == o["representative"] and o["pid"] in rows:
+        other.append(rows[o["pid"]])
+rnd = random.Random(20261222)
+# open-coding sample: stratified by (role, group), proportional, at least 3 per stratum, 600 total
+strata = collections.defaultdict(list)
+for r in other: strata[(r.get("role"), r.get("group"))].append(r)
+N = 600; tot = len(other); samp = []
+for k in sorted(strata, key=str):
+    v = strata[k]; m = max(3, round(N * len(v) / tot)); samp += rnd.sample(v, min(m, len(v)))
+rnd.shuffle(samp)
+with open(f"{run}/opencode.jsonl", "w", encoding="utf-8") as w:
+    for r in samp: w.write(json.dumps(r, ensure_ascii=False) + "\n")
+# label packets: all other representatives, seeded shuffle, 250 per packet
+allr = other[:]; rnd.shuffle(allr)
+P = [allr[i:i+250] for i in range(0, len(allr), 250)]
+for i, p in enumerate(P, 1):
+    with open(f"{run}/packets/o{i:02d}.jsonl", "w", encoding="utf-8") as w:
+        for r in p: w.write(json.dumps(r, ensure_ascii=False) + "\n")
+lm = f"{src}/labels_merged.jsonl"
+m = {"stage": "cannot_other", "purpose": "Sub-classify the HS2 label 'other' of the 할 수 없다 study (owner 2026-12-22: \"기타 도 상세분류 좀 해봐\").",
+     "source_run": src, "inputs": [{"path": lm, "sha256": hashlib.sha256(open(lm,"rb").read()).hexdigest()}],
+     "selection": "representatives (pid == representative) with HS2 label 'other'; alias lines inherit via source pid_alias.tsv",
+     "seed": 20261222, "n_other_representatives": len(other), "by_role": dict(collections.Counter(r.get("role") for r in other)),
+     "opencode_sample": {"file": "opencode.jsonl", "n": len(samp), "method": "stratified by (role, group), proportional, min 3 per stratum"},
+     "packets": {"n": len(P), "size": 250, "order": "seeded shuffle"}, "status": "running",
+     "model": "claude-fable-5-2 (Claude Code subagents)"}
+json.dump(m, open(f"{run}/manifest.json","w",encoding="utf-8"), ensure_ascii=False, indent=1)
+print(run, len(other), len(samp), len(P), m["by_role"])

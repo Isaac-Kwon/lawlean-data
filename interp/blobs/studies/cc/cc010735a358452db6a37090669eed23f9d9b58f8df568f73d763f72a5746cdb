@@ -1,0 +1,142 @@
+{
+ "schema": "lawlean.run/v1",
+ "run_id": "20261222-173952-terms_build-34f6",
+ "stage": {
+  "id": "terms_build",
+  "version": 1
+ },
+ "origin": "executed",
+ "status": "succeeded",
+ "created_at": "2026-12-22T17:39:52+09:00",
+ "inputs": [
+  {
+   "type": "file",
+   "file": "vocab/terms/terms.tsv",
+   "sha256": "7b641a85107e646021835046a234024133b5c349550f230e08a57b3f70cc86f2"
+  },
+  {
+   "type": "file",
+   "file": "vocab/terms/relations.jsonl",
+   "sha256": "900f05e41340f3e11235412e0de90bf6d90fe4e268f621ca65f2f9f26a0ee959"
+  },
+  {
+   "type": "file",
+   "file": "vocab/terms/anchors.tsv",
+   "sha256": "10bb3fe29878ded4d5ad06515640cf244d6addd0b921a88a747420435ac85e51"
+  },
+  {
+   "type": "file",
+   "file": "vocab/terms/families.tsv",
+   "sha256": "9840e22b22d00fcd6bf3b3923018a794e0cc3d27fb68c81b3f59d52e8675d49a"
+  },
+  {
+   "type": "file",
+   "file": "vocab/terms/treaty_units.tsv",
+   "sha256": "6139505673a060acc50976282f0405b4f38f1cce79e61b50b5f5ec250e17e4cc"
+  },
+  {
+   "type": "file",
+   "file": "vocab/terms/policy.json",
+   "sha256": "01e2c6d5acc6025a62cac4f611d316156a5532cebb84ff87ec4836d4eca95389"
+  },
+  {
+   "type": "run",
+   "run_id": "20261213-181706-graph-c2d4",
+   "file": "laws.jsonl",
+   "sha256": "b099263b4ac6fed08769973305b350f9f32e886d2f350e8b503fca24b426b729",
+   "artifact": "terms"
+  },
+  {
+   "type": "run",
+   "run_id": "20261213-181706-graph-c2d4",
+   "file": "units.jsonl",
+   "sha256": "74fff72a7d756e9b70813a45464a433083f8183ba7e4371e46c260fd4f74ddd5",
+   "artifact": "terms"
+  }
+ ],
+ "corpus": {
+  "lock_sha256": "b763725ac1c1446b7c6b1cdfc06644d1e05ed3855a86fabe164598a160fac218",
+  "pins": [
+   {
+    "name": "legalize-kr",
+    "commit": "430ea6e88c58155121b8e0ea48b900a0a425aac3"
+   }
+  ]
+ },
+ "params": {
+  "graph_run": "20261213-181706-graph-c2d4",
+  "data": "vocab/terms"
+ },
+ "code": {
+  "repo": "lawlean",
+  "commit": "e085b067ec24f3a8781c203823f57c395ece3c00",
+  "dirty": true
+ },
+ "model": null,
+ "outputs": [
+  {
+   "path": "terms.tsv",
+   "artifact": "terms",
+   "sha256": "7b641a85107e646021835046a234024133b5c349550f230e08a57b3f70cc86f2",
+   "bytes": 23957,
+   "rows": 101
+  },
+  {
+   "path": "relations.jsonl",
+   "artifact": "terms",
+   "sha256": "900f05e41340f3e11235412e0de90bf6d90fe4e268f621ca65f2f9f26a0ee959",
+   "bytes": 88264,
+   "rows": 154
+  },
+  {
+   "path": "closure.jsonl",
+   "artifact": "terms",
+   "sha256": "b1bf560be8259d76d98a68207cd857332650e353f9cbf1ab3be435d3b8c073fb",
+   "bytes": 96592,
+   "rows": 459
+  },
+  {
+   "path": "anchors.tsv",
+   "artifact": "terms",
+   "sha256": "10bb3fe29878ded4d5ad06515640cf244d6addd0b921a88a747420435ac85e51",
+   "bytes": 817,
+   "rows": 11
+  },
+  {
+   "path": "families.tsv",
+   "artifact": "terms",
+   "sha256": "1e84abeb788759d3f7d281cd4d251266fc5febfc07a3b6f074c8d60fa597bee6",
+   "bytes": 39,
+   "rows": 1
+  },
+  {
+   "path": "treaty_units.tsv",
+   "artifact": "terms",
+   "sha256": "6139505673a060acc50976282f0405b4f38f1cce79e61b50b5f5ec250e17e4cc",
+   "bytes": 1254,
+   "rows": 10
+  },
+  {
+   "path": "policy.json",
+   "artifact": "terms",
+   "sha256": "a93d8cb8adf42b04034f6c24f79c77bd5920db9aa9f0e9eac8289cc011231843",
+   "bytes": 532
+  },
+  {
+   "path": "check.json",
+   "artifact": "check",
+   "sha256": "b5eb668a836c96f8f41732aea93c695d51cd847901d6951c4872146268db43eb",
+   "bytes": 1578
+  }
+ ],
+ "parent_runs": [
+  "20261213-181706-graph-c2d4"
+ ],
+ "started_at": "2026-12-22T17:39:52+09:00",
+ "counts": {
+  "unit": "row",
+  "total": 101
+ },
+ "note": "{\"policy_changes\": []}",
+ "ended_at": "2026-12-22T17:39:56+09:00"
+}

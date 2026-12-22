@@ -1,0 +1,43 @@
+import json, sys, os, collections
+a_dir, b_dir, out = sys.argv[1], sys.argv[2], sys.argv[3]
+L = ["prohibition","no_power","no_right","mixed","other"]
+def load(p):
+    d = {}
+    for l in open(p, encoding="utf-8"):
+        l = l.strip()
+        if not l: continue
+        o = json.loads(l)
+        if "pid" in o: d[o["pid"]] = o["label"]
+    return d
+def kappa(pairs):
+    n = len(pairs); po = sum(a==b for a,b in pairs)/n
+    ca = collections.Counter(a for a,_ in pairs); cb = collections.Counter(b for _,b in pairs)
+    pe = sum(ca[k]*cb[k] for k in set(ca)|set(cb))/n/n
+    return po, (po-pe)/(1-pe) if pe < 1 else 1.0
+allp = []; per = {}; groups = collections.defaultdict(list); conf = collections.Counter()
+meta = {}
+for f in sorted(os.listdir(b_dir)):
+    if not f.endswith(".labels.jsonl"): continue
+    pk = f[:-len(".labels.jsonl")]
+    A, B = load(f"{a_dir}/{f}"), load(f"{b_dir}/{f}")
+    rows = {json.loads(l)["pid"]: json.loads(l) for l in open(f"{out}/packets/{pk}.jsonl", encoding="utf-8")}
+    pairs = []
+    for pid, b in B.items():
+        if pid not in A: continue
+        pairs.append((A[pid], b)); conf[(A[pid], b)] += 1
+        r = rows[pid]; groups[(r.get("role"), r.get("group"))].append((A[pid], b))
+    per[pk] = (len(pairs),) + kappa(pairs); allp += pairs
+po, k = kappa(allp)
+res = {"n": len(allp), "raw_agreement": round(po,4), "cohen_kappa": round(k,4),
+       "per_packet": {p: {"n": v[0], "raw": round(v[1],4), "kappa": round(v[2],4)} for p, v in per.items()},
+       "per_role_group": {f"{r}/{g}": {"n": len(v), "raw": round(kappa(v)[0],4)} for (r,g), v in sorted(groups.items())},
+       "confusion_first_rows_second_cols": {a: {b: conf[(a,b)] for b in L} for a in L},
+       "assertions_only": None}
+ass = [p for (r,g), v in groups.items() if r == "assertion" for p in v]
+if ass:
+    po2, k2 = kappa(ass); res["assertions_only"] = {"n": len(ass), "raw": round(po2,4), "kappa": round(k2,4)}
+json.dump(res, open(f"{out}/agreement.json","w",encoding="utf-8"), ensure_ascii=False, indent=1)
+print(json.dumps({k: res[k] for k in ["n","raw_agreement","cohen_kappa","assertions_only"]}, ensure_ascii=False))
+for p,v in res["per_packet"].items(): print(p, v)
+print("confusion (rows=HS2, cols=second):"); print("            ", " ".join(f"{b[:8]:>8}" for b in L))
+for a in L: print(f"{a:12}", " ".join(f"{conf[(a,b)]:8}" for b in L))

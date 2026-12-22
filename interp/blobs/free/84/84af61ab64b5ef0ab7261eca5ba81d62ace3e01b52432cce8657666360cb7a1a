@@ -1,0 +1,1725 @@
+{
+  "stage": "f6_noharness",
+  "purpose": "Owner 2026-12-22 \"하네스 없는걸로 다시 하고\": continue 헌법 without the harness, Arts. 40-130 + 부칙, 4 Fable agents by chapter building on the Arts. 1-39 file of run f6_noharness-6d71.",
+  "inputs": [
+    {
+      "path": "data/legalize-kr/kr/대한민국헌법/헌법.md",
+      "pin": "430ea6e8",
+      "sha256": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb"
+    },
+    {
+      "path": "out/runs/20261222-134814-f6_noharness-6d71/Constitution.lean",
+      "as": "KRConst/Base.lean",
+      "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114"
+    },
+    {
+      "path": "out/runs/20261222-134814-f6_noharness-6d71/NOTES.md",
+      "as": "NOTES_Base.md",
+      "sha256": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe"
+    }
+  ],
+  "shares": {
+    "Assembly": "제3장 국회 (제40-65조)",
+    "Government": "제4장 정부 (제66-100조)",
+    "Courts": "제5-7장 법원, 헌법재판소, 선거관리 (제101-116조)",
+    "Economy": "제8-10장 지방자치, 경제, 헌법개정 (제117-130조) + 부칙",
+    "Integration": "joint polity, tensions as theorems, joint model (KRConst/Integration.lean, NOTES_Integration.md); Assembly.lean art40 closure moved to AssemblyPolity.StatutesFromBills"
+  },
+  "model": "claude-fable-5-2 (Claude Code subagents)",
+  "prompt": "prompt.md",
+  "lean_toolchain": "leanprover/lean4:v4.36.0, core only",
+  "status": "complete",
+  "finished": "2026-12-22T16:08:47",
+  "outputs": [
+    {
+      "file": "KRConst.lean",
+      "sha256": "f408f049e837bfb45c3ab3330a1c6173d4c6101bc2c3f2549c4c8e58c697f4cd"
+    },
+    {
+      "file": "KRConst/Assembly.lean",
+      "sha256": "da0e47497ca0fb0760b13efd749f2cab2c30e84c28320766109ab288a59809c1"
+    },
+    {
+      "file": "KRConst/Base.lean",
+      "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114"
+    },
+    {
+      "file": "KRConst/Courts.lean",
+      "sha256": "f11474c9d2616f74082d8298bf8c40e889ac2304f64e785282a585a72b987c8b"
+    },
+    {
+      "file": "KRConst/Economy.lean",
+      "sha256": "bf646890d93c92a36f77ee319fe3f4191242a0c8dcef4e0ffc0f0a0874e7b41c"
+    },
+    {
+      "file": "KRConst/Government.lean",
+      "sha256": "88521361ef9d99cce0b027dc51d1bd8b8fda984547bde60fefb1ec6d4c367b7a"
+    },
+    {
+      "file": "KRConst/Integration.lean",
+      "sha256": "10f9c8669d96718b0cd20a7a6df332dd1b0038b83914d1bd6c5a1fd589f994ab"
+    },
+    {
+      "file": "NOTES_Assembly.md",
+      "sha256": "46d30998719a8ca147998d0a0296713e56e3becb055dc11dbeed93c8bac57eb4"
+    },
+    {
+      "file": "NOTES_Base.md",
+      "sha256": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe"
+    },
+    {
+      "file": "NOTES_Courts.md",
+      "sha256": "5d7225290eff367cb3aaa9111e2a610f6953f8583593aa117fecad5d51fd367e"
+    },
+    {
+      "file": "NOTES_Economy.md",
+      "sha256": "7cd621d9d0ee1969516f58790701ad7653726af0173a40809baecdfd7d7721c8"
+    },
+    {
+      "file": "NOTES_Government.md",
+      "sha256": "b8b2b44da9b6d49611476adce80c44651a46245e459e1c8f9ae4c99b9bc137c5"
+    },
+    {
+      "file": "NOTES_Integration.md",
+      "sha256": "bcc09b38273e4d9ba47cdae5422fdf78d3f7c5f0b85f10ec52e7bcb67e1ace58"
+    }
+  ],
+  "build": {
+    "command": "lake build",
+    "result": "Build completed successfully (16 jobs)",
+    "sorry": 0,
+    "axiom_decls": 0,
+    "satisfiable_axioms": [
+      "propext",
+      "Quot.sound"
+    ]
+  },
+  "lineage": {
+    "schema": "lawlean.nh_lineage/v1",
+    "recorded_at": "2026-12-22T16:11:29",
+    "recorded_by": {
+      "tool": "scripts/codes_free.py record",
+      "code_commit": "af4c0ac47d0ef59942cb1b419119da8eb4f59c96"
+    },
+    "model": "claude-fable-5-2 (Claude Code subagents)",
+    "prompt": {
+      "file": "prompt.md",
+      "sha256": "9fa5f5f2d10beb35cb015a195b6b889c939772f08d5596caf2b1a5c2bcf1e347",
+      "bytes": 2202
+    },
+    "inputs": [
+      {
+        "path": "data/legalize-kr/kr/대한민국헌법/헌법.md",
+        "pin": "430ea6e8",
+        "sha256_manifest": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb",
+        "sha256_actual": "ce23b93c69ffb0ca5b6febed48bb2740768884736811915003de60ec0d92baeb",
+        "verified": true
+      },
+      {
+        "path": "out/runs/20261222-134814-f6_noharness-6d71/Constitution.lean",
+        "as": "KRConst/Base.lean",
+        "sha256_manifest": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114",
+        "sha256_actual": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114",
+        "verified": true
+      },
+      {
+        "path": "out/runs/20261222-134814-f6_noharness-6d71/NOTES.md",
+        "as": "NOTES_Base.md",
+        "sha256_manifest": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe",
+        "sha256_actual": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe",
+        "verified": true
+      }
+    ],
+    "outputs": [
+      {
+        "file": "KRConst/Assembly.lean",
+        "sha256": "da0e47497ca0fb0760b13efd749f2cab2c30e84c28320766109ab288a59809c1",
+        "bytes": 102080
+      },
+      {
+        "file": "KRConst/Base.lean",
+        "sha256": "820148ae591c20e841c5f21879c7c95e1acd8591f7416176f1e33ec33662b114",
+        "bytes": 92271
+      },
+      {
+        "file": "KRConst/Courts.lean",
+        "sha256": "f11474c9d2616f74082d8298bf8c40e889ac2304f64e785282a585a72b987c8b",
+        "bytes": 110781
+      },
+      {
+        "file": "KRConst/Economy.lean",
+        "sha256": "bf646890d93c92a36f77ee319fe3f4191242a0c8dcef4e0ffc0f0a0874e7b41c",
+        "bytes": 95318
+      },
+      {
+        "file": "KRConst/Government.lean",
+        "sha256": "88521361ef9d99cce0b027dc51d1bd8b8fda984547bde60fefb1ec6d4c367b7a",
+        "bytes": 117309
+      },
+      {
+        "file": "KRConst/Integration.lean",
+        "sha256": "10f9c8669d96718b0cd20a7a6df332dd1b0038b83914d1bd6c5a1fd589f994ab",
+        "bytes": 168096
+      },
+      {
+        "file": "KRConst.lean",
+        "sha256": "f408f049e837bfb45c3ab3330a1c6173d4c6101bc2c3f2549c4c8e58c697f4cd",
+        "bytes": 142
+      },
+      {
+        "file": "lakefile.toml",
+        "sha256": "022208a8597dfde9a2688932b86b7d1fac6b0e5fcd9208fdc46d54c90b555b4b",
+        "bytes": 77
+      },
+      {
+        "file": "lean-toolchain",
+        "sha256": "582a63f8f9c5128067b688778c1051cf1464c3ca9d57b9325025c051c29b774a",
+        "bytes": 25
+      },
+      {
+        "file": "NOTES_Assembly.md",
+        "sha256": "46d30998719a8ca147998d0a0296713e56e3becb055dc11dbeed93c8bac57eb4",
+        "bytes": 28867
+      },
+      {
+        "file": "NOTES_Base.md",
+        "sha256": "26b2edf7a0e58df83742ad9b23eac72e5e4eff12cf31ffec32c7ffc2645d42fe",
+        "bytes": 20616
+      },
+      {
+        "file": "NOTES_Courts.md",
+        "sha256": "5d7225290eff367cb3aaa9111e2a610f6953f8583593aa117fecad5d51fd367e",
+        "bytes": 33432
+      },
+      {
+        "file": "NOTES_Economy.md",
+        "sha256": "7cd621d9d0ee1969516f58790701ad7653726af0173a40809baecdfd7d7721c8",
+        "bytes": 29531
+      },
+      {
+        "file": "NOTES_Government.md",
+        "sha256": "b8b2b44da9b6d49611476adce80c44651a46245e459e1c8f9ae4c99b9bc137c5",
+        "bytes": 32140
+      },
+      {
+        "file": "NOTES_Integration.md",
+        "sha256": "bcc09b38273e4d9ba47cdae5422fdf78d3f7c5f0b85f10ec52e7bcb67e1ace58",
+        "bytes": 30351
+      }
+    ],
+    "lean_toolchain": {
+      "declared": "leanprover/lean4:v4.36.0, core only",
+      "lake_project": "leanprover/lean4:v4.36.0",
+      "lean_version": "Lean (version 4.36.0, x86_64-w64-windows-gnu, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)"
+    },
+    "compile": {
+      "summary": {
+        "files": 7,
+        "compiled_ok": 7,
+        "relations": 49,
+        "relations_by_kind": {
+          "implies_chosen": 15,
+          "follows_from": 6,
+          "naive_collapses": 3,
+          "naive_fails": 1,
+          "satisfiable": 15,
+          "redundancy": 1,
+          "implies": 6,
+          "equivalent": 2
+        },
+        "flags": []
+      },
+      "files": [
+        {
+          "file": "KRConst/Base.lean",
+          "ok": true,
+          "exit": 0,
+          "seconds": 4.6,
+          "errors": 0,
+          "warnings": 0,
+          "sorry_warnings": 0,
+          "first_errors": []
+        },
+        {
+          "file": "KRConst/Assembly.lean",
+          "ok": true,
+          "exit": 0,
+          "seconds": 4.6,
+          "errors": 0,
+          "warnings": 0,
+          "sorry_warnings": 0,
+          "first_errors": []
+        },
+        {
+          "file": "KRConst/Courts.lean",
+          "ok": true,
+          "exit": 0,
+          "seconds": 14.2,
+          "errors": 0,
+          "warnings": 0,
+          "sorry_warnings": 0,
+          "first_errors": []
+        },
+        {
+          "file": "KRConst/Economy.lean",
+          "ok": true,
+          "exit": 0,
+          "seconds": 6.1,
+          "errors": 0,
+          "warnings": 0,
+          "sorry_warnings": 0,
+          "first_errors": []
+        },
+        {
+          "file": "KRConst/Government.lean",
+          "ok": true,
+          "exit": 0,
+          "seconds": 9.5,
+          "errors": 0,
+          "warnings": 0,
+          "sorry_warnings": 0,
+          "first_errors": []
+        },
+        {
+          "file": "KRConst/Integration.lean",
+          "ok": true,
+          "exit": 0,
+          "seconds": 34.1,
+          "errors": 0,
+          "warnings": 0,
+          "sorry_warnings": 0,
+          "first_errors": []
+        },
+        {
+          "file": "KRConst.lean",
+          "ok": true,
+          "exit": 0,
+          "seconds": 1.4,
+          "errors": 0,
+          "warnings": 0,
+          "sorry_warnings": 0,
+          "first_errors": []
+        }
+      ]
+    },
+    "counts": {
+      "theorems": 487,
+      "defs": 416,
+      "structures": 37,
+      "inductives": 82,
+      "opaque": 0,
+      "axioms": 0,
+      "sorry": 0,
+      "lines": 13581,
+      "files": 7,
+      "satisfiable_theorem": true
+    },
+    "satisfiable": {
+      "present": true,
+      "theorems": [
+        "KRConst/Assembly.lean:KRConst.Assembly.override_can_pass_below_majority_of_all",
+        "KRConst/Assembly.lean:KRConst.Assembly.satisfiable",
+        "KRConst/Base.lean:KRConst.satisfiable",
+        "KRConst/Courts.lean:KRConst.Courts.satisfiable",
+        "KRConst/Economy.lean:KRConst.Economy.satisfiable",
+        "KRConst/Government.lean:KRConst.Government.chapter4_satisfiable",
+        "KRConst/Integration.lean:KRConst.Integration.Model.has_statute",
+        "KRConst/Integration.lean:KRConst.Integration.Model.has_emergency_order",
+        "KRConst/Integration.lean:KRConst.Integration.Model.has_judgment",
+        "KRConst/Integration.lean:KRConst.Integration.Model.has_judgment_on_contrary_statute",
+        "KRConst/Integration.lean:KRConst.Integration.Model.has_election",
+        "KRConst/Integration.lean:KRConst.Integration.Model.has_amendment",
+        "KRConst/Integration.lean:KRConst.Integration.Model.has_past_act",
+        "KRConst/Integration.lean:KRConst.Integration.Model.has_competence_dispute",
+        "KRConst/Integration.lean:KRConst.Integration.satisfiable"
+      ],
+      "consistency": "checked"
+    },
+    "axioms": {
+      "per_theorem": {
+        "KRConst.Base:KRConst.Reading.art12_3_strict_implies_chosen": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Reading.art16_with_proviso_follows_from_art12_3": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.state_owes_every_task": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.every_matter_by_statute": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.every_institution_guaranteed": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.task_counts": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.citizen_holds_core_rights": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.citizen_duties": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.state_must_secure_bodily_liberty": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.torture_never_conforms": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.arrest_needs_statute_in_force": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.warrantless_arrest_minor_offence": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.warrantless_arrest_without_risk": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.arrest_checklist": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.confession_alone_cannot_convict": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.involuntary_confession_cannot_punish": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.retroactive_prosecution": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.no_double_punishment": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.no_guilt_by_kinship": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.censorship_never_justified": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.restriction_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.restriction_needs_aim": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.essence_is_untouchable": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.dissolution_needs_constitutional_court": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.loyal_party_cannot_be_dissolved": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.expropriation_needs_just_compensation": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.civilian_outside_military_court": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.soldier_has_no_state_compensation": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.off_duty_harm_is_compensable": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.unnamed_official_has_no_labour_rights": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.ordinary_worker_holds_labour_rights": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.dwelling_search_needs_warrant": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Toy.byStatute": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Toy.guaranteed": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Toy.forbidden": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Toy.general": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Toy.rights": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Toy.constitution": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Toy.bridges": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Toy.naive_art29_fails": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.satisfiable": [
+          "propext"
+        ],
+        "KRConst.Base:KRConst.Reading.art16_literal_implies_chosen": [],
+        "KRConst.Base:KRConst.Reading.art11_1_absolute_implies_chosen_on_listed": [],
+        "KRConst.Base:KRConst.Reading.art11_1_absolute_bars_sex_based_protection": [],
+        "KRConst.Base:KRConst.Reading.art32_6_wide_implies_chosen": [],
+        "KRConst.Base:KRConst.Reading.art34_5_wide_implies_chosen": [],
+        "KRConst.Base:KRConst.art37_1_follows_from_art37_2": [],
+        "KRConst.Base:KRConst.art32_4_second_half_follows_from_art11_1": [],
+        "KRConst.Base:KRConst.naive_art29_collapses": [],
+        "KRConst.Assembly:KRConst.Assembly.tie_is_not_majority_of_present": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.tie_is_not_majority_of_all": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.tie_is_not_override": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.ordinary_needs_51": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.ordinary_needs_over_a_quarter": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.override_needs_68": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.override_needs_over_a_third": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.override_is_stricter": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.two_thirds_is_a_majority": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.two_thirds_of_all_needs_134": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.majority_of_all_needs_101": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.one_third_of_all_needs_67": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.quarter_of_all_needs_50": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.a_third_against_blocks_two_thirds": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.NotBy.not_due": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Reading.art49_tie_rule_is_redundant": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Reading.art41_2_actual_number_gives_51": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Reading.art65_1_ground_required_implies_chosen": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.every_topic_by_law": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.every_competence_granted": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.every_obligation_binds": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.obligation_counts": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.competence_counts": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.membership_is_not_an_impeachable_office": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.law_was_passed": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.statute_traces_to_assembly_vote": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.no_pocket_veto": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.partial_veto_is_no_veto": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.returned_bill_needs_override": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.veto_at_end_of_term_is_final": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.statute_without_the_president": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.not_in_force_before_promulgation": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.twenty_days_without_a_clause": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.no_prosecution_under_unpromulgated_statute": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.restriction_traces_to_assembly_vote": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.restriction_has_a_quarter_behind_it": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.member_arrest_in_session": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.warrant_does_not_replace_consent": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.consent_to_arrest_is_a_majority_vote": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.floor_speech_not_prosecutable": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.redress_claim_without_forum": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.member_duties": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.no_session_over_100_days": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.self_convened_session_needs_50": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.provisional_budget_presupposes_missed_deadline": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.spending_without_budget": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.art59_reservation_follows_from_art38": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.consent_does_not_cure_aggressive_war": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.dispatch_needs_consent": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.unconsented_treaty_not_duly_concluded": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.inquiry_cannot_compel_self_incrimination": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.expulsion_checklist": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.expulsion_impossible_if_it_touches_essence": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.trial_right_without_court": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.expulsion_needs_134": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.president_impeachment_numbers": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.other_impeachment_numbers": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.tie_never_impeaches": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.impeached_official_cannot_act": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.impeachment_decision_is_not_punishment": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.baseGeneral": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.baseRights": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.constitution": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.bridges": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.byLaw": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.assembly": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.closed": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.links": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.Model.members_are_not_officials_here": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.satisfiable": [
+          "propext"
+        ],
+        "KRConst.Assembly:KRConst.Assembly.ordinary_passes_with_51": [],
+        "KRConst.Assembly:KRConst.Assembly.override_passes_with_68": [],
+        "KRConst.Assembly:KRConst.Assembly.override_can_pass_below_majority_of_all": [],
+        "KRConst.Assembly:KRConst.Assembly.sessions_can_cover_a_year": [],
+        "KRConst.Assembly:KRConst.Assembly.InWindow.start": [],
+        "KRConst.Assembly:KRConst.Assembly.Past.start": [],
+        "KRConst.Assembly:KRConst.Assembly.Unsigned.of_none": [],
+        "KRConst.Assembly:KRConst.Assembly.EffectiveAt.after_promulgation": [],
+        "KRConst.Assembly:KRConst.Assembly.Reading.art50_1_with_quorum_implies_chosen": [],
+        "KRConst.Assembly:KRConst.Assembly.Reading.art53_7_chosen_implies_inclusive": [],
+        "KRConst.Assembly:KRConst.Assembly.sixty_days_for_the_budget": [],
+        "KRConst.Courts:KRConst.Courts.Reading.art101_1_no_exception_implies_chosen": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Reading.art101_1_no_exception_bars_military_courts": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Reading.art107_2_courts_only_bars_constitutional_court": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Reading.retirement_as_adverse_measure_needs_discipline": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Reading.dismissal_on_sentence_waits_for_finality": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Reading.art110_4_statute_for_all_implies_chosen": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Reading.art27_2_limited_implies_base": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Reading.no_right_reading_excludes_citizens": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.every_reserved_matter": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.every_capacity": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.tables": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.seats_complete": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.dismissal_shield_of_table": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.party_ban_of_table": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.term_of_table": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.no_special_court_but_military": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.court_cannot_strike_statute_alone": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.last_word_is_supreme_courts": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.administrative_adjudication_is_not_final": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.closed_judgment_never_conforms": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.closed_hearing_needs_named_ground": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.closed_criminal_hearing_checklist": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.court_rule_restricting_right_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.chief_justice_single_term": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.justice_reappointment_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.no_justice_without_chief_justice": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.no_judge_without_chief_justice": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.chief_justice_seats_need_chief_justice": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.judge_cannot_be_dismissed_by_discipline": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.judge_dismissal_without_sentence_needs_six": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.judge_pay_cut_needs_discipline": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.retirement_needs_incapacity": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.single_instance_only_under_martial_law": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.death_sentence_not_single_instance": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.civilian_secrets_or_supplies_case_is_appealable": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.groups_outside_art110_4": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.civilian_single_instance_checklist": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.five_votes_do_not_carry": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.six_vote_decision_bench": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.fewer_than_six_sitting_blocks": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.six_sitting_means_unanimity": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.party_dissolution_needs_six": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.no_statute_review_without_referral": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.three_seats_per_track": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.court_president_within_justice_term": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.party_ban_enforcement_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.election_rule_yields_to_statute": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.commission_rule_subjects_are_closed": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.instruction_limited_to_election_business": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.campaign_limit_checklist": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.campaign_management_cannot_censor": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.election_costs_need_statute": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.byStatute": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.guaranteed": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.forbidden": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.general": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.rights": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.constitution": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.baseBridges": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.forStatute": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.judiciary": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.constitutionalCourt": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.elections": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.articles": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.bridges": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.no_exception_fails": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Model.no_right_reading_fails": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.satisfiable": [
+          "propext"
+        ],
+        "KRConst.Courts:KRConst.Courts.Reading.art101_2_absolute_implies_chosen": [],
+        "KRConst.Courts:KRConst.Courts.Reading.art101_2_absolute_bars_review_of_judgments": [],
+        "KRConst.Courts:KRConst.Courts.Reading.art107_1_literal_implies_chosen": [],
+        "KRConst.Courts:KRConst.Courts.Reading.art114_wide_lower_dismissal": [],
+        "KRConst.Courts:KRConst.Courts.Model.no": [],
+        "KRConst.Economy:KRConst.Economy.Reading.vote_window": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.Reading.strict_add1_bars_first_presidential_election": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.Reading.arrest_on_contrary_old_statute": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.task_counts": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.bylaw_restricting_right_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.bylaw_penalty_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.bylaw_tax_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.land_burden_checklist": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.land_burden_as_taking_needs_compensation": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.trade_regulation_restricting_right_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.takeover_checklist": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.short_notice_no_amendment": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.third_of_roll_blocks": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.two_thirds_exceeds_half": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.amendment_needs_quarter_of_electorate": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.boycott_defeats_amendment": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.referendum_within_ninety_days": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.commencement_follows_promulgation": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.first_president_elected_before_commencement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.early_act_is_preparatory": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.assembly_terms_meet": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.assembly_election_window_passes_commencement": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.old_assembly_outlasts_commencement": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.chief_justice_serves_until_successor": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Economy:KRConst.Economy.arrest_needs_statute_since_commencement": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.baseByStatute": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.baseGuaranteed": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.baseForbidden": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.general": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.rights": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.baseConstitution": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.baseBridges": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.reserved": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.secured": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.barred": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.localAutonomy": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.economicOrder": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.amendmentRules": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.addenda": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.articles": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.bridges": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.whole": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.noLocal_localAutonomy": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.term_change_final_but_not_for_incumbent": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.unanimous_bill_fails_on_turnout": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Model.election_before_commencement": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.satisfiable": [
+          "propext"
+        ],
+        "KRConst.Economy:KRConst.Economy.Reading.exhaustive_art119_2_binds_trade": [],
+        "KRConst.Economy:KRConst.Economy.Reading.grant_reading_separates_tenancy_from_lease": [],
+        "KRConst.Economy:KRConst.Economy.Reading.art126_chosen_implies_statute_reading": [],
+        "KRConst.Economy:KRConst.Economy.Reading.wide_art126_makes_regulation_exceptional": [],
+        "KRConst.Economy:KRConst.Economy.Reading.referendum_cures_collapses": [],
+        "KRConst.Economy:KRConst.Economy.Reading.implied_limits_collapse": [],
+        "KRConst.Economy:KRConst.Economy.Reading.naive_add4_collapses": [],
+        "KRConst.Economy:KRConst.Economy.Reading.deemed_clock_readings_disagree": [],
+        "KRConst.Economy:KRConst.Economy.state_bears_every_task": [],
+        "KRConst.Economy:KRConst.Economy.every_matter_reserved": [],
+        "KRConst.Economy:KRConst.Economy.every_institution_secured": [],
+        "KRConst.Economy:KRConst.Economy.every_power_exists": [],
+        "KRConst.Economy:KRConst.Economy.bylaw_outside_laws_does_not_conform": [],
+        "KRConst.Economy:KRConst.Economy.council_cannot_be_removed": [],
+        "KRConst.Economy:KRConst.Economy.local_autonomy_without_local_governments": [],
+        "KRConst.Economy:KRConst.Economy.regulation_cannot_undo_free_order": [],
+        "KRConst.Economy:KRConst.Economy.perpetual_concession_does_not_conform": [],
+        "KRConst.Economy:KRConst.Economy.concession_needs_statute": [],
+        "KRConst.Economy:KRConst.Economy.tenancy_never_recognised": [],
+        "KRConst.Economy:KRConst.Economy.lease_without_ground_not_recognised": [],
+        "KRConst.Economy:KRConst.Economy.lease_without_statute_not_recognised": [],
+        "KRConst.Economy:KRConst.Economy.recognised_lease": [],
+        "KRConst.Economy:KRConst.Economy.takeover_needs_urgent_need": [],
+        "KRConst.Economy:KRConst.Economy.confirmed_iff_complete": [],
+        "KRConst.Economy:KRConst.Economy.content_is_no_bar": [],
+        "KRConst.Economy:KRConst.Economy.no_notice_no_amendment": [],
+        "KRConst.Economy:KRConst.Economy.no_show_paradox": [],
+        "KRConst.Economy:KRConst.Economy.incumbent_gains_nothing": [],
+        "KRConst.Economy:KRConst.Economy.promulgation_of_failed_bill": [],
+        "KRConst.Economy:KRConst.Economy.add4_2_follows_from_carve_out": [],
+        "KRConst.Economy:KRConst.Economy.ordinary_judge_deemed_appointed": [],
+        "KRConst.Economy:KRConst.Economy.earlier_terms_do_not_count": [],
+        "KRConst.Economy:KRConst.Economy.old_treaty_has_domestic_effect": [],
+        "KRConst.Economy:KRConst.Economy.stand_in_active_while_new_organ_missing": [],
+        "KRConst.Government:KRConst.Government.Reading.art84_wide_implies_chosen": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.every_gmatter_by_statute": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.every_power_granted": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.every_gtask_owed": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.body_status": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.term_lengths": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.president_roles": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.president_duties": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.oath_echoes_art66": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.no_two_winners": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.tie_needs_assembly_quorum": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.sole_candidate_below_third_has_no_winner": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.underage_cannot_win": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.regular_election_precedes_expiry": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.late_vacancy_election_invalid": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.president_serves_once": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.successor_after_vacancy_serves_five_years": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.no_acting_president_without_cause": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.available_prime_minister_acts": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.councillor_waits_for_prime_minister": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.unwritten_presidential_act": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.uncountersigned_presidential_act": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.decree_checklist": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.declaration_of_war_checklist": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.general_amnesty_checklist": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.supreme_command_checklist": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.emergency_order_checklist": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.fiscal_measure_outside_fiscal_matters": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.emergency_order_while_assembly_can_convene": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.unreported_emergency_measure": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.lapsed_order_image_not_in_force": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.order_in_effect_is_a_statutory_basis": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.martial_law_checklist": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.undeliberated_martial_law": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.unnotified_martial_law": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.assembly_is_beyond_special_measures": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.no_special_measure_after_lifting": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.no_special_measure_under_guard_martial_law": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.special_measure_needs_conforming_proclamation": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.lifting_needs_state_council": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.lift_demand_with_300_seats": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.president_cannot_be_appointed_prime_minister": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.sitting_president_not_prosecuted": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.prime_minister_needs_assembly_consent": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.active_soldier_cannot_be_prime_minister": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.state_council_size": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.audit_chair_no_third_term": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.ministry_head_soldier_must_be_discharged": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.office_right_without_eligibility": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.office_holders_serve_whole_people": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.aggressive_war_cannot_be_declared": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.command_cannot_breach_neutrality": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.unification_referendum_bound_by_art4": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.duly_concluded_treaty_checklist": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.party_dissolution_rests_on_deliberated_petition": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.honour_cannot_carry_privilege": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.ex_officio_ordinance_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.emergency_measure_bound_by_art37": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.arrest_under_lapsed_order": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.martial_censorship_does_not_conform": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.martial_arrest_still_needs_warrant": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.no_derogating_measure": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.civilian_military_trial_after_lifting": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.byStatute": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.guaranteed": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.statutory": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.forbidden": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.general": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.rights": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.constitution": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.bridges": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.gbyStatute": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.top_is_head": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.president": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.executive": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.chapter4": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.govBridges": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.late_arrest_does_not_conform": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Toy.pm_appointment_without_deliberation": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.chapter4_satisfiable": [
+          "propext"
+        ],
+        "KRConst.Government:KRConst.Government.Reading.art67_4_candidates_implies_chosen": [],
+        "KRConst.Government:KRConst.Government.Reading.art70_chosen_implies_consecutive_bar": [],
+        "KRConst.Government:KRConst.Government.Reading.orders_not_statutes_empties_art76": [],
+        "KRConst.Government:KRConst.Government.Reading.art77_3_chosen_implies_literal": [],
+        "KRConst.Government:KRConst.Government.agenda_count": [],
+        "KRConst.Government:KRConst.Government.art82_second_sentence_follows_from_first": [],
+        "KRConst.Government:KRConst.Government.emergency_of_statute_force": [],
+        "KRConst.Integration:KRConst.Integration.qualAct_of_needsWarrant": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualAct_of_coercion": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualAct_of_sanction": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualAct_of_taking": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.restrict_rights": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.restrict_constitution": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualify_general": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualify_rights": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualify_constitution": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.assembly_organs_are_other_for_courts": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.toCourts_ofCourts": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.impeachable_roles_cover_posts": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualAct_intro_coercion": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualAct_intro_sanction": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.qualAct_intro_needsWarrant": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.conforming_act_is_legitimated": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.coercion_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.sanction_needs_statute": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.warrant_rule": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.custody_needs_notices": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.censorship_rule": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.assembly_licensing_rule": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.restriction_rule": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.every_matter_for_statute": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.closure_makes_orders_bills": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.art40_closure_inconsistent_with_art76": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.closure_makes_old_statutes_bills": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.statute_in_force_has_a_source": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.art77_3_inconsistent_with_rights_as_written": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.no_derogation_leaves_art77_3_no_room": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.no_derogation_implies_chosen": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.civilian_military_trial_needs_running_martial_law": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.court_powers_measure_keeps_art101": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.untimed_reading_judges_the_past": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.untimed_reading_inconsistent_with_addendum_1": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.untimed_implies_chosen": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.rights_as_written_imply_chosen": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.early_act_under_this_constitution_is_preparatory": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.short_ruling_binds_the_court": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.upholding_ruling_binds_the_court": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.substantive_conformity_dead_end": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.substantive_conformity_inconsistent": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.declared_unconstitutional_had_six_votes": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.declaration_voids_bars_reliance": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.addendum5_converse_splits_from_art113": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.court_judgment_iff_proceeding": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.single_instance_not_for_every_group_of_art27_2": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.art84_leaves_victim_without_trial": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.victim_forum_inconsistent_with_art84": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.art84_beside_art11_1": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.art84_under_absolute_equality": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.strict_legitimation_disables_acting_councillor": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.prime_minister_has_assembly_legitimation": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.post_holder_is_impeachable": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.president_is_impeachable": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.judge_is_impeachable": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.consent_is_one_notion": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.suspended_president_is_replaced": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.warrantless_arrest_under_martial_law": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.censorship_needs_running_martial_law": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.single_instance_trial_of_civilian": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.order_lapse_and_pending_trial": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.takeover_after_order_lapsed": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.term_amendment_and_the_incumbent": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.chief_justice_appointment": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.party_dissolution_chain": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.presidential_impeachment_chain": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.petition_on_government_policy": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.competence_dispute_decision": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.restriction_traces_to_a_source": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.president_cannot_undo_supreme_court": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.declaration_of_war_chain": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.general": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.rights": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.assembly": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.government": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.courts": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.economy": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.joints": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.constitution": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.bridgesRights": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.bridgesAssembly": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.bridgesGovernment": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.bridgesCourts": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.bridgesEconomy": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.bridges": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.whole": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_statute": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_emergency_order": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.flawed_is_declared": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_judgment": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_judgment_on_contrary_statute": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_election": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_amendment": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_derogating_measure": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_past_act": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_competence_dispute": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_nonconforming_acts": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.has_petition_and_trial": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.closure_fails": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.rights_as_written_fail": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.substantive_conformity_fails": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.declaration_voids": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.Model.addendum5_converse_fails": [
+          "propext"
+        ],
+        "KRConst.Integration:KRConst.Integration.satisfiable": [
+          "propext",
+          "Quot.sound"
+        ],
+        "KRConst.Integration:KRConst.Integration.sinceCommencement_eq_restrict": [],
+        "KRConst.Integration:KRConst.Integration.restrict_general": [],
+        "KRConst.Integration:KRConst.Integration.Republic.same_base": [],
+        "KRConst.Integration:KRConst.Integration.Post.ofGov_injective": [],
+        "KRConst.Integration:KRConst.Integration.Post.ofCourts_injective": [],
+        "KRConst.Integration:KRConst.Integration.Post.gov_courts_disjoint": [],
+        "KRConst.Integration:KRConst.Integration.Republic.inPost_ofGov": [],
+        "KRConst.Integration:KRConst.Integration.Republic.inPost_ofCourts": [],
+        "KRConst.Integration:KRConst.Integration.closure_implies_sources": [],
+        "KRConst.Integration:KRConst.Integration.sources_give_closure_without_orders_and_old_law": [],
+        "KRConst.Integration:KRConst.Integration.restrict_is_sinceCommencement": []
+      },
+      "summary": {
+        "theorems": 487,
+        "without_axioms": 76,
+        "axiom_use": {
+          "Classical.choice": 7,
+          "Quot.sound": 49,
+          "propext": 411
+        },
+        "union": [
+          "Classical.choice",
+          "Quot.sound",
+          "propext"
+        ],
+        "uses_sorryAx": false
+      },
+      "unresolved": [],
+      "run_errors": []
+    }
+  }
+}

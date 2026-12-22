@@ -1,0 +1,44 @@
+"""HS5: Cohen's kappa between first labels (merged/labels_all.jsonl) and second labels (second/labels/*_s2.labels.jsonl)."""
+import json, collections, pathlib, csv, sys
+R = pathlib.Path(__file__).resolve().parent.parent
+l1 = {}
+for line in open(R/'merged/labels_all.jsonl', encoding='utf-8'):
+    o = json.loads(line); l1[o['pid']] = o
+key = {}
+with open(R/'second/sample_key.tsv', encoding='utf-8') as f:
+    for row in csv.DictReader(f, delimiter='\t'):
+        key[row['pid']] = row
+def kappa(pairs):
+    n = len(pairs)
+    if n == 0: return float('nan'), float('nan')
+    po = sum(a == b for a, b in pairs) / n
+    ca = collections.Counter(a for a, _ in pairs); cb = collections.Counter(b for _, b in pairs)
+    pe = sum(ca[k] * cb[k] for k in set(ca) | set(cb)) / (n * n)
+    return po, (po - pe) / (1 - pe) if pe < 1 else float('nan')
+out = ['# HS5 second-labeller agreement', '', 'Sample: stratified (a border senses, b other/not_this_modality/unclear, c noted, d random), seed 20261222, 60 lines per modality. Kappa on a stratified sample understates agreement on the full set; stratum d is the only random part.', '',
+       '| modality | n | sense agree | sense kappa | actor agree | actor kappa | function agree | stratum a agree | stratum d agree |', '|---|---|---|---|---|---|---|---|---|']
+dis_rows = []
+allp = {'sense': [], 'actor': []}
+for f in sorted((R/'second/labels').glob('*_s2.labels.jsonl')):
+    mod = f.name.replace('_s2.labels.jsonl', '')
+    s = [json.loads(x) for x in open(f, encoding='utf-8')]
+    ps, pa, pf, by = [], [], [], collections.defaultdict(list)
+    for o in s:
+        a = l1[o['pid']]; st = key[o['pid']]['stratum']
+        ps.append((a['l1_sense'], o['sense'])); pa.append((a['l1_actor'], o['actor'])); pf.append((a['l1_clause_function'], o['clause_function']))
+        by[st].append(a['l1_sense'] == o['sense'])
+        if a['l1_sense'] != o['sense']:
+            dis_rows.append((mod, o['pid'], st, a['l1_sense'], o['sense'], a.get('l1_note', ''), o.get('note', '')))
+    allp['sense'] += ps; allp['actor'] += pa
+    po, k = kappa(ps); pao, ka = kappa(pa); pfo, _ = kappa(pf)
+    fa = lambda st: (f"{sum(by[st])}/{len(by[st])}" if by[st] else '-')
+    out.append(f"| {mod} | {len(s)} | {po:.2f} | {k:.2f} | {pao:.2f} | {ka:.2f} | {pfo:.2f} | {fa('a')} | {fa('d')} |")
+po, k = kappa(allp['sense']); pao, ka = kappa(allp['actor'])
+out += ['', f"Pooled (sense labels are modality-specific, so pooled kappa is indicative only): sense agree {po:.2f}, kappa {k:.2f}; actor agree {pao:.2f}, kappa {ka:.2f}.", '', '## Most frequent sense disagreements (first | second)', '']
+pc = collections.Counter((m, a, b) for m, _, _, a, b, _, _ in dis_rows)
+for (m, a, b), c in pc.most_common(30):
+    out.append(f"- {m}: {a} | {b}: {c}")
+(R/'second/agreement/agreement.md').write_text('\n'.join(out) + '\n', encoding='utf-8')
+with open(R/'second/agreement/disagreements.tsv', 'w', encoding='utf-8', newline='') as f:
+    w = csv.writer(f, delimiter='\t'); w.writerow(['modality', 'pid', 'stratum', 'l1_sense', 'l2_sense', 'l1_note', 'l2_note']); w.writerows(dis_rows)
+print('\n'.join(out))

@@ -1,0 +1,20 @@
+# Terms applied to the holders survey
+
+Term run: 20261222-173952-terms_build-34f6. Holders run: 20261222-153656-holders-6122. Policy: {"inferred_outcome": "provisional", "inferred_review_queue": true, "sibling_outlier": "hint", "status_overrides": {}, "treaty_status": "inferred"}.
+
+Every candidate of the survey is kept; the columns `terms_a`, `terms_b`, `rel_outcome`, `rel_status`, `rel_effect`, `rel_ids`,
+`rel_why`, `rel_queue` and `sibling_outlier` are added. `owner_review.md` and `owner_review.tsv` list every item that needs a human judgement (stable item ids; defaults apply until answered). `candidates.tsv` and `low_priority.tsv` have the same columns.
+
+What the outcome says:
+
+- `explained_by_relation`: the term relation the mismatch turns on is recorded and known, as written (status statutory or
+  doctrinal). It does not say that the narrower holder is intended, and it does not validate the holder extraction: a row judged
+  to be noise gets the tag too.
+- `explained_inferred_provisional`: the same, but a relation used is `inferred` (a reading of the text, not law). The row stays in
+  the review queue (`rel_queue` = yes) until each inferred relation behind it is confirmed once.
+- `open_relation`: a relation the row turns on is `disputed` or `unknown`. The row says what it waits for (`rel_ids`).
+- `no_relation`: a term pair of the row has no known relation. The missing pairs are in `worklist.tsv`, most requested first.
+
+`sibling_outlier` = candidate: a statutory narrower or wider holder inside one article; the article may use the wider term in its
+sibling paragraphs, so the row stays a finding for review. Default view order: open_relation, no_relation,
+explained_inferred_provisional, explained_by_relation. Counts are in `effect_counts.json`.

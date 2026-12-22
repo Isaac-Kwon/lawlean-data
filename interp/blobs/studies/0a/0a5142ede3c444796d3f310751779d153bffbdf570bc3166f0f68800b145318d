@@ -1,0 +1,78 @@
+# HS5 input-problem tally
+
+Source: merged/labels_all.jsonl (28889 lines). Flags are l1_script_error values; a line is counted once per flag it carries.
+
+## Flagged lines per modality
+
+| modality | lines | bad_proviso | bad_cut | wrong_role | bad_attached | wrong_modality |
+|---|---:|---:|---:|---:|---:|---:|
+| declarative | 6755 | 260 | 289 | 136 | 138 | 498 |
+| deeming | 2687 | 223 | 119 | 7 | 8 | 0 |
+| may | 7655 | 147 | 234 | 184 | 6 | 1 |
+| negation | 2147 | 56 | 127 | 485 | 2 | 44 |
+| obligation | 7925 | 84 | 282 | 309 | 10 | 0 |
+| presumption | 212 | 0 | 14 | 5 | 3 | 6 |
+| prohibition | 1508 | 4 | 61 | 44 | 10 | 1 |
+| all | 28889 | 774 | 1126 | 1170 | 177 | 550 |
+
+Shares of lines (flag / modality lines):
+
+| modality | bad_proviso | bad_cut | wrong_role | bad_attached | wrong_modality |
+|---|---:|---:|---:|---:|---:|
+| declarative | 3.8% | 4.3% | 2.0% | 2.0% | 7.4% |
+| deeming | 8.3% | 4.4% | 0.3% | 0.3% | 0.0% |
+| may | 1.9% | 3.1% | 2.4% | 0.1% | 0.0% |
+| negation | 2.6% | 5.9% | 22.6% | 0.1% | 2.0% |
+| obligation | 1.1% | 3.6% | 3.9% | 0.1% | 0.0% |
+| presumption | 0.0% | 6.6% | 2.4% | 1.4% | 2.8% |
+| prohibition | 0.3% | 4.0% | 2.9% | 0.7% | 0.1% |
+
+## Packet-field consistency checks (computed from packet fields)
+
+- A: `proviso` is true but `sentence` has no "다만".
+- B: `proviso` is false but `clause` contains "다만".
+
+| modality | lines | A: proviso=true, no 다만 in sentence | B: proviso=false, 다만 in clause |
+|---|---:|---:|---:|
+| declarative | 6755 | 142 | 52 |
+| deeming | 2687 | 202 | 6 |
+| may | 7655 | 68 | 26 |
+| negation | 2147 | 18 | 19 |
+| obligation | 7925 | 51 | 13 |
+| presumption | 212 | 0 | 0 |
+| prohibition | 1508 | 2 | 1 |
+| all | 28889 | 483 | 117 |
+
+## Top 30 `attached` values among lines labelled `unclear`
+
+Lines labelled unclear: 125. Distinct attached values: 27. Empty string shown as (empty).
+
+| rank | attached | count | share of unclear |
+|---:|---|---:|---:|
+| 1 | 손하다 | 9 | 7.2% |
+| 2 | 인하다 | 9 | 7.2% |
+| 3 | 역하다 | 9 | 7.2% |
+| 4 | 이하다 | 9 | 7.2% |
+| 5 | │다 | 9 | 7.2% |
+| 6 | 재하다 | 9 | 7.2% |
+| 7 | 장하다 | 9 | 7.2% |
+| 8 | 분하다 | 9 | 7.2% |
+| 9 | 다 | 9 | 7.2% |
+| 10 | 피하다 | 9 | 7.2% |
+| 11 | 건강장하다 | 9 | 7.2% |
+| 12 | 행사 하다 | 8 | 6.4% |
+| 13 | 취하다 | 4 | 3.2% |
+| 14 | │제외하다 | 1 | 0.8% |
+| 15 | 상하다 | 1 | 0.8% |
+| 16 | 기능장하다 | 1 | 0.8% |
+| 17 | │ 하다 | 1 | 0.8% |
+| 18 | 산업재하다 | 1 | 0.8% |
+| 19 | 보안침하다 | 1 | 0.8% |
+| 20 | 적습니다 | 1 | 0.8% |
+| 21 | 등 | 1 | 0.8% |
+| 22 | 사용허가되다 | 1 | 0.8% |
+| 23 | 발급받다 | 1 | 0.8% |
+| 24 | 하다 | 1 | 0.8% |
+| 25 | 배정받다 | 1 | 0.8% |
+| 26 | 작성되다 | 1 | 0.8% |
+| 27 | │ | 1 | 0.8% |
