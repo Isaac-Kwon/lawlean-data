@@ -1,0 +1,6848 @@
+{
+ "law": "L011463",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "감정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A333",
+   "gloss": "x 는 감정"
+  },
+  {
+   "name": "산정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A20.P1",
+   "gloss": "x 가 대상 y 를 산정한다"
+  },
+  {
+   "name": "징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A20.P1",
+   "gloss": "x 가 대상 y 를 징수한다"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A20.P1",
+   "gloss": "x 가 대상 y 를 지급한다"
+  },
+  {
+   "name": "지적소관청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A2.I5",
+   "gloss": "x 는 지적소관청"
+  },
+  {
+   "name": "조정금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A20.P1",
+   "gloss": "x 는 조정금"
+  },
+  {
+   "name": "필지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011023.A2.I21",
+   "gloss": "x 는 필지"
+  },
+  {
+   "name": "토지소유자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009295.A2.I4",
+   "gloss": "x 는 토지소유자"
+  },
+  {
+   "name": "경계확정",
+   "arity": 2,
+   "kind": "ext",
+   "see": "L011463.A18",
+   "src": "L011463.A18",
+   "gloss": "사건 a 로 개체 i 의 경계가 확정된다"
+  },
+  {
+   "name": "면적증감",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "면적이 증감된 경우",
+   "src": "L011463.A20.P1",
+   "gloss": "지적공부상 필지 i 의 면적이 증감되었다"
+  },
+  {
+   "name": "국유지공유지행정재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A20.P2",
+   "gloss": "x 는 국가 또는 지방자치단체 소유의 국유지·공유지 행정재산"
+  },
+  {
+   "name": "감정평가법인등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A13.P3.I5",
+   "gloss": "x 는 감정평가법인등"
+  },
+  {
+   "name": "평균",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A20.P3",
+   "gloss": "x 가 감정평가액들을 산술 평균한다"
+  },
+  {
+   "name": "개별공시지가산정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A20.P3",
+   "gloss": "x 가 개별공시지가로 조정금을 산정할 수 있다"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A30",
+   "gloss": "위원회 b 가 사항 y 를 심의한다"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "조정금 산정에 필요한 사항",
+   "src": "L011463.A20.P5"
+  },
+  {
+   "name": "증감내역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A20.P1",
+   "gloss": "x 는 필지별 면적 증감내역"
+  },
+  {
+   "name": "감정평가액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A20.P3",
+   "gloss": "x 는 감정평가액"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "책임수행기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A5_2.P1",
+   "gloss": "x 는 지적재조사사업의 측량·조사 등 업무를 전문적으로 수행하는 책임수행기관"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A5_2.P1",
+   "gloss": "사건 e 에서 행위자 x 가 개체 y 를 책임수행기관으로 지정한다"
+  },
+  {
+   "name": "지정취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A5_2.P2",
+   "gloss": "사건 e 에서 행위자 x 가 개체 y 의 지정을 취소한다"
+  },
+  {
+   "name": "사유있음",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011463.A5_2.P2",
+   "phrase": "대통령령으로 정하는 사유가 있는 때",
+   "params": [
+    "y",
+    "k"
+   ]
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A5_2.P3",
+   "gloss": "사건 e 에서 행위자 x 가 지정·지정취소 사실을 고시한다"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011463.A5_2.P4",
+   "instrument": "대통령령",
+   "what": "책임수행기관의 지정·지정취소 및 운영 등에 필요한 사항"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "실시계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A6.P1",
+   "gloss": "사건 a 로 개체 x 가 실시계획을 수립한다 (제6조)"
+  },
+  {
+   "name": "지적재조사예정지구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A10.P1",
+   "gloss": "x 는 지적재조사예정지구"
+  },
+  {
+   "name": "지적공부등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A2.I1",
+   "gloss": "토지 x 가 지적공부에 등록되어 있다"
+  },
+  {
+   "name": "토지현황조사",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "a",
+    "i"
+   ],
+   "def": "∃ e. 행위자(e,a) ∧ 대상(e,i)",
+   "src": "L011463.A2.I4",
+   "gloss": "사건 a 가 필지 i 에 대해 소유자·지번·지목 등을 조사하는 행위"
+  },
+  {
+   "name": "지적재조사측량",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A9.P1",
+   "gloss": "x 는 지적재조사측량"
+  },
+  {
+   "name": "병행실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A10.P1",
+   "gloss": "토지현황조사 k 가 지적재조사측량과 병행하여 실시된다"
+  },
+  {
+   "name": "토지현황조사서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A10.P2",
+   "gloss": "사건 e 로 조사서 c 를 작성한다"
+  },
+  {
+   "name": "조사서기재항목",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A10.P2",
+   "gloss": "c 에 항목 m(소유자·지번·지목·경계 등)이 기재된다"
+  },
+  {
+   "name": "조사범위대상항목등",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "토지현황조사의 조사 범위·대상·항목 및 조사서 기재·작성 방법",
+   "src": "L011463.A10.P3"
+  },
+  {
+   "name": "지적재조사사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A2.I2",
+   "gloss": "x 는 지적재조사사업"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A5.P1",
+   "gloss": "x 가 사업 i 를 시행한다"
+  },
+  {
+   "name": "측량조사위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011463.A5.P2",
+   "gloss": "x 가 사업 i 의 측량·조사 등을 y 에게 위탁한다"
+  },
+  {
+   "name": "위탁통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A5.P3",
+   "gloss": "x 가 사업 i 의 위탁 사실을 y 에 따라 고시한다"
+  },
+  {
+   "name": "위탁받은업무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A5.P4",
+   "gloss": "c 는 y 가 위탁받은 업무의 일부이다"
+  },
+  {
+   "name": "지적측량업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011023.A44.P1.I2",
+   "gloss": "x 는 공간정보법 제44조제1항제2호에 따라 지적측량업 등록을 한 자"
+  },
+  {
+   "name": "대행",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011463.A5.P4",
+   "gloss": "x 가 업무 c 를 y 에게 대행하게 한다"
+  },
+  {
+   "name": "대통령령방식",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "위탁 고시 및 대행의 방식"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "대법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 대법원"
+  },
+  {
+   "name": "대법원규칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A108",
+   "gloss": "x 는 대법원규칙"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "지적공부작성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A24",
+   "gloss": "x 가 새로운 지적공부를 작성하였다"
+  },
+  {
+   "name": "지적공부",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011463.A2.I1",
+   "see": "공간정보의 구축 및 관리 등에 관한 법률 제2조제19호",
+   "gloss": "x 는 지적공부"
+  },
+  {
+   "name": "사업완료공고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A24",
+   "gloss": "x 는 사업완료 공고가 있었다"
+  },
+  {
+   "name": "관할등기소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A25.P1",
+   "gloss": "x 는 관할등기소"
+  },
+  {
+   "name": "등기촉탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A25.P1",
+   "gloss": "사건 e 는 등기 c 를 촉탁하는 행위"
+  },
+  {
+   "name": "등기촉탁지연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A25.P2",
+   "gloss": "x(지적소관청)가 등기 촉탁 i 를 지연하고 있다"
+  },
+  {
+   "name": "이해관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A25.P2",
+   "gloss": "x 는 이해관계인"
+  },
+  {
+   "name": "등기신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A25.P2",
+   "gloss": "사건 e 는 등기 c 를 신청하는 행위"
+  },
+  {
+   "name": "등기효력국가자기위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A25.P1",
+   "gloss": "등기촉탁은 국가가 자기를 위하여 하는 등기이다"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "등기신청 바법 (L011463.A25.P2)",
+   "src": "L011463.A25.P2"
+  },
+  {
+   "name": "대법원규칙위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대법원규칙",
+   "what": "등기 관련 필요 사항 (L011463.A25.P3)",
+   "src": "L011463.A25.P3"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L011463.A25.P1"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "열람가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A38.P1",
+   "gloss": "x 는 개체 i 의 서류를 열람할 수 있다"
+  },
+  {
+   "name": "서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A38.P1",
+   "gloss": "x 는 지적재조사사업에 관한 서류"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "gloss": "거부를 정당화하는 사유"
+  },
+  {
+   "name": "거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A38.P1",
+   "gloss": "사건 e 로 서류 열람을 거부한다"
+  },
+  {
+   "name": "사본교부청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A38.P2",
+   "gloss": "사건 e 로 서류 사본 교부를 청구한다"
+  },
+  {
+   "name": "자기비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A38.P2",
+   "gloss": "사본 교부 비용을 청구인이 부담"
+  },
+  {
+   "name": "국토교통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A38.P3",
+   "gloss": "x 는 국토교통부장관"
+  },
+  {
+   "name": "공개시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A38.P3",
+   "gloss": "x 는 지적재조사 정보 실시간 열람 공개시스템"
+  },
+  {
+   "name": "구축운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A38.P3",
+   "gloss": "x 가 시스템 s 를 구축·운영한다"
+  },
+  {
+   "name": "시행사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "공개시스템 구축 및 운영에 필요한 사항",
+   "src": "L011463.A38.P4"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "송달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A174",
+   "gloss": "x 는 송달"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "통지받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A16.P6",
+   "gloss": "c 는 사건 e 에서 개체 x 가 통지받은 결정 (경계 결정)"
+  },
+  {
+   "name": "이의신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A17.P1",
+   "gloss": "e 는 사건 x 가 지적소관청에 대하여 한 이의신청"
+  },
+  {
+   "name": "불복",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A17.P1",
+   "gloss": "x 가 결정 c 에 대하여 불복하는 상태"
+  },
+  {
+   "name": "이의신청서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P2",
+   "gloss": "x 는 이의신청에 쓰이는 서면"
+  },
+  {
+   "name": "증빙서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P2",
+   "gloss": "x 는 이의신청서에 첨부되는 증빙 서류"
+  },
+  {
+   "name": "접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A17.P3",
+   "gloss": "사건 e 에서 x 가 y 를 접수한 것"
+  },
+  {
+   "name": "의견서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P3",
+   "gloss": "x 는 지적소관청이 작성하는 의견서"
+  },
+  {
+   "name": "경계결정위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A13.P3.I6",
+   "gloss": "x 는 경계결정위원회"
+  },
+  {
+   "name": "처리기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P4",
+   "gloss": "x 는 이의신청 결정의 처리기간"
+  },
+  {
+   "name": "부득이한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부득이한 경우에는",
+   "gloss": "처리기간 연장 사유에 해당하는 사정"
+  },
+  {
+   "name": "결정서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "x 는 지적소관청이 작성한 결정서"
+  },
+  {
+   "name": "정본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "x 는 결정서의 정본"
+  },
+  {
+   "name": "부본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "x 는 결정서의 부본"
+  },
+  {
+   "name": "송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A17.P3",
+   "gloss": "사건 e 에서 x 가 y 를 송부"
+  },
+  {
+   "name": "행정심판",
+   "arity": 1,
+   "kind": "ext",
+   "see": "행정심판법",
+   "gloss": "행정심판"
+  },
+  {
+   "name": "행정소송",
+   "arity": 1,
+   "kind": "ext",
+   "see": "행정소송법",
+   "gloss": "행정소송"
+  },
+  {
+   "name": "알림",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "e 는 불복 여부를 알리는 사건"
+  },
+  {
+   "name": "불복여부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "x 는 행정심판·행정소송 통한 불복 여부"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "e 는 결정 내용을 알리는 사건"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "사건 e 에서 x 가 y 를 작성"
+  },
+  {
+   "name": "이의신청인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "x 는 이의신청을 한 사람"
+  },
+  {
+   "name": "결정통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A17.P5",
+   "gloss": "사건 e 에서 x 가 y 의 결정 내용을 통지받은 것"
+  },
+  {
+   "name": "결정하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A17.P4",
+   "gloss": "사건 e 에서 x 가 이의신청에 대하여 결정을 하는 것"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "이내",
+   "src": "L011463.A17.P1",
+   "gloss": "사건 a 로부터 사건 e 까지 기간 안"
+  },
+  {
+   "name": "이의있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21_2.P1",
+   "gloss": "x 는 수령통지 또는 납부고지된 조정금에 이의가 있는 토지소유자"
+  },
+  {
+   "name": "수령통지납부고지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21.P3",
+   "gloss": "사건 e 는 개체 c 에 대한 수령통지 또는 납부고지"
+  },
+  {
+   "name": "이의신청제기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21_2.P1",
+   "gloss": "사건 e 는 조정금 c 에 대한 이의신청의 제기"
+  },
+  {
+   "name": "감정평가액산정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21_2.P2",
+   "gloss": "x 는 감정평가법인등의 감정평가액으로 산정된 조정금"
+  },
+  {
+   "name": "산정참여안함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21_2.P2",
+   "gloss": "x 는 개체 c 의 조정금 산정에 참여하지 아니한 감정평가법인등"
+  },
+  {
+   "name": "재평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21_2.P2",
+   "gloss": "사건 e 는 개체 c 에 대한 재평가 의뢰"
+  },
+  {
+   "name": "재산정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21_2.P2",
+   "gloss": "사건 a 는 조정금 c 의 다시 산정"
+  },
+  {
+   "name": "지적재조사위심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21_2.P3",
+   "gloss": "사건 e 는 개체 c 에 대한 시ㆍ군ㆍ구 지적재조사위원회의 심의ㆍ의결"
+  },
+  {
+   "name": "이의결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21_2.P3",
+   "gloss": "사건 e 는 이의신청에 대한 결과 c 의 알림"
+  },
+  {
+   "name": "서면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21_2.P3",
+   "gloss": "x 는 서면"
+  },
+  {
+   "name": "신청인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21_2.P3",
+   "gloss": "x 는 이의신청 c 의 신청인"
+  },
+  {
+   "name": "기한내",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "60일 이내",
+   "src": "L011463.A21_2.P1"
+  },
+  {
+   "name": "기본계획수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P1",
+   "gloss": "x 는 기본계획을 수립하는 행위의 주체"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P1",
+   "gloss": "x 는 기본계획 (지적재조사사업에 관한 기본계획)"
+  },
+  {
+   "name": "기본계획안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P2",
+   "gloss": "x 는 기본계획안"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P2",
+   "gloss": "x 는 시ㆍ도지사"
+  },
+  {
+   "name": "중앙지적재조사위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A28",
+   "gloss": "x 는 중앙지적재조사위원회"
+  },
+  {
+   "name": "공청회",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011463.A4.P2",
+   "see": "행정절차법 L001362.A2.I6",
+   "gloss": "x 는 공청회"
+  },
+  {
+   "name": "의견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P2",
+   "gloss": "x 는 의견"
+  },
+  {
+   "name": "경미사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011463.A4.P5",
+   "instrument": "대통령령",
+   "what": "기본계획의 경미한 변경 사항"
+  },
+  {
+   "name": "기본계획변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P5",
+   "gloss": "x 는 기본계획의 변경"
+  },
+  {
+   "name": "공청회개최",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4.P2",
+   "gloss": "사건 e 에서 x 가 공청회를 개최"
+  },
+  {
+   "name": "전문가의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4.P2",
+   "gloss": "사건 e 에서 x 가 관계 전문가 등의 의견을 들음"
+  },
+  {
+   "name": "의견제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4.P4",
+   "gloss": "사건 e 에서 x 가 y 에게 의견을 제출"
+  },
+  {
+   "name": "의견첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4.P4",
+   "gloss": "사건 e 에서 x 가 의견을 첨부"
+  },
+  {
+   "name": "타당성검토",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4.P7",
+   "gloss": "사건 e 에서 x 가 기본계획의 타당성을 재검토"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4.P7",
+   "gloss": "사건 e 에서 x 가 기본계획을 변경"
+  },
+  {
+   "name": "5년경과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P7",
+   "gloss": "기본계획 수립일로부터 5년이 지남"
+  },
+  {
+   "name": "의견미제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P4",
+   "gloss": "정해진 기간 내에 의견을 제출하지 아니함"
+  },
+  {
+   "name": "20일이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P4",
+   "gloss": "기간 20일 이내"
+  },
+  {
+   "name": "30일이내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P4",
+   "gloss": "기간 30일 이내"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "지적측량",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011463.A11.P1",
+   "gloss": "지적재조사측량은 지적측량으로 한다 — 정의 기호",
+   "params": [
+    "x"
+   ],
+   "def": "지적재조사측량(x)"
+  },
+  {
+   "name": "측량기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A11.P2",
+   "gloss": "x 는 공간정보법 제6조제1항제1호 측량기준"
+  },
+  {
+   "name": "준용대상검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A11.P1",
+   "gloss": "x 는 성과 검사 관련 사항(공간정보법 제25조 준용 대상)"
+  },
+  {
+   "name": "측량방법절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011463.A11.P3",
+   "instrument": "국토교통부령",
+   "what": "지적재조사측량의 방법과 절차 등"
+  },
+  {
+   "name": "지적재조사지구지정신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A7.P1",
+   "gloss": "사건 e 가 지적소관청의 시ㆍ도지사에 대한 지적재조사지구 지정 신청임"
+  },
+  {
+   "name": "동의",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011463.A7.P2",
+   "gloss": "사건 e 가 토지소유자 x 가 지구 i 에 대해 하는 동의"
+  },
+  {
+   "name": "토지소유자총수3분의2이상동의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A7.P2",
+   "gloss": "지구 i 의 토지소유자 총수 3분의 2 이상과 토지면적 3분의 2 이상의 동의가 확보됨"
+  },
+  {
+   "name": "토지소유자협의회구성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A7.P3",
+   "gloss": "지구 i 에 제13조의 토지소유자협의회가 구성되어 있음"
+  },
+  {
+   "name": "토지소유자총수4분의3이상동의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A7.P3",
+   "gloss": "지구 i 의 토지소유자 총수 4분의 3 이상의 동의가 있음"
+  },
+  {
+   "name": "우선지정신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A7.P3",
+   "gloss": "지구 i 를 우선하여 지적재조사지구로 지정 신청할 수 있는 상태"
+  },
+  {
+   "name": "지구지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A7.P6",
+   "gloss": "사건 e 가 시ㆍ도지사의 지적재조사지구 지정임"
+  },
+  {
+   "name": "시도위원회심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A7.P6",
+   "gloss": "사건 e 가 제29조 시ㆍ도 지적재조사위원회의 심의임"
+  },
+  {
+   "name": "지구변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A7.P7",
+   "gloss": "사건 e 가 지적재조사지구의 변경임"
+  },
+  {
+   "name": "경미한변경",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지적재조사지구 변경 중 경미한 사항 (제7조제7항 단서)",
+   "src": "L011463.A7.P7"
+  },
+  {
+   "name": "동의산정절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "동의자 수의 산정방법과 동의절차, 그 밖에 필요한 사항 (제7조제8항)",
+   "src": "L011463.A7.P8"
+  },
+  {
+   "name": "재산관리청",
+   "arity": 1,
+   "kind": "ext",
+   "see": "국유지ㆍ공유지의 경우 토지소유자로 보는 재산관리청 (제7조제2항 괄호)",
+   "src": "L011463.A7.P2"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "공탁",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A487",
+   "gloss": "x 는 변제공탁 등 공탁"
+  },
+  {
+   "name": "조서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A152",
+   "gloss": "x 는 기일 y 의 조서"
+  },
+  {
+   "name": "조정금조서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P2",
+   "gloss": "x 는 조정금조서"
+  },
+  {
+   "name": "통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P2",
+   "gloss": "사건 e 는 조정금액을 토지소유자에게 개별 통보함"
+  },
+  {
+   "name": "수령통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P3",
+   "gloss": "사건 e 는 조정금 수령통지"
+  },
+  {
+   "name": "납부고지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P3",
+   "gloss": "사건 e 는 조정금 납부고지"
+  },
+  {
+   "name": "납부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P5",
+   "gloss": "x 가 조정금을 납부함"
+  },
+  {
+   "name": "분할납부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P5",
+   "gloss": "x 가 조정금을 분할납부하게 함"
+  },
+  {
+   "name": "수령거부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P7.I1",
+   "gloss": "조정금을 받을 자가 수령을 거부함"
+  },
+  {
+   "name": "주소불분명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P7.I1",
+   "gloss": "조정금을 받을 자의 주소가 불분명함"
+  },
+  {
+   "name": "수령불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P7.I1",
+   "gloss": "조정금을 받을 자가 조정금을 수령할 수 없음"
+  },
+  {
+   "name": "받을자알수없음",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011463.A21.P7.I2",
+   "phrase": "과실 없이 조정금을 받을 자를 알 수 없을 때",
+   "gloss": "지적소관청이 과실 없이 조정금을 받을 자를 알 수 없음"
+  },
+  {
+   "name": "지급금지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P7.I3",
+   "gloss": "압류 또는 가압류로 조정금 지급이 금지됨"
+  },
+  {
+   "name": "공탁금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P7",
+   "gloss": "x 는 제7항에 따른 공탁금"
+  },
+  {
+   "name": "승계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A21.P8",
+   "gloss": "x 가 권리 y 를 승계함"
+  },
+  {
+   "name": "권리변동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P8",
+   "gloss": "사건 e 는 지적재조사지구 지정 후 권리의 변동"
+  },
+  {
+   "name": "지적재조사지구지정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A2.I3",
+   "gloss": "x 는 지적재조사지구 지정"
+  },
+  {
+   "name": "현금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A21.P1",
+   "gloss": "x 는 현금"
+  },
+  {
+   "name": "자수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A52",
+   "gloss": "x 는 자수"
+  },
+  {
+   "name": "지구내토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A23.P1",
+   "gloss": "x 는 지적재조사지구에 있는 토지"
+  },
+  {
+   "name": "공람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A23.P1",
+   "gloss": "e 는 일반인 공람 사건"
+  },
+  {
+   "name": "일반인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A23.P1",
+   "gloss": "y 는 일반인"
+  },
+  {
+   "name": "경계불복미확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A23.P2",
+   "gloss": "토지 i 는 경계결정위원회 결정에 불복하여 경계가 확정되지 아니하였다"
+  },
+  {
+   "name": "면적10분의1이하",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A23.P2",
+   "gloss": "집합 k 의 면적이 지적재조사지구 전체 토지면적의 10분의 1 이하이다"
+  },
+  {
+   "name": "소유자수10분의1이하",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A23.P2",
+   "gloss": "집합 k 의 토지소유자 수가 전체 토지소유자 수의 10분의 1 이하이다"
+  },
+  {
+   "name": "대통령령공고방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011463.A23.P1",
+   "instrument": "대통령령",
+   "what": "사업완료 공고의 방법"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "재산권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A23",
+   "gloss": "x 는 재산권 (헌법 제23조로 보장, 내용과 한계는 법률로)"
+  },
+  {
+   "name": "재산권보호기여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A1",
+   "gloss": "x 는 국민의 재산권 보호에 기여함"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A1",
+   "gloss": "x 는 이 법이 달성하려는 목적"
+  },
+  {
+   "name": "지적재조사지구",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011463.A2.I3",
+   "gloss": "x 는 지적재조사지구",
+   "params": [
+    "x"
+   ],
+   "def": "⊤"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "우선적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A3.P1",
+   "gloss": "법령 e 가 개체 x 에 대해 다른 법률보다 우선하여 적용됨"
+  },
+  {
+   "name": "다른법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A3.P1",
+   "gloss": "x 는 이 법 이외의 법률"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "사업완료공고전",
+   "arity": 1,
+   "kind": "timely",
+   "src": "L011463.A23",
+   "phrase": "사업완료 공고 전까지",
+   "gloss": "사건 a 가 사업완료 공고 이전 시점에 있음"
+  },
+  {
+   "name": "구역내토지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A12.P1",
+   "gloss": "토지 i 가 지적재조사지구 k 내에 있음"
+  },
+  {
+   "name": "경계점",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011023.A2.I25",
+   "gloss": "c 는 필지를 구획하는 선의 굴곡점"
+  },
+  {
+   "name": "경계점복원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A12.P1.I1",
+   "gloss": "사건 e 가 경계점 c 를 지상에 복원하는 행위"
+  },
+  {
+   "name": "지적측량행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A11.P1",
+   "gloss": "사건 e 가 지적측량임"
+  },
+  {
+   "name": "지적공부정리행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A12.P1.I2",
+   "gloss": "사건 e 가 지적공부의 정리 행위임"
+  },
+  {
+   "name": "사업시행목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A12.P2.I1",
+   "gloss": "사건 e 가 지적재조사사업 시행을 위한 것"
+  },
+  {
+   "name": "판결결정근거",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A12.P2.I2",
+   "gloss": "사건 e 가 법원의 판결 또는 결정에 따른 것"
+  },
+  {
+   "name": "위원회결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A12.P2.I3",
+   "gloss": "시군구 지적재조사위원회가 사건 e 를 필요하다고 결정함"
+  },
+  {
+   "name": "토지소유자신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A12.P2.I3",
+   "gloss": "토지소유자 y 가 사건 e 를 신청함"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "지목변경가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A19.P1",
+   "gloss": "x 는 지적공부상 지목을 변경할 수 있는 지적재조사 결과 상태이다"
+  },
+  {
+   "name": "지적재조사측량결과불일치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A19.P1",
+   "gloss": "x 는 지적재조사측량 결과 기존 지목이 실제 이용현황과 다른 상태이다"
+  },
+  {
+   "name": "심의거침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A19.P1",
+   "gloss": "사건 e 는 시ㆍ군ㆍ구 지적재조사위원회의 심의를 거치는 행위이다"
+  },
+  {
+   "name": "인허가등필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A19.P1",
+   "gloss": "x 는 지목변경을 위해 다른 법령상 인허가 등을 받아야 하는 상태이다"
+  },
+  {
+   "name": "협의완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A19.P1",
+   "gloss": "x 는 관계 기관과 협의가 완료된 상태이다"
+  },
+  {
+   "name": "상호간지목변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A19.P2.I1",
+   "gloss": "x 는 전ㆍ답ㆍ과수원 상호 간의 지목변경 행위이다"
+  },
+  {
+   "name": "규제무관지목변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A19.P2.I2",
+   "gloss": "x 는 개발행위허가ㆍ농지전용허가ㆍ산지전용허가 등 규제를 받지 않는 토지의 지목변경이다"
+  },
+  {
+   "name": "조정금수권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A22",
+   "gloss": "x 는 조정금을 받을 권리 또는 징수할 권리를 가진다"
+  },
+  {
+   "name": "시효기간만료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A22",
+   "gloss": "e 는 권리 x 를 5년간 행사하지 아니한 사실"
+  },
+  {
+   "name": "시효소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A22",
+   "gloss": "x 는 시효의 완성으로 소멸한 권리"
+  },
+  {
+   "name": "폐쇄지적공부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A26.P1",
+   "gloss": "x 는 제24조제1항에 따라 폐쇄된 지적공부이다"
+  },
+  {
+   "name": "보존",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A26.P1",
+   "gloss": "사건 e 로 개체 x 를 영구히 보존한다"
+  },
+  {
+   "name": "관할특별자치도지사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A27",
+   "gloss": "x 는 y 지역을 관할하는 특별자치도지사·시장·군수·자치구청장"
+  },
+  {
+   "name": "건축물대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001823.A38",
+   "gloss": "c 는 건축물대장 기재사항"
+  },
+  {
+   "name": "건축물대장작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A27",
+   "gloss": "x 가 건축법 제38조에 따라 건축물대장을 새로이 작성하는 행위"
+  },
+  {
+   "name": "위치사항변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A27",
+   "gloss": "c 는 건축물대장 기재사항 중 지상·지하건축물 위치에 관한 사항"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "지역권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A291",
+   "gloss": "x 는 지역권"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "임차권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "x 는 임차권 등 토지 이용 권원"
+  },
+  {
+   "name": "승역지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "x 는 지역권에 관한 승역지 (承役地)"
+  },
+  {
+   "name": "이용증진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "사업 i 로 인해 토지 x 의 이용이 증진됨"
+  },
+  {
+   "name": "이용방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "사업 i 로 인해 토지 x 의 이용이 방해됨"
+  },
+  {
+   "name": "사용료불합리",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "불합리하게 되었을 때",
+   "src": "L011463",
+   "gloss": "계약 k 의 임대료·지료 등 사용료가 불합리하게 됨 (불확정 개념)"
+  },
+  {
+   "name": "증감청구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "x 가 계약 k 에 대해 장래 사용료의 증감을 청구함"
+  },
+  {
+   "name": "계약조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "계약 k 에 정한 조건 c"
+  },
+  {
+   "name": "권리포기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "x 가 권리 r 을 포기함"
+  },
+  {
+   "name": "계약해지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "x 가 계약 k 를 해지함"
+  },
+  {
+   "name": "의무면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "x 가 의무 d 를 면함"
+  },
+  {
+   "name": "제1항사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463",
+   "gloss": "사건 a 가 제33조 제1항의 요건(사업으로 인한 이용 증진·방해와 사용료 불합리)에 해당함"
+  },
+  {
+   "name": "목적달성불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A34.P1",
+   "gloss": "사업 시행으로 임차권 등·지역권의 설정 목적을 달성할 수 없게 된 상태 (x 는 당사자, c 는 권리·계약)"
+  },
+  {
+   "name": "손실보상청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A34.P2",
+   "gloss": "x 가 권리포기·계약해지로 인한 손실의 보상을 지적소관청에 청구하는 사건 e"
+  },
+  {
+   "name": "구상",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011463.A34.P3",
+   "gloss": "지적소관청 x 가 손실을 보상한 뒤 y (토지·건축물 소유자 또는 이익을 받는 자)에게 구상하는 사건 e, c 는 대상 이익"
+  },
+  {
+   "name": "손실보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A34.P3",
+   "gloss": "x 가 y 의 손실을 보상한 사건 e"
+  },
+  {
+   "name": "공고일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A35",
+   "gloss": "d 는 사업완료 공고가 있었던 날"
+  },
+  {
+   "name": "경과2개월",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A35",
+   "gloss": "사건 d 로부터 2개월이 지남"
+  },
+  {
+   "name": "계약해지사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A34",
+   "gloss": "사건 e 는 제34조의 계약 해지"
+  },
+  {
+   "name": "저당권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A356",
+   "gloss": "x 는 저당권"
+  },
+  {
+   "name": "저당권설정자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A36",
+   "gloss": "x 는 지구 내 토지 또는 건축물에 저당권을 설정한 자"
+  },
+  {
+   "name": "조정금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A36",
+   "gloss": "사건 e 는 지적재조사 조정금을 지급하는 사건, 대상은 개체 y"
+  },
+  {
+   "name": "지급전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A36",
+   "gloss": "사건 a 는 사건 e 보다 앞서 일어남"
+  },
+  {
+   "name": "압류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A36",
+   "gloss": "사건 e 는 개체 y 에 대한 압류 사건"
+  },
+  {
+   "name": "지적재조사지구내",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011463.A2.I3",
+   "gloss": "x 는 지적재조사지구 안에 있는 토지 또는 건축물"
+  },
+  {
+   "name": "압류대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A36",
+   "gloss": "사건 e 는 조정금 y 를 압류하는 사건"
+  },
+  {
+   "name": "진행현황",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A39",
+   "gloss": "c 는 지적재조사사업 a 의 진행현황"
+  },
+  {
+   "name": "지원감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A39",
+   "gloss": "사건 e 에서 주체 x 가 대상 y 에 필요한 지원과 감독을 한다"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A40",
+   "gloss": "x 는 이 법에 따른 권한"
+  },
+  {
+   "name": "위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A40",
+   "gloss": "c 는 권한 x 를 위임할 수 있는 상대 y"
+  },
+  {
+   "name": "소속기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A40",
+   "gloss": "x 는 국토교통부장관 소속 기관의 장"
+  },
+  {
+   "name": "위임방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011463.A40",
+   "instrument": "대통령령",
+   "what": "권한 위임의 방법·범위"
+  },
+  {
+   "name": "지적재조사사업관련환지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A42",
+   "gloss": "x 는 지적재조사사업과 관련된 환지"
+  },
+  {
+   "name": "도시개발법28to49",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011463.A42",
+   "instrument": "도시개발법",
+   "what": "제28조부터 제49조까지의 규정 (준용 대상)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "책임수행기관임직원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L011463",
+   "gloss": "x 는 제5조제2항에 따라 위탁을 받은 책임수행기관의 임직원",
+   "params": [
+    "x"
+   ],
+   "def": "∃ o. 위탁받은책임수행기관(o) ∧ 소속(x,o)"
+  },
+  {
+   "name": "위탁받은책임수행기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A5.P2",
+   "gloss": "o 는 지적재조사사업의 측량·조사 등을 제5조의2에 따라 위탁받은 책임수행기관"
+  },
+  {
+   "name": "소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A42_2",
+   "gloss": "x 가 기관 o 의 임직원으로 속함"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "지적측량실시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A43.P1",
+   "gloss": "x 는 지적재조사사업을 위한 지적측량을 실시한다"
+  },
+  {
+   "name": "측량진실위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A43.P1",
+   "gloss": "x 가 사건 e 에서 지적측량을 진실에 반하게 측량한다"
+  },
+  {
+   "name": "성과거짓등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A43.P1",
+   "gloss": "x 가 사건 e 에서 지적재조사사업 성과를 거짓으로 등록한다"
+  },
+  {
+   "name": "비밀사용누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A43.P2",
+   "gloss": "x 가 사건 e 에서 지적재조사사업 중 알게 된 타인의 비밀을 누설하거나 사용한다"
+  },
+  {
+   "name": "지적재조사사업종사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A41",
+   "gloss": "x 는 지적재조사사업에 종사하는 자 또는 종사하였던 자이다"
+  },
+  {
+   "name": "비밀인지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A41",
+   "gloss": "x 가 지적재조사사업 시행 중 알게 된 타인의 비밀에 속하는 사항 i"
+  },
+  {
+   "name": "경계설정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A15.P1",
+   "gloss": "x 는 제14조에 따른 경계 설정 행위"
+  },
+  {
+   "name": "임시경계점표지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A15.P1",
+   "gloss": "x 는 임시경계점표지"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A15.P1",
+   "gloss": "사건 e 는 임시경계점표지를 설치하는 행위"
+  },
+  {
+   "name": "실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A15.P1",
+   "gloss": "사건 e 는 지적재조사측량을 실시하는 행위"
+  },
+  {
+   "name": "측량완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A15.P2",
+   "gloss": "사건 a 에 지적재조사측량이 완료되었다"
+  },
+  {
+   "name": "지적확정예정조서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A15.P2",
+   "gloss": "x 는 지적확정예정조서"
+  },
+  {
+   "name": "의견타당",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011463.A15.P3",
+   "phrase": "제출된 의견이 타당하다고 인정"
+  },
+  {
+   "name": "경계재설정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A15.P3",
+   "gloss": "사건 e 는 경계를 다시 설정하는 행위"
+  },
+  {
+   "name": "조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A15.P3",
+   "gloss": "사건 e 는 임시경계점표지를 다시 설치하는 등의 조치"
+  },
+  {
+   "name": "이전파손효용훼손",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A15.P4",
+   "gloss": "사건 e 는 임시경계점표지를 이전 또는 파손하거나 그 효용을 해치는 행위"
+  },
+  {
+   "name": "작성필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011463.A15.P5",
+   "instrument": "국토교통부령",
+   "what": "지적확정예정조서의 작성에 필요한 사항"
+  },
+  {
+   "name": "지정고시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A9.P1",
+   "gloss": "x 는 지적재조사지구 지정고시"
+  },
+  {
+   "name": "지정효력상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A9.P2",
+   "gloss": "x 는 지적재조사지구 지정의 효력이 상실된 상태"
+  },
+  {
+   "name": "시도공보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A9.P3",
+   "gloss": "x 는 시·도 공보"
+  },
+  {
+   "name": "만료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A9.P2",
+   "gloss": "기간 a 의 만료 사건 e 로 효력이 상실됨"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "기본계획토대",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4_2.P1",
+   "gloss": "x 는 기본계획을 토대로 한 시ㆍ도종합계획"
+  },
+  {
+   "name": "시도종합계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4_2.P1",
+   "gloss": "x 는 시ㆍ도종합계획"
+  },
+  {
+   "name": "시도종합계획안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4_2.P2",
+   "gloss": "x 는 시ㆍ도종합계획안"
+  },
+  {
+   "name": "시도위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A29",
+   "gloss": "x 는 시ㆍ도 지적재조사위원회"
+  },
+  {
+   "name": "송부받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4_2.P3",
+   "gloss": "사건 e 로 지적소관청이 시ㆍ도종합계획안을 송부받음"
+  },
+  {
+   "name": "기간내미제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4_2.P3",
+   "gloss": "x 가 14일 이내에 의견을 제출하지 아니함"
+  },
+  {
+   "name": "확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4_2.P4",
+   "gloss": "시ㆍ도종합계획을 확정"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4_2.P4",
+   "gloss": "사건 e 로 시ㆍ도종합계획을 국토교통부장관에게 제출"
+  },
+  {
+   "name": "기본계획부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4_2.P5",
+   "gloss": "x 는 기본계획과 부합됨"
+  },
+  {
+   "name": "변경요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4_2.P5",
+   "gloss": "사건 e 로 시ㆍ도종합계획의 변경을 요구"
+  },
+  {
+   "name": "정당사유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011463.A4_2.P5",
+   "phrase": "정당한 사유가 없으면"
+  },
+  {
+   "name": "수립후5년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4_2.P6",
+   "gloss": "x 가 수립된 날부터 5년이 지남"
+  },
+  {
+   "name": "타당성재검토",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4_2.P6",
+   "gloss": "사건 e 로 시ㆍ도종합계획의 타당성을 다시 검토"
+  },
+  {
+   "name": "경미변경",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L011463.A4_2.P7",
+   "instrument": "대통령령",
+   "what": "경미한 사항의 범위"
+  },
+  {
+   "name": "공보고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A4_2.P8",
+   "gloss": "사건 e 로 시ㆍ도의 공보에 고시"
+  },
+  {
+   "name": "작성세부사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4_2.P9",
+   "gloss": "x 는 시ㆍ도종합계획의 작성 기준·방법 등 세부사항"
+  },
+  {
+   "name": "시도종합계획통지받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A6.P1",
+   "gloss": "사건 a 에서 개체 x 가 시ㆍ도종합계획을 통지받았다"
+  },
+  {
+   "name": "실시계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A6.P1",
+   "gloss": "x 는 실시계획 (이 법 제6조①의 각 호 사항을 담은 계획)"
+  },
+  {
+   "name": "실시계획포함필지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A6.P2",
+   "gloss": "필지 p 는 실시계획 k 에 포함된 필지"
+  },
+  {
+   "name": "주민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A6.P2",
+   "gloss": "x 는 주민"
+  },
+  {
+   "name": "공람기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A6.P3",
+   "gloss": "기간 d 는 실시계획 k 의 주민 공람기간"
+  },
+  {
+   "name": "주민설명회개최",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A6.P2",
+   "gloss": "사건 e 는 주민설명회 개최"
+  },
+  {
+   "name": "반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A6.P3",
+   "gloss": "사건 e 에서 x 가 의견 o 를 실시계획에 반영"
+  },
+  {
+   "name": "지적예정지구등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A6.P4",
+   "gloss": "사건 e 에서 x 가 필지 p 를 지적재조사예정지구임으로 지적공부에 등록"
+  },
+  {
+   "name": "작성기준방법정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A6.P5",
+   "gloss": "사건 e 에서 국토교통부장관이 실시계획 작성 기준 및 방법을 정함"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "실시계획에 포함될 그 밖의 시행 필요사항",
+   "src": "L011463.A6.P1.I7"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "지적재조사기획단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P1",
+   "gloss": "x 는 국토교통부에 둔 지적재조사기획단"
+  },
+  {
+   "name": "국토교통부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P1",
+   "gloss": "x 는 국토교통부"
+  },
+  {
+   "name": "기본계획입안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P1",
+   "gloss": "x 는 기본계획의 입안 업무"
+  },
+  {
+   "name": "지도감독",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P1",
+   "gloss": "x 는 지적재조사사업의 지도ㆍ감독 업무"
+  },
+  {
+   "name": "지원업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P1",
+   "gloss": "x 는 기술ㆍ인력 및 예산 등의 지원 업무"
+  },
+  {
+   "name": "보좌업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P1",
+   "gloss": "x 는 중앙위원회 심의ㆍ의결사항에 대한 보좌 업무"
+  },
+  {
+   "name": "둠",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A32.P1",
+   "gloss": "사건 e 로 기관 x 가 조직 y 를 설치함"
+  },
+  {
+   "name": "설치가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A32.P2",
+   "gloss": "기관 x 가 조직 y 를 설치할 수 있는 권한이 있음"
+  },
+  {
+   "name": "지적재조사지원단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P2",
+   "gloss": "x 는 시ㆍ도에 둔 지적재조사지원단"
+  },
+  {
+   "name": "지적재조사추진단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P2",
+   "gloss": "x 는 지적소관청에 둔 지적재조사추진단"
+  },
+  {
+   "name": "시도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A4.P1.I4",
+   "gloss": "x 는 시ㆍ도"
+  },
+  {
+   "name": "실시계획입안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P2",
+   "gloss": "x 는 실시계획의 입안 업무"
+  },
+  {
+   "name": "책임수행기관지도감독",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P2",
+   "gloss": "x 는 책임수행기관에 대한 지도ㆍ감독 업무"
+  },
+  {
+   "name": "조직운영사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A32.P3",
+   "gloss": "c 는 조직 y 의 조직과 운영에 관하여 필요한 사항"
+  },
+  {
+   "name": "조례",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A32.P3",
+   "gloss": "x 는 해당 지방자치단체의 조례"
+  },
+  {
+   "name": "조직운영위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지적재조사기획단의 조직과 운영에 관하여 필요한 사항"
+  },
+  {
+   "name": "조례위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "지적재조사지원단과 지적재조사추진단의 조직과 운영에 관하여 필요한 사항"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "시군구위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A30.P1",
+   "gloss": "x 는 시ㆍ군ㆍ구 지적재조사위원회"
+  },
+  {
+   "name": "심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A30.P2",
+   "gloss": "사건 e 에서 x 가 사항 y 를 심의ㆍ의결한다"
+  },
+  {
+   "name": "사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A30.P2",
+   "gloss": "x 는 시ㆍ군ㆍ구 위원회가 심의ㆍ의결하는 사항"
+  },
+  {
+   "name": "위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A30.P3",
+   "gloss": "x 는 위원회 y 의 위원"
+  },
+  {
+   "name": "위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A30.P4",
+   "gloss": "x 는 위원회 y 의 위원장"
+  },
+  {
+   "name": "부위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A30.P4",
+   "gloss": "x 는 위원회 y 의 부위원장"
+  },
+  {
+   "name": "공무원아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A30.P6",
+   "gloss": "x 는 공무원이 아니다"
+  },
+  {
+   "name": "재적과반수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A30.P7",
+   "gloss": "사건 e 에서 x 의 재적위원 과반수 출석이 있다"
+  },
+  {
+   "name": "찬성과반수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A30.P7",
+   "gloss": "사건 e 에서 출석위원 과반수 찬성이 있다"
+  },
+  {
+   "name": "위촉임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A30.P5",
+   "gloss": "사건 e 에서 위원장이 사람 y 를 임명 또는 위촉한다"
+  },
+  {
+   "name": "임기2년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A30.P6",
+   "gloss": "x 의 임기는 2년이다"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "위반행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A43",
+   "gloss": "x 는 제43조가 정한 위반행위(지적측량 진실 위반, 성과 거짓 등록, 비밀 누설·사용)"
+  },
+  {
+   "name": "대표자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A44",
+   "gloss": "x 는 법인 y 의 대표자"
+  },
+  {
+   "name": "사용인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A44",
+   "gloss": "x 는 법인 또는 개인 y 의 사용인 또는 그 밖의 종업원"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A44",
+   "gloss": "행위 e 가 법인 또는 개인 y 의 업무에 관하여 이루어짐"
+  },
+  {
+   "name": "상당한주의감독",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011463.A44",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "gloss": "법인 또는 개인 x 가 위반행위 방지를 위해 해당 업무에 관하여 상당한 주의와 감독을 게을리하지 않음 (불확정 개념)"
+  },
+  {
+   "name": "벌금형과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A44",
+   "gloss": "제43조 위반에 대해 벌금형을 법인 또는 개인 y 에게 과함"
+  },
+  {
+   "name": "행위자벌",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A44",
+   "gloss": "위반행위 e 의 행위자 x 를 벌함"
+  },
+  {
+   "name": "부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지 및 그 정착물"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "소유권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 소유권"
+  },
+  {
+   "name": "지분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 y 에 대한 지분"
+  },
+  {
+   "name": "폐쇄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A24.P1",
+   "gloss": "사건 e 로 지적공부 l 을 폐쇄한다"
+  },
+  {
+   "name": "신규작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A24.P1",
+   "gloss": "사건 e 로 새 지적공부 l 을 작성한다"
+  },
+  {
+   "name": "등록사항",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011463.A24.P2",
+   "gloss": "사건 e 에서 지적공부 b 에 토지 t 의 항목 m 을 등록한다"
+  },
+  {
+   "name": "등록항목",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A24.P2",
+   "gloss": "항목 m 은 지적공부 b 의 등록 항목이다"
+  },
+  {
+   "name": "국토교통부령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "지적공부에 등록할 그 밖의 사항"
+  },
+  {
+   "name": "경계미확정기재",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011463.A24.P3",
+   "gloss": "사건 e 로 지적공부 b 에 토지 t 를 경계미확정 토지로 기재한다"
+  },
+  {
+   "name": "경계확정미완료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A23.P2",
+   "gloss": "토지 t 는 경계가 확정되지 아니한 상태"
+  },
+  {
+   "name": "지적측량정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A24.P3",
+   "gloss": "지적소관청 x 가 측량 m 을 정지시킨다"
+  },
+  {
+   "name": "대통령령경계미확정기재방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "경계미확정 토지의 기재 방법"
+  },
+  {
+   "name": "사업완료공고일토지이동",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A24.P1",
+   "gloss": "토지 t 에 사업완료 공고일의 토지 이동이 있은 것으로 간주된다"
+  },
+  {
+   "name": "점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 를 사실상 지배한다"
+  },
+  {
+   "name": "지적재조사경계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A14.P1",
+   "gloss": "c 는 지적재조사를 위한 경계"
+  },
+  {
+   "name": "현실경계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A14.P1.I1",
+   "gloss": "c 는 토지소유자가 점유하는 토지의 현실경계"
+  },
+  {
+   "name": "측량기록경계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A14.P1.I2",
+   "gloss": "c 는 등록할 때의 측량기록을 조사한 경계"
+  },
+  {
+   "name": "지방관습경계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A14.P1.I3",
+   "gloss": "c 는 지방관습에 의한 경계"
+  },
+  {
+   "name": "지상경계다툼",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011463.A14.P1.I2",
+   "phrase": "지상경계에 대하여 다툼이 있는 경우"
+  },
+  {
+   "name": "지상경계다툼없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011463.A14.P1.I1",
+   "phrase": "지상경계에 대하여 다툼이 없는 경우"
+  },
+  {
+   "name": "합리성불인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011463.A14.P2",
+   "phrase": "경계설정을 하는 것이 불합리하다고 인정하는 경우"
+  },
+  {
+   "name": "합의경계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A14.P2",
+   "gloss": "c 는 토지소유자들이 합의한 경계"
+  },
+  {
+   "name": "공공용지경계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A14.P3",
+   "gloss": "c 는 관계 법령에 따라 고시되어 설치된 공공용지의 경계"
+  },
+  {
+   "name": "토지소유자합의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A14.P3",
+   "gloss": "해당 토지소유자들 간에 합의가 있다"
+  },
+  {
+   "name": "경계변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A14.P3",
+   "gloss": "사건 e 로 경계 c 가 변경된다"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "직권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법원의 직권 (당사자의 신청 없이)"
+  },
+  {
+   "name": "판사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A31.P3",
+   "gloss": "x 는 판사"
+  },
+  {
+   "name": "구성인원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P2",
+   "gloss": "x 의 구성 위원 수가 y 명 이내"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P6",
+   "gloss": "x 의 임기가 y"
+  },
+  {
+   "name": "사실조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P7",
+   "gloss": "x 가 사건 y 에 대해 사실조사를 함"
+  },
+  {
+   "name": "서류제출요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P7",
+   "gloss": "x 가 z 에게 필요한 서류의 제출을 요청함"
+  },
+  {
+   "name": "출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P8",
+   "gloss": "x 가 경계결정위원회 y 에 출석함"
+  },
+  {
+   "name": "의견진술",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P8",
+   "gloss": "x 가 사건 y 에 관해 의견을 진술함"
+  },
+  {
+   "name": "서류제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P8",
+   "gloss": "x 가 y 를 제출함"
+  },
+  {
+   "name": "재적위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P9",
+   "gloss": "x 는 경계결정위원회 y 의 재적위원"
+  },
+  {
+   "name": "찬성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P9",
+   "gloss": "x 가 사건 y 에 찬성함"
+  },
+  {
+   "name": "과반수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P9",
+   "gloss": "x 가 재적위원 y 의 과반수"
+  },
+  {
+   "name": "기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P10",
+   "gloss": "x 가 문서 y 에 기재함"
+  },
+  {
+   "name": "서명날인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P10",
+   "gloss": "x 가 문서 y 에 서명날인함"
+  },
+  {
+   "name": "참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P10",
+   "gloss": "x 가 결정 또는 의결 y 에 참여함"
+  },
+  {
+   "name": "사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A31.P10",
+   "gloss": "x 가 사유 y 를 기재함"
+  },
+  {
+   "name": "위임사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L011463.A31.P11",
+   "instrument": "조례",
+   "what": "경계결정위원회의 조직 및 운영 등 필요한 사항"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A18.P2",
+   "gloss": "x 가 y 를 관리한다"
+  },
+  {
+   "name": "경계점표지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A18.P2",
+   "gloss": "x 는 경계점표지"
+  },
+  {
+   "name": "지상경계점등록부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A18.P2",
+   "gloss": "x 는 지상경계점등록부"
+  },
+  {
+   "name": "확정경계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A18.P2",
+   "gloss": "x 는 제18조제1항에 따라 확정된 경계"
+  },
+  {
+   "name": "파손",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A18.P3",
+   "gloss": "사건 e 에서 x 가 y 를 이전 또는 파손한다"
+  },
+  {
+   "name": "효용훼손",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A18.P3",
+   "gloss": "사건 e 에서 x 가 y 의 효용을 해친다"
+  },
+  {
+   "name": "국토교통부령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "지상경계점등록부 작성·관리의 방법"
+  },
+  {
+   "name": "경계확정요건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A18.P1",
+   "gloss": "사건 e 가 확정의 시기(각 호)에 해당함"
+  },
+  {
+   "name": "시도위원회심의의결대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A29.P2",
+   "gloss": "시ㆍ도 위원회 b 가 사항 y 를 심의ㆍ의결한다"
+  },
+  {
+   "name": "재적과반수출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A29.P7",
+   "gloss": "사건 e 에서 x 의 재적위원 과반수 출석이 있다"
+  },
+  {
+   "name": "출석과반수찬성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A29.P7",
+   "gloss": "사건 e 에서 출석위원 과반수 찬성이 있다"
+  },
+  {
+   "name": "시도조례위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "시ㆍ도 위원회의 조직 및 운영 등에 관하여 필요한 사항",
+   "src": "L011463.A29.P8"
+  },
+  {
+   "name": "임명위촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A29.P5",
+   "gloss": "사건 e 에서 위원장이 사람 y 를 임명 또는 위촉한다"
+  },
+  {
+   "name": "지명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A29.P4",
+   "gloss": "사건 e 에서 위원장이 y 를 부위원장으로 지명한다"
+  },
+  {
+   "name": "시도지사보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A8.P1",
+   "gloss": "사건 e 에서 행위자 x 가 변경내용 c 를 국토교통부장관에게 보고한다"
+  },
+  {
+   "name": "서류열람가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A8.P1",
+   "gloss": "관계 서류 c 를 일반인 y 가 열람할 수 있다"
+  },
+  {
+   "name": "지구기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011463.A8.P2",
+   "gloss": "사건 e 에서 지적공부에 지적재조사지구 지정 사실 c 가 기재된다"
+  },
+  {
+   "name": "고시있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A8.P2",
+   "gloss": "지적재조사지구 지정 또는 변경에 대한 고시가 있었다"
+  },
+  {
+   "name": "동의받다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L011463.A13.P1",
+   "gloss": "x 가 사람 y 로부터 사항 z 에 대한 동의를 받는다"
+  },
+  {
+   "name": "중앙위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A28.P1",
+   "gloss": "x 는 중앙지적재조사위원회"
+  },
+  {
+   "name": "정책심의사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A28.P1",
+   "gloss": "x 는 지적재조사사업에 관한 주요 정책"
+  },
+  {
+   "name": "기본계획수립변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A28.P2.I1",
+   "gloss": "x 는 기본계획의 수립 및 변경"
+  },
+  {
+   "name": "법령제도개선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A28.P2.I2",
+   "gloss": "x 는 관계 법령의 제정ㆍ개정 및 제도의 개선에 관한 사항"
+  },
+  {
+   "name": "회의부치사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A28.P2.I3",
+   "gloss": "x 는 위원장이 회의에 부치는 지적재조사사업 관련 사항"
+  },
+  {
+   "name": "경계결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A16.P1",
+   "gloss": "x 는 경계결정위원회의 의결을 거쳐 이루어지는 지적재조사 경계에 관한 결정"
+  },
+  {
+   "name": "확정기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011463.A16.P6",
+   "gloss": "c 는 이의신청이 없으면 경계결정위원회 결정대로 경계가 확정된다는 취지"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "필지(i) ∧ 경계확정(k,i) ∧ 면적증감(k,i)",
+   "act": "∃ c. 조정금(c) ∧ 산정(x,c) ∧ 기준(c,증감내역)",
+   "tgt": "조정금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "note": "증감내역 기준 산정 후 징수 또는 지급; 선택은 별도 규범 미분리",
+   "id": "A20.N1",
+   "src": "L011463.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "토지소유자(x)",
+   "cond": "필지(i) ∧ 토지소유자(x) ∧ 다수필지소유(x)",
+   "act": "∃ c. 조정금(c) ∧ 합산(x,c)",
+   "tgt": "조정금 증감내역",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "note": "합산 후 징수 또는 지급",
+   "id": "A20.N2",
+   "src": "L011463.A20.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "국유지공유지행정재산(i)",
+   "act": "∃ c. 조정금(c) ∧ 징수(x,c) ∧ 대상(c,i)",
+   "tgt": "조정금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "note": "제1항 배제; 징수·지급 모두 아니함",
+   "id": "A20.N3",
+   "src": "L011463.A20.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "조정금(x)",
+   "cond": "∃ k. 경계확정(k,x)",
+   "act": "⊤",
+   "tgt": "감정평가액",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "exempt": "∃ y. 토지소유자협의회(y) ∧ 추천(y,감정평가법인등)",
+   "note": "산정 방법 선언; 단서 예외 별도",
+   "id": "A20.N4",
+   "src": "L011463.A20.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "조정금산정(x,k)",
+   "act": "∃ b. 시군구지적재조사위원회(b) ∧ 심의(b,k)",
+   "tgt": "심의",
+   "tgt_class": "proceeding",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A20.N5",
+   "src": "L011463.A20.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "책임수행기관(y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "책임수행기관",
+   "tgt_class": "body",
+   "obj": "책임수행기관",
+   "obj_class": "body",
+   "id": "A5_2.N1",
+   "src": "L011463.A5_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "책임수행기관(y) ∧ 지정됨(x,y) ∧ (거짓또는부정지정(y) ∨ 업무게을리(y) ∨ 사유있음(y,k))",
+   "act": "∃ e. 지정취소(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "책임수행기관의 지정",
+   "tgt_class": "measure",
+   "obj": "책임수행기관",
+   "obj_class": "body",
+   "id": "A5_2.N2",
+   "src": "L011463.A5_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "책임수행기관(y) ∧ (지정(x,y) ∨ 지정취소(x,y))",
+   "act": "∃ e. 고시(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 대통령령(z) ∧ 바에따름(e,z)",
+   "tgt": "지정·지정취소 사실",
+   "tgt_class": "record",
+   "obj": "책임수행기관",
+   "obj_class": "body",
+   "note": "대통령령으로 정하는 바에 따라 이를 고시: 방식은 위임됨",
+   "id": "A5_2.N3",
+   "src": "L011463.A5_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "실시계획수립(a,x) ∧ 지적공부등록(i) ∧ 지적재조사예정지구(i)",
+   "act": "∃ e. 행위자(e,x) ∧ 대상(e,i) ∧ 토지현황조사(e,i)",
+   "tgt": "토지현황조사",
+   "tgt_class": "act",
+   "obj": "토지",
+   "obj_class": "record",
+   "note": "대상 토지는 지적공부에 등록된 필지로 한정; 조건 원자 i 는 그 토지",
+   "id": "A10.N1",
+   "src": "L011463.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "j"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "토지현황조사(k,j) ∧ 지적재조사측량(j)",
+   "act": "병행실시(k,j)",
+   "tgt": "토지현황조사",
+   "tgt_class": "act",
+   "obj": "지적재조사측량",
+   "obj_class": "act",
+   "note": "허용 규범; 병행 실시 여부는 재량",
+   "id": "A10.N2",
+   "src": "L011463.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "토지현황조사(k,i)",
+   "act": "∃ e. 행위자(e,x) ∧ 내용(e,c) ∧ 토지현황조사서작성(e,c) ∧ ∀ m. 조사서기재항목(c,m) → 기재대상항목(m)",
+   "tgt": "토지현황조사서",
+   "tgt_class": "record",
+   "obj": "토지현황조사",
+   "obj_class": "act",
+   "note": "기재 항목 목록은 소유자·지번·지목·경계 또는 좌표·건축물 위치·개별공시지가 등으로 열거",
+   "id": "A10.N3",
+   "src": "L011463.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적재조사사업(i)",
+   "act": "시행(x,i)",
+   "tgt": "지적재조사사업",
+   "tgt_class": "act",
+   "obj": "지적재조사사업",
+   "obj_class": "act",
+   "id": "A5.N1",
+   "src": "L011463.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적재조사사업(i)",
+   "act": "∃ z. 책임수행기관(z) ∧ 측량조사위탁(x,i,z)",
+   "tgt": "측량·조사 등",
+   "tgt_class": "act",
+   "obj": "지적재조사사업",
+   "obj_class": "act",
+   "note": "제5조의2 책임수행기관에 위탁",
+   "id": "A5.N2",
+   "src": "L011463.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ z. 책임수행기관(z) ∧ 측량조사위탁(x,i,z)",
+   "act": "위탁통지(x,i) ∧ 대통령령방식(i)",
+   "tgt": "위탁 사실",
+   "tgt_class": "record",
+   "obj": "지적재조사사업",
+   "obj_class": "act",
+   "id": "A5.N3",
+   "src": "L011463.A5.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "책임수행기관(x)",
+   "cond": "∃ i. 측량조사위탁(i) ∧ 위탁받은업무(c,i)",
+   "act": "∃ w. 지적측량업자(w) ∧ 대행(x,c,w) ∧ 대통령령방식(c)",
+   "tgt": "위탁받은 업무의 일부",
+   "tgt_class": "act",
+   "obj": "위탁받은 업무",
+   "obj_class": "act",
+   "note": "제2항 위탁받은 업무 중 일부 대행",
+   "id": "A5.N4",
+   "src": "L011463.A5.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적공부작성(i) ∧ 지적소관청(x) ∧ 행위자(i,x)",
+   "act": "∃ e c. 등기촉탁(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 관할등기소(k) ∧ 상대방(e,k) ∧ 지체없이(i,e)",
+   "tgt": "등기",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "note": "행위 내용 c 는 i(새로운 지적공부 작성)에 관련된 등기; 원문 '그 등기'",
+   "id": "A25.N1",
+   "src": "L011463.A25.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "토지소유자(x) ∨ 이해관계인(x)",
+   "cond": "등기촉탁지연(i,x) ∧ 지적소관청(i)",
+   "act": "∃ e c. 등기신청(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 대통령령위임(c)",
+   "tgt": "등기",
+   "tgt_class": "record",
+   "obj": "등기",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "note": "주체 x 는 토지소유자 또는 이해관계인 중 하나(any_of); 각자 신청 가능 여부는 원문상 명확하지 않음",
+   "id": "A25.N3",
+   "src": "L011463.A25.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "토지소유자(x) ∨ 이해관계인(x)",
+   "cond": "서류(i)",
+   "act": "열람가능(x,i)",
+   "tgt": "서류",
+   "tgt_class": "record",
+   "obj": "서류",
+   "obj_class": "record",
+   "note": "토지소유자나 이해관계인 각자 또는 한 명 여부는 원문상 불명확",
+   "id": "A38.N1",
+   "src": "L011463.A38.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "서류(i) ∧ ¬ 정당한사유(c)",
+   "act": "거부(e,x)",
+   "tgt": "서류 열람",
+   "tgt_class": "record",
+   "obj": "서류",
+   "obj_class": "record",
+   "exempt": "정당한사유(c)",
+   "id": "A38.N2",
+   "src": "L011463.A38.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "토지소유자(x) ∨ 이해관계인(x)",
+   "cond": "서류(i)",
+   "act": "사본교부청구(e,x) ∧ 자기비용(e)",
+   "tgt": "서류 사본 교부",
+   "tgt_class": "record",
+   "obj": "서류",
+   "obj_class": "record",
+   "note": "교부 상대는 지적소관청",
+   "id": "A38.N3",
+   "src": "L011463.A38.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "⊤",
+   "act": "구축운영(x,s) ∧ 공개시스템(s)",
+   "tgt": "공개시스템",
+   "tgt_class": "record",
+   "obj": "공개시스템",
+   "obj_class": "record",
+   "note": "토지소유자·이해관계인이 실시간 열람할 수 있도록 하는 목적 조건",
+   "id": "A38.N4",
+   "src": "L011463.A38.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "a"
+   ],
+   "subject": "토지소유자(x) ∨ 이해관계인(x)",
+   "cond": "통지받음(a,x,c) ∧ 불복(x,c)",
+   "act": "∃ e. 이의신청(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,지적소관청) ∧ 기한(a,e)",
+   "tgt": "경계에 관한 결정",
+   "tgt_class": "measure",
+   "obj": "이의신청",
+   "obj_class": "proceeding",
+   "note": "통지 근거는 제16조제6항",
+   "id": "A17.N1",
+   "src": "L011463.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "토지소유자(x) ∨ 이해관계인(x)",
+   "cond": "∃ c. 이의신청(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "∃ s. 이의신청서(s) ∧ 제출(e,s) ∧ 상대방(e,지적소관청)",
+   "tgt": "이의신청서",
+   "tgt_class": "record",
+   "obj": "이의신청",
+   "obj_class": "proceeding",
+   "id": "A17.N2",
+   "src": "L011463.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "토지소유자(x) ∨ 이해관계인(x)",
+   "cond": "이의신청서(s) ∧ 제출(e,s)",
+   "act": "∃ d. 증빙서류(d) ∧ 첨부(s,d)",
+   "tgt": "증빙서류",
+   "tgt_class": "record",
+   "obj": "이의신청서",
+   "obj_class": "record",
+   "id": "A17.N3",
+   "src": "L011463.A17.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "s",
+    "o",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "이의신청서(s) ∧ 접수(k,x,s)",
+   "act": "∃ o. 의견서(o) ∧ 첨부(s,o) ∧ ∃ e. 송부(e,x,s) ∧ 상대방(e,경계결정위원회) ∧ 기한(k,e)",
+   "tgt": "이의신청서",
+   "tgt_class": "record",
+   "obj": "이의신청",
+   "obj_class": "proceeding",
+   "id": "A17.N4",
+   "src": "L011463.A17.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "s",
+    "e"
+   ],
+   "subject": "경계결정위원회(y)",
+   "cond": "이의신청서(s) ∧ 송부(e,x,s) ∧ 상대방(e,y)",
+   "exempt": "부득이한경우(e)",
+   "act": "∃ d. 결정(d) ∧ 행위자(d,y) ∧ 대상(d,s) ∧ 기한(e,d)",
+   "tgt": "이의신청에 대한 결정",
+   "tgt_class": "measure",
+   "obj": "이의신청",
+   "obj_class": "proceeding",
+   "note": "단서: 부득이한 경우 30일의 범위에서 처리기간 연장 가능 (허용 규정 별도 슬롯 없음)",
+   "id": "A17.N5",
+   "src": "L011463.A17.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c",
+    "x"
+   ],
+   "subject": "경계결정위원회(y)",
+   "cond": "결정(c) ∧ 행위자(c,y)",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,y) ∧ 상대방(e,지적소관청) ∧ 내용(e,c)",
+   "tgt": "결정 내용",
+   "tgt_class": "record",
+   "obj": "결정",
+   "obj_class": "measure",
+   "id": "A17.N6",
+   "src": "L011463.A17.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "d"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "통지(e) ∧ 상대방(e,x) ∧ 내용(e,c)",
+   "act": "∃ d. 결정서(d) ∧ 작성(e,x,d) ∧ ∀ y. 이의신청인(y) → ∃ f. 송달(f) ∧ 상대방(f,y) ∧ 대상(f,정본) ∧ 내용(f,d) ∧ 기한(e,f) ∧ ∀ z. (토지소유자(z) ∨ 이해관계인(z)) ∧ ¬이의신청인(z) → ∃ g. 송달(g) ∧ 상대방(g,z) ∧ 대상(g,부본) ∧ 내용(g,d) ∧ 기한(e,g)",
+   "tgt": "결정서 정본·부본",
+   "tgt_class": "record",
+   "obj": "결정",
+   "obj_class": "measure",
+   "id": "A17.N7",
+   "src": "L011463.A17.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "a"
+   ],
+   "subject": "토지소유자(x)",
+   "cond": "결정서(d) ∧ 송부받음(a,x,d)",
+   "act": "∃ e. 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,지적소관청) ∧ 내용(e,불복여부) ∧ 대상(e,d) ∧ 기한(a,e)",
+   "tgt": "불복 여부",
+   "tgt_class": "record",
+   "obj": "경계결정위원회 결정",
+   "obj_class": "measure",
+   "note": "행정심판·행정소송 통한 불복 여부 알림",
+   "id": "A17.N8",
+   "src": "L011463.A17.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "토지소유자(x)",
+   "cond": "이의있음(x) ∧ 조정금(i) ∧ 수령통지납부고지(a,i) ∧ 기한내(a,i)",
+   "act": "∃ e. 이의신청제기(e,i) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "조정금",
+   "obj_class": "money",
+   "note": "상대방 y 는 지적소관청 (정의어 외 암묵 결속)",
+   "id": "A21_2.N1",
+   "src": "L011463.A21_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "조정금(i) ∧ 감정평가액산정(i) ∧ ∃ e. 이의신청제기(e,i)",
+   "act": "∃ e2 p. 재평가(e2,p) ∧ 행위자(e2,x) ∧ 상대방(e2,p) ∧ 대상(e2,i) ∧ 산정참여안함(p,i) ∧ 재산정(a,i)",
+   "tgt": "감정평가법인등 재평가 의뢰",
+   "tgt_class": "proceeding",
+   "obj": "조정금",
+   "obj_class": "money",
+   "note": "재평가 대상 감정평가법인등은 2인 (수량 조건 미표현)",
+   "id": "A21_2.N2",
+   "src": "L011463.A21_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "a",
+    "n"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "이의신청제기(a,c) ∧ 행위자(a,n) ∧ 기한내(a,c)",
+   "act": "∃ s. 지적재조사위심의의결(s,c) ∧ 지체없이(a,s) ∧ ∃ e. 이의결과(e,c) ∧ 행위자(e,x) ∧ 상대방(e,n) ∧ 대상(e,c) ∧ 서면(e)",
+   "tgt": "이의신청 결과 통지",
+   "tgt_class": "record",
+   "obj": "이의신청",
+   "obj_class": "proceeding",
+   "note": "45일 기한은 기한내 술어로 표현, 시ㆍ군ㆍ구 지적재조사위원회 심의 절차 포함",
+   "id": "A21_2.N3",
+   "src": "L011463.A21_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "지적재조사사업(p)",
+   "act": "∃ e. 기본계획수립(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A4.N1",
+   "src": "L011463.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "∃ e. 공청회개최(e) ∧ 행위자(e,x)",
+   "tgt": "공청회",
+   "tgt_class": "proceeding",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 1/2 (미리 공청회를 개최하여 의견을 들어 기본계획안을 작성하고)",
+   "id": "A4.N2",
+   "src": "L011463.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "∃ e. 심의(e) ∧ 대상(e,p) ∧ 행위자(e,중앙지적재조사위원회)",
+   "tgt": "기본계획안",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 2/2 (의견을 들은 후 중앙위원회 심의를 거침)",
+   "id": "A4.N3",
+   "src": "L011463.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "기본계획안(p) ∧ 송부받음(x,p)",
+   "act": "∃ e. 송부(e) ∧ 행위자(e,x) ∧ 상대방(e,지적소관청) ∧ 지체없이(a,e)",
+   "tgt": "기본계획안",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A4.N4",
+   "src": "L011463.A4.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "기본계획안(p) ∧ 송부받음(x,p)",
+   "act": "∃ e. 의견제출(e) ∧ 행위자(e,x) ∧ 상대방(e,시도지사) ∧ 20일이내(e)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "기본계획안",
+   "obj_class": "record",
+   "note": "병렬 1/2",
+   "id": "A4.N5",
+   "src": "L011463.A4.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "기본계획안(p) ∧ 송부받음(x,p)",
+   "act": "∃ e. 의견첨부(e) ∧ 행위자(e,x) ∧ 상대방(e,국토교통부장관) ∧ 30일이내(e)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "기본계획안",
+   "obj_class": "record",
+   "note": "병렬 2/2; 지적소관청의 의견에 자신의 의견을 첨부하여 제출",
+   "id": "A4.N6",
+   "src": "L011463.A4.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "p"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획변경(p)",
+   "act": "⊤",
+   "exempt": "경미사항(p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A4.N8",
+   "src": "L011463.A4.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p) ∧ 수립됨(p) ∧ 변경됨(p)",
+   "act": "∃ e. 고시(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 1/3",
+   "id": "A4.N9",
+   "src": "L011463.A4.P6"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p)",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,시도지사) ∧ 대상(e,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 2/3",
+   "id": "A4.N10",
+   "src": "L011463.A4.P6"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "기본계획(p) ∧ 통지받음(x,p)",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,지적소관청) ∧ 대상(e,p) ∧ 지체없이(a,e)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 3/3",
+   "id": "A4.N11",
+   "src": "L011463.A4.P6"
+  },
+  {
+   "slot": "N12",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p) ∧ 5년경과(p)",
+   "act": "∃ e. 타당성검토(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "타당성",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 1/2",
+   "id": "A4.N12",
+   "src": "L011463.A4.P7"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(p) ∧ 5년경과(p) ∧ 필요함(p)",
+   "act": "∃ e. 변경(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "병렬 2/2",
+   "id": "A4.N13",
+   "src": "L011463.A4.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "지적재조사측량(x)",
+   "cond": "⊤",
+   "act": "지적측량(x)",
+   "tgt": "지적재조사측량",
+   "tgt_class": "act",
+   "obj": "지적측량",
+   "obj_class": "act",
+   "note": "정의적 귀속 규정",
+   "id": "A11.N1",
+   "src": "L011463.A11.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "지적재조사측량(x)",
+   "cond": "⊤",
+   "act": "측량기준(x)",
+   "tgt": "측량기준",
+   "tgt_class": "rule",
+   "obj": "측량기준",
+   "obj_class": "rule",
+   "note": "공간정보법 제6조제1항제1호 측량기준",
+   "id": "A11.N3",
+   "src": "L011463.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "실시계획수립(x)",
+   "act": "∃ e. 지적재조사지구지정신청(e) ∧ 행위자(e,x) ∧ 상대방(e,시도지사) ∧ 대상(e,i)",
+   "tgt": "지적재조사지구 지정 신청",
+   "tgt_class": "proceeding",
+   "obj": "지적재조사지구",
+   "obj_class": "proceeding",
+   "note": "실시계획 수립을 조건으로 하는 신청 의무",
+   "id": "A7.N1",
+   "src": "L011463.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적재조사지구지정신청준비(x,i)",
+   "act": "토지소유자총수3분의2이상동의(i) ∧ ∃ e. 동의(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "토지소유자 동의",
+   "tgt_class": "right",
+   "obj": "지적재조사지구",
+   "obj_class": "proceeding",
+   "note": "제7조제2항 각 호 사항 고려가 조건",
+   "id": "A7.N2",
+   "src": "L011463.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적재조사예정지구(i) ∧ 토지소유자협의회구성(i) ∧ 토지소유자총수4분의3이상동의(i)",
+   "act": "우선지정신청(i) ∧ ∃ e. 지적재조사지구지정신청(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지적재조사지구 지정 신청",
+   "tgt_class": "proceeding",
+   "obj": "지적재조사지구",
+   "obj_class": "proceeding",
+   "note": "제2항에도 불구하고 우선 신청 가능",
+   "id": "A7.N3",
+   "src": "L011463.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "지구지정(x,i)",
+   "act": "∃ e. 시도위원회심의(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "시ㆍ도 지적재조사위원회 심의",
+   "tgt_class": "proceeding",
+   "obj": "지적재조사지구",
+   "obj_class": "proceeding",
+   "id": "A7.N4",
+   "src": "L011463.A7.P6"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지적재조사지구변경(x,i)",
+   "cond": "지구변경(x,i)",
+   "act": "⊤",
+   "exempt": "경미한변경(i)",
+   "tgt": "지적재조사지구 변경",
+   "tgt_class": "proceeding",
+   "obj": "지적재조사지구",
+   "obj_class": "proceeding",
+   "note": "제1항부터 제3항, 제6항, 제6조제2항부터 제4항의 규정을 변경 시 적용; 단서의 경미한 사항 제외",
+   "id": "A7.N5",
+   "src": "L011463.A7.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 조정금(c)",
+   "tgt": "조정금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A21.N1",
+   "src": "L011463.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ e. 산정(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 조정금(c)",
+   "act": "∃ s. 조정금조서(s) ∧ 대상(s,c)",
+   "tgt": "조정금조서",
+   "tgt_class": "record",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A21.N2",
+   "src": "L011463.A21.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ e. 산정(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 조정금(c)",
+   "act": "∀ y. 토지소유자(y) → ∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "조정금액",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A21.N3",
+   "src": "L011463.A21.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ e0. 통보(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,y)",
+   "act": "∃ e. 수령통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "수령통지 또는 납부고지",
+   "tgt_class": "record",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A21.N4",
+   "src": "L011463.A21.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ e. 수령통지(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "∃ f. 지급(f) ∧ 행위자(f,x) ∧ 대상(f,c)",
+   "tgt": "조정금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A21.N5",
+   "src": "L011463.A21.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c"
+   ],
+   "subject": "조정금납부자(y)",
+   "cond": "∃ e. 납부고지(e) ∧ 상대방(e,y)",
+   "act": "∃ f. 납부(f) ∧ 행위자(f,y) ∧ 대상(f,c) ∧ 조정금(c)",
+   "tgt": "조정금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "exempt": "∃ d. 분할납부허가(d) ∧ 대상(d,c)",
+   "id": "A21.N6",
+   "src": "L011463.A21.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "조정금미납(y) ∧ 조정금납부자(y)",
+   "act": "∃ e. 징수(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "조정금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A21.N7",
+   "src": "L011463.A21.P6"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ e. 산정(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ (수령거부(y) ∨ 주소불분명(y) ∨ (∃ k. 받을자알수없음(x,k)) ∨ 지급금지(c))",
+   "act": "∃ e. 공탁(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "조정금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A21.N8",
+   "src": "L011463.A21.P7"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "z",
+    "c"
+   ],
+   "subject": "승계인(z)",
+   "cond": "권리변동(e) ∧ 승계(z,e)",
+   "act": "∃ f. 수령(f) ∧ 행위자(f,z) ∧ 대상(f,c) ∧ (조정금(c) ∨ 공탁금(c))",
+   "tgt": "조정금 또는 공탁금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "id": "A21.N9",
+   "src": "L011463.A21.P8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지구내토지(i) ∧ 경계확정(i,a)",
+   "act": "∃ e. 사업완료공고(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 대통령령공고방법(e) ∧ 지체없이(a,e) ∧ ∃ f. 공람(f) ∧ 행위자(f,x) ∧ ∀ y. 일반인(y) → ∃ g. 상대방(g,y) ∧ 내용(g,f)",
+   "tgt": "사업완료 공고 및 관계 서류",
+   "tgt_class": "record",
+   "obj": "지적재조사지구 토지",
+   "obj_class": "record",
+   "note": "정의어 지적소관청·지적재조사지구 사용; 대통령령 위임 부분은 delegated 로 처리",
+   "id": "A23.N1",
+   "src": "L011463.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ i. 지구내토지(i) ∧ 경계불복미확정(i,k) ∧ (면적10분의1이하(k) ∨ 소유자수10분의1이하(k))",
+   "act": "∃ e. 사업완료공고(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "exempt": "⊥",
+   "tgt": "사업완료 공고",
+   "tgt_class": "record",
+   "obj": "지적재조사지구 토지 집합",
+   "obj_class": "record",
+   "note": "제1항 의무의 예외(제1항에도 불구하고): 제1항 의무를 배제하는 특칙이므로 kind 를 permission 으로 두고 원 의무를 overrides 로 본다",
+   "id": "A23.N2",
+   "src": "L011463.A23.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(재산권보호기여)",
+   "tgt": "국민의 재산권 보호",
+   "tgt_class": "right",
+   "obj": "국민의 재산권 보호",
+   "obj_class": "right",
+   "note": "목적 선언 조항이므로 명령 규범이 아니다. 목적 기여 효과는 법적 의무를 부과하지 않는다.",
+   "id": "A1.N1",
+   "src": "L011463.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "지적공부(x)",
+   "tgt": "지적공부",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "note": "정의 규정",
+   "id": "A2.N1",
+   "src": "L011463.A2.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "지적재조사사업(x)",
+   "tgt": "지적재조사사업",
+   "tgt_class": "act",
+   "obj": "지적재조사사업",
+   "obj_class": "act",
+   "note": "정의 규정",
+   "id": "A2.N2",
+   "src": "L011463.A2.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "지적재조사지구(x)",
+   "tgt": "지적재조사지구",
+   "tgt_class": "record",
+   "obj": "지적재조사지구",
+   "obj_class": "record",
+   "note": "정의 규정",
+   "id": "A2.N3",
+   "src": "L011463.A2.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "토지현황조사(x)",
+   "tgt": "토지현황조사",
+   "tgt_class": "act",
+   "obj": "토지현황조사",
+   "obj_class": "act",
+   "note": "정의 규정",
+   "id": "A2.N4",
+   "src": "L011463.A2.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "지적소관청(x)",
+   "tgt": "지적소관청",
+   "tgt_class": "body",
+   "obj": "지적소관청",
+   "obj_class": "body",
+   "note": "정의 규정",
+   "id": "A2.N5",
+   "src": "L011463.A2.I5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 지적재조사사업(x) → 우선적용(e,x)",
+   "tgt": "지적재조사사업",
+   "tgt_class": "act",
+   "obj": "지적재조사사업",
+   "obj_class": "act",
+   "id": "A3.N1",
+   "src": "L011463.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "지적재조사사업(x) ∧ ¬ 규정됨(x)",
+   "act": "공간정보법따름(x)",
+   "tgt": "공간정보의 구축 및 관리 등에 관한 법률",
+   "tgt_class": "rule",
+   "obj": "지적재조사사업",
+   "obj_class": "act",
+   "note": "규칙 힌트상 주체는 '이 법에서 규정하지 아니한 사항'; 규정됨은 암묵적 술어",
+   "id": "A3.N2",
+   "src": "L011463.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "행위자(e,x)",
+   "cond": "지적재조사지구지정(k) ∧ 구역내토지(i,k) ∧ 사업완료공고전(e)",
+   "act": "지적측량행위(e) ∧ 경계점복원(e,c) ∧ 경계점(c)",
+   "tgt": "경계점",
+   "tgt_class": "record",
+   "obj": "경계복원측량",
+   "obj_class": "act",
+   "note": "경계복원측량 정의 (약칭 정의). 주체 x 는 지적측량 수행자",
+   "id": "A12.N1",
+   "src": "L011463.A12.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "e"
+   ],
+   "subject": "행위자(e,x)",
+   "cond": "지적재조사지구지정(k) ∧ 구역내토지(i,k) ∧ 사업완료공고전(e)",
+   "act": "지적공부정리행위(e)",
+   "tgt": "지적공부",
+   "tgt_class": "record",
+   "obj": "지적공부정리",
+   "obj_class": "act",
+   "note": "지적공부정리 정의 (약칭 정의)",
+   "id": "A12.N2",
+   "src": "L011463.A12.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "행위자(e,x)",
+   "cond": "사업시행목적(e) ∨ 판결결정근거(e) ∨ (∃ y. 토지소유자신청(e,y) ∧ 위원회결정(e,y))",
+   "exempt": "⊥",
+   "act": "지적측량행위(e) ∨ 지적공부정리행위(e)",
+   "tgt": "경계복원측량 또는 지적공부정리",
+   "tgt_class": "act",
+   "obj": "경계복원측량 또는 지적공부정리",
+   "obj_class": "act",
+   "note": "제1항 행위금지의 예외(§12②). 위원회결정 조건의 결정 주체는 시·군·구 지적재조사위원회",
+   "id": "A12.N3",
+   "src": "L011463.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적재조사측량결과불일치(i) ∧ 지목변경가능(i)",
+   "act": "∃ e. 심의거침(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지목",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "note": "심의 거친 뒤 지목 변경 가능, 법 제30조 위원회",
+   "id": "A19.N1",
+   "src": "L011463.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "인허가등필요(i) ∧ 지목변경가능(i)",
+   "act": "협의완료(i) ∨ ∃ g. 인허가등받음(g,i)",
+   "tgt": "지목",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "note": "인허가 등을 받거나 관계 기관과 협의한 경우에만 변경 가능",
+   "id": "A19.N2",
+   "src": "L011463.A19.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "상호간지목변경(i) ∨ 규제무관지목변경(i)",
+   "act": "¬ ∃ e. 심의거침(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "심의",
+   "tgt_class": "proceeding",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "note": "제1항 전단에도 불구하고 위원회 심의를 거치지 않을 수 있음",
+   "id": "A19.N3",
+   "src": "L011463.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "조정금수권(x)",
+   "cond": "시효기간만료(e,x)",
+   "act": "시효소멸(x)",
+   "tgt": "조정금을 받을 권리나 징수할 권리",
+   "tgt_class": "right",
+   "obj": "조정금",
+   "obj_class": "money",
+   "note": "5년간 행사하지 아니하면 시효완성으로 소멸(자동 효과, 선언적 규범)",
+   "id": "A22.N1",
+   "src": "L011463.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "폐쇄지적공부(e)",
+   "act": "∃ e. 보존(e,x) ∧ 대상(e,x)",
+   "tgt": "폐쇄된 지적공부",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "note": "수범자 x 는 원문에 명시되지 않음. 지적소관청은 제24조 규정상 주체로 추정하며 확정 아님.",
+   "id": "A26.N1",
+   "src": "L011463.A26.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e",
+    "k"
+   ],
+   "subject": "관할특별자치도지사(x,y)",
+   "cond": "사업완료공고(y) ∧ (건축물대장작성(x,y) ∨ 위치사항변경(c,y))",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,k) ∧ 내용(e,c) ∧ 지적소관청(k)",
+   "tgt": "건축물현황 내용",
+   "tgt_class": "record",
+   "obj": "건축물대장",
+   "obj_class": "record",
+   "note": "작성 또는 변경 시 통보 의무; 행위자는 특별자치도지사·시장·군수·자치구청장",
+   "id": "A27.N1",
+   "src": "L011463.A27"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "i"
+   ],
+   "subject": "당사자(x,k)",
+   "cond": "지적재조사사업(i) ∧ (∃ t. 승역지(t) ∧ (이용증진(t,i) ∨ 이용방해(t,i))) ∧ 사용료불합리(k)",
+   "act": "∃ e. 증감청구(x,k,e)",
+   "tgt": "장래 사용료 증감",
+   "tgt_class": "right",
+   "obj": "임대료",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "계약조건에도 불구하고: 계약조건(c,k) 이 증감청구를 막는 규정을 배제함. 증감청구 대상 토지·지역권 귀속은 원문 '임차권 등의 목적인 토지나 지역권' 으로 간략화",
+   "id": "A33.N1",
+   "src": "L011463.A33.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "r",
+    "d"
+   ],
+   "subject": "당사자(x,k)",
+   "cond": "제1항사유(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "(∃ e. 권리포기(x,r) ∧ 행위자(e,x) ∧ 대상(e,r)) ∨ (∃ e. 계약해지(x,k) ∧ 행위자(e,x) ∧ 대상(e,k)) ∧ 의무면제(x,d)",
+   "tgt": "권리 포기 또는 계약 해지",
+   "tgt_class": "act",
+   "obj": "의무",
+   "obj_class": "right",
+   "note": "제1항의 경우: 제1항사유 사건 a 에 의존. 그 의무를 면하는 효과는 포기 또는 해지의 결과로 기술",
+   "id": "A33.N2",
+   "src": "L011463.A33.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "i"
+   ],
+   "subject": "당사자(x,i)",
+   "cond": "목적달성불능(x,c)",
+   "act": "∃ e. 권리포기(e,c) ∧ 행위자(e,x)",
+   "tgt": "권리",
+   "tgt_class": "right",
+   "obj": "임차권 등 또는 지역권",
+   "obj_class": "right",
+   "alt": "∃ e. 계약해지(e,c) ∧ 행위자(e,x)",
+   "note": "포기 또는 해지 중 택일이며 둘 다 허용 — 선택 구조는 act 에 ∨ 로 표현 시 과잉, 여기서는 권리포기를 act로 두고 계약해지를 alt로 둠",
+   "id": "A34.N1",
+   "src": "L011463.A34.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e1",
+    "c"
+   ],
+   "subject": "∃ e0 c0. 권리포기(e0,c0) ∧ 행위자(e0,x) ∨ 계약해지(e0,c0) ∧ 행위자(e0,x)",
+   "cond": "⊤",
+   "act": "∃ e. 손실보상청구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ ∃ z. 지적소관청(z) ∧ 상대방(e,z)",
+   "tgt": "손실의 보상",
+   "tgt_class": "money",
+   "obj": "손실보상",
+   "obj_class": "proceeding",
+   "note": "제1항 행위자 x 를 주체로 연결; 상대방 y 는 지적소관청 — subject 식의 변수 바인딩 한계로 y 는 자유변수 처리됨",
+   "id": "A34.N2",
+   "src": "L011463.A34.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "z",
+    "y",
+    "c"
+   ],
+   "subject": "∃ e. 손실보상(e,z) ∧ 행위자(e,z) ∧ 지적소관청(z)",
+   "cond": "⊤",
+   "act": "∃ e. 구상(e,z,y) ∧ 행위자(e,z) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "구상",
+   "tgt_class": "act",
+   "obj": "손실보상",
+   "obj_class": "proceeding",
+   "note": "y 는 토지·건축물 소유자 또는 이익을 받는 자 — 소유자 술어는 어휘에 있으나 선택지 구조는 생략",
+   "id": "A34.N3",
+   "src": "L011463.A34.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "당사자(x)",
+   "cond": "사업완료공고(d) ∧ 경과2개월(d)",
+   "act": "∃ e. (증감청구(e) ∨ 권리포기(e) ∨ 계약해지사건(e)) ∧ 행위자(e,x)",
+   "tgt": "증감청구 또는 권리 포기 또는 계약 해지",
+   "tgt_class": "proceeding",
+   "obj": "임대료 등 청구",
+   "obj_class": "right",
+   "note": "'당사자'는 법 문언상 제33조·제34조의 당사자; 조건 d 는 공고일 결속",
+   "id": "A35.N1",
+   "src": "L011463.A35"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "저당권설정자(x)",
+   "cond": "지적재조사지구내(i) ∧ 저당권(i) ∧ 조정금(y) ∧ 지급받을권리(x,y)",
+   "act": "∃ e. 행사(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,y)",
+   "tgt": "저당권",
+   "tgt_class": "right",
+   "obj": "조정금",
+   "obj_class": "money",
+   "note": "저당권설정자가 지급받을 조정금에 대하여 저당권을 행사할 수 있음",
+   "id": "A36.N1",
+   "src": "L011463.A36"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e",
+    "a"
+   ],
+   "subject": "저당권설정자(x)",
+   "cond": "저당권(i) ∧ 행사(a) ∧ 행위자(a,x) ∧ 대상(a,i) ∧ 조정금(y) ∧ 지급받을권리(x,y) ∧ 지급전(a,e) ∧ 조정금지급(e,y)",
+   "act": "∃ b. 압류(b) ∧ 행위자(b,x) ∧ 대상(b,i) ∧ 압류대상(b,y)",
+   "tgt": "조정금",
+   "tgt_class": "money",
+   "obj": "조정금",
+   "obj_class": "money",
+   "note": "조건 '이 경우'는 N1 의 권리 행사를 가리킴; 행사 사건 a 는 암묵적 결속",
+   "id": "A36.N2",
+   "src": "L011463.A36"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "a",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "지적재조사사업(a)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,a) ∧ 내용(e,c) ∧ 진행현황(c,a) ∧ 시도지사(y)",
+   "tgt": "진행현황",
+   "tgt_class": "record",
+   "obj": "지적재조사사업",
+   "obj_class": "act",
+   "note": "보고하게 하는 주체·상대 연쇄(국토교통부장관→시ㆍ도지사→지적소관청)를 한 슬롯으로 압축; 지원감독 부분은 별도 술어 지원감독으로 표현 가능",
+   "id": "A39.N1",
+   "src": "L011463.A39"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "r"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "권한(r) ∧ 위임가능(r,z) ∧ (소속기관장(z) ∨ 시도지사(z) ∨ 지적소관청(z))",
+   "act": "위임(x,r,z)",
+   "tgt": "권한",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "'대통령령으로 정하는 바에 따라' 는 위임방법(대통령령) 에 위임됨",
+   "id": "A40.N1",
+   "src": "L011463.A40"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "지적재조사사업관련환지(x)",
+   "cond": "⊤",
+   "act": "도시개발법28to49(x)",
+   "tgt": "규정",
+   "tgt_class": "rule",
+   "obj": "도시개발법",
+   "obj_class": "rule",
+   "note": "준용(mutatis): 도시개발법 제28조~제49조를 지적재조사사업 환지에 필요한 읽기 변경을 두고 적용. 치환(환지처분→사업완료 공고)은 deemings 로 별도 처리",
+   "id": "A42.N1",
+   "src": "L011463.A42"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "경계설정(k) ∧ 설정(x,k)",
+   "act": "⊤",
+   "tgt": "경계",
+   "tgt_class": "measure",
+   "obj": "경계",
+   "obj_class": "measure",
+   "note": "N1 은 병렬 절의 선언 부분, 의무 내용은 N2 에 둠",
+   "id": "A15.N1",
+   "src": "L011463.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "경계설정(k) ∧ 설정(x,k)",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,임시경계점표지) ∧ 지체없이(k,e)",
+   "tgt": "임시경계점표지",
+   "tgt_class": "measure",
+   "obj": "경계점표지",
+   "obj_class": "measure",
+   "id": "A15.N2",
+   "src": "L011463.A15.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적재조사측량(k) ∧ 완료(x,k)",
+   "act": "∃ e. 실시(e) ∧ 행위자(e,x) ∧ 대상(e,지적재조사측량)",
+   "tgt": "지적재조사측량",
+   "tgt_class": "act",
+   "obj": "지적재조사측량",
+   "obj_class": "act",
+   "id": "A15.N3",
+   "src": "L011463.A15.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "측량완료(x) ∧ 지적확정예정조서(c)",
+   "act": "∃ e. 작성(e) ∧ 행위자(e,x) ∧ 대상(e,지적확정예정조서) ∧ 내용(e,c) ∧ 대통령령정함(e)",
+   "exempt": "∃ i. 지적재조사지구(i) ∧ ¬ 지적재조사지구지정(i)",
+   "tgt": "지적확정예정조서",
+   "tgt_class": "record",
+   "obj": "지적확정예정조서",
+   "obj_class": "record",
+   "id": "A15.N4",
+   "src": "L011463.A15.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적확정예정조서(c) ∧ 작성(x,c)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ (토지소유자(y) ∨ 이해관계인(y))",
+   "tgt": "내용",
+   "tgt_class": "record",
+   "obj": "지적확정예정조서",
+   "obj_class": "record",
+   "id": "A15.N5",
+   "src": "L011463.A15.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "c",
+    "k"
+   ],
+   "subject": "토지소유자(y) ∨ 이해관계인(y)",
+   "cond": "통보받음(y,c)",
+   "act": "∃ e. 의견제출(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 내용(e,c)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "의견",
+   "obj_class": "record",
+   "id": "A15.N6",
+   "src": "L011463.A15.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "의견제출(k) ∧ 의견타당(k)",
+   "act": "∃ e. 경계재설정(e) ∧ 행위자(e,x) ∧ 대상(e,경계)",
+   "tgt": "경계",
+   "tgt_class": "measure",
+   "obj": "경계",
+   "obj_class": "measure",
+   "id": "A15.N7",
+   "src": "L011463.A15.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "의견제출(k) ∧ 의견타당(k)",
+   "act": "∃ e. 조치(e) ∧ 행위자(e,x) ∧ 대상(e,임시경계점표지)",
+   "tgt": "임시경계점표지",
+   "tgt_class": "measure",
+   "obj": "임시경계점표지",
+   "obj_class": "measure",
+   "id": "A15.N8",
+   "src": "L011463.A15.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "prohibition",
+   "vars": [
+    "y",
+    "e0"
+   ],
+   "subject": "누구든지(y)",
+   "cond": "임시경계점표지(e0)",
+   "act": "¬ ∃ e. 이전파손효용훼손(e) ∧ 행위자(e,y) ∧ 대상(e,임시경계점표지)",
+   "tgt": "임시경계점표지",
+   "tgt_class": "measure",
+   "obj": "임시경계점표지",
+   "obj_class": "measure",
+   "id": "A15.N9",
+   "src": "L011463.A15.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지정고시(i) ∧ 지정(x,i)",
+   "act": "∃ e. 시행(e) ∧ 행위자(e,x) ∧ 대상(e,지적재조사측량) ∧ 대상(e,토지현황조사) ∧ 기한내(e,i)",
+   "tgt": "토지현황조사 및 지적재조사측량",
+   "tgt_class": "act",
+   "obj": "지적재조사지구",
+   "obj_class": "record",
+   "note": "기간은 기한내 술어에 흡수, 지정고시일은 조건 i 로 표현",
+   "id": "A9.N1",
+   "src": "L011463.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지정(x,i) ∧ 기간(a) ∧ ¬ (∃ e. 시행(e) ∧ 행위자(e,x) ∧ 기한내(e,i))",
+   "act": "지정효력상실(i)",
+   "tgt": "지적재조사지구 지정",
+   "tgt_class": "record",
+   "obj": "지적재조사지구",
+   "obj_class": "record",
+   "note": "기간 a 의 만료가 조건, 제1항 기간 내 미시행이 전제",
+   "id": "A9.N2",
+   "src": "L011463.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "i",
+    "e"
+   ],
+   "subject": "시도지사(y)",
+   "cond": "지정효력상실(i)",
+   "act": "∃ e1. 고시(e1,i) ∧ 행위자(e1,y) ∧ 대상(e1,시도공보) ∧ ∃ e2. 보고(e2) ∧ 행위자(e2,y) ∧ 상대방(e2,국토교통부장관)",
+   "tgt": "효력상실 사실",
+   "tgt_class": "record",
+   "obj": "지적재조사지구",
+   "obj_class": "record",
+   "note": "고시와 보고 모두 의무이므로 act 에 연언으로 결합",
+   "id": "A9.N3",
+   "src": "L011463.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "기본계획토대(k) ∧ 시도종합계획(k)",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "시ㆍ도종합계획",
+   "tgt_class": "record",
+   "obj": "시ㆍ도종합계획",
+   "obj_class": "record",
+   "id": "A4_2.N1",
+   "src": "L011463.A4_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "시도종합계획(k)",
+   "act": "∃ e. 심의(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,y) ∧ 시도위원회(y)",
+   "tgt": "시ㆍ도종합계획안",
+   "tgt_class": "record",
+   "obj": "시ㆍ도종합계획",
+   "obj_class": "record",
+   "id": "A4_2.N2",
+   "src": "L011463.A4_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "시도종합계획안(k) ∧ 송부받음(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e. 의견제출(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 기간14일이내(a,e)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "시도종합계획안",
+   "obj_class": "record",
+   "id": "A4_2.N3",
+   "src": "L011463.A4_2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "확정(k) ∧ 시도종합계획(k)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,y) ∧ 국토교통부장관(y)",
+   "tgt": "시ㆍ도종합계획",
+   "tgt_class": "record",
+   "obj": "시ㆍ도종합계획",
+   "obj_class": "record",
+   "id": "A4_2.N5",
+   "src": "L011463.A4_2.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "제출(k) ∧ 시도종합계획(k) ∧ ¬기본계획부합(k)",
+   "act": "∃ e. 변경요구(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,y) ∧ 시도지사(y)",
+   "tgt": "시ㆍ도종합계획의 변경",
+   "tgt_class": "record",
+   "obj": "시ㆍ도종합계획",
+   "obj_class": "record",
+   "id": "A4_2.N6",
+   "src": "L011463.A4_2.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "변경요구(e) ∧ 대상(e,k) ∧ 시도종합계획(k)",
+   "act": "∃ f. 따름(f) ∧ 행위자(f,x) ∧ 대상(f,e)",
+   "exempt": "정당사유없음(e)",
+   "tgt": "변경 요구",
+   "tgt_class": "act",
+   "obj": "시도종합계획",
+   "obj_class": "record",
+   "id": "A4_2.N7",
+   "src": "L011463.A4_2.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "시도종합계획(k) ∧ 수립후5년(k)",
+   "act": "∃ e. 타당성재검토(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 필요(k) → ∃ f. 변경(f) ∧ 행위자(f,x) ∧ 대상(f,k)",
+   "tgt": "시ㆍ도종합계획",
+   "tgt_class": "record",
+   "obj": "시ㆍ도종합계획",
+   "obj_class": "record",
+   "id": "A4_2.N8",
+   "src": "L011463.A4_2.P6"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "시도종합계획(k)",
+   "act": "∃ e. 공보고시(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ ∃ f. 통지(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 지적소관청(y) ∧ 대상(f,k)",
+   "tgt": "시ㆍ도종합계획",
+   "tgt_class": "record",
+   "obj": "시ㆍ도종합계획",
+   "obj_class": "record",
+   "id": "A4_2.N10",
+   "src": "L011463.A4_2.P8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "시도종합계획통지받음(x,k)",
+   "act": "∃ k. 실시계획(k) ∧ 행위자(k,x)",
+   "tgt": "실시계획",
+   "tgt_class": "record",
+   "obj": "실시계획",
+   "obj_class": "record",
+   "note": "각 호 사항 포함은 대통령령사항 위임 포함",
+   "id": "A6.N1",
+   "src": "L011463.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "실시계획(k)",
+   "act": "∃ e. 공람(e,k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "실시계획 수립내용",
+   "tgt_class": "record",
+   "obj": "실시계획",
+   "obj_class": "record",
+   "note": "30일 이상 기간은 공람 기간 조건으로 처리 필요",
+   "id": "A6.N2",
+   "src": "L011463.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "실시계획(k) ∧ 실시계획포함필지(p,k) ∧ (토지소유자(y) ∨ 이해관계인(y))",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,k) ∧ ∃ e2. 주민설명회개최(e2) ∧ 행위자(e2,x)",
+   "tgt": "실시계획 수립내용",
+   "tgt_class": "record",
+   "obj": "실시계획",
+   "obj_class": "record",
+   "note": "통보 후 주민설명회 개최 순서",
+   "id": "A6.N3",
+   "src": "L011463.A6.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "k",
+    "o",
+    "e"
+   ],
+   "subject": "실시계획포함필지토지소유자이해관계인(y)",
+   "cond": "실시계획(k)",
+   "act": "∃ e. 의견제출(e) ∧ 행위자(e,y) ∧ 상대방(e,지적소관청) ∧ 대상(e,o) ∧ 주민공람기간(k)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "실시계획",
+   "obj_class": "record",
+   "id": "A6.N4",
+   "src": "L011463.A6.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "o",
+    "k"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "의견타당(o)",
+   "act": "∃ e. 반영(e) ∧ 행위자(e,x) ∧ 대상(e,o) ∧ 내용(e,k)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "실시계획",
+   "obj_class": "record",
+   "id": "A6.N5",
+   "src": "L011463.A6.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "실시계획포함필지(p,k)",
+   "act": "∃ e. 지적예정지구등록(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "지적재조사예정지구임",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A6.N6",
+   "src": "L011463.A6.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "z"
+   ],
+   "subject": "국토교통부장관(z)",
+   "cond": "⊤",
+   "act": "∃ e. 작성기준방법정함(e) ∧ 행위자(e,z)",
+   "tgt": "실시계획 작성 기준 및 방법",
+   "tgt_class": "record",
+   "obj": "실시계획",
+   "obj_class": "record",
+   "id": "A6.N7",
+   "src": "L011463.A6.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부(x)",
+   "cond": "(기본계획입안(y) ∨ 지도감독(y) ∨ 지원업무(y) ∨ 보좌업무(y))",
+   "act": "∃ e. 둠(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "지적재조사기획단",
+   "tgt_class": "body",
+   "obj": "지적재조사기획단",
+   "obj_class": "body",
+   "note": "목적 열거를 조건 선언으로 옮김",
+   "id": "A32.N1",
+   "src": "L011463.A32.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "(지도감독(y) ∨ 지원업무(y) ∨ 실시계획입안(y) ∨ 책임수행기관지도감독(y))",
+   "act": "∃ e. 설치가능(e,x) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "지적재조사추진단",
+   "tgt_class": "body",
+   "obj": "지적재조사추진단",
+   "obj_class": "body",
+   "note": "시ㆍ도 지적재조사지원단 부분은 주체가 달라 본 슬롯에서 생략",
+   "id": "A32.N2",
+   "src": "L011463.A32.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "⊤",
+   "act": "∃ c. 시군구위원회(c) ∧ 행위자(c,x)",
+   "tgt": "시ㆍ군ㆍ구 위원회",
+   "tgt_class": "body",
+   "obj": "시ㆍ군ㆍ구 위원회",
+   "obj_class": "body",
+   "note": "소속 위원회 설치 허용(둘 수 있다)",
+   "id": "A30.N1",
+   "src": "L011463.A30.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "시군구위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "허용 여부",
+   "tgt_class": "proceeding",
+   "obj": "경계복원측량 허용",
+   "obj_class": "proceeding",
+   "note": "제12조제2항제3호 신청 사건에 대한 심의ㆍ의결 권한",
+   "id": "A30.N2",
+   "src": "L011463.A30.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시군구위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "지목 변경",
+   "tgt_class": "measure",
+   "obj": "지목 변경",
+   "obj_class": "measure",
+   "note": "제19조 지목 변경 심의ㆍ의결 권한",
+   "id": "A30.N3",
+   "src": "L011463.A30.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시군구위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "조정금 산정",
+   "tgt_class": "money",
+   "obj": "조정금 산정",
+   "obj_class": "money",
+   "note": "제20조 조정금 산정 심의ㆍ의결 권한",
+   "id": "A30.N4",
+   "src": "L011463.A30.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시군구위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "조정금 이의신청 결정",
+   "tgt_class": "proceeding",
+   "obj": "조정금 이의신청",
+   "obj_class": "proceeding",
+   "note": "제21조의2제3항 결정 심의ㆍ의결 권한",
+   "id": "A30.N5",
+   "src": "L011463.A30.P2.I3_2"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시군구위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "회의 부치는 사항",
+   "tgt_class": "act",
+   "obj": "위원장 회부 사항",
+   "obj_class": "act",
+   "note": "위원장이 회의에 부친 사항 심의ㆍ의결",
+   "id": "A30.N6",
+   "src": "L011463.A30.P2.I4"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "위원 구성",
+   "tgt_class": "body",
+   "obj": "시군구위원회",
+   "obj_class": "body",
+   "note": "위원장 및 부위원장 각 1명 포함 10명 이내 구성",
+   "id": "A30.N7",
+   "src": "L011463.A30.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "시군구위원회(c)",
+   "act": "위원장(x,c) ↔ 시장군수구청장(x)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "시군구위원회",
+   "obj_class": "body",
+   "note": "위원장은 시장ㆍ군수 또는 구청장이 됨 (병렬 1/2)",
+   "id": "A30.N8",
+   "src": "L011463.A30.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "위원장(x,c)",
+   "cond": "위원(y,c)",
+   "act": "∃ e. 지명(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 부위원장(y,c)",
+   "tgt": "부위원장",
+   "tgt_class": "body",
+   "obj": "부위원장",
+   "obj_class": "body",
+   "note": "부위원장은 위원 중 위원장이 지명 (병렬 2/2)",
+   "id": "A30.N9",
+   "src": "L011463.A30.P4"
+  },
+  {
+   "slot": "N10",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "위원장(x,c)",
+   "cond": "⊤",
+   "act": "∃ e. 위촉임명(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "다음 각 호 중 사람을 임명ㆍ위촉",
+   "id": "A30.N10",
+   "src": "L011463.A30.P5"
+  },
+  {
+   "slot": "N11",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "공무원아님(x)",
+   "act": "임기2년(x)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "위원 임기",
+   "obj_class": "rule",
+   "note": "공무원이 아닌 위원의 임기 2년",
+   "id": "A30.N11",
+   "src": "L011463.A30.P6"
+  },
+  {
+   "slot": "N12",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "시군구위원회(c)",
+   "cond": "재적과반수(e,c) ∧ 찬성과반수(e,c)",
+   "act": "∃ e. 심의의결(e) ∧ 행위자(e,c)",
+   "tgt": "의결",
+   "tgt_class": "act",
+   "obj": "의결",
+   "obj_class": "act",
+   "note": "재적위원 과반수 출석, 출석위원 과반수 찬성으로 의결",
+   "id": "A30.N12",
+   "src": "L011463.A30.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "법인(y) ∨ 대리인(x,y) ∨ 대표자(x,y) ∨ 사용인(x,y)",
+   "cond": "위반행위(e) ∧ 업무관련(e,y)",
+   "act": "행위자벌(x,e) ∧ 벌금형과(e,y)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "법인 또는 개인",
+   "obj_class": "body",
+   "exempt": "상당한주의감독(y)",
+   "note": "위반행위자 x 와 법인·개인 y 를 구분하여 처리; 단서는 면제 예외",
+   "id": "A44.N1",
+   "src": "L011463.A44"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "l"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적재조사지구(i) ∧ 사업완료공고(x,i) ∧ 지적공부(l)",
+   "act": "∃ e. 폐쇄(e,l) ∧ 행위자(e,x) ∧ 대상(e,l)",
+   "tgt": "기존 지적공부",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "note": "N2 와 병렬",
+   "id": "A24.N1",
+   "src": "L011463.A24.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "l"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "지적재조사지구(i) ∧ 사업완료공고(x,i)",
+   "act": "∃ e. 신규작성(e,l) ∧ 행위자(e,x) ∧ 대상(e,l)",
+   "tgt": "새로운 지적공부",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N2",
+   "src": "L011463.A24.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(토지소재, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "토지의 소재",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N4",
+   "src": "L011463.A24.P2.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(지번, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "지번",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N5",
+   "src": "L011463.A24.P2.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(지목, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "지목",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N6",
+   "src": "L011463.A24.P2.I3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(면적, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "면적",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N7",
+   "src": "L011463.A24.P2.I4"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(경계점좌표, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "경계점좌표",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N8",
+   "src": "L011463.A24.P2.I5"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(소유자정보, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "소유자 정보",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "note": "등록번호 부여는 「부동산등기법」 제49조 참조",
+   "id": "A24.N9",
+   "src": "L011463.A24.P2.I6"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(소유권지분, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "소유권지분",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N10",
+   "src": "L011463.A24.P2.I7"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(대지권비율, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "대지권비율",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N11",
+   "src": "L011463.A24.P2.I8"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 등록항목(지상지하건축물위치, b)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x)",
+   "tgt": "지상건축물 위치",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N12",
+   "src": "L011463.A24.P2.I9"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "신규작성(b) ∧ 국토교통부령사항(c)",
+   "act": "∃ e. 등록사항(e,b,t) ∧ 행위자(e,x) ∧ 등록항목(c,b)",
+   "tgt": "그 밖의 사항",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N13",
+   "src": "L011463.A24.P2.I10"
+  },
+  {
+   "slot": "N14",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "t"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "경계확정미완료(t) ∧ 사업완료공고(x,t)",
+   "act": "∃ e. 경계미확정기재(e,b,t) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 대통령령경계미확정기재방법(e)",
+   "tgt": "지적공부",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A24.N14",
+   "src": "L011463.A24.P3"
+  },
+  {
+   "slot": "N15",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "t",
+    "m"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "경계확정미완료(t) ∧ 사업완료공고(x,t) ∧ 지적측량(m)",
+   "act": "∃ e. 지적측량정지(e,m) ∧ 행위자(e,x) ∧ 대상(e,m)",
+   "tgt": "지적측량",
+   "tgt_class": "measure",
+   "obj": "지적측량",
+   "obj_class": "proceeding",
+   "id": "A24.N15",
+   "src": "L011463.A24.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ e. 경계설정(e,x)",
+   "act": "지적재조사경계(c) ∧ 경계설정(e,x) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "지적재조사를 위한 경계",
+   "tgt_class": "record",
+   "obj": "경계",
+   "obj_class": "record",
+   "note": "순위: 현실경계 → 측량기록경계 → 지방관습경계 (각 호의 순서)",
+   "id": "A14.N1",
+   "src": "L011463.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "∃ b. 토지소유자합의(b) ∧ 합리성불인정(x)",
+   "act": "합의경계(c) ∧ 경계설정(e,x) ∧ 대상(e,c) ∧ 내용(e,c)",
+   "tgt": "지적재조사를 위한 경계",
+   "tgt_class": "record",
+   "obj": "경계",
+   "obj_class": "record",
+   "id": "A14.N2",
+   "src": "L011463.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "경계설정(e,x) ∧ 공공용지경계(c)",
+   "act": "¬ 경계변경(e,c)",
+   "tgt": "고시된 공공용지의 경계",
+   "tgt_class": "record",
+   "obj": "경계",
+   "obj_class": "record",
+   "exempt": "∃ b. 토지소유자합의(b)",
+   "note": "「도로법」·「하천법」 등 관계 법령 참조",
+   "id": "A14.N3",
+   "src": "L011463.A14.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "사건(y)",
+   "act": "∃ c. 경계결정위원회(c) ∧ 행위자(c,x) ∧ 대상(c,y)",
+   "tgt": "경계설정 결정",
+   "tgt_class": "proceeding",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "note": "의결사항: 경계설정에 관한 결정",
+   "id": "A31.N1",
+   "src": "L011463.A31.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "사건(y)",
+   "act": "∃ c. 경계결정위원회(c) ∧ 행위자(c,x) ∧ 대상(c,y)",
+   "tgt": "이의신청 결정",
+   "tgt_class": "proceeding",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "note": "의결사항: 경계설정에 따른 이의신청에 관한 결정",
+   "id": "A31.N2",
+   "src": "L011463.A31.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "⊤",
+   "act": "구성인원(x,11) ∧ ∃ p. 위원장(p,x) ∧ ∃ q. 부위원장(q,x)",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "note": "위원장 및 부위원장 각 1명 포함 11명 이내",
+   "id": "A31.N3",
+   "src": "L011463.A31.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "위원장(y,x)",
+   "act": "판사(y)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "id": "A31.N4",
+   "src": "L011463.A31.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "위원(y,c) ∧ 경계결정위원회(c)",
+   "act": "지정(x,y)",
+   "tgt": "부위원장",
+   "tgt_class": "body",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "id": "A31.N5",
+   "src": "L011463.A31.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "⊤",
+   "act": "∃ n. 위원(n,x) ∧ 임명(n,y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "exempt": "∃ b. 제3호·제4호위원(b) ∧ ¬ 해당지구안건(b)",
+   "note": "각 호에서 정하는 사람이 위원이 됨",
+   "id": "A31.N6",
+   "src": "L011463.A31.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "⊤",
+   "act": "∃ y. 위원(y,x) ∧ 토지소유자(y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "note": "제4항제3호 위원이 반드시 포함",
+   "id": "A31.N7",
+   "src": "L011463.A31.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "위원(y,x) ∧ ¬ 공무원(y)",
+   "act": "임기(y,2년)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "id": "A31.N8",
+   "src": "L011463.A31.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "직권(x,y) ∨ (∃ z. 이해관계인(z) ∧ 신청(z,y))",
+   "act": "사실조사(x,y) ∧ (∀ z. 이해관계인(z) → 서류제출요청(x,z))",
+   "tgt": "사실조사",
+   "tgt_class": "proceeding",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "id": "A31.N9",
+   "src": "L011463.A31.P7"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "사건(y)",
+   "act": "∃ o. 공무원(o) ∧ 행위자(o,x) ∧ 사실조사(o,y)",
+   "tgt": "사실조사",
+   "tgt_class": "proceeding",
+   "obj": "지적소관청",
+   "obj_class": "body",
+   "note": "지적소관청 소속 공무원에게 사실조사를 하게 할 수 있음",
+   "id": "A31.N10",
+   "src": "L011463.A31.P7"
+  },
+  {
+   "slot": "N11",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "토지소유자(x) ∨ 이해관계인(x)",
+   "cond": "사건(y)",
+   "act": "출석(x,y) ∨ 의견진술(x,y) ∨ 서류제출(x,y)",
+   "tgt": "의견",
+   "tgt_class": "proceeding",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "id": "A31.N11",
+   "src": "L011463.A31.P8"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "사건(y)",
+   "act": "∃ d. 결정서(d) ∧ 문서(d) ∧ 과반수(찬성,재적위원)",
+   "tgt": "결정 또는 의결",
+   "tgt_class": "record",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "id": "A31.N12",
+   "src": "L011463.A31.P9"
+  },
+  {
+   "slot": "N13",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "결정서(y)",
+   "act": "기재(x,y)",
+   "tgt": "결정서",
+   "tgt_class": "record",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "note": "주문, 이유, 일자, 참여 위원 성명 기재",
+   "id": "A31.N13",
+   "src": "L011463.A31.P10"
+  },
+  {
+   "slot": "N14",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "위원(x)",
+   "cond": "결정서(y) ∧ 참여(x,y)",
+   "act": "서명날인(x,y)",
+   "tgt": "결정서",
+   "tgt_class": "record",
+   "obj": "경계결정위원회",
+   "obj_class": "body",
+   "exempt": "∃ r. 서명날인거부사유(r,x) ∨ 서명날인불능사유(r,x)",
+   "alt": "사유(x,y)",
+   "id": "A31.N14",
+   "src": "L011463.A31.P10"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "b"
+   ],
+   "subject": "지적재조사사업경계(b)",
+   "cond": "⊤",
+   "act": "∃ e. 확정(b) ∧ 경계확정요건(e,b)",
+   "tgt": "경계",
+   "tgt_class": "act",
+   "obj": "경계",
+   "obj_class": "act",
+   "note": "경계 확정 시기 3가지(이의기간 무이의·60일 무불복·판결확정)는 각 호로 열거되며 경계확정요건으로 묶음",
+   "id": "A18.N1",
+   "src": "L011463.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "확정경계(b) ∧ 확정(b)",
+   "act": "∃ e. 설치(e,x) ∧ 대상(e,경계점표지)",
+   "tgt": "경계점표지",
+   "tgt_class": "record",
+   "obj": "경계점표지",
+   "obj_class": "record",
+   "note": "지체없이 시한은 timely 로 표현",
+   "id": "A18.N2",
+   "src": "L011463.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "확정경계(b) ∧ 확정(b)",
+   "act": "∃ e. 작성(e,x) ∧ 대상(e,지상경계점등록부) ∧ 국토교통부령정함(e)",
+   "tgt": "지상경계점등록부",
+   "tgt_class": "record",
+   "obj": "지상경계점등록부",
+   "obj_class": "record",
+   "alt": "⊥",
+   "note": "국토교통부령 위임은 N3 의 act 안에 delegated 로 표시 (규칙판정=delegation)",
+   "id": "A18.N3",
+   "src": "L011463.A18.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "누구든지(x)",
+   "cond": "경계점표지(y)",
+   "act": "¬ ∃ e. (파손(e,x,y) ∨ 효용훼손(e,x,y))",
+   "tgt": "경계점표지",
+   "tgt_class": "record",
+   "obj": "경계점표지",
+   "obj_class": "record",
+   "note": "이전 또는 파손, 효용 해침 행위 금지",
+   "id": "A18.N5",
+   "src": "L011463.A18.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,시도위원회)",
+   "tgt": "시ㆍ도 위원회",
+   "tgt_class": "body",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N1",
+   "src": "L011463.A29.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "시도위원회(b)",
+   "cond": "지적소관청실시계획(y)",
+   "act": "시도위원회심의의결대상(b,y)",
+   "tgt": "지적소관청이 수립한 실시계획",
+   "tgt_class": "proceeding",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N2",
+   "src": "L011463.A29.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "시도위원회(b)",
+   "cond": "시도종합계획수립변경(y)",
+   "act": "시도위원회심의의결대상(b,y)",
+   "tgt": "시ㆍ도종합계획의 수립 및 변경",
+   "tgt_class": "proceeding",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N3",
+   "src": "L011463.A29.P2.I1_2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "시도위원회(b)",
+   "cond": "지구지정변경(y)",
+   "act": "시도위원회심의의결대상(b,y)",
+   "tgt": "지적재조사지구의 지정 및 변경",
+   "tgt_class": "proceeding",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N4",
+   "src": "L011463.A29.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "시도위원회(b)",
+   "cond": "우선순위조정(y)",
+   "act": "시도위원회심의의결대상(b,y)",
+   "tgt": "우선순위 조정",
+   "tgt_class": "proceeding",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N5",
+   "src": "L011463.A29.P2.I3"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "시도위원회(b)",
+   "cond": "위원장회의부치는사항(y)",
+   "act": "시도위원회심의의결대상(b,y)",
+   "tgt": "회의에 부치는 사항",
+   "tgt_class": "proceeding",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N6",
+   "src": "L011463.A29.P2.I4"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "b"
+   ],
+   "subject": "시도위원회(b)",
+   "cond": "⊤",
+   "act": "∃ p. 위원장(p,b) ∧ ∃ q. 부위원장(q,b)",
+   "tgt": "위원 구성",
+   "tgt_class": "body",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N7",
+   "src": "L011463.A29.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "constitutive",
+   "vars": [
+    "p",
+    "b"
+   ],
+   "subject": "시도위원회(b)",
+   "cond": "위원장(p,b)",
+   "act": "시도지사(p)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N8",
+   "src": "L011463.A29.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "q",
+    "p",
+    "b"
+   ],
+   "subject": "위원장(p,b)",
+   "cond": "위원(q,b)",
+   "act": "∃ e. 지명(e) ∧ 행위자(e,p) ∧ 대상(e,q)",
+   "tgt": "부위원장",
+   "tgt_class": "body",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N9",
+   "src": "L011463.A29.P4"
+  },
+  {
+   "slot": "N10",
+   "kind": "declaration",
+   "vars": [
+    "p",
+    "z",
+    "b"
+   ],
+   "subject": "위원장(p,b)",
+   "cond": "⊤",
+   "act": "∃ e. 임명위촉(e) ∧ 행위자(e,p) ∧ 대상(e,z)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N10",
+   "src": "L011463.A29.P5"
+  },
+  {
+   "slot": "N11",
+   "kind": "constitutive",
+   "vars": [
+    "z",
+    "b"
+   ],
+   "subject": "위원(z,b)",
+   "cond": "공무원아님(z)",
+   "act": "임기2년(z)",
+   "tgt": "위원 임기",
+   "tgt_class": "body",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N11",
+   "src": "L011463.A29.P6"
+  },
+  {
+   "slot": "N12",
+   "kind": "power",
+   "vars": [
+    "b"
+   ],
+   "subject": "시도위원회(b)",
+   "cond": "⊤",
+   "act": "∃ e. 재적과반수출석(e,b) ∧ 출석과반수찬성(e,b)",
+   "tgt": "의결",
+   "tgt_class": "act",
+   "obj": "시ㆍ도 위원회",
+   "obj_class": "body",
+   "id": "A29.N12",
+   "src": "L011463.A29.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "지적재조사지구(i) ∧ (∃ e0. 지정고시(e0,x,i) ∨ 변경(e0,x,i))",
+   "act": "∃ e c. 시도지사보고(e,x,c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "변경내용",
+   "tgt_class": "record",
+   "obj": "지적재조사지구",
+   "obj_class": "body",
+   "note": "보고 상대는 국토교통부장관(행위 상대방 역할)",
+   "id": "A8.N1",
+   "src": "L011463.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "지적재조사지구(i) ∧ (∃ e0. 지정고시(e0,x,i) ∨ 변경(e0,x,i))",
+   "act": "∀ y. 일반인(y) → 서류열람가능(c,y)",
+   "tgt": "관계 서류",
+   "tgt_class": "record",
+   "obj": "지적재조사지구",
+   "obj_class": "body",
+   "id": "A8.N2",
+   "src": "L011463.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "고시있음(i)",
+   "act": "∃ e c. 지구기재(e,c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "지정된 사실",
+   "tgt_class": "record",
+   "obj": "지적공부",
+   "obj_class": "record",
+   "id": "A8.N3",
+   "src": "L011463.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지적재조사예정지구또는지적재조사지구의토지소유자(x)",
+   "cond": "토지소유자(y) ∧ 동의받다(x,y,동의) ∧ 동의자총수절반이상(x) ∧ 동의토지면적절반이상(x)",
+   "act": "토지소유자협의회구성(x)",
+   "tgt": "토지소유자협의회",
+   "tgt_class": "body",
+   "obj": "토지소유자협의회",
+   "obj_class": "body",
+   "note": "동의받다 술어 정의는 제1항 조건 원자로 분해; 동의자수 산정은 대통령령 위임",
+   "id": "A13.N1",
+   "src": "L011463.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "토지소유자협의회(c)",
+   "cond": "⊤",
+   "act": "위원장포함위원구성(c,5,20)",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "토지소유자협의회",
+   "obj_class": "body",
+   "id": "A13.N2",
+   "src": "L011463.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c"
+   ],
+   "subject": "토지소유자협의회위원(y)",
+   "cond": "토지소유자협의회(c) ∧ 위원(y,c)",
+   "act": "지적재조사예정지구또는지적재조사지구내토지소유(y)",
+   "tgt": "토지",
+   "tgt_class": "record",
+   "obj": "토지소유자협의회",
+   "obj_class": "body",
+   "note": "병렬 1/2",
+   "id": "A13.N3",
+   "src": "L011463.A13.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "c",
+    "w"
+   ],
+   "subject": "토지소유자협의회(c)",
+   "cond": "위원(w,c)",
+   "act": "호선(c,위원장,w)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "토지소유자협의회",
+   "obj_class": "body",
+   "note": "병렬 2/2",
+   "id": "A13.N4",
+   "src": "L011463.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e b. 중앙위원회(b) ∧ 행위자(e,x) ∧ 대상(e,b)",
+   "tgt": "중앙위원회",
+   "tgt_class": "body",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "note": "국토교통부장관 소속으로 중앙위원회를 둔다",
+   "id": "A28.N1",
+   "src": "L011463.A28.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "중앙위원회(b)",
+   "cond": "정책심의사항(y) ∧ 기본계획수립변경(y)",
+   "act": "심의의결(b,y)",
+   "tgt": "기본계획의 수립 및 변경",
+   "tgt_class": "record",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "id": "A28.N2",
+   "src": "L011463.A28.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "중앙위원회(b)",
+   "cond": "정책심의사항(y) ∧ 법령제도개선(y)",
+   "act": "심의의결(b,y)",
+   "tgt": "관계 법령 및 제도",
+   "tgt_class": "rule",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "id": "A28.N3",
+   "src": "L011463.A28.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "중앙위원회(b)",
+   "cond": "회의부치사항(y)",
+   "act": "심의의결(b,y)",
+   "tgt": "회의 부치는 사항",
+   "tgt_class": "proceeding",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "id": "A28.N4",
+   "src": "L011463.A28.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "b"
+   ],
+   "subject": "중앙위원회(b)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "note": "위원장 및 부위원장 포함 15명 이상 20명 이하로 구성",
+   "id": "A28.N5",
+   "src": "L011463.A28.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "b",
+    "x"
+   ],
+   "subject": "중앙위원회(b)",
+   "cond": "⊤",
+   "act": "∃ e. 행위자(e,x) ∧ 위원장(x,b) ∧ 국토교통부장관(x)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "note": "위원장은 국토교통부장관",
+   "id": "A28.N6",
+   "src": "L011463.A28.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "b",
+    "x",
+    "y"
+   ],
+   "subject": "위원장(x,b)",
+   "cond": "위원(y,b)",
+   "act": "∃ e. 지명(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 부위원장(y,b)",
+   "tgt": "부위원장",
+   "tgt_class": "body",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "id": "A28.N7",
+   "src": "L011463.A28.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "b"
+   ],
+   "subject": "위원장(x,b)",
+   "cond": "⊤",
+   "act": "∃ e. 위촉임명(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "note": "위원은 원문 각 호의 자격 요건을 갖춘 사람 중에서 임명 또는 위촉",
+   "id": "A28.N8",
+   "src": "L011463.A28.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "constitutive",
+   "vars": [
+    "b",
+    "y"
+   ],
+   "subject": "중앙위원회(b)",
+   "cond": "위원(y,b) ∧ 공무원아님(y)",
+   "act": "임기2년(y)",
+   "tgt": "위원 임기",
+   "tgt_class": "right",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "id": "A28.N9",
+   "src": "L011463.A28.P6"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "b",
+    "e"
+   ],
+   "subject": "중앙위원회(b)",
+   "cond": "재적과반수출석(e,b) ∧ 출석과반수찬성(e,b)",
+   "act": "⊤",
+   "tgt": "의결",
+   "tgt_class": "act",
+   "obj": "중앙위원회",
+   "obj_class": "body",
+   "id": "A28.N10",
+   "src": "L011463.A28.P7"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "경계신청예정(x,i) ∧ 확정예정조서(c) ∧ 의견첨부(c,i)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,경계결정위원회) ∧ 내용(e,c)",
+   "tgt": "지적확정예정조서",
+   "tgt_class": "record",
+   "obj": "경계",
+   "obj_class": "act",
+   "id": "A16.N2",
+   "src": "L011463.A16.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "조서제출받음(x,i,d)",
+   "act": "∃ e f. 결정(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 기한(e,d) ∧ 30일이내(d) ∧ 통지(f) ∧ 행위자(f,x) ∧ 상대방(f,지적소관청)",
+   "tgt": "경계에 관한 결정",
+   "tgt_class": "measure",
+   "obj": "경계",
+   "obj_class": "act",
+   "id": "A16.N3",
+   "src": "L011463.A16.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "기간내결정불가(i) ∧ 부득이한사유(i)",
+   "act": "∃ e. 연장(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 의결경유(e) ∧ 30일범위(e)",
+   "tgt": "처리 기간",
+   "tgt_class": "proceeding",
+   "obj": "경계",
+   "obj_class": "act",
+   "id": "A16.N4",
+   "src": "L011463.A16.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "토지소유자·이해관계인(x)",
+   "cond": "경계사건대상(x,i)",
+   "act": "∃ e. 참석(e) ∧ 행위자(e,x) ∧ 상대방(e,경계결정위원회) ∧ 내용(e,의견진술)",
+   "tgt": "의견진술",
+   "tgt_class": "right",
+   "obj": "경계",
+   "obj_class": "act",
+   "note": "주체 범위(각자/한명)는 원문 불명확",
+   "id": "A16.N5",
+   "src": "L011463.A16.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "의견진술신청(i) ∧ ¬특별한사정(i)",
+   "act": "따름(x,i)",
+   "tgt": "의견진술 신청",
+   "tgt_class": "proceeding",
+   "obj": "경계",
+   "obj_class": "act",
+   "id": "A16.N6",
+   "src": "L011463.A16.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "경계결정위원회(x)",
+   "cond": "결정전(x,i)",
+   "act": "∃ e. 권고(e) ∧ 행위자(e,x) ∧ 상대방(e,토지소유자) ∧ 내용(e,합의)",
+   "tgt": "합의",
+   "tgt_class": "act",
+   "obj": "경계",
+   "obj_class": "act",
+   "id": "A16.N7",
+   "src": "L011463.A16.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "f"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "결정통지받음(x,i) ∧ 결정(f)",
+   "act": "∃ e. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,토지소유자·이해관계인) ∧ 내용(e,f) ∧ 지체없이(x,e)",
+   "tgt": "경계 결정",
+   "tgt_class": "record",
+   "obj": "경계",
+   "obj_class": "act",
+   "id": "A16.N8",
+   "src": "L011463.A16.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "지적소관청(x)",
+   "cond": "통지(i) ∧ 이의신청없음(i)",
+   "act": "∃ e. 명시(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 확정기준(c)",
+   "tgt": "확정 취지",
+   "tgt_class": "record",
+   "obj": "경계",
+   "obj_class": "act",
+   "id": "A16.N9",
+   "src": "L011463.A16.P6"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A43.P1",
+   "src": "L011463.A43.P1",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 지적측량실시(x) ∨ 성과거짓등록(x,e) → ⊤",
+   "trigger": "∃ e. @breach[A43.N1](x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 2000000
+    }
+   ]
+  },
+  {
+   "id": "A43.P2",
+   "src": "L011463.A43.P2",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 종사(x) → ⊤",
+   "trigger": "∃ e. @breach[A41.N1](x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A44.P1",
+   "src": "L011463.A44",
+   "sort": "벌금형",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "법인(y) ∨ 개인(y)",
+   "trigger": "@breach[A43.N1](x,e) ∧ 업무관련(e,y)",
+   "cap": []
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A25.P1",
+   "src": "L011463",
+   "as": "국가가 자기를 위하여 하는 등기",
+   "who": "등기촉탁(c)",
+   "scope": {
+    "uids": [
+     "L011463.A25.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A42.DEEM",
+   "src": "L011463.A42",
+   "as": "사업완료 공고",
+   "who": "∃ e. 환지처분(e)",
+   "scope": {
+    "uids": [
+     "L002024.A40"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A42_2",
+   "src": "L011463",
+   "as": "공무원",
+   "who": "책임수행기관임직원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A24.P1",
+   "src": "L011463",
+   "as": "사업완료 공고일 토지이동",
+   "who": "토지(t)",
+   "scope": {
+    "uids": [
+     "L011463.A24.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A18.P2.deeming",
+   "src": "L011463",
+   "as": "경계점표지",
+   "who": "임시경계점표지(x)",
+   "scope": {
+    "uids": [
+     "L011463.A15.P1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

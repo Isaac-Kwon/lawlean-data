@@ -1,0 +1,918 @@
+{
+ "law": "L011418",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "빈곤아동",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011418.A3.I3",
+   "gloss": "x 는 생활여건과 자원의 결핍으로 지원이 필요한 아동",
+   "see": "L011418.A3.I3"
+  },
+  {
+   "name": "기본계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A6.P1",
+   "gloss": "c 는 사건 e 로 수립된 빈곤아동 지원 기본계획"
+  },
+  {
+   "name": "실태조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A5_2",
+   "gloss": "e 는 사건 k 에 대한 실태조사"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A8",
+   "gloss": "e 는 아동빈곤예방위원회가 사건 c 를 심의하는 사건"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A6.P1",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "아동빈곤예방위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8",
+   "gloss": "x 는 아동빈곤예방위원회"
+  },
+  {
+   "name": "기본계획포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A6.P1.I1",
+   "gloss": "c 는 기본계획에 포함되는 사항 p"
+  },
+  {
+   "name": "기본계획정의",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "c"
+   ],
+   "def": "∃ p. 기본계획포함사항(c,p)",
+   "src": "L011418.A6.P1"
+  },
+  {
+   "name": "지원방침",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011418.A6.P1.I1",
+   "phrase": "빈곤아동 지원 정책의 기본 방향"
+  },
+  {
+   "name": "필요사항",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011418.A6.P2",
+   "phrase": "그 밖에 필요한 사항"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L011418.A6.P2",
+   "instrument": "대통령령",
+   "what": "기본계획의 수립ㆍ시행 및 그 밖에 필요한 사항"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "아동",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "아동복지법상아동(x)",
+   "src": "L011418.A3.I1",
+   "gloss": "x 는 「아동복지법」 제3조제1호에 따른 아동"
+  },
+  {
+   "name": "아동복지법상아동",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000190.A3.I1",
+   "src": "L011418.A3.I1",
+   "gloss": "18세 미만인 사람"
+  },
+  {
+   "name": "아동빈곤",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "아동(x) ∧ ∃ w. 생활여건결핍(w,x) ∧ 불이익(w)",
+   "src": "L011418.A3.I2",
+   "gloss": "x 는 일상적 생활여건과 자원이 결핍되어 사회적ㆍ경제적ㆍ문화적 불이익을 받는 빈곤한 상태의 아동"
+  },
+  {
+   "name": "생활여건결핍",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A3.I2",
+   "gloss": "w 는 개체 x 의 일상적 생활여건과 자원이 결핍된 상태"
+  },
+  {
+   "name": "불이익",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "사회적ㆍ경제적ㆍ문화적 불이익",
+   "src": "L011418.A3.I2",
+   "gloss": "사회적ㆍ경제적ㆍ문화적 불이익"
+  },
+  {
+   "name": "격차",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A3.I3",
+   "gloss": "g 는 개체 x 에 관한 복지ㆍ보건의료ㆍ교육ㆍ문화 등의 격차"
+  },
+  {
+   "name": "지원필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "지원이 필요한",
+   "src": "L011418.A3.I3",
+   "gloss": "지원이 필요한 상태"
+  },
+  {
+   "name": "빈곤아동기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "빈곤아동의 구체적 기준",
+   "src": "L011418.A3.I3",
+   "gloss": "빈곤아동의 구체적인 기준은 보건복지부령으로 정함"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 헌법에 의해 체결·공포된 조약"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8.P1",
+   "gloss": "x 는 아동빈곤예방위원회"
+  },
+  {
+   "name": "위원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8.P2.I5",
+   "gloss": "x 는 위원회의 위원장"
+  },
+  {
+   "name": "빈곤아동정책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8.P2.I1",
+   "gloss": "x 는 빈곤아동정책에 관한 사항"
+  },
+  {
+   "name": "제도개선예산사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8.P2.I2",
+   "gloss": "x 는 빈곤아동정책 관련 제도 개선과 예산지원에 관한 사항"
+  },
+  {
+   "name": "다부처협력사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8.P2.I3",
+   "gloss": "x 는 여러 부처가 협력하여 추진하여야 하는 빈곤아동정책에 관한 사항"
+  },
+  {
+   "name": "국제조약이행사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8.P2.I4",
+   "gloss": "x 는 빈곤아동 관련 국제조약의 이행ㆍ평가 및 조정에 관한 사항"
+  },
+  {
+   "name": "기타필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8.P2.I5",
+   "gloss": "x 는 위원장이 필요하다고 인정하는 그 밖의 사항"
+  },
+  {
+   "name": "분과위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000190.A10.P1",
+   "gloss": "x 는 아동정책조정위원회의 분과위원회"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A8.P1",
+   "gloss": "사건 e 로 기관 y 를 둔다(설치)"
+  },
+  {
+   "name": "심의조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A8.P2",
+   "gloss": "사건 e 로 사항 y 를 심의ㆍ조정한다"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A8.P3",
+   "gloss": "x 는 위원회의 구성ㆍ조직 및 운영에 필요한 사항"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "위원회의 구성ㆍ조직, 그 밖에 운영에 필요한 사항"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A7",
+   "gloss": "x 는 연도별 시행계획이다"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A7",
+   "gloss": "사건 e 로 x 가 시행계획 c 를 수립한다"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A7",
+   "gloss": "사건 e 로 x 가 시행계획 c 를 시행한다"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011418.A6.P1",
+   "gloss": "x 는 기본계획이다"
+  },
+  {
+   "name": "연도별",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A7",
+   "gloss": "x 는 연도별로 정해진 계획이다"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A7",
+   "gloss": "x 는 관계 중앙행정기관의 장이다"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L011418.A5_2.P2",
+   "gloss": "x 는 시ㆍ도지사이다"
+  },
+  {
+   "name": "시도교육감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A7",
+   "gloss": "x 는 시ㆍ도교육감이다"
+  },
+  {
+   "name": "기본계획에따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A7",
+   "gloss": "사건 e 가 기본계획 b 에 따른다"
+  },
+  {
+   "name": "각각",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "각각",
+   "src": "L011418.A7",
+   "gloss": "각 주체가 개별적으로 수행함"
+  },
+  {
+   "name": "목적선언",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A1",
+   "gloss": "x 는 이 법의 목적 선언 조문"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "아동빈곤예방지원법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A5",
+   "gloss": "x 는 아동의 빈곤예방 및 지원 등에 관한 법률 (이 법)"
+  },
+  {
+   "name": "제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A5",
+   "gloss": "사건 e 에서 행위자가 법률 x 를 제정함"
+  },
+  {
+   "name": "개정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A5",
+   "gloss": "사건 e 에서 행위자가 법률 x 를 개정함"
+  },
+  {
+   "name": "목적기본이념부합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A5",
+   "gloss": "법률 x 가 이 법의 목적과 기본이념에 부합함"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011418.A11",
+   "phrase": "필요하다고 인정하는 경우",
+   "gloss": "x 는 위원회 등이 필요하다고 인정하는 상황"
+  },
+  {
+   "name": "관계전문가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A11",
+   "gloss": "x 는 관계 전문가"
+  },
+  {
+   "name": "관계행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A11",
+   "gloss": "x 는 관계 행정기관 등"
+  },
+  {
+   "name": "소속직원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A11",
+   "gloss": "y 는 기관 x 의 소속 직원"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A11",
+   "gloss": "사건 e 는 개체 y 의 의견을 듣는 행위"
+  },
+  {
+   "name": "출석설명자료요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A11",
+   "gloss": "사건 e 는 기관에 대하여 직원의 출석·설명 및 자료 제출을 요구하는 행위"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "기본이념",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A2",
+   "gloss": "x 는 이 법의 기본이념이다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "법제도장치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A4.P1",
+   "gloss": "c 는 주체 x 가 마련한 법적·제도적 장치"
+  },
+  {
+   "name": "재원확보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A4.P1",
+   "gloss": "c 는 주체 x 가 안정적으로 확보한 업무수행용 재원"
+  },
+  {
+   "name": "빈곤아동지원정책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A4.P2",
+   "gloss": "c 는 주체 x 가 수립·시행한 빈곤아동과 그 보호자·가정 지원 정책"
+  },
+  {
+   "name": "차별금지시책",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A4.P3",
+   "gloss": "c 는 주체 x 가 마련한 빈곤아동 차별 방지 시책"
+  },
+  {
+   "name": "보호자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L011418.A4.P2",
+   "see": "L000190.A3.I3"
+  },
+  {
+   "name": "노력",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L011418.A4.P1",
+   "phrase": "노력하여야 한다"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "지역위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A10.P1",
+   "gloss": "x 는 지역아동빈곤예방위원회"
+  },
+  {
+   "name": "두다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A10.P1",
+   "gloss": "c 는 기관 x 를 설치한다"
+  },
+  {
+   "name": "위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A10.P2",
+   "gloss": "y 는 지역위원회 x 의 위원"
+  },
+  {
+   "name": "위촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A10.P2",
+   "gloss": "사건 e 는 y 를 위원으로 위촉하는 행위"
+  },
+  {
+   "name": "시군구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L011418.A10.P2",
+   "gloss": "x 는 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "실태조사요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A5_2.P2",
+   "gloss": "e 는 사건 k 에 대해 자료 제공을 요청하는 사건"
+  },
+  {
+   "name": "자료제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A5_2.P2",
+   "gloss": "e 는 사건 k 에 필요한 자료의 제공 행위"
+  },
+  {
+   "name": "사유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L011418.A5_2.P2",
+   "phrase": "특별한 사유가 없으면"
+  },
+  {
+   "name": "협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A5_2.P2",
+   "gloss": "e 는 사건 k 에 협조하는 행위"
+  },
+  {
+   "name": "실태조사병행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L011418.A5_2.P3",
+   "gloss": "e 는 아동종합실태조사 k 와 함께 실태조사를 실시함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "실태조사(e,c) ∧ 행위자(e,x)",
+   "act": "∃ f. 기본계획수립(f,c) ∧ 행위자(f,x) ∧ 기본계획정의(c)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "5년마다 수립하는 기한 조건 생략; 실태조사 결과 연결은 암묵적",
+   "id": "A6.N1",
+   "src": "L011418.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "f",
+    "c",
+    "d"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "기본계획수립(f,c) ∧ 행위자(f,x)",
+   "act": "∃ d. 심의(d,c) ∧ 행위자(d,아동빈곤예방위원회) ∧ 대상(d,c)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "심의를 거쳐야 한다는 절차 의무; 행위자 결속은 암묵적",
+   "id": "A6.N2",
+   "src": "L011418.A6.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "분과위원회(x)",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,위원회)",
+   "tgt": "아동빈곤예방위원회",
+   "tgt_class": "body",
+   "obj": "아동빈곤예방위원회",
+   "obj_class": "body",
+   "note": "아동정책조정위원회의 분과위원회로 둔다",
+   "id": "A8.N1",
+   "src": "L011418.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "b"
+   ],
+   "subject": "보건복지부장관(x) ∨ 관계중앙행정기관장(x) ∨ 시도지사(x) ∨ 시도교육감(x)",
+   "cond": "기본계획(b)",
+   "act": "∃ e c. 시행계획(c) ∧ 연도별(c) ∧ 수립(e,c) ∧ 행위자(e,x) ∧ 기본계획에따름(e,b) ∧ 각각(e)",
+   "tgt": "시행계획",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "note": "수립ㆍ시행 두 행위를 한 의무로 묶음. 규칙 분해 힌트의 두 절 중 수립 절만 N1 에 반영; 시행 절은 별도 사건으로 확장 가능",
+   "id": "A7.N1",
+   "src": "L011418.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적선언(x)",
+   "tgt": "제도적 기반",
+   "tgt_class": "rule",
+   "obj": "빈곤아동",
+   "obj_class": "personal_data",
+   "note": "목적 선언이므로 규범 효력 없음; 규칙판정 힌트 기준 차별금지 취지 기술",
+   "id": "A1.N1",
+   "src": "L011418.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "l"
+   ],
+   "subject": "∃ b. 국회(b) ∧ 행위자(e,b)",
+   "cond": "법률(l) ∧ ∃ d. 개정(d) ∧ 대상(d,l) ∧ 행위자(d,x)",
+   "act": "목적기본이념부합(l,이법)",
+   "tgt": "법률",
+   "tgt_class": "rule",
+   "obj": "아동빈곤예방지원법률",
+   "obj_class": "rule",
+   "note": "주체 x 는 법률 제정·개정 주체(입법기관 포함)로 암묵 결속; 조건은 제정·개정 경우, 행위는 부합 확보. 원문 '제정하거나' 분기는 cond 에 반영되지 않음.",
+   "id": "A5.N1",
+   "src": "L011418.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "위원회(x)",
+   "cond": "필요인정(e)",
+   "act": "∃ y. 관계전문가(y) ∧ 의견청취(e,y)",
+   "tgt": "관계 전문가의 의견",
+   "tgt_class": "person",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "N1 은 두 가지 수단 중 하나의 허용: 의견 청취 또는 출석·설명·자료 요구. 아래 N2 가 두 번째 수단이며 동일 슬롯 텍스트 안의 선택지로 취급",
+   "id": "A11.N1",
+   "src": "L011418.A11"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ x = b",
+   "cond": "⊤",
+   "act": "∃ g. 기본이념(g) ∧ 대상(g,x)",
+   "tgt": "기본이념",
+   "tgt_class": "rule",
+   "obj": "빈곤아동",
+   "obj_class": "personal_data",
+   "note": "빈곤아동이 자립할 때까지 충분한 역량을 갖추고 균형 있고 조화로운 성장과 행복한 삶을 누리도록 하는 것을 기본이념으로 선언",
+   "id": "A2.N1",
+   "src": "L011418.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "∃ b. 국가(b) ∧ 주체(x,b)",
+   "cond": "⊤",
+   "act": "∃ e. 노력(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 재원확보(x,c)",
+   "tgt": "재원",
+   "tgt_class": "money",
+   "obj": "빈곤아동정책",
+   "obj_class": "act",
+   "note": "법적·제도적 장치 마련은 병렬 의무로 보이나 N1 은 '노력' 의무 문장 전체를 옮김; 장치 마련은 vocab 빈곤아동정책 으로 미표기 — 필요 시 별도 슬롯",
+   "id": "A4.N1",
+   "src": "L011418.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "∃ b. 국가(b) ∧ 주체(x,b)",
+   "cond": "빈곤아동(i)",
+   "act": "∃ e. 수립(e) ∧ 시행(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 빈곤아동지원정책(x,c)",
+   "tgt": "정책",
+   "tgt_class": "record",
+   "obj": "빈곤아동",
+   "obj_class": "personal_data",
+   "note": "수립·시행을 하나의 사건으로 묶음; 복지증진 목적은 declaration 성격이라 act 에 포함하지 않음",
+   "id": "A4.N2",
+   "src": "L011418.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "∃ b. 국가(b) ∧ 주체(x,b)",
+   "cond": "빈곤아동(i)",
+   "act": "∃ e. 마련(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 차별금지시책(x,c)",
+   "tgt": "시책",
+   "tgt_class": "record",
+   "obj": "빈곤아동",
+   "obj_class": "personal_data",
+   "note": "'차별받지 아니하도록' 의 결과 조건은 차별금지시책 술어에 흡수",
+   "id": "A4.N3",
+   "src": "L011418.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 두다(e,x)",
+   "tgt": "지역위원회",
+   "tgt_class": "body",
+   "obj": "지역위원회",
+   "obj_class": "body",
+   "note": "시ㆍ도 및 시ㆍ군ㆍ구 단위, 단서의 다른 위원회 수행 가능 부분은 생략",
+   "id": "A10.N1",
+   "src": "L011418.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시도지사(x) ∨ 시군구청장(x)",
+   "cond": "지역위원회(x) ∧ 위원(x,y)",
+   "act": "∃ e. 위촉(e,y) ∧ 행위자(e,x)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "지역위원회",
+   "obj_class": "body",
+   "note": "위촉 대상자의 자격 요건 세부는 호로 나뉘며 open_texture 로 남김",
+   "id": "A10.N2",
+   "src": "L011418.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "빈곤아동(i) ∧ 실태조사대상(k,i) ∧ 실태조사(k) ∧ 기한5년(k)",
+   "act": "∃ e. 공표(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "실태조사 결과",
+   "tgt_class": "record",
+   "obj": "실태조사",
+   "obj_class": "proceeding",
+   "note": "5년마다 실시 후 공표",
+   "id": "A5_2.N1",
+   "src": "L011418.A5_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "실태조사(k) ∧ 기관(y)",
+   "act": "∃ e. 실태조사요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,k)",
+   "tgt": "자료 제공",
+   "tgt_class": "record",
+   "obj": "실태조사",
+   "obj_class": "proceeding",
+   "note": "시ㆍ도지사, 관계 기관ㆍ법인ㆍ단체ㆍ시설의 장 대상",
+   "id": "A5_2.N2",
+   "src": "L011418.A5_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "k",
+    "e0"
+   ],
+   "subject": "기관(y)",
+   "cond": "실태조사요청(e0) ∧ 내용(e0,k) ∧ ¬사유없음(y)",
+   "act": "∃ e. 협조(e) ∧ 행위자(e,y) ∧ 대상(e,k)",
+   "tgt": "자료 제공 요청",
+   "tgt_class": "act",
+   "obj": "실태조사",
+   "obj_class": "proceeding",
+   "exempt": "사유없음(y)",
+   "note": "자료 제공을 요청 받은 자; 특별한 사유 없으면 협조",
+   "id": "A5_2.N3",
+   "src": "L011418.A5_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "실태조사(k) ∧ 아동종합실태조사(k)",
+   "act": "∃ e. 실태조사병행(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "아동종합실태조사",
+   "tgt_class": "proceeding",
+   "obj": "실태조사",
+   "obj_class": "proceeding",
+   "note": "아동복지법 제11조 아동종합실태조사와 함께 실시 가능",
+   "id": "A5_2.N4",
+   "src": "L011418.A5_2.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

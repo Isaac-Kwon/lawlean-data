@@ -1,0 +1,2634 @@
+{
+ "law": "L010954",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "운영평가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A21.P1",
+   "gloss": "x 는 국립중앙의료원에 대한 운영평가"
+  },
+  {
+   "name": "운영평가실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A21.P1",
+   "gloss": "e 는 보건복지부장관 x 가 대상 y 에 대해 운영평가를 실시하는 사건"
+  },
+  {
+   "name": "필요조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A21.P1",
+   "gloss": "x 는 운영평가 결과에 따라 필요한 조치"
+  },
+  {
+   "name": "운영평가기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A21.P2",
+   "gloss": "x 는 제1항에 따른 운영평가의 기준"
+  },
+  {
+   "name": "운영평가기준항목",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A21.P2",
+   "gloss": "c 는 운영평가기준 x 에 포함되는 항목(경영상태, 공공보건의료사업 성과, 고객서비스 등)"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A21.P1",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "국립중앙의료원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A21.P1",
+   "gloss": "x 는 국립중앙의료원"
+  },
+  {
+   "name": "세부기준절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010954.A21.P3",
+   "instrument": "보건복지부령",
+   "what": "운영평가의 세부기준과 절차 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A9",
+   "gloss": "x 는 국립중앙의료원의 임원"
+  },
+  {
+   "name": "결격사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A9",
+   "gloss": "x 는 임원이 될 수 없는 사유에 해당하는 자"
+  },
+  {
+   "name": "대한민국국민아님",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010954.A9.I1",
+   "params": [
+    "x"
+   ],
+   "def": "¬ 국민(x)",
+   "gloss": "x 는 대한민국 국민이 아닌 자"
+  },
+  {
+   "name": "국가공무원법결격",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010954.A9.I2",
+   "see": "L001719.A33",
+   "gloss": "x 는 「국가공무원법」제33조 각 호의 어느 하나에 해당하는 자"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "교육공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A13.P1",
+   "gloss": "x 는 교육공무원"
+  },
+  {
+   "name": "근무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A13.P1",
+   "gloss": "x 가 대학 y 에 근무한다"
+  },
+  {
+   "name": "대학",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000899.A2.I1",
+   "gloss": "x 는 고등교육법에 따른 대학"
+  },
+  {
+   "name": "사업수행필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A13.P1",
+   "gloss": "x 가 사업 k 를 수행하기 위하여 필요한 경우이다"
+  },
+  {
+   "name": "소속대학",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A13.P1",
+   "gloss": "대학 y 가 x 의 소속 대학이다"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A13.P1",
+   "gloss": "총장·학장 y 가 x 에게 겸직을 허가한다"
+  },
+  {
+   "name": "겸직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A13.P1",
+   "gloss": "x 가 국립중앙의료원 업무 y 를 겸한다"
+  },
+  {
+   "name": "진료업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A13.P1",
+   "gloss": "x 는 국립중앙의료원의 교육·연구·진료업무"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010954.A5",
+   "gloss": "x 는 국립중앙의료원이 행하는 사업"
+  },
+  {
+   "name": "겸직규정사항",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "겸직의 직무·보수 및 그 밖에 필요한 사항",
+   "src": "L010954.A13.P2",
+   "gloss": "x 를 y 에 관하여 대통령령으로 정한다"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A18.P1",
+   "gloss": "x 는 사업계획서"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A18.P1",
+   "gloss": "x 는 예산서"
+  },
+  {
+   "name": "사업연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A18.P1",
+   "gloss": "x 는 사업연도"
+  },
+  {
+   "name": "사업연도개시전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A18.P1",
+   "gloss": "사건 a 가 사업연도 p 의 개시 이전에 이루어짐"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A18.P1",
+   "gloss": "사건 e 는 제출 행위"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A18.P1",
+   "gloss": "사건 e 는 작성 행위"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A18.P1",
+   "gloss": "사건 e 는 승인 행위"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A18.P2",
+   "gloss": "사건 e 는 사업계획서·예산서 내용의 변경"
+  },
+  {
+   "name": "중요내용",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010954.A18.P2",
+   "instrument": "대통령령",
+   "what": "사업계획서와 예산서의 중요 내용"
+  },
+  {
+   "name": "변경사유명시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A18.P2",
+   "gloss": "사건 e 의 제출물이 변경할 내용과 사유를 명시함"
+  },
+  {
+   "name": "사업계획서제출물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A18.P2",
+   "gloss": "x 는 변경 내용과 사유를 명시한 사업계획서와 예산서"
+  },
+  {
+   "name": "미리",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010954.A18.P2",
+   "phrase": "미리"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A19",
+   "gloss": "x 는 매 사업연도의 수입·지출 결산서"
+  },
+  {
+   "name": "결산서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A19",
+   "gloss": "사건 e 에서 개체 x 가 결산서 y 를 작성한다"
+  },
+  {
+   "name": "회계감사받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A19",
+   "gloss": "사건 e 에서 x 가 회계법인의 회계감사를 받는다"
+  },
+  {
+   "name": "회계법인",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001592.A23",
+   "gloss": "공인회계사법 제23조에 따른 회계법인"
+  },
+  {
+   "name": "심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A19",
+   "gloss": "이사회가 결산서를 심의·의결한다"
+  },
+  {
+   "name": "사업연도종료후2월이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010954.A19",
+   "phrase": "다음 회계연도 개시 후 2개월 이내",
+   "gloss": "사건 a 에서 e 가 다음 회계연도 개시 후 2개월 이내에 이루어진다"
+  },
+  {
+   "name": "결산서방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010954.A19",
+   "instrument": "대통령령",
+   "what": "결산서 작성 방법 및 제출 절차"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "설립운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A1",
+   "gloss": "x 는 국립중앙의료원을 설립ㆍ운영하는 행위의 대상"
+  },
+  {
+   "name": "공공의료효율성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A1",
+   "gloss": "x 는 공공의료의 효율성 제고 목표의 대상"
+  },
+  {
+   "name": "공공보건의료기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A1",
+   "gloss": "x 는 수준 높은 공공보건의료기관으로 육성되는 대상"
+  },
+  {
+   "name": "공공의료선도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A1",
+   "gloss": "x 는 공공의료를 선도하게 하는 목적의 대상"
+  },
+  {
+   "name": "국민건강증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A1",
+   "gloss": "x 는 국민건강 증진이라는 궁극 목적의 대상"
+  },
+  {
+   "name": "법인격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A2",
+   "gloss": "x 는 법인격을 가진다 (법인으로 한다)"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A3.P1",
+   "gloss": "x 는 국립중앙의료원으로 성립한다"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "정관포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A4.P1",
+   "gloss": "c 는 법인 x 의 정관에 포함되어야 하는 사항 항목"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I1",
+   "gloss": "x 는 목적 항목"
+  },
+  {
+   "name": "명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I2",
+   "gloss": "x 는 명칭 항목"
+  },
+  {
+   "name": "소재지항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I3",
+   "gloss": "x 는 주된 사무소 및 부속기관의 소재지 항목"
+  },
+  {
+   "name": "사업재정항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I4",
+   "gloss": "x 는 사업 및 재정에 관한 사항"
+  },
+  {
+   "name": "이사회항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I5",
+   "gloss": "x 는 이사회에 관한 사항"
+  },
+  {
+   "name": "기구직원항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I6",
+   "gloss": "x 는 기구와 직원 등에 관한 사항"
+  },
+  {
+   "name": "정관변경항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I7",
+   "gloss": "x 는 정관의 변경에 관한 사항"
+  },
+  {
+   "name": "해산항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I8",
+   "gloss": "x 는 해산에 관한 사항"
+  },
+  {
+   "name": "공고방법항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I9",
+   "gloss": "x 는 공고의 방법에 관한 사항"
+  },
+  {
+   "name": "협약항목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P1.I10",
+   "gloss": "x 는 인력 및 기술 지원을 위한 협약의 체결에 관한 사항"
+  },
+  {
+   "name": "변경인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A4.P2",
+   "gloss": "사건 e 는 정관 변경을 보건복지부장관에게 인가받는 사건"
+  },
+  {
+   "name": "인가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A4.P2",
+   "gloss": "사건 e 는 행정청의 인가"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "사업행함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A5",
+   "gloss": "사건 e 로 국립중앙의료원 x 가 사업 y 를 행함"
+  },
+  {
+   "name": "임상진료지침개발보급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I1",
+   "gloss": "x 는 공공보건의료에 관한 임상진료지침의 개발 및 보급 사업"
+  },
+  {
+   "name": "노인성질환예방관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I2",
+   "gloss": "x 는 노인성질환의 예방 및 관리 사업"
+  },
+  {
+   "name": "특정질병관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I3",
+   "gloss": "x 는 희귀난치질환 등 국가가 특별히 관리할 필요가 있다고 인정되는 질병에 대한 관리 사업"
+  },
+  {
+   "name": "환자진료예방관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I4",
+   "gloss": "x 는 감염병·비감염병 또는 재난으로 인한 환자의 진료 등의 예방과 관리 사업"
+  },
+  {
+   "name": "보건의료협력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I5",
+   "gloss": "x 는 남북의 보건의료 협력과 국제 보건의료 관련 국내외 협력 사업"
+  },
+  {
+   "name": "기술지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I6",
+   "gloss": "x 는 민간 및 공공보건의료기관에 대한 기술 지원 사업"
+  },
+  {
+   "name": "의학한의학연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I7",
+   "gloss": "x 는 진료 및 의학계, 한방진료 및 한의학계 관련 연구 사업"
+  },
+  {
+   "name": "수련훈련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I8",
+   "gloss": "x 는 전공의의 수련 및 의료인력의 훈련 사업"
+  },
+  {
+   "name": "응급의료사업지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I10",
+   "gloss": "x 는 응급의료에 관한 법률 제25조에 따른 응급의료에 관한 각종 사업의 지원"
+  },
+  {
+   "name": "고위험임산부지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I11",
+   "gloss": "x 는 모자보건법 제10조의6에 따른 고위험 임산부 및 미숙아등의 의료지원에 필요한 각종 사업의 지원"
+  },
+  {
+   "name": "공공보건의료업무지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I12",
+   "gloss": "x 는 공공보건의료에 관한 법률 제21조에 따른 공공보건의료에 관한 각종 업무의 지원"
+  },
+  {
+   "name": "위탁사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A5.I13",
+   "gloss": "x 는 공공보건의료에 관하여 보건복지부장관이 위탁하는 사업"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "x 의 임기 y"
+  },
+  {
+   "name": "원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "국립중앙의료원장"
+  },
+  {
+   "name": "이사직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "이사"
+  },
+  {
+   "name": "감사직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "감사"
+  },
+  {
+   "name": "연임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "x 가 임기 y 를 연임함"
+  },
+  {
+   "name": "궐위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "사건 e 로 x 가 임기 중 궐위됨"
+  },
+  {
+   "name": "새선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "사건 e 로 y 가 x 의 후임으로 새로 선임됨"
+  },
+  {
+   "name": "임기개시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "사건 e 로 y 의 임기가 새로 개시됨"
+  },
+  {
+   "name": "1회한정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A8",
+   "gloss": "연임 횟수가 1회로 한정됨"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P1",
+   "gloss": "x 는 법인 y 를 대표한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P1",
+   "gloss": "x 는 업무 y 를 총괄한다"
+  },
+  {
+   "name": "지휘감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P1",
+   "gloss": "x 는 직원 y 를 지휘·감독한다"
+  },
+  {
+   "name": "임기중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A10.P2",
+   "gloss": "사건 e 가 원장 임기 중에 있다"
+  },
+  {
+   "name": "본인의사반대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P2",
+   "gloss": "x 를 y 의 본인 의사에 반하여 해임하는 것"
+  },
+  {
+   "name": "해임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P2",
+   "gloss": "x 를 y 직에서 해임한다"
+  },
+  {
+   "name": "해임사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P2",
+   "gloss": "사건 k 가 원장 x 에 대한 해임 사유 (각 호 중 하나) 에 해당한다"
+  },
+  {
+   "name": "해임건의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P3",
+   "gloss": "의결 e 를 거쳐 원장 x 의 해임건의가 있었다"
+  },
+  {
+   "name": "이사정수찬성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P3",
+   "gloss": "의결 e 가 이사정수의 3분의 2 이상 찬성에 의한 의결이다"
+  },
+  {
+   "name": "직무대행",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010954.A10.P4",
+   "gloss": "x 가 사유 k 로 직무를 수행할 수 없을 때 y 가 원장 직무를 대행한다"
+  },
+  {
+   "name": "정관정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010954.A10.P4",
+   "instrument": "정관",
+   "what": "대행 이사 지정"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P2.I1",
+   "gloss": "x 가 법·명령·정관을 위반한 사실 k"
+  },
+  {
+   "name": "회계부정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A10.P2.I2",
+   "gloss": "사건 k 는 회계부정이다"
+  },
+  {
+   "name": "고의중대과실운영지장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P2.I2",
+   "gloss": "사건 k 가 고의 또는 중대한 과실로 원장 x 의 운영에 지장을 초래한 사실이다"
+  },
+  {
+   "name": "심신장애직무곤란",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P2.I3",
+   "gloss": "x 의 심신상 장애로 직무수행이 심히 곤란하거나 불가능하게 된 상태 k"
+  },
+  {
+   "name": "운영평가부진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A10.P2.I4",
+   "gloss": "x 에 대한 제21조제1항 운영평가 결과 k 가 실적 부진이다"
+  },
+  {
+   "name": "중대과실",
+   "arity": 1,
+   "kind": "ext",
+   "see": "형법 중과실 개념, 본 조문 직접 정의 없음"
+  },
+  {
+   "name": "종합감사보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A12",
+   "gloss": "x 는 매년 작성·제출되어야 하는 종합감사보고서"
+  },
+  {
+   "name": "매년",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A12",
+   "gloss": "사건 e 가 연도 단위 주기 안에서 일어남 (기간 기준 불확정)"
+  },
+  {
+   "name": "국립중앙의료원이사회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A12",
+   "gloss": "x 는 국립중앙의료원의 이사회"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A14",
+   "gloss": "x 가 재원 c 로 운영한다"
+  },
+  {
+   "name": "수입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A14",
+   "gloss": "c 는 수입금이다 (수익금·출연금·기부금·그 밖의 수입금)"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P1",
+   "gloss": "x 가 사업 y 를 수행함 (제5조 사업)"
+  },
+  {
+   "name": "전대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P1",
+   "gloss": "x 가 국유재산 y 를 전대함 (제16조 허가를 받은 국유재산)"
+  },
+  {
+   "name": "허가받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P1",
+   "gloss": "x 가 국유재산 y 에 대해 제16조에 따라 대부 또는 사용·수익 허가를 받음"
+  },
+  {
+   "name": "목적사업지장",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010954.A16_2.P1",
+   "phrase": "목적 사업에 지장을 주지 아니하는 범위",
+   "gloss": "전대가 목적 사업에 지장을 주지 않음"
+  },
+  {
+   "name": "승인기관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P2",
+   "gloss": "y 가 승인을 하는 보건복지부장관"
+  },
+  {
+   "name": "전대사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P2",
+   "gloss": "사건 y 가 제1항 전대 또는 승인받은 사항의 변경"
+  },
+  {
+   "name": "전대받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P3",
+   "gloss": "x 가 국유재산 y 를 제1항에 따라 전대받음"
+  },
+  {
+   "name": "대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P3",
+   "gloss": "x 가 재산 y 를 다른 자에게 대부함"
+  },
+  {
+   "name": "사용수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P3",
+   "gloss": "x 가 재산 y 를 다른 자에게 사용·수익하게 함"
+  },
+  {
+   "name": "축조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A16_2.P4",
+   "gloss": "x 가 재산 y 에 건물 또는 영구시설물을 축조함"
+  },
+  {
+   "name": "기부조건시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A16_2.P4",
+   "gloss": "x 는 행정목적 또는 원 업무수행에 필요하다고 인정되고 국가에 기부할 것을 조건으로 하는 시설물"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A17",
+   "gloss": "x 는 정부의 회계연도"
+  },
+  {
+   "name": "회계연도준거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A17",
+   "gloss": "사업연도 x 는 회계연도 y 에 따른다"
+  },
+  {
+   "name": "협력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A20.P1",
+   "gloss": "x 가 y 와 협력한다"
+  },
+  {
+   "name": "업무추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A20.P1",
+   "gloss": "x 가 업무 y 를 추진할 수 있다(권한)"
+  },
+  {
+   "name": "협약체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A20.P2",
+   "gloss": "x 가 y 와 협약을 체결할 수 있다(권한)"
+  },
+  {
+   "name": "임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A23",
+   "gloss": "x 는 국립중앙의료원의 임직원이거나 그 직에 있던 자이다"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A23",
+   "gloss": "i 는 직무상 알게 된 비밀이다"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A23",
+   "gloss": "x 가 직무상 i 를 알게 되었다"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A23",
+   "gloss": "사건 e 에서 x 가 비밀 i 를 누설하였다"
+  },
+  {
+   "name": "도용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A23",
+   "gloss": "사건 e 에서 x 가 비밀 i 를 도용하였다"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A24",
+   "gloss": "x 규정을 y 에 대해 준용한다 (민법 재단법인 규정을 이 법에 맞게 적용)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "보고명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A25",
+   "gloss": "e 는 사업에 관한 보고를 명하는 사건, c 는 그 명령 대상 개체"
+  },
+  {
+   "name": "사업재산검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A25",
+   "gloss": "e 는 국립중앙의료원의 사업 또는 재산상황을 검사하는 사건, c 는 검사 대상"
+  },
+  {
+   "name": "감독조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A25",
+   "gloss": "e 는 정관·규정 변경 등 감독상 필요한 처분을 명하는 사건, c 는 처분 내용"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "형법129to132적용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A25_2",
+   "gloss": "형법 제129조부터 제132조까지의 규정이 적용되는 대상 (이 조문의 적용 범위)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "징역형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A26",
+   "gloss": "x 에게 3년 이하의 징역을 과한다"
+  },
+  {
+   "name": "벌금형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A26",
+   "gloss": "x 에게 3천만원 이하의 벌금을 과한다"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A15.P1",
+   "gloss": "x 는 국립중앙의료원의 사업과 운영에 드는 경비"
+  },
+  {
+   "name": "출연보조",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010954.A15.P1",
+   "gloss": "사건 e: 주체 x 가 대상 y 를 출연 또는 보조할 수 있다 (재량)"
+  },
+  {
+   "name": "출연금예산요구서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A15.P2",
+   "gloss": "x 는 다음 연도의 출연금예산요구서"
+  },
+  {
+   "name": "제출기한",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010954.A15.P2",
+   "phrase": "매 사업연도의 4월 말까지"
+  },
+  {
+   "name": "제출방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010954.A15.P2",
+   "instrument": "대통령령",
+   "what": "출연금예산요구서 제출 방식"
+  },
+  {
+   "name": "출연",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010954.A15.P3",
+   "gloss": "사건 e: 개인·법인 또는 단체 x 가 국립중앙의료원 y 에 금전 또는 재산을 출연할 수 있다"
+  },
+  {
+   "name": "단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A15.P3",
+   "gloss": "x 는 단체"
+  },
+  {
+   "name": "지원목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A15.P3",
+   "gloss": "사건 e 가 국립중앙의료원 사업을 지원하기 위하여 행해짐"
+  },
+  {
+   "name": "국민건강증진기금",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010954.A15.P1",
+   "see": "L000223"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001598",
+   "see": "L001598.A2.I1",
+   "gloss": "x 는 국가의 부담, 기부채납이나 법령 또는 조약에 따라 국가 소유로 된 재산 (국유재산법 제2조)"
+  },
+  {
+   "name": "무상대부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010954",
+   "gloss": "행위 e 에서 국가 x 가 국유재산 i 를 국립중앙의료원 y 에게 무상으로 대부한다"
+  },
+  {
+   "name": "사용수익허용",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010954",
+   "gloss": "행위 e 에서 국가 x 가 국유재산 i 를 국립중앙의료원 y 에게 사용·수익하게 한다"
+  },
+  {
+   "name": "설립운영필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010954",
+   "phrase": "설립ㆍ운영에 필요하면",
+   "gloss": "x 의 설립·운영에 필요하다 (필요성 판단은 불확정)"
+  },
+  {
+   "name": "국유재산법특칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954",
+   "gloss": "x 는 국유재산법 규정에도 불구하고 적용되는 특칙 (overrides 관계)"
+  },
+  {
+   "name": "무상대부절차규정",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010954",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 국유재산의 무상 대부, 사용·수익에 관하여 필요한 사항"
+  },
+  {
+   "name": "예산결산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A6.P1.I1",
+   "gloss": "x 는 예산 및 결산 사항"
+  },
+  {
+   "name": "정관변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A6.P1.I3",
+   "gloss": "x 는 정관의 변경 사항"
+  },
+  {
+   "name": "기부금운용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A6.P1.I4",
+   "gloss": "x 는 기부금의 관리·운용 및 사용에 관한 사항"
+  },
+  {
+   "name": "이사회권한사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A6.P1.I5",
+   "gloss": "x 가 법 또는 정관에 이사회의 권한으로 규정된 사항 (y 는 해당 법령)"
+  },
+  {
+   "name": "이사회구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A6.P2",
+   "gloss": "x 는 이사회 y 의 구성원(원장 또는 이사)"
+  },
+  {
+   "name": "소집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A6.P3",
+   "gloss": "사건 e 로 x 가 이사회 y 를 소집"
+  },
+  {
+   "name": "의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A6.P3",
+   "gloss": "x 가 이사회 y 의 의장"
+  },
+  {
+   "name": "재적위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A6.P4",
+   "gloss": "x 는 이사회 재적위원"
+  },
+  {
+   "name": "출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A6.P4",
+   "gloss": "x 가 회의 y 에 출석"
+  },
+  {
+   "name": "개의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A6.P4",
+   "gloss": "사건 e 로 이사회 x 가 개의"
+  },
+  {
+   "name": "의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A6.P4",
+   "gloss": "사건 e 로 이사회 x 가 안건 y 를 의결"
+  },
+  {
+   "name": "발언",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A6.P5",
+   "gloss": "사건 e 로 x 가 이사회에서 발언"
+  },
+  {
+   "name": "비상근",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A7.P2",
+   "gloss": "x 는 비상근으로 하는 임원"
+  },
+  {
+   "name": "외부인사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A7.P3",
+   "gloss": "x 는 공공보건의료 지식·경험 또는 병원경영 전문성을 가진 외부인사"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A7.P3",
+   "gloss": "y 가 x 에 포함되어 있다"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A7.P4",
+   "gloss": "사건 e 에서 x 가 y 를 임명함"
+  },
+  {
+   "name": "업무수행필요요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A22.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 업무 수행을 위한 공무원 파견을 요청한다"
+  },
+  {
+   "name": "파견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A22.P2",
+   "gloss": "사건 e 에서 x 가 소속 공무원을 파견한다"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A22.P1",
+   "gloss": "x 는 관계 행정기관의 장"
+  },
+  {
+   "name": "요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A22.P2",
+   "gloss": "x 가 사건 e 의 요청을 받는다"
+  },
+  {
+   "name": "부속병원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010954.A11.P1",
+   "gloss": "x 는 국립중앙의료원의 부속병원"
+  },
+  {
+   "name": "기구직원설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A11.P1",
+   "gloss": "사건 e 로 국립중앙의료원 x 가 부속병원·기구·직원을 둔다"
+  },
+  {
+   "name": "임면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010954.A11.P2",
+   "gloss": "사건 e 로 원장 x 가 직원 y 를 임면한다"
+  },
+  {
+   "name": "직원임면방식",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "정관",
+   "what": "직원 임면의 방법 (정관으로 정하는 바에 따라)",
+   "src": "L010954.A11.P2"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "운영평가(y) ∧ 운영평가실시(e,x) ∧ 대상(e,y)",
+   "act": "∃ a. 필요조치(a) ∧ 행위자(a,x) ∧ 대상(a,y)",
+   "tgt": "필요한 조치",
+   "tgt_class": "measure",
+   "obj": "운영평가",
+   "obj_class": "measure",
+   "note": "조치의 내용은 원문에 없음; 결과에 따른 조건은 암묵",
+   "id": "A21.N2",
+   "src": "L010954.A21.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "운영평가기준(x)",
+   "cond": "⊤",
+   "act": "∀ c. 운영평가기준항목(c,x) → 포함(c)",
+   "tgt": "운영평가기준 항목",
+   "tgt_class": "rule",
+   "obj": "운영평가기준",
+   "obj_class": "rule",
+   "note": "포함 술어는 열거 항목 포함을 선언하는 것으로 다룸",
+   "id": "A21.N3",
+   "src": "L010954.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "결격사유(x)",
+   "act": "임원(x)",
+   "tgt": "임원 지위",
+   "tgt_class": "right",
+   "obj": "국립중앙의료원 임원",
+   "obj_class": "body",
+   "note": "결격사유 항목 I1·I2 로 cond 를 분해",
+   "id": "A9.N1",
+   "src": "L010954.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "교육공무원(x) ∧ 근무(x,y) ∧ 대학(y) ∧ 소속대학(y,x)",
+   "cond": "사업(k) ∧ 사업수행필요(x,k)",
+   "act": "∃ e. 허가(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,x) ∧ 내용(e,겸직)",
+   "tgt": "겸직 허가",
+   "tgt_class": "proceeding",
+   "obj": "교육공무원의 겸직",
+   "obj_class": "right",
+   "note": "허가 받은 뒤 진료업무를 겸할 수 있다는 허용 규범으로 정리",
+   "id": "A13.N1",
+   "src": "L010954.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "e"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "사업연도(p) ∧ 사업연도개시전(e,p)",
+   "act": "∃ d s. 사업계획서(d) ∧ 예산서(s) ∧ 작성(e,x) ∧ 제출(e,x) ∧ 대상(e,d) ∧ 대상(e,s) ∧ ∃ f. 보건복지부장관(f) ∧ 승인(e,f)",
+   "tgt": "사업계획서와 예산서",
+   "tgt_class": "record",
+   "obj": "사업계획서",
+   "obj_class": "record",
+   "note": "대통령령으로 정하는 바에 따른 방식은 위임 대상(delegated)이므로 act 에서 생략; 승인 주체는 보건복지부장관",
+   "id": "A18.N1",
+   "src": "L010954.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "s",
+    "e"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "사업계획서제출물(d) ∧ 예산서제출물(s) ∧ 중요내용(d) ∧ 변경(e,d) ∧ 변경사유명시(e,d)",
+   "act": "∃ f. 보건복지부장관(f) ∧ 승인(e,f) ∧ 미리(e,e)",
+   "tgt": "변경 내용과 사유",
+   "tgt_class": "record",
+   "obj": "사업계획서",
+   "obj_class": "record",
+   "note": "제1항 사업계획서·예산서를 전제로 함; 미리 는 변경 이전 시점 의미의 불확정 개념",
+   "id": "A18.N2",
+   "src": "L010954.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "d",
+    "g",
+    "a"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "결산서(y) ∧ 결산서방식(y) ∧ 매사업연도(y)",
+   "act": "∃ e1 e2 e3. 결산서작성(e1,y) ∧ 행위자(e1,x) ∧ 대상(e1,y) ∧ 회계감사받다(e2,y) ∧ 행위자(e2,x) ∧ 상대방(e2,회계법인) ∧ 심의의결(e3,y) ∧ 행위자(e3,이사회) ∧ 대상(e3,y) ∧ ∃ e4. 제출(e4) ∧ 행위자(e4,x) ∧ 상대방(e4,보건복지부장관) ∧ 대상(e4,y) ∧ 사업연도종료후2월이내(a,e4)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "절차 단계(작성→회계감사→이사회 심의·의결→제출)를 한 규범에 묶음. 회계감사 주체·이사회 의결의 세부는 원문 외 결속임",
+   "id": "A19.N1",
+   "src": "L010954.A19"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x) ∧ 설립운영(x) ∧ 공공의료효율성(x) ∧ 공공보건의료기관(x) ∧ 공공의료선도(x) ∧ 국민건강증진(x)",
+   "tgt": "국립중앙의료원 설립ㆍ운영 목적",
+   "tgt_class": "act",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "목적 조항으로 규범 효력 없는 선언",
+   "id": "A1.N1",
+   "src": "L010954.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "법인격(x)",
+   "tgt": "법인으로",
+   "tgt_class": "rule",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "법인 지위의 부여 선언. 법인 자체의 일반 효과는 민법 제31조 법인 규정 (L001706.A31) 에 따른다.",
+   "id": "A2.N1",
+   "src": "L010954.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "∃ e. 설립등기(e) ∧ 행위자(e,x)",
+   "act": "성립(x)",
+   "tgt": "국립중앙의료원",
+   "tgt_class": "body",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "설립등기를 함으로써 성립하는 구성적 효과; 주된 사무소 소재지라는 장소 조건은 기록만 함",
+   "id": "A3.N1",
+   "src": "L010954.A3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 목적(c)",
+   "tgt": "목적",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N1",
+   "src": "L010954.A4.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 명칭(c)",
+   "tgt": "명칭",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N2",
+   "src": "L010954.A4.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 소재지항목(c)",
+   "tgt": "주된 사무소 및 부속기관의 소재지",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N3",
+   "src": "L010954.A4.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 사업재정항목(c)",
+   "tgt": "사업 및 재정에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N4",
+   "src": "L010954.A4.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 이사회항목(c)",
+   "tgt": "이사회에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N5",
+   "src": "L010954.A4.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 기구직원항목(c)",
+   "tgt": "기구와 직원 등에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N6",
+   "src": "L010954.A4.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 정관변경항목(c)",
+   "tgt": "정관의 변경에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N7",
+   "src": "L010954.A4.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 해산항목(c)",
+   "tgt": "해산에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N8",
+   "src": "L010954.A4.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 공고방법항목(c)",
+   "tgt": "공고의 방법에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N9",
+   "src": "L010954.A4.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 정관포함사항(c,x) ∧ 협약항목(c)",
+   "tgt": "인력 및 기술 지원을 위한 협약의 체결에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "정관",
+   "obj_class": "record",
+   "id": "A4.N10",
+   "src": "L010954.A4.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "∃ c. 정관변경(c) ∧ 행위자(c,x)",
+   "act": "∃ b. 보건복지부장관(b) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 인가(e) ∧ 변경인가(e,c)",
+   "tgt": "정관 변경",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "'변경하려면 인가를 받아야 한다'는 조건부 의무 형식; 인가는 변경의 선행 요건",
+   "id": "A4.N11",
+   "src": "L010954.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 사업행함(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 사업(y)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "각 호 열거 사업 전체가 행함의 내용이므로 호별 술어 선언은 vocab 에 둠",
+   "id": "A5.N1",
+   "src": "L010954.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "원장(x)",
+   "cond": "임기(x,t) ∧ 기간(t,3년)",
+   "act": "연임(x,t) ∧ 단위(t,1년)",
+   "tgt": "원장의 임기",
+   "tgt_class": "right",
+   "obj": "임기",
+   "obj_class": "right",
+   "note": "3년 임기, 1년 단위 연임 허용",
+   "id": "A8.N1",
+   "src": "L010954.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "이사직(x)",
+   "cond": "임기(x,t) ∧ 기간(t,2년)",
+   "act": "연임(x,t) ∧ 단위(t,1년)",
+   "tgt": "이사의 임기",
+   "tgt_class": "right",
+   "obj": "임기",
+   "obj_class": "right",
+   "note": "2년 임기, 1년 단위 연임 허용",
+   "id": "A8.N2",
+   "src": "L010954.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "감사직(x)",
+   "cond": "임기(x,t) ∧ 기간(t,2년)",
+   "act": "연임(x,t) ∧ 연임횟수(t,1회한정)",
+   "tgt": "감사의 임기",
+   "tgt_class": "right",
+   "obj": "임기",
+   "obj_class": "right",
+   "note": "2년 임기, 1회에 한하여 연임 허용",
+   "id": "A8.N3",
+   "src": "L010954.A8.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "x",
+    "y"
+   ],
+   "subject": "원장(x) ∨ 이사직(x)",
+   "cond": "궐위(e,x) ∧ 임기(x,t)",
+   "act": "∃ z. 새선임(e,z) ∧ 임기개시(e,z)",
+   "tgt": "새로 선임되는 원장과 이사의 임기",
+   "tgt_class": "right",
+   "obj": "임기",
+   "obj_class": "right",
+   "note": "궐위 시 후임 임기는 새로 개시됨",
+   "id": "A8.N4",
+   "src": "L010954.A8.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "대표(x,국립중앙의료원) ∧ ∀ y. 업무(y) ∧ 소속(y,국립중앙의료원) → 총괄(x,y)",
+   "tgt": "국립중앙의료원",
+   "tgt_class": "body",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "대표와 총괄 중 대표가 주된 행위; 병렬 슬롯 N1·N2 로 나뉨",
+   "id": "A10.N1",
+   "src": "L010954.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "∀ y. 직원(y) ∧ 소속(y,국립중앙의료원) → 지휘감독(x,y)",
+   "tgt": "소속 직원",
+   "tgt_class": "person",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "N1 의 병렬 절",
+   "id": "A10.N2",
+   "src": "L010954.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "원장(x)",
+   "cond": "임기중(x) ∧ ¬(∃ k. 해임사유(x,k))",
+   "act": "¬해임(x,x)",
+   "tgt": "원장 직위",
+   "tgt_class": "right",
+   "obj": "원장",
+   "obj_class": "body",
+   "exempt": "∃ k. 해임사유(x,k)",
+   "note": "원문은 '본인의사에 반하여 해임되지 아니한다' — 해임 금지 원칙, 예외는 각 호 사유",
+   "id": "A10.N3",
+   "src": "L010954.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "∃ k. 해임사유(x,k)",
+   "act": "∃ e. 의결(e) ∧ 이사정수찬성(e) ∧ 해임건의(e,x)",
+   "tgt": "해임건의",
+   "tgt_class": "proceeding",
+   "obj": "원장 해임",
+   "obj_class": "measure",
+   "note": "제2항 각 호 사유 존재 시 이사정수 3분의 2 이상 찬성 의결을 거쳐 해임건의가 있어야 함",
+   "id": "A10.N4",
+   "src": "L010954.A10.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "원장(x)",
+   "cond": "∃ k. 부득이사유(k) ∧ 직무수행불가(x,k)",
+   "act": "∃ y. 이사(y) ∧ 정관정함(y) ∧ 직무대행(x,k,y)",
+   "tgt": "원장 직무",
+   "tgt_class": "act",
+   "obj": "원장 직무",
+   "obj_class": "act",
+   "note": "정관으로 정하는 자 — 정관정함 은 위임 술어",
+   "id": "A10.N5",
+   "src": "L010954.A10.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "감사(x)",
+   "cond": "종합감사보고서(d) ∧ 매년(e,d)",
+   "act": "∃ e1 e2. 작성(e1) ∧ 행위자(e1,x) ∧ 대상(e1,d) ∧ 제출(e2) ∧ 행위자(e2,x) ∧ 대상(e2,d) ∧ ∃ g. 보건복지부장관(g) ∧ 상대방(e2,g) ∧ ∃ b. 국립중앙의료원이사회(b) ∧ 상대방(e2,b)",
+   "tgt": "종합감사보고서",
+   "tgt_class": "record",
+   "obj": "종합감사보고서",
+   "obj_class": "record",
+   "note": "작성과 제출을 한 조문 안의 두 사건으로 분해; 제출 대상 기관은 두 곳",
+   "id": "A12.N1",
+   "src": "L010954.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 수입금(c) ∧ 운영(x,c)",
+   "tgt": "운영 재원",
+   "tgt_class": "record",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "재원 구성 선언(제5조 사업 수익금, 제15조 출연금, 기부금, 그 밖의 수입금)",
+   "id": "A14.N1",
+   "src": "L010954.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "사업수행(x,y) ∧ 허가받음(x,y) ∧ 필요(x)",
+   "act": "전대(x,y) ∧ 목적사업지장(x,y)",
+   "tgt": "국유재산",
+   "tgt_class": "right",
+   "obj": "국유재산",
+   "obj_class": "rule",
+   "note": "효율적 수행 필요성은 불확정 개념 필요(x) 로 처리",
+   "id": "A16_2.N1",
+   "src": "L010954.A16_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "전대사항(e,y) ∧ 행위자(e,x)",
+   "act": "∃ b. 보건복지부장관(b) ∧ 승인(x,b) ∧ 승인기관(b,e)",
+   "tgt": "승인",
+   "tgt_class": "measure",
+   "obj": "전대",
+   "obj_class": "act",
+   "note": "미리(사전) 승인; 시간 불확정 미리는 act 에 포함하지 않음",
+   "id": "A16_2.N2",
+   "src": "L010954.A16_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "변경(x,e)",
+   "act": "⊤",
+   "tgt": "승인사항 변경",
+   "tgt_class": "act",
+   "obj": "승인",
+   "obj_class": "proceeding",
+   "note": "승인 요건을 변경 경우에도 동일 적용 (선언 성격)",
+   "id": "A16_2.N3",
+   "src": "L010954.A16_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "전대받은자(x)",
+   "cond": "전대받음(x,y)",
+   "act": "¬ ∃ z. 대부(x,y) ∧ 상대방(e,z)",
+   "tgt": "재산",
+   "tgt_class": "right",
+   "obj": "국유재산",
+   "obj_class": "rule",
+   "note": "대부 행위의 상대방 자 z",
+   "id": "A16_2.N4",
+   "src": "L010954.A16_2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "전대받은자(x)",
+   "cond": "전대받음(x,y)",
+   "act": "¬ 축조(x,y)",
+   "tgt": "건물 또는 영구시설물",
+   "tgt_class": "measure",
+   "obj": "국유재산",
+   "obj_class": "rule",
+   "exempt": "기부조건시설(y)",
+   "note": "단서: 보건복지부장관이 필요하다고 인정하고 국가 기부를 조건으로 하는 경우 예외",
+   "id": "A16_2.N5",
+   "src": "L010954.A16_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사업연도(x)",
+   "cond": "정부(z) ∧ 회계연도(y) ∧ 소속(y,z)",
+   "act": "회계연도준거(x,y)",
+   "tgt": "회계연도",
+   "tgt_class": "rule",
+   "obj": "사업연도",
+   "obj_class": "rule",
+   "id": "A17.N1",
+   "src": "L010954.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "w"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "기관(y) ∧ 협력(x,y) ∧ 업무(w)",
+   "act": "업무추진(x,w)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "원문은 협력 후 업무 추진을 허용하는 형태; 협력 자체도 수반됨",
+   "id": "A20.N1",
+   "src": "L010954.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "원장(x)",
+   "cond": "사업수행(국립중앙의료원,k) ∧ 필요(x,사업수행) ∧ 기관(y)",
+   "act": "협약체결(x,y)",
+   "tgt": "협약",
+   "tgt_class": "act",
+   "obj": "협약",
+   "obj_class": "act",
+   "note": "제5조 사업 수행 필요시 협약 체결 허용; 조건 '필요'는 불확정 개념",
+   "id": "A20.N2",
+   "src": "L010954.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "임직원(x)",
+   "cond": "비밀(i) ∧ 직무상알게됨(x,i)",
+   "act": "누설(e,i) ∧ 행위자(e,x)",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "note": "슬롯 N1 은 누설과 도용 두 금지를 하나의 조항으로 묶은 것. 도용은 아래 N2 로 쪼개지 않고 alt 로 기록한다.",
+   "id": "A23.N1",
+   "src": "L010954.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "⊤",
+   "act": "(∃ e c. 보고명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 국립중앙의료원(y)) ∨ (∃ e c. 사업재산검사(e) ∧ 행위자(e,x) ∧ 내용(e,c)) ∨ (∃ e c. 감독조치(e) ∧ 행위자(e,x) ∧ 내용(e,c))",
+   "tgt": "국립중앙의료원 사업·재산 감독 조치",
+   "tgt_class": "measure",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "감독상 필요한 조치를 할 수 있다는 재량 권한. 세 가지 조치는 예시로 나열된 것이며, 위 식은 그 중 어느 하나를 택할 수 있음을 선언적으로 나타낸 것이다.",
+   "id": "A25.N1",
+   "src": "L010954.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가(x)",
+   "cond": "경비(y) ∧ 국립중앙의료원(y)",
+   "act": "∃ e. 출연보조(e,x,y)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "경비",
+   "obj_class": "money",
+   "note": "예산 범위 또는 국민건강증진기금에서 출연·보조; 재량",
+   "id": "A15.N1",
+   "src": "L010954.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "s"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "출연금예산요구서(d) ∧ 다음연도(d)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,s) ∧ 대상(e,d) ∧ 보건복지부장관(s) ∧ 제출기한(e,4월말) ∧ 제출방식(e)",
+   "tgt": "출연금예산요구서",
+   "tgt_class": "record",
+   "obj": "출연금예산요구서",
+   "obj_class": "record",
+   "note": "제출방식은 대통령령 위임",
+   "id": "A15.N2",
+   "src": "L010954.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "개인(x) ∨ 법인(x) ∨ 단체(x)",
+   "cond": "국립중앙의료원(y) ∧ 사업지원목적(y)",
+   "act": "∃ e. 출연(e,x,y) ∧ 지원목적(e,y)",
+   "tgt": "금전 또는 재산",
+   "tgt_class": "money",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "x 주체는 개인·법인·단체 중 어느 하나(선택적), 각자 독립적으로 출연 가능",
+   "id": "A15.N3",
+   "src": "L010954.A15.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "국유재산(i) ∧ 국립중앙의료원(y) ∧ 설립운영필요(y)",
+   "act": "∃ e. 무상대부(e,x,i,y) ∨ 사용수익허용(e,x,i,y)",
+   "tgt": "국유재산",
+   "tgt_class": "measure",
+   "obj": "국유재산",
+   "obj_class": "measure",
+   "exempt": "∃ b. 국유재산법특칙(b)",
+   "note": "「국유재산법」 규정에 불구하고 적용됨 (overrides L001598). 대부와 사용·수익을 선택적으로 허용",
+   "id": "A16.N1",
+   "src": "L010954.A16.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 이사회(b) ∧ 예산결산(x)",
+   "tgt": "예산 및 결산",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "심의·의결 사항 목록의 한 항목. 이사회 설치 근거(N6 이전 목록)에 대응",
+   "id": "A6.N1",
+   "src": "L010954.A6.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 이사회(b) ∧ 사업계획서(x)",
+   "tgt": "사업계획서",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "심의·의결 사항 목록 항목",
+   "id": "A6.N2",
+   "src": "L010954.A6.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 이사회(b) ∧ 정관변경(x)",
+   "tgt": "정관의 변경",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "심의·의결 사항 목록 항목",
+   "id": "A6.N3",
+   "src": "L010954.A6.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 이사회(b) ∧ 기부금운용(x)",
+   "tgt": "기부금의 관리·운용 및 사용",
+   "tgt_class": "money",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "심의·의결 사항 목록 항목",
+   "id": "A6.N4",
+   "src": "L010954.A6.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 이사회(b) ∧ 이사회권한사항(x,b)",
+   "tgt": "이사회 권한으로 규정된 사항",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "이 법 또는 정관 참조. 목록 마지막 항목",
+   "id": "A6.N5",
+   "src": "L010954.A6.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 이사회(b) ∧ 이사회구성(x,b)",
+   "tgt": "원장과 이사",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "구성 선언. 원장 및 이사는 민법 이사(L001706.A57) 와 구별되는지 문언상 불명확",
+   "id": "A6.N6",
+   "src": "L010954.A6.P2"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "원장(x)",
+   "cond": "이사회(b) ∧ 구성원(x,b)",
+   "act": "소집(e,x,b) ∧ 의장(e,x,b)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "소집권 및 의장직을 한 조문에서 함께 규정",
+   "id": "A6.N7",
+   "src": "L010954.A6.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "b"
+   ],
+   "subject": "이사회(b)",
+   "cond": "∃ m. 재적위원(m) ∧ 출석(m,b)",
+   "act": "개의(e,b) ∧ 의결(e2,b,안건)",
+   "tgt": "안건",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "open_texture_note": "'과반수'는 수치 정의(재적 기준 >50%) 로 해석 가능하나 원문 명시 기준이므로 ot 대신 measure 로 둘 수 있음",
+   "id": "A6.N8",
+   "src": "L010954.A6.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "감사(x)",
+   "cond": "이사회(b)",
+   "act": "출석(e,x,b) ∧ 발언(e2,x)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "감사(민법 L001706.A66 정의 차용 후보). 허용 규범으로 출석 의무 아님",
+   "id": "A6.N9",
+   "src": "L010954.A6.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ w. 원장(w) ∧ 임원(w) ∧ 대상(w,x) ∧ ∃ m. 이사(m) ∧ 임원(m) ∧ 대상(m,x) ∧ ∃ s. 감사(s) ∧ 임원(s) ∧ 대상(s,x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "원장 1명을 포함한 11명 이내의 이사와 감사 1명을 둔다는 구성 규정",
+   "id": "A7.N1",
+   "src": "L010954.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "임원(x)",
+   "cond": "¬ 원장(x)",
+   "act": "비상근(x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L010954.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "∃ b. 이사(b) ∧ 대상(b,x)",
+   "act": "∃ y. 외부인사(y) ∧ 포함(x,y)",
+   "tgt": "이사",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "이사 중 외부인사 2명 포함 — 수량 2명은 술어로 표현",
+   "id": "A7.N3",
+   "src": "L010954.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "정관정함(y)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 원장(y)",
+   "tgt": "원장",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "id": "A7.N4",
+   "src": "L010954.A7.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "∃ b. 이사와감사임명(b) ∧ 대상(b,x)",
+   "act": "정관정함(x)",
+   "tgt": "이사와 감사의 임명",
+   "tgt_class": "act",
+   "obj": "임원",
+   "obj_class": "body",
+   "id": "A7.N5",
+   "src": "L010954.A7.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "업무수행필요(x) ∧ 관계행정기관장(y)",
+   "act": "∃ e. 업무수행필요요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,파견)",
+   "tgt": "공무원 파견 요청",
+   "tgt_class": "act",
+   "obj": "공무원",
+   "obj_class": "body",
+   "note": "보건복지부장관을 거치는 절차는 조건으로 표기하지 않음",
+   "id": "A22.N1",
+   "src": "L010954.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계행정기관장(y)",
+   "cond": "∃ x e0. 업무수행필요요청(e0) ∧ 행위자(e0,x) ∧ 상대방(e0,y)",
+   "act": "∃ e. 파견(e) ∧ 행위자(e,y) ∧ 내용(e,공무원)",
+   "tgt": "소속 공무원",
+   "tgt_class": "body",
+   "obj": "공무원",
+   "obj_class": "body",
+   "note": "제1항 요청을 받은 경우로 cond 에서 결속",
+   "id": "A22.N2",
+   "src": "L010954.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국립중앙의료원(x)",
+   "cond": "⊤",
+   "act": "∃ b. 부속병원(b) ∧ 기구직원설치(e,x) ∧ 대상(e,b)",
+   "tgt": "직원",
+   "tgt_class": "body",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "부속병원과 기구 및 직원을 둔다는 설치 효과",
+   "id": "A11.N1",
+   "src": "L010954.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "직원(y) ∧ 직원임면방식(y)",
+   "act": "∃ e. 임면(e,x) ∧ 대상(e,y)",
+   "tgt": "직원",
+   "tgt_class": "person",
+   "obj": "국립중앙의료원",
+   "obj_class": "body",
+   "note": "임면의 구체적 방법은 정관으로 위임",
+   "id": "A11.N2",
+   "src": "L010954.A11.P2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A26.P1",
+   "src": "L010954.A26",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "∃ a. 위반(x,a) ∧ 비밀누설(a) ∧ 직무상알게됨(a)",
+   "cap": [
+    {
+     "when": "징역형(x)",
+     "won": 36
+    },
+    {
+     "when": "벌금형(x)",
+     "won": 30000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A25_2",
+   "src": "L010954.A25_2",
+   "as": "공무원",
+   "who": "임직원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

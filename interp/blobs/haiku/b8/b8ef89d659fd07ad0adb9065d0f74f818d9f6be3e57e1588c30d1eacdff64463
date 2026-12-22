@@ -1,0 +1,2526 @@
+{
+ "law": "L010111",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "건물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A215",
+   "gloss": "x 는 건물"
+  },
+  {
+   "name": "영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A5",
+   "gloss": "x 는 상인 y 의 영업"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "위기상황",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010111.A2",
+   "gloss": "x 는 위기상황 (각 호의 사유로 생계유지 등이 어렵게 된 상태)",
+   "params": [
+    "x"
+   ],
+   "def": "∃ y. 사유(y,x)"
+  },
+  {
+   "name": "사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A2",
+   "gloss": "y 는 x 가 위기상황에 해당하게 하는 사유"
+  },
+  {
+   "name": "주소득자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A2.I1",
+   "gloss": "x 는 주소득자"
+  },
+  {
+   "name": "소득상실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A2.I1",
+   "gloss": "x 가 y 의 소득을 상실한 상태"
+  },
+  {
+   "name": "사망등사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A2.I1",
+   "gloss": "x 는 사망·가출·행방불명·구금시설 수용 등 소득 상실 사유"
+  },
+  {
+   "name": "중한질병부상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A2.I2",
+   "gloss": "x 는 중한 질병 또는 부상을 당한 상태"
+  },
+  {
+   "name": "방임유기학대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A2.I3",
+   "gloss": "x 가 가구구성원 y 로부터 방임·유기되거나 학대 등을 당한 상태"
+  },
+  {
+   "name": "가정폭력피해",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010111.A2.I4",
+   "see": "L000182.A2.I1",
+   "gloss": "x 가 가구구성원 y 로부터 가정폭력을 당한 상태"
+  },
+  {
+   "name": "원만가정생활곤란",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010111.A2.I4",
+   "phrase": "원만한 가정생활을 하기 곤란하거나",
+   "gloss": "x 가 y 와 원만한 가정생활을 하기 곤란한 상태"
+  },
+  {
+   "name": "성폭력피해",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010111.A2.I4",
+   "see": "L011185.A2.I1",
+   "gloss": "x 가 가구구성원 y 로부터 성폭력을 당한 상태"
+  },
+  {
+   "name": "재해거주곤란",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010111.A2.I5",
+   "phrase": "생활하기 곤란하게 된",
+   "gloss": "화재·자연재해 등으로 x 가 거주하는 주택·건물 y 에서 생활하기 곤란한 상태"
+  },
+  {
+   "name": "사업영업곤란",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010111.A2.I6",
+   "phrase": "실질적인 영업이 곤란하게 된",
+   "gloss": "x 의 휴업·폐업·사업장 화재 등으로 y 의 실질적 영업이 곤란한 상태"
+  },
+  {
+   "name": "부소득자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A2.I6",
+   "gloss": "x 는 부소득자"
+  },
+  {
+   "name": "실직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A2.I7",
+   "gloss": "x 가 실직한 상태"
+  },
+  {
+   "name": "지방조례사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010111.A2.I8",
+   "instrument": "조례",
+   "what": "보건복지부령 기준에 따라 지방자치단체 조례로 정한 사유"
+  },
+  {
+   "name": "고시사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010111.A2.I9",
+   "instrument": "고시",
+   "what": "보건복지부장관이 정하여 고시하는 사유"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "이의있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A16.P1",
+   "gloss": "x 는 처분에 대해 이의가 있는 사람"
+  },
+  {
+   "name": "처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A16.P1",
+   "gloss": "x 는 제8조제3항 결정 또는 제15조제1항·제2항 반환명령"
+  },
+  {
+   "name": "고지받음",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010111.A16.P1",
+   "gloss": "x 가 처분 k 를 날짜 a 에 고지받음"
+  },
+  {
+   "name": "이의신청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010111.A16.P1",
+   "gloss": "사건 e 는 x 가 시ㆍ도지사 y 에게 처분 k 에 대해 서면으로 하는 이의신청"
+  },
+  {
+   "name": "시장군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A16.P1",
+   "gloss": "x 는 해당 시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A16.P1",
+   "gloss": "x 는 시ㆍ도지사 (특별시장ㆍ광역시장ㆍ도지사ㆍ특별자치도지사)"
+  },
+  {
+   "name": "이의신청접수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A16.P1",
+   "gloss": "x 가 사건 e 의 이의신청을 받음"
+  },
+  {
+   "name": "의견서첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A16.P1",
+   "gloss": "사건 e 는 의견서와 관련 서류를 첨부하여 송부하는 행위"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010111.A16.P1",
+   "phrase": "이의신청을 받은 날부터 10일 이내",
+   "gloss": "사건 a 에서 e 까지 10일 이내"
+  },
+  {
+   "name": "검토",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A16.P2",
+   "gloss": "시ㆍ도지사 x 가 송부 e 를 검토한 사건"
+  },
+  {
+   "name": "위법부당",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A16.P2",
+   "phrase": "위법ㆍ부당하다고 인정되는",
+   "gloss": "처분이 위법ㆍ부당하다고 인정됨"
+  },
+  {
+   "name": "시정조치",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010111.A16.P2",
+   "phrase": "시정, 그 밖에 필요한 조치",
+   "gloss": "사건 e 는 시ㆍ도지사의 시정 또는 필요한 조치"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "금전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 금전"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "긴급지원금",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010111.A9_2.P1",
+   "gloss": "x 는 긴급지원대상자에게 지급하는 금전",
+   "params": [
+    "x"
+   ],
+   "def": "금전(x)"
+  },
+  {
+   "name": "긴급지원수급계좌",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010111.A9_2.P1",
+   "gloss": "x 는 긴급지원대상자 명의의 지정된 계좌",
+   "params": [
+    "x"
+   ],
+   "def": "계좌(x)"
+  },
+  {
+   "name": "긴급지원대상자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A5",
+   "gloss": "x 는 긴급지원대상자"
+  },
+  {
+   "name": "계좌",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A9_2.P1",
+   "gloss": "x 는 계좌"
+  },
+  {
+   "name": "입금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A9_2.P1",
+   "gloss": "사건 e 는 금전 c 를 계좌 k 로 입금함"
+  },
+  {
+   "name": "신청있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A9_2.P1",
+   "gloss": "x 에 대한 긴급지원대상자의 신청이 있음"
+  },
+  {
+   "name": "이체불능사유",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "정보통신장애나 그 밖에 대통령령으로 정하는 불가피한 사유",
+   "src": "L010111.A9_2.P1",
+   "gloss": "x 가 계좌 k 로 이체할 수 없게 하는 불가피한 사유"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A9_2.P1",
+   "gloss": "사건 e 는 금전 c 를 지급함"
+  },
+  {
+   "name": "금융기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A9_2.P2",
+   "gloss": "x 는 금융기관"
+  },
+  {
+   "name": "개설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A9_2.P2",
+   "gloss": "금융기관 x 가 계좌 k 를 개설함"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A9_2.P2",
+   "gloss": "사건 e 는 계좌 k 를 관리함"
+  },
+  {
+   "name": "긴급지원금전용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A9_2.P2",
+   "gloss": "계좌 k 에는 긴급지원금 c 만 입금됨"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "긴급지원수급계좌의 신청 방법·절차와 관리 등 필요한 사항",
+   "src": "L010111.A9_2.P3"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "발굴조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P1",
+   "gloss": "x 는 위기상황에 처한 사람에 대한 발굴조사"
+  },
+  {
+   "name": "정기발굴조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P2",
+   "gloss": "x 는 제1항에 따른 정기 발굴조사"
+  },
+  {
+   "name": "수시발굴조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P2",
+   "gloss": "x 는 수시 발굴조사"
+  },
+  {
+   "name": "발굴체계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P3",
+   "gloss": "x 는 위기상황에 처한 사람에 대한 발굴체계"
+  },
+  {
+   "name": "발굴체계실태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P3",
+   "gloss": "x 는 발굴체계의 운영 실태"
+  },
+  {
+   "name": "개선방안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P3",
+   "gloss": "x 는 개선방안"
+  },
+  {
+   "name": "협조요청필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A7_2.P2",
+   "phrase": "필요한 경우"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P2",
+   "gloss": "x 는 관계 기관 등이 제출하는 자료"
+  },
+  {
+   "name": "현장동행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P2",
+   "gloss": "x 는 현장조사 시 소속 직원의 동행 등 협조"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A7_2.P2",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "위기상황처한사람",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A7_2.P1",
+   "phrase": "위기상황에 처한 사람"
+  },
+  {
+   "name": "정기적",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010111.A7_2.P1",
+   "phrase": "정기적으로"
+  },
+  {
+   "name": "장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7_2.P2",
+   "gloss": "x 는 관계 기관ㆍ법인ㆍ단체 등의 장"
+  },
+  {
+   "name": "담당기구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A11.P1",
+   "gloss": "x 는 보건복지부장관이 설치·운영하는 담당기구"
+  },
+  {
+   "name": "위기상황사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A11.P1",
+   "gloss": "x 는 위기상황에 처한 사람"
+  },
+  {
+   "name": "연계서비스",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A11.P1",
+   "gloss": "x 는 상담·정보제공 및 관련 기관·단체 등과의 연계서비스"
+  },
+  {
+   "name": "지원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A11.P3",
+   "gloss": "x 는 긴급지원사업"
+  },
+  {
+   "name": "지역협의체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A11.P3",
+   "gloss": "x 는 사회복지사업법 제7조의2에 따른 지역사회복지협의체"
+  },
+  {
+   "name": "사회복지보건기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A11.P3",
+   "gloss": "x 는 사회복지·보건의료 관련 기관·단체"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A11.P1",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "설치운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A11.P1",
+   "gloss": "e 는 개체 y 를 설치·운영하는 사건"
+  },
+  {
+   "name": "연계강화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A11.P3",
+   "gloss": "e 는 사회복지·보건의료 기관 간 연계·협력을 강화하는 사건"
+  },
+  {
+   "name": "원활수행",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010111.A11.P3",
+   "phrase": "원활하게 수행하기 위하여",
+   "gloss": "지원사업을 원활하게 수행하기 위한 목적 요건"
+  },
+  {
+   "name": "긴급지원업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111",
+   "gloss": "x 는 긴급지원 업무"
+  },
+  {
+   "name": "필요비용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111",
+   "gloss": "c 는 긴급지원 업무 e 를 수행하기 위하여 필요한 비용"
+  },
+  {
+   "name": "비용분담",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010111",
+   "gloss": "x 가 y 에 대한 비용 c 를 분담함"
+  },
+  {
+   "name": "채권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A373",
+   "gloss": "x 는 채권 (특정인에게 급부를 청구할 권리)"
+  },
+  {
+   "name": "압류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A18",
+   "gloss": "x 를 압류하는 행위의 대상이 됨"
+  },
+  {
+   "name": "현물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A18",
+   "gloss": "x 는 현물"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A18",
+   "gloss": "사건 e 로 행위자가 x 를 양도함"
+  },
+  {
+   "name": "담보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A18",
+   "gloss": "사건 e 로 행위자가 x 를 담보로 제공함"
+  },
+  {
+   "name": "생계유지목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A18",
+   "gloss": "x 는 생계유지 등의 목적"
+  },
+  {
+   "name": "이법에따른지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A18",
+   "gloss": "x 는 이 법에 따라 지급되는 금전 또는 현물"
+  },
+  {
+   "name": "제13조제7항위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A19",
+   "gloss": "x 는 제13조제7항을 위반한 사람"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "보험료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A638",
+   "gloss": "x 는 보험계약 y 의 보험료"
+  },
+  {
+   "name": "지원요청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A7.P1",
+   "gloss": "x 는 제7조제1항에 따른 지원요청"
+  },
+  {
+   "name": "위기상황확인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8.P1",
+   "gloss": "x 는 제8조제1항에 따른 위기상황 확인"
+  },
+  {
+   "name": "금융정보자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8_2.I1",
+   "gloss": "x 는 금융정보(예금 평균잔액 등)"
+  },
+  {
+   "name": "신용정보자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8_2.I2",
+   "gloss": "x 는 신용정보(채무액 등)"
+  },
+  {
+   "name": "보험정보자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8_2.I3",
+   "gloss": "x 는 보험정보(납부 보험료 등)"
+  },
+  {
+   "name": "제공동의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8_2",
+   "gloss": "x 는 자료 또는 정보의 제공에 대한 동의"
+  },
+  {
+   "name": "서면제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8_2",
+   "gloss": "사건 e 로 행위자가 서면 c 를 제출"
+  },
+  {
+   "name": "서면제출불가능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A8_2",
+   "phrase": "서면 제출이 사실상 불가능하다고 긴급지원담당공무원이 확인"
+  },
+  {
+   "name": "지원수령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8_2",
+   "gloss": "x 가 제8조제3항에 따른 지원을 받음"
+  },
+  {
+   "name": "긴급지원담당공무원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010111.A6.P3",
+   "see": "L010111.A6.P3"
+  },
+  {
+   "name": "가구구성원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8_2",
+   "gloss": "y 는 긴급지원대상자 x 의 가구구성원"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "지방의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A118",
+   "gloss": "x 는 지방의회"
+  },
+  {
+   "name": "긴급지원심의위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A12.P1",
+   "gloss": "x 는 긴급지원심의위원회"
+  },
+  {
+   "name": "위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A12.P3",
+   "gloss": "y 는 위원회 c 의 위원장"
+  },
+  {
+   "name": "위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A12.P2",
+   "gloss": "y 는 위원회 c 의 위원"
+  },
+  {
+   "name": "사회보장학식경험자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A12.P3.I1",
+   "gloss": "x 는 사회보장에 관한 학식과 경험이 있는 사람"
+  },
+  {
+   "name": "비영리추천자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A12.P3.I2",
+   "gloss": "x 는 비영리민간단체 지원법 제2조 비영리민간단체가 추천한 사람"
+  },
+  {
+   "name": "소속공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A12.P3.I3",
+   "gloss": "x 는 해당 시·군·구 또는 관계 행정기관 소속 공무원"
+  },
+  {
+   "name": "지방의회추천자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A12.P3.I4",
+   "gloss": "x 는 해당 시·군·구 지방의회가 추천하는 사람"
+  },
+  {
+   "name": "생활보장위원회있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A12.P4",
+   "gloss": "시·군·구에 국민기초생활 보장법 제20조제1항 본문에 따른 생활보장위원회가 있음"
+  },
+  {
+   "name": "기능대신",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A12.P4",
+   "gloss": "생활보장위원회 c 가 긴급지원심의위원회의 기능을 대신함"
+  },
+  {
+   "name": "조례정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010111.A12.P4",
+   "instrument": "조례",
+   "what": "생활보장위원회가 긴급지원심의위원회 기능을 대신하는 방법"
+  },
+  {
+   "name": "심의사항비율",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A12.P3",
+   "gloss": "x 는 제1호 및 제2호 해당자가 위원 중 차지하는 비율 조건을 충족하는 구성"
+  },
+  {
+   "name": "위기상황처함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A1",
+   "gloss": "x 는 생계곤란 등의 위기상황에 처한다"
+  },
+  {
+   "name": "도움필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A1",
+   "gloss": "x 는 도움이 필요한 사람이다"
+  },
+  {
+   "name": "신속지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A1",
+   "gloss": "사건 e 로 개체 x 를 신속하게 지원한다"
+  },
+  {
+   "name": "위기상황벗어남",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A1",
+   "gloss": "x 가 위기상황에서 벗어난다"
+  },
+  {
+   "name": "건강인간다운생활",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A1",
+   "gloss": "x 가 건강하고 인간다운 생활을 한다"
+  },
+  {
+   "name": "법목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A1",
+   "gloss": "x 는 이 법의 목적이다"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "지원대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A4.P1",
+   "gloss": "x 는 긴급지원의 지원대상"
+  },
+  {
+   "name": "안내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A4.P1",
+   "gloss": "사건 e 는 긴급지원사업에 관한 내용 c 를 안내하는 것"
+  },
+  {
+   "name": "위기상황해소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A4.P2",
+   "gloss": "x 의 위기상황이 해소되어 있음"
+  },
+  {
+   "name": "계속지원필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A4.P2",
+   "gloss": "x 에게 지원 후에도 계속 지원이 필요하다고 판단됨"
+  },
+  {
+   "name": "다른법률지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A4.P2",
+   "gloss": "사건 e 는 다른 법률에 따른 구호·보호 또는 지원을 개체 y 가 받게 함"
+  },
+  {
+   "name": "구호지원어려움",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A4.P3",
+   "gloss": "제2항에 따른 구호·보호 또는 지원이 어렵다고 판단됨"
+  },
+  {
+   "name": "민간연계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A4.P3",
+   "gloss": "사건 e 는 민간기관·단체와의 연계를 통한 구호·보호·지원 제공"
+  },
+  {
+   "name": "신속",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010111.A4.P1",
+   "phrase": "최대한 신속하게",
+   "gloss": "사건 a 에서 e 까지 최대한 신속하게 이루어짐"
+  },
+  {
+   "name": "적극적",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A4.P1",
+   "phrase": "적극적으로",
+   "gloss": "안내 행위가 적극적으로 이루어짐"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A4.P1",
+   "gloss": "사건 e 는 x 가 y 에게 필요한 지원을 하는 것"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "생계지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A9.P1.I1.S1",
+   "gloss": "x 는 생계지원(식료품비·의복비 등 생계유지 비용 또는 현물 지원)"
+  },
+  {
+   "name": "의료지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A9.P1.I1.S2",
+   "gloss": "x 는 의료지원(검사·치료 등 의료서비스 지원)"
+  },
+  {
+   "name": "주거지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A9.P1.I1.S4",
+   "gloss": "x 는 제9조제1항제1호다목 지원(주거지원)"
+  },
+  {
+   "name": "위기상황계속",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "위기상황이 계속되는 경우",
+   "src": "L010111.A10.P3",
+   "gloss": "위기상황이 계속된다고 판단되는 상태"
+  },
+  {
+   "name": "기간연장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A10.P1",
+   "gloss": "e 는 지원 x 의 기간 연장 조치"
+  },
+  {
+   "name": "지원기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A10.P1",
+   "gloss": "x 지원의 지원기간 c"
+  },
+  {
+   "name": "지원횟수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A10.P2",
+   "gloss": "x 지원의 실시 횟수 c"
+  },
+  {
+   "name": "심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A12",
+   "gloss": "위원회 b 가 사건 k 에 대해 심의·의결함"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A12",
+   "gloss": "x 는 긴급지원심의위원회"
+  },
+  {
+   "name": "위원회심의시기절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "심의 시기 및 절차",
+   "src": "L010111.A10.P4",
+   "gloss": "보건복지부령으로 정하는 심의 시기 및 절차"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "유사거주지",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A6.P1",
+   "gloss": "x 의 거주지가 분명하지 아니한 상태",
+   "phrase": "거주지가 분명하지 아니한 경우"
+  },
+  {
+   "name": "지원요청신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A7",
+   "gloss": "c 는 사건 k 로 제7조에 따라 접수된 지원요청 또는 신고"
+  },
+  {
+   "name": "특정지역집중",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A6.P2",
+   "gloss": "지원요청 또는 신고가 특정지역에 집중됨",
+   "phrase": "특정지역에 집중되는 경우"
+  },
+  {
+   "name": "긴급지원기관정",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010111.A6.P2",
+   "instrument": "보건복지부령",
+   "what": "거주지가 분명하지 아니한 사람에 대한 긴급지원기관을 달리 정하는 방법"
+  },
+  {
+   "name": "긴급지원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A6.P3",
+   "gloss": "x 가 수행하는 이 법에 따른 긴급지원사업"
+  },
+  {
+   "name": "담당공무원지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A6.P3",
+   "gloss": "x 가 y 를 긴급지원담당공무원으로 지정함"
+  },
+  {
+   "name": "복지교육이수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A6.P3",
+   "gloss": "y 가 긴급지원사업을 포함한 복지 관련 교육훈련을 받음"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "지원요청또는신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A7",
+   "gloss": "사건 k 는 사람 i 에 대한 지원요청 또는 신고"
+  },
+  {
+   "name": "위기상황발견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8.P1",
+   "gloss": "사건 a 는 위기상황에 처한 사람 i 를 찾아냄"
+  },
+  {
+   "name": "거주지방문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8.P1",
+   "gloss": "사건 e 는 긴급지원대상자 i 의 거주지 등을 방문함"
+  },
+  {
+   "name": "긴급지원담당공무원으로하여금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8.P1",
+   "gloss": "사건 e 를 긴급지원담당공무원에게 시킴"
+  },
+  {
+   "name": "지원협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8.P2",
+   "gloss": "사건 e 는 관계 행정기관의 장에게 협조를 요청함"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8.P2",
+   "gloss": "x 는 관계 행정기관의 장 (관할 경찰관서·소방관서 등)"
+  },
+  {
+   "name": "지원결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8.P3",
+   "gloss": "사건 e 는 사람 y 에 대한 제9조 지원의 종류 및 내용 결정"
+  },
+  {
+   "name": "지원실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8.P3",
+   "gloss": "사건 e 는 사람 y 에 대한 지원 실시"
+  },
+  {
+   "name": "위기상황발생확인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8.P3",
+   "gloss": "x 에 대해 현장 확인 결과 위기상황 발생이 확인됨"
+  },
+  {
+   "name": "우선지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8.P3",
+   "gloss": "사건 e 는 긴급지원담당공무원으로 하여금 우선 필요한 지원을 하도록 함"
+  },
+  {
+   "name": "신속지원필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8.P3",
+   "gloss": "x 에게 신속히 지원할 필요가 있다고 판단됨"
+  },
+  {
+   "name": "증표서류제시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A8.P4",
+   "gloss": "사건 e 는 관계인에게 증표 및 서류를 내보임"
+  },
+  {
+   "name": "보건복지부령서류",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010111.A8.P4",
+   "instrument": "보건복지부령",
+   "what": "조사기간·조사범위·조사담당자·관계 법령 등 기재 사항"
+  },
+  {
+   "name": "행정조사따름",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A8.P5",
+   "gloss": "조사의 내용·절차·방법은 행정조사기본법을 따름 (이 법 정함 제외)"
+  },
+  {
+   "name": "일시적신속지원",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010111.A3.P1",
+   "phrase": "일시적으로 신속하게",
+   "gloss": "사건 e 의 지원이 일시적이고 신속하게 이루어짐 (정도 불확정)"
+  },
+  {
+   "name": "다른법률구호중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A3.P2",
+   "gloss": "x 가 다른 법률에 따라 이 법의 지원과 동일한 내용의 구호·보호 또는 지원을 받고 있다 (y 는 그 근거 법률)"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "긴급지원심의위원회심사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A14.P1",
+   "gloss": "c 는 위원회 b 가 긴급지원의 적정성을 심사하는 사건 e"
+  },
+  {
+   "name": "사후조사결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A14.P1",
+   "gloss": "c 는 사건 k 에 대한 시장·군수·구청장의 사후조사 결과"
+  },
+  {
+   "name": "적정하지않음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A14.P3",
+   "gloss": "사건 k 의 지원이 적정하지 아니한 것으로 결정됨"
+  },
+  {
+   "name": "수급권자결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A14.P2",
+   "gloss": "x 는 국민기초생활 보장법 또는 의료급여법에 따른 수급권자로 결정된 긴급지원대상자"
+  },
+  {
+   "name": "불리처분대우",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A14.P3",
+   "gloss": "사건 e 는 긴급지원담당공무원 y 에 대한 불리한 처분 또는 대우"
+  },
+  {
+   "name": "반환",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010111.A15",
+   "gloss": "x 가 y 에게 c 를 반환하게 함"
+  },
+  {
+   "name": "반환명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A15",
+   "gloss": "x 가 y 에 대해 반환을 명령함"
+  },
+  {
+   "name": "반환명령불이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A15",
+   "gloss": "x 가 반환명령에 따르지 아니함"
+  },
+  {
+   "name": "심사부정결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A15",
+   "gloss": "x 가 거짓·부정한 방법으로 지원받은 것으로 심사 결정됨"
+  },
+  {
+   "name": "심사부적정결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A15",
+   "gloss": "x 의 긴급지원이 적정하지 아니한 것으로 심사 결정됨"
+  },
+  {
+   "name": "초과지원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A15",
+   "gloss": "x 가 지원기준을 초과하여 지원받음"
+  },
+  {
+   "name": "지방세체납처분예징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A15",
+   "gloss": "x 가 y 를 지방세 체납처분의 예에 따라 징수함"
+  },
+  {
+   "name": "지원중단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A15",
+   "gloss": "x 가 y 에 대한 지원을 중단함"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "국내",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010111.A5_2",
+   "gloss": "x 는 대한민국 국내"
+  },
+  {
+   "name": "체류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010111.A5_2",
+   "gloss": "x 가 y(국내)에 체류하고 있음"
+  },
+  {
+   "name": "외국인대통령령자",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010111.A5_2",
+   "instrument": "대통령령",
+   "what": "국내에 체류하는 외국인 중 긴급지원대상자가 될 수 있는 사람의 범위"
+  },
+  {
+   "name": "제5조기준충족",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010111.A5",
+   "see": "L010111.A5",
+   "gloss": "x 가 제5조의 긴급지원대상자 요건에 해당함 (c 는 해당 사유)"
+  },
+  {
+   "name": "긴급지원필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010111.A5",
+   "phrase": "이 법에 따른 지원이 긴급하게 필요한 사람"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ x. 위기상황(x) ↔ ∃ y. 사유(y,x)",
+   "tgt": "위기상황",
+   "tgt_class": "act",
+   "obj": "위기상황",
+   "obj_class": "act",
+   "note": "정의 슬롯으로 vocab def 에 이미 포함",
+   "id": "A2.N1",
+   "src": "L010111.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e",
+    "y"
+   ],
+   "subject": "이의있음(x) ∧ 처분(k) ∧ 고지받음(x,k,a)",
+   "cond": "∃ b. 시장군수구청장(b) ∧ 대상(e,k)",
+   "act": "∃ e. 이의신청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 시도지사(y)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "처분",
+   "obj_class": "measure",
+   "note": "30일 이내 기한·서면 수단은 act 의 조건으로 두지 않음",
+   "id": "A16.N1",
+   "src": "L010111.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "b",
+    "e",
+    "y"
+   ],
+   "subject": "시장군수구청장(b)",
+   "cond": "∃ e0. 이의신청접수(b,e0) ∧ 지체없이(e0,e)",
+   "act": "∃ e. 의견서첨부(e) ∧ 행위자(e,b) ∧ 상대방(e,y) ∧ 시도지사(y)",
+   "tgt": "의견서와 관련 서류",
+   "tgt_class": "record",
+   "obj": "이의신청",
+   "obj_class": "proceeding",
+   "note": "송부 의무 포함; 첨부·송부 두 행위를 하나의 사건으로 축약",
+   "id": "A16.N2",
+   "src": "L010111.A16.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "k"
+   ],
+   "subject": "시도지사(y)",
+   "cond": "∃ e0. 송부받음(y,e0) ∧ 지체없이(e0,e) ∧ 검토(e,y)",
+   "act": "∃ e2 c. 시정조치(e2,c) ∧ 행위자(e2,y) ∧ 대상(e2,k)",
+   "tgt": "처분",
+   "tgt_class": "measure",
+   "obj": "처분",
+   "obj_class": "measure",
+   "exempt": "¬ 위법부당(k)",
+   "note": "15일 이내 검토 기한; 위법부당 인정 시에만 조치 의무 발생",
+   "id": "A16.N3",
+   "src": "L010111.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "긴급지원대상자(i) ∧ 신청있음(i) ∧ 긴급지원금(c) ∧ 긴급지원수급계좌(k) ∧ 계좌(k)",
+   "act": "∃ e. 입금(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 대상(e,k) ∧ 내용(e,c)",
+   "exempt": "이체불능사유(i,k) ∧ ∃ e c. 지급(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "긴급지원금",
+   "tgt_class": "money",
+   "obj": "긴급지원수급계좌",
+   "obj_class": "record",
+   "note": "면제 예외는 현금 지급 등 대통령령에 따른 지급으로 대체 가능",
+   "id": "A9_2.N1",
+   "src": "L010111.A9_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "긴급지원수급계좌(k) ∧ 개설(x,k)",
+   "act": "긴급지원금전용(k,c)",
+   "tgt": "긴급지원수급계좌",
+   "tgt_class": "record",
+   "obj": "긴급지원수급계좌",
+   "obj_class": "record",
+   "id": "A9_2.N2",
+   "src": "L010111.A9_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "금융기관(x)",
+   "cond": "긴급지원수급계좌(k) ∧ 개설(x,k)",
+   "act": "∃ e. 관리(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "긴급지원수급계좌",
+   "tgt_class": "record",
+   "obj": "긴급지원수급계좌",
+   "obj_class": "record",
+   "id": "A9_2.N3",
+   "src": "L010111.A9_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "j",
+    "e"
+   ],
+   "subject": "국가및지방자치단체(x)",
+   "cond": "위기상황처한사람(j) ∧ 발굴조사(e) ∧ 대상(e,j)",
+   "act": "∃ e. 실시(e) ∧ 행위자(e,x) ∧ 대상(e,발굴조사) ∧ 정기적(e,e)",
+   "tgt": "발굴조사",
+   "tgt_class": "act",
+   "obj": "위기상황처한사람",
+   "obj_class": "personal_data",
+   "id": "A7_2.N1",
+   "src": "L010111.A7_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가및지방자치단체(x) ∧ 필요한경우(x)",
+   "cond": "정기발굴조사(e) ∨ 수시발굴조사(e)",
+   "act": "∃ e z. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,z) ∧ 장(y) ∧ (자료(z) ∨ 현장동행(z))",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "관계기관",
+   "obj_class": "body",
+   "id": "A7_2.N2",
+   "src": "L010111.A7_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "장(y)",
+   "cond": "∃ x e0. 요청(e0) ∧ 상대방(e0,y) ∧ ¬ 정당한사유(y)",
+   "act": "∃ e. 따름(e) ∧ 행위자(e,y) ∧ 대상(e,e0)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "관계기관",
+   "obj_class": "body",
+   "id": "A7_2.N3",
+   "src": "L010111.A7_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가및지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 점검(e) ∧ 행위자(e,x) ∧ 대상(e,발굴체계실태) ∧ 정기적(e,e)",
+   "tgt": "발굴체계 운영 실태",
+   "tgt_class": "act",
+   "obj": "발굴체계",
+   "obj_class": "record",
+   "id": "A7_2.N4",
+   "src": "L010111.A7_2.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가및지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ e. 수립(e) ∧ 행위자(e,x) ∧ 대상(e,개선방안)",
+   "tgt": "개선방안",
+   "tgt_class": "record",
+   "obj": "발굴체계",
+   "obj_class": "record",
+   "id": "A7_2.N5",
+   "src": "L010111.A7_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "위기상황사람(y)",
+   "act": "∃ e. 설치운영(e,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,연계서비스)",
+   "tgt": "담당기구",
+   "tgt_class": "body",
+   "obj": "담당기구",
+   "obj_class": "body",
+   "note": "연계서비스 제공 목적 하에 담당기구 설치·운영 허용",
+   "id": "A11.N1",
+   "src": "L010111.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "지원사업(i) ∧ 원활수행(x,i) ∧ 지역협의체(i)",
+   "act": "∃ e. 연계강화(e) ∧ 행위자(e,x) ∧ 대상(e,사회복지보건기관)",
+   "tgt": "사회복지·보건의료 기관 간 연계·협력",
+   "tgt_class": "act",
+   "obj": "지역사회복지협의체",
+   "obj_class": "body",
+   "note": "「사회복지사업법」 제7조의2 참조 규범 (ambiguous 목록: L000202.A7_2 삭제 조문으로 해소됨, 참조 수정 필요)",
+   "id": "A11.N2",
+   "src": "L010111.A11.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "(국가(x) ∨ 지방자치단체(x))",
+   "cond": "긴급지원업무(e) ∧ 필요비용(c,e)",
+   "act": "∃ z. 비용분담(x,z,c)",
+   "tgt": "필요한 비용",
+   "tgt_class": "money",
+   "obj": "긴급지원 업무",
+   "obj_class": "act",
+   "note": "분담 상대 z 는 원문에 특정되지 않음; 수행을 위하여 필요한 비용 분담",
+   "id": "A17.N1",
+   "src": "L010111.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "긴급지원대상자(x)",
+   "cond": "이법에따른지급(i) ∧ 지급(i,x)",
+   "act": "압류(i)",
+   "tgt": "금전 또는 현물",
+   "tgt_class": "money",
+   "obj": "긴급지원금",
+   "obj_class": "money",
+   "note": "이 법에 따라 긴급지원대상자에게 지급되는 금전 또는 현물은 압류할 수 없다 — 수범자 명시 없음, 수동 주어를 x 의 수령 대상으로 둠",
+   "id": "A18.N1",
+   "src": "L010111.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "긴급지원수급계좌(x)",
+   "cond": "긴급지원금(c) ∧ 채권(c)",
+   "act": "압류(c)",
+   "tgt": "긴급지원금과 이에 관한 채권",
+   "tgt_class": "money",
+   "obj": "긴급지원수급계좌",
+   "obj_class": "record",
+   "note": "긴급지원수급계좌의 긴급지원금과 이에 관한 채권은 압류할 수 없다 — 수범자는 계좌 소재의 금전으로 표현, 수범자 명시 없음",
+   "id": "A18.N2",
+   "src": "L010111.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "긴급지원대상자(x)",
+   "cond": "이법에따른지급(i) ∧ 지급(i,x) ∧ (금전(i) ∨ 현물(i)) ∧ ¬ 생계유지목적(e)",
+   "act": "∃ e. (양도(e) ∧ 행위자(e,x) ∧ 대상(e,i)) ∨ (담보제공(e) ∧ 행위자(e,x) ∧ 대상(e,i))",
+   "tgt": "지급된 금전 또는 현물",
+   "tgt_class": "money",
+   "obj": "긴급지원금",
+   "obj_class": "money",
+   "note": "생계유지 등의 목적 외의 다른 용도로 사용하기 위하여 양도·담보제공하는 것을 금지; 사용 목적을 e 의 조건으로 둠",
+   "id": "A18.N3",
+   "src": "L010111.A18.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "긴급지원대상자(x) ∨ (∃ g. 긴급지원대상자(g) ∧ 가구구성원(g,x))",
+   "cond": "((지원요청(d) ∧ 행위자(d,x)) ∨ (위기상황확인(d) ∧ 행위자(d,x)))",
+   "act": "∃ e c. 서면제출(e,c) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 제공동의(c) ∧ (금융정보자료(c) ∨ 신용정보자료(c) ∨ 보험정보자료(c))",
+   "tgt": "동의 서면",
+   "tgt_class": "record",
+   "obj": "금융정보 등 제공동의서",
+   "obj_class": "record",
+   "alt": "서면제출불가능(x) ∧ ∃ g. 지원수령(g) ∧ 행위자(g,x)",
+   "note": "단서는 서면 제출 시점을 뒤로 미루는 것이므로 alt 로 표현; 주체 확장은 원문 '그 긴급지원대상자 및 가구구성원'",
+   "id": "A8_2.N1",
+   "src": "L010111.A8_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "⊤",
+   "act": "긴급지원심의위원회(c) ∧ 대상(e,c)",
+   "tgt": "긴급지원심의위원회",
+   "tgt_class": "body",
+   "obj": "긴급지원심의위원회",
+   "obj_class": "body",
+   "note": "심의사항 4개 호는 N1 의 목적 범위이며 별도 규범으로 두지 않음",
+   "id": "A12.N1",
+   "src": "L010111.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "긴급지원심의위원회(c)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "긴급지원심의위원회",
+   "obj_class": "body",
+   "note": "구성 규모 선언: 위원장 포함 15명 이내",
+   "id": "A12.N2",
+   "src": "L010111.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "c",
+    "y"
+   ],
+   "subject": "긴급지원심의위원회(c)",
+   "cond": "⊤",
+   "act": "위원장(y,c) ∧ 시장군수구청장(y)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "긴급지원심의위원회",
+   "obj_class": "body",
+   "id": "A12.N3",
+   "src": "L010111.A12.P3"
+  },
+  {
+   "name": null,
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "위원(y,c)",
+   "act": "사회보장학식경험자(y) ∨ 비영리추천자(y) ∨ 소속공무원(y) ∨ 지방의회추천자(y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "긴급지원심의위원회",
+   "obj_class": "body",
+   "note": "임명 또는 위촉의 대상이 되는 자격 범위",
+   "id": "A12.N4",
+   "src": "L010111.A12.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "긴급지원심의위원회(c)",
+   "act": "심의사항비율(c)",
+   "tgt": "위원 구성",
+   "tgt_class": "body",
+   "obj": "긴급지원심의위원회",
+   "obj_class": "body",
+   "note": "사회보장학식경험자 및 비영리추천자가 전체 위원의 2분의 1 이상이 되도록 구성",
+   "id": "A12.N5",
+   "src": "L010111.A12.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "c",
+    "x"
+   ],
+   "subject": "생활보장위원회(c)",
+   "cond": "생활보장위원회있음(c)",
+   "act": "기능대신(c,긴급지원심의위원회)",
+   "tgt": "긴급지원심의위원회 기능",
+   "tgt_class": "act",
+   "obj": "긴급지원심의위원회",
+   "obj_class": "body",
+   "exempt": "¬ 생활보장위원회있음(c)",
+   "note": "조례정함 에 따라 대신할 수 있음 (조례 위임)",
+   "id": "A12.N6",
+   "src": "L010111.A12.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이법(b) ∧ 주체(x,b)",
+   "cond": "⊤",
+   "act": "∃ p. 법목적(p) ∧ 위기상황처함(x) ∧ 도움필요(x)",
+   "tgt": "생계곤란 등의 위기상황",
+   "tgt_class": "act",
+   "obj": "긴급복지지원법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문; 주체 x 는 지원 대상 사람으로 해석",
+   "id": "A1.N1",
+   "src": "L010111.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "위기상황처한사람(y)",
+   "act": "∃ e. 지원(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 신속(a,e)",
+   "tgt": "필요한 지원",
+   "tgt_class": "act",
+   "obj": "긴급지원",
+   "obj_class": "act",
+   "note": "노력의무(최대한 신속하게 필요한 지원을 하도록 노력)",
+   "id": "A4.N1",
+   "src": "L010111.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "지원대상(y)",
+   "act": "∃ c. 안내(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 적극적(e)",
+   "tgt": "긴급지원사업 안내",
+   "tgt_class": "act",
+   "obj": "긴급지원",
+   "obj_class": "act",
+   "note": "적극적으로 안내하여야 한다; 노력의무 아님",
+   "id": "A4.N2",
+   "src": "L010111.A4.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "위기상황해소(y) ∨ (¬위기상황해소(y) ∧ 계속지원필요(y))",
+   "act": "∃ f. 다른법률지원(f,y) ∧ 행위자(f,x) ∧ 대상(f,y)",
+   "tgt": "다른 법률에 따른 구호·보호·지원",
+   "tgt_class": "act",
+   "obj": "긴급지원",
+   "obj_class": "act",
+   "note": "노력의무; 조건 '위기상황이 해소되지 아니하여 계속 지원이 필요한 것으로 판단되는 사람'",
+   "id": "A4.N3",
+   "src": "L010111.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "f"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "구호지원어려움(y)",
+   "act": "∃ f. 민간연계(f,y) ∧ 행위자(f,x) ∧ 대상(f,y)",
+   "tgt": "민간기관·단체 연계를 통한 구호·보호·지원",
+   "tgt_class": "act",
+   "obj": "긴급지원",
+   "obj_class": "act",
+   "note": "노력의무; 제2항 참조는 N3 에 해당",
+   "id": "A4.N4",
+   "src": "L010111.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "긴급지원대상자(i) ∧ 위기상황(i)",
+   "act": "∀ g. 지원(g) ∧ 대상(g,i) → ∃ c. 지원기간(g,c)",
+   "tgt": "지원 기간",
+   "tgt_class": "measure",
+   "obj": "긴급지원",
+   "obj_class": "measure",
+   "exempt": "⊥",
+   "note": "기간 상한 3개월/1개월 구분은 술어로 표현; 단서 연장은 N4 와 중첩 가능",
+   "id": "A10.N1",
+   "src": "L010111.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "긴급지원대상자(i) ∧ 위기상황(i)",
+   "act": "∃ g. 지원(g) ∧ 의료지원(g) ∧ 대상(g,i) ∧ 지원횟수(g,1)",
+   "tgt": "질병 또는 부상",
+   "tgt_class": "record",
+   "obj": "의료지원",
+   "obj_class": "measure",
+   "note": "검사·치료 범위에서 한 번 실시",
+   "id": "A10.N2",
+   "src": "L010111.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "긴급지원대상자(i) ∧ 위기상황(i)",
+   "act": "∃ g. 지원(g) ∧ 대상(g,i) ∧ 지원횟수(g,1)",
+   "tgt": "마목 지원",
+   "tgt_class": "measure",
+   "obj": "긴급지원",
+   "obj_class": "measure",
+   "id": "A10.N3",
+   "src": "L010111.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "긴급지원대상자(i) ∧ 위기상황계속(i) ∧ 심의의결(k,i) ∧ 위원회(k)",
+   "act": "∃ e. 기간연장(e,x) ∧ 대상(e,i)",
+   "tgt": "지원",
+   "tgt_class": "measure",
+   "obj": "긴급지원",
+   "obj_class": "measure",
+   "note": "제1항·제2항 지원에도 불구하고 계속되는 경우; 제12조 위원회 심의 거침",
+   "id": "A10.N4",
+   "src": "L010111.A10.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "지원(g) ∧ (생계지원(g) ∨ 주거지원(g)) ∧ ∃ e. 기간연장(e,g)",
+   "act": "∃ c. 지원기간(g,c)",
+   "tgt": "지원 기간 합계",
+   "tgt_class": "measure",
+   "obj": "긴급지원",
+   "obj_class": "measure",
+   "note": "생계지원·라목·바목 지원기간 합계 6개월 초과 금지; 제1항 기간과 합산",
+   "id": "A10.N5",
+   "src": "L010111.A10.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "지원(g) ∧ 주거지원(g) ∧ ∃ e. 기간연장(e,g)",
+   "act": "∃ c. 지원기간(g,c)",
+   "tgt": "지원 기간 합계",
+   "tgt_class": "measure",
+   "obj": "긴급지원",
+   "obj_class": "measure",
+   "note": "다목 지원기간 합계 12개월 초과 금지",
+   "id": "A10.N6",
+   "src": "L010111.A10.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "지원(g) ∧ 의료지원(g) ∧ ∃ e. 기간연장(e,g)",
+   "act": "∃ c. 지원횟수(g,c)",
+   "tgt": "지원 횟수 합계",
+   "tgt_class": "measure",
+   "obj": "긴급지원",
+   "obj_class": "measure",
+   "note": "나목 2회·마목 4회 상한 (원문 구분)",
+   "id": "A10.N7",
+   "src": "L010111.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "긴급지원대상자(i) ∧ 거주지관할(x,i)",
+   "act": "∃ e. 지원수행(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "지원",
+   "tgt_class": "act",
+   "obj": "긴급지원대상자",
+   "obj_class": "personal_data",
+   "exempt": "유사거주지(i) ∧ ∃ e. 지원요청신고(e,i) ∧ 접수(e,x)",
+   "note": "단서: 거주지 분명하지 아니한 경우 신고를 받은 시장ㆍ군수ㆍ구청장이 함",
+   "id": "A6.N1",
+   "src": "L010111.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "유사거주지(i) ∧ 특정지역집중(i)",
+   "act": "∃ f. 긴급지원기관정(f,x)",
+   "tgt": "긴급지원기관",
+   "tgt_class": "body",
+   "obj": "긴급지원기관",
+   "obj_class": "body",
+   "id": "A6.N2",
+   "src": "L010111.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "긴급지원사업(y)",
+   "act": "∃ z. 담당공무원지정(x,z) ∧ 대상(x,y)",
+   "tgt": "긴급지원담당공무원",
+   "tgt_class": "person",
+   "obj": "긴급지원사업",
+   "obj_class": "proceeding",
+   "id": "A6.N3",
+   "src": "L010111.A6.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "z"
+   ],
+   "subject": "긴급지원담당공무원(z)",
+   "cond": "담당공무원지정(x,z)",
+   "act": "복지교육이수(z)",
+   "tgt": "복지 관련 교육훈련",
+   "tgt_class": "proceeding",
+   "obj": "긴급지원담당공무원",
+   "obj_class": "body",
+   "note": "교육훈련 이수 요건을 충족한 사람으로 함을 정의",
+   "id": "A6.N4",
+   "src": "L010111.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "시장·군수·구청장(x)",
+   "cond": "지원요청또는신고(k,i) ∨ 위기상황발견(a,i)",
+   "act": "∃ e. 위기상황확인(e,i) ∧ 행위자(e,x) ∧ 지체없이(a,e) ∧ ∃ f. 긴급지원담당공무원(f) ∧ 긴급지원담당공무원으로하여금(f) ∧ 거주지방문(e,i)",
+   "tgt": "위기상황 확인",
+   "tgt_class": "record",
+   "obj": "긴급지원대상자",
+   "obj_class": "personal_data",
+   "note": "긴급지원담당공무원이 거주지 등을 방문하여 위기상황을 확인하도록 하는 의무",
+   "id": "A8.N1",
+   "src": "L010111.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "시장·군수·구청장(x)",
+   "cond": "위기상황확인(x,i)",
+   "act": "∃ e y. 지원협조요청(e,y) ∧ 행위자(e,x) ∧ 관계행정기관장(y)",
+   "tgt": "협조 요청",
+   "tgt_class": "act",
+   "obj": "관계 행정기관",
+   "obj_class": "body",
+   "note": "관할 경찰관서·소방관서 등",
+   "id": "A8.N2",
+   "src": "L010111.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계행정기관장(y)",
+   "cond": "∃ x. 지원협조요청(e,x) ∧ 대상(e,y)",
+   "act": "∃ e2. 요청에따름(e2) ∧ 행위자(e2,y) ∧ 대상(e2,e)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "협조 요청",
+   "obj_class": "act",
+   "exempt": "정당한사유(y)",
+   "id": "A8.N3",
+   "src": "L010111.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "e"
+   ],
+   "subject": "시장·군수·구청장(x)",
+   "cond": "위기상황확인(x,i) ∧ 위기상황발생확인(i)",
+   "act": "∃ e. 지원결정(e,i) ∧ 행위자(e,x) ∧ 지체없이(a,e) ∧ ∃ f. 지원실시(f,i) ∧ 행위자(f,x)",
+   "tgt": "지원 내용",
+   "tgt_class": "measure",
+   "obj": "긴급지원",
+   "obj_class": "measure",
+   "note": "제9조 지원의 종류 및 내용을 결정하여 지원",
+   "id": "A8.N4",
+   "src": "L010111.A8.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "시장·군수·구청장(x)",
+   "cond": "신속지원필요(i)",
+   "act": "∃ e. 우선지원(e,i) ∧ 행위자(e,x) ∧ 긴급지원담당공무원으로하여금(e)",
+   "tgt": "우선 지원",
+   "tgt_class": "act",
+   "obj": "긴급지원",
+   "obj_class": "measure",
+   "note": "긴급지원담당공무원으로 하여금 우선 지원하도록 할 수 있음",
+   "id": "A8.N5",
+   "src": "L010111.A8.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "긴급지원담당공무원(x)",
+   "cond": "긴급지원담당공무원(x) ∧ ∃ e. 위기상황확인(e,y) ∧ 행위자(e,x)",
+   "act": "∃ e2. 증표서류제시(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,관계인) ∧ 내용(e2,보건복지부령서류)",
+   "tgt": "증표 및 서류",
+   "tgt_class": "record",
+   "obj": "현장 확인 권한",
+   "obj_class": "right",
+   "note": "관계인에게 내보여야 함",
+   "id": "A8.N6",
+   "src": "L010111.A8.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "조사(x)",
+   "cond": "조사(x) ∧ ¬이법정함(x)",
+   "act": "행정조사따름(x)",
+   "tgt": "행정조사",
+   "tgt_class": "act",
+   "obj": "행정조사기본법",
+   "obj_class": "rule",
+   "id": "A8.N7",
+   "src": "L010111.A8.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "위기상황처함(x)",
+   "act": "∃ e. 지원(e) ∧ 대상(e,x) ∧ 일시적신속지원(e,e)",
+   "tgt": "위기상황에 처한 사람에 대한 지원",
+   "tgt_class": "act",
+   "obj": "기본원칙",
+   "obj_class": "rule",
+   "note": "원칙 선언이므로 강제력 없음",
+   "id": "A3.N1",
+   "src": "L010111.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기관(x)",
+   "cond": "다른법률구호중(x,y)",
+   "act": "¬ ∃ e. 지원(e) ∧ 행위자(e,x) ∧ 대상(e,x)",
+   "tgt": "이 법에 따른 지원",
+   "tgt_class": "act",
+   "obj": "이 법에 따른 지원",
+   "obj_class": "measure",
+   "exempt": "다른법률구호중(x,y)",
+   "note": "주체 기관을 명시하지 않은 원문을 기관으로 해석; 지원 내용이 동일해야 한다는 조건은 다른법률구호중 술어에 포함",
+   "id": "A3.N2",
+   "src": "L010111.A3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "b",
+    "k",
+    "s"
+   ],
+   "subject": "위원회(b)",
+   "cond": "긴급지원심의위원회(b) ∧ 사후조사결과(s,k)",
+   "act": "∃ e. 긴급지원심의위원회심사(e) ∧ 행위자(e,b) ∧ 대상(e,k)",
+   "tgt": "긴급지원의 적정성",
+   "tgt_class": "proceeding",
+   "obj": "긴급지원",
+   "obj_class": "act",
+   "note": "사후조사 결과는 참고 대상",
+   "id": "A14.N1",
+   "src": "L010111.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "y"
+   ],
+   "subject": "위원회(b)",
+   "cond": "긴급지원대상자(y) ∧ 수급권자결정(y)",
+   "act": "⊤",
+   "tgt": "긴급지원의 적정성 심사",
+   "tgt_class": "proceeding",
+   "obj": "긴급지원",
+   "obj_class": "act",
+   "exempt": "수급권자결정(y)",
+   "note": "수급권자 결정 시 심사를 하지 않을 수 있음 (재량적 면제)",
+   "id": "A14.N2",
+   "src": "L010111.A14.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "a"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "적정하지않음(a,i) ∧ ¬(고의(y,a) ∨ 과실(y,a))",
+   "act": "¬ ∃ e. 불리처분대우(e,y) ∧ 행위자(e,x)",
+   "tgt": "긴급지원담당공무원",
+   "tgt_class": "person",
+   "obj": "긴급지원담당공무원",
+   "obj_class": "body",
+   "note": "고의 또는 중대한 과실이 없는 경우에 한해 불리한 처분·대우 금지; 중대한 과실 정도는 open texture",
+   "id": "A14.N3",
+   "src": "L010111.A14.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "심사부정결정(i) ∧ 지원수령(i) ∧ 긴급지원심의위원회결정(k,i)",
+   "act": "∃ e. 지원중단(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 지체없이(k,e) ∧ ∃ e2. 반환(e2,i,c) ∧ 행위자(e2,x) ∧ 대상(e2,i) ∧ 내용(e2,c)",
+   "tgt": "지원한 비용",
+   "tgt_class": "money",
+   "obj": "긴급지원금",
+   "obj_class": "money",
+   "note": "반환 범위(전부 또는 일부)는 원문상 불확정으로 c 는 비용 전부 또는 일부",
+   "id": "A15.N1",
+   "src": "L010111.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "심사부적정결정(i) ∧ 지원수령(i)",
+   "act": "∃ e. 지원중단(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ ∃ e2. 반환(e2,i,c) ∧ 행위자(e2,x) ∧ 대상(e2,i) ∧ 내용(e2,c)",
+   "tgt": "지원한 비용",
+   "tgt_class": "money",
+   "obj": "긴급지원금",
+   "obj_class": "money",
+   "id": "A15.N2",
+   "src": "L010111.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "초과지원(i) ∧ 지원수령(i)",
+   "act": "∃ e. 반환(e,i,c) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,c)",
+   "tgt": "초과 지원 상당분",
+   "tgt_class": "money",
+   "obj": "긴급지원금",
+   "obj_class": "money",
+   "id": "A15.N3",
+   "src": "L010111.A15.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "시장군수구청장(x)",
+   "cond": "반환명령불이행(i)",
+   "act": "∃ e. 지방세체납처분예징수(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "체납 금액",
+   "tgt_class": "money",
+   "obj": "긴급지원금",
+   "obj_class": "money",
+   "id": "A15.N4",
+   "src": "L010111.A15.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "외국인(x)",
+   "cond": "국내(y) ∧ 체류(x,y) ∧ 외국인대통령령자(x) ∧ 제5조기준충족(x,c)",
+   "act": "긴급지원대상자(x)",
+   "tgt": "긴급지원대상자 지위",
+   "tgt_class": "right",
+   "obj": "긴급지원대상자",
+   "obj_class": "right",
+   "note": "대통령령 위임 범위는 delegated 어휘로 표시",
+   "id": "A5_2.N1",
+   "src": "L010111.A5_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "위기상황(x) ∧ 긴급지원필요(x)",
+   "act": "긴급지원대상자(x)",
+   "tgt": "긴급지원대상자",
+   "tgt_class": "person",
+   "obj": "긴급지원대상자",
+   "obj_class": "person",
+   "note": "정의 규정: 위기상황에 처하고 긴급한 지원이 필요한 사람을 긴급지원대상자로 한다",
+   "id": "A5.N1",
+   "src": "L010111.A5"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "L010111.A19",
+   "src": "L010111",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "제13조제7항위반(x)",
+   "trigger": "제13조제7항위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

@@ -1,0 +1,9452 @@
+{
+ "law": "L010375",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "지분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 y 에 대한 지분"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "영업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A5",
+   "gloss": "x 는 상인 y 의 영업"
+  },
+  {
+   "name": "지정가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A4.P1",
+   "gloss": "x 가 y 를 공공기관으로 지정할 수 있다"
+  },
+  {
+   "name": "지정불가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A4.P2",
+   "gloss": "x 가 y 를 공공기관으로 지정할 수 없다"
+  },
+  {
+   "name": "정부출연설립기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P1.I1",
+   "gloss": "x 는 다른 법률에 따라 직접 설립되고 정부가 출연한 기관"
+  },
+  {
+   "name": "정부지원초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P1.I2",
+   "gloss": "x 는 정부지원액이 총수입액의 2분의 1을 초과하는 기관"
+  },
+  {
+   "name": "정부지분지배",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P1.I3",
+   "gloss": "x 는 정부가 100분의 50 이상 지분 또는 100분의 30 이상 지분과 임원 임명권 등으로 사실상 지배력을 확보한 기관"
+  },
+  {
+   "name": "정부및기관지분지배",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P1.I4",
+   "gloss": "x 는 정부와 제1호~제3호 기관이 합하여 사실상 지배력을 확보한 기관"
+  },
+  {
+   "name": "기관지분지배",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P1.I5",
+   "gloss": "x 는 제1호~제4호 기관이 단독 또는 합하여 사실상 지배력을 확보한 기관"
+  },
+  {
+   "name": "기관설립출연",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P1.I6",
+   "gloss": "x 는 제1호~제4호 기관이 설립하고 정부 또는 설립기관이 출연한 기관"
+  },
+  {
+   "name": "상호부조목적기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P2.I1",
+   "gloss": "x 는 구성원 상호 간 상호부조·복리증진·권익향상·영업질서 유지 등을 목적으로 설립된 기관"
+  },
+  {
+   "name": "지방자치단체설립관여기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P2.I2",
+   "gloss": "x 는 지방자치단체가 설립하고 그 운영에 관여하는 기관"
+  },
+  {
+   "name": "방송공사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P2.I3",
+   "gloss": "x 는 방송법에 따른 한국방송공사 또는 한국교육방송공사법에 따른 한국교육방송공사"
+  },
+  {
+   "name": "산정기준정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "정부지원액·총수입액 산정 기준·방법 및 사실상 지배력 확보 기준",
+   "src": "L010375.A4.P3"
+  },
+  {
+   "name": "지배력",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "사실상 지배력",
+   "src": "L010375.A4.P1.I3"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "공공기관운영위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8",
+   "gloss": "x 는 공공기관운영위원회 (제8조)"
+  },
+  {
+   "name": "공기업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A6.P2",
+   "gloss": "x 는 공기업"
+  },
+  {
+   "name": "준정부기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A6.P2",
+   "gloss": "x 는 준정부기관"
+  },
+  {
+   "name": "기타공공기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A6.P2",
+   "gloss": "x 는 기타공공기관"
+  },
+  {
+   "name": "신규지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A6.P1.I1",
+   "gloss": "사건 e 가 대상 x 에 대한 신규 지정"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A6.P1",
+   "gloss": "사건 e 가 대상 x 의 지정"
+  },
+  {
+   "name": "지정해제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A6.P1",
+   "gloss": "사건 e 가 대상 x 의 지정 해제"
+  },
+  {
+   "name": "구분변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A6.P1",
+   "gloss": "사건 e 가 대상 x 의 구분 변경 지정"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A6.P2",
+   "gloss": "사건 e 가 주무기관장과의 협의"
+  },
+  {
+   "name": "심의의결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A6.P2",
+   "gloss": "사건 e 가 심의ㆍ의결"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A6.P3",
+   "gloss": "사건 e 가 대상 x 의 고시"
+  },
+  {
+   "name": "회계연도개시후1개월이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010375.A6.P1",
+   "phrase": "매 회계연도 개시 후 1개월 이내에"
+  },
+  {
+   "name": "주무기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A6.P2",
+   "gloss": "x 는 주무기관의 장"
+  },
+  {
+   "name": "구분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A6.P1",
+   "gloss": "x 는 공공기관의 구분 (공기업·준정부기관·기타공공기관)"
+  },
+  {
+   "name": "공공기관지정절차시행령",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A6.P4",
+   "instrument": "대통령령",
+   "what": "공공기관 지정(변경지정 포함)·지정해제와 고시 절차 등 필요한 사항"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A34.P1",
+   "gloss": "x 는 공기업·준정부기관의 임원"
+  },
+  {
+   "name": "결격사유해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A34.P1.I1",
+   "gloss": "x 는 국가공무원법 제33조 각 호의 결격사유에 해당하는 사람"
+  },
+  {
+   "name": "해임후3년미경과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A34.P1.I2",
+   "gloss": "x 는 제22조제1항 등에 따라 해임된 날부터 3년이 지나지 아니한 사람"
+  },
+  {
+   "name": "당연퇴직사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A34.P2",
+   "gloss": "사람 x 가 임원 지위에서 당연퇴직하게 되는 사유 c"
+  },
+  {
+   "name": "퇴직전관여행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A34.P3",
+   "gloss": "행위 e 는 임원 x 가 퇴직 전에 관여한 행위"
+  },
+  {
+   "name": "효력유지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A34.P3",
+   "gloss": "e 의 효력이 소멸하지 않음"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "감사위원회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A415_2",
+   "gloss": "x 는 회사 y 의 감사위원회"
+  },
+  {
+   "name": "평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A36.P1",
+   "gloss": "x 가 사건 e 에서 개체 y 의 직무수행실적을 평가하는 행위"
+  },
+  {
+   "name": "직무수행실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A36.P1",
+   "gloss": "x 는 비상임이사·감사·감사위원의 직무수행실적"
+  },
+  {
+   "name": "비상임이사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A36.P1",
+   "gloss": "x 는 공기업·준정부기관의 비상임이사"
+  },
+  {
+   "name": "감사위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A36.P1",
+   "gloss": "x 는 감사위원회의 감사위원"
+  },
+  {
+   "name": "저조",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A36.P2",
+   "gloss": "x 는 직무수행실적이 저조한 상태"
+  },
+  {
+   "name": "해임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A36.P2",
+   "gloss": "x 가 사건 e 에서 개체 y 를 해임하는 행위"
+  },
+  {
+   "name": "건의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A36.P2",
+   "gloss": "x 가 사건 e 에서 임명권자 y 에게 해임을 건의하는 행위"
+  },
+  {
+   "name": "임명권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A36.P2",
+   "gloss": "x 는 해당 직위의 임명권자"
+  },
+  {
+   "name": "평가기준방법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A36.P3",
+   "gloss": "x 는 직무수행실적 평가의 기준과 방법"
+  },
+  {
+   "name": "정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A36.P3",
+   "gloss": "x 가 사건 e 로 대상 기준을 정하는 행위"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하는 경우",
+   "src": "L010375.A36.P1",
+   "gloss": "운영위원회가 평가 필요성을 인정하는 조건"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A8",
+   "gloss": "사건 e 로 개체 x 를 설치(둠)"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A8",
+   "gloss": "x 가 공공기관의 운영에 관한 업무를 수행함"
+  },
+  {
+   "name": "운영위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8",
+   "gloss": "x 는 운영위원회 (공기업·준정부기관의 운영위원회)"
+  },
+  {
+   "name": "경영지침",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A50.P1",
+   "gloss": "x 는 경영지침 (운영위원회가 정하는 지침)"
+  },
+  {
+   "name": "경영지침정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A50.P1",
+   "gloss": "사건 e 에서 개체 c 를 정하는 행위 (심의·의결을 거쳐 일상적 사항 관련 지침)"
+  },
+  {
+   "name": "통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A50.P1",
+   "gloss": "e 는 경영지침 등을 통보하는 사건"
+  },
+  {
+   "name": "공기업준정부기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A4.P1",
+   "gloss": "x 는 공기업 또는 준정부기관 (기관 정의어)"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A50.P2",
+   "gloss": "x 는 소관 정책을 관장하는 관계 행정기관의 장"
+  },
+  {
+   "name": "의견제시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A50.P2",
+   "gloss": "e 는 경영지침에 관한 의견을 운영위원회에 제시하는 사건"
+  },
+  {
+   "name": "일상사항",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "일상적 사항",
+   "src": "L010375.A50.P1",
+   "gloss": "공기업·준정부기관 운영에 관한 일상적 사항 (불확정 개념)"
+  },
+  {
+   "name": "재무건전성확보필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "재무건전성 확보를 위하여 필요하다고 인정하는 사항",
+   "src": "L010375.A50.P1.I3",
+   "gloss": "운영위원회가 재무건전성 확보를 위해 필요하다고 인정하는 사항 (불확정 개념)"
+  },
+  {
+   "name": "투명공정인사필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "투명하고 공정한 인사운영과 윤리경영 등을 위하여 필요한 경우",
+   "src": "L010375.A50.P2",
+   "gloss": "투명·공정 인사운영·윤리경영 등을 위하여 필요한 경우 (불확정 개념)"
+  },
+  {
+   "name": "적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A2.P1",
+   "gloss": "x 는 이 법이 적용되는 공공기관, 즉 제4조부터 제6조까지에 따라 지정·고시된 기관"
+  },
+  {
+   "name": "법적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A2.P1",
+   "gloss": "법 y 가 개체 x 에 적용된다"
+  },
+  {
+   "name": "우선적용",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A2.P2",
+   "gloss": "법 y 가 x 에 대해 다른 법률 z 보다 우선하여 적용된다"
+  },
+  {
+   "name": "다른규정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A2.P2",
+   "gloss": "x 에 대해 다른 법률 y 에 이 법과 다른 규정이 있다"
+  },
+  {
+   "name": "따름지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A2.P2",
+   "gloss": "이 법이 다른 법률 y 를 따르도록 정한 경우 (예외 근거)"
+  },
+  {
+   "name": "이법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A2",
+   "gloss": "x 는 공공기관의 운영에 관한 법률 (이 법)"
+  },
+  {
+   "name": "상임임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A37.P1",
+   "gloss": "x 는 공기업ㆍ준정부기관의 상임임원"
+  },
+  {
+   "name": "직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A37.P1",
+   "gloss": "x 는 공기업ㆍ준정부기관의 직원"
+  },
+  {
+   "name": "영리업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A37.P1",
+   "gloss": "e 는 직무 외의 영리를 목적으로 하는 업무"
+  },
+  {
+   "name": "종사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A37.P1",
+   "gloss": "x 가 업무 e 에 종사한다"
+  },
+  {
+   "name": "허가받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A37.P2",
+   "gloss": "허가자 y 가 x 에게 허가를 내렸다"
+  },
+  {
+   "name": "비영리겸업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A37.P2",
+   "gloss": "e 는 비영리 목적의 업무를 겸하는 것"
+  },
+  {
+   "name": "영리범위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A37.P3",
+   "instrument": "대통령령",
+   "what": "제1항의 영리를 목적으로 하는 업무의 범위"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A26.P1",
+   "gloss": "x 가 y 를 임명한다"
+  },
+  {
+   "name": "복수추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A26.P1",
+   "gloss": "임원추천위원회 x 가 사람 y 를 복수로 추천한다"
+  },
+  {
+   "name": "준정부기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A26.P1",
+   "gloss": "x 는 준정부기관의 장"
+  },
+  {
+   "name": "준정부기관상임이사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A26.P2",
+   "gloss": "x 는 준정부기관의 상임이사"
+  },
+  {
+   "name": "준정부기관비상임이사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A26.P3",
+   "gloss": "x 는 준정부기관의 비상임이사"
+  },
+  {
+   "name": "준정부기관감사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A26.P5",
+   "gloss": "x 는 준정부기관의 감사"
+  },
+  {
+   "name": "근로자대표추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A26.P3",
+   "gloss": "x 가 y 를 근로자대표로서 추천한다"
+  },
+  {
+   "name": "재직근로자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A26.P3",
+   "gloss": "y 는 기관 x 에서 3년 이상 재직한 소속 근로자"
+  },
+  {
+   "name": "규모기준이상",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기관 규모 기준",
+   "src": "L010375.A26.P1"
+  },
+  {
+   "name": "특수성해당",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "업무내용 특수성에 따른 준정부기관 지정",
+   "src": "L010375.A26.P1"
+  },
+  {
+   "name": "비상임이사추천절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "비상임이사의 추천 및 동의 절차",
+   "src": "L010375.A26.P7"
+  },
+  {
+   "name": "재정경제부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A26.P5",
+   "gloss": "x 는 재정경제부장관"
+  },
+  {
+   "name": "운영위원회심의의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A26.P5",
+   "gloss": "운영위원회가 사람 y 에 대해 심의ㆍ의결을 거침"
+  },
+  {
+   "name": "제청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A26.P1",
+   "gloss": "x 가 y 의 임명을 제청한다"
+  },
+  {
+   "name": "동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A26.P3",
+   "gloss": "x 가 y 에 대해 과반수 동의를 한다"
+  },
+  {
+   "name": "감사원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A97",
+   "gloss": "x 는 감사원"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "사원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사단·회사 y 의 사원"
+  },
+  {
+   "name": "사기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 의사표시 y 를 하게 한 사기"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A32.P1",
+   "gloss": "x 가 기관 y 를 대표한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A32.P1",
+   "gloss": "x 가 업무 y 를 총괄한다"
+  },
+  {
+   "name": "경영성과책임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A32.P1",
+   "gloss": "x 가 기관 y 의 경영성과에 대하여 책임을 진다"
+  },
+  {
+   "name": "이익상반",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A32.P2",
+   "gloss": "사항 e 에서 기관장 x 의 이익과 기관 y 의 이익이 상반된다"
+  },
+  {
+   "name": "대행",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A32.P3",
+   "gloss": "x 가 직무 y 를 대행한다 (z 는 기관)"
+  },
+  {
+   "name": "직무수행불능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010375.A32.P3",
+   "phrase": "부득이한 사유로 그 직무를 수행할 수 없을 때"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A32.P4",
+   "gloss": "x 가 안건 y 를 심의한다"
+  },
+  {
+   "name": "의결참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A32.P4",
+   "gloss": "x 가 안건 y 의 의결에 참여한다"
+  },
+  {
+   "name": "감사수행",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A32.P5",
+   "gloss": "x 가 기준 z 에 따라 기관 y 의 업무와 회계를 감사한다"
+  },
+  {
+   "name": "의견제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A32.P5",
+   "gloss": "x 가 의견 y 를 이사회에 제출한다"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A32.P6",
+   "gloss": "x 가 감사 또는 감사위원회 y 의 임무수행에 필요한 지원을 한다"
+  },
+  {
+   "name": "감사기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A32.P5",
+   "instrument": "운영위원회",
+   "what": "감사기준 설정"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "설정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A46.P1",
+   "gloss": "사건 e 로 개체 y 를 설정함"
+  },
+  {
+   "name": "중장기경영목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A46.P1",
+   "gloss": "x 는 5회계연도(또는 3회계연도) 이상의 중장기 경영목표"
+  },
+  {
+   "name": "확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A46.P1",
+   "gloss": "사건 e 로 개체 y 를 확정함(이사회 의결을 거쳐)"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A46.P1",
+   "gloss": "사건 e 로 개체 y 를 제출함"
+  },
+  {
+   "name": "요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A46.P4",
+   "gloss": "사건 e 로 개체 y 의 변경을 요구함"
+  },
+  {
+   "name": "경영목표변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A46.P3",
+   "gloss": "x 는 수립된 경영목표의 변경"
+  },
+  {
+   "name": "이사회의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A46.P1",
+   "gloss": "사건 e 로 이사회 의결 e 가 있음"
+  },
+  {
+   "name": "매년10월31일까지",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "매년 10월 31일까지",
+   "src": "L010375.A46.P1",
+   "gloss": "사건 a 로부터 e 까지 기한"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체 없이",
+   "src": "L010375.A46.P3",
+   "gloss": "사건 a 로부터 e 까지 지체 없이"
+  },
+  {
+   "name": "지정후3개월이내",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지정 후 3개월 이내",
+   "src": "L010375.A46.P2",
+   "gloss": "지정 a 로부터 e 까지 3개월 이내"
+  },
+  {
+   "name": "경영환경고려",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A46.P1",
+   "gloss": "x 가 사업내용·경영환경·계약내용 등을 고려함"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "계약안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P1",
+   "gloss": "x 는 기관장 임명과 관련해 이사회가 작성하는 계약안"
+  },
+  {
+   "name": "임원추천위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A25.P1",
+   "gloss": "x 는 임원추천위원회"
+  },
+  {
+   "name": "기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A17.P1.I13",
+   "gloss": "x 는 기관장"
+  },
+  {
+   "name": "공기업장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P3",
+   "gloss": "x 는 공기업의 장"
+  },
+  {
+   "name": "상임이사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P7",
+   "gloss": "x 는 해당 기관의 상임이사"
+  },
+  {
+   "name": "성과계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P7",
+   "gloss": "x 는 기관장과 상임이사 사이의 성과계약"
+  },
+  {
+   "name": "이행실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P7",
+   "gloss": "x 는 성과계약의 이행실적"
+  },
+  {
+   "name": "계약이행보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P6",
+   "gloss": "x 는 계약 이행에 관한 보고서"
+  },
+  {
+   "name": "계약체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A31.P3",
+   "gloss": "e 는 사건 c 에 관한 계약 체결 행위"
+  },
+  {
+   "name": "변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P2",
+   "gloss": "e 는 계약 내용·조건의 변경 행위"
+  },
+  {
+   "name": "참여",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P1",
+   "gloss": "e 는 이사회 계약안 의결에 참여하는 행위"
+  },
+  {
+   "name": "재임중",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "재임 중",
+   "src": "L010375.A31.P6"
+  },
+  {
+   "name": "미리",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "미리",
+   "src": "L010375.A31.P3"
+  },
+  {
+   "name": "불가피사정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "불가피한 사정",
+   "src": "L010375.A31.P4"
+  },
+  {
+   "name": "지정당시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A31.P5"
+  },
+  {
+   "name": "잔여임기미달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P5"
+  },
+  {
+   "name": "구체적경영목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P1"
+  },
+  {
+   "name": "성과급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A31.P1"
+  },
+  {
+   "name": "대통령령규모기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기관 규모 기준",
+   "src": "L010375.A25.P1"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "자회사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A342_2",
+   "gloss": "x 는 회사 y 의 자회사"
+  },
+  {
+   "name": "사채",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A469",
+   "gloss": "x 는 회사 y 의 사채"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "소송대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A87",
+   "gloss": "x 는 소송 당사자 y 의 소송대리인"
+  },
+  {
+   "name": "변호사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A87",
+   "gloss": "x 는 변호사"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "경영공시사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P1",
+   "gloss": "x 는 기관 y 가 공시해야 하는 경영 사항"
+  },
+  {
+   "name": "공시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P1",
+   "gloss": "x 는 기관 y 가 사항을 공시한다"
+  },
+  {
+   "name": "공시사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P1",
+   "gloss": "x 는 공시된 사항 y"
+  },
+  {
+   "name": "공공기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A11.P1",
+   "see": "L010375.A11.P1",
+   "gloss": "공공기관 (다른 법령 정의어, 후보)"
+  },
+  {
+   "name": "비공개사유",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010375.A11.P1",
+   "see": "L001357.A9",
+   "gloss": "x 는 정보 y 가 공공기관의 정보공개에 관한 법률 제9조 비공개 사유에 해당함"
+  },
+  {
+   "name": "국가안보필요",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010375.A11.P1",
+   "phrase": "국가안보를 위하여 필요하다고 인정하는",
+   "gloss": "주무기관 장이 국가안보를 위하여 필요하다고 인정함"
+  },
+  {
+   "name": "운영위원회협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P1",
+   "gloss": "주무기관 장이 운영위원회와 협의함"
+  },
+  {
+   "name": "부분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P1",
+   "gloss": "x 는 공시 대상 중 해당되는 부분 y"
+  },
+  {
+   "name": "비치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P2",
+   "gloss": "x 는 사무소에 서류 y 를 비치함"
+  },
+  {
+   "name": "열람",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P3",
+   "gloss": "x 는 자 y 에게 공시사항을 열람하게 함"
+  },
+  {
+   "name": "사본교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P3",
+   "gloss": "x 는 자 y 에게 사본이나 복제물을 내줌"
+  },
+  {
+   "name": "열람청구자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A11.P3",
+   "gloss": "y 는 x 공시사항의 열람이나 복사를 요구하는 자"
+  },
+  {
+   "name": "경영공시필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A11.P4",
+   "instrument": "대통령령",
+   "what": "경영공시에 관하여 필요한 사항"
+  },
+  {
+   "name": "비용부담규정준용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A11.P3",
+   "gloss": "비용 부담에 관하여 정보공개법 제17조를 준용함"
+  },
+  {
+   "name": "통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A11.P1",
+   "gloss": "placeholder"
+  },
+  {
+   "name": "심의의결통과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A25.P1",
+   "gloss": "사람 p 가 운영위원회의 심의ㆍ의결을 거친 상태 (p, 기관 y)"
+  },
+  {
+   "name": "상임감사위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A25.P2",
+   "gloss": "x 는 기관 y 의 상임감사위원 (감사위원회 감사위원인 상임이사)"
+  },
+  {
+   "name": "국공립학교교원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A25.P3.I1",
+   "gloss": "x 는 국공립학교의 교원"
+  },
+  {
+   "name": "경영학식경험",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "경영에 관한 학식과 경험이 풍부한",
+   "src": "L010375.A25.P3.I1",
+   "gloss": "사람 x 가 경영에 관한 학식과 경험이 풍부함 (기관 y 기준)"
+  },
+  {
+   "name": "기관소속근로자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A25.P3.I2",
+   "gloss": "x 는 기관 y 에 3년 이상 재직한 소속 근로자"
+  },
+  {
+   "name": "근로자대표동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A25.P3.I2",
+   "gloss": "사람 x 가 근로자대표의 추천이나 근로자 과반수의 동의를 받음"
+  },
+  {
+   "name": "지정당시비상임이사없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A25.P4",
+   "gloss": "x 는 제6조 지정 당시 비상임이사가 없는 공기업"
+  },
+  {
+   "name": "대통령령기준이하",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기관 규모가 기준 이하인 공기업 (임명 절차 분기)",
+   "src": "L010375.A25.P1"
+  },
+  {
+   "name": "해임사유있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A25.P6",
+   "gloss": "x 는 임명권자가 해임하거나 정관으로 정한 사유가 있는 상태"
+  },
+  {
+   "name": "임기중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A25.P6",
+   "gloss": "사건 e 가 임기 중에 일어남 (x 는 공기업장)"
+  },
+  {
+   "name": "절차및필요사항정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제3항제2호 비상임이사 추천·동의 절차와 그 밖의 필요한 사항",
+   "src": "L010375.A25.P7"
+  },
+  {
+   "name": "공기업지정사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A6",
+   "gloss": "공공기관 지정 절차 (제6조)"
+  },
+  {
+   "name": "정관기재사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A16.P1",
+   "gloss": "c 는 정관 k 에 기재되어야 하는 사항 (각 호 항목)"
+  },
+  {
+   "name": "기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A16.P1",
+   "gloss": "x 가 정관 k 에 사항 c 를 기재한다"
+  },
+  {
+   "name": "해당없음",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010375.A16.P1",
+   "phrase": "형태와 특성 및 업무내용상 해당되지 아니하는",
+   "gloss": "사항 c 가 기관 x 의 형태·특성·업무내용상 해당되지 않음"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A16.P2",
+   "gloss": "주무기관 y 가 정관 k 에 대해 인가함 (사건 e)"
+  },
+  {
+   "name": "정관기재사항변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A16.P2",
+   "gloss": "기관 x 가 인가받은 정관 k 의 기재사항을 변경함"
+  },
+  {
+   "name": "인가준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A16.P2",
+   "gloss": "기재사항 변경에도 인가 절차를 적용함"
+  },
+  {
+   "name": "법률안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 법률안"
+  },
+  {
+   "name": "자본금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A451",
+   "gloss": "x 는 회사 y 의 자본금"
+  },
+  {
+   "name": "기관신설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A7.P1",
+   "gloss": "e 는 기관 y 를 신설하는 사건 (법률에 따라)"
+  },
+  {
+   "name": "법률에의한신설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A7.P1",
+   "gloss": "x 는 법률에 따라 기관을 신설하고자 하는 상황의 기관"
+  },
+  {
+   "name": "출연근거규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A7.P1.I1",
+   "gloss": "x 는 법률안에 정부의 출연근거가 규정된 기관"
+  },
+  {
+   "name": "출자규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A7.P1.I3",
+   "gloss": "x 는 법률안에 정부 또는 정부와 공공기관이 합하여 자본금의 100분의 30 이상을 출자하는 것으로 규정된 기관"
+  },
+  {
+   "name": "입법예고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A7.P1",
+   "gloss": "e 는 법률안 y 를 입법예고하는 사건"
+  },
+  {
+   "name": "타당성심사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A7.P1",
+   "gloss": "e 는 기관 신설의 타당성에 대한 심사 사건"
+  },
+  {
+   "name": "심사요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A7.P1",
+   "gloss": "e 는 공공기관운영위원회에 대해 타당성 심사를 요청하는 사건"
+  },
+  {
+   "name": "심사사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A7.P2",
+   "gloss": "e 는 기관 신설 및 재정지원 등의 필요성과 효과 등을 심사하는 사건"
+  },
+  {
+   "name": "심사요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A7.P2",
+   "gloss": "x 는 제1항에 따라 심사를 요청받은 사건 a 를 겪음"
+  },
+  {
+   "name": "결과통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A7.P2",
+   "gloss": "e 는 심의ㆍ의결 결과를 주무기관의 장에게 통보하는 사건"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A7.P3",
+   "gloss": "x 는 제1항 및 제2항에 따른 기관 신설의 타당성 심사 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기관 신설의 타당성 심사 등에 관하여 필요한 사항",
+   "src": "L010375.A7.P3"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A28.P1",
+   "gloss": "x 의 임기는 기간 y"
+  },
+  {
+   "name": "임명됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A28.P1",
+   "gloss": "x 가 기관 y 의 임원으로 임명됨"
+  },
+  {
+   "name": "연임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A28.P2",
+   "gloss": "x 가 기간 단위로 연임됨(임기 y 기준)"
+  },
+  {
+   "name": "연임여부결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A28.P2",
+   "gloss": "임명권자 x 가 임원 y 의 연임 여부를 결정"
+  },
+  {
+   "name": "연임시추천생략",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A28.P3",
+   "gloss": "임원 x 의 연임에 임원추천위원회 추천을 거치지 아니함"
+  },
+  {
+   "name": "계약재체결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A28.P4",
+   "gloss": "x 가 기관장 y 와 계약을 다시 체결함"
+  },
+  {
+   "name": "추천위원회협의생략",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A28.P4",
+   "gloss": "기관장 연임 시 임원추천위원회 협의를 거치지 아니함"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A28.P5",
+   "gloss": "x 가 기간 y 동안 직무를 수행함"
+  },
+  {
+   "name": "후임자임명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A28.P5",
+   "gloss": "임기 만료 임원의 후임자가 임명됨"
+  },
+  {
+   "name": "임기개시당시법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A28.P1",
+   "gloss": "임원 x 의 임기는 임기 개시 당시 법령 등에 따름"
+  },
+  {
+   "name": "재직중지정당시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A28.P1",
+   "gloss": "x 는 공기업·준정부기관 지정 당시 재직 중인 임원"
+  },
+  {
+   "name": "경영실적평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A48",
+   "gloss": "기관장 x 의 경영실적 평가 결과 y"
+  },
+  {
+   "name": "성과계약이행평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A31.P7",
+   "gloss": "상임이사 x 의 성과계약 이행실적 평가 결과 y"
+  },
+  {
+   "name": "직무수행실적평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A36",
+   "gloss": "비상임이사·감사 x 의 직무수행실적 평가 결과 y"
+  },
+  {
+   "name": "연임계약",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A31.P3",
+   "gloss": "계약 y 가 기관장 x 와 체결됨"
+  },
+  {
+   "name": "공공기관기능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A14.P1",
+   "gloss": "x 는 공공기관이 수행하는 기능"
+  },
+  {
+   "name": "적정성점검",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A14.P1",
+   "gloss": "사건 e 는 개체 c(기능)의 적정성을 점검하는 행위"
+  },
+  {
+   "name": "계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A14.P1",
+   "gloss": "x 는 기관통폐합·기능 재조정·민영화 등에 관한 계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A14.P1",
+   "gloss": "사건 e 는 개체 c(계획)를 수립하는 행위"
+  },
+  {
+   "name": "국회상임위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A14.P1",
+   "gloss": "x 는 국회 소관 상임위원회"
+  },
+  {
+   "name": "보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A14.P1",
+   "gloss": "사건 e 는 개체 c 를 보고하는 행위"
+  },
+  {
+   "name": "연구개발기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A5.P5",
+   "gloss": "x 는 연구개발을 목적으로 하는 기관"
+  },
+  {
+   "name": "세분지정기타공공기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A14.P2",
+   "gloss": "x 는 제5조제5항에 따라 세분하여 지정된 기타공공기관"
+  },
+  {
+   "name": "성격업무특성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A14.P2",
+   "gloss": "x 는 기관의 성격 및 업무 특성"
+  },
+  {
+   "name": "반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A14.P2",
+   "gloss": "사건 e 는 개체 c 를 반영하는 행위"
+  },
+  {
+   "name": "실적보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A14.P3",
+   "gloss": "x 는 집행 실적에 관한 보고서"
+  },
+  {
+   "name": "집행실태",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A14.P4",
+   "gloss": "x 는 계획 집행실태"
+  },
+  {
+   "name": "확인점검",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A14.P4",
+   "gloss": "사건 e 는 개체 c 의 집행실태를 확인·점검하는 행위"
+  },
+  {
+   "name": "원활집행조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A14.P4",
+   "gloss": "x 는 원활한 계획집행을 위하여 필요한 조치"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항·제3항·제4항에 따른 계획의 수립 및 집행 등에 관하여 필요한 사항",
+   "src": "L010375.A14.P5"
+  },
+  {
+   "name": "필요한사항",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 사항",
+   "src": "L010375.A14.P5"
+  },
+  {
+   "name": "자율운영침해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51.P1",
+   "gloss": "x 의 자율적 운영이 침해되는 상태"
+  },
+  {
+   "name": "감독사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51.P1",
+   "gloss": "x 는 사건 e 가 감독하는 사항 (기관 사항 관계)"
+  },
+  {
+   "name": "명시감독범위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51.P1",
+   "gloss": "법령이 감독의 내용과 범위를 구체적으로 명시한 감독 e"
+  },
+  {
+   "name": "감독",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51",
+   "gloss": "x 가 y 를 감독하는 사건 (감독 행위의 대상 y)"
+  },
+  {
+   "name": "경영지침이행사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51.P2",
+   "gloss": "x 는 경영지침 이행에 관한 사항"
+  },
+  {
+   "name": "위탁사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51.P3.I1",
+   "gloss": "x 는 주무기관의 장이 위탁한 사업 또는 소관 업무와 직접 관련된 사업"
+  },
+  {
+   "name": "적정수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51.P3.I1",
+   "gloss": "x 의 적정한 수행 (사업 수행의 적정성)"
+  },
+  {
+   "name": "관계법령정함사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A51.P3.I1",
+   "instrument": "관계 법령",
+   "what": "주무기관의 감독 사항을 그 밖에 관계 법령에서 정하는 사항"
+  },
+  {
+   "name": "감독적정성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51.P4",
+   "gloss": "x 감독의 적정성"
+  },
+  {
+   "name": "점검",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51.P4",
+   "gloss": "x 가 y 를 점검하는 사건"
+  },
+  {
+   "name": "개선조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51.P4",
+   "gloss": "x 가 y 의 개선에 필요한 조치를 취하는 사건"
+  },
+  {
+   "name": "점검방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A51.P4",
+   "instrument": "대통령령",
+   "what": "감독 적정성 점검의 방법과 절차"
+  },
+  {
+   "name": "사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51.P2",
+   "gloss": "x 는 사항 (감독 대상이 되는 사항)"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "공소청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A59_2",
+   "gloss": "x 는 공소청 (각급 공소청)"
+  },
+  {
+   "name": "수사기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 수사기관 (검사·사법경찰관리)"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "공소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소"
+  },
+  {
+   "name": "공소제기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A246",
+   "gloss": "x 는 공소의 제기"
+  },
+  {
+   "name": "수사기관등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_3.P2",
+   "gloss": "x 는 수사기관등 (수사기관과 공소청 등)"
+  },
+  {
+   "name": "공공기관임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53_2",
+   "gloss": "x 는 공공기관의 임직원"
+  },
+  {
+   "name": "사건조사수사시작",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A53_2",
+   "gloss": "e 는 사건 k 에 관한 조사나 수사를 시작한 사건"
+  },
+  {
+   "name": "사건조사수사종료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A53_2",
+   "gloss": "e 는 사건 k 에 관한 조사나 수사를 마친 사건 (공소청은 공소제기 여부 결정)"
+  },
+  {
+   "name": "직무관련사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53_2.I1",
+   "gloss": "k 는 직무와 관련된 사건"
+  },
+  {
+   "name": "성관련비위사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53_2.I2",
+   "gloss": "k 는 성관련 비위행위와 관련된 사건"
+  },
+  {
+   "name": "음주운전음주측정불응사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53_2.I3",
+   "gloss": "k 는 도로교통법 제44조 음주운전 또는 음주측정 불응과 관련된 사건"
+  },
+  {
+   "name": "통보기한",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010375.A53_2",
+   "phrase": "10일 이내",
+   "gloss": "a 에서 e 까지 10일 이내"
+  },
+  {
+   "name": "경영혁신추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A15.P1",
+   "gloss": "e 는 개체 x 가 경영효율성 제고 및 공공서비스 품질 개선을 위하여 추진하는 지속적 경영혁신 사건"
+  },
+  {
+   "name": "경영혁신지원조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A15.P2",
+   "gloss": "e 는 운영위원회 x 가 경영혁신을 지원하기 위하여 심의ㆍ의결을 거쳐 취하는 조치 사건 (지침 제정, 혁신수준 진단 등)"
+  },
+  {
+   "name": "연구개발목적기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A15.P2",
+   "gloss": "x 는 연구개발을 목적으로 하는 기관 등 제5조제5항에 따라 세분하여 지정된 기타공공기관"
+  },
+  {
+   "name": "기관특성반영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A15.P2",
+   "gloss": "e 는 기관 x 의 성격 및 업무 특성을 반영하는 사건"
+  },
+  {
+   "name": "경영혁신수준",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A15.P2",
+   "phrase": "필요한 조치",
+   "gloss": "혁신수준 진단 등 필요한 조치의 범위 (불확정)"
+  },
+  {
+   "name": "감사실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52.P1",
+   "gloss": "e 는 주체 x 가 개체 y 에 대해 감사를 실시하는 사건"
+  },
+  {
+   "name": "감사위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52.P2",
+   "gloss": "e 는 감사원이 감사를 관계 행정기관의 장 등에게 위탁하는 사건"
+  },
+  {
+   "name": "감사대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52.P2",
+   "gloss": "e 는 감사원이 감사를 관계 행정기관의 장 등에게 대행하게 하는 사건"
+  },
+  {
+   "name": "감사원규칙정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52.P3",
+   "gloss": "e 는 감사원규칙으로 범위와 필요 사항을 정하는 사건"
+  },
+  {
+   "name": "감사원감사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52.P3",
+   "gloss": "x 는 공기업ㆍ준정부기관에 대한 감사원 감사 대상 사건"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "사원총회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사원총회"
+  },
+  {
+   "name": "주주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A331",
+   "gloss": "x 는 회사 y 의 주주"
+  },
+  {
+   "name": "주주총회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A361",
+   "gloss": "x 는 회사 y 의 주주총회"
+  },
+  {
+   "name": "구성원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A18.P1",
+   "gloss": "y 는 기관 x 의 이사회를 구성하는 이사"
+  },
+  {
+   "name": "연합설립기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A18.P1.I1",
+   "gloss": "x 는 다른 법률에 따라 지역·직종별 기관의 연합으로 설립된 공기업·준정부기관"
+  },
+  {
+   "name": "사원총회기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A18.P1.I1",
+   "gloss": "x 는 주주총회나 출자자총회 등 사원총회가 있는 기관"
+  },
+  {
+   "name": "지정당시정수초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A18.P1.I2",
+   "gloss": "x 는 제6조 지정 당시 이사 정수가 15인을 초과한 기관이고 y 는 그 초과 정수가 보장되는 기간"
+  },
+  {
+   "name": "비상임이사선임초과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A18.P1.I3",
+   "gloss": "x 는 제25조제4항에 따른 비상임이사 선임으로 15인을 초과하게 된 기관"
+  },
+  {
+   "name": "시장형공기업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A18.P2",
+   "gloss": "x 는 시장형 공기업"
+  },
+  {
+   "name": "준시장형공기업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A18.P2",
+   "gloss": "x 는 준시장형 공기업"
+  },
+  {
+   "name": "자산규모2조이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A18.P2",
+   "gloss": "x 의 자산규모가 2조원 이상"
+  },
+  {
+   "name": "선임비상임이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A21",
+   "gloss": "y 는 기관 x 의 선임비상임이사"
+  },
+  {
+   "name": "이사회의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A18.P2",
+   "gloss": "y 는 기관 x 의 이사회 의장"
+  },
+  {
+   "name": "직무대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A18.P2",
+   "gloss": "y 는 이사회 의장 x 의 직무를 대행하는 비상임이사"
+  },
+  {
+   "name": "지정당시법령의사람",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A18.P3",
+   "gloss": "y 는 지정 당시 법령에서 정한 이사회 의장"
+  },
+  {
+   "name": "겸임금지법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A18.P4",
+   "gloss": "x 는 기관장과 이사회 의장의 겸임을 금지하는 다른 법률"
+  },
+  {
+   "name": "위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A9",
+   "gloss": "x 는 운영위원회의 위원"
+  },
+  {
+   "name": "위원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A9",
+   "gloss": "x 는 운영위원회의 위원장"
+  },
+  {
+   "name": "상임위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A9",
+   "gloss": "x 는 운영위원회의 상임위원"
+  },
+  {
+   "name": "사무처장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A9.P1.I6",
+   "gloss": "x 는 제10조의2제1항에 따른 사무처의 장"
+  },
+  {
+   "name": "구성원자격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A9.P1",
+   "gloss": "e 는 운영위원회 구성 자격을 주는 사건, c 는 해당 위원 지위"
+  },
+  {
+   "name": "지명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A9.P2",
+   "gloss": "e 는 x 가 y 를 지명하는 사건"
+  },
+  {
+   "name": "추천",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A9.P1.I5",
+   "gloss": "e 는 x 가 y 를 추천하는 사건"
+  },
+  {
+   "name": "위촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A9.P1.I5",
+   "gloss": "e 는 대통령이 y 를 위촉하는 사건"
+  },
+  {
+   "name": "부득이사유직무불능",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부득이한 사유로 직무를 수행할 수 없을 때",
+   "src": "L010375.A9.P3"
+  },
+  {
+   "name": "성실수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A9.P5",
+   "gloss": "e 는 x 가 양심에 따라 직무를 성실히 수행하는 사건"
+  },
+  {
+   "name": "해촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A9.P6",
+   "gloss": "e 는 대통령이 위원 y 를 해촉하는 사건"
+  },
+  {
+   "name": "심신장애직무불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A9.P6.I1",
+   "gloss": "x 가 심신장애로 직무를 수행할 수 없게 된 상태"
+  },
+  {
+   "name": "위원부적합",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "위원으로 적합하지 아니하다고 인정된",
+   "src": "L010375.A9.P6.I2"
+  },
+  {
+   "name": "형사기소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A9.P6.I3",
+   "gloss": "x 가 직무 관련 형사사건으로 기소된 상태"
+  },
+  {
+   "name": "구성사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "운영위원회의 구성에 관하여 필요한 사항",
+   "src": "L010375.A9.P8"
+  },
+  {
+   "name": "관계행정기관차관",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "관계 행정기관의 차관ㆍ차장 또는 이에 상당하는 공무원의 범위",
+   "src": "L010375.A9.P1.I3"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "국민에게서비스제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A13.P1",
+   "gloss": "x 는 국민에게 직접 서비스를 제공하는 공공기관"
+  },
+  {
+   "name": "고객헌장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A13.P1",
+   "gloss": "x 는 고객헌장 문서"
+  },
+  {
+   "name": "고객헌장포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A13.P1",
+   "gloss": "c 는 고객헌장에 포함되는 사항 (기본임무·서비스내용·불만처리·향상노력 등)"
+  },
+  {
+   "name": "고객헌장제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A13.P1",
+   "gloss": "e 는 주체 x 가 고객헌장 y 를 제정하는 사건"
+  },
+  {
+   "name": "고객헌장공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A13.P1",
+   "gloss": "e 는 주체 x 가 고객헌장 y 를 공표하는 사건"
+  },
+  {
+   "name": "서비스고객",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A13.P2",
+   "gloss": "y 는 기관 x 의 서비스를 제공받는 국민"
+  },
+  {
+   "name": "고객만족도조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A13.P2",
+   "gloss": "e 는 고객만족도 조사 사건"
+  },
+  {
+   "name": "고객만족도조사실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A13.P2",
+   "gloss": "e 는 주체 x 가 고객만족도 조사를 실시하는 사건"
+  },
+  {
+   "name": "연1회이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A13.P2",
+   "gloss": "e 는 연 1회 이상 주기로 이루어지는 사건"
+  },
+  {
+   "name": "통합실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A13.P2",
+   "gloss": "e 는 운영위원회 x 가 공공기관으로 하여금 고객만족도 조사를 통합하여 실시하게 하는 사건"
+  },
+  {
+   "name": "결과종합공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A13.P2",
+   "gloss": "e 는 운영위원회 x 가 조사 결과를 종합하여 공표하는 사건"
+  },
+  {
+   "name": "통합실시요건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A13.P2",
+   "gloss": "e 는 통합 실시 및 결과 공표의 요건 사건 ('이 경우')"
+  },
+  {
+   "name": "상인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A4",
+   "gloss": "x 는 자기명의로 상행위를 하는 자 (당연상인)"
+  },
+  {
+   "name": "호선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A21",
+   "gloss": "사건 e 에서 선임비상임이사 x 를 비상임이사 중에서 호선으로 정함"
+  },
+  {
+   "name": "준시장형공기업자산2조이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A21",
+   "gloss": "x 는 자산규모가 2조원 이상인 준시장형 공기업"
+  },
+  {
+   "name": "선임비상임이사자격직무등사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A21.P3",
+   "instrument": "대통령령",
+   "what": "선임비상임이사의 자격과 직무수행 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "임원임명목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A24_2.P1",
+   "gloss": "x 는 양성평등 실현을 위한 임원임명목표"
+  },
+  {
+   "name": "양성평등",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A24_2.P1",
+   "phrase": "양성평등을 실현하기 위한"
+  },
+  {
+   "name": "연차별목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A24_2.P2",
+   "gloss": "x 는 임원임명에 대한 연차별 목표"
+  },
+  {
+   "name": "연차별보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A24_2.P3",
+   "gloss": "x 는 연차별 보고서"
+  },
+  {
+   "name": "목표수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24_2.P2",
+   "gloss": "사건 e 에서 x 가 y 를 수립"
+  },
+  {
+   "name": "이행노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24_2.P2",
+   "gloss": "x 가 목표 y 의 이행을 위하여 노력"
+  },
+  {
+   "name": "보고서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24_2.P3",
+   "gloss": "사건 e 에서 x 가 보고서 y 를 제출"
+  },
+  {
+   "name": "준비금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A458",
+   "gloss": "x 는 회사 y 의 준비금"
+  },
+  {
+   "name": "준비금전입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43_2.P1",
+   "gloss": "c 는 사건 k 에서 이익준비금·사업확장적립금 등 준비금을 자본금으로 전입하는 행위"
+  },
+  {
+   "name": "전입협의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_2.P1",
+   "gloss": "e 는 재정경제부장관과의 사전 협의 행위"
+  },
+  {
+   "name": "전입사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43_2.P2",
+   "gloss": "c 는 사건 k 에서 준비금 자본금 전입이 이루어졌다는 사실"
+  },
+  {
+   "name": "절차선행",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010375.A43_2.P1",
+   "phrase": "관련 절차를 거치기 전에",
+   "gloss": "사건 a 가 이사회·주주총회 등 관련 절차보다 앞선다"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "판결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A198",
+   "gloss": "x 는 판결"
+  },
+  {
+   "name": "채용비위행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_3.P2",
+   "gloss": "x 는 채용비위와 관련된 비위행위"
+  },
+  {
+   "name": "유죄확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52_4.P1",
+   "gloss": "x 가 사건 k 에 관하여 유죄판결이 확정됨"
+  },
+  {
+   "name": "가중처벌대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001676.A2",
+   "gloss": "x 가 사건 k 에 관하여 특정범죄 가중처벌 등에 관한 법률 제2조에 따라 가중처벌되는 경우"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52_4.P1",
+   "gloss": "사건 e 에서 x 가 인적사항 및 비위행위 사실을 공개"
+  },
+  {
+   "name": "인적사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52_4.P1",
+   "gloss": "c 는 개인의 인적사항"
+  },
+  {
+   "name": "명단공개절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A52_4.P2",
+   "instrument": "대통령령",
+   "what": "명단 공개의 구체적인 내용 및 절차 등에 필요한 사항"
+  },
+  {
+   "name": "주식",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A329",
+   "gloss": "x 는 회사 y 의 주식"
+  },
+  {
+   "name": "주권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A355",
+   "gloss": "x 는 주권"
+  },
+  {
+   "name": "소수주주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A360_24",
+   "gloss": "x 는 회사 y 의 소수주주"
+  },
+  {
+   "name": "주주제안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A363_2",
+   "gloss": "x 는 주주제안"
+  },
+  {
+   "name": "상장증권시장",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A54",
+   "instrument": "대통령령",
+   "what": "소수주주권 준용 제외 대상이 되는 증권시장의 범위"
+  },
+  {
+   "name": "소수주주권행사",
+   "arity": 2,
+   "kind": "def",
+   "src": "L010375.A54",
+   "params": [
+    "x",
+    "i"
+   ],
+   "def": "소수주주(x,i)"
+  },
+  {
+   "name": "준용대상규정",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A54",
+   "see": "L001702.A542_6"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A38",
+   "gloss": "x 는 회계연도 개념의 대상 (기관 회계의 기간 단위)"
+  },
+  {
+   "name": "정부회계연도",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001444.A66",
+   "gloss": "x 는 정부의 회계연도"
+  },
+  {
+   "name": "회계연도따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A38",
+   "gloss": "x 의 회계연도는 y 의 회계연도를 따른다 (x 는 기관, y 는 정부의 회계연도 단위)"
+  },
+  {
+   "name": "책임경영체제확립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A3",
+   "gloss": "x 는 공공기관의 책임경영체제가 확립된 상태"
+  },
+  {
+   "name": "자율운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A3",
+   "gloss": "x 는 공공기관의 자율적 운영"
+  },
+  {
+   "name": "자율운영보장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A3",
+   "gloss": "x 는 공공기관의 자율적 운영이 보장된 상태"
+  },
+  {
+   "name": "소관사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A8_2",
+   "gloss": "x 는 운영위원회의 소관 사무 항목 y 에 속한다"
+  },
+  {
+   "name": "사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2",
+   "gloss": "x 는 운영위원회가 수행하는 사무 항목"
+  },
+  {
+   "name": "정책수립사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I1",
+   "gloss": "x 는 공공기관 정책 수립에 관한 사항"
+  },
+  {
+   "name": "법해석사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I2",
+   "gloss": "x 는 공공기관의 운영에 관한 법률의 해석·개정 및 운영에 관한 사항"
+  },
+  {
+   "name": "위원회운영사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I3",
+   "gloss": "x 는 운영위원회의 운영, 소위원회와 자문단의 구성 및 운영 사항"
+  },
+  {
+   "name": "기관지정사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I4",
+   "gloss": "x 는 공공기관의 지정, 유형 구분, 변경지정 및 지정해제에 관한 사항"
+  },
+  {
+   "name": "경영공시사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I5",
+   "gloss": "x 는 공공기관의 경영공시에 관한 사항"
+  },
+  {
+   "name": "고객사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I6",
+   "gloss": "x 는 공공기관의 고객헌장과 고객만족도 조사에 관한 사항"
+  },
+  {
+   "name": "기능혁신사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I7",
+   "gloss": "x 는 공공기관의 기능조정 및 혁신에 관한 사항"
+  },
+  {
+   "name": "임원임면사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I8",
+   "gloss": "x 는 공기업·준정부기관 임원의 임면과 보수 등에 관한 사항"
+  },
+  {
+   "name": "예산회계사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I9",
+   "gloss": "x 는 공기업·준정부기관의 예산, 회계와 자금 운영에 관한 사항"
+  },
+  {
+   "name": "조직인사사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I10",
+   "gloss": "x 는 공기업·준정부기관의 조직 운영과 정원·인사 관리에 관한 사항"
+  },
+  {
+   "name": "경영평가사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I11",
+   "gloss": "x 는 공기업·준정부기관의 경영평가와 감독에 관한 사항"
+  },
+  {
+   "name": "기타사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_2.I12",
+   "gloss": "x 는 그 밖에 공공기관의 운영에 관한 사항"
+  },
+  {
+   "name": "사무처",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A10_2.P1",
+   "gloss": "x 는 운영위원회의 사무를 처리하기 위하여 둔 사무처"
+  },
+  {
+   "name": "사무처설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A10_2.P1",
+   "gloss": "e 는 사무처 x 를 둔다는 설치 행위"
+  },
+  {
+   "name": "사무처소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A10_2.P1",
+   "gloss": "사무처 x 는 운영위원회 y 의 사무를 처리한다"
+  },
+  {
+   "name": "운영필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "운영위원회의 운영 및 사무기구의 조직 등에 필요한 사항 (이 법에서 정한 것 외에)",
+   "src": "L010375.A10_2.P2"
+  },
+  {
+   "name": "기금관리형준정부기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A23.P1",
+   "gloss": "x 는 기금관리형 준정부기관"
+  },
+  {
+   "name": "기금운용심의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A23.P1",
+   "gloss": "x 는 기금운용심의회 (이사회와 분리된 기금운용 심의기구)"
+  },
+  {
+   "name": "주무기관설치의무기구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A23.P1",
+   "gloss": "x 는 y 를 중요정책 심의 기구로 주무기관에 설치하도록 다른 법령에서 정한 기금운용 기구"
+  },
+  {
+   "name": "기금운용사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A23.P2",
+   "gloss": "c 는 기금운용심의회의 기능·구성·운영에 관한 사항"
+  },
+  {
+   "name": "심의의결사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A23.P3",
+   "gloss": "c 는 제17조제1항 각 호 사항 중 기금운용심의회의 심의·의결사항으로 정해진 것"
+  },
+  {
+   "name": "심의의결제외",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A23.P3",
+   "gloss": "사건 e 로 사항 c 를 제17조제1항의 심의·의결사항에서 제외함"
+  },
+  {
+   "name": "국가재정법기금운용규정",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A23.P2",
+   "see": "L010301.A74",
+   "gloss": "c 는 「국가재정법」 제74조에서 정한 기금운용심의회 관련 규정 내용"
+  },
+  {
+   "name": "중요정책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A23.P1",
+   "gloss": "x 는 기금에 대한 중요정책 (심의 대상)"
+  },
+  {
+   "name": "사원총회있는기관",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x) ∧ ∃ g. 사원총회(g) ∧ 소속(g,x)",
+   "src": "L010375.A27",
+   "gloss": "x 는 사원총회가 있는 공기업·준정부기관"
+  },
+  {
+   "name": "사원총회의결요구",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "다른 법령",
+   "what": "임원 선임에 관하여 사원총회 의결을 거치도록 하는 규정",
+   "src": "L010375.A27",
+   "gloss": "다른 법령이 기관 x 의 임원 y 선임에 사원총회 의결을 요구하는지 여부"
+  },
+  {
+   "name": "임원선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A27",
+   "gloss": "x 가 y 를 임원으로 선임하는 행위"
+  },
+  {
+   "name": "사원총회의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A27",
+   "gloss": "사원총회 g 가 사건 e 에서 의결하는 행위"
+  },
+  {
+   "name": "의결거침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A27",
+   "gloss": "사건 e 에서 임원 선임이 사원총회 의결을 거치는 상태"
+  },
+  {
+   "name": "예비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 예비"
+  },
+  {
+   "name": "예비타당성조사결과자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40_2",
+   "gloss": "x 는 예비타당성조사의 결과에 관한 자료"
+  },
+  {
+   "name": "정보공개법7조에따른",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L001357.A7",
+   "see": "L001357.A7",
+   "gloss": "공개 사건 e 가 정보공개법 제7조의 정보의 사전적 공개 절차에 따른다"
+  },
+  {
+   "name": "준예산편성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A41.P1",
+   "gloss": "x 가 회계연도 e 에 준예산을 편성한다 (arity 2: 기관, 회계연도)"
+  },
+  {
+   "name": "예산미확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A41.P1",
+   "gloss": "x 의 회계연도 e 예산이 개시 전까지 확정되지 않았다"
+  },
+  {
+   "name": "부득이사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A41.P1",
+   "phrase": "천재지변 그 밖의 부득이한 사유"
+  },
+  {
+   "name": "예산확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A41.P2",
+   "gloss": "회계연도 e 의 예산이 확정되었다 (arity 2: 기관, 회계연도)"
+  },
+  {
+   "name": "준예산효력상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A41.P2",
+   "gloss": "준예산 s 가 효력을 잃는다"
+  },
+  {
+   "name": "준예산집행간주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A41.P2",
+   "gloss": "준예산 s 에 따라 집행된 예산이 회계연도 e 의 예산에 따라 집행된 것으로 본다"
+  },
+  {
+   "name": "운영계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A42.P1",
+   "gloss": "c 는 사건 k 에서 기관 x 가 수립하는 회계연도 운영계획"
+  },
+  {
+   "name": "운영계획변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A42.P2",
+   "gloss": "c 는 기관 x 가 변경하는 운영계획"
+  },
+  {
+   "name": "예산변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P6",
+   "gloss": "k 는 기관 x 의 확정 예산이 변경된 사건"
+  },
+  {
+   "name": "운영계획제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A42.P3",
+   "gloss": "e 는 운영계획을 운영위원회와 주무기관의 장에게 제출하는 사건"
+  },
+  {
+   "name": "지정당시수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A42.P1",
+   "gloss": "c 는 공기업ㆍ준정부기관 지정 당시 이미 수립되어 있는 운영계획"
+  },
+  {
+   "name": "2개월이내",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010375.A42.P3",
+   "phrase": "2개월 이내"
+  },
+  {
+   "name": "통지불능사유",
+   "arity": 0,
+   "kind": "ot",
+   "src": "L010375.A42.P1",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "중소기업자간경쟁제품",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010998.A6",
+   "see": "중소기업제품 구매촉진 및 판로지원에 관한 법률 제6조",
+   "gloss": "x 는 중소기업자간 경쟁 제품으로 지정된 제품"
+  },
+  {
+   "name": "고시금액이상",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000695.A4.P1",
+   "phrase": "재정경제부장관이 고시한 금액 이상",
+   "gloss": "x 는 재정경제부장관이 고시한 금액 이상의 구매"
+  },
+  {
+   "name": "구매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A44.P1",
+   "gloss": "e 는 개체 y 를 구매하는 사건"
+  },
+  {
+   "name": "구매위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A44.P1",
+   "gloss": "e 는 구매를 조달청장에게 위탁하는 사건"
+  },
+  {
+   "name": "계약방법구매",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A44.P1",
+   "gloss": "e 는 「조달사업에 관한 법률」 제14조에 따른 계약방법으로 하는 구매"
+  },
+  {
+   "name": "특수성전문성안전성고려",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A44.P1",
+   "phrase": "제품의 특수성·전문성 또는 안전성 등을 고려",
+   "gloss": "x 는 제품의 특수성·전문성 또는 안전성 등을 고려한 경우"
+  },
+  {
+   "name": "재정경제부령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A44.P1",
+   "instrument": "재정경제부령",
+   "what": "구매 예외 경우의 정함"
+  },
+  {
+   "name": "시설공사계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A44.P2",
+   "gloss": "x 는 시설공사계약"
+  },
+  {
+   "name": "수요물자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000705.A2.I2",
+   "see": "조달사업에 관한 법률 제2조",
+   "gloss": "x 는 수요기관에 필요한 물자"
+  },
+  {
+   "name": "체결위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A44.P2",
+   "gloss": "e 는 체결을 조달청장에게 위탁하는 사건"
+  },
+  {
+   "name": "조달청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A44.P1",
+   "gloss": "x 는 조달청장"
+  },
+  {
+   "name": "출자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A45",
+   "gloss": "x 가 y 를 출자한다 (자본금 출자)"
+  },
+  {
+   "name": "출자방법정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A45",
+   "gloss": "x 가 사건 e 에서 출자의 납입시기와 방법을 정한다"
+  },
+  {
+   "name": "출자시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A45",
+   "gloss": "x 가 사건 e 에서 출자를 시행한다"
+  },
+  {
+   "name": "납입시기방법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A45",
+   "gloss": "c 는 출자의 납입시기와 방법"
+  },
+  {
+   "name": "경영실적평가결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A49",
+   "gloss": "x 는 제48조에 따른 경영실적 평가 결과"
+  },
+  {
+   "name": "연차보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A49",
+   "gloss": "x 는 공기업·준정부기관의 경영상황 등에 관한 연차보고서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A49",
+   "gloss": "e 는 개체 y 를 작성하는 사건"
+  },
+  {
+   "name": "공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A49",
+   "gloss": "e 는 개체 y 를 공표하는 사건"
+  },
+  {
+   "name": "기초",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A49",
+   "gloss": "e 는 자료 y 를 기초로 하는 사건"
+  },
+  {
+   "name": "감사보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_2.P1.I1",
+   "gloss": "x 는 감사나 감사위원회가 실시한 감사결과를 종합한 감사보고서"
+  },
+  {
+   "name": "처분요구사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_2.P1.I2",
+   "gloss": "x 는 감사원 감사에서 지적된 사항에 대한 처분요구사항"
+  },
+  {
+   "name": "조치계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_2.P1.I2",
+   "gloss": "x 는 처분요구사항에 대한 조치 계획"
+  },
+  {
+   "name": "지적사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_2.P1.I2",
+   "gloss": "x 는 제52조에 따른 감사원 감사에서 지적된 사항"
+  },
+  {
+   "name": "감사결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_2.P2",
+   "gloss": "x 는 제36조제1항에 따라 실시한 감사 또는 직무수행실적 평가 결과"
+  },
+  {
+   "name": "국회소관상임위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_2.P1",
+   "gloss": "x 는 국회 소관 상임위원회"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "재무제표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A447",
+   "gloss": "x 는 회사 y 의 재무제표"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "회계처리원칙위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A56.P1",
+   "gloss": "x 가 제39조제1항의 회계처리 원칙을 위반함"
+  },
+  {
+   "name": "재무제표작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P1",
+   "gloss": "x 가 재무제표 y 를 작성·공시함"
+  },
+  {
+   "name": "거짓재무제표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A56.P1",
+   "gloss": "재무제표 y 가 거짓으로 작성·공시됨"
+  },
+  {
+   "name": "회계업무담당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A56.P1",
+   "gloss": "x 가 공기업·준정부기관의 회계업무를 담당함"
+  },
+  {
+   "name": "회계감사인선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P2.I1",
+   "gloss": "x 가 회계감사인 y 를 선임함"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A56.P2.I1",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "감사의견서기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P2.I2",
+   "gloss": "x 가 감사의견서 y 에 기재해야 할 사항을 기재하지 않거나 거짓 기재함"
+  },
+  {
+   "name": "비밀누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P2.I3",
+   "gloss": "x 가 제43조의3제4항에 따른 비밀 y 를 누설함"
+  },
+  {
+   "name": "결산서미작성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A56.P2.I4",
+   "gloss": "x 가 결산서를 작성하지 않음"
+  },
+  {
+   "name": "거짓자료제시방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P3.I1",
+   "gloss": "x 가 회계감사인에게 거짓 자료를 제시하거나 부정한 방법으로 정상적 회계감사를 방해함"
+  },
+  {
+   "name": "감사요구거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P3.I2",
+   "gloss": "x 가 제43조의3제3항에 따른 열람·등사·자료제출 요구나 조사를 거부·방해·기피함"
+  },
+  {
+   "name": "결산서미제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P3.I3",
+   "gloss": "x 가 제43조제1항에 따라 회계감사인 y 에게 결산서를 제출하지 않음"
+  },
+  {
+   "name": "징역처함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P1",
+   "gloss": "x 를 기간 y 의 징역에 처함"
+  },
+  {
+   "name": "벌금처함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A56.P1",
+   "gloss": "x 를 금액 y 의 벌금에 처함"
+  },
+  {
+   "name": "세분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A5.P4",
+   "gloss": "사건 e 가 대상 x 를 하위 유형으로 세분하는 행위"
+  },
+  {
+   "name": "구분기준충족",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A5.P1.I1",
+   "phrase": "직원 정원, 수입액 및 자산규모가 대통령령으로 정하는 기준에 해당하는",
+   "params": []
+  },
+  {
+   "name": "대통령령기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A5.P1.I1",
+   "instrument": "대통령령",
+   "what": "직원 정원·수입액·자산규모 기준"
+  },
+  {
+   "name": "독립자율필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A5.P2",
+   "phrase": "기관 운영의 독립성, 자율성 확보 필요성이 높은",
+   "params": []
+  },
+  {
+   "name": "책임경영구축",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A5.P2",
+   "gloss": "x 는 다른 법률에 따라 책임경영체제가 구축되어 있는 기관"
+  },
+  {
+   "name": "자체수입비중이상",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A5.P3",
+   "phrase": "총수입액 중 자체수입액이 차지하는 비중이 대통령령으로 정하는 기준 이상인",
+   "params": []
+  },
+  {
+   "name": "기금관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A5.P4.I2.S1",
+   "gloss": "x 는 「국가재정법」에 따라 기금을 관리하거나 기금의 관리를 위탁받은 준정부기관"
+  },
+  {
+   "name": "기타공공기관종류분류",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L010375.A5.P6",
+   "instrument": "대통령령",
+   "what": "자체수입액·총수입액 산정 기준과 방법, 기타공공기관 종류·분류 세부 기준"
+  },
+  {
+   "name": "운영위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53",
+   "gloss": "x 는 운영위원회의 위원"
+  },
+  {
+   "name": "임원추천위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53",
+   "gloss": "x 는 임원추천위원회의 위원"
+  },
+  {
+   "name": "공무원아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53",
+   "gloss": "x 는 공무원이 아닌 사람"
+  },
+  {
+   "name": "형법수뢰적용",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001692.A129",
+   "see": "L001692.A129",
+   "gloss": "x 에 대해 형법 제129조부터 제132조까지의 수뢰 규정이 적용됨"
+  },
+  {
+   "name": "중장기재무관리계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A39_2.P1",
+   "gloss": "x 는 중장기재무관리계획"
+  },
+  {
+   "name": "수립이사회확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A39_2.P1",
+   "gloss": "사건 e 에서 기관 x 가 중장기재무관리계획을 수립하고 이사회 의결로 확정함"
+  },
+  {
+   "name": "재무관리계획제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A39_2.P1",
+   "gloss": "사건 e 에서 기관 x 가 계획 c 를 재정경제부장관과 주무기관장에게 제출함"
+  },
+  {
+   "name": "5회계연도이상계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A39_2.P1",
+   "gloss": "x 는 해당 연도를 포함한 5회계연도 이상을 대상으로 하는 계획"
+  },
+  {
+   "name": "손실보전대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A39_2.P1.I1",
+   "gloss": "x 는 자산 2조원 이상이거나 설립 법률에 정부 손실보전 조항이 있는 기관"
+  },
+  {
+   "name": "재무관리기준해당",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "자산·부채규모 등 기준 해당 기관",
+   "src": "L010375.A39_2.P1.I2"
+  },
+  {
+   "name": "계획포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A39_2.P2",
+   "gloss": "c 는 계획 x 에 포함되어야 하는 사항"
+  },
+  {
+   "name": "변경요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A39_2.P3",
+   "gloss": "사건 e 에서 x 가 y 에게 계획 c 의 변경을 요구함"
+  },
+  {
+   "name": "경영목표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A46",
+   "gloss": "x 는 경영목표"
+  },
+  {
+   "name": "계획작성방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "중장기재무관리계획의 구체적 작성방법 등",
+   "src": "L010375.A39_2.P4"
+  },
+  {
+   "name": "공기업준정부기관이사정수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24.P3",
+   "gloss": "n 은 기관 y 의 기관장을 포함한 이사 정수"
+  },
+  {
+   "name": "상임이사정수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24.P3",
+   "gloss": "m 은 기관 y 의 상임이사 정수"
+  },
+  {
+   "name": "기관규모기준이상",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A24.P3",
+   "instrument": "대통령령",
+   "what": "기관 규모가 기준 이상인 경우"
+  },
+  {
+   "name": "특수성준정부기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A24.P3",
+   "instrument": "대통령령",
+   "what": "업무내용의 특수성을 고려하여 정한 준정부기관"
+  },
+  {
+   "name": "이사정수2분의1미만",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24.P3",
+   "gloss": "m 은 n 의 2분의 1 미만"
+  },
+  {
+   "name": "이사정수3분의2미만",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24.P4",
+   "gloss": "m 은 n 의 3분의 2 미만"
+  },
+  {
+   "name": "이사정수2분의1이상지정당시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24.P3",
+   "gloss": "지정 당시 상임이사 정수가 이사 정수의 2분의 1 이상"
+  },
+  {
+   "name": "이사정수3분의2이상지정당시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A24.P4",
+   "gloss": "지정 당시 상임이사 정수가 이사 정수의 3분의 2 이상"
+  },
+  {
+   "name": "임기보장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A28.P1",
+   "gloss": "임원 x 의 임기가 기간 y 동안 보장됨"
+  },
+  {
+   "name": "준정부기관다른유형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A24.P4",
+   "gloss": "제3항 본문의 준정부기관 이외의 준정부기관"
+  },
+  {
+   "name": "재조사요건",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A40_3.P1",
+   "instrument": "대통령령",
+   "what": "총사업비가 일정 규모 이상 증가하는 등 타당성재조사를 요하는 요건"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40_3.P1",
+   "gloss": "x 는 기관이 수행하는 사업"
+  },
+  {
+   "name": "총사업비일정규모증가",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A40_3.P1",
+   "phrase": "총사업비가 일정 규모 이상 증가"
+  },
+  {
+   "name": "타당성재조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40_3.P1",
+   "gloss": "사건 e 로 사업 k 의 타당성을 재조사함"
+  },
+  {
+   "name": "재조사결과자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40_3.P2",
+   "gloss": "x 는 타당성재조사 결과에 관한 자료"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "합격취소요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52_5.P1",
+   "gloss": "e 는 사건 k 에 관하여 합격취소등을 요청하는 행위"
+  },
+  {
+   "name": "유죄판결확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52_5.P1",
+   "gloss": "x 가 사건 k 에 관하여 유죄판결이 확정됨"
+  },
+  {
+   "name": "채용비위사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A52_5.P1",
+   "gloss": "k 는 채용비위와 관련된 사건"
+  },
+  {
+   "name": "채용비위합격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52_5.P1",
+   "gloss": "사람 y 가 사건 k 의 채용비위로 인하여 합격·승진·임용됨"
+  },
+  {
+   "name": "심의의결거침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52_5.P1",
+   "gloss": "사건 e 가 운영위원회의 심의·의결을 거친 행위"
+  },
+  {
+   "name": "합격취소등조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A52_5.P1",
+   "gloss": "e 는 사람 y 에 대해 합격·승진·임용의 취소 또는 인사상 불이익 조치를 취하도록 함"
+  },
+  {
+   "name": "통지소명기회",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A52_5.P1",
+   "gloss": "사건 e 에서 x 가 y 에게 내용·사유를 통지하고 소명할 기회를 줌"
+  },
+  {
+   "name": "합격취소등기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "합격취소등의 기준·내용 및 소명 절차 등 필요한 사항",
+   "src": "L010375.A52_5.P2"
+  },
+  {
+   "name": "재적이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A19.P2",
+   "gloss": "x 는 기관 y 의 재적이사"
+  },
+  {
+   "name": "이사회소집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A19.P1",
+   "gloss": "사건 e 로 이사회를 소집함 (주체 x, 회의 y)"
+  },
+  {
+   "name": "주재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A19.P1",
+   "gloss": "x 가 회의 y 를 주재함"
+  },
+  {
+   "name": "재적이사요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A19.P1",
+   "gloss": "x 가 사건 e 에서 소집을 요구함 (재적이사 3분의 1 이상)"
+  },
+  {
+   "name": "찬성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A19.P2",
+   "gloss": "x 가 안건 y 에 찬성함"
+  },
+  {
+   "name": "이해관계있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A19.P3",
+   "gloss": "x 가 안건 y 와 특별한 이해관계가 있음"
+  },
+  {
+   "name": "안건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A19.P3",
+   "gloss": "x 는 이사회 안건"
+  },
+  {
+   "name": "재적수제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A19.P3",
+   "gloss": "x 는 재적이사 수에 포함되지 않음"
+  },
+  {
+   "name": "통신의결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A19.P5",
+   "gloss": "x 는 이사회의 통신수단에 의한 의결"
+  },
+  {
+   "name": "회의록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A19.P5",
+   "gloss": "x 는 이사회 회의록"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A19.P5",
+   "gloss": "규정 x 를 y 에 준용함"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A1",
+   "gloss": "x 는 이 법이 달성하려는 목적 (정책적 선언)"
+  },
+  {
+   "name": "투명성",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A1",
+   "see": "행정절차법 L001362.A5",
+   "gloss": "x 는 운영의 투명성"
+  },
+  {
+   "name": "공공기관운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A1",
+   "gloss": "x 는 공공기관의 운영에 관한 기본 사항"
+  },
+  {
+   "name": "자율책임경영체제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A1",
+   "gloss": "x 는 자율경영 및 책임경영체제의 확립"
+  },
+  {
+   "name": "경영합리화",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A1",
+   "gloss": "x 는 경영의 합리화"
+  },
+  {
+   "name": "대국민서비스증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A1",
+   "gloss": "x 는 공공기관의 대국민 서비스 증진"
+  },
+  {
+   "name": "감사위원회설치의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A20.P2",
+   "gloss": "x 는 이사회에 감사위원회를 설치하여야 하는 기관"
+  },
+  {
+   "name": "시장형공기업자산2조이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A20.P2",
+   "gloss": "x 는 자산규모 2조원 이상인 시장형 또는 준시장형 공기업"
+  },
+  {
+   "name": "이사회소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A20.P1",
+   "gloss": "b 는 기관 x 의 이사회"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A20.P1",
+   "gloss": "x 는 이사회 내 위원회"
+  },
+  {
+   "name": "상법제393조의2",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001702.A393_2",
+   "see": "L001702.A393_2",
+   "gloss": "이사회내 위원회 규정"
+  },
+  {
+   "name": "감사위원회구성권한규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A20.P4",
+   "gloss": "x 는 감사위원회의 구성 및 권한에 관한 준용 대상 규정"
+  },
+  {
+   "name": "감사결과보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A20.P5",
+   "gloss": "e 는 감사위원회 x 가 결과 y 를 이사회에 보고하는 사건"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A20.P4",
+   "gloss": "x 규정이 y 에 준용된다"
+  },
+  {
+   "name": "제외",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A20.P4",
+   "gloss": "x 는 이 법에서 규정한 것으로서 준용에서 제외됨"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "손해배상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 손해 y 의 배상 (배상 행위·채무)"
+  },
+  {
+   "name": "주식회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A170",
+   "gloss": "x 는 주식회사"
+  },
+  {
+   "name": "준용받는자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_4",
+   "gloss": "x 는 회계감사인·이사·감사·감사위원회 위원 등 손해배상책임을 준용받는 자"
+  },
+  {
+   "name": "준용개념치환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_4",
+   "gloss": "x 는 준용 시 '감사인'→'회계감사인', '회사'→'공기업·준정부기관', '제10조'→'제43조'로 읽는 치환 규칙"
+  },
+  {
+   "name": "손해배상책임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43_4",
+   "gloss": "x 가 y 에 대하여 지는 손해배상책임 (공기업·준정부기관 또는 제3자에 대한)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "의원면직신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A53_3.P1",
+   "gloss": "사건 e 에서 임원 x 가 의원면직을 신청한다"
+  },
+  {
+   "name": "허용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A53_3.P1",
+   "gloss": "사건 e 에서 의원면직을 허용하지 아니함"
+  },
+  {
+   "name": "비위기소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53_3.P1.I1",
+   "gloss": "x 는 비위와 관련하여 형사사건으로 기소 중인 상태"
+  },
+  {
+   "name": "수사감사중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A53_3.P1.I2",
+   "gloss": "x 는 비위와 관련하여 수사기관·감사기관·공소청에서 수사 또는 감사 중인 상태 (공소청은 송치 후 공소제기 여부 결정 전까지)"
+  },
+  {
+   "name": "중징계의결요구중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53_3.P1.I3",
+   "gloss": "x 는 해당 기관 징계위원회에 중징계의결이 요구 중인 상태"
+  },
+  {
+   "name": "감사조사중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53_3.P1.I4",
+   "gloss": "x 는 해당 기관 감사부서 등에서 비위와 관련하여 감사 또는 조사 중인 상태"
+  },
+  {
+   "name": "중대비위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A53_3.P1",
+   "phrase": "그 비위의 정도가 파면·해임·강등·정직에 준하는 징계에 해당",
+   "gloss": "제1호·제2호·제4호의 경우 비위 정도가 징계 해당 (불확정 개념)"
+  },
+  {
+   "name": "직무정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A53_3.P2",
+   "gloss": "사건 e 에서 임원 x 의 직무를 정지함"
+  },
+  {
+   "name": "정지건의요구",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A53_3.P2",
+   "gloss": "사건 e 에서 x 가 임명권자 y 에게 임원 z 의 직무 정지를 건의·요구함"
+  },
+  {
+   "name": "제청권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A53_3.P2",
+   "gloss": "x 는 공공기관 임원의 제청권자"
+  },
+  {
+   "name": "회의구성원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A10.P1",
+   "gloss": "x 는 운영위원회 회의의 구성원"
+  },
+  {
+   "name": "비공개대상정보",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A10.P6",
+   "see": "L001357.A9.P1",
+   "gloss": "x 는 공공기관의 정보공개에 관한 법률 제9조제1항에 따른 비공개 대상 정보"
+  },
+  {
+   "name": "출석요청가능",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A10.P3",
+   "phrase": "위원장의 요청이나 의결이 있을 때",
+   "gloss": "x 에 대해 위원장 요청 또는 운영위원회 의결이 있는 상태"
+  },
+  {
+   "name": "감사원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A10.P3",
+   "gloss": "x 는 감사원장"
+  },
+  {
+   "name": "소속공무원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A10.P3",
+   "gloss": "x 는 기관 y 의 소속 공무원"
+  },
+  {
+   "name": "의견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A10.P3",
+   "gloss": "x 는 운영위원회에 제출되는 의견"
+  },
+  {
+   "name": "개의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A10.P2",
+   "gloss": "사건 e 로 회의 x 가 개의됨 (구성원 과반수 출석)"
+  },
+  {
+   "name": "의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A10.P2",
+   "gloss": "사건 e 로 안건 x 가 의결됨 (출석위원 과반수 찬성)"
+  },
+  {
+   "name": "과반수출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A10.P2",
+   "gloss": "사건 e 에서 회의 구성원 과반수가 출석함"
+  },
+  {
+   "name": "과반수찬성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A10.P2",
+   "gloss": "사건 e 에서 출석위원 과반수가 찬성함"
+  },
+  {
+   "name": "회의참석",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A10.P1",
+   "gloss": "x 는 운영위원회 회의에 참석하는 위원"
+  },
+  {
+   "name": "구성원과반수충족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A10.P1",
+   "gloss": "x 는 제5호 위원 수가 회의 구성원의 과반수가 되도록 한 상태"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "통합공시가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A12.P1",
+   "gloss": "x 가 주요사항 c 를 통합하여 공시할 수 있다"
+  },
+  {
+   "name": "주요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A12.P1",
+   "gloss": "x 는 제11조제1항에 따라 공시되는 사항 중 표준화된 주요사항"
+  },
+  {
+   "name": "통합공시자료요청가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A12.P2",
+   "gloss": "x 가 y 에게 통합공시에 필요한 자료 제출을 요청할 수 있다"
+  },
+  {
+   "name": "특별사정없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A12.P2",
+   "phrase": "특별한 사정이 없으면"
+  },
+  {
+   "name": "통합공시명령가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A12.P3",
+   "gloss": "x 가 y 에게 허위사실 등을 시정하도록 명령할 수 있다"
+  },
+  {
+   "name": "통합공시사실공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A12.P3",
+   "gloss": "x 가 y 에게 해당 사실을 공고하도록 할 수 있다"
+  },
+  {
+   "name": "인사조치요청가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A12.P3",
+   "gloss": "x 가 y 에게 관련자에 대한 인사상의 조치를 취하도록 요청할 수 있다"
+  },
+  {
+   "name": "통합공시기준방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A12.P4",
+   "instrument": "대통령령",
+   "what": "통합공시의 기준과 방법 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "통합공시의무불이행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A12.P3",
+   "gloss": "x 가 경영공시 의무 및 통합공시 의무를 성실하게 이행하지 않거나 허위사실을 공시함"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "국무회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A88",
+   "gloss": "x 는 국무회의"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "결산서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P1",
+   "gloss": "c 는 기관 x 가 회계연도 종료 후 작성하는 결산서"
+  },
+  {
+   "name": "회계감사받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P1",
+   "gloss": "x 가 회계감사인 y 의 회계감사를 받음"
+  },
+  {
+   "name": "결산서제출",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A43.P1",
+   "gloss": "x 가 y 에게 결산서 c 를 제출함"
+  },
+  {
+   "name": "결산서승인",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A43.P2",
+   "gloss": "y 가 x 의 결산서 c 를 승인함"
+  },
+  {
+   "name": "결산확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P2",
+   "gloss": "x 가 결산을 확정함 (승인 또는 사원총회 의결 후)"
+  },
+  {
+   "name": "감사원제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P3",
+   "gloss": "x 가 감사원에 결산서등 c 를 제출함"
+  },
+  {
+   "name": "결산검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P4",
+   "gloss": "감사원 x 가 결산서등 c 를 검사함"
+  },
+  {
+   "name": "검사결과제출",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A43.P4",
+   "gloss": "감사원 x 가 y 에게 검사 결과 c 를 제출함"
+  },
+  {
+   "name": "국회제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P6",
+   "gloss": "x 가 국회에 c 를 제출함"
+  },
+  {
+   "name": "지정해당회계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P7",
+   "gloss": "기관 x 가 제6조 지정된 해의 결산 c"
+  },
+  {
+   "name": "회계연도종료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P1",
+   "gloss": "기관 x 의 회계연도 e 가 종료됨"
+  },
+  {
+   "name": "회계감사대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P1",
+   "gloss": "사람 y 는 회계감사인 선임 자격이 있음 (회계법인 또는 감사반)"
+  },
+  {
+   "name": "회계법인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A43.P1.I1",
+   "see": "공인회계사법 제23조",
+   "gloss": "x 는 회계법인"
+  },
+  {
+   "name": "감사반",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A43.P1.I2",
+   "see": "주식회사 등의 외부감사에 관한 법률 제2조제7호나목",
+   "gloss": "x 는 감사반"
+  },
+  {
+   "name": "감사원규칙기간정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A43.P1",
+   "instrument": "감사원규칙",
+   "what": "결산서 제출 기간"
+  },
+  {
+   "name": "결산서등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43.P3",
+   "gloss": "x 는 확정된 결산서와 그 밖의 필요 서류"
+  },
+  {
+   "name": "결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43.P1",
+   "gloss": "x 는 결산서"
+  },
+  {
+   "name": "결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43.P6",
+   "gloss": "x 는 검사 결과 등 결과"
+  },
+  {
+   "name": "재무제표감사의견",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43.P2.I1",
+   "gloss": "x 는 재무제표(회계감사인 감사의견서 포함) 및 부속서류"
+  },
+  {
+   "name": "기한십일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43.P2",
+   "gloss": "사건 a 로부터 e 까지 10일"
+  },
+  {
+   "name": "출연출자기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51_2.P1",
+   "gloss": "x 는 출연·출자기관"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51_2.P1",
+   "gloss": "사건 e 로 개체 x 를 설립함"
+  },
+  {
+   "name": "출연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51_2.P1",
+   "gloss": "사건 e 로 개체 x 를 다른 법인에 출연함"
+  },
+  {
+   "name": "사전협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51_2.P1",
+   "gloss": "사건 e 에서 사항 c 에 대해 주무기관장·운영위원회와 사전에 협의함"
+  },
+  {
+   "name": "사전협의준절차수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51_2.P1",
+   "gloss": "x 는 사전협의에 준하는 절차를 이미 수행함"
+  },
+  {
+   "name": "금융공공기관출자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A51_2.P1",
+   "gloss": "x 는 금융을 다루는 공공기관이 출자하는 경우"
+  },
+  {
+   "name": "사전협의제외",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A51_2.P1",
+   "gloss": "사건 e 가 사전협의 대상에서 제외됨 (c 는 사안)"
+  },
+  {
+   "name": "사전협의필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 사전협의 등에 관하여 필요한 사항",
+   "src": "L010375.A51_2.P2"
+  },
+  {
+   "name": "지정해제변경지정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I1",
+   "gloss": "x 는 공기업·준정부기관·기타공공기관의 지정, 지정해제, 변경지정 사항"
+  },
+  {
+   "name": "신설심사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I2",
+   "gloss": "x 는 제7조에 따른 기관 신설 심사 사항"
+  },
+  {
+   "name": "인사조치사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I4",
+   "gloss": "x 는 제12조제3항에 따른 공시의무 위반에 대한 인사상 조치 등 사항"
+  },
+  {
+   "name": "기능조정사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I5",
+   "gloss": "x 는 제14조에 따른 기능조정 등 사항"
+  },
+  {
+   "name": "혁신지원사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I6",
+   "gloss": "x 는 제15조에 따른 혁신지원 등 사항"
+  },
+  {
+   "name": "선임비상임이사임명사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I7",
+   "gloss": "x 는 제21조제2항 단서에 따른 선임비상임이사 임명 사항"
+  },
+  {
+   "name": "임원임명사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I8",
+   "gloss": "x 는 제25조·제26조에 따른 임원 임명 등 사항"
+  },
+  {
+   "name": "보수지침사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I9",
+   "gloss": "x 는 제33조에 따른 보수지침 사항"
+  },
+  {
+   "name": "임원해임사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I10",
+   "gloss": "x 는 제35조제2항·제3항 단서·제52조의3제3항에 따른 임원 해임·해임건의 등 사항"
+  },
+  {
+   "name": "직무수행실적평가사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I11",
+   "gloss": "x 는 제36조에 따른 직무수행실적 평가 등 사항"
+  },
+  {
+   "name": "경영실적평가사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I12",
+   "gloss": "x 는 제48조에 따른 경영실적 평가 등 사항"
+  },
+  {
+   "name": "경영지침사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I13",
+   "gloss": "x 는 제50조에 따른 경영지침 사항"
+  },
+  {
+   "name": "감독적정성점검사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I14",
+   "gloss": "x 는 제51조제4항에 따른 감독 적정성 점검·개선 사항"
+  },
+  {
+   "name": "명단공개사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I15",
+   "gloss": "x 는 제52조의4제1항에 따른 명단 공개 사항"
+  },
+  {
+   "name": "합격취소등사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A8_3.I16",
+   "gloss": "x 는 제52조의5제1항에 따른 합격취소등 사항"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010375.A8_3.I17",
+   "instrument": "대통령령",
+   "what": "공공기관 운영과 관련하여 대통령령으로 정하는 사항"
+  },
+  {
+   "name": "회계감사인선임위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_3.P1",
+   "gloss": "x 는 회계감사인선임위원회"
+  },
+  {
+   "name": "구성운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43_3.P1",
+   "gloss": "사건 e 로 개체 x 를 구성·운영함 (기존 어휘)"
+  },
+  {
+   "name": "회계감사인선임위원회위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_3.P1",
+   "gloss": "x 는 회계감사인선임위원회의 위원"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43_3.P1",
+   "gloss": "사건 e 로 x 를 y 로 선임함"
+  },
+  {
+   "name": "구성운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "회계감사인선임위원회의 구성ㆍ운영에 관한 사항",
+   "src": "L010375.A43_3.P2"
+  },
+  {
+   "name": "준용대상외부감사조문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43_3.P3",
+   "gloss": "조문 x 가 회계감사인의 결격사유·자격·선임·권한 등에 관하여 준용된다 (y: 사항)"
+  },
+  {
+   "name": "준용치환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_3.P3",
+   "gloss": "x 는 준용 시 '감사인'→'회계감사인', '회사'→'공기업ㆍ준정부기관', '감사인선임위원회'→'회계감사인선임위원회'로 읽는 치환 규칙"
+  },
+  {
+   "name": "회계감사관련비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_3.P4",
+   "gloss": "x 는 공기업ㆍ준정부기관의 회계감사와 관련하여 직무상 알게 된 비밀"
+  },
+  {
+   "name": "회계감사인소속자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A43_3.P4",
+   "gloss": "x 는 회계감사인 y 에 소속된 공인회계사·직원 등"
+  },
+  {
+   "name": "특별규정있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_3.P4",
+   "gloss": "다른 법률 또는 감사원규칙에 특별한 규정이 있는 경우"
+  },
+  {
+   "name": "공인회계사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A43_3.P4",
+   "gloss": "x 는 공인회계사"
+  },
+  {
+   "name": "조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 헌법에 의해 체결·공포된 조약"
+  },
+  {
+   "name": "예산안",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A54",
+   "gloss": "x 는 예산안"
+  },
+  {
+   "name": "사면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A79",
+   "gloss": "x 는 사면·감형·복권"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "예산편성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P1",
+   "gloss": "사건 e 로 기관 x 가 예산 c 를 편성함"
+  },
+  {
+   "name": "예산서구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P1",
+   "gloss": "예산 x 가 항목 y(예산총칙·추정손익계산서·추정대차대조표·자금계획서)로 구분됨"
+  },
+  {
+   "name": "예산안편성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P2",
+   "gloss": "사건 e 로 기관장 x 가 다음 회계연도 예산안 c 를 편성함"
+  },
+  {
+   "name": "예산안제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P2",
+   "gloss": "사건 e 로 기관장 x 가 예산안 c 를 이사회에 제출함"
+  },
+  {
+   "name": "예비타당성조사실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P3",
+   "gloss": "사건 e 로 기관장 x 가 사업 c 에 대해 예비타당성조사를 미리 실시함"
+  },
+  {
+   "name": "예비타당성조사면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3",
+   "gloss": "x 는 예비타당성조사 대상에서 제외되는 사업 (각 호 중 하나에 해당)"
+  },
+  {
+   "name": "정부예산지원사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I1",
+   "gloss": "x 는 정부예산이 지원되는 사업으로서 국가재정법 제38조에 따라 예비타당성조사를 실시하는 사업"
+  },
+  {
+   "name": "남북교류협력사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I2",
+   "gloss": "x 는 남북교류협력에 관계되는 사업"
+  },
+  {
+   "name": "국가간협약사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I2",
+   "gloss": "x 는 국가 간 협약·조약에 따라 추진하는 사업"
+  },
+  {
+   "name": "단순개량유지보수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I3",
+   "gloss": "x 는 기존 시설의 효용 증진을 위한 단순개량 및 유지보수 사업"
+  },
+  {
+   "name": "재난복구지원등시급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I4",
+   "gloss": "x 는 재난복구 지원·시설 안정성 확보·보건식품 안전 등으로 시급한 추진이 필요한 사업"
+  },
+  {
+   "name": "재난예방시급사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I5",
+   "gloss": "x 는 재난예방을 위하여 시급한 추진이 필요한 사업으로서 y(국회 소관 상임위원회)의 동의를 받은 사업"
+  },
+  {
+   "name": "법령추진사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I6",
+   "gloss": "x 는 법령에 따라 추진하여야 하는 사업"
+  },
+  {
+   "name": "국가정책면제사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I7",
+   "gloss": "x 는 국가 정책적으로 추진이 필요한 사업으로서 다음 각 목의 요건을 모두 갖춘 사업"
+  },
+  {
+   "name": "사업계획수립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I7.S1",
+   "gloss": "x 는 사업 목적·규모·추진방안 등 구체적인 사업계획이 수립된 사업"
+  },
+  {
+   "name": "국무회의확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I7.S2",
+   "gloss": "x 는 국가 정책적 추진이 필요하여 국무회의를 거쳐 확정된 사업"
+  },
+  {
+   "name": "면제사업보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P3.I7",
+   "gloss": "사건 e 로 사업 x 의 면제 내역 및 사유를 y(국회 소관 상임위원회)에 지체 없이 보고함"
+  },
+  {
+   "name": "사원총회기금의결절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P4",
+   "gloss": "x 는 다른 법률에 따라 사원총회 의결 또는 기금운용심의회 의결을 거치도록 된 예산"
+  },
+  {
+   "name": "주무기관승인절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P4",
+   "gloss": "x 는 주무기관의 장의 승인을 거쳐 확정하도록 한 준정부기관 예산"
+  },
+  {
+   "name": "지정당시확정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P5",
+   "gloss": "x 는 공기업·준정부기관 지정 당시 이미 확정되어 있는 예산"
+  },
+  {
+   "name": "변경예산안작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A40.P6",
+   "gloss": "기관장 x 가 변경된 예산안 c 를 작성함"
+  },
+  {
+   "name": "예산보고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010375.A40.P7",
+   "gloss": "사건 e 로 기관 x 가 예산 내용 c 를 y(운영위원회·주무기관 장·감사원장)에 지체 없이 보고함"
+  },
+  {
+   "name": "사원총회보고제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A40.P7",
+   "gloss": "x 는 제4항 단서에 따라 주무기관 장의 승인을 얻어 주무기관 장에게 보고된 것으로 보는 예산"
+  },
+  {
+   "name": "대통령령예산조사",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L010375.A40.P3",
+   "instrument": "대통령령",
+   "what": "예비타당성조사 실시 방법 등"
+  },
+  {
+   "name": "재난",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A40.P3.I4",
+   "see": "재난 및 안전관리 기본법 제3조제1호",
+   "gloss": "x 는 재난"
+  },
+  {
+   "name": "도로",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010375.A40.P3.I3",
+   "see": "도로교통법 제2조제1호",
+   "gloss": "x 는 도로"
+  },
+  {
+   "name": "기관장직무수행지장",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A22.P1",
+   "phrase": "기관장으로서의 직무수행에 현저한 지장이 있다고 판단되는 경우"
+  },
+  {
+   "name": "해임건의요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A22.P1",
+   "gloss": "x 가 사건 e 에서 주무기관장에게 기관장 해임 또는 해임건의를 요청함"
+  },
+  {
+   "name": "연서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A22.P2",
+   "gloss": "x 가 비상임이사 2인 이상의 연서로 되어 있음"
+  },
+  {
+   "name": "연서요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A22.P2",
+   "gloss": "비상임이사 x 가 사건 e 에서 연서로 감사나 감사위원회에 특정사안 감사를 요청함"
+  },
+  {
+   "name": "연서요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A22.P2",
+   "gloss": "감사 또는 감사위원회 y 가 사건 e 의 연서 요청을 받음"
+  },
+  {
+   "name": "업무수행필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010375.A22.P3",
+   "phrase": "이사로서 업무를 수행하기 위하여 필요한 자료"
+  },
+  {
+   "name": "자료요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A22.P3",
+   "gloss": "비상임이사 x 가 사건 e 에서 기관장에게 업무 수행에 필요한 자료를 요구함"
+  },
+  {
+   "name": "자료요구받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A22.P3",
+   "gloss": "기관장 z 가 자료 요구를 받음"
+  },
+  {
+   "name": "보수기준",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A33.P1",
+   "gloss": "x 는 임원의 보수기준"
+  },
+  {
+   "name": "보수지침정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A33.P1",
+   "gloss": "사건 e 에서 운영위원회가 심의·의결을 거쳐 보수지침 c 를 정함"
+  },
+  {
+   "name": "보수정함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A33.P1",
+   "gloss": "사건 e 에서 이사회가 보수기준 x 에 따라 임원 보수를 정함"
+  },
+  {
+   "name": "이사회참여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A33.P2",
+   "gloss": "임원 x 가 사건 e 에서 이사회에 참여함"
+  },
+  {
+   "name": "지정당시법령적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A33.P3",
+   "gloss": "임원 x 의 보수는 지정 당시 법령 등에 따름 (기관 y)"
+  },
+  {
+   "name": "지정변경지정제외",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010375.A33.P3",
+   "gloss": "x 는 지정 중 변경지정이 아닌 경우"
+  },
+  {
+   "name": "적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A47.P2",
+   "gloss": "법 y 가 개체 x 에 적용된다"
+  },
+  {
+   "name": "첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010375.A47.P3",
+   "gloss": "사건 e 로 개체 c 를 첨부함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "기관(y) ∧ ¬국가(y) ∧ ¬지방자치단체(y)",
+   "act": "지정가능(x,y)",
+   "tgt": "기관",
+   "tgt_class": "body",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "exempt": "지정불가(x,y)",
+   "note": "조문상 지정 대상 기관이 제1호~제6호 중 하나에 해당할 때 지정 가능; 세부 요건은 정부출연설립기관 등 술어로 별도 연결",
+   "id": "A4.N1",
+   "src": "L010375.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "기관(y)",
+   "act": "지정불가(x,y) ↔ (상호부조목적기관(y) ∨ 지방자치단체설립관여기관(y) ∨ 방송공사(y))",
+   "tgt": "기관",
+   "tgt_class": "body",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "note": "제1항에도 불구하고 — 제1항 지정 가능을 배제하는 특칙",
+   "id": "A4.N2",
+   "src": "L010375.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 신규지정(e,i) ∨ 지정해제(e,i) ∨ 구분변경(e,i)",
+   "tgt": "공공기관 지정",
+   "tgt_class": "measure",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "단서 조항은 회계연도 중 지정 허용으로 별도 규범화 필요",
+   "id": "A6.N1",
+   "src": "L010375.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "공기업(y) ∨ 준정부기관(y) ∨ 기타공공기관(y)",
+   "act": "∃ e. 협의(e,y) ∧ 행위자(e,x) ∧ 상대방(e,주무기관장) ∧ 심의의결(e)",
+   "tgt": "주무기관장과의 협의",
+   "tgt_class": "proceeding",
+   "obj": "공기업·준정부기관·기타공공기관",
+   "obj_class": "body",
+   "id": "A6.N2",
+   "src": "L010375.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "기타공공기관(y)",
+   "act": "∃ e. 고시(e,y) ∧ 행위자(e,x)",
+   "tgt": "지정 사항",
+   "tgt_class": "record",
+   "obj": "공기업·준정부기관·기타공공기관",
+   "obj_class": "body",
+   "id": "A6.N3",
+   "src": "L010375.A6.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "기타공공기관(y)",
+   "act": "∃ e. 고시(e,y) ∧ 행위자(e,x)",
+   "tgt": "기존 기관 함께 고시",
+   "tgt_class": "record",
+   "obj": "기존 공기업·준정부기관·기타공공기관",
+   "obj_class": "body",
+   "note": "필요 인정 시 재량",
+   "id": "A6.N4",
+   "src": "L010375.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "결격사유해당(x) ∨ 해임후3년미경과(x)",
+   "act": "¬ 임원(x)",
+   "tgt": "임원 지위",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "임원이 될 수 없음 — 자격 부정 선언",
+   "id": "A34.N1",
+   "src": "L010375.A34.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "임원(x)",
+   "cond": "당연퇴직사유(x,c)",
+   "act": "퇴직(x)",
+   "tgt": "임원 지위",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "당연퇴직 — 자동 효과",
+   "id": "A34.N2",
+   "src": "L010375.A34.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "임원(x)",
+   "cond": "퇴직후(x) ∧ 퇴직전관여행위(x,e)",
+   "act": "효력유지(e)",
+   "tgt": "관여 행위의 효력",
+   "tgt_class": "act",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "퇴직 후에도 관여행위 효력 유지 — 자동 효과",
+   "id": "A34.N3",
+   "src": "L010375.A34.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "필요인정(x)",
+   "act": "∃ e. 평가(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 직무수행실적(y)",
+   "tgt": "직무수행실적",
+   "tgt_class": "record",
+   "obj": "비상임이사 감사 감사위원",
+   "obj_class": "body",
+   "note": "평가 대상은 비상임이사·감사·감사위원",
+   "id": "A36.N1",
+   "src": "L010375.A36.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "z"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "∃ e0. 평가(e0) ∧ 저조(y) ∧ 비상임이사(y) ∨ 감사위원(y) ∧ 직무수행실적(y)",
+   "act": "∃ e. 해임(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ ∃ d. 심의의결(d) ∧ 행위자(d,운영위원회) ∧ 대상(d,e)",
+   "tgt": "감사위원",
+   "tgt_class": "body",
+   "obj": "해임",
+   "obj_class": "act",
+   "alt": "∃ e. 건의(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 임명권자(z) ∧ 대상(e,y)",
+   "note": "해임 또는 임명권자에 건의 중 택일",
+   "id": "A36.N2",
+   "src": "L010375.A36.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 설치(e) ∧ 대상(e,x) ∧ 공공기관운영위원회(x) ∧ 업무수행(e,x)",
+   "tgt": "운영위원회",
+   "tgt_class": "body",
+   "obj": "공공기관운영위원회",
+   "obj_class": "body",
+   "note": "재정경제부장관 소속 및 업무 목적은 설치 사건의 수단·목적 조건으로 보았으나 어휘로 세분하지 않음",
+   "id": "A8.N1",
+   "src": "L010375.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "일상사항(c) ∧ 심의의결(e) ∧ 행위자(e,x)",
+   "act": "∃ e c. 경영지침정함(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "경영지침",
+   "tgt_class": "rule",
+   "obj": "경영지침",
+   "obj_class": "rule",
+   "note": "다음 각 호 사항 한정은 N1 의 cond 에 포함되지 않고 호의 목록으로 적용됨",
+   "id": "A50.N1",
+   "src": "L010375.A50.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "경영지침(c) ∧ 행위자(e,x)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ (∀ y. (공기업준정부기관(y) ∨ 주무기관장(y)) → 상대방(e,y))",
+   "tgt": "경영지침",
+   "tgt_class": "rule",
+   "obj": "경영지침",
+   "obj_class": "rule",
+   "id": "A50.N2",
+   "src": "L010375.A50.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "관계행정기관장(x)",
+   "cond": "투명공정인사필요(c)",
+   "act": "∃ e. 의견제시(e) ∧ 행위자(e,x) ∧ 상대방(e,x) ∧ 대상(e,c)",
+   "tgt": "경영지침에 관한 의견",
+   "tgt_class": "record",
+   "obj": "경영지침",
+   "obj_class": "rule",
+   "note": "상대방은 운영위원회로 원문상 명시; 상대방 식은 운영위원회(y)로 보정 필요",
+   "id": "A50.N3",
+   "src": "L010375.A50.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "이법(x)",
+   "cond": "적용대상(x)",
+   "act": "법적용(x,이법)",
+   "tgt": "공공기관",
+   "tgt_class": "body",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "note": "제4조부터 제6조까지 지정·고시 참조",
+   "id": "A2.N1",
+   "src": "L010375.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이법(x)",
+   "cond": "적용대상(y) ∧ 다른규정(y,x)",
+   "act": "¬ 따름지정(x,y) → 우선적용(x,y,x)",
+   "tgt": "공공기관",
+   "tgt_class": "body",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "exempt": "따름지정(x,y)",
+   "note": "다른 법률 규정과의 우선 관계, 예외는 따름지정",
+   "id": "A2.N2",
+   "src": "L010375.A2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "상임임원(x) ∨ 직원(x)",
+   "cond": "영리업무(e)",
+   "act": "¬ 종사(x,e)",
+   "tgt": "영리 업무",
+   "tgt_class": "act",
+   "obj": "공기업ㆍ준정부기관 임직원",
+   "obj_class": "body",
+   "id": "A37.N1",
+   "src": "L010375.A37.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "상임임원(x) ∨ 직원(x)",
+   "cond": "허가받음(y,x) ∧ 비영리겸업(e)",
+   "act": "종사(x,e)",
+   "tgt": "비영리 업무",
+   "tgt_class": "act",
+   "obj": "공기업ㆍ준정부기관 임직원",
+   "obj_class": "body",
+   "exempt": "¬ 허가받음(y,x)",
+   "id": "A37.N2",
+   "src": "L010375.A37.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "준정부기관장(x)",
+   "cond": "¬특수성해당(x) ∧ ¬규모기준이상(x)",
+   "act": "∃ c. 복수추천(c,y) ∧ 임명(x,y)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "exempt": "특수성해당(x) ∨ 규모기준이상(x)",
+   "id": "A26.N1",
+   "src": "L010375.A26.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "준정부기관상임이사(y)",
+   "cond": "⊤",
+   "act": "따르다(y)",
+   "tgt": "상임이사 추천 절차",
+   "tgt_class": "proceeding",
+   "obj": "상임이사",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "id": "A26.N2",
+   "src": "L010375.A26.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "준정부기관비상임이사(y)",
+   "cond": "⊤",
+   "act": "∃ c. 복수추천(c,y) ∧ 임명(x,y)",
+   "tgt": "비상임이사",
+   "tgt_class": "body",
+   "obj": "비상임이사",
+   "obj_class": "body",
+   "note": "규모 기준 또는 특수성 해당 시에 한함",
+   "id": "A26.N3",
+   "src": "L010375.A26.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "준정부기관장(x)",
+   "cond": "재직근로자(x,i) ∧ 근로자대표추천(x,i) ∨ 동의(x,i)",
+   "act": "포함(x,i)",
+   "tgt": "비상임이사 1명",
+   "tgt_class": "body",
+   "obj": "비상임이사",
+   "obj_class": "body",
+   "id": "A26.N4",
+   "src": "L010375.A26.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "준정부기관비상임이사(y)",
+   "cond": "⊤",
+   "act": "따르다(y)",
+   "tgt": "비상임이사 추천 절차",
+   "tgt_class": "proceeding",
+   "obj": "비상임이사",
+   "obj_class": "body",
+   "id": "A26.N5",
+   "src": "L010375.A26.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "준정부기관감사(y)",
+   "cond": "¬규모기준이상(x) ∧ ¬특수성해당(x)",
+   "act": "∃ c. 복수추천(c,y) ∧ 운영위원회심의의결(y) ∧ 재정경제부장관(x) ∧ 임명(x,y)",
+   "tgt": "감사",
+   "tgt_class": "body",
+   "obj": "감사",
+   "obj_class": "body",
+   "exempt": "규모기준이상(x) ∨ 특수성해당(x)",
+   "id": "A26.N6",
+   "src": "L010375.A26.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기관장(x)",
+   "cond": "⊤",
+   "act": "대표(x,y)",
+   "tgt": "공기업ㆍ준정부기관",
+   "tgt_class": "body",
+   "obj": "공기업ㆍ준정부기관",
+   "obj_class": "body",
+   "id": "A32.N1",
+   "src": "L010375.A32.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기관장(x)",
+   "cond": "⊤",
+   "act": "총괄(x,y)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "id": "A32.N2",
+   "src": "L010375.A32.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기관장(x)",
+   "cond": "⊤",
+   "act": "경영성과책임(x,y)",
+   "tgt": "경영성과",
+   "tgt_class": "act",
+   "obj": "공기업ㆍ준정부기관",
+   "obj_class": "body",
+   "note": "임기 중 책임",
+   "id": "A32.N3",
+   "src": "L010375.A32.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "기관장(x)",
+   "cond": "∃ e. 이익상반(e,x,i)",
+   "act": "¬ 대표(x,i)",
+   "tgt": "공기업ㆍ준정부기관",
+   "tgt_class": "body",
+   "obj": "공기업ㆍ준정부기관",
+   "obj_class": "body",
+   "id": "A32.N4",
+   "src": "L010375.A32.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "y",
+    "i"
+   ],
+   "subject": "감사(y) ∨ 감사위원회(y)",
+   "cond": "∃ x. 기관장(x) ∧ 이익상반(e,x,i)",
+   "act": "대표(y,i)",
+   "tgt": "공기업ㆍ준정부기관",
+   "tgt_class": "body",
+   "obj": "공기업ㆍ준정부기관",
+   "obj_class": "body",
+   "note": "감사 또는 감사위원회 중 누가 대표하는지 원문상 불명확",
+   "id": "A32.N5",
+   "src": "L010375.A32.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "상임이사(x)",
+   "cond": "∃ w. 기관장(w) ∧ 직무수행불능(w) ∧ 대행(x,y,z)",
+   "act": "대행(x,y,z)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "note": "정관에서 정하는 바에 따라",
+   "id": "A32.N6",
+   "src": "L010375.A32.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정관임원(x)",
+   "cond": "∃ w. 기관장(w) ∧ 직무수행불능(w) ∧ ¬ (∃ s. 상임이사(s)) ∧ 대행(x,y,z)",
+   "act": "대행(x,y,z)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "직무",
+   "obj_class": "act",
+   "id": "A32.N7",
+   "src": "L010375.A32.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사(x)",
+   "cond": "⊤",
+   "act": "심의(x,y)",
+   "tgt": "안건",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A32.N8",
+   "src": "L010375.A32.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사(x)",
+   "cond": "⊤",
+   "act": "의결참여(x,y)",
+   "tgt": "안건",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A32.N9",
+   "src": "L010375.A32.P4"
+  },
+  {
+   "slot": "N10",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "감사(x)",
+   "cond": "감사기준(z)",
+   "act": "감사수행(x,y,z)",
+   "tgt": "업무와 회계",
+   "tgt_class": "act",
+   "obj": "공기업ㆍ준정부기관",
+   "obj_class": "body",
+   "id": "A32.N10",
+   "src": "L010375.A32.P5"
+  },
+  {
+   "slot": "N11",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "감사(x)",
+   "cond": "⊤",
+   "act": "의견제출(x,y)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A32.N11",
+   "src": "L010375.A32.P5"
+  },
+  {
+   "slot": "N12",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "감사원(x)",
+   "cond": "⊤",
+   "act": "의견제시(x,y)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A32.N12",
+   "src": "L010375.A32.P5"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기관장(x)",
+   "cond": "∃ z. (감사(z) ∨ 감사위원회(z)) ∧ 임무수행필요(z)",
+   "act": "지원(x,y)",
+   "tgt": "지원",
+   "tgt_class": "act",
+   "obj": "감사 또는 감사위원회",
+   "obj_class": "body",
+   "id": "A32.N13",
+   "src": "L010375.A32.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "기관장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설정(e,x) ∧ 중장기경영목표(x)",
+   "tgt": "중장기 경영목표",
+   "tgt_class": "record",
+   "obj": "경영목표",
+   "obj_class": "record",
+   "note": "[병렬 1/2] 5회계연도 이상 중장기 경영목표 설정 — 선언적 서술",
+   "id": "A46.N1",
+   "src": "L010375.A46.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "k"
+   ],
+   "subject": "기관장(x)",
+   "cond": "중장기경영목표(k) ∧ 설정(e,k)",
+   "act": "∃ a. 이사회의결(a) ∧ 확정(a,k) ∧ ∃ e2. 제출(e2,k) ∧ 행위자(e2,x) ∧ 매년10월31일까지(e2,k)",
+   "tgt": "경영목표",
+   "tgt_class": "record",
+   "obj": "경영목표",
+   "obj_class": "record",
+   "note": "[병렬 2/2] 이사회 의결 확정 후 매년 10월 31일까지 운영위원회·주무기관장에게 제출",
+   "id": "A46.N2",
+   "src": "L010375.A46.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "기관장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설정(e,x) ∧ 중장기경영목표(x)",
+   "tgt": "중장기 경영목표",
+   "tgt_class": "record",
+   "obj": "경영목표",
+   "obj_class": "record",
+   "note": "[병렬 1/2] 3회계연도 이상 경영목표 설정 (지정된 해) — 선언적 서술",
+   "id": "A46.N3",
+   "src": "L010375.A46.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기관장(x)",
+   "cond": "지정(k) ∧ 지정후3개월이내(k,e)",
+   "act": "∃ a. 이사회의결(a) ∧ 확정(a,k) ∧ ∃ e2. 제출(e2,k) ∧ 행위자(e2,x)",
+   "tgt": "경영목표",
+   "tgt_class": "record",
+   "obj": "경영목표",
+   "obj_class": "record",
+   "note": "[병렬 2/2] 이사회 의결 확정 후 운영위원회·주무기관장에게 제출",
+   "id": "A46.N4",
+   "src": "L010375.A46.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "기관장(x)",
+   "cond": "경영목표변경(k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "act": "∃ a. 이사회의결(a) ∧ 확정(a,k) ∧ ∃ e2. 제출(e2,k) ∧ 행위자(e2,x) ∧ 지체없이(e,e2)",
+   "tgt": "변경 내용",
+   "tgt_class": "record",
+   "obj": "경영목표",
+   "obj_class": "record",
+   "note": "변경 시 이사회 의결 확정 후 지체 없이 제출",
+   "id": "A46.N5",
+   "src": "L010375.A46.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "경영환경고려(x,y)",
+   "act": "∃ e. 요구(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "경영목표 변경",
+   "tgt_class": "act",
+   "obj": "경영목표",
+   "obj_class": "record",
+   "note": "공기업의 장에게 변경 요구(운영위원회 주체); 준정부기관의 장에게는 주무기관의 장이 요구 — 주체 분리는 note 참조",
+   "id": "A46.N6",
+   "src": "L010375.A46.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기관장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 계약안(k) ∧ 지체없이(k,e)",
+   "tgt": "계약안",
+   "tgt_class": "record",
+   "obj": "계약안",
+   "obj_class": "record",
+   "note": "주체는 이사회이나 기관장 아님; 수범자 x 는 이사회 대리 표지 — 원문상 주체는 이사회",
+   "id": "A31.N1",
+   "src": "L010375.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기관장(x)",
+   "cond": "계약안(k)",
+   "act": "∃ e. 참여(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "계약안 의결",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A31.N2",
+   "src": "L010375.A31.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "임원추천위원회(x)",
+   "cond": "계약안(k)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 주무기관장(y) ∧ 내용(e,k)",
+   "tgt": "그 결과",
+   "tgt_class": "record",
+   "obj": "계약 협의 결과",
+   "obj_class": "record",
+   "id": "A31.N4",
+   "src": "L010375.A31.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "임원추천위원회(x)",
+   "cond": "기관장(y) ∧ 협의필요(x,y)",
+   "act": "∃ e. 변경(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 계약안(k)",
+   "tgt": "계약안 내용·조건",
+   "tgt_class": "record",
+   "obj": "계약안",
+   "obj_class": "record",
+   "id": "A31.N5",
+   "src": "L010375.A31.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "주무기관장(x)",
+   "cond": "계약체결(e0,k) ∧ 공기업장(y) ∧ 행위자(e0,y)",
+   "act": "∃ e. 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 운영위원회(z) ∧ 미리(e,e0)",
+   "tgt": "계약",
+   "tgt_class": "record",
+   "obj": "계약",
+   "obj_class": "record",
+   "id": "A31.N6",
+   "src": "L010375.A31.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "주무기관장(x)",
+   "cond": "기관장(y) ∧ 협의(e1) ∧ 행위자(e1,y)",
+   "act": "∃ e. 변경(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 계약안(k)",
+   "tgt": "계약 내용·조건",
+   "tgt_class": "record",
+   "obj": "계약안",
+   "obj_class": "record",
+   "id": "A31.N7",
+   "src": "L010375.A31.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기관장(x) ∧ 주무기관장(y)",
+   "cond": "불가피사정(k)",
+   "act": "∃ e. 변경(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 계약안(k)",
+   "tgt": "계약 내용·조건",
+   "tgt_class": "record",
+   "obj": "계약",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "id": "A31.N8",
+   "src": "L010375.A31.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "주무기관장(x)",
+   "cond": "기관장(y) ∧ 지정당시(y)",
+   "act": "∃ e c. 계약체결(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 계약안(c)",
+   "tgt": "계약",
+   "tgt_class": "record",
+   "obj": "계약",
+   "obj_class": "record",
+   "exempt": "잔여임기미달(y)",
+   "id": "A31.N9",
+   "src": "L010375.A31.P5"
+  },
+  {
+   "slot": "N10",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "운영위원회(x) ∨ 주무기관장(x)",
+   "cond": "계약이행보고서(k) ∧ 준정부기관장(y)",
+   "act": "∃ e. 평가(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 재임중(e,y)",
+   "tgt": "장의 실적",
+   "tgt_class": "record",
+   "obj": "실적",
+   "obj_class": "record",
+   "id": "A31.N10",
+   "src": "L010375.A31.P6"
+  },
+  {
+   "slot": "N12",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기관장(x)",
+   "cond": "성과계약(k) ∧ 상임이사(y)",
+   "act": "∃ e. 평가(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 이행실적(k)",
+   "tgt": "이행실적",
+   "tgt_class": "record",
+   "obj": "이행실적",
+   "obj_class": "record",
+   "id": "A31.N12",
+   "src": "L010375.A31.P7"
+  },
+  {
+   "slot": "N13",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기관장(x)",
+   "cond": "이행실적(k) ∧ 저조(k) ∧ 상임이사(y)",
+   "act": "∃ e. 해임(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "상임이사",
+   "tgt_class": "person",
+   "obj": "상임이사",
+   "obj_class": "body",
+   "id": "A31.N13",
+   "src": "L010375.A31.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "경영목표예산운영계획(y)",
+   "act": "공시(x,y)",
+   "tgt": "경영목표와 예산 및 운영계획",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N1",
+   "src": "L010375.A11.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "결산서(y)",
+   "act": "공시(x,y)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N2",
+   "src": "L010375.A11.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "임원및운영인력현황(y)",
+   "act": "공시(x,y)",
+   "tgt": "임원 및 운영인력 현황",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "note": "임금·고용형태·전환비율 포함",
+   "id": "A11.N3",
+   "src": "L010375.A11.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "인건비복리후생비현황(y)",
+   "act": "공시(x,y) ∧ 항목별(y)",
+   "tgt": "인건비 및 복리후생비 예산과 집행 현황",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N4",
+   "src": "L010375.A11.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "자회사거래인력교류현황(y)",
+   "act": "공시(x,y)",
+   "tgt": "자회사 거래내역 및 인력교류 현황",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N5",
+   "src": "L010375.A11.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "고객만족도조사결과(y)",
+   "act": "공시(x,y)",
+   "tgt": "고객만족도 조사 결과",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N6",
+   "src": "L010375.A11.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "직무수행실적평가결과(y)",
+   "act": "공시(x,y)",
+   "tgt": "직무수행실적 평가 결과",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N7",
+   "src": "L010375.A11.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "경영실적평가결과(y)",
+   "act": "공시(x,y)",
+   "tgt": "경영실적 평가 결과",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N8",
+   "src": "L010375.A11.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "내부규정이사회회의록(y)",
+   "act": "공시(x,y)",
+   "tgt": "정관·사채원부·내부 규정 및 이사회 회의록",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N9",
+   "src": "L010375.A11.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "감사보고서(y)",
+   "act": "공시(x,y)",
+   "tgt": "감사보고서",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N10",
+   "src": "L010375.A11.P1.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "주무기관감사결과(y)",
+   "act": "공시(x,y)",
+   "tgt": "주무기관의 장의 감사결과",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N11",
+   "src": "L010375.A11.P1.I11"
+  },
+  {
+   "slot": "N12",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "감사원국회시정처리내용(y)",
+   "act": "공시(x,y)",
+   "tgt": "변상책임 판정·시정요구 등의 내용과 조치 사항",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N12",
+   "src": "L010375.A11.P1.I12"
+  },
+  {
+   "slot": "N13",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "징계운영현황(y)",
+   "act": "공시(x,y)",
+   "tgt": "징계운영 현황",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N13",
+   "src": "L010375.A11.P1.I13"
+  },
+  {
+   "slot": "N14",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "소송법률자문고문현황(y)",
+   "act": "공시(x,y)",
+   "tgt": "소송 현황·법률자문 현황·소송대리인 및 고문변호사 현황",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N14",
+   "src": "L010375.A11.P1.I14"
+  },
+  {
+   "slot": "N15",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "기관별중장기재무관리계획(y)",
+   "act": "공시(x,y)",
+   "tgt": "기관별 중장기재무관리계획",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N15",
+   "src": "L010375.A11.P1.I15"
+  },
+  {
+   "slot": "N16",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "운영위원회요청사항(y)",
+   "act": "공시(x,y)",
+   "tgt": "운영위원회가 공시를 요청한 사항",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N16",
+   "src": "L010375.A11.P1.I16"
+  },
+  {
+   "slot": "N17",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "경영공시사항(y)",
+   "act": "공시(x,y) ∧ 수단_인터넷홈페이지(x)",
+   "tgt": "제1항 각 호의 사항",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N17",
+   "src": "L010375.A11.P2"
+  },
+  {
+   "slot": "N18",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "필요서류(y)",
+   "act": "비치(x,y)",
+   "tgt": "사무소에 필요한 서류",
+   "tgt_class": "record",
+   "obj": "경영공시사항",
+   "obj_class": "record",
+   "id": "A11.N18",
+   "src": "L010375.A11.P2"
+  },
+  {
+   "slot": "N19",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "열람청구자(z,y)",
+   "act": "열람(x,z,y) ∧ 사본교부(x,z,y)",
+   "tgt": "공시사항의 열람·사본·복제물",
+   "tgt_class": "record",
+   "obj": "공시사항",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "id": "A11.N19",
+   "src": "L010375.A11.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "공기업장(x,y)",
+   "cond": "⊤",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,대통령) ∧ 대상(e,p) ∧ 내용(e,x)",
+   "tgt": "공기업의 장",
+   "tgt_class": "body",
+   "obj": "공기업의 장",
+   "obj_class": "body",
+   "exempt": "대통령령기준이하(y)",
+   "note": "임원추천위원회 복수추천·운영위원회 심의의결·주무기관장 제청 절차를 조건으로 함; 원문 조건은 act 의 전제",
+   "id": "A25.N1",
+   "src": "L010375.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "공기업(y)",
+   "cond": "상임이사(p,y)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,x) ∧ 대상(e,p)",
+   "tgt": "상임이사",
+   "tgt_class": "person",
+   "obj": "공기업의 상임이사",
+   "obj_class": "body",
+   "exempt": "상임감사위원(p,y)",
+   "note": "단서(상임감사위원)는 exempt 가 아니라 별도 임명권자 규정; 여기서는 본문만",
+   "id": "A25.N2",
+   "src": "L010375.A25.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "공기업(y)",
+   "cond": "비상임이사(p,y)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,재정경제부장관) ∧ 대상(e,p) ∧ 심의의결통과(p,y)",
+   "tgt": "비상임이사",
+   "tgt_class": "person",
+   "obj": "공기업의 비상임이사",
+   "obj_class": "body",
+   "note": "임원추천위원회 복수추천 후보 중 운영위원회 심의의결을 거친 자 중에서 임명",
+   "id": "A25.N3",
+   "src": "L010375.A25.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "S"
+   ],
+   "subject": "임원추천위원회(x,y)",
+   "cond": "공기업(y) ∧ ∃ e. 복수추천(e) ∧ 행위자(e,x)",
+   "act": "∃ p. 제2호해당(p) ∧ 대상(e,p) ∧ 비상임이사(p,y)",
+   "tgt": "1명 이상의 제2호 해당자",
+   "tgt_class": "person",
+   "obj": "비상임이사 추천",
+   "obj_class": "proceeding",
+   "note": "추천 명단 중 제2호 해당자 1명 포함 의무; 주체는 원문상 기관 측 조건 (이 경우)",
+   "id": "A25.N4",
+   "src": "L010375.A25.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "공기업(y)",
+   "cond": "지정당시비상임이사없음(y) ∧ 지정(k,y)",
+   "act": "∃ e. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,n) ∧ 비상임이사(n,y) ∧ 수량2이상(e)",
+   "tgt": "비상임이사 2명 이상",
+   "tgt_class": "person",
+   "obj": "비상임이사 선임",
+   "obj_class": "proceeding",
+   "alt": "⊥",
+   "note": "기한 3개월 이내; 선임은 N4 의 제3항 절차에 따름",
+   "id": "A25.N5",
+   "src": "L010375.A25.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "p"
+   ],
+   "subject": "공기업(y)",
+   "cond": "감사(p,y)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,대통령) ∧ 대상(e,p) ∧ 내용(e,x) ∧ 심의의결통과(p,y)",
+   "tgt": "공기업의 감사",
+   "tgt_class": "person",
+   "obj": "공기업의 감사",
+   "obj_class": "body",
+   "exempt": "대통령령기준이하(y)",
+   "note": "재정경제부장관 제청 후 대통령 임명; 단서는 재정경제부장관 임명",
+   "id": "A25.N6",
+   "src": "L010375.A25.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "공기업장(x,y)",
+   "cond": "⊤",
+   "act": "∀ e. 해임(e) → (해임사유있음(x) ∨ 임기중(e,x))",
+   "tgt": "공기업의 장",
+   "tgt_class": "person",
+   "obj": "공기업의 장 임기",
+   "obj_class": "right",
+   "note": "임기 중 해임 금지 원칙; 예외는 제22조제1항·제35조제3항·제48조제4항·제8항·제52조의3제3항 및 정관 사유",
+   "id": "A25.N7",
+   "src": "L010375.A25.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "∃ i. 정관기재사항(c,k) ∧ 정관(k,x)",
+   "act": "∃ e. 기재(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c)",
+   "exempt": "해당없음(c,x)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "각 호 열거 항목을 c 로 본다; 단서 해당 항목은 면제",
+   "id": "A16.N1",
+   "src": "L010375.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "a"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "∃ a0. 지정(a0,x) ∧ 지정후3개월이내(a0,a) ∧ 정관(k,x)",
+   "act": "∃ e. 인가(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 주무기관장(y)",
+   "tgt": "정관 인가",
+   "tgt_class": "measure",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "제1항 정관 대상; 지정 사건 a0 는 제6조 지정",
+   "id": "A16.N2",
+   "src": "L010375.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "주무기관장(x) ∧ 법률에의한신설(i)",
+   "cond": "(출연근거규정(i) ∨ 정부지원초과(i) ∨ 출자규정(i))",
+   "act": "∃ e c. 입법예고(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 입법예고전(e) ∧ 심사요청(a,k) ∧ 행위자(a,x) ∧ 대상(a,i) ∧ 타당성심사(a,i) ∧ 공공기관운영위원회(k)",
+   "tgt": "심사요청",
+   "tgt_class": "proceeding",
+   "obj": "기관 신설",
+   "obj_class": "act",
+   "note": "입법예고 전 심사요청 시점 관계를 입법예고전(e) 로 표기; 제8조 참조 공공기관운영위원회(k)",
+   "id": "A7.N1",
+   "src": "L010375.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "k",
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "공공기관운영위원회(k)",
+   "cond": "심사요청받음(k,a) ∧ 행위자(a,x) ∧ 대상(a,i) ∧ 주무기관장(x)",
+   "act": "∃ e. 심사사유(e,i) ∧ 행위자(e,k) ∧ 대상(e,i) ∧ 심의의결(e,i)",
+   "tgt": "기관 신설 및 재정지원 등의 필요성과 효과",
+   "tgt_class": "proceeding",
+   "obj": "기관 신설",
+   "obj_class": "act",
+   "note": "제1항에 따른 심사요청을 심사요청받음 으로 표기",
+   "id": "A7.N2",
+   "src": "L010375.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "k",
+    "x",
+    "i",
+    "r"
+   ],
+   "subject": "공공기관운영위원회(k)",
+   "cond": "심사요청받음(k,a) ∧ 행위자(a,x) ∧ 대상(a,i) ∧ 주무기관장(x)",
+   "act": "∃ e. 결과통보(e,r) ∧ 행위자(e,k) ∧ 상대방(e,x) ∧ 대상(e,r) ∧ 심의의결(r,i)",
+   "tgt": "심의ㆍ의결 결과",
+   "tgt_class": "record",
+   "obj": "기관 신설",
+   "obj_class": "act",
+   "id": "A7.N3",
+   "src": "L010375.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "임원(x) ∧ 기관장(x)",
+   "cond": "임명됨(x,t)",
+   "act": "임기(x,t)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "제25조·제26조에 따라 임명된 기관장의 임기는 3년",
+   "id": "A28.N1",
+   "src": "L010375.A28.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "임원(x) ∧ (상임이사(x) ∨ 감사(x) ∨ 비상임이사(x))",
+   "cond": "임명됨(x,t)",
+   "act": "임기(x,t)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "exempt": "재직중지정당시(x) ∧ 임기개시당시법령(x)",
+   "note": "이사와 감사의 임기는 2년; 단서 면제",
+   "id": "A28.N2",
+   "src": "L010375.A28.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "임원(x)",
+   "cond": "¬ 임기개시당시법령(x)",
+   "act": "∃ t. 연임(x,t)",
+   "tgt": "연임",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "1년 단위 연임 가능",
+   "id": "A28.N3",
+   "src": "L010375.A28.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "y",
+    "x",
+    "i"
+   ],
+   "subject": "임명권자(y,x)",
+   "cond": "연임(x,1년) ∧ (기관장(x) → 경영실적평가(x,i)) ∧ (상임이사(x) → 성과계약이행평가(x,i)) ∧ ((비상임이사(x) ∨ 감사(x)) → 직무수행실적평가(x,i))",
+   "act": "연임여부결정(y,x)",
+   "tgt": "연임 여부",
+   "tgt_class": "measure",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "각 호 구분에 따른 사항 고려 후 결정",
+   "id": "A28.N4",
+   "src": "L010375.A28.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "임원(x)",
+   "cond": "연임(x,1년)",
+   "act": "연임시추천생략(x)",
+   "tgt": "추천",
+   "tgt_class": "proceeding",
+   "obj": "임원추천위원회",
+   "obj_class": "body",
+   "note": "연임 시 임원추천위원회 추천 생략",
+   "id": "A28.N5",
+   "src": "L010375.A28.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "c"
+   ],
+   "subject": "주무기관의장(y)",
+   "cond": "기관장(x) ∧ 연임(x,1년)",
+   "act": "∃ c. 계약재체결(y,x) ∧ 연임계약(x,c)",
+   "tgt": "계약",
+   "tgt_class": "record",
+   "obj": "기관장",
+   "obj_class": "body",
+   "note": "제31조제3항에 따라 재체결",
+   "id": "A28.N6",
+   "src": "L010375.A28.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "기관장(x)",
+   "cond": "연임(x,1년)",
+   "act": "추천위원회협의생략(x)",
+   "tgt": "협의",
+   "tgt_class": "proceeding",
+   "obj": "임원추천위원회",
+   "obj_class": "body",
+   "note": "제31조제2항 협의 생략",
+   "id": "A28.N7",
+   "src": "L010375.A28.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "임원(x)",
+   "cond": "임기만료(x,t) ∧ ¬ 후임자임명(x)",
+   "act": "직무수행(x,t)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "후임자 임명 시까지 직무 수행",
+   "id": "A28.N8",
+   "src": "L010375.A28.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "공공기관기능(c) ∧ 주무기관장(z) ∧ 협의(e) ∧ 행위자(e,x) ∧ 상대방(e,z)",
+   "act": "∃ e2 d. 수립(e2) ∧ 행위자(e2,x) ∧ 대상(e2,d) ∧ 계획(d)",
+   "tgt": "계획",
+   "tgt_class": "record",
+   "obj": "계획",
+   "obj_class": "record",
+   "id": "A14.N1",
+   "src": "L010375.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "계획(d) ∧ 수립(e0) ∧ 행위자(e0,x) ∧ 대상(e0,d)",
+   "act": "∃ e b. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 국회상임위원회(y) ∧ 대상(e,d)",
+   "tgt": "수립된 계획",
+   "tgt_class": "record",
+   "obj": "계획",
+   "obj_class": "record",
+   "id": "A14.N2",
+   "src": "L010375.A14.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "연구개발기관(c) ∨ 세분지정기타공공기관(c) ∧ 수립(e0) ∧ 행위자(e0,x)",
+   "act": "∃ e. 반영(e) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 성격업무특성(s)",
+   "tgt": "기관의 성격 및 업무 특성",
+   "tgt_class": "act",
+   "obj": "기관",
+   "obj_class": "body",
+   "id": "A14.N3",
+   "src": "L010375.A14.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "주무기관장(x)",
+   "cond": "계획(d) ∧ 수립(e0) ∧ 대상(e0,d)",
+   "act": "∃ e r. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 운영위원회(y) ∧ 대상(e,r) ∧ 실적보고서(r)",
+   "tgt": "실적 보고서",
+   "tgt_class": "record",
+   "obj": "계획",
+   "obj_class": "record",
+   "id": "A14.N5",
+   "src": "L010375.A14.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "d",
+    "z"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "실적보고서(r) ∧ 확인점검(e1) ∧ 행위자(e1,x) ∧ 대상(e1,d) ∧ 필요한때(e1)",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 주무기관장(z) ∧ 대상(e,q) ∧ 원활집행조치(q)",
+   "tgt": "원활한 계획집행을 위한 조치",
+   "tgt_class": "measure",
+   "obj": "계획",
+   "obj_class": "record",
+   "id": "A14.N6",
+   "src": "L010375.A14.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "운영위원회(x) ∨ 주무기관장(x)",
+   "cond": "공기업준정부기관(y) ∧ 감독적정성(k) ∧ 감독(x,k)",
+   "act": "∃ e c. 심의의결(c) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 개선조치(e,y)",
+   "tgt": "개선 조치",
+   "tgt_class": "measure",
+   "obj": "감독 적정성",
+   "obj_class": "measure",
+   "note": "제2항·제3항 감독의 적정성을 점검한 뒤 운영위원회 심의·의결을 거쳐 조치",
+   "id": "A51.N6",
+   "src": "L010375.A51.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e"
+   ],
+   "subject": "수사기관등(x)",
+   "cond": "공공기관임직원(y) ∧ (직무관련사건(k) ∨ 성관련비위사건(k) ∨ 음주운전음주측정불응사건(k)) ∧ 사건조사수사시작(a,k) ∧ 대상(a,y)",
+   "act": "∃ c. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,c) ∧ 통보기한(a,e)",
+   "tgt": "해당 사실과 결과",
+   "tgt_class": "record",
+   "obj": "공공기관의 임직원 사건 조사·수사",
+   "obj_class": "proceeding",
+   "note": "N1 은 시작 통보 한 건으로 단순화; 종료 통보는 같은 규범의 사건조사수사종료(a,k) 변형",
+   "id": "A53_2.N1",
+   "src": "L010375.A53_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "⊤",
+   "act": "∃ c. 경영혁신추진(e,x) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "경영혁신",
+   "tgt_class": "act",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "note": "경영효율성 제고 및 공공서비스 품질 개선을 위하여 지속적으로 추진",
+   "id": "A15.N1",
+   "src": "L010375.A15.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "∃ e0. 경영혁신추진(e0,y) ∧ 공공기관(y)",
+   "act": "경영혁신지원조치(e,x) ∧ 행위자(e,x)",
+   "tgt": "경영혁신",
+   "tgt_class": "act",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "심의ㆍ의결을 거쳐 지침 제정, 혁신수준 진단 등 필요한 조치를 할 수 있음 (제1항 경영혁신 지원)",
+   "id": "A15.N2",
+   "src": "L010375.A15.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공공기관(x)",
+   "cond": "연구개발목적기관(i) ∧ 기관(i)",
+   "act": "∃ e. 기관특성반영(e,x) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "기관 성격 및 업무 특성",
+   "tgt_class": "act",
+   "obj": "기타공공기관",
+   "obj_class": "body",
+   "note": "이 경우 조건: N2 의 조치를 할 때 연구개발목적 기타공공기관에 대해 적용; 수범자는 운영위원회로 볼 여지가 있음 (issues 참조)",
+   "id": "A15.N3",
+   "src": "L010375.A15.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "감사원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 감사실시(e) ∧ 행위자(e,x)",
+   "tgt": "감사",
+   "tgt_class": "proceeding",
+   "obj": "감사",
+   "obj_class": "act",
+   "note": "「감사원법」에 따른 감사이며 대상은 공기업ㆍ준정부기관의 업무와 회계",
+   "id": "A52.N1",
+   "src": "L010375.A52.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "감사원(x)",
+   "cond": "∃ e1. 감사실시(e1) ∧ 행위자(e1,x)",
+   "act": "∃ e. (감사위탁(e) ∨ 감사대행(e)) ∧ 행위자(e,x) ∧ 대상(e,e1)",
+   "tgt": "감사",
+   "tgt_class": "proceeding",
+   "obj": "감사",
+   "obj_class": "act",
+   "note": "제1항 감사를 관계 행정기관의 장 등에게 위탁 또는 대행하게 할 수 있음",
+   "id": "A52.N2",
+   "src": "L010375.A52.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사회(x)",
+   "cond": "기관(x)",
+   "act": "∀ y. 구성원(x,y) → 기관장(x,y) ∨ 이사(y)",
+   "tgt": "이사",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "exempt": "∃ z. 연합설립기관(z) ∧ 대상(z,x)",
+   "note": "15인 이내 구성 원칙; 단서는 예외 설명(exempt) 으로 처리",
+   "id": "A18.N1",
+   "src": "L010375.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시장형공기업(x) ∨ (준시장형공기업(x) ∧ 자산규모2조이상(x))",
+   "cond": "이사회의장(x,y)",
+   "act": "선임비상임이사(x,y)",
+   "tgt": "이사회 의장",
+   "tgt_class": "body",
+   "obj": "선임비상임이사",
+   "obj_class": "body",
+   "alt": "∃ z. 직무수행불능(y) ∧ 직무대행(y,z) ∧ 비상임이사(x,z)",
+   "note": "정관 정함에 따른 직무대행은 alt 로 처리",
+   "id": "A18.N2",
+   "src": "L010375.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "시장형공기업(x) ∨ 준시장형공기업(x)",
+   "cond": "지정당시비상임이사없음(x) ∧ 이사회의장(x,y)",
+   "act": "지정당시법령의사람(x,y)",
+   "tgt": "이사회 의장",
+   "tgt_class": "body",
+   "obj": "이사회의장",
+   "obj_class": "body",
+   "note": "비상임이사 선임 전까지 적용되는 과도 규정",
+   "id": "A18.N3",
+   "src": "L010375.A18.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "이사회의장(x,y)",
+   "act": "기관장(x,y)",
+   "tgt": "이사회 의장",
+   "tgt_class": "body",
+   "obj": "기관장",
+   "obj_class": "body",
+   "exempt": "∃ l. 겸임금지법률(l)",
+   "note": "자산 2조원 미만 준시장형 및 준정부기관 대상; 다른 법률이 겸임을 금지하면 그 법률 따름",
+   "id": "A18.N4",
+   "src": "L010375.A18.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "∃ c. 구성원자격(c,x) ∧ 위원(c)",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "구성 열거 선언; 호별 세부는 vocab 정의로",
+   "id": "A9.N1",
+   "src": "L010375.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "위원장(x)",
+   "cond": "위원(x) ∧ 재정경제부장관(y)",
+   "act": "위원장(y)",
+   "tgt": "위원장 지위",
+   "tgt_class": "body",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "제1항제5호 위원 중 대통령이 지명하는 사람(∃)과 재정경제부장관이 위원장이 됨",
+   "id": "A9.N2",
+   "src": "L010375.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "∀ z. 위원장(z) → 부득이사유직무불능(z)",
+   "act": "∃ e. 대행(e,y) ∧ 행위자(e,y) ∧ 대상(e,x)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A9.N3",
+   "src": "L010375.A9.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "임기(x) ∧ 연임(e,x)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "3년 임기, 연임 가능",
+   "id": "A9.N4",
+   "src": "L010375.A9.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 성실수행(e,x)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A9.N5",
+   "src": "L010375.A9.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "위원(x)",
+   "cond": "심신장애직무불능(x) ∨ 위원부적합(x) ∨ 형사기소(x)",
+   "act": "∃ e. 해촉(e,x)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A9.N6",
+   "src": "L010375.A9.P6"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "위원장(x)",
+   "cond": "위원(y) ∧ (심신장애직무불능(y) ∨ 위원부적합(y) ∨ 형사기소(y))",
+   "act": "∃ e. 건의(e,x,대통령,y)",
+   "tgt": "해촉",
+   "tgt_class": "act",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "단서: 심신장애(제6항제1호)의 경우에는 해촉 건의 의무",
+   "id": "A9.N7",
+   "src": "L010375.A9.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국민에게서비스제공(x)",
+   "cond": "고객헌장(y)",
+   "act": "∃ e c. 고객헌장제정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 고객헌장포함사항(c,y) ∧ ∃ f. 고객헌장공표(f) ∧ 행위자(f,x) ∧ 대상(f,y)",
+   "tgt": "고객헌장",
+   "tgt_class": "record",
+   "obj": "고객헌장",
+   "obj_class": "record",
+   "note": "포함사항 1~4호는 고객헌장포함사항 기호로 통합",
+   "id": "A13.N1",
+   "src": "L010375.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국민에게서비스제공(x)",
+   "cond": "서비스고객(x,i)",
+   "act": "∃ e. 고객만족도조사실시(e,x) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 연1회이상(e) ∧ 고객만족도조사(e)",
+   "tgt": "고객만족도 조사",
+   "tgt_class": "act",
+   "obj": "고객만족도조사",
+   "obj_class": "act",
+   "id": "A13.N2",
+   "src": "L010375.A13.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "통합실시요건(e)",
+   "act": "∃ f. 통합실시(f) ∧ 행위자(f,x) ∧ 대상(f,e) ∧ 고객만족도조사(e)",
+   "tgt": "고객만족도 조사",
+   "tgt_class": "act",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "'하게 하고' 는 통합실시 사건 기호; 규범성은 N4 와 묶여 있어 declaration 으로 표시",
+   "id": "A13.N3",
+   "src": "L010375.A13.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "통합실시요건(e)",
+   "act": "∃ f. 결과종합공표(f) ∧ 행위자(f,x) ∧ 대상(f,e)",
+   "tgt": "조사 결과",
+   "tgt_class": "record",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "병렬 2/2 — 공표할 수 있다 (재량)",
+   "id": "A13.N4",
+   "src": "L010375.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,선임비상임이사)",
+   "tgt": "선임비상임이사 1인",
+   "tgt_class": "body",
+   "obj": "공기업ㆍ준정부기관",
+   "obj_class": "body",
+   "id": "A21.N1",
+   "src": "L010375.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "선임비상임이사(x)",
+   "cond": "비상임이사(x,y)",
+   "act": "∃ e. 호선(e,x) ∧ 행위자(e,y)",
+   "alt": "(시장형공기업(y) ∨ 준시장형공기업자산2조이상(y)) ∧ ∃ e. 임명(e,x) ∧ 행위자(e,재정경제부장관)",
+   "exempt": "⊥",
+   "tgt": "선임비상임이사",
+   "tgt_class": "body",
+   "obj": "선임비상임이사",
+   "obj_class": "body",
+   "note": "단서 부분은 alt 로 표현; 호선 주체 y 는 기관",
+   "id": "A21.N2",
+   "src": "L010375.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "기관(x) ∧ ⊤",
+   "act": "∃ e c. 정하다(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 임원임명목표(c) ∧ 양성평등(c)",
+   "tgt": "임원임명목표",
+   "tgt_class": "rule",
+   "obj": "임원임명목표",
+   "obj_class": "rule",
+   "id": "A24_2.N1",
+   "src": "L010375.A24_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기관장(x)",
+   "cond": "임원임명목표(k)",
+   "act": "∃ e c. 목표수립(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 연차별목표(c) ∧ 대상(e,k)",
+   "tgt": "연차별 목표",
+   "tgt_class": "rule",
+   "obj": "연차별목표",
+   "obj_class": "rule",
+   "id": "A24_2.N2",
+   "src": "L010375.A24_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기관장(x)",
+   "cond": "연차별목표(k)",
+   "act": "이행노력(x,k)",
+   "tgt": "이행",
+   "tgt_class": "act",
+   "obj": "연차별목표",
+   "obj_class": "rule",
+   "id": "A24_2.N3",
+   "src": "L010375.A24_2.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "기관장(x)",
+   "cond": "연차별목표(r) ∧ ⊤",
+   "act": "∃ e c. 보고서제출(e,x) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 운영위원회(c) ∧ 대상(e,r) ∧ 연차별보고서(r)",
+   "tgt": "연차별 보고서",
+   "tgt_class": "record",
+   "obj": "연차별보고서",
+   "obj_class": "record",
+   "id": "A24_2.N4",
+   "src": "L010375.A24_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "공기업(x)",
+   "cond": "준비금전입(k,x) ∧ 행위자(a,x)",
+   "act": "∃ e. 전입협의(e) ∧ 행위자(e,x) ∧ 상대방(e,재정경제부장관) ∧ 대상(e,k) ∧ 절차선행(e,a)",
+   "tgt": "재정경제부장관과의 협의",
+   "tgt_class": "proceeding",
+   "obj": "자본금 전입",
+   "obj_class": "act",
+   "note": "재정경제부장관 은 명사 상수가 아니라 술어로 쓰도록 상대방 인자 처리에 주의; 단순화 표기",
+   "id": "A43_2.N1",
+   "src": "L010375.A43_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "공기업(x)",
+   "cond": "공기업(x) ∧ 준비금전입(k,x) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e c. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 주무기관장(y) ∧ 전입사실(c,k)",
+   "tgt": "전입 사실",
+   "tgt_class": "record",
+   "obj": "자본금 전입",
+   "obj_class": "act",
+   "note": "주무기관의 장 은 주무기관장(y) 술어로 표현, 조건 제1항 전입 행위는 준비금전입(k,x)로 연결",
+   "id": "A43_2.N2",
+   "src": "L010375.A43_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "e",
+    "c"
+   ],
+   "subject": "운영위원회(x) ∨ 주무기관장(x)",
+   "cond": "임원(y) ∧ 채용비위행위(k) ∧ 유죄확정(y,k) ∧ 가중처벌대상(y,k) ∧ 심의의결(x)",
+   "act": "∃ e c. 공개(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c) ∧ 인적사항(c,y)",
+   "tgt": "인적사항 및 비위행위 사실",
+   "tgt_class": "personal_data",
+   "obj": "공공기관 임원 명단",
+   "obj_class": "record",
+   "note": "y 는 cond 에서 도입된 임원 개체; vars 에 y 누락 — 수정 필요 가능",
+   "id": "A52_4.N1",
+   "src": "L010375.A52_4.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "주식(i,x)",
+   "cond": "¬ (∃ m. 상장증권시장(m) ∧ 상장(i,m)) ∧ (공기업(x) ∨ 준정부기관(x))",
+   "act": "⊤",
+   "tgt": "소수주주권 행사와 주주제안",
+   "tgt_class": "right",
+   "obj": "소수주주권",
+   "obj_class": "right",
+   "note": "「상법」 제542조의6 을 준용. 적용 시 상장회사를 이 법의 공기업·준정부기관으로 읽는다 (필요한 읽기 변경은 원문 밖 — 이 조문만으로는 확정 불가)",
+   "id": "A54.N1",
+   "src": "L010375.A54"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공기기관(x)",
+   "cond": "기관(x) ∧ 공기업준정부기관(x)",
+   "act": "∃ y. 정부회계연도(y) ∧ 회계연도따름(x,y)",
+   "tgt": "회계연도",
+   "tgt_class": "rule",
+   "obj": "회계연도",
+   "obj_class": "rule",
+   "note": "공기업ㆍ준정부기관 is an ambiguous noun phrase; subject modeled as 공기업준정부기관 instance of 기관",
+   "id": "A38.N1",
+   "src": "L010375.A38"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "책임경영체제확립(e)",
+   "act": "∃ e. 자율운영보장(e) ∧ 행위자(e,x)",
+   "tgt": "공공기관의 자율적 운영",
+   "tgt_class": "act",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "note": "책임경영체제 확립 목적 연결; '공공기관' 정의는 borrowed 후보(L010998.A2.I2 / L001357.A2.I3) 중 미확정",
+   "id": "A3.N1",
+   "src": "L010375.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e s. 사무처설치(e,s) ∧ 행위자(e,x) ∧ 대상(e,s) ∧ 사무처소속(s,x)",
+   "tgt": "사무처",
+   "tgt_class": "body",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A10_2.N1",
+   "src": "L010375.A10_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "기금관리형준정부기관(x)",
+   "cond": "¬ 주무기관설치의무기구(y,x)",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 기금운용심의회(y)",
+   "tgt": "기금운용심의회",
+   "tgt_class": "body",
+   "obj": "기금운용심의회",
+   "obj_class": "body",
+   "exempt": "주무기관설치의무기구(y,x)",
+   "note": "단서는 exempt 로 처리; 본문 조건 '이사회와 분리된' 은 기금운용심의회 정의에 흡수",
+   "id": "A23.N1",
+   "src": "L010375.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "기금운용사항(c,x) ∧ ∃ l. 국가재정법기금운용규정(l) ∧ 따름(l,c)",
+   "tgt": "기금운용심의회 사항",
+   "tgt_class": "rule",
+   "obj": "기금운용심의회",
+   "obj_class": "body",
+   "note": "따름 는 이 조문에서 쓰이지 않은 목적 술어; 확정 전 검토 필요",
+   "id": "A23.N2",
+   "src": "L010375.A23.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "기금관리형준정부기관(x)",
+   "cond": "기금운용심의회(y) ∧ 설치(e0,x) ∧ 대상(e0,y) ∧ 심의의결사항(c,x)",
+   "act": "∃ e. 심의의결제외(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "심의·의결사항",
+   "tgt_class": "act",
+   "obj": "심의·의결사항",
+   "obj_class": "act",
+   "note": "심의의결사항 은 제17조제1항 대응; 조건 내 e0 는 존재 양화 보충 필요",
+   "id": "A23.N4",
+   "src": "L010375.A23.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "g",
+    "e"
+   ],
+   "subject": "기관(x) ∧ 사원총회있는기관(x)",
+   "cond": "임원(y) ∧ 임원선임(e,y) ∧ 행위자(e,x) ∧ 사원총회의결요구(x,y)",
+   "act": "∃ g. 사원총회(g) ∧ 사원총회의결(g,e) ∧ 의결거침(e,g)",
+   "tgt": "임원 선임",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "사원총회의결요구는 다른 법령에 의존하는 위임 술어; 의결 주체 g 는 사원총회 기관으로 가정",
+   "id": "A27.N1",
+   "src": "L010375.A27"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "기관장(x)",
+   "cond": "예비타당성조사결과자료(d)",
+   "act": "∃ e. 공개(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 정보공개법7조에따른(e,d)",
+   "tgt": "예비타당성조사 결과 자료",
+   "tgt_class": "record",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "note": "공개 주체의 객체 공공기관은 정의어가 아니므로 obj 는 기관장의 소속 기관으로 암묵 결속; 공개 방식은 정보공개법 제7조 참조",
+   "id": "A40_2.N1",
+   "src": "L010375.A40_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기관(x)",
+   "cond": "예산미확정(x,e) ∧ 부득이사유(e)",
+   "act": "준예산편성(x,e)",
+   "tgt": "준예산",
+   "tgt_class": "record",
+   "obj": "준예산",
+   "obj_class": "money",
+   "note": "'준예산'은 이 조에서 정의되는 약칭; 회계연도 개시 전 확정 실패가 조건",
+   "id": "A41.N1",
+   "src": "L010375.A41.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "s",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "예산확정(x,e) ∧ 준예산(s)",
+   "act": "준예산효력상실(s)",
+   "tgt": "효력",
+   "tgt_class": "right",
+   "obj": "준예산",
+   "obj_class": "money",
+   "id": "A41.N2",
+   "src": "L010375.A41.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e",
+    "c"
+   ],
+   "subject": "기관(x) ∧ 공기업또는준정부기관(x)",
+   "cond": "예산확정(k,x) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e c. 이사회의결(e) ∧ 행위자(e,x) ∧ 운영계획수립(c,k) ∧ 지체없이(a,e)",
+   "tgt": "운영계획",
+   "tgt_class": "record",
+   "obj": "운영계획",
+   "obj_class": "record",
+   "exempt": "지정당시수립(c,x)",
+   "note": "예산확정 k 와 인지 a 의 결속은 암묵적",
+   "id": "A42.N1",
+   "src": "L010375.A42.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e",
+    "c"
+   ],
+   "subject": "기관(x) ∧ 공기업또는준정부기관(x)",
+   "cond": "예산변경(k,x) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e c. 이사회의결(e) ∧ 행위자(e,x) ∧ 운영계획변경(c,x) ∧ 지체없이(a,e)",
+   "tgt": "운영계획",
+   "tgt_class": "record",
+   "obj": "운영계획",
+   "obj_class": "record",
+   "note": "제1항 운영계획 참조는 N1 의 수립 운영계획",
+   "id": "A42.N2",
+   "src": "L010375.A42.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e",
+    "c"
+   ],
+   "subject": "기관(x) ∧ 공기업또는준정부기관(x)",
+   "cond": "예산확정(k,x) ∧ 운영계획수립(c,k) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "∃ e. 운영계획제출(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ ∃ y. 운영위원회(y) ∧ 상대방(e,y) ∧ ∃ z. 주무기관장(z) ∧ 상대방(e,z) ∧ 2개월이내(a,e)",
+   "tgt": "운영계획",
+   "tgt_class": "record",
+   "obj": "운영계획",
+   "obj_class": "record",
+   "note": "운영위원회는 공기업의 경우에 한정; 해당 조건 미명시",
+   "id": "A42.N3",
+   "src": "L010375.A42.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "b"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "중소기업자간경쟁제품(i) ∧ 고시금액이상(i) ∧ 구매(e,i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ b. 조달청장(b) ∧ 구매위탁(e,b) ∨ ∃ e2. 계약방법구매(e2,i) ∧ 행위자(e2,x)",
+   "tgt": "구매",
+   "tgt_class": "act",
+   "obj": "구매",
+   "obj_class": "act",
+   "exempt": "특수성전문성안전성고려(i) ∧ 재정경제부령정함(i)",
+   "note": "위탁 또는 계약방법 구매 중 택일의 선택 의무; 단서는 exempt",
+   "id": "A44.N1",
+   "src": "L010375.A44.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "필요인정(x)",
+   "act": "∃ e. 체결위탁(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ ∃ b. 조달청장(b) ∧ 상대방(e,b)",
+   "tgt": "시설공사계약의 체결",
+   "tgt_class": "act",
+   "obj": "수요물자 구매 또는 시설공사계약",
+   "obj_class": "act",
+   "note": "수요물자 구매 위탁 및 시설공사계약 체결 위탁 허용",
+   "id": "A44.N2",
+   "src": "L010375.A44.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "정부(x) ∧ 공기업준정부기관(i) ∧ 출자(x,i)",
+   "act": "∃ c. 납입시기방법(c) ∧ 출자방법정함(e,x) ∧ 대상(e,i) ∧ 내용(e,c) ∧ 출자시행(e,x)",
+   "tgt": "출자 방법",
+   "tgt_class": "act",
+   "obj": "출자",
+   "obj_class": "act",
+   "note": "정부 출자 조건은 원문 '정부가 ... 출자하는 경우' 를 cond 로 옮김; 정부(x) 는 주체가 아니므로 cond 에서는 정부 개체를 별도 변수로 둘 필요가 있으나 단순화를 위해 x 공유",
+   "id": "A45.N1",
+   "src": "L010375.A45"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "r",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "경영실적보고서(r) ∧ 경영실적평가결과(r)",
+   "act": "∃ c. 연차보고서(c) ∧ 작성(e,c) ∧ 행위자(e,x) ∧ 기초(e,r)",
+   "tgt": "연차보고서",
+   "tgt_class": "record",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "병렬 1/2 — 작성 절. 매년 기초 자료는 cond 에 포함",
+   "id": "A49.N1",
+   "src": "L010375.A49"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "연차보고서(c) ∧ 행위자(e,x)",
+   "act": "∃ f. 공표(f,c) ∧ 행위자(f,x)",
+   "tgt": "연차보고서",
+   "tgt_class": "record",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "병렬 2/2 — 공표 가능(재량)",
+   "id": "A49.N2",
+   "src": "L010375.A49"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e",
+    "a"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "감사보고서(d) ∧ 행위자(a,x)",
+   "act": "∃ c. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,d) ∧ 국회소관상임위원회(c) ∧ 지체없이(a,e)",
+   "tgt": "감사보고서",
+   "tgt_class": "record",
+   "obj": "감사보고서",
+   "obj_class": "record",
+   "note": "감사/감사위원회가 실시한 감사결과 — 주체 선택적(any_of) 해석 필요",
+   "id": "A52_2.N1",
+   "src": "L010375.A52_2.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e",
+    "a"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "지적사항(d) ∧ 처분요구사항(d) ∧ 조치계획(d) ∧ 행위자(a,x)",
+   "act": "∃ c. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,d) ∧ 국회소관상임위원회(c) ∧ 지체없이(a,e)",
+   "tgt": "지적사항 및 처분요구사항 및 조치계획",
+   "tgt_class": "record",
+   "obj": "감사",
+   "obj_class": "proceeding",
+   "note": "제52조 감사원 감사 참조",
+   "id": "A52_2.N2",
+   "src": "L010375.A52_2.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e",
+    "a"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "감사결과(d) ∧ 행위자(a,x)",
+   "act": "∃ c. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,d) ∧ 지체없이(a,e)",
+   "tgt": "감사 결과",
+   "tgt_class": "record",
+   "obj": "감사결과",
+   "obj_class": "record",
+   "note": "상대방 국회 — 어휘 '국회' 기존 선언 사용 가능",
+   "id": "A52_2.N3",
+   "src": "L010375.A52_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "공공기관(y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "공공기관",
+   "tgt_class": "body",
+   "obj": "공공기관",
+   "obj_class": "body",
+   "note": "구분(공기업·준정부기관·기타공공기관)에 따라 지정",
+   "id": "A5.N1",
+   "src": "L010375.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "독립자율필요(y) ∧ 대통령령기준(y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "공공기관",
+   "tgt_class": "body",
+   "obj": "기타공공기관",
+   "obj_class": "body",
+   "alt": "책임경영구축(y)",
+   "note": "제1항제1호에도 불구하고 기타공공기관으로 지정 가능",
+   "id": "A5.N2",
+   "src": "L010375.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "자체수입비중이상(y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "공기업",
+   "tgt_class": "body",
+   "obj": "공기업",
+   "obj_class": "body",
+   "note": "제1항 규정에 따라 공기업과 준정부기관을 지정하는 경우",
+   "id": "A5.N3",
+   "src": "L010375.A5.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "¬ 자체수입비중이상(y)",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,y)",
+   "tgt": "준정부기관",
+   "tgt_class": "body",
+   "obj": "준정부기관",
+   "obj_class": "body",
+   "note": "공기업이 아닌 공공기관은 준정부기관으로 지정",
+   "id": "A5.N4",
+   "src": "L010375.A5.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "공기업(y) ∨ 준정부기관(y)",
+   "act": "∃ e. 세분(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "공기업·준정부기관",
+   "tgt_class": "body",
+   "obj": "공기업·준정부기관",
+   "obj_class": "body",
+   "note": "제1항 및 제3항에 따른 공기업과 준정부기관을 구분에 따라 세분",
+   "id": "A5.N5",
+   "src": "L010375.A5.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공공기관운영위원회(x)",
+   "cond": "기타공공기관(y)",
+   "act": "∃ e. 세분(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,연구개발기관)",
+   "tgt": "기타공공기관",
+   "tgt_class": "body",
+   "obj": "기타공공기관",
+   "obj_class": "body",
+   "note": "기관의 성격·업무 특성 고려 시 일부를 연구개발기관 등으로 세분 가능",
+   "id": "A5.N6",
+   "src": "L010375.A5.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x) ∧ 재무관리기준해당(x)",
+   "cond": "5회계연도이상계획(c)",
+   "act": "∃ e. 수립이사회확정(e,x) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "중장기재무관리계획",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "id": "A39_2.N1",
+   "src": "L010375.A39_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x) ∧ 재무관리기준해당(x)",
+   "cond": "중장기재무관리계획(c)",
+   "act": "∃ e. 재무관리계획제출(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 기한내(e,6월30일)",
+   "tgt": "중장기재무관리계획",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "id": "A39_2.N2",
+   "src": "L010375.A39_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x)",
+   "cond": "중장기재무관리계획(x)",
+   "act": "계획포함사항(c,x) ∧ 경영목표(c)",
+   "tgt": "계획 포함 사항",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "note": "제46조 참조",
+   "id": "A39_2.N3",
+   "src": "L010375.A39_2.P2.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x)",
+   "cond": "중장기재무관리계획(x)",
+   "act": "계획포함사항(c,x) ∧ 사업계획(c)",
+   "tgt": "사업계획 및 투자방향",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "id": "A39_2.N4",
+   "src": "L010375.A39_2.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x)",
+   "cond": "중장기재무관리계획(x)",
+   "act": "계획포함사항(c,x) ∧ 재무전망(c)",
+   "tgt": "재무 전망과 근거 및 관리계획",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "id": "A39_2.N5",
+   "src": "L010375.A39_2.P2.I3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x)",
+   "cond": "중장기재무관리계획(x)",
+   "act": "계획포함사항(c,x) ∧ 부채관리계획(c)",
+   "tgt": "부채관리계획",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "id": "A39_2.N6",
+   "src": "L010375.A39_2.P2.I4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x)",
+   "cond": "중장기재무관리계획(x)",
+   "act": "계획포함사항(c,x) ∧ 변동평가분석(c)",
+   "tgt": "전년도 대비 변동 평가·분석",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "id": "A39_2.N7",
+   "src": "L010375.A39_2.P2.I5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "기관(x)",
+   "cond": "중장기재무관리계획(x)",
+   "act": "계획포함사항(c,x) ∧ 대통령령사항(c)",
+   "tgt": "그 밖의 사항",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "id": "A39_2.N8",
+   "src": "L010375.A39_2.P2.I6"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "재정경제부장관(x) ∨ 주무기관장(x)",
+   "cond": "중장기재무관리계획(c) ∧ 대상기관(y) ∧ 경영환경고려(x,y)",
+   "act": "∃ e. 변경요구(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "중장기재무관리계획의 변경",
+   "tgt_class": "record",
+   "obj": "중장기재무관리계획",
+   "obj_class": "record",
+   "id": "A39_2.N9",
+   "src": "L010375.A39_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,기관장) ∧ 대상(e,이사) ∧ 대상(e,감사)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "exempt": "∃ c. 감사위원회설치(c,x)",
+   "note": "감사 두지 않음 예외는 exempt로",
+   "id": "A24.N1",
+   "src": "L010375.A24.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "이사(x)",
+   "act": "상임이사(x) ∨ 비상임이사(x)",
+   "tgt": "이사",
+   "tgt_class": "body",
+   "obj": "이사",
+   "obj_class": "body",
+   "id": "A24.N2",
+   "src": "L010375.A24.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "n",
+    "m"
+   ],
+   "subject": "공기업(x)",
+   "cond": "공기업준정부기관이사정수(n,x) ∧ 상임이사정수(m,x) ∧ (기관규모기준이상(x) ∨ 특수성준정부기관(x))",
+   "act": "이사정수2분의1미만(m,n)",
+   "tgt": "상임이사 정수",
+   "tgt_class": "body",
+   "obj": "상임이사",
+   "obj_class": "body",
+   "exempt": "이사정수2분의1이상지정당시(m,n) ∧ 임기보장(x,e)",
+   "note": "공기업·준정부기관 상임이사 정수 상한; 예외 단서 포함",
+   "id": "A24.N3",
+   "src": "L010375.A24.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "n",
+    "m"
+   ],
+   "subject": "준정부기관다른유형(x)",
+   "cond": "공기업준정부기관이사정수(n,x) ∧ 상임이사정수(m,x)",
+   "act": "이사정수3분의2미만(m,n)",
+   "tgt": "상임이사 정수",
+   "tgt_class": "body",
+   "obj": "상임이사",
+   "obj_class": "body",
+   "exempt": "이사정수3분의2이상지정당시(m,n) ∧ 임기보장(x,e)",
+   "note": "제3항 본문 준정부기관 이외 준정부기관 상한",
+   "id": "A24.N4",
+   "src": "L010375.A24.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "감사(x)",
+   "cond": "⊤",
+   "act": "상임(x) ∨ 비상임(x)",
+   "tgt": "감사",
+   "tgt_class": "body",
+   "obj": "감사",
+   "obj_class": "body",
+   "note": "다른 법령이나 정관에 따라 정함",
+   "id": "A24.N5",
+   "src": "L010375.A24.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "기관장(x)",
+   "cond": "사업(k) ∧ (총사업비일정규모증가(k) ∨ 재조사요건(k))",
+   "act": "∃ e. 타당성재조사(e,k)",
+   "tgt": "사업의 타당성",
+   "tgt_class": "proceeding",
+   "obj": "타당성재조사",
+   "obj_class": "proceeding",
+   "note": "'대통령령으로 정하는 요건' 은 재조사요건 위임",
+   "id": "A40_3.N1",
+   "src": "L010375.A40_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "c",
+    "e"
+   ],
+   "subject": "기관장(x)",
+   "cond": "∃ k. 타당성재조사(k) ∧ 재조사결과자료(c) ∧ 결과(c,k)",
+   "act": "∃ e. 공개(e,c)",
+   "tgt": "타당성재조사 결과 자료",
+   "tgt_class": "record",
+   "obj": "타당성재조사 결과",
+   "obj_class": "record",
+   "note": "「공공기관의 정보공개에 관한 법률」 제7조 절차에 따라 공개",
+   "id": "A40_3.N2",
+   "src": "L010375.A40_3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "e"
+   ],
+   "subject": "운영위원회(x) ∨ 주무기관장(x)",
+   "cond": "임원(z) ∧ 공공기관(w) ∧ 소속(z,w) ∧ 비위행위(k) ∧ 채용비위사건(k) ∧ 유죄판결확정(x,k) ∧ 채용비위합격(y,k)",
+   "act": "∃ e. 합격취소요청(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,합격취소등조치) ∧ 심의의결거침(e)",
+   "tgt": "합격취소등 조치 요청",
+   "tgt_class": "measure",
+   "obj": "합격취소등",
+   "obj_class": "measure",
+   "note": "주체가 운영위원회 또는 주무기관장인 점, 임원 비위와 연결됨은 조건으로 둠",
+   "id": "A52_5.N1",
+   "src": "L010375.A52_5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "합격취소요청(e,y) ∧ 행위자(e,x)",
+   "act": "∃ f. 통지소명기회(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 시점(f,e)",
+   "tgt": "내용과 사유",
+   "tgt_class": "record",
+   "obj": "합격취소등",
+   "obj_class": "measure",
+   "note": "심의·의결 이전 시점 제약은 시점 관계로 표현",
+   "id": "A52_5.N2",
+   "src": "L010375.A52_5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "b"
+   ],
+   "subject": "⊤",
+   "cond": "이사회(b)",
+   "act": "∃ e. 이사회소집(e,b) ∧ 재적이사요구(e,b)",
+   "tgt": "이사회 회의",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "이사회 의장이나 재적이사 3분의 1 이상의 요구로 소집",
+   "id": "A19.N1",
+   "src": "L010375.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "이사회의장(x) ∧ 이사회(b)",
+   "cond": "⊤",
+   "act": "∃ m. 회의(m) ∧ 주재(x,m)",
+   "tgt": "회의",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A19.N2",
+   "src": "L010375.A19.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "b"
+   ],
+   "subject": "이사회(b)",
+   "cond": "⊤",
+   "act": "∃ e. 의결(e) ∧ 행위자(e,b) ∧ 찬성(e,b)",
+   "tgt": "안건 의결",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "재적이사 과반수 찬성",
+   "id": "A19.N3",
+   "src": "L010375.A19.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "기관장(x) ∨ 이사(x)",
+   "cond": "안건(a) ∧ 이해관계있음(x,a)",
+   "act": "∃ e. 의결참여(e) ∧ 행위자(e,x) ∧ 대상(e,a)",
+   "tgt": "안건 의결 참여",
+   "tgt_class": "act",
+   "obj": "이사회 안건",
+   "obj_class": "proceeding",
+   "id": "A19.N4",
+   "src": "L010375.A19.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "이사(x) ∧ 의결불참(x)",
+   "act": "재적수제외(x)",
+   "tgt": "재적이사 수",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "의결에 참여하지 못하는 이사는 재적이사 수에 포함되지 않음",
+   "id": "A19.N5",
+   "src": "L010375.A19.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "감사(x)",
+   "cond": "이사회(b)",
+   "act": "∃ e. 출석(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ ∃ o. 의견(o) ∧ 진술(e,o)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A19.N6",
+   "src": "L010375.A19.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(이법) ∧ 자율책임경영체제(공공기관운영) ∧ 경영합리화(경영) ∧ 대국민서비스증진(이법)",
+   "tgt": "기본 사항 및 필요 사항",
+   "tgt_class": "rule",
+   "obj": "공공기관의 운영",
+   "obj_class": "rule",
+   "note": "정책적 목적 선언. 이 법을 직접 가리키는 술어는 목적 기호로 처리하되, 이법(x) 상수 대신 ∃ b. 이법(b) 형식이 필요",
+   "id": "A1.N1",
+   "src": "L010375.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "기관(x) ∧ 공기업(x) ∧ 이사회소속(b,x)",
+   "cond": "정관(j,x) ∧ 정관기재(j) ∧ 위원회설치규정(j)",
+   "act": "∃ w. 위원회(w) ∧ 설치(e,w) ∧ 행위자(e,b) ∧ 대상(e,w)",
+   "tgt": "위원회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "정관 규정 조건은 원문 '정관에 따라'의 암묵 결속",
+   "id": "A20.N1",
+   "src": "L010375.A20.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "시장형공기업자산2조이상(x) ∧ 이사회소속(b,x)",
+   "cond": "⊤",
+   "act": "∃ f. 감사위원회(f) ∧ 설치(e,f) ∧ 행위자(e,b) ∧ 대상(e,f)",
+   "exempt": "∃ g. 감사(g) ∧ 이사회소속(b,x) ∧ 임기종료후(e)",
+   "tgt": "감사위원회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "제24조제1항 감사를 갈음; 단서: 기존 감사가 있으면 임기 종료 후 설치",
+   "id": "A20.N3",
+   "src": "L010375.A20.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "준시장형공기업(x) ∧ 자산규모2조미만(x) ∨ 준정부기관(x)",
+   "cond": "다른법률감사위원회설치근거(x)",
+   "act": "∃ f. 감사위원회(f) ∧ 설치(e,f) ∧ 행위자(e,b) ∧ 대상(e,f)",
+   "tgt": "감사위원회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A20.N4",
+   "src": "L010375.A20.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "감사위원회(x)",
+   "cond": "∃ k. 감사위원회설치의무(k) ∧ 시장형공기업자산2조이상(k)",
+   "act": "감사실시(e,x,y)",
+   "tgt": "감사",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "제32조제5항 규정에 따라 실시",
+   "id": "A20.N6",
+   "src": "L010375.A20.P5"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "감사위원회(x)",
+   "cond": "∃ y. 감사실시(e,x,y)",
+   "act": "∃ r. 감사결과보고(r,x,y) ∧ 행위자(r,x) ∧ 대상(r,y)",
+   "tgt": "감사 결과",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A20.N7",
+   "src": "L010375.A20.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "준용대상규정(x)",
+   "cond": "⊤",
+   "act": "준용받는자(y) ∧ 손해배상책임(y,x)",
+   "tgt": "손해배상책임",
+   "tgt_class": "right",
+   "obj": "손해배상책임",
+   "obj_class": "right",
+   "note": "준용(mutatis): 「주식회사 등의 외부감사에 관한 법률」 제31조 제1항부터 제5항까지 및 제7항을 준용하며, 준용 시 '감사인'→'회계감사인', '회사'→'공기업·준정부기관', '제10조'→'제43조'로 치환 적용. 준용 대상 손해배상책임 규정은 외부 법률 제31조이므로 본 법 내 규범의 구체적 행위 구조는 외부 법률에 위임",
+   "id": "A43_4.N1",
+   "src": "L010375.A43_4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "임명권자(x) ∨ 제청권자(x)",
+   "cond": "임원(y) ∧ ∃ e. 의원면직신청(e) ∧ 행위자(e,y) ∧ (비위기소(y) ∨ 수사감사중(y,e) ∨ 중징계의결요구중(y) ∨ 감사조사중(y))",
+   "act": "허용(e,y)",
+   "exempt": "¬ 중대비위(y)",
+   "tgt": "의원면직",
+   "tgt_class": "right",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "단서: 제1·2·4호는 중대비위 한정; 제3호는 한정 없음 (exempt 는 근사)",
+   "id": "A53_3.N1",
+   "src": "L010375.A53_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "임명권자(x)",
+   "cond": "임원(y) ∧ 허용되지아니함(y)",
+   "act": "∃ e. 직무정지(e,y)",
+   "tgt": "임원의 직무",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "id": "A53_3.N2",
+   "src": "L010375.A53_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "e"
+   ],
+   "subject": "제청권자(x)",
+   "cond": "임원(z) ∧ 허용되지아니함(z)",
+   "act": "(∃ e. 직무정지(e,z)) ∨ (∃ e m. 정지건의요구(e,x,m) ∧ 임명권자(m) ∧ 행위자(e,x))",
+   "tgt": "임원의 직무",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "note": "제청권자가 직접 정지하거나 임명권자에게 건의·요구",
+   "id": "A53_3.N3",
+   "src": "L010375.A53_3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "위원장(x)",
+   "cond": "위원(i) ∧ 회의참석(i) ∧ 회의구성원(i)",
+   "act": "∃ e. 지명(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 안건별(e)",
+   "tgt": "위원",
+   "tgt_class": "body",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "위원장이 안건별로 지명; 제9조제1항제3호·제4호 위원 중 회의 참석 위원",
+   "id": "A10.N1",
+   "src": "L010375.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "구성원과반수충족(x)",
+   "tgt": "회의 구성원 과반수",
+   "tgt_class": "body",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "제5호 위원 수가 구성원 과반수가 되도록",
+   "id": "A10.N2",
+   "src": "L010375.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "개의(e,x) ∧ 과반수출석(e)",
+   "tgt": "회의",
+   "tgt_class": "proceeding",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A10.N3",
+   "src": "L010375.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "의결(e,a) ∧ 과반수찬성(e)",
+   "tgt": "안건",
+   "tgt_class": "proceeding",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A10.N4",
+   "src": "L010375.A10.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "감사원장(x) ∨ 관계행정기관장(x)",
+   "cond": "필요인정(x)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 의견(c)",
+   "tgt": "의견",
+   "tgt_class": "record",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A10.N5",
+   "src": "L010375.A10.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "감사원장(x) ∨ 관계행정기관장(x)",
+   "cond": "출석요청가능(y) ∧ 소속공무원(z,x)",
+   "act": "∃ e. 출석(e) ∧ 행위자(e,z) ∧ 상대방(e,y) ∧ 발언(e)",
+   "tgt": "소속 공무원",
+   "tgt_class": "person",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A10.N6",
+   "src": "L010375.A10.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 작성(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 회의록(c) ∧ 공개(e)",
+   "tgt": "회의록",
+   "tgt_class": "record",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "exempt": "비공개대상정보(k)",
+   "note": "단서: 정보공개법 제9조제1항 비공개 대상 정보는 공개하지 아니할 수 있음; 대통령령으로 정하는 바에 따라 작성 (위임)",
+   "id": "A10.N7",
+   "src": "L010375.A10.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 통합공시가능(x,e)",
+   "tgt": "주요사항",
+   "tgt_class": "record",
+   "obj": "주요사항",
+   "obj_class": "record",
+   "note": "선언적 규정으로 분리 표기",
+   "id": "A12.N1",
+   "src": "L010375.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "주요사항(c)",
+   "act": "통합공시가능(x,c)",
+   "tgt": "주요사항",
+   "tgt_class": "record",
+   "obj": "주요사항",
+   "obj_class": "record",
+   "id": "A12.N2",
+   "src": "L010375.A12.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "공공기관(y)",
+   "act": "통합공시자료요청가능(x,y)",
+   "tgt": "통합공시 자료",
+   "tgt_class": "record",
+   "obj": "주요사항",
+   "obj_class": "record",
+   "id": "A12.N3",
+   "src": "L010375.A12.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x"
+   ],
+   "subject": "공공기관(y)",
+   "cond": "통합공시자료요청가능(x,y) ∧ ¬특별사정없음(y)",
+   "act": "통합공시자료요청가능(x,y)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "주요사항",
+   "obj_class": "record",
+   "exempt": "특별사정없음(y)",
+   "id": "A12.N4",
+   "src": "L010375.A12.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "통합공시의무불이행(y)",
+   "act": "통합공시명령가능(x,y)",
+   "tgt": "허위사실 시정",
+   "tgt_class": "measure",
+   "obj": "주요사항",
+   "obj_class": "record",
+   "id": "A12.N5",
+   "src": "L010375.A12.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "통합공시의무불이행(y)",
+   "act": "인사조치요청가능(x,y)",
+   "tgt": "인사상 조치",
+   "tgt_class": "measure",
+   "obj": "주요사항",
+   "obj_class": "record",
+   "id": "A12.N6",
+   "src": "L010375.A12.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "회계연도종료(x,k)",
+   "act": "∃ e c. 결산서작성(e,c) ∧ 행위자(e,x) ∧ 지체없이(k,e)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A43.N1",
+   "src": "L010375.A43.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "회계연도종료(x,k) ∧ 회계감사대상(y,x)",
+   "act": "∃ e. 회계감사받음(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "회계감사",
+   "tgt_class": "act",
+   "obj": "결산서",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "id": "A43.N2",
+   "src": "L010375.A43.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e0"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "회계감사인선임(e0,y)",
+   "act": "∃ e c. 결산서제출(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 감사원규칙기간정함(x)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A43.N3",
+   "src": "L010375.A43.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공기업(x)",
+   "cond": "회계연도종료(x,k)",
+   "act": "∃ e c. 결산서제출(e,c) ∧ 행위자(e,x) ∧ 상대방(e,재정경제부장관) ∧ 내용(e,c)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A43.N4",
+   "src": "L010375.A43.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공기업(x)",
+   "cond": "회계연도종료(x,k)",
+   "act": "∃ e. 결산확정(e,x) ∧ 행위자(e,x) ∧ 기한십일(k,e)",
+   "tgt": "결산",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "exempt": "사원총회의결(x) ∧ 결산확정(e,x)",
+   "id": "A43.N5",
+   "src": "L010375.A43.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "공기업준정부기관(k)",
+   "act": "∃ e c. 감사원제출(e,c) ∧ 행위자(e,x) ∧ 상대방(e,감사원) ∧ 내용(e,c)",
+   "tgt": "결산서등",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A43.N6",
+   "src": "L010375.A43.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "감사원(x)",
+   "cond": "공기업준정부기관(k)",
+   "act": "∃ e c. 결산검사(e,c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "결산서등",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A43.N7",
+   "src": "L010375.A43.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "감사원(x)",
+   "cond": "공기업준정부기관(k)",
+   "act": "∃ e c. 검사결과제출(e,x,c) ∧ 행위자(e,x) ∧ 상대방(e,재정경제부장관) ∧ 내용(e,c) ∧ 기한십일(k,e)",
+   "tgt": "검사 결과",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A43.N8",
+   "src": "L010375.A43.P4"
+  },
+  {
+   "slot": "N10",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 보고(e,c) ∧ 행위자(e,x) ∧ 상대방(e,국무회의) ∧ 내용(e,c)",
+   "tgt": "검사 결과",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A43.N10",
+   "src": "L010375.A43.P6"
+  },
+  {
+   "slot": "N11",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "재정경제부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 국회제출(e,c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "결산서등",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A43.N11",
+   "src": "L010375.A43.P6"
+  },
+  {
+   "slot": "N12",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "지정해당회계(x,k)",
+   "act": "지정당시법령적용(k)",
+   "tgt": "지정 당시 법령",
+   "tgt_class": "rule",
+   "obj": "결산",
+   "obj_class": "record",
+   "id": "A43.N12",
+   "src": "L010375.A43.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "(출연기관설립(e,c) ∨ 출자(e,c)) ∧ 대상(e,c) ∧ 출연출자기관(c)",
+   "act": "∃ g y. 주무기관장(g) ∧ 운영위원회(y) ∧ 사전협의(e,c)",
+   "tgt": "출연출자 사항",
+   "tgt_class": "measure",
+   "obj": "출연ㆍ출자기관",
+   "obj_class": "body",
+   "exempt": "사전협의준절차수행(c) ∨ (금융공공기관출자(c) ∧ 사전협의제외(e,c))",
+   "note": "제외 사유는 대통령령으로 구체적으로 정한 경우에 한정; 주무기관장·운영위원회 개체 결속은 원문에 없음",
+   "id": "A51_2.N1",
+   "src": "L010375.A51_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 지정해제변경지정(c)",
+   "tgt": "지정 사항",
+   "tgt_class": "act",
+   "obj": "공기업·준정부기관·기타공공기관",
+   "obj_class": "body",
+   "note": "목록 항목 1호 — 기관 지정 심의·의결",
+   "id": "A8_3.N1",
+   "src": "L010375.A8_3.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 신설심사(c)",
+   "tgt": "기관 신설 심사",
+   "tgt_class": "act",
+   "obj": "기관 신설",
+   "obj_class": "act",
+   "id": "A8_3.N2",
+   "src": "L010375.A8_3.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 경영공시사항(c)",
+   "tgt": "경영공시",
+   "tgt_class": "record",
+   "obj": "공공기관 경영공시",
+   "obj_class": "record",
+   "id": "A8_3.N3",
+   "src": "L010375.A8_3.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 인사조치사항(c)",
+   "tgt": "인사상 조치",
+   "tgt_class": "measure",
+   "obj": "공시의무 위반",
+   "obj_class": "act",
+   "id": "A8_3.N4",
+   "src": "L010375.A8_3.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 기능조정사항(c)",
+   "tgt": "기능조정",
+   "tgt_class": "act",
+   "obj": "공공기관 기능",
+   "obj_class": "act",
+   "id": "A8_3.N5",
+   "src": "L010375.A8_3.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 혁신지원사항(c)",
+   "tgt": "혁신지원",
+   "tgt_class": "act",
+   "obj": "공공기관 혁신",
+   "obj_class": "act",
+   "id": "A8_3.N6",
+   "src": "L010375.A8_3.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 선임비상임이사임명사항(c)",
+   "tgt": "선임비상임이사 임명",
+   "tgt_class": "body",
+   "obj": "선임비상임이사",
+   "obj_class": "body",
+   "id": "A8_3.N7",
+   "src": "L010375.A8_3.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 임원임명사항(c)",
+   "tgt": "임원 임명",
+   "tgt_class": "body",
+   "obj": "공기업·준정부기관 임원",
+   "obj_class": "body",
+   "id": "A8_3.N8",
+   "src": "L010375.A8_3.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 보수지침사항(c)",
+   "tgt": "보수지침",
+   "tgt_class": "record",
+   "obj": "임원 보수기준",
+   "obj_class": "record",
+   "id": "A8_3.N9",
+   "src": "L010375.A8_3.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 임원해임사항(c)",
+   "tgt": "임원 해임 또는 해임건의",
+   "tgt_class": "body",
+   "obj": "공기업·준정부기관 임원",
+   "obj_class": "body",
+   "id": "A8_3.N10",
+   "src": "L010375.A8_3.I10"
+  },
+  {
+   "slot": "N11",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 직무수행실적평가사항(c)",
+   "tgt": "직무수행실적 평가",
+   "tgt_class": "proceeding",
+   "obj": "비상임이사·감사",
+   "obj_class": "body",
+   "id": "A8_3.N11",
+   "src": "L010375.A8_3.I11"
+  },
+  {
+   "slot": "N12",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 경영실적평가사항(c)",
+   "tgt": "경영실적 평가",
+   "tgt_class": "proceeding",
+   "obj": "공기업·준정부기관 경영실적",
+   "obj_class": "record",
+   "id": "A8_3.N12",
+   "src": "L010375.A8_3.I12"
+  },
+  {
+   "slot": "N13",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 경영지침사항(c)",
+   "tgt": "경영지침",
+   "tgt_class": "rule",
+   "obj": "공기업·준정부기관 운영",
+   "obj_class": "act",
+   "id": "A8_3.N13",
+   "src": "L010375.A8_3.I13"
+  },
+  {
+   "slot": "N14",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 감독적정성점검사항(c)",
+   "tgt": "감독 적정성 점검·개선",
+   "tgt_class": "measure",
+   "obj": "공기업·준정부기관 감독",
+   "obj_class": "measure",
+   "id": "A8_3.N14",
+   "src": "L010375.A8_3.I14"
+  },
+  {
+   "slot": "N15",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 명단공개사항(c)",
+   "tgt": "명단 공개",
+   "tgt_class": "record",
+   "obj": "임원 인적사항·비위사실",
+   "obj_class": "personal_data",
+   "id": "A8_3.N15",
+   "src": "L010375.A8_3.I15"
+  },
+  {
+   "slot": "N16",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "심의의결사항(x,c) ∧ 합격취소등사항(c)",
+   "tgt": "합격취소등",
+   "tgt_class": "measure",
+   "obj": "합격·승진·임용 취소",
+   "obj_class": "measure",
+   "id": "A8_3.N16",
+   "src": "L010375.A8_3.I16"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 구성운영(e,c) ∧ 회계감사인선임위원회(c) ∧ 행위자(e,x) ∧ 전문성독립성확보(c)",
+   "tgt": "회계감사인선임위원회",
+   "tgt_class": "body",
+   "obj": "회계감사인",
+   "obj_class": "body",
+   "note": "괄호 안 감사위원회 간주는 N4 deeming 과 별도 — 여기서는 구성 의무만",
+   "id": "A43_3.N1",
+   "src": "L010375.A43_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "j"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "기관비상임이사(b,x) ∧ 이경우(a)",
+   "act": "∃ e. 선임(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 회계감사인선임위원회위원(b)",
+   "tgt": "비상임이사",
+   "tgt_class": "person",
+   "obj": "회계감사인선임위원회",
+   "obj_class": "body",
+   "note": "'이 경우' 를 cond 의 이경우(a) 로 두었고 원문 '해당 공기업ㆍ준정부기관의 비상임이사' 를 기관비상임이사로 읽음",
+   "id": "A43_3.N2",
+   "src": "L010375.A43_3.P1"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "회계감사인(x)",
+   "cond": "회계감사인소속자(i,x) ∨ i = x ∧ 회계감사관련비밀(k)",
+   "act": "¬ ∃ e. 비밀누설(e,k) ∧ 행위자(e,i)",
+   "exempt": "특별규정있음(k)",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "회계감사인",
+   "obj_class": "body",
+   "note": "회계감사인과 그 소속 공인회계사·직원 등을 주체로 함; exempt 는 원문 단서 '다른 법률 또는 감사원규칙에 특별한 규정' 으로 cond 밖 예외(감사원규칙 참조 포함)",
+   "id": "A43_3.N5",
+   "src": "L010375.A43_3.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "예산서구성(c,x)",
+   "act": "∃ e. 예산편성(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "예산",
+   "tgt_class": "record",
+   "obj": "예산",
+   "obj_class": "record",
+   "id": "A40.N1",
+   "src": "L010375.A40.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "기관장(x)",
+   "cond": "예산안편성(x,k)",
+   "act": "∃ e. 예산안편성(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "다음 회계연도 예산안",
+   "tgt_class": "record",
+   "obj": "예산안",
+   "obj_class": "record",
+   "id": "A40.N2",
+   "src": "L010375.A40.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "기관장(x)",
+   "cond": "예산안편성(x,k)",
+   "act": "∃ e. 예산안제출(e) ∧ 행위자(e,x) ∧ 상대방(e,이사회) ∧ 대상(e,k) ∧ 지체없이(a,e)",
+   "tgt": "예산안",
+   "tgt_class": "record",
+   "obj": "예산안",
+   "obj_class": "record",
+   "note": "다음 회계연도 개시 전까지",
+   "id": "A40.N3",
+   "src": "L010375.A40.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "기관장(x)",
+   "cond": "신규투자사업(i) ∧ 자본출자(i) ∧ 예산편성(x,i)",
+   "act": "∃ e. 예비타당성조사실시(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 미리(a,e)",
+   "tgt": "예비타당성조사",
+   "tgt_class": "record",
+   "obj": "사업",
+   "obj_class": "record",
+   "exempt": "정부예산지원사업(i) ∨ 남북교류협력사업(i) ∨ 국가간협약사업(i) ∨ 단순개량유지보수(i) ∨ 재난복구지원등시급(i) ∨ (∃ y. 재난예방시급사업(i,y)) ∨ 법령추진사업(i) ∨ 국가정책면제사업(i)",
+   "note": "대통령령 위임 절차 적용",
+   "id": "A40.N4",
+   "src": "L010375.A40.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "예산안편성(x,k)",
+   "act": "예산확정(k)",
+   "tgt": "예산",
+   "tgt_class": "record",
+   "obj": "예산",
+   "obj_class": "record",
+   "exempt": "사원총회기금의결절차(k) ∨ 주무기관승인절차(k)",
+   "alt": "⊤",
+   "id": "A40.N5",
+   "src": "L010375.A40.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "기관장(x)",
+   "cond": "예산확정(k) ∧ 예산변경(x,k)",
+   "act": "∃ e. 변경예산안작성(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ ∃ f. 예산안제출(f) ∧ 행위자(f,x) ∧ 상대방(f,이사회)",
+   "tgt": "변경된 예산안",
+   "tgt_class": "record",
+   "obj": "예산",
+   "obj_class": "record",
+   "id": "A40.N7",
+   "src": "L010375.A40.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "예산확정(k) ∨ 예산변경(x,k)",
+   "act": "∃ e. 예산보고(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 지체없이(a,e)",
+   "tgt": "예산 내용",
+   "tgt_class": "record",
+   "obj": "예산",
+   "obj_class": "record",
+   "exempt": "주무기관승인절차(k)",
+   "id": "A40.N9",
+   "src": "L010375.A40.P7"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "공기업준정부기관(x)",
+   "cond": "예산확정(k) ∨ 예산변경(x,k)",
+   "act": "∃ e. 국회제출(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 지체없이(a,e)",
+   "tgt": "예산 내용",
+   "tgt_class": "record",
+   "obj": "예산",
+   "obj_class": "record",
+   "id": "A40.N10",
+   "src": "L010375.A40.P8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이사회(x)",
+   "cond": "기관장직무수행지장(e)",
+   "act": "∃ e2. 해임건의요청(e2,x) ∧ 행위자(e2,x)",
+   "tgt": "기관장 해임 또는 해임건의",
+   "tgt_class": "measure",
+   "obj": "기관장",
+   "obj_class": "body",
+   "id": "A22.N1",
+   "src": "L010375.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "비상임이사(x)",
+   "cond": "필요인정(x) ∧ 연서(x)",
+   "act": "∃ e. 연서요청(e,x) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "특정사안 감사",
+   "tgt_class": "proceeding",
+   "obj": "감사",
+   "obj_class": "body",
+   "id": "A22.N2",
+   "src": "L010375.A22.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "감사(y)",
+   "cond": "연서요청받음(y,e) ∧ ¬특별사정없음(y)",
+   "act": "∃ e2. 감사실시(e2,y)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "감사",
+   "obj_class": "body",
+   "note": "주체가 감사 또는 감사위원회 중 하나. 감사 y 로 대표 표기",
+   "id": "A22.N3",
+   "src": "L010375.A22.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "비상임이사(x)",
+   "cond": "업무수행필요(i)",
+   "act": "∃ e. 자료요구(e,x) ∧ 행위자(e,x) ∧ 상대방(e,기관장)",
+   "tgt": "업무 수행 자료",
+   "tgt_class": "record",
+   "obj": "기관장",
+   "obj_class": "body",
+   "id": "A22.N4",
+   "src": "L010375.A22.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "z"
+   ],
+   "subject": "기관장(z)",
+   "cond": "자료요구받음(z) ∧ ¬특별사정없음(z)",
+   "act": "∃ e. 제출(e,z)",
+   "tgt": "자료",
+   "tgt_class": "record",
+   "obj": "기관장",
+   "obj_class": "body",
+   "id": "A22.N5",
+   "src": "L010375.A22.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 보수지침정함(e,c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "보수지침",
+   "tgt_class": "rule",
+   "obj": "보수기준",
+   "obj_class": "rule",
+   "note": "하위 항목 인용 생략; 이사회 정함은 별도 사건",
+   "id": "A33.N1",
+   "src": "L010375.A33.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "임원(x)",
+   "cond": "이해관계있음(x,보수기준)",
+   "act": "¬ 이사회참여(x,e)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "보수기준",
+   "obj_class": "rule",
+   "id": "A33.N2",
+   "src": "L010375.A33.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "g"
+   ],
+   "subject": "임원(x)",
+   "cond": "지정변경지정제외(g)",
+   "act": "지정당시법령적용(x,g)",
+   "tgt": "보수",
+   "tgt_class": "money",
+   "obj": "보수기준",
+   "obj_class": "rule",
+   "note": "제6조 지정 참조",
+   "id": "A33.N3",
+   "src": "L010375.A33.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "e"
+   ],
+   "subject": "공기업·준정부기관(x)",
+   "cond": "경영실적보고서(r) ∧ 작성(e,r) ∧ 행위자(e,x)",
+   "act": "∃ e2 b. 제출(e2,r) ∧ 행위자(e2,x) ∧ 상대방(e2,b) ∧ 운영위원회(b)",
+   "tgt": "경영실적보고서",
+   "tgt_class": "record",
+   "obj": "경영실적보고서",
+   "obj_class": "record",
+   "note": "매년 3월 20일까지 및 이행보고서 제출 병렬 부분은 기한·대상 상세를 생략",
+   "id": "A47.N1",
+   "src": "L010375.A47.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "공기업·준정부기관(x)",
+   "cond": "∃ j. 지정(j,x) ∧ 행위자(j,y)",
+   "act": "¬ 적용(제1항,x)",
+   "tgt": "제1항 적용",
+   "tgt_class": "rule",
+   "obj": "경영실적보고서",
+   "obj_class": "record",
+   "note": "제6조 지정(변경지정 제외) 해에 제1항 적용 배제",
+   "id": "A47.N2",
+   "src": "L010375.A47.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "d"
+   ],
+   "subject": "공기업·준정부기관(x)",
+   "cond": "경영실적보고서(r) ∧ 결산서(d) ∧ 행위자(r,x)",
+   "act": "첨부(r,d)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "경영실적보고서",
+   "obj_class": "record",
+   "id": "A47.N3",
+   "src": "L010375.A47.P3"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A56.P1",
+   "src": "L010375.A56.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. ⊤ → x = x",
+   "trigger": "∃ c r. 회계업무담당(x) ∧ 재무제표작성(x,r) ∧ 거짓재무제표(r) ∧ 회계처리원칙위반(x)",
+   "cap": []
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A26.P7_deem",
+   "src": "L010375.A26.P6",
+   "as": "준정부기관장",
+   "who": "공기업장(x)",
+   "scope": {
+    "uids": [
+     "L010375.A26.P6"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L010375.A41.P2",
+   "src": "L010375",
+   "as": "준예산집행",
+   "who": "∀ s. 준예산(s) → 준예산집행간주(s,e)",
+   "scope": {
+    "uids": [
+     "L010375.A41.P2"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A53",
+   "src": "L010375.A53",
+   "as": "공무원",
+   "who": "∃ b. 공공기관임직원(b) ∧ 공무원아님(b)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A43_3.P1.deem",
+   "src": "L010375.A43_3.P1",
+   "as": "회계감사인선임위원회",
+   "who": "감사위원회(x)",
+   "scope": {
+    "uids": [
+     "L010375.A20"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A40.P5",
+   "src": "L010375",
+   "as": "확정된 것",
+   "who": "지정당시확정(k)",
+   "scope": {
+    "uids": [
+     "L010375.A40.P1",
+     "L010375.A40.P4"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

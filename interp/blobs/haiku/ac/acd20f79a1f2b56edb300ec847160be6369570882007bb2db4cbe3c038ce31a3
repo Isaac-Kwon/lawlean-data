@@ -1,0 +1,5908 @@
+{
+ "law": "L001654",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "시험합격결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A5.P1",
+   "gloss": "x 는 공인중개사자격시험의 합격자가 결정된 때"
+  },
+  {
+   "name": "시험시행기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A5.P1",
+   "gloss": "x 는 공인중개사자격시험을 시행하는 시험시행기관의 장"
+  },
+  {
+   "name": "공인중개사자격증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A5.P2",
+   "gloss": "c 는 공인중개사자격증"
+  },
+  {
+   "name": "합격자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A5.P2",
+   "gloss": "y 는 사건 k 에 관한 공인중개사자격시험 합격자"
+  },
+  {
+   "name": "교부받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A5.P3",
+   "gloss": "x 가 공인중개사자격증 c 를 교부받았음"
+  },
+  {
+   "name": "분실훼손",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A5.P3",
+   "gloss": "x 의 공인중개사자격증 c 를 잃어버리거나 못쓰게 된 상태"
+  },
+  {
+   "name": "재교부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A5.P3",
+   "gloss": "c 는 공인중개사자격증의 재교부"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001654.A5.P2",
+   "see": "L001654.A2_2.P3",
+   "gloss": "x 는 시ㆍ도지사"
+  },
+  {
+   "name": "국토교통부령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A5.P2",
+   "instrument": "국토교통부령",
+   "what": "교부 방법 및 재교부 신청 방법"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "사원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A68",
+   "gloss": "x 는 사단·회사 y 의 사원"
+  },
+  {
+   "name": "고용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A655",
+   "gloss": "x 는 고용계약"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "실무교육받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34.P1",
+   "gloss": "x 가 사건/시기 y 에 시·도지사가 실시하는 실무교육을 받는다"
+  },
+  {
+   "name": "개설등록신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A9.P1",
+   "gloss": "x 가 중개사무소 개설등록을 신청하다 (y: 신청 대상)"
+  },
+  {
+   "name": "분사무소책임자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "분사무소책임자(x)",
+   "src": "L001654.A34.P1",
+   "gloss": "분사무소 설치신고를 하려는 경우의 책임자"
+  },
+  {
+   "name": "사원임원",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "사원(x,x) ∨ 임원(x)",
+   "src": "L001654.A34.P1",
+   "gloss": "법인의 경우 사원·임원"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A34.P1",
+   "gloss": "x 는 법인의 임원"
+  },
+  {
+   "name": "폐업신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34.P1.I1",
+   "gloss": "x 가 y 를 폐업신고하다"
+  },
+  {
+   "name": "고용관계종료신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34.P1.I2",
+   "gloss": "x 가 고용관계 종료를 신고하다"
+  },
+  {
+   "name": "고용신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A15.P1",
+   "gloss": "x 가 고용 신고를 하다 (y: 고용 대상)"
+  },
+  {
+   "name": "직무교육받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34.P3",
+   "gloss": "x 가 시·도지사 또는 등록관청이 실시하는 직무교육을 받는다"
+  },
+  {
+   "name": "연수교육받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34.P4",
+   "gloss": "x 가 실무교육 후 2년마다 시·도지사가 실시하는 연수교육을 받는다"
+  },
+  {
+   "name": "교육지침마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34.P5",
+   "gloss": "국토교통부장관 x 가 교육 지침을 마련하다"
+  },
+  {
+   "name": "교육지침시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34.P5",
+   "gloss": "국토교통부장관 x 가 교육 지침을 시행하다"
+  },
+  {
+   "name": "전국균형유지필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "전국적인 균형유지를 위하여 필요하다고 인정하면",
+   "src": "L001654.A34.P5",
+   "gloss": "국토교통부장관의 필요 인정 (불확정)"
+  },
+  {
+   "name": "교육관련필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "교육 및 교육지침에 관하여 필요한 사항",
+   "src": "L001654.A34.P6",
+   "gloss": "대통령령으로 정할 사항"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "미성년자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "피성년후견인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A10",
+   "gloss": "x 는 성년후견개시의 심판을 받은 사람"
+  },
+  {
+   "name": "후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피후견인 y 의 후견인"
+  },
+  {
+   "name": "성년후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피성년후견인 y 의 성년후견인"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "금고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 금고"
+  },
+  {
+   "name": "자격정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 자격정지"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "집행유예",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A62",
+   "gloss": "x 는 형의 집행유예"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "개설등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1",
+   "gloss": "x 는 중개사무소의 개설등록을 한 자 (등록 주체)"
+  },
+  {
+   "name": "미성년자자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "파산선고받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I3",
+   "gloss": "x 는 파산선고를 받음"
+  },
+  {
+   "name": "복권됨",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001692.A82",
+   "gloss": "x 는 복권되었음"
+  },
+  {
+   "name": "실형선고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I4",
+   "gloss": "x 는 금고 이상의 실형 선고를 받음"
+  },
+  {
+   "name": "집행종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I4",
+   "gloss": "x 의 형 집행이 종료되었거나 종료된 것으로 보는 경우"
+  },
+  {
+   "name": "집행면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I4",
+   "gloss": "x 의 형 집행이 면제됨"
+  },
+  {
+   "name": "집행유예선고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I5",
+   "gloss": "x 는 금고 이상의 형의 집행유예를 받음"
+  },
+  {
+   "name": "자격취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I6",
+   "gloss": "x 의 공인중개사 자격이 제35조제1항에 따라 취소됨"
+  },
+  {
+   "name": "자격정지중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I7",
+   "gloss": "x 가 제36조제1항에 따른 자격정지기간 중에 있음"
+  },
+  {
+   "name": "개설등록취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I8",
+   "gloss": "x 의 중개사무소 개설등록이 제38조 사유로 취소됨"
+  },
+  {
+   "name": "업무정지처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I9",
+   "gloss": "x 가 제39조에 따라 업무정지처분을 받음"
+  },
+  {
+   "name": "법위반벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I11",
+   "gloss": "x 가 이 법을 위반하여 300만원 이상의 벌금형 선고를 받음"
+  },
+  {
+   "name": "법인사원임원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A10.P1.I12",
+   "gloss": "y 는 법인 x 의 사원 또는 임원"
+  },
+  {
+   "name": "결격",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "미성년자자(x) ∨ 피성년후견인(x) ∨ 파산선고받음(x)",
+   "src": "L001654.A10.P1",
+   "gloss": "제1항제1호부터 제11호 사유에 해당하는 자 (약식 표지)"
+  },
+  {
+   "name": "개업공인중개사등",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "개설등록(x)",
+   "src": "L001654.A10.P3",
+   "gloss": "개업공인중개사·소속공인중개사·중개보조원 및 법인의 사원·임원"
+  },
+  {
+   "name": "등록관청",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001654.A9.P1",
+   "params": [
+    "x"
+   ],
+   "def": "시장(x) ∨ 군수(x) ∨ 구청장(x)",
+   "gloss": "x 는 중개사무소를 두려는 지역을 관할하는 시장·군수·구청장"
+  },
+  {
+   "name": "중개사무소등록증",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A11.P1",
+   "gloss": "x 는 중개사무소등록증 (등록관청이 교부하는 증서)"
+  },
+  {
+   "name": "교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A11.P1",
+   "gloss": "e 는 등록관청이 대상 개체를 건네는 사건"
+  },
+  {
+   "name": "개설등록자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A11.P1",
+   "gloss": "x 는 제9조에 따라 중개사무소 개설등록을 한 자"
+  },
+  {
+   "name": "국토교통부령",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A11.P1",
+   "instrument": "국토교통부령",
+   "what": "교부 및 재교부의 방법"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "개업공인중개사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A16.P1",
+   "gloss": "x 는 개업공인중개사"
+  },
+  {
+   "name": "소속공인중개사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A16.P1",
+   "gloss": "x 는 소속공인중개사"
+  },
+  {
+   "name": "인장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A16.P1",
+   "gloss": "x 는 중개행위에 사용할 인장"
+  },
+  {
+   "name": "등록",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A16.P1",
+   "gloss": "사건 e 는 주체 x 가 인장 i 를 등록관청 y 에 등록하는 것"
+  },
+  {
+   "name": "중개행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A16.P2",
+   "gloss": "사건 e 는 x 가 하는 중개행위"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A16.P1",
+   "gloss": "사건 e 는 인장 i 의 변경"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A16.P2",
+   "gloss": "사건 e 는 x 가 인장 i 를 사용하는 것"
+  },
+  {
+   "name": "등록된인장",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "i"
+   ],
+   "def": "인장(i) ∧ 등록(x,i)",
+   "src": "L001654.A16.P1",
+   "gloss": "인장 i 가 x 에 의해 등록됨"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "이전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P1",
+   "gloss": "사건 a 는 개업공인중개사 x 가 중개사무소 c 를 이전하는 사건"
+  },
+  {
+   "name": "이전한때",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A20.P1",
+   "gloss": "x 가 중개사무소를 이전한 때"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P1",
+   "gloss": "사건 e 는 등록관청 또는 이전후 등록관청에 이전사실을 신고하는 사건"
+  },
+  {
+   "name": "이전사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A20.P1",
+   "gloss": "x 의 중개사무소 이전 사실"
+  },
+  {
+   "name": "이전후등록관청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A20.P1",
+   "gloss": "x 는 이전 후 중개사무소를 관할하는 시장ㆍ군수 또는 구청장"
+  },
+  {
+   "name": "관할지역외이전",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P1",
+   "gloss": "x 가 중개사무소 c 를 등록관청 관할 지역 외로 이전함"
+  },
+  {
+   "name": "신고기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P1",
+   "gloss": "사건 e 가 이전한 날부터 10일 이내에 이루어짐"
+  },
+  {
+   "name": "국토교통부령방식",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "신고의 방법·절차"
+  },
+  {
+   "name": "서류송부요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P2",
+   "gloss": "사건 e 는 이전후 등록관청 x 가 종전 등록관청 y 에 관련 서류 송부를 요청하는 사건"
+  },
+  {
+   "name": "서류송부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P2",
+   "gloss": "사건 e 는 종전 등록관청이 이전후 등록관청에 관련 서류를 송부하는 사건"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "phrase": "지체없이",
+   "src": "L001654.A20.P2",
+   "gloss": "사건 a 에서 사건 e 까지 지체 없이 이루어짐"
+  },
+  {
+   "name": "행정처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P3",
+   "gloss": "사건 e 는 이전후 등록관청이 개업공인중개사 x 에 대하여 행하는 행정처분"
+  },
+  {
+   "name": "이전전사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P3",
+   "gloss": "사유 s 가 신고 전에 발생하여 x 에게 귀속됨"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "무효",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A137",
+   "gloss": "x (법률행위) 는 무효"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "과실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 에서 주의의무를 게을리하였다 (과실). 형법 제14조와 같은 기호"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "계약금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A565",
+   "gloss": "x 는 계약금"
+  },
+  {
+   "name": "보수받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A32.P1",
+   "gloss": "x 가 사건 y 의 대가로 보수를 받는다"
+  },
+  {
+   "name": "중개업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A32.P1",
+   "gloss": "x 는 중개업무 (개업공인중개사의 중개 활동)"
+  },
+  {
+   "name": "고의과실로거래무효",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A32.P1",
+   "gloss": "x 의 고의 또는 과실로 거래행위 y 가 무효ㆍ취소 또는 해제되었다"
+  },
+  {
+   "name": "중개의뢰인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A32.P1",
+   "gloss": "x 는 중개의뢰인"
+  },
+  {
+   "name": "실비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A32.P2",
+   "gloss": "x 는 실비 (확인ㆍ반환채무이행 보장에 소요되는 비용)"
+  },
+  {
+   "name": "실비받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A32.P2",
+   "gloss": "x 가 사건 y 에 대하여 실비를 받을 수 있다"
+  },
+  {
+   "name": "중개대상물권리확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A32.P2",
+   "gloss": "x 가 중개대상물 y 의 권리관계 등을 확인하는 행위 (제25조제1항)"
+  },
+  {
+   "name": "계약금등반환채무보장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A32.P2",
+   "gloss": "x 가 계약금등의 반환채무이행을 보장하는 행위 (제31조)"
+  },
+  {
+   "name": "보수지급시기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A32.P3",
+   "gloss": "x 는 제1항에 따른 보수의 지급시기"
+  },
+  {
+   "name": "주택중개보수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A32.P4",
+   "gloss": "x 는 주택(부속토지 포함)의 중개에 대한 보수와 실비의 한도 등 사항"
+  },
+  {
+   "name": "비주택중개보수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A32.P4",
+   "gloss": "x 는 주택 외 중개대상물의 중개에 대한 보수"
+  },
+  {
+   "name": "조례",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A32.P4",
+   "gloss": "x 는 시ㆍ도의 조례"
+  },
+  {
+   "name": "보수지급시기정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A32.P3",
+   "instrument": "대통령령",
+   "what": "제1항 보수의 지급시기"
+  },
+  {
+   "name": "주택보수실비한도정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A32.P4",
+   "instrument": "조례",
+   "what": "주택 중개보수와 실비의 한도 등 필요한 사항 (국토교통부령 범위 안)"
+  },
+  {
+   "name": "비주택보수정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A32.P4",
+   "instrument": "국토교통부령",
+   "what": "주택 외 중개대상물의 중개보수"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지 및 그 정착물"
+  },
+  {
+   "name": "동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 부동산 이외의 물건"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "당사자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 계약·소송 등 y 의 당사자"
+  },
+  {
+   "name": "확인설명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A25",
+   "gloss": "x 가 중개의뢰인 y 에게 중개대상물 확인·설명을 하는 사건"
+  },
+  {
+   "name": "중개의뢰",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25",
+   "gloss": "x 는 중개를 의뢰받은 상태"
+  },
+  {
+   "name": "중개완성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25",
+   "gloss": "중개가 완성된 상태"
+  },
+  {
+   "name": "설명사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A25.P1",
+   "gloss": "c 는 중개대상물의 상태·입지·권리관계 등 확인·설명 사항 k"
+  },
+  {
+   "name": "근거자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A25.P1",
+   "gloss": "c 는 설명의 근거자료(토지대장 등본, 등기사항증명서 등)"
+  },
+  {
+   "name": "자료요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A25.P2",
+   "gloss": "x 가 y 에게 중개대상물 상태 자료를 요구하는 사건"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우에는"
+  },
+  {
+   "name": "확인설명서작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A25.P3",
+   "gloss": "x 가 확인·설명사항을 서면으로 작성하는 사건"
+  },
+  {
+   "name": "거래계약서작성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25.P3",
+   "gloss": "거래계약서를 작성하는 때"
+  },
+  {
+   "name": "보존",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A25.P3",
+   "gloss": "x 가 원본·사본·전자문서 k 를 보존하는 사건"
+  },
+  {
+   "name": "공인전자문서센터보관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25.P3",
+   "gloss": "확인·설명사항이 공인전자문서센터에 보관된 경우"
+  },
+  {
+   "name": "서명날인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A25.P4",
+   "gloss": "x 가 확인·설명서에 서명 및 날인하는 사건"
+  },
+  {
+   "name": "대표자책임자",
+   "arity": 2,
+   "kind": "def",
+   "params": [
+    "x",
+    "y"
+   ],
+   "def": "대표자(y) ∨ 분사무소책임자(y)",
+   "src": "L001654.A25.P4"
+  },
+  {
+   "name": "공인중개사법확인설명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25",
+   "gloss": "확인·설명서 (보존·교부 대상 문서)"
+  },
+  {
+   "name": "설명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25.P4",
+   "gloss": "x 는 확인·설명서"
+  },
+  {
+   "name": "거래당사자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "부동산 거래신고 등에 관한 법률 L012480.A2.I3"
+  },
+  {
+   "name": "중개대상물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25",
+   "gloss": "x 는 중개대상물"
+  },
+  {
+   "name": "전자문서",
+   "arity": 1,
+   "kind": "ext",
+   "see": "행정절차법 L001362.A2.I8"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "확인·설명 사항 및 서면 작성·보존 방법·기간"
+  },
+  {
+   "name": "대표자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25.P4",
+   "gloss": "x 는 법인인 개업공인중개사의 대표자"
+  },
+  {
+   "name": "거래계약서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A26.P1",
+   "gloss": "x 는 거래계약서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A26.P1",
+   "gloss": "x 가 거래계약서 y 를 작성함"
+  },
+  {
+   "name": "원본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A26.P1",
+   "gloss": "x 는 원본"
+  },
+  {
+   "name": "사본",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A26.P1",
+   "gloss": "x 는 사본"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A26.P2",
+   "gloss": "규정 x 를 y 에 준용함"
+  },
+  {
+   "name": "기재",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A26.P3",
+   "gloss": "x 가 거래내용 y 를 수단 z 로 기재함"
+  },
+  {
+   "name": "거짓",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A26.P3",
+   "gloss": "x 는 거짓된 기재"
+  },
+  {
+   "name": "거래내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A26.P3",
+   "gloss": "x 는 거래금액 등 거래내용"
+  },
+  {
+   "name": "둘이상서로다른거래계약서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A26.P3",
+   "gloss": "x 는 서로 다른 둘 이상의 거래계약서 작성"
+  },
+  {
+   "name": "대통령령정기간",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보존 기간",
+   "src": "L001654.A26.P1",
+   "gloss": "보존 기간은 대통령령으로 정한다"
+  },
+  {
+   "name": "대통령령정바에따름",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "작성·교부 방법",
+   "src": "L001654.A26.P1",
+   "gloss": "작성 방법은 대통령령으로 정한다"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "그러하지 아니하다",
+   "src": "L001654.A26.P1",
+   "gloss": "단서 예외 조건(공인전자문서센터 보관)"
+  },
+  {
+   "name": "신고센터설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A47_2.P1",
+   "gloss": "x 는 부동산거래질서교란행위 신고센터이다"
+  },
+  {
+   "name": "신고센터설치권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A47_2.P1",
+   "gloss": "x 는 신고센터를 설치·운영할 수 있는 국토교통부장관이다"
+  },
+  {
+   "name": "교란행위",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "c"
+   ],
+   "def": "∃ x. 행위(x) ∧ 대상(x,c)",
+   "src": "L001654.A47_2.P2",
+   "gloss": "c 는 부동산거래질서교란행위이다"
+  },
+  {
+   "name": "신고사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A47_2.P2",
+   "gloss": "사건 e 는 교란행위 c 에 대한 신고이다"
+  },
+  {
+   "name": "신고접수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A47_2.P3.I1",
+   "gloss": "사건 e 는 신고의 접수 및 상담이다"
+  },
+  {
+   "name": "조사조치요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A47_2.P3.I2",
+   "gloss": "사건 e 는 시·도지사 및 등록관청에 대한 조사 및 조치 요구이다"
+  },
+  {
+   "name": "처리결과통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A47_2.P3.I3",
+   "gloss": "사건 e 는 신고인에 대한 처리 결과 통보이다"
+  },
+  {
+   "name": "위탁가능기관",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "신고센터 업무를 위탁받는 기관의 지정",
+   "src": "L001654.A47_2.P4"
+  },
+  {
+   "name": "신고운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "신고센터의 운영 및 신고방법 등",
+   "src": "L001654.A47_2.P5"
+  },
+  {
+   "name": "게시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A17",
+   "gloss": "x 가 사항 c 를 해당 중개사무소 안의 보기 쉬운 곳에 게시함"
+  },
+  {
+   "name": "중개보수표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A17",
+   "gloss": "c 는 중개보수표"
+  },
+  {
+   "name": "게시사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A17",
+   "instrument": "국토교통부령",
+   "what": "중개사무소등록증·중개보수표 외에 게시하여야 할 사항"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "사무소명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18.P1",
+   "gloss": "x 가 사무소 명칭에 문자 y 를 사용함"
+  },
+  {
+   "name": "개업공인중개사아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A18.P2",
+   "gloss": "x 는 개업공인중개사가 아닌 자"
+  },
+  {
+   "name": "유사명칭",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18.P2",
+   "gloss": "명칭 y 는 공인중개사사무소·부동산중개 또는 이와 유사한 명칭"
+  },
+  {
+   "name": "옥외광고물설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18.P3",
+   "gloss": "x 가 옥외광고물 y 를 설치함 (옥외광고물 등의 관리와 옥외광고산업 진흥에 관한 법률 제2조제1호)"
+  },
+  {
+   "name": "성명표기",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A18.P3",
+   "gloss": "x 가 등록증 y 에 기재된 개업공인중개사 z 의 성명을 표기함"
+  },
+  {
+   "name": "성명표기방법",
+   "kind": "delegated",
+   "arity": 1,
+   "src": "L001654.A18.P4",
+   "instrument": "국토교통부령",
+   "what": "개업공인중개사 성명의 표기방법 등 필요 사항"
+  },
+  {
+   "name": "철거명령",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A18.P5",
+   "gloss": "등록관청 x 가 위반 사무소의 간판 등 y 에 대해 상대 z 에게 철거를 명함"
+  },
+  {
+   "name": "위반사무소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18.P5",
+   "gloss": "사무소 y 가 제1항부터 제3항까지를 위반함"
+  },
+  {
+   "name": "철거이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18.P5",
+   "gloss": "x 가 철거명령 y 를 이행함"
+  },
+  {
+   "name": "대집행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18.P5",
+   "gloss": "행정청 x 가 철거 y 에 대해 행정대집행법에 의한 대집행을 함"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "매매",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A563",
+   "gloss": "x 는 매매계약"
+  },
+  {
+   "name": "상호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A18",
+   "gloss": "x 는 상인 y 의 상호"
+  },
+  {
+   "name": "부동산거래정보망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A24.P1",
+   "gloss": "x 는 개업공인중개사 상호간 부동산매매 등 정보의 공개·유통을 위한 부동산거래정보망"
+  },
+  {
+   "name": "거래정보사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A24.P3",
+   "gloss": "x 는 제1항에 따라 부동산거래정보망 설치·운영자로 지정받은 자"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P1",
+   "gloss": "사건 e 로 국토교통부장관 행위자가 개체 y 를 거래정보사업자로 지정"
+  },
+  {
+   "name": "운영규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A24.P3",
+   "gloss": "x 는 부동산거래정보망의 이용 및 정보제공방법 등에 관한 운영규정"
+  },
+  {
+   "name": "부가통신사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A24.P2",
+   "gloss": "x 는 「전기통신사업법」상 부가통신사업자"
+  },
+  {
+   "name": "요건충족",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "지정 대상자가 갖춰야 할 요건"
+  },
+  {
+   "name": "지정절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "거래정보사업자 지정절차 및 운영규정에 정할 내용 등 필요사항"
+  },
+  {
+   "name": "중개대상물정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P4",
+   "gloss": "c 는 개업공인중개사가 공개를 의뢰한 중개대상물에 관한 정보"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P4",
+   "gloss": "사건 e 로 정보 c 가 부동산거래정보망에 공개됨"
+  },
+  {
+   "name": "차별공개",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A24.P4",
+   "gloss": "사건 e 가 개업공인중개사에 따라 정보를 차별적으로 공개하는 방식"
+  },
+  {
+   "name": "거래완성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P7",
+   "gloss": "중개대상물 c 의 거래가 완성됨"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P7",
+   "gloss": "사건 e 로 거래완성 사실을 거래정보사업자에게 알림"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P6",
+   "gloss": "사건 e 로 청문을 실시함"
+  },
+  {
+   "name": "지정취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P5",
+   "gloss": "사건 e 로 거래정보사업자 지정을 취소함"
+  },
+  {
+   "name": "취소사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P5",
+   "gloss": "사건 k 가 제5항 각 호의 취소 사유 중 하나에 해당"
+  },
+  {
+   "name": "부정지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P5.I1",
+   "gloss": "거짓이나 부정한 방법으로 지정을 받은 사실"
+  },
+  {
+   "name": "운영규정위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P5.I2",
+   "gloss": "제3항을 위반해 운영규정 승인을 받지 않았거나 운영규정을 위반해 운영함"
+  },
+  {
+   "name": "공개위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P5.I3",
+   "gloss": "제4항을 위반해 정보를 공개함"
+  },
+  {
+   "name": "미설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P5.I4",
+   "gloss": "정당한 사유 없이 지정받은 날부터 1년 이내 부동산거래정보망을 설치·운영하지 않음"
+  },
+  {
+   "name": "운영불능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P5.I5",
+   "gloss": "사망·해산 등으로 부동산거래정보망의 계속 운영이 불가능함"
+  },
+  {
+   "name": "통지불능사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A24.P1",
+   "gloss": "사건 k 로 거래완성 통보가 불가능함 (원문 결속 불명확, 미사용 후보)"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "손해배상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 손해 y 의 배상 (배상 행위·채무)"
+  },
+  {
+   "name": "심의사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A2_2.P1",
+   "gloss": "c 는 위원회 e 가 심의하는 사항 (제1항 각 호)"
+  },
+  {
+   "name": "공인중개사정책심의위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A2_2.P1",
+   "gloss": "x 는 국토교통부에 둘 수 있는 공인중개사 정책심의위원회"
+  },
+  {
+   "name": "자격취득사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A2_2.P1.I1",
+   "gloss": "c 는 공인중개사의 자격취득(시험 등)에 관한 사항"
+  },
+  {
+   "name": "중개업육성사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A2_2.P1.I2",
+   "gloss": "c 는 부동산 중개업의 육성에 관한 사항"
+  },
+  {
+   "name": "중개보수변경사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A2_2.P1.I3",
+   "gloss": "c 는 중개보수 변경에 관한 사항"
+  },
+  {
+   "name": "손해배상보장사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A2_2.P1.I4",
+   "gloss": "c 는 손해배상책임의 보장 등에 관한 사항"
+  },
+  {
+   "name": "위원회운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A2_2.P2",
+   "instrument": "대통령령",
+   "what": "공인중개사 정책심의위원회의 구성 및 운영 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "심의결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A2_2.P3",
+   "gloss": "c 는 위원회 e 에서 심의한 사항"
+  },
+  {
+   "name": "호해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A2_2.P3",
+   "gloss": "c 는 제1항 제1호에 해당하는 사항"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "협회",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "법인(x) ∧ 개업공인중개사의자질향상(x)",
+   "src": "L001654.A41.P1",
+   "gloss": "x 는 한국공인중개사협회(이하 협회)"
+  },
+  {
+   "name": "설립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41.P1",
+   "gloss": "c 는 개체 x 를 설립하는 사건"
+  },
+  {
+   "name": "정관제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41.P2",
+   "gloss": "x 가 법인 y 의 정관을 제정하거나 변경함"
+  },
+  {
+   "name": "인가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41.P2",
+   "gloss": "국토교통부장관이 사건 e 의 대상을 인가함"
+  },
+  {
+   "name": "중앙회설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41.P4",
+   "gloss": "협회 x 가 주사무소에 중앙회를 설치함"
+  },
+  {
+   "name": "지회두기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41.P4",
+   "gloss": "협회 x 가 시ㆍ도회 또는 지회를 둠"
+  },
+  {
+   "name": "조직사항",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "협회의 조직과 그 밖에 필요한 사항",
+   "src": "L001654.A41.P5"
+  },
+  {
+   "name": "국토교통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A41.P2",
+   "gloss": "x 는 국토교통부장관"
+  },
+  {
+   "name": "위탁",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A45",
+   "gloss": "사건 e 에서 x 가 업무 c 를 y 에게 위탁한다"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A45",
+   "gloss": "x 는 국토교통부장관·시도지사·등록관청의 업무"
+  },
+  {
+   "name": "위탁기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A45",
+   "instrument": "대통령령",
+   "what": "업무를 위탁받을 수 있는 기관의 범위"
+  },
+  {
+   "name": "위탁방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A45",
+   "instrument": "대통령령",
+   "what": "위탁의 바에 따르는 방식"
+  },
+  {
+   "name": "공인중개사자격시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A4.P1",
+   "gloss": "x 는 공인중개사자격시험"
+  },
+  {
+   "name": "공인중개사되려함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4.P1",
+   "gloss": "x 가 사건 e 에서 공인중개사가 되려고 함"
+  },
+  {
+   "name": "시험합격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4.P1",
+   "gloss": "x 가 시험 k 에 합격함"
+  },
+  {
+   "name": "시행자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4.P1",
+   "gloss": "x 가 시험 k 를 시행함"
+  },
+  {
+   "name": "시험출제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4.P2",
+   "gloss": "x 가 시험문제 k 를 직접 출제함"
+  },
+  {
+   "name": "시험수준균형필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요하다고 인정하는",
+   "src": "L001654.A4.P2",
+   "gloss": "x 가 시험 k 의 수준 균형 유지를 위해 필요하다고 인정함"
+  },
+  {
+   "name": "시험과목방법사항",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "시험과목·시험방법·일부면제 등 시험에 관한 필요사항",
+   "src": "L001654.A4.P3",
+   "gloss": "시험 k 에 관한 과목·방법·면제 등 사항"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A22",
+   "gloss": "사건 e 는 개업공인중개사에게 일반중개계약서 작성을 요청하는 행위"
+  },
+  {
+   "name": "중개의뢰내용명확화필요",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L001654.A22",
+   "gloss": "중개의뢰내용을 명확하게 하기 위하여 필요한 경우"
+  },
+  {
+   "name": "기재사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A22",
+   "gloss": "c 는 일반중개계약서에 기재되는 사항 (각 호)"
+  },
+  {
+   "name": "일반중개계약서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A22",
+   "gloss": "d 는 일반중개계약서"
+  },
+  {
+   "name": "매도인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A568",
+   "gloss": "x 는 매매 y 의 매도인"
+  },
+  {
+   "name": "임대인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A618",
+   "gloss": "x 는 임대차 y 의 임대인"
+  },
+  {
+   "name": "회사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A169",
+   "gloss": "x 는 상행위나 그 밖의 영리를 목적으로 하여 설립한 법인"
+  },
+  {
+   "name": "예치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A31.P1",
+   "gloss": "a 는 개체 b 를 금융기관 등에 예치하는 행위"
+  },
+  {
+   "name": "권고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A31.P1",
+   "gloss": "a 는 개체 b 에게 어떤 행위를 하도록 권고하는 행위"
+  },
+  {
+   "name": "계약금등",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "계약금(x) ∨ 중도금(x) ∨ 잔금(x)",
+   "src": "L001654.A31.P1",
+   "gloss": "계약금ㆍ중도금 또는 잔금"
+  },
+  {
+   "name": "거래계약이행완료",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "거래계약의 이행이 완료될 때까지",
+   "src": "L001654.A31.P1"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "거래의 안전을 보장하기 위하여 필요하다고 인정하는 경우",
+   "src": "L001654.A31.P1"
+  },
+  {
+   "name": "명의자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A31.P1",
+   "gloss": "x 는 개체 y 의 명의자로 정해진 자"
+  },
+  {
+   "name": "금융기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A31.P1",
+   "gloss": "x 는 금융기관"
+  },
+  {
+   "name": "공제사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42",
+   "gloss": "x 는 제42조에 따라 공제사업을 하는 자"
+  },
+  {
+   "name": "신탁업자",
+   "arity": 1,
+   "kind": "ext",
+   "see": "자본시장과 금융투자업에 관한 법률 L010513",
+   "src": "L001654.A31.P1",
+   "gloss": "x 는 자본시장과 금융투자업에 관한 법률에 따른 신탁업자"
+  },
+  {
+   "name": "예치명의자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A31.P2",
+   "gloss": "x 는 계약금등의 예치명의자"
+  },
+  {
+   "name": "계약금등수령권리자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A31.P2",
+   "gloss": "x 는 매도인ㆍ임대인 등 계약금등을 수령할 수 있는 권리가 있는 자"
+  },
+  {
+   "name": "예치함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A31.P2",
+   "gloss": "제1항에 따라 계약금등을 예치한 경우"
+  },
+  {
+   "name": "계약해제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A31.P2",
+   "gloss": "x 가 계약 y 를 해제함"
+  },
+  {
+   "name": "반환보장보증서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A31.P2",
+   "gloss": "c 는 계약금등의 반환을 보장하는 내용의 보증서"
+  },
+  {
+   "name": "보증서발행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A31.P2",
+   "gloss": "x 는 금융기관 또는 보증보험회사"
+  },
+  {
+   "name": "수령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A31.P2",
+   "gloss": "a 는 계약금등을 미리 수령하는 행위"
+  },
+  {
+   "name": "미리",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "미리",
+   "src": "L001654.A31.P2"
+  },
+  {
+   "name": "관리인출반환절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "예치한 계약금등의 관리ㆍ인출 및 반환절차 등 필요한 사항",
+   "src": "L001654.A31.P3"
+  },
+  {
+   "name": "교육비지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34_2.P1",
+   "gloss": "사건 e 가 개업공인중개사등에 대한 교육 비용 지원임"
+  },
+  {
+   "name": "교육받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34_2.P1",
+   "gloss": "x 가 부동산거래사고 예방 등을 위하여 교육을 받음"
+  },
+  {
+   "name": "부동산거래사고예방교육실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A34_2.P2",
+   "gloss": "사건 e 가 개업공인중개사등의 부동산거래사고 예방을 위한 교육 실시임"
+  },
+  {
+   "name": "필요하다고인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001654.A34_2.P2",
+   "phrase": "필요하다고 인정하면"
+  },
+  {
+   "name": "필요한비용",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001654.A34_2.P1",
+   "phrase": "필요한 비용"
+  },
+  {
+   "name": "지원방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A34_2.P1",
+   "instrument": "대통령령",
+   "what": "비용 지원의 방법·기준"
+  },
+  {
+   "name": "교육방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A34_2.P2",
+   "instrument": "대통령령",
+   "what": "교육 실시의 방법·절차"
+  },
+  {
+   "name": "재무건전성기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A42_6",
+   "instrument": "대통령령",
+   "what": "공제금 지급능력과 경영의 건전성을 위한 재무건전성 기준(자본·자산·유동성 사항)"
+  },
+  {
+   "name": "재무건전성사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_6",
+   "gloss": "c 는 자본의 적정성·자산의 건전성·유동성의 확보 중 하나에 관한 사항"
+  },
+  {
+   "name": "준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A42_6",
+   "gloss": "x 가 기준 c 를 지킨다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "고발",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A234",
+   "gloss": "x 는 고발"
+  },
+  {
+   "name": "포상금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A46.P1",
+   "gloss": "c 는 사건 e 로 사람 y 에게 지급되는 포상금"
+  },
+  {
+   "name": "신고또는고발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A46.P1",
+   "gloss": "사건 e 로 자 x 가 기관 y 에 신고 또는 고발한 행위"
+  },
+  {
+   "name": "개설등록위반중개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A46.P1.I1",
+   "gloss": "x 가 제9조 개설등록을 하지 아니하고 중개업을 한 행위(사건 e)"
+  },
+  {
+   "name": "부정개설등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A46.P1.I2",
+   "gloss": "x 가 거짓이나 부정한 방법으로 개설등록을 한 행위(사건 e)"
+  },
+  {
+   "name": "자격증양도대여",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A46.P1.I3",
+   "gloss": "x 가 등록증 또는 자격증을 사람 y 에게 양도·대여하거나 양수·대여받은 행위(사건 e)"
+  },
+  {
+   "name": "제18조의2위반광고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A46.P1.I4",
+   "gloss": "x 가 제18조의2제3항을 위반하여 표시·광고를 한 행위(사건 e)"
+  },
+  {
+   "name": "제33조위반행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A46.P1.I5",
+   "gloss": "x 가 제33조제1항제8호 또는 제9호에 따른 행위를 한 사건 e"
+  },
+  {
+   "name": "업무방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A46.P1.I6",
+   "gloss": "x 가 제33조제2항을 위반하여 개업공인중개사등의 업무를 방해한 사건 e"
+  },
+  {
+   "name": "포상금보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A46.P2",
+   "gloss": "사건 e 로 포상금 지급 비용 일부를 국고에서 보조하는 행위"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A46.P1",
+   "instrument": "대통령령",
+   "what": "포상금 지급 방법·절차"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A1",
+   "gloss": "x 는 이 법의 목적 선언에서 가리키는 목표다"
+  },
+  {
+   "name": "시험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A4_3",
+   "gloss": "x 는 공인중개사자격시험"
+  },
+  {
+   "name": "부정행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4_3",
+   "gloss": "사람 y 가 시험 e 에서 부정한 행위를 함"
+  },
+  {
+   "name": "응시자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4_3",
+   "gloss": "y 는 시험 k 의 응시자"
+  },
+  {
+   "name": "시험무효처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4_3",
+   "gloss": "기관 x 가 응시자 y 의 시험을 무효로 함"
+  },
+  {
+   "name": "응시자격정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4_3",
+   "gloss": "응시자 y 의 시험응시자격을 기관 x 가 정지함"
+  },
+  {
+   "name": "처분일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A4_3",
+   "gloss": "사건 a 의 날짜가 기준일 d 로부터 5년 기간의 시작"
+  },
+  {
+   "name": "다른시험시행기관장",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001654.A4_3",
+   "params": [
+    "x"
+   ],
+   "def": "시험시행기관장(x)"
+  },
+  {
+   "name": "취소된후",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A6",
+   "gloss": "x 는 공인중개사 자격이 취소된 뒤의 사람"
+  },
+  {
+   "name": "취소후경과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A6",
+   "gloss": "사건 a 이후 사건 e 까지 3년이 지나지 아니함"
+  },
+  {
+   "name": "공인중개사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A6",
+   "gloss": "x 는 공인중개사 자격을 가진 사람"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "경합범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A37",
+   "gloss": "x 는 경합범"
+  },
+  {
+   "name": "경합범죄",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001654.A10_2",
+   "gloss": "x 는 제48조 및 제49조에 규정된 죄와 다른 죄의 경합범(형법 제38조의 경합범)",
+   "params": [
+    "x"
+   ],
+   "def": "경합범(x)"
+  },
+  {
+   "name": "벌금형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10_2",
+   "gloss": "x 는 벌금형으로 선고되는 처벌"
+  },
+  {
+   "name": "벌금형선고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A10_2",
+   "gloss": "사건 e 에서 법원이 벌금형을 선고함"
+  },
+  {
+   "name": "중개사무소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A12",
+   "gloss": "x 는 중개사무소"
+  },
+  {
+   "name": "중개업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A12.P1",
+   "gloss": "사건 e: 주체 x 가 중개업을 함"
+  },
+  {
+   "name": "이중개설등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A12.P1",
+   "gloss": "사건 e: 주체 x 가 이중으로 중개사무소의 개설등록을 함"
+  },
+  {
+   "name": "중개보조원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A10.P3",
+   "gloss": "x 는 중개보조원"
+  },
+  {
+   "name": "개업공인중개사인법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A12.P2",
+   "gloss": "x 는 개업공인중개사인 법인"
+  },
+  {
+   "name": "다른개업공인중개사소속",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A12.P2",
+   "gloss": "x 는 다른 개업공인중개사 y 의 소속 구성원"
+  },
+  {
+   "name": "구성원자격취득",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A12.P2",
+   "gloss": "사건 e: 주체 x 가 개업공인중개사 y 의 소속공인중개사ㆍ중개보조원 또는 개업공인중개사인 법인의 사원ㆍ임원이 됨"
+  },
+  {
+   "name": "간판",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A21_2",
+   "gloss": "x 는 사무소의 간판"
+  },
+  {
+   "name": "철거",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A21_2.P1",
+   "gloss": "사건 e 에서 간판 i 를 철거함"
+  },
+  {
+   "name": "이전신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A20.P1",
+   "gloss": "사건 e 에서 중개사무소 이전사실 신고가 있음"
+  },
+  {
+   "name": "취소처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1",
+   "gloss": "사건 e 에서 개설등록 취소처분이 있음"
+  },
+  {
+   "name": "이행하지아니함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A21_2.P2",
+   "gloss": "개업공인중개사 x 가 간판 철거 의무를 이행하지 아니함"
+  },
+  {
+   "name": "임대차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A618",
+   "gloss": "x 는 임대차"
+  },
+  {
+   "name": "설명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A25_3",
+   "gloss": "사건 e 로 개체 c 를 설명한다"
+  },
+  {
+   "name": "주택임대차계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25_3",
+   "gloss": "x 는 주택의 임대차계약"
+  },
+  {
+   "name": "정보제공요청가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001248.A3_6.P4",
+   "gloss": "임차인 x 가 확정일자부여기관 y 에 정보제공을 요청할 수 있다"
+  },
+  {
+   "name": "열람신청가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001585.A109.P1",
+   "gloss": "임차인 x 가 세무서장(또는 지방자치단체장) y 에 체납 열람을 신청할 수 있다"
+  },
+  {
+   "name": "처분하고자하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39_2",
+   "gloss": "x 가 개체 i 에 관해 처분하고자 한다 (제38조제2항제11호 또는 제39조제1항제13호에 따라)"
+  },
+  {
+   "name": "자료제공요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A39_2",
+   "gloss": "사건 e 에서 x 가 y 에게 처분 관련 자료 제공을 요청한다"
+  },
+  {
+   "name": "자료제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39_2",
+   "gloss": "사건 e 에서 y 가 자료를 제공한다"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001654.A39_2",
+   "phrase": "특별한 사유가 없으면",
+   "gloss": "공정거래위원회가 요청에 따르지 않을 특별한 사유가 있는 상태"
+  },
+  {
+   "name": "사전",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001654.A39_2",
+   "phrase": "미리",
+   "gloss": "요청 사건 e 가 처분 관련 행위 a 보다 앞선다"
+  },
+  {
+   "name": "공정거래위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A39_2",
+   "gloss": "공정거래위원회 (기관)"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39_2",
+   "gloss": "사건 e 에서 y 가 요청 e 에 따른다"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "총회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A41_2.P1",
+   "gloss": "x 는 협회의 총회"
+  },
+  {
+   "name": "의결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A41_2.P3",
+   "gloss": "x 는 총회의 의결내용"
+  },
+  {
+   "name": "정관변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A41_2.P3.I1",
+   "gloss": "x 는 정관의 제정 또는 변경"
+  },
+  {
+   "name": "예산결산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A41_2.P3.I2",
+   "gloss": "x 는 예산과 결산"
+  },
+  {
+   "name": "정관정하는사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "정관",
+   "what": "총회 의결 사항 중 정관으로 정하는 사항",
+   "src": "L001654.A41_2.P3.I3"
+  },
+  {
+   "name": "총회구성사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "정관",
+   "what": "총회의 구성에 관한 사항",
+   "src": "L001654.A41_2.P2"
+  },
+  {
+   "name": "의결위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41_2.P4",
+   "gloss": "c 의 의결 d 이 법령이나 정관에 위반됨"
+  },
+  {
+   "name": "정관변경요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41_2.P4",
+   "gloss": "장관 y 가 의결 c 에 대해 정관 변경을 요청함"
+  },
+  {
+   "name": "재의결요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41_2.P4",
+   "gloss": "장관 y 가 의결 c 에 대해 재의결을 요청함"
+  },
+  {
+   "name": "윤리규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A41_3.P1",
+   "gloss": "x 는 회원이 업무를 수행할 때 지켜야 하는 직업윤리에 관한 윤리규정이다"
+  },
+  {
+   "name": "협회회원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A41_3.P2",
+   "gloss": "x 는 협회의 회원이다"
+  },
+  {
+   "name": "제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41_3.P1",
+   "gloss": "e 는 주체 x 가 윤리규정 c 를 제정하는 행위이다"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41_3.P1",
+   "gloss": "e 는 국토교통부장관 y 가 윤리규정 c 를 승인하는 행위이다"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A41_3.P1",
+   "gloss": "x 가 업무를 수행하는 상태이다"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "공제사업조사검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A42_3",
+   "gloss": "c 는 사건 k 로 공제사업에 관한 조사 또는 검사"
+  },
+  {
+   "name": "금융감독원원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_3",
+   "gloss": "x 는 금융감독원의 원장"
+  },
+  {
+   "name": "공제사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_3",
+   "gloss": "x 는 공제사업"
+  },
+  {
+   "name": "적정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4",
+   "gloss": "x 의 공제사업 운영이 적정함"
+  },
+  {
+   "name": "불량",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4",
+   "gloss": "x 의 자산상황이 불량함"
+  },
+  {
+   "name": "권익침해우려",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4",
+   "gloss": "x 의 권익을 해칠 우려가 있음"
+  },
+  {
+   "name": "업무집행방법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4.I1",
+   "gloss": "x 는 공제사업의 업무집행방법"
+  },
+  {
+   "name": "자산예탁기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4.I2",
+   "gloss": "x 는 공제 자산을 예탁받은 기관"
+  },
+  {
+   "name": "장부가격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4.I3",
+   "gloss": "x 는 자산의 장부가격"
+  },
+  {
+   "name": "불건전자산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4.I4",
+   "gloss": "x 는 불건전한 자산"
+  },
+  {
+   "name": "적립금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4.I4",
+   "gloss": "x 는 적립금"
+  },
+  {
+   "name": "무가치자산",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "가치가 없다고 인정되는",
+   "src": "L001654.A42_4.I5",
+   "gloss": "x 는 가치가 없다고 인정되는 자산"
+  },
+  {
+   "name": "손실처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A42_4.I5",
+   "gloss": "사건 e 로 자산 x 의 손실을 처리함"
+  },
+  {
+   "name": "건전성해함우려",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4.I6",
+   "gloss": "x 의 공제사업 건전성을 해할 우려가 있음"
+  },
+  {
+   "name": "준수위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A42_4.I6",
+   "gloss": "x 가 이 법 및 공제규정을 준수하지 아니함"
+  },
+  {
+   "name": "개선명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A42_4",
+   "gloss": "사건 e 로 명령 대상 x 에게 개선을 명함"
+  },
+  {
+   "name": "사단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 사단법인"
+  },
+  {
+   "name": "사단법인규정적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A43",
+   "gloss": "법령 r 중 사단법인에 관한 규정이 협회 x 에 적용된다"
+  },
+  {
+   "name": "준용민법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A43",
+   "gloss": "민법 중 사단법인 관련 규정을 준용하는 대상 r"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "중개사무소개설등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A9",
+   "gloss": "x 가 중개사무소의 개설등록을 받은 상태 (제9조)"
+  },
+  {
+   "name": "부정등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A48.I2",
+   "gloss": "x 가 거짓이나 그 밖의 부정한 방법으로 개설등록을 받은 것"
+  },
+  {
+   "name": "제33조위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A33",
+   "gloss": "x 가 제33조 제1항 제5호 내지 제9호 또는 제2항 각 호의 금지 행위를 한 것"
+  },
+  {
+   "name": "업무정지명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39.P1",
+   "gloss": "명령 c 는 등록관청 x 가 개업공인중개사 i 에게 명한 업무의 정지"
+  },
+  {
+   "name": "위반사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39.P1",
+   "gloss": "사유 k 는 개업공인중개사 i 가 이 조 제1항 각 호 중 하나에 해당하게 하는 사실"
+  },
+  {
+   "name": "사유발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39.P3",
+   "gloss": "사유 k 가 시점 a 에 발생함"
+  },
+  {
+   "name": "정지기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39.P1",
+   "gloss": "기간 d 는 업무정지명령 c 의 정지 기간"
+  },
+  {
+   "name": "개월이하",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39.P1",
+   "gloss": "기간 d 가 6개월 범위 안에 있음"
+  },
+  {
+   "name": "법인분사무소별",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A39.P1",
+   "gloss": "업무정지명령 c 가 법인 또는 분사무소 단위로 적용됨"
+  },
+  {
+   "name": "업무정지기준",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A39.P2",
+   "instrument": "국토교통부령",
+   "what": "제1항에 따른 업무정지의 기준"
+  },
+  {
+   "name": "사유발생기한경과",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001654.A39.P3",
+   "phrase": "3년이 지난 때에는"
+  },
+  {
+   "name": "명칭사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A8",
+   "gloss": "사건 e 에서 명칭 c 를 사용함"
+  },
+  {
+   "name": "공인중개사유사명칭",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A8",
+   "gloss": "c 는 공인중개사 또는 이와 유사한 명칭이다"
+  },
+  {
+   "name": "공인중개사아님",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A8",
+   "gloss": "x 는 공인중개사가 아닌 자이다"
+  },
+  {
+   "name": "중개업무수행필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001654.A25_2",
+   "phrase": "중개업무의 수행을 위하여 필요한 경우"
+  },
+  {
+   "name": "신분증표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25_2",
+   "gloss": "c 는 주민등록증(모바일 주민등록증 포함) 등 신분을 확인할 수 있는 증표"
+  },
+  {
+   "name": "증표제시요구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A25_2",
+   "gloss": "e 는 개업공인중개사가 중개의뢰인에게 신분 증표 제시를 요구하는 사건"
+  },
+  {
+   "name": "지위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A40.P1",
+   "gloss": "x 가 y 라는 지위(개업공인중개사)를 가진다"
+  },
+  {
+   "name": "승계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A40.P1",
+   "gloss": "x 가 y 의 지위·효과를 이어받는다"
+  },
+  {
+   "name": "위반행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A40.P2",
+   "gloss": "행위 k 가 x 의 위반행위이다"
+  },
+  {
+   "name": "재등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A40.P2",
+   "gloss": "x 가 폐업 후 다시 개설등록을 했다"
+  },
+  {
+   "name": "폐업기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A40.P3.I1",
+   "gloss": "g 는 x 의 폐업신고일부터 재등록일까지의 기간"
+  },
+  {
+   "name": "징계해임요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A42_5",
+   "gloss": "x 가 사건 e 에서 임원 y 에 대한 징계·해임을 요구함"
+  },
+  {
+   "name": "시정명령",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A42_5",
+   "gloss": "x 가 사건 e 에서 임원 y 에게 위반행위 c 의 시정을 명함"
+  },
+  {
+   "name": "건전운영우려",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001654.A42_5",
+   "phrase": "공제사업을 건전하게 운영하지 못할 우려가 있는 경우",
+   "gloss": "임원 y 에 관하여 공제사업을 건전하게 운영하지 못할 우려가 있음"
+  },
+  {
+   "name": "공제규정위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A42_5.I1",
+   "gloss": "y 가 제42조제2항 공제규정을 위반하여 업무 c 를 처리함"
+  },
+  {
+   "name": "개선명령불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A42_5.I2",
+   "gloss": "y 가 제42조의4 개선명령을 이행하지 아니함"
+  },
+  {
+   "name": "재무건전성기준미준수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A42_5.I3",
+   "gloss": "y 가 제42조의6 재무건전성 기준을 지키지 아니함"
+  },
+  {
+   "name": "인터넷표시광고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A18_3.P1",
+   "gloss": "x 는 인터넷을 이용한 중개대상물의 표시ㆍ광고"
+  },
+  {
+   "name": "모니터링",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18_3.P1",
+   "gloss": "사건 e 로 대상 y 를 모니터링함"
+  },
+  {
+   "name": "정보통신서비스제공자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001654.A18_3.P2",
+   "see": "정보통신망 이용촉진 및 정보보호 등에 관한 법률 제2조제1항제3호",
+   "gloss": "x 는 정보통신서비스 제공자"
+  },
+  {
+   "name": "관련자료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18_3.P2",
+   "gloss": "y 는 모니터링 관련 자료 (c 는 그 제출 사건)"
+  },
+  {
+   "name": "모니터링필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A18_3.P2",
+   "gloss": "사건 a 에서 모니터링을 위하여 필요한 때임"
+  },
+  {
+   "name": "위반의심표시광고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A18_3.P3",
+   "gloss": "x 는 이 법 위반이 의심되는 표시ㆍ광고"
+  },
+  {
+   "name": "필요조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18_3.P3",
+   "gloss": "c 는 y 에 대한 확인·추가정보 게재 등 필요한 조치"
+  },
+  {
+   "name": "예산지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18_3.P5",
+   "gloss": "사건 e 로 위탁기관 y 에 위탁업무 수행 예산을 지원함"
+  },
+  {
+   "name": "위탁업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A18_3.P4",
+   "gloss": "x 는 모니터링 업무의 위탁 대상 업무"
+  },
+  {
+   "name": "등록취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1",
+   "gloss": "c 는 사건 k 로 중개사무소 개설등록이 취소되는 처분"
+  },
+  {
+   "name": "결격발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1.I3",
+   "gloss": "x 에게 제10조제1항 결격사유가 발생한 사실 (사건 k)"
+  },
+  {
+   "name": "결격해소",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "그 사유가 발생한 날부터 2개월 이내에 그 사유를 해소한",
+   "src": "L001654.A38.P1.I3",
+   "gloss": "결격사유 발생 후 2개월 이내 해소"
+  },
+  {
+   "name": "이중등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1.I4",
+   "gloss": "x 가 제12조제1항을 위반하여 이중으로 개설등록을 한 사실 (사건 k)"
+  },
+  {
+   "name": "겸직위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1.I5",
+   "gloss": "x 가 제12조제2항을 위반하여 타 개업공인중개사의 소속·사원·임원이 된 사실"
+  },
+  {
+   "name": "보조원고용위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1.I5_2",
+   "gloss": "x 가 제15조제3항을 위반하여 중개보조원을 고용한 사실"
+  },
+  {
+   "name": "명의대여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1.I6",
+   "gloss": "x 가 제19조제1항을 위반하여 성명·상호 사용 또는 등록증 양도·대여를 한 사실"
+  },
+  {
+   "name": "정지중중개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1.I7",
+   "gloss": "업무정지·자격정지 중 중개업무를 하거나 하게 한 사실"
+  },
+  {
+   "name": "반복업무정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P1.I8",
+   "gloss": "최근 1년 내 2회 이상 업무정지 후 다시 업무정지 해당행위를 한 사실"
+  },
+  {
+   "name": "등록기준미달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I1",
+   "gloss": "x 가 제9조제3항 등록기준에 미달하게 된 사실"
+  },
+  {
+   "name": "중개사무소중복",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I2",
+   "gloss": "x 가 제13조제1항을 위반하여 둘 이상 중개사무소를 둔 사실"
+  },
+  {
+   "name": "임시시설설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I3",
+   "gloss": "x 가 제13조제2항을 위반하여 임시 중개시설물을 설치한 사실"
+  },
+  {
+   "name": "겸업위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I4",
+   "gloss": "x 가 제14조제1항을 위반하여 겸업을 한 사실"
+  },
+  {
+   "name": "장기휴업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I5",
+   "gloss": "x 가 제21조제2항을 위반하여 6개월 초과 휴업한 사실"
+  },
+  {
+   "name": "정보미공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I6",
+   "gloss": "x 가 제23조제3항을 위반하여 정보를 공개하지 않거나 비공개요청에도 공개한 사실"
+  },
+  {
+   "name": "거짓거래계약서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I7",
+   "gloss": "x 가 제26조제3항을 위반하여 거래내용을 거짓 기재하거나 이중 계약서를 작성한 사실"
+  },
+  {
+   "name": "배상보장미이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I8",
+   "gloss": "x 가 제30조제3항 배상책임 보장조치를 이행하지 않고 업무를 개시한 사실"
+  },
+  {
+   "name": "금지행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I9",
+   "gloss": "x 가 제33조제1항 각 호의 금지행위를 한 사실"
+  },
+  {
+   "name": "반복제재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I10",
+   "gloss": "최근 1년 내 3회 이상 업무정지·과태료 후 다시 해당행위를 한 사실"
+  },
+  {
+   "name": "독점규제위반처분",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P2.I11",
+   "gloss": "사업자단체 또는 그 구성원인 개업공인중개사가 독점규제법 제51조 위반으로 2년 내 2회 이상 처분을 받은 사실"
+  },
+  {
+   "name": "등록증반납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A38.P4",
+   "gloss": "등록취소된 자가 중개사무소등록증을 등록관청에 반납한 사실"
+  },
+  {
+   "name": "등록취소사유",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "개업공인중개사(x) ∧ (∃ k. 사망(k,x) ∨ 해산(k,x))",
+   "src": "L001654.A38.P1.I1"
+  },
+  {
+   "name": "휴업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A21.P1",
+   "gloss": "x 는 3개월을 초과하는 휴업(개설등록 후 업무 미개시 포함) 또는 휴업한 중개업"
+  },
+  {
+   "name": "폐업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A21.P1",
+   "gloss": "x 는 폐업"
+  },
+  {
+   "name": "사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A21.P1",
+   "gloss": "c 는 휴업·폐업·재개·기간변경의 사실"
+  },
+  {
+   "name": "휴업기간변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A21.P1",
+   "gloss": "x 는 휴업기간을 변경하고자 하는 행위"
+  },
+  {
+   "name": "휴업기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A21.P2",
+   "gloss": "휴업 i 의 기간이 k 개월"
+  },
+  {
+   "name": "초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A21.P2",
+   "gloss": "기간 k 가 6개월을 초과함"
+  },
+  {
+   "name": "부득이사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A21.P2",
+   "instrument": "대통령령",
+   "what": "질병으로 인한 요양등 부득이한 사유"
+  },
+  {
+   "name": "신고절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001654.A21.P3",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 신고의 절차 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "중개업무보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18_4",
+   "gloss": "x 가 사건 e 에서 중개업무(현장안내 등)를 보조함"
+  },
+  {
+   "name": "중개보조원고지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A18_4",
+   "gloss": "사건 a 는 x 가 본인이 중개보조원이라는 사실을 y 에게 알리는 고지임"
+  },
+  {
+   "name": "품위유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A29.P1",
+   "gloss": "x 가 전문직업인으로서 지녀야 할 품위 c 를 유지한다"
+  },
+  {
+   "name": "신의성실",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "신의와 성실로써",
+   "gloss": "사건 e 가 신의와 성실로써 이루어짐"
+  },
+  {
+   "name": "공정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "공정하게",
+   "gloss": "사건 e 가 공정하게 이루어짐"
+  },
+  {
+   "name": "업무상비밀",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A29.P2",
+   "gloss": "c 는 개업공인중개사등 x 가 그 업무상 알게 된 비밀"
+  },
+  {
+   "name": "누설",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A29.P2",
+   "gloss": "사건 e 는 비밀 c 의 누설이다"
+  },
+  {
+   "name": "법규정예외",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001654.A29.P2",
+   "gloss": "이 법 및 다른 법률에 특별한 규정이 있는 경우"
+  },
+  {
+   "name": "업무종료후",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A29.P2",
+   "gloss": "x 가 그 업무를 떠난 후"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "교환",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A596",
+   "gloss": "x 는 교환계약"
+  },
+  {
+   "name": "매매업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I1",
+   "gloss": "사건 e 는 대상 i 의 매매를 업으로 하는 행위"
+  },
+  {
+   "name": "개설등록없음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A9",
+   "gloss": "x 는 제9조 중개사무소 개설등록을 하지 아니한 자"
+  },
+  {
+   "name": "무등록중개업자인사실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I2",
+   "gloss": "x 가 y 가 개설등록 없이 중개업을 영위하는 자임을 알고 있음"
+  },
+  {
+   "name": "명의이용",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I2",
+   "gloss": "사건 e 에서 x 가 y 에게 자기 명의를 이용하게 함"
+  },
+  {
+   "name": "보수실비",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A32",
+   "gloss": "c 는 제32조에 따른 보수 또는 실비"
+  },
+  {
+   "name": "초과금품",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I3",
+   "gloss": "사건 e 로 받은 금품 c 가 보수·실비를 초과"
+  },
+  {
+   "name": "거짓언행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I4",
+   "gloss": "사건 e 는 거래상 중요사항에 관한 거짓된 언행 또는 기타 방법"
+  },
+  {
+   "name": "판단그르침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I4",
+   "gloss": "사건 e 로 중개의뢰인 y 의 판단이 그르쳐짐"
+  },
+  {
+   "name": "양도알선금지부동산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I5",
+   "gloss": "x 는 관계 법령에서 양도·알선이 금지된 부동산의 분양·임대 관련 증서"
+  },
+  {
+   "name": "직접거래",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I6",
+   "gloss": "사건 e 는 중개의뢰인 y 와의 직접 거래"
+  },
+  {
+   "name": "쌍방대리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I6",
+   "gloss": "사건 e 는 거래당사자 쌍방을 대리"
+  },
+  {
+   "name": "부동산투기조장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I7",
+   "gloss": "사건 e 는 탈세 등 법령 위반 목적으로 미등기·전매제한 부동산 매매를 중개"
+  },
+  {
+   "name": "부당이익목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I8",
+   "gloss": "x 가 부당한 이익을 얻거나 얻게 할 목적"
+  },
+  {
+   "name": "시세부당영향",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I8",
+   "gloss": "사건 e 는 중개대상물 시세에 부당한 영향을 주거나 줄 우려"
+  },
+  {
+   "name": "중개제한단체",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P1.I9",
+   "gloss": "사건 e 는 단체를 구성하여 중개 또는 공동중개를 제한"
+  },
+  {
+   "name": "시세영향목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P2",
+   "gloss": "x 가 시세에 부당한 영향을 줄 목적을 가짐 (사건 e 에서)"
+  },
+  {
+   "name": "중개의뢰제한유도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P2.I1",
+   "gloss": "사건 e 는 안내문·온라인 커뮤니티로 특정 개업공인중개사등에 대한 중개의뢰를 제한·유도"
+  },
+  {
+   "name": "특정중개의뢰유도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P2.I2",
+   "gloss": "사건 e 는 시세보다 현저히 높게 표시·광고한 특정 개업공인중개사등에게만 중개의뢰하도록 유도"
+  },
+  {
+   "name": "고가이하중개제한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P2.I3",
+   "gloss": "사건 e 는 특정 가격 이하로 중개를 의뢰하지 않도록 유도"
+  },
+  {
+   "name": "정당한표시광고방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P2.I4",
+   "gloss": "사건 e 는 정당한 사유 없이 개업공인중개사등의 정당한 표시·광고 행위를 방해"
+  },
+  {
+   "name": "고가표시광고강요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A33.P2.I5",
+   "gloss": "사건 e 는 시세보다 현저히 높게 표시·광고하도록 강요하거나 대가를 약속하고 유도"
+  },
+  {
+   "name": "현저히",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001654.A33.P2.I2",
+   "phrase": "현저하게"
+  },
+  {
+   "name": "중개업무관련",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001654.A50",
+   "gloss": "행위 e 는 중개업무에 관한 것이다"
+  },
+  {
+   "name": "주의감독게을리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A50",
+   "gloss": "개업공인중개사 y 가 위반행위 방지를 위해 해당 업무에 관하여 상당한 주의와 감독을 게을리하지 아니한 사건 a"
+  },
+  {
+   "name": "벌금형부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001654.A50",
+   "gloss": "사건 e 는 개업공인중개사 y 에 대해 해당 조에 규정된 벌금형을 과하는 것이다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "시험시행기관장(x)",
+   "cond": "시험합격결정(k)",
+   "act": "∃ e. 공고(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "합격자 결정",
+   "tgt_class": "record",
+   "obj": "공인중개사자격시험",
+   "obj_class": "proceeding",
+   "note": "제4조제1항·제2항에 따른 시행기관 한정은 cond 에 묶이지 않은 암묵 결속",
+   "id": "A5.N1",
+   "src": "L001654.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "개설등록신청(x,y) ∨ 사원임원(x) ∨ 분사무소책임자(x)",
+   "cond": "개설등록신청(x,y)",
+   "act": "∃ e c. 실무교육받다(x,e) ∧ 행위자(e,x)",
+   "tgt": "실무교육",
+   "tgt_class": "proceeding",
+   "obj": "개설등록",
+   "obj_class": "proceeding",
+   "exempt": "(폐업신고(x,y) ∧ 1년이내재신청(x,y)) ∨ (고용관계종료신고(x,y) ∧ 1년이내재신청(x,y))",
+   "note": "주체 범위는 법인 사원·임원 및 분사무소 책임자까지 포함",
+   "id": "A34.N1",
+   "src": "L001654.A34.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "소속공인중개사(x)",
+   "cond": "고용신고(x,y)",
+   "act": "∃ e c. 실무교육받다(x,e) ∧ 행위자(e,x)",
+   "tgt": "실무교육",
+   "tgt_class": "proceeding",
+   "obj": "고용신고",
+   "obj_class": "proceeding",
+   "exempt": "(고용관계종료신고(x,y) ∧ 1년이내재고용신고(x,y)) ∨ (폐업신고(x,y) ∧ 1년이내소속고용신고(x,y))",
+   "id": "A34.N2",
+   "src": "L001654.A34.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "중개보조원(x)",
+   "cond": "고용신고(x,y)",
+   "act": "∃ e c. 직무교육받다(x,e) ∧ 행위자(e,x)",
+   "tgt": "직무교육",
+   "tgt_class": "proceeding",
+   "obj": "고용신고",
+   "obj_class": "proceeding",
+   "exempt": "고용관계종료신고(x,y) ∧ 1년이내재고용신고(x,y)",
+   "id": "A34.N3",
+   "src": "L001654.A34.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e0"
+   ],
+   "subject": "개업공인중개사(x) ∨ 소속공인중개사(x)",
+   "cond": "실무교육받다(x,e0)",
+   "act": "∃ e c. 연수교육받다(x,e) ∧ 행위자(e,x) ∧ 후(e,e0,2년)",
+   "tgt": "연수교육",
+   "tgt_class": "proceeding",
+   "obj": "실무교육",
+   "obj_class": "proceeding",
+   "id": "A34.N4",
+   "src": "L001654.A34.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "전국균형유지필요(x)",
+   "act": "∃ e. 교육지침마련(x,e) ∧ 행위자(e,x)",
+   "tgt": "교육 지침",
+   "tgt_class": "rule",
+   "obj": "교육",
+   "obj_class": "proceeding",
+   "alt": "∃ e. 교육지침시행(x,e) ∧ 행위자(e,x)",
+   "note": "마련과 시행 모두 권한으로 표현됨",
+   "id": "A34.N5",
+   "src": "L001654.A34.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x"
+   ],
+   "subject": "결격(x)",
+   "cond": "결격(x)",
+   "act": "¬ 개설등록(x)",
+   "tgt": "중개사무소의 개설등록",
+   "tgt_class": "proceeding",
+   "obj": "중개사무소",
+   "obj_class": "act",
+   "note": "제1항제1호부터 제12호의 어느 하나에 해당하는 자에 대한 금지",
+   "id": "A10.N1",
+   "src": "L001654.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "결격(x)",
+   "cond": "결격(x)",
+   "act": "¬ (∃ s. 소속공인중개사(s) ∧ 행위자(s,x)) ∧ ¬ (∃ b. 중개보조원(b) ∧ 행위자(b,x))",
+   "tgt": "소속공인중개사 또는 중개보조원",
+   "tgt_class": "body",
+   "obj": "소속공인중개사",
+   "obj_class": "body",
+   "note": "제2항: 소속공인중개사 또는 중개보조원이 될 수 없다는 선언",
+   "id": "A10.N2",
+   "src": "L001654.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "개업공인중개사등(y)",
+   "act": "조회(x,y)",
+   "tgt": "여부 확인",
+   "tgt_class": "measure",
+   "obj": "관계기관",
+   "obj_class": "body",
+   "note": "제3항: 결격 해당 여부 확인을 위한 관계 기관 조회 권한",
+   "id": "A10.N3",
+   "src": "L001654.A10.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "개설등록자(y) ∧ 개설등록(c,y) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "act": "∃ c2. 중개사무소등록증(c2) ∧ 교부(e) ∧ 내용(e,c2)",
+   "tgt": "중개사무소등록증",
+   "tgt_class": "record",
+   "obj": "중개사무소등록증",
+   "obj_class": "record",
+   "note": "교부 방법은 국토교통부령에 위임",
+   "id": "A11.N1",
+   "src": "L001654.A11.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사(x) ∨ 소속공인중개사(x)",
+   "cond": "인장(i)",
+   "act": "∃ e. 등록(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 내용(e,등록관청)",
+   "tgt": "인장",
+   "tgt_class": "record",
+   "obj": "인장",
+   "obj_class": "record",
+   "note": "등록 방법은 국토교통부령으로 위임",
+   "id": "A16.N1",
+   "src": "L001654.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사(x) ∨ 소속공인중개사(x)",
+   "cond": "등록된인장(x,i) ∧ ∃ e. 변경(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "⊤",
+   "tgt": "인장",
+   "tgt_class": "record",
+   "obj": "인장",
+   "obj_class": "record",
+   "note": "변경 후에도 등록 의무가 같다는 선언",
+   "id": "A16.N2",
+   "src": "L001654.A16.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사(x) ∨ 소속공인중개사(x)",
+   "cond": "중개행위(e,x) ∧ 등록된인장(x,i)",
+   "act": "∃ e2. 사용(e2) ∧ 행위자(e2,x) ∧ 대상(e2,i)",
+   "tgt": "인장",
+   "tgt_class": "record",
+   "obj": "인장",
+   "obj_class": "record",
+   "id": "A16.N3",
+   "src": "L001654.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "이전한때(x) ∧ 이전사실(i) ∧ 이전(i,x)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 신고기한(e,i) ∧ 국토교통부령방식(e)",
+   "tgt": "이전사실",
+   "tgt_class": "record",
+   "obj": "개업공인중개사",
+   "obj_class": "body",
+   "exempt": "관할지역외이전(x,c) ∧ ∃ y. 이전후등록관청(y) ∧ 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "note": "단서는 관할 밖 이전시 상대방이 이전후 등록관청으로 바뀌는 것으로 처리; delegation 은 규칙판정",
+   "id": "A20.N1",
+   "src": "L001654.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "e"
+   ],
+   "subject": "이전후등록관청(y)",
+   "cond": "∃ s. 신고(s) ∧ 상대방(s,y)",
+   "act": "∃ e. 서류송부요청(e,x) ∧ 행위자(e,y) ∧ 상대방(e,x)",
+   "tgt": "관련 서류 송부",
+   "tgt_class": "record",
+   "obj": "관련 서류",
+   "obj_class": "record",
+   "id": "A20.N2",
+   "src": "L001654.A20.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "a"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "∃ r. 서류송부요청(r,y) ∧ 상대방(r,x)",
+   "act": "∀ a. 지체없이(a,e) → ∃ e. 서류송부(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "관련 서류",
+   "tgt_class": "record",
+   "obj": "관련 서류",
+   "obj_class": "record",
+   "id": "A20.N3",
+   "src": "L001654.A20.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "x",
+    "s"
+   ],
+   "subject": "이전후등록관청(y)",
+   "cond": "∃ s. 이전전사유(s,x) ∧ 신고(s)",
+   "act": "∃ e. 행정처분(e,x) ∧ 행위자(e,y)",
+   "tgt": "행정처분",
+   "tgt_class": "measure",
+   "obj": "개업공인중개사",
+   "obj_class": "body",
+   "id": "A20.N4",
+   "src": "L001654.A20.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개업무(i) ∧ 행위자(e,x) ∧ 상대방(e,i)",
+   "act": "∃ y. 중개의뢰인(y) ∧ 보수받다(x,e) ∧ 대상(e,y)",
+   "tgt": "보수",
+   "tgt_class": "money",
+   "obj": "보수",
+   "obj_class": "money",
+   "exempt": "고의과실로거래무효(x,i)",
+   "note": "단서는 면제 예외로 처리",
+   "id": "A32.N1",
+   "src": "L001654.A32.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "j",
+    "e"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개의뢰인(y) ∧ 중개대상물권리확인(x,j) ∧ 계약금등반환채무보장(x,j)",
+   "act": "∃ y. 중개의뢰인(y) ∧ 실비받다(x,e) ∧ 상대방(e,y)",
+   "tgt": "실비",
+   "tgt_class": "money",
+   "obj": "실비",
+   "obj_class": "money",
+   "note": "실비 한도는 P4 위임",
+   "id": "A32.N2",
+   "src": "L001654.A32.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "c"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개의뢰받음(x) ∧ 중개의뢰(x) ∧ ¬중개완성(x)",
+   "act": "∀ k. 중개대상물(k) → (∃ e c. 확인설명(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 설명사항(c,k) ∧ 성실정확(e))",
+   "tgt": "중개대상물 확인·설명 사항",
+   "tgt_class": "record",
+   "obj": "중개대상물",
+   "obj_class": "record",
+   "note": "'성실·정확하게'는 불확정 개념이므로 ot 로 처리 가능; 중개의뢰인 y 는 권리취득 의뢰인",
+   "id": "A25.N1",
+   "src": "L001654.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개의뢰받음(x)",
+   "act": "∃ e c. 확인설명(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 근거자료(c,k)",
+   "tgt": "설명 근거자료",
+   "tgt_class": "record",
+   "obj": "중개대상물",
+   "obj_class": "record",
+   "id": "A25.N2",
+   "src": "L001654.A25.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "필요한경우(x)",
+   "act": "∃ e. 자료요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k)",
+   "tgt": "중개대상물 상태 자료",
+   "tgt_class": "record",
+   "obj": "중개대상물",
+   "obj_class": "record",
+   "id": "A25.N3",
+   "src": "L001654.A25.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "y",
+    "a"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개완성(x) ∧ 거래계약서작성(x)",
+   "act": "∃ e. 확인설명서작성(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ ∃ f. 교부(f) ∧ 행위자(f,x) ∧ 상대방(f,y) ∧ 대상(f,k) ∧ ∃ g. 보존(g) ∧ 행위자(g,x) ∧ 대상(g,k)",
+   "exempt": "공인전자문서센터보관(k)",
+   "tgt": "확인·설명 서면 및 원본·사본·전자문서",
+   "tgt_class": "record",
+   "obj": "개업공인중개사 확인·설명사항",
+   "obj_class": "record",
+   "id": "A25.N4",
+   "src": "L001654.A25.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개완성(x)",
+   "act": "∃ e. 서명날인(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 설명서(k) ∧ (소속공인중개사(y) → ∃ f. 서명날인(f) ∧ 행위자(f,y) ∧ 대상(f,k))",
+   "tgt": "확인·설명서",
+   "tgt_class": "record",
+   "obj": "개업공인중개사 확인·설명서",
+   "obj_class": "record",
+   "id": "A25.N5",
+   "src": "L001654.A25.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "z"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개대상물(k) ∧ 중개완성(k) ∧ ¬ 공인전자문서센터보관(y)",
+   "act": "∃ e. 작성(x,y) ∧ 거래계약서(y) ∧ 대통령령정바에따름(e) ∧ ∃ e2. 교부(x,y,z) ∧ 거래당사자(z) ∧ ∃ e3. 보존(x,y,z) ∧ (원본(y) ∨ 사본(y) ∨ 전자문서(y)) ∧ 대통령령정기간(z)",
+   "tgt": "거래계약서",
+   "tgt_class": "record",
+   "obj": "거래계약서",
+   "obj_class": "record",
+   "exempt": "공인전자문서센터보관(y)",
+   "note": "대통령령 위임 2건 포함",
+   "id": "A26.N1",
+   "src": "L001654.A26.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "z"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "거래계약서(y) ∧ 작성(x,y)",
+   "act": "기재(x,k,거짓) ∧ 거래내용(k) ∨ ∃ y2 y3. 둘이상서로다른거래계약서(y2) ∧ 작성(x,y2)",
+   "tgt": "거래금액 등 거래내용",
+   "tgt_class": "record",
+   "obj": "거래계약서",
+   "obj_class": "record",
+   "note": "행위 쌍: 거짓 기재, 복수 상이 계약서 작성",
+   "id": "A26.N3",
+   "src": "L001654.A26.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "부동산시장건전거래질서조성목적(x)",
+   "act": "∃ e c. 신고센터설치(c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "신고센터",
+   "tgt_class": "body",
+   "obj": "부동산거래질서교란행위 신고센터",
+   "obj_class": "body",
+   "note": "설치·운영 권한; 목적 조건은 open_texture 후보",
+   "id": "A47_2.N1",
+   "src": "L001654.A47_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "c",
+    "e0"
+   ],
+   "subject": "누구든지(y)",
+   "cond": "교란행위(c) ∧ 발견(y,c)",
+   "act": "∃ e. 신고사건(e,c) ∧ 행위자(e,y) ∧ 상대방(e,신고센터설치)",
+   "tgt": "사실",
+   "tgt_class": "record",
+   "obj": "부동산거래질서교란행위",
+   "obj_class": "act",
+   "note": "주체 y 는 누구든지; 교란행위 정의는 해치는 행위 목록에 의존",
+   "id": "A47_2.N2",
+   "src": "L001654.A47_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "신고센터(x)",
+   "cond": "신고접수가능(e)",
+   "act": "신고접수(e) ∧ 행위자(e,x)",
+   "tgt": "신고의 접수 및 상담",
+   "tgt_class": "proceeding",
+   "obj": "부동산거래질서교란행위 신고",
+   "obj_class": "proceeding",
+   "id": "A47_2.N3",
+   "src": "L001654.A47_2.P3.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "신고센터(x)",
+   "cond": "신고사항존재(e)",
+   "act": "조사조치요구(e) ∧ 행위자(e,x)",
+   "tgt": "신고사항 확인 및 조사·조치 요구",
+   "tgt_class": "proceeding",
+   "obj": "신고사항",
+   "obj_class": "proceeding",
+   "id": "A47_2.N4",
+   "src": "L001654.A47_2.P3.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "신고센터(x)",
+   "cond": "신고사항처리완료(e)",
+   "act": "처리결과통보(e) ∧ 행위자(e,x)",
+   "tgt": "신고사항 처리 결과",
+   "tgt_class": "record",
+   "obj": "신고사항",
+   "obj_class": "proceeding",
+   "id": "A47_2.N5",
+   "src": "L001654.A47_2.P3.I3"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "o"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ b. 위탁가능기관(b)",
+   "act": "∃ e. 위탁가능기관(o) ∧ 행위자(e,x) ∧ 상대방(e,o) ∧ 대상(e,신고센터설치)",
+   "alt": "⊥",
+   "tgt": "신고센터 업무",
+   "tgt_class": "act",
+   "obj": "신고센터 업무",
+   "obj_class": "act",
+   "note": "위탁 권한; 위탁가능기관은 대통령령으로 정해짐",
+   "id": "A47_2.N6",
+   "src": "L001654.A47_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 게시(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ (중개사무소등록증(c) ∨ 중개보수표(c) ∨ 게시사항(c))",
+   "tgt": "사항",
+   "tgt_class": "record",
+   "obj": "중개사무소등록증",
+   "obj_class": "record",
+   "note": "게시사항 부분은 국토교통부령 위임. 해당 중개사무소 안의 보기 쉬운 곳이라는 장소 조건은 게시 술어에 포함된 것으로 본다",
+   "id": "A17.N1",
+   "src": "L001654.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "⊤",
+   "act": "사무소명칭사용(x,y)",
+   "tgt": "문자",
+   "tgt_class": "record",
+   "obj": "사무소 명칭",
+   "obj_class": "record",
+   "note": "y 는 「공인중개사사무소」 또는 「부동산중개」 문자",
+   "id": "A18.N1",
+   "src": "L001654.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "개업공인중개사아님(x)",
+   "cond": "유사명칭(y,y)",
+   "act": "사무소명칭사용(x,y)",
+   "tgt": "명칭",
+   "tgt_class": "record",
+   "obj": "사무소 명칭",
+   "obj_class": "record",
+   "id": "A18.N2",
+   "src": "L001654.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "옥외광고물설치(x,z)",
+   "act": "∃ y. 성명표기(x,y,x)",
+   "tgt": "개업공인중개사 성명",
+   "tgt_class": "record",
+   "obj": "옥외광고물",
+   "obj_class": "record",
+   "note": "법인은 대표자, 분사무소는 제13조제4항 신고확인서 기재 책임자 (참조 L001654.A13.P4)",
+   "id": "A18.N3",
+   "src": "L001654.A18.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "위반사무소(y,y) ∧ 철거명령(x,y,z) ∧ ⊤",
+   "act": "철거명령(x,y,z)",
+   "tgt": "간판 등",
+   "tgt_class": "record",
+   "obj": "사무소 간판",
+   "obj_class": "record",
+   "note": "제1항부터 제3항까지 위반 사무소 대상",
+   "id": "A18.N5",
+   "src": "L001654.A18.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "철거이행(z,y) ∧ ¬철거이행(z,y)",
+   "act": "대집행(x,y)",
+   "tgt": "철거",
+   "tgt_class": "act",
+   "obj": "철거명령",
+   "obj_class": "measure",
+   "note": "철거명령을 받은 자가 이행하지 않는 경우에 한함. 행정대집행법 참조 L001365",
+   "id": "A18.N6",
+   "src": "L001654.A18.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 거래정보사업자(y)",
+   "tgt": "거래정보사업자 지정",
+   "tgt_class": "body",
+   "obj": "부동산거래정보망",
+   "obj_class": "record",
+   "note": "개업공인중개사 상호간 정보 공개·유통 촉진 및 공정한 거래질서 확립 목적 조건",
+   "id": "A24.N1",
+   "src": "L001654.A24.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 지정가능(y) ↔ (부가통신사업자(y) ∧ 요건충족(y))",
+   "tgt": "지정 대상자 요건",
+   "tgt_class": "rule",
+   "obj": "거래정보사업자",
+   "obj_class": "body",
+   "id": "A24.N2",
+   "src": "L001654.A24.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "거래정보사업자(x)",
+   "cond": "지정받음(x) ",
+   "act": "∃ e. 운영규정(e) ∧ 행위자(e,x) ∧ 지체없이(지정받은날,e) ∧ 승인(e) ∧ 기한(e,3개월이내)",
+   "tgt": "운영규정 정함",
+   "tgt_class": "record",
+   "obj": "운영규정",
+   "obj_class": "record",
+   "id": "A24.N3",
+   "src": "L001654.A24.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "거래정보사업자(x)",
+   "cond": "∃ h. 개업공인중개사(h) ∧ 의뢰(h,c) ∧ 중개대상물정보(c)",
+   "act": "∃ e. 공개(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "중개대상물 정보",
+   "tgt_class": "record",
+   "obj": "부동산거래정보망",
+   "obj_class": "record",
+   "id": "A24.N5",
+   "src": "L001654.A24.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "거래정보사업자(x)",
+   "cond": "중개대상물정보(c)",
+   "act": "¬(∃ e. 공개(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ (의뢰내용과다름(c) ∨ 차별공개(e)))",
+   "tgt": "정보 공개 방식",
+   "tgt_class": "record",
+   "obj": "부동산거래정보망",
+   "obj_class": "record",
+   "id": "A24.N6",
+   "src": "L001654.A24.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "거래정보사업자(y) ∧ 취소사유(k,y)",
+   "act": "∃ e. 지정취소(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "거래정보사업자 지정",
+   "tgt_class": "body",
+   "obj": "거래정보사업자",
+   "obj_class": "body",
+   "id": "A24.N7",
+   "src": "L001654.A24.P5"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ k. (부정지정(k,y) ∨ 운영규정위반(k,y) ∨ 공개위반(k,y) ∨ 미설치(k,y)) ∧ 지정취소검토(y)",
+   "act": "∃ e. 청문실시(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "거래정보사업자 지정취소",
+   "obj_class": "measure",
+   "id": "A24.N8",
+   "src": "L001654.A24.P6"
+  },
+  {
+   "slot": "N9",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개대상물정보(c)",
+   "act": "¬(∃ e. 공개(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 거짓(c))",
+   "tgt": "중개대상물 정보",
+   "tgt_class": "record",
+   "obj": "부동산거래정보망",
+   "obj_class": "record",
+   "id": "A24.N9",
+   "src": "L001654.A24.P7"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "a",
+    "e"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개대상물정보(c) ∧ 거래완성(c,a)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 거래정보사업자(y) ∧ 지체없이(a,e)",
+   "tgt": "거래완성 사실",
+   "tgt_class": "record",
+   "obj": "중개대상물 거래",
+   "obj_class": "act",
+   "id": "A24.N10",
+   "src": "L001654.A24.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부(x)",
+   "cond": "자격취득사항(c)",
+   "act": "∃ e. 위원회설치(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "심의 사항",
+   "tgt_class": "proceeding",
+   "obj": "공인중개사정책심의위원회",
+   "obj_class": "body",
+   "note": "제1항 본문의 '둘 수 있다' 를 각 호마다 반복 적용 (N1~N4 공통 설치 권한)",
+   "id": "A2_2.N1",
+   "src": "L001654.A2_2.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부(x)",
+   "cond": "중개업육성사항(c)",
+   "act": "∃ e. 위원회설치(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "심의 사항",
+   "tgt_class": "proceeding",
+   "obj": "공인중개사정책심의위원회",
+   "obj_class": "body",
+   "note": "제1항 본문 권한의 적용 대상 호 (2호)",
+   "id": "A2_2.N2",
+   "src": "L001654.A2_2.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부(x)",
+   "cond": "중개보수변경사항(c)",
+   "act": "∃ e. 위원회설치(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "심의 사항",
+   "tgt_class": "proceeding",
+   "obj": "공인중개사정책심의위원회",
+   "obj_class": "body",
+   "note": "제1항 본문 권한의 적용 대상 호 (3호)",
+   "id": "A2_2.N3",
+   "src": "L001654.A2_2.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부(x)",
+   "cond": "손해배상보장사항(c)",
+   "act": "∃ e. 위원회설치(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "심의 사항",
+   "tgt_class": "proceeding",
+   "obj": "공인중개사정책심의위원회",
+   "obj_class": "body",
+   "note": "제1항 본문 권한의 적용 대상 호 (4호)",
+   "id": "A2_2.N4",
+   "src": "L001654.A2_2.P1.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "시도지사(x)",
+   "cond": "∃ e. 심의결과(e,c) ∧ 호해당(c,c)",
+   "act": "∃ e. 따름(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "심의 결과",
+   "tgt_class": "measure",
+   "obj": "공인중개사정책심의위원회",
+   "obj_class": "body",
+   "note": "제1항 제1호 해당 경우 시·도지사는 위원회 심의 결과에 따라야 한다 (제1항 참조 결속은 ambiguous)",
+   "id": "A2_2.N6",
+   "src": "L001654.A2_2.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설립(e) ∧ 행위자(e,x) ∧ 대상(e,협회)",
+   "tgt": "한국공인중개사협회",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "협회 설립 선언",
+   "id": "A41.N1",
+   "src": "L001654.A41.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "협회",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A41.N2",
+   "src": "L001654.A41.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "협회(x)",
+   "cond": "정관(y) ∧ 법인(x) ∧ 제정또는변경(x,y)",
+   "act": "∃ e. 인가(e) ∧ 행위자(e,국토교통부장관) ∧ 대상(e,y)",
+   "tgt": "정관 제정 또는 변경",
+   "tgt_class": "record",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A41.N3",
+   "src": "L001654.A41.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "협회(x)",
+   "cond": "정관으로정하는바에따름(x)",
+   "act": "∃ e. 중앙회설치(e) ∧ 행위자(e,x)",
+   "tgt": "중앙회",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "id": "A41.N4",
+   "src": "L001654.A41.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 지회두기(e) ∧ 행위자(e,x)",
+   "tgt": "시ㆍ도회 및 지회",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "시ㆍ도 및 시ㆍ군ㆍ구 단위",
+   "id": "A41.N5",
+   "src": "L001654.A41.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "y",
+    "e"
+   ],
+   "subject": "국토교통부장관(x) ∨ 시도지사(x) ∨ 등록관청(x)",
+   "cond": "업무(c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "∃ e. 위탁(e) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 상대방(e,y) ∧ (협회(y) ∨ 위탁기관(y)) ∧ 위탁방식(e)",
+   "tgt": "업무의 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "대통령령으로 정하는 바에 따라 — 위탁방식 위임; 기관 범위 위임",
+   "id": "A45.N1",
+   "src": "L001654.A45"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "공인중개사되려함(x,k)",
+   "cond": "⊤",
+   "act": "∃ e. 시험합격(e,x) ∧ 대상(e,k) ∧ 공인중개사자격시험(k)",
+   "tgt": "공인중개사자격시험",
+   "tgt_class": "proceeding",
+   "obj": "공인중개사자격시험",
+   "obj_class": "proceeding",
+   "note": "시ㆍ도지사 시행 시험은 약칭 정의 L001654.A2_2.P3 로 처리",
+   "id": "A4.N1",
+   "src": "L001654.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "시험수준균형필요(x,k)",
+   "act": "시험출제(x,k) ∨ 시행자(x,k)",
+   "tgt": "시험문제",
+   "tgt_class": "record",
+   "obj": "공인중개사자격시험",
+   "obj_class": "proceeding",
+   "note": "대통령령으로 정하는 바에 따라 행사; 위임 조건 포함",
+   "id": "A4.N2",
+   "src": "L001654.A4.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "d"
+   ],
+   "subject": "중개의뢰인(x)",
+   "cond": "중개의뢰내용명확화필요(x,y)",
+   "act": "∃ e d c. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,d) ∧ 일반중개계약서(d) ∧ 기재사항(c,d)",
+   "tgt": "일반중개계약서 작성",
+   "tgt_class": "record",
+   "obj": "일반중개계약서",
+   "obj_class": "record",
+   "note": "각 호(위치·규모, 거래예정가격, 중개보수, 그 밖의 준수사항)는 기재사항 술어의 값으로 열거되며 별도 규범이 아님. 개업공인중개사를 상대방 y 로 둠",
+   "id": "A22.N1",
+   "src": "L001654.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "a",
+    "b"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "필요인정(a) ∧ 행위자(a,x) ∧ 계약금등(i) ∧ 거래계약이행완료(i)",
+   "act": "∃ e. 권고(e) ∧ 행위자(e,x) ∧ 상대방(e,b) ∧ 대상(e,i) ∧ ∃ y. 예치(y) ∧ 행위자(y,b) ∧ 대상(y,i)",
+   "tgt": "계약금등 예치",
+   "tgt_class": "act",
+   "obj": "계약금등",
+   "obj_class": "money",
+   "note": "예치 주체(개업공인중개사 또는 대통령령 정하는 자 명의)는 act 에서 생략; 예치처 금융기관·공제사업자·신탁업자는 조건 목록으로 처리",
+   "id": "A31.N1",
+   "src": "L001654.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "i"
+   ],
+   "subject": "계약금등수령권리자(x)",
+   "cond": "예치함(i) ∧ 계약해제(e,y) ∧ 행위자(e,x) ∧ 계약금등(i)",
+   "act": "∃ e. 교부(e) ∧ 행위자(e,x) ∧ 상대방(e,w) ∧ 대상(e,c) ∧ 반환보장보증서(c,i) ∧ 보증서발행자(w) ∧ 명의자(w,i) ∧ ∃ f. 수령(f) ∧ 행위자(f,x) ∧ 대상(f,i)",
+   "tgt": "보증서",
+   "tgt_class": "record",
+   "obj": "계약금등",
+   "obj_class": "money",
+   "alt": "",
+   "note": "교부 후 미리 수령을 하나의 act 로 병치",
+   "id": "A31.N2",
+   "src": "L001654.A31.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협회(x)",
+   "cond": "재무건전성사항(c)",
+   "act": "준수(x,c)",
+   "tgt": "재무건전성 기준",
+   "tgt_class": "rule",
+   "obj": "재무건전성기준",
+   "obj_class": "rule",
+   "note": "기준 c 의 내용은 대통령령에 위임됨; 각 호는 기준이 다룰 사항의 범위이며 별도 규범을 만들지 않음",
+   "id": "A42_6.N1",
+   "src": "L001654.A42_6"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "∃ z. 자(z) ∧ 신고또는고발(e,z) ∧ 행위자(e,y) ∧ 상대방(e,x)",
+   "act": "포상금지급(e,y)",
+   "tgt": "포상금",
+   "tgt_class": "money",
+   "obj": "포상금",
+   "obj_class": "money",
+   "note": "제1항 각 호 해당자 중 신고·고발한 자에 대해 대통령령 방식에 따라 지급할 수 있음. 위임 방식은 대통령령위임으로 표시",
+   "id": "A46.N1",
+   "src": "L001654.A46.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "포상금지급비용(x)",
+   "act": "포상금보조(e,x)",
+   "tgt": "지급비용의 일부",
+   "tgt_class": "money",
+   "obj": "포상금",
+   "obj_class": "money",
+   "note": "대통령령으로 정하는 바에 따라 국고 보조 가능. 주체는 원문상 국고 측으로 간주",
+   "id": "A46.N2",
+   "src": "L001654.A46.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(x)",
+   "tgt": "국민경제 이바지",
+   "tgt_class": "act",
+   "obj": "공인중개사법",
+   "obj_class": "rule",
+   "note": "목적 선언 — 규범적 행위 없이 목표만 표명",
+   "id": "A1.N1",
+   "src": "L001654.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "e"
+   ],
+   "subject": "시험시행기관장(x)",
+   "cond": "시험(k) ∧ 응시자(y,k) ∧ 부정행위(y,k)",
+   "act": "시험무효처분(x,y)",
+   "tgt": "시험",
+   "tgt_class": "proceeding",
+   "obj": "시험",
+   "obj_class": "proceeding",
+   "note": "무효 처분이 있을 때 효과(시험 무효)를 발생시키는 구성적 규정",
+   "id": "A4_3.N1",
+   "src": "L001654.A4_3"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "a"
+   ],
+   "subject": "시험시행기관장(x)",
+   "cond": "시험(k) ∧ 응시자(y,k) ∧ 부정행위(y,k) ∧ 처분일(a,y)",
+   "act": "응시자격정지(x,y)",
+   "tgt": "시험응시자격",
+   "tgt_class": "right",
+   "obj": "시험응시자격",
+   "obj_class": "right",
+   "note": "5년 정지 기간 명시",
+   "id": "A4_3.N2",
+   "src": "L001654.A4_3"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "e",
+    "a"
+   ],
+   "subject": "시험시행기관장(x)",
+   "cond": "시험무효처분(x,z) ∨ 응시자격정지(x,z)",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 지체없이(a,e)",
+   "tgt": "통보",
+   "tgt_class": "act",
+   "obj": "다른시험시행기관장",
+   "obj_class": "body",
+   "note": "상대방 y 는 다른 시험시행기관장; 'x' 제외",
+   "id": "A4_3.N3",
+   "src": "L001654.A4_3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "a"
+   ],
+   "subject": "자격취소(x)",
+   "cond": "취소된후(x) ∧ 자격취소(x) ∧ 취소후경과(a,x)",
+   "act": "¬ 공인중개사(x)",
+   "tgt": "공인중개사 자격",
+   "tgt_class": "right",
+   "obj": "공인중개사",
+   "obj_class": "right",
+   "note": "취소 결정 사건 a 와 경과기간 3년; 원문은 결격 선언이므로 금지 대신 자격 부정으로 옮김",
+   "id": "A6.N1",
+   "src": "L001654.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "법원(x)",
+   "cond": "경합범죄(k) ∧ 벌금형선고사건(k)",
+   "act": "∃ e. 분리선고(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "벌금형",
+   "tgt_class": "measure",
+   "obj": "벌금형",
+   "obj_class": "money",
+   "note": "주체를 법원으로 가정. 원문에 명시되지 않음; 제38조 경합범 처벌례 적용은 원문 참조에 따름",
+   "id": "A10_2.N1",
+   "src": "L001654.A10_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개사무소(y) ∧ 개설등록(e,x,y) ∧ 이중개설등록(e,x)",
+   "act": "⊥",
+   "tgt": "개설등록",
+   "tgt_class": "proceeding",
+   "obj": "중개사무소",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "note": "이중개설등록 사건 e 의 성립 자체를 금지; 중개업 수행 부분은 별도 술어로 중복 표현하지 않음",
+   "id": "A12.N1",
+   "src": "L001654.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "∃ y. 개업공인중개사(y) ∧ 다른개업공인중개사소속(x,y)",
+   "act": "¬ ∃ e. 구성원자격취득(e,x,y)",
+   "tgt": "소속공인중개사ㆍ중개보조원 또는 법인 사원ㆍ임원 자격",
+   "tgt_class": "right",
+   "obj": "개업공인중개사",
+   "obj_class": "body",
+   "note": "원문 '될 수 없다' 는 자격 취득 금지; 사원·임원 여부는 ext 정의에 의존",
+   "id": "A12.N2",
+   "src": "L001654.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개사무소(m) ∧ 간판(i) ∧ 소속(i,m) ∧ (∃ e1. 이전신고(e1) ∧ 행위자(e1,x) ∧ 대상(e1,m)) ∨ (∃ e2. 폐업신고(e2) ∧ 행위자(e2,x) ∧ 대상(e2,m)) ∨ (∃ e3. 취소처분(e3) ∧ 상대방(e3,x) ∧ 대상(e3,m))",
+   "act": "∃ e. 철거(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 지체없이(e,e)",
+   "tgt": "사무소의 간판",
+   "tgt_class": "record",
+   "obj": "간판",
+   "obj_class": "act",
+   "id": "A21_2.N1",
+   "src": "L001654.A21_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "간판(i) ∧ ∃ e1. 철거의무(e1) ∧ 대상(e1,i) ∧ ¬ 이행하지아니함(x,i)",
+   "act": "∃ e. 대집행(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "간판 철거",
+   "tgt_class": "measure",
+   "obj": "대집행",
+   "obj_class": "measure",
+   "note": "행정대집행법에 따라; 조건의 '이행하지 아니하는 경우'는 간판 철거 의무 불이행을 가리킴",
+   "id": "A21_2.N2",
+   "src": "L001654.A21_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "개업공인중개사(x) ∧ ∃ z. 중개의뢰인(z) ∧ 주택임대차계약(c)",
+   "cond": "주택임대차계약(c)",
+   "act": "∃ e c2. 설명(e,c2) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c2) ∧ 정보제공요청가능(y,c2)",
+   "tgt": "정보제공 요청 사항",
+   "tgt_class": "act",
+   "obj": "임대차계약",
+   "obj_class": "act",
+   "note": "설명 대상 사항의 정확한 구성은 규칙 참조 목록에 의존",
+   "id": "A25_3.N1",
+   "src": "L001654.A25_3.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "개업공인중개사(x) ∧ ∃ z. 중개의뢰인(z)",
+   "cond": "주택임대차계약(c)",
+   "act": "∃ e c2. 설명(e,c2) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c2) ∧ 열람신청가능(y,c2)",
+   "tgt": "열람 신청 사항",
+   "tgt_class": "act",
+   "obj": "임대차계약",
+   "obj_class": "act",
+   "note": "국세·지방세 열람 신청 가능성에 관한 사항",
+   "id": "A25_3.N2",
+   "src": "L001654.A25_3.I2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "국토교통부장관(x) ∨ 시도지사(x) ∨ 등록관청(x)",
+   "cond": "처분하고자하다(x,i)",
+   "act": "∃ e y. 공정거래위원회(y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 자료제공요청(e,x,y) ∧ 사전(e,i)",
+   "tgt": "처분 관련 자료 제공",
+   "tgt_class": "record",
+   "obj": "처분 관련 자료",
+   "obj_class": "record",
+   "note": "처분 대상 i 는 제38조제2항제11호 또는 제39조제1항제13호에 해당하는 개체",
+   "id": "A39_2.N1",
+   "src": "L001654.A39_2"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "공정거래위원회(y)",
+   "cond": "자료제공요청(e,x,y) ∧ ¬ 특별한사유(e)",
+   "act": "따름(y,e)",
+   "tgt": "자료 제공 요청",
+   "tgt_class": "act",
+   "obj": "처분 관련 자료",
+   "obj_class": "record",
+   "note": "N1 의 요청 사건 e 에 대한 후속 의무",
+   "id": "A39_2.N2",
+   "src": "L001654.A39_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ h. 총회(h) ∧ 행위자(h,x) ∧ 대상(h,x)",
+   "tgt": "총회",
+   "tgt_class": "body",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "협회에 총회를 둔다",
+   "id": "A41_2.N1",
+   "src": "L001654.A41_2.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "a"
+   ],
+   "subject": "협회(x)",
+   "cond": "의결(c) ∧ 행위자(c,x)",
+   "act": "∃ e. 보고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 국토교통부장관(y) ∧ 지체없이(a,e)",
+   "tgt": "의결내용",
+   "tgt_class": "record",
+   "obj": "총회",
+   "obj_class": "body",
+   "note": "e 는 보고 사건, a 는 의결 인지 사건으로 해석 가능",
+   "id": "A41_2.N3",
+   "src": "L001654.A41_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협회(x)",
+   "cond": "정관변경(c)",
+   "act": "∃ h. 의결(h) ∧ 대상(h,c) ∧ 행위자(h,x)",
+   "tgt": "정관의 제정과 변경",
+   "tgt_class": "rule",
+   "obj": "총회",
+   "obj_class": "body",
+   "note": "다음 각 호 사항은 총회 의결을 거쳐야 한다. 조건 'L001654.A41_2.P3' 로부터 상속",
+   "id": "A41_2.N4",
+   "src": "L001654.A41_2.P3.I1"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협회(x)",
+   "cond": "예산결산(c)",
+   "act": "∃ h. 의결(h) ∧ 대상(h,c) ∧ 행위자(h,x)",
+   "tgt": "예산과 결산",
+   "tgt_class": "money",
+   "obj": "총회",
+   "obj_class": "body",
+   "note": "다음 각 호 사항은 총회 의결을 거쳐야 한다",
+   "id": "A41_2.N5",
+   "src": "L001654.A41_2.P3.I2"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "협회(x)",
+   "cond": "정관정하는사항(c)",
+   "act": "∃ h. 의결(h) ∧ 대상(h,c) ∧ 행위자(h,x)",
+   "tgt": "정관으로 정하는 사항",
+   "tgt_class": "rule",
+   "obj": "총회",
+   "obj_class": "body",
+   "note": "다음 각 호 사항은 총회 의결을 거쳐야 한다",
+   "id": "A41_2.N6",
+   "src": "L001654.A41_2.P3.I3"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "y",
+    "c",
+    "d"
+   ],
+   "subject": "국토교통부장관(y)",
+   "cond": "의결(c) ∧ 의결위반(c,d)",
+   "act": "정관변경요청(y,c) ∨ 재의결요청(y,c)",
+   "tgt": "정관 변경이나 재의결",
+   "tgt_class": "proceeding",
+   "obj": "의결",
+   "obj_class": "record",
+   "note": "may 요청 권한; 조건은 법령이나 정관 위반",
+   "id": "A41_2.N7",
+   "src": "L001654.A41_2.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "협회(x)",
+   "cond": "∃ m. 협회회원(m) ∧ 업무수행(m,x) ∧ 윤리규정(c)",
+   "act": "∃ y. 국토교통부장관(y) ∧ ∃ e2. 승인(e2) ∧ 행위자(e2,y) ∧ 대상(e2,c) ∧ 제정(e,x) ∧ 대상(e,c)",
+   "tgt": "윤리규정",
+   "tgt_class": "rule",
+   "obj": "윤리규정",
+   "obj_class": "rule",
+   "note": "승인을 받은 뒤 제정하는 순서 조건은 ‘받아’로 표현, 순서 자체는 별도 형식화하지 않음",
+   "id": "A41_3.N1",
+   "src": "L001654.A41_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "m",
+    "c",
+    "e"
+   ],
+   "subject": "협회회원(m)",
+   "cond": "윤리규정(c)",
+   "act": "∃ e. 준수(e) ∧ 행위자(e,m) ∧ 대상(e,c)",
+   "tgt": "윤리규정",
+   "tgt_class": "rule",
+   "obj": "윤리규정",
+   "obj_class": "rule",
+   "note": "‘제1항에 따른’ 윤리규정은 N1 의 c 와 동일 개체로 결속",
+   "id": "A41_3.N2",
+   "src": "L001654.A41_3.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "금융감독원원장(x)",
+   "cond": "∃ e. 요청(e) ∧ 행위자(e,y) ∧ 국토교통부장관(y) ∧ 대상(e,k)",
+   "act": "∃ e c. 검사(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,c) ∧ 공제사업조사검사(c,k)",
+   "tgt": "공제사업 조사 또는 검사",
+   "tgt_class": "measure",
+   "obj": "공제사업",
+   "obj_class": "act",
+   "note": "요청 주체 y 는 국토교통부장관, 요청 대상 k 는 공제사업으로 해석",
+   "id": "A42_3.N1",
+   "src": "L001654.A42_3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "협회(y) ∧ (¬ 적정(y) ∨ 불량(y)) ∧ 권익침해우려(y)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 업무집행방법(y)",
+   "tgt": "업무집행방법",
+   "tgt_class": "act",
+   "obj": "공제사업",
+   "obj_class": "act",
+   "note": "개선명령 조치 중 1호",
+   "id": "A42_4.N1",
+   "src": "L001654.A42_4.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "협회(y) ∧ (¬ 적정(y) ∨ 불량(y)) ∧ 권익침해우려(y)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 자산예탁기관(y)",
+   "tgt": "자산예탁기관",
+   "tgt_class": "body",
+   "obj": "공제사업",
+   "obj_class": "act",
+   "note": "개선명령 조치 중 2호",
+   "id": "A42_4.N2",
+   "src": "L001654.A42_4.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "협회(y) ∧ (¬ 적정(y) ∨ 불량(y)) ∧ 권익침해우려(y)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 장부가격(y)",
+   "tgt": "장부가격",
+   "tgt_class": "money",
+   "obj": "공제사업",
+   "obj_class": "act",
+   "note": "개선명령 조치 중 3호",
+   "id": "A42_4.N3",
+   "src": "L001654.A42_4.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "협회(y) ∧ (¬ 적정(y) ∨ 불량(y)) ∧ 권익침해우려(y)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 불건전자산(y) ∧ 적립금(y)",
+   "tgt": "적립금 보유",
+   "tgt_class": "money",
+   "obj": "공제사업",
+   "obj_class": "act",
+   "note": "개선명령 조치 중 4호",
+   "id": "A42_4.N4",
+   "src": "L001654.A42_4.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "협회(y) ∧ (¬ 적정(y) ∨ 불량(y)) ∧ 권익침해우려(y) ∧ 무가치자산(a)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 손실처리(e,a)",
+   "tgt": "자산 손실 처리",
+   "tgt_class": "record",
+   "obj": "공제사업",
+   "obj_class": "act",
+   "note": "개선명령 조치 중 5호; 무가치 판단 주체 불명확",
+   "id": "A42_4.N5",
+   "src": "L001654.A42_4.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "협회(y) ∧ (¬ 적정(y) ∨ 불량(y)) ∧ 권익침해우려(y) ∧ 건전성해함우려(y) ∧ 준수위반(y)",
+   "act": "∃ e. 명령(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 개선명령(e,y)",
+   "tgt": "개선명령",
+   "tgt_class": "measure",
+   "obj": "공제사업",
+   "obj_class": "act",
+   "note": "포괄 호; 이 법 및 공제규정 준수 위반이 조건",
+   "id": "A42_4.N6",
+   "src": "L001654.A42_4.I6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "협회(x)",
+   "cond": "⊤",
+   "act": "사단법인규정적용(x,준용민법)",
+   "tgt": "민법 중 사단법인에 관한 규정",
+   "tgt_class": "rule",
+   "obj": "협회",
+   "obj_class": "body",
+   "note": "이 법에 규정된 것 외에 한정 (보충 적용)",
+   "id": "A43.N1",
+   "src": "L001654.A43"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "d"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "개업공인중개사(i) ∧ ∃ k. 위반사유(k,i)",
+   "act": "∃ c. 업무정지명령(c,i) ∧ 정지기간(c,d) ∧ 개월이하(d,6)",
+   "tgt": "업무의 정지",
+   "tgt_class": "measure",
+   "obj": "개업공인중개사",
+   "obj_class": "personal_data",
+   "note": "6개월의 범위 안에서 기간을 정하여 명할 수 있다",
+   "id": "A39.N1",
+   "src": "L001654.A39.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "개업공인중개사(i) ∧ 법인(i)",
+   "act": "업무정지명령(c,i) ∧ 법인분사무소별(c,i)",
+   "tgt": "업무의 정지",
+   "tgt_class": "measure",
+   "obj": "법인인 개업공인중개사",
+   "obj_class": "body",
+   "note": "법인 또는 분사무소별로 명할 수 있다",
+   "id": "A39.N2",
+   "src": "L001654.A39.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "개업공인중개사(i) ∧ 위반사유(k,i) ∧ 사유발생(k,a)",
+   "act": "¬ ∃ c. 업무정지명령(c,i) ∧ 사유발생기한경과(a,c)",
+   "tgt": "업무정지처분",
+   "tgt_class": "measure",
+   "obj": "개업공인중개사",
+   "obj_class": "personal_data",
+   "note": "사유가 발생한 날부터 3년이 지난 때에는 할 수 없다",
+   "id": "A39.N4",
+   "src": "L001654.A39.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "공인중개사아님(x)",
+   "cond": "공인중개사유사명칭(c)",
+   "act": "∃ e. 명칭사용(e,c) ∧ 행위자(e,x)",
+   "tgt": "공인중개사 또는 이와 유사한 명칭",
+   "tgt_class": "record",
+   "obj": "공인중개사",
+   "obj_class": "body",
+   "note": "사용 금지의 대상 명칭은 조건 술어 공인중개사유사명칭 으로 표현",
+   "id": "A8.N1",
+   "src": "L001654.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "중개업무수행필요(x)",
+   "act": "∃ e c. 증표제시요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 신분증표(c)",
+   "tgt": "신분 확인 증표 제시",
+   "tgt_class": "record",
+   "obj": "주민등록증",
+   "obj_class": "record",
+   "id": "A25_2.N1",
+   "src": "L001654.A25_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "∃ f r. 폐업신고(f,x) ∧ 개설등록(r,x) ∧ 승계조건(f,r)",
+   "act": "승계(x,지위)",
+   "tgt": "폐업신고 전의 개업공인중개사의 지위",
+   "tgt_class": "right",
+   "obj": "개업공인중개사",
+   "obj_class": "body",
+   "note": "제21조 폐업신고 후 제9조 재등록 시 지위 승계",
+   "id": "A40.N1",
+   "src": "L001654.A40.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "재등록(y)",
+   "cond": "재등록(y) ∧ 위반행위(k,x) ∧ 행정처분(e,x) ∧ 사유(e,k) ∧ 처분일(e,d) ∧ 1년이내(d,y)",
+   "act": "승계(y,e)",
+   "tgt": "행정처분 효과",
+   "tgt_class": "measure",
+   "obj": "행정처분",
+   "obj_class": "measure",
+   "note": "승계 기간 1년; 대상 위반행위 제39조제1항·제51조제1항·제51조제2항·제51조제3항",
+   "id": "A40.N2",
+   "src": "L001654.A40.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "재등록(i) ∧ 위반행위(k,i) ∧ 폐업전(k) ∧ ¬단서(i)",
+   "exempt": "∃ g. 폐업기간(i,g) ∧ (기간초과3년(g) ∨ (업무정지(k) ∧ 기간초과1년(g)))",
+   "act": "∃ e. 행정처분(e,i) ∧ 행위자(e,x) ∧ 사유(e,k)",
+   "tgt": "재등록 개업공인중개사",
+   "tgt_class": "person",
+   "obj": "행정처분",
+   "obj_class": "measure",
+   "note": "제38조제1항·제2항·제39조제1항 위반행위 대상",
+   "id": "A40.N3",
+   "src": "L001654.A40.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "g",
+    "k"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "∃ p. 행정처분(p,i) ∧ 폐업기간(i,g) ∧ 폐업사유(k,i)",
+   "act": "고려(x,g) ∧ 고려(x,k)",
+   "tgt": "폐업기간과 폐업의 사유",
+   "tgt_class": "record",
+   "obj": "행정처분",
+   "obj_class": "measure",
+   "id": "A40.N4",
+   "src": "L001654.A40.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "∃ b. 국토교통부장관(b) ∧ 행위자(x,b)",
+   "cond": "∃ a. 협회(a) ∧ ∃ y. 임원(y,a) ∧ 건전운영우려(e,y)",
+   "act": "∃ e. 징계해임요구(e,y) ∨ (∃ c. 시정명령(e,y,c))",
+   "tgt": "임원에 대한 징계·해임",
+   "tgt_class": "body",
+   "obj": "임원",
+   "obj_class": "body",
+   "alt": "⊥",
+   "note": "요구 또는 명령 중 택일로 읽음; 각 호는 원인 조건 원자로 분해됨",
+   "id": "A42_5.N1",
+   "src": "L001654.A42_5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "인터넷표시광고(y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "act": "모니터링(e,y)",
+   "tgt": "표시ㆍ광고 준수 여부",
+   "tgt_class": "record",
+   "obj": "인터넷 표시ㆍ광고",
+   "obj_class": "record",
+   "id": "A18_3.N1",
+   "src": "L001654.A18_3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "모니터링필요(e) ∧ 행위자(e,x) ∧ 정보통신서비스제공자(z)",
+   "act": "∃ e2. 요구(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,z) ∧ 내용(e2,c) ∧ 관련자료(c,z)",
+   "tgt": "관련 자료",
+   "tgt_class": "record",
+   "obj": "정보통신서비스 제공자",
+   "obj_class": "body",
+   "id": "A18_3.N2",
+   "src": "L001654.A18_3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "e"
+   ],
+   "subject": "정보통신서비스제공자(z)",
+   "cond": "∃ e2. 요구(e2) ∧ 상대방(e2,z) ∧ ¬ 정당한사유(e2)",
+   "act": "따름(z,e2)",
+   "tgt": "자료 제출 요구",
+   "tgt_class": "proceeding",
+   "obj": "정보통신서비스 제공자",
+   "obj_class": "body",
+   "id": "A18_3.N3",
+   "src": "L001654.A18_3.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "모니터링(e,y) ∧ 위반의심표시광고(y) ∧ 정보통신서비스제공자(z)",
+   "act": "∃ e2. 요구(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,z) ∧ 내용(e2,c) ∧ 필요조치(c,y)",
+   "tgt": "필요한 조치",
+   "tgt_class": "measure",
+   "obj": "정보통신서비스 제공자",
+   "obj_class": "body",
+   "id": "A18_3.N4",
+   "src": "L001654.A18_3.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "z",
+    "e"
+   ],
+   "subject": "정보통신서비스제공자(z)",
+   "cond": "∃ e2. 요구(e2) ∧ 상대방(e2,z) ∧ ¬ 정당한사유(e2)",
+   "act": "따름(z,e2)",
+   "tgt": "필요 조치 요구",
+   "tgt_class": "measure",
+   "obj": "정보통신서비스 제공자",
+   "obj_class": "body",
+   "id": "A18_3.N5",
+   "src": "L001654.A18_3.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "z"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "위탁업무(y) ∧ 위탁기관(z)",
+   "act": "위탁(e,y) ∧ 행위자(e,x) ∧ 상대방(e,z)",
+   "tgt": "모니터링 업무",
+   "tgt_class": "act",
+   "obj": "모니터링 업무",
+   "obj_class": "act",
+   "id": "A18_3.N6",
+   "src": "L001654.A18_3.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "z"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "위탁기관(z)",
+   "act": "예산지원(e,z) ∧ 행위자(e,x) ∧ 상대방(e,z)",
+   "tgt": "위탁업무 수행 예산",
+   "tgt_class": "money",
+   "obj": "위탁기관",
+   "obj_class": "body",
+   "id": "A18_3.N7",
+   "src": "L001654.A18_3.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "개업공인중개사(i) ∧ (사망(k,i) ∨ 해산(k,i) ∨ 부정등록(i,k) ∨ (결격발생(i,k) ∧ ¬ 결격해소(i,k)) ∨ 이중등록(i,k) ∨ 겸직위반(i,k) ∨ 보조원고용위반(i,k) ∨ 명의대여(i,k) ∨ 정지중중개(i,k) ∨ 반복업무정지(i,k))",
+   "act": "∃ e. 등록취소(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "중개사무소 개설등록",
+   "tgt_class": "measure",
+   "obj": "개업공인중개사",
+   "obj_class": "body",
+   "exempt": "결격발생(i,k) ∧ 결격해소(i,k)",
+   "note": "사망·해산 사건은 개체 k 로 결속; 결격 해소 단서는 제3호",
+   "id": "A38.N1",
+   "src": "L001654.A38.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "개업공인중개사(i) ∧ (등록기준미달(i,k) ∨ 중개사무소중복(i,k) ∨ 임시시설설치(i,k) ∨ 겸업위반(i,k) ∨ 장기휴업(i,k) ∨ 정보미공개(i,k) ∨ 거짓거래계약서(i,k) ∨ 배상보장미이행(i,k) ∨ 금지행위(i,k) ∨ 반복제재(i,k) ∨ 독점규제위반처분(i,k))",
+   "act": "∃ e. 등록취소(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "중개사무소 개설등록",
+   "tgt_class": "measure",
+   "obj": "개업공인중개사",
+   "obj_class": "body",
+   "note": "재량적 취소",
+   "id": "A38.N2",
+   "src": "L001654.A38.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "등록관청(x)",
+   "cond": "∃ k. (부정등록(i,k) ∨ 결격발생(i,k) ∨ 이중등록(i,k) ∨ 겸직위반(i,k) ∨ 보조원고용위반(i,k) ∨ 명의대여(i,k) ∨ 정지중중개(i,k) ∨ 반복업무정지(i,k) ∨ 등록기준미달(i,k) ∨ 중개사무소중복(i,k) ∨ 임시시설설치(i,k) ∨ 겸업위반(i,k) ∨ 장기휴업(i,k) ∨ 정보미공개(i,k) ∨ 거짓거래계약서(i,k) ∨ 배상보장미이행(i,k) ∨ 금지행위(i,k) ∨ 반복제재(i,k) ∨ 독점규제위반처분(i,k)) ∧ ∃ e. 등록취소(e) ∧ 대상(e,i) ∧ 취소의도(x,e)",
+   "act": "∃ e. 청문실시(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "청문",
+   "tgt_class": "proceeding",
+   "obj": "등록취소",
+   "obj_class": "measure",
+   "note": "3항 청문 대상은 제1항제2호~제8호 및 제2항 사유; 취소의도는 취소하고자 함을 나타내는 조건",
+   "id": "A38.N3",
+   "src": "L001654.A38.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "휴업(i) ∧ 행위자(i,x) ∧ 기간(k) ∧ 3개월초과(k)",
+   "act": "∃ e c. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 사실(c)",
+   "tgt": "휴업 사실",
+   "tgt_class": "record",
+   "obj": "등록관청",
+   "obj_class": "body",
+   "note": "처리 대상 사실은 휴업·폐업·재개를 포괄",
+   "id": "A21.N1",
+   "src": "L001654.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "휴업기간변경(x)",
+   "act": "⊤",
+   "tgt": "휴업기간 변경",
+   "tgt_class": "act",
+   "obj": "휴업",
+   "obj_class": "act",
+   "note": "또한 같다 는 N1 의 신고 의무가 변경에도 적용된다는 준용 선언",
+   "id": "A21.N2",
+   "src": "L001654.A21.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "개업공인중개사(x)",
+   "cond": "휴업(i) ∧ 행위자(i,x) ∧ 휴업기간(i,k)",
+   "act": "¬ 초과(k,6)",
+   "exempt": "부득이사유(i)",
+   "tgt": "휴업 기간",
+   "tgt_class": "measure",
+   "obj": "휴업",
+   "obj_class": "act",
+   "note": "단서 exempt 는 대통령령 위임 사유",
+   "id": "A21.N3",
+   "src": "L001654.A21.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "a"
+   ],
+   "subject": "중개보조원(x)",
+   "cond": "중개업무보조(e,x)",
+   "act": "∀ y. 중개의뢰인(y,e) → ∃ a. 중개보조원고지(a,x,y) ∧ 미리(a,e) ∧ 행위자(a,x) ∧ 상대방(a,y) ∧ 내용(a,x)",
+   "tgt": "본인이 중개보조원이라는 사실",
+   "tgt_class": "act",
+   "obj": "중개의뢰인",
+   "obj_class": "person",
+   "note": "고지 내용은 본인이 중개보조원이라는 사실",
+   "id": "A18_4.N1",
+   "src": "L001654.A18_4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "⊤",
+   "act": "품위유지(x,품위)",
+   "tgt": "품위",
+   "tgt_class": "record",
+   "obj": "개업공인중개사",
+   "obj_class": "body",
+   "note": "병렬 1/2: 선언적 부분",
+   "id": "A29.N1",
+   "src": "L001654.A29.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "중개업무(c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "act": "신의성실(e) ∧ 공정(e)",
+   "tgt": "중개 관련 업무",
+   "tgt_class": "act",
+   "obj": "개업공인중개사",
+   "obj_class": "body",
+   "note": "병렬 2/2: 신의와 성실로써 공정하게 수행",
+   "id": "A29.N2",
+   "src": "L001654.A29.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "업무상비밀(c,x) ∧ 누설가능(k)",
+   "exempt": "∃ b. 법규정예외(b)",
+   "act": "¬ ∃ e. 누설(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "업무상 알게 된 비밀",
+   "tgt_class": "personal_data",
+   "obj": "개업공인중개사등",
+   "obj_class": "body",
+   "note": "예외는 이 법 및 다른 법률의 특별규정",
+   "id": "A29.N3",
+   "src": "L001654.A29.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "업무종료후(x)",
+   "act": "⊤",
+   "tgt": "업무 종료 후 기본윤리 적용",
+   "tgt_class": "rule",
+   "obj": "개업공인중개사등",
+   "obj_class": "body",
+   "note": "또한 같다: N3 의 금지가 업무 종료 후에도 적용됨을 선언",
+   "id": "A29.N4",
+   "src": "L001654.A29.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "중개대상물(i) ∧ 매매업(e,i) ∧ 행위자(e,x)",
+   "act": "⊥",
+   "tgt": "중개대상물 매매",
+   "tgt_class": "act",
+   "obj": "중개대상물",
+   "obj_class": "act",
+   "note": "행위 자체를 금지하는 형식 (act 에 ⊥)",
+   "id": "A33.N1",
+   "src": "L001654.A33.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "개설등록없음(y) ∧ 무등록중개업자인사실(x,y) ∧ 명의이용(e,x,y)",
+   "act": "⊥",
+   "tgt": "무등록 중개 의뢰·명의 이용",
+   "tgt_class": "act",
+   "obj": "개설등록",
+   "obj_class": "proceeding",
+   "id": "A33.N2",
+   "src": "L001654.A33.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "보수실비(c) ∧ 초과금품(e,c)",
+   "act": "⊥",
+   "tgt": "초과 금품",
+   "tgt_class": "money",
+   "obj": "보수·실비",
+   "obj_class": "money",
+   "id": "A33.N3",
+   "src": "L001654.A33.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "거짓언행(e,x) ∧ 판단그르침(e,y)",
+   "act": "⊥",
+   "tgt": "중개의뢰인 판단",
+   "tgt_class": "person",
+   "obj": "중개의뢰인",
+   "obj_class": "person",
+   "id": "A33.N4",
+   "src": "L001654.A33.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "양도알선금지부동산(i) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "⊥",
+   "tgt": "증서 매매·교환 중개",
+   "tgt_class": "record",
+   "obj": "양도알선금지부동산",
+   "obj_class": "record",
+   "id": "A33.N5",
+   "src": "L001654.A33.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "직접거래(e,y) ∨ 쌍방대리(e,y)",
+   "act": "⊥",
+   "tgt": "직접 거래·쌍방 대리",
+   "tgt_class": "act",
+   "obj": "중개의뢰인",
+   "obj_class": "person",
+   "id": "A33.N6",
+   "src": "L001654.A33.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "부동산투기조장(e,i) ∧ 행위자(e,x)",
+   "act": "⊥",
+   "tgt": "부동산 매매 중개",
+   "tgt_class": "act",
+   "obj": "부동산투기",
+   "obj_class": "act",
+   "id": "A33.N7",
+   "src": "L001654.A33.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "부당이익목적(x,e) ∨ 시세부당영향(e,i)",
+   "act": "⊥",
+   "tgt": "중개대상물 시세",
+   "tgt_class": "measure",
+   "obj": "시세",
+   "obj_class": "measure",
+   "id": "A33.N8",
+   "src": "L001654.A33.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "개업공인중개사등(x)",
+   "cond": "중개제한단체(e,i) ∧ 행위자(e,x)",
+   "act": "⊥",
+   "tgt": "중개·공동중개",
+   "tgt_class": "act",
+   "obj": "중개",
+   "obj_class": "act",
+   "id": "A33.N9",
+   "src": "L001654.A33.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "prohibition",
+   "vars": [
+    "z",
+    "x",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "시세영향목적(z,e)",
+   "act": "⊥",
+   "tgt": "개업공인중개사등 업무",
+   "tgt_class": "proceeding",
+   "obj": "개업공인중개사등",
+   "obj_class": "person",
+   "alt": "⊥",
+   "id": "A33.N10",
+   "src": "L001654.A33.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "(소속공인중개사(x) ∨ 중개보조원(x) ∨ 개업공인중개사(x) ∨ (법인(y) ∧ (사원(x,y) ∨ 임원(x,y)))) ∧ 개업공인중개사(y)",
+   "cond": "위반행위(e,x) ∧ 중개업무관련(e)",
+   "act": "벌금형부과(e,y)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "개업공인중개사",
+   "obj_class": "person",
+   "exempt": "∃ a. 주의감독게을리(a,y)",
+   "note": "양벌규정. 행위자 x 에 대한 처벌은 별도. 단서는 주의·감독 게을리하지 아니한 경우 면제. 임원은 암묵정의(자본시장법상 이사·감사 등)로 해석 필요 — 이 법에서 정의 없음",
+   "id": "A50.N1",
+   "src": "L001654.A50"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A48.I1",
+   "src": "L001654.A48.I1",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": false,
+   "subject": "개설등록없이중개업(x)",
+   "trigger": "∀ x. 중개업(x) ∧ ¬중개사무소개설등록(x) → ⊤",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A48.I2",
+   "src": "L001654.A48.I2",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": false,
+   "subject": "부정등록(x)",
+   "trigger": "부정등록(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A48.I3",
+   "src": "L001654.A48.I3",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": false,
+   "subject": "제33조위반(x)",
+   "trigger": "제33조위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  },
+  {
+   "id": "A48.I4",
+   "src": "L001654.A48.I4",
+   "sort": "징역",
+   "imposer": "법원",
+   "mandatory": false,
+   "subject": "제33조위반(x)",
+   "trigger": "제33조위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "L001654.A40.P5",
+   "src": "L001654",
+   "as": "법인의 대표자",
+   "who": "개업공인중개사(x)",
+   "scope": {
+    "uids": [
+     "L001654.A40.P1",
+     "L001654.A40.P2",
+     "L001654.A40.P3",
+     "L001654.A40.P4"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

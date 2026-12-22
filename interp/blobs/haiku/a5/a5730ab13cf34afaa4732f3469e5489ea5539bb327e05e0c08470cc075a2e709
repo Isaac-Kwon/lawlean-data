@@ -1,0 +1,844 @@
+{
+ "law": "L000394",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "배치권자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A2.P1",
+   "gloss": "x 는 청원산림보호직원을 배치할 수 있는 배치권자 (특별시장·광역시장·도지사·특별자치도지사 등)"
+  },
+  {
+   "name": "산림소유자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A2.P2",
+   "gloss": "x 는 산림의 소유자 또는 관리자"
+  },
+  {
+   "name": "청원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A2.P1",
+   "gloss": "e 는 사건 k 에 대해 산림보호직원 배치를 청원하는 행위 (c 는 청원 대상)"
+  },
+  {
+   "name": "산림보호직원배치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A2.P1",
+   "gloss": "e 는 산림보호직원을 배치하는 행위 (c 는 배치 대상 산림)"
+  },
+  {
+   "name": "집단화사유림",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000394.A2.P2",
+   "instrument": "농림축산식품부령",
+   "what": "일정 규모 이상의 집단화된 사유림"
+  },
+  {
+   "name": "대통령령배치방법",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000394.A2.P1",
+   "instrument": "대통령령",
+   "what": "배치의 방법과 절차"
+  },
+  {
+   "name": "산림청장소속기관장",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000394.A2.P1.I4",
+   "instrument": "대통령령",
+   "what": "산림청장 소속 기관의 장 중 대통령령으로 정하는 자"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A3_2",
+   "gloss": "x 는 제3조에 따른 경비"
+  },
+  {
+   "name": "국가보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A3_2",
+   "gloss": "사건 e 에서 국가가 경비 x 의 일부를 보조하는 사건"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000394.A3_2",
+   "phrase": "예산의 범위에서",
+   "gloss": "보조가 예산의 범위 안에서 이루어짐"
+  },
+  {
+   "name": "보조지급정도",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L000394.A3_2",
+   "instrument": "대통령령",
+   "what": "경비 보조의 방법과 정도"
+  },
+  {
+   "name": "배치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A3",
+   "gloss": "x 는 산림보호직원의 배치"
+  },
+  {
+   "name": "청원자",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "∃ y. 배치(y) ∧ 청원(x,y)",
+   "src": "L000394.A3",
+   "gloss": "x 는 배치를 청원한 자"
+  },
+  {
+   "name": "산림보호직원",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000394.A2.P1",
+   "gloss": "배치 대상 직원"
+  },
+  {
+   "name": "경비부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A3",
+   "gloss": "x 가 y 에 대해 경비를 부담함"
+  },
+  {
+   "name": "경비납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A3",
+   "gloss": "x 가 y 에게 경비를 냄"
+  },
+  {
+   "name": "경비납부방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "경비 납부의 방법과 절차",
+   "src": "L000394.A3"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "배치된지역관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A4",
+   "gloss": "x 가 배치된 지역을 관할하는 배치권자 또는 청원자 중 대통령령으로 정하는 기관의 장 y"
+  },
+  {
+   "name": "감독받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A4",
+   "gloss": "x 가 y 의 감독을 받는다"
+  },
+  {
+   "name": "보호지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A4",
+   "gloss": "x 는 보호지역"
+  },
+  {
+   "name": "임업서기직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A4",
+   "gloss": "x 는 임업서기의 직무"
+  },
+  {
+   "name": "직무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A4",
+   "gloss": "x 가 y 를 수행한다"
+  },
+  {
+   "name": "감독기관",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000394.A4",
+   "instrument": "대통령령",
+   "what": "산림보호직원을 감독하는 기관의 장의 범위"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A1",
+   "gloss": "x 가 목적 y 를 가진다"
+  },
+  {
+   "name": "청원산림보호직원배치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A1",
+   "gloss": "x 가 y 를 배치한다"
+  },
+  {
+   "name": "산림피해방지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A1",
+   "gloss": "x 는 산림의 피해 방지를 이룬 상태이다"
+  },
+  {
+   "name": "산림보호육성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A1",
+   "gloss": "x 는 산림의 보호ㆍ육성을 이룬 상태이다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "임용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A5.P1",
+   "gloss": "x 가 y 를 산림보호직원으로 임용한다"
+  },
+  {
+   "name": "배치신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A5.P1",
+   "gloss": "y 가 x 에게 배치를 신청하였다"
+  },
+  {
+   "name": "결격사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000394.A5.P2",
+   "phrase": "국가공무원법 제33조 각 호의 어느 하나에 해당하는 사람"
+  },
+  {
+   "name": "임용자격보수교육복무복제",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000394.A5.P3",
+   "instrument": "대통령령",
+   "what": "산림보호직원의 임용 자격, 보수, 교육, 복무, 복제 및 그 밖에 필요한 사항"
+  },
+  {
+   "name": "직권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법원의 직권 (당사자의 신청 없이)"
+  },
+  {
+   "name": "당연퇴직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A7.P1",
+   "gloss": "x 는 산림보호직원 자격에서 당연히 퇴직한다"
+  },
+  {
+   "name": "직권면직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A7.P2",
+   "gloss": "배치권자 x 가 직권으로 산림보호직원 y 를 면직시킨다"
+  },
+  {
+   "name": "배치폐지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A9.P2",
+   "gloss": "산림 i 에 대한 산림보호직원 배치가 폐지되었다"
+  },
+  {
+   "name": "배치중지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A9.P1",
+   "gloss": "산림 i 에 대한 산림보호직원 배치가 중지되었다"
+  },
+  {
+   "name": "배치인원감축과원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A9.P2",
+   "gloss": "제9조제2항에 따라 배치인원이 감축되어 y 가 과원이 되었다"
+  },
+  {
+   "name": "장애직무불감당",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000394.A7.P2.I1",
+   "phrase": "신체상 또는 정신상의 장애로 직무를 감당하지 못하게 된 경우"
+  },
+  {
+   "name": "나이60세도달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A7.P1.I3",
+   "gloss": "x 의 나이가 60세가 되었다"
+  },
+  {
+   "name": "산림",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A9",
+   "gloss": "x 는 산림 (배치 대상이 되는 산림)"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A7_2",
+   "gloss": "x 의 사항 c 에 대해 「국가공무원법」 제71조부터 제73조까지 및 제74조의2를 준용한다"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A10",
+   "gloss": "x 는 이 법에 따른 지방산림청장의 권한"
+  },
+  {
+   "name": "지방산림청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A10",
+   "gloss": "x 는 지방산림청장"
+  },
+  {
+   "name": "국유림관리소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A10",
+   "gloss": "x 는 지방산림청국유림관리소장"
+  },
+  {
+   "name": "권한위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A10",
+   "gloss": "권한 x 의 일부를 위임자 y 가 국유림관리소장에게 위임할 수 있다"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "징계",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A8.P1",
+   "gloss": "x 가 y 를 징계한다"
+  },
+  {
+   "name": "징계요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A8.P1",
+   "gloss": "y 가 x 에게 산림보호직원에 대한 징계를 요청한다"
+  },
+  {
+   "name": "해당사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A8.P1.I1",
+   "gloss": "산림보호직원 z 가 사유 i (1호 또는 2호) 에 해당한다"
+  },
+  {
+   "name": "직무상의무위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A8.P1.I1",
+   "gloss": "x 가 제4조 직무 수행 중 국가공무원에 준하는 직무상 의무를 위반하거나 직무를 게을리한다"
+  },
+  {
+   "name": "품위손상행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A8.P1.I2",
+   "gloss": "x 가 품위를 손상하는 행위를 한다"
+  },
+  {
+   "name": "징계종류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A8.P2",
+   "gloss": "x 는 파면·해임·정직·감봉·견책 중 하나인 징계의 종류이다"
+  },
+  {
+   "name": "혐의자진술기회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A8.P3",
+   "gloss": "배치권자 x 가 징계 혐의자 y 에게 진술 기회를 준다"
+  },
+  {
+   "name": "충분히",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000394.A8.P3",
+   "phrase": "충분히 진술할 수 있는 기회"
+  },
+  {
+   "name": "징계절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000394.A8.P4",
+   "instrument": "국가공무원법",
+   "what": "징계의 절차 (국가공무원법 제82조에 의함)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "형선고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A6",
+   "gloss": "x 에 대해 형의 선고가 있었다"
+  },
+  {
+   "name": "징계처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A6",
+   "gloss": "x 에 대해 징계처분이 있었다"
+  },
+  {
+   "name": "법정사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000394.A6",
+   "gloss": "x 에 대해 이 법에서 정하는 면직 사유가 있었다"
+  },
+  {
+   "name": "정당사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L000394.A6",
+   "phrase": "그 밖의 정당한 사유",
+   "gloss": "x 에 대해 그 밖의 정당한 사유가 있었다"
+  },
+  {
+   "name": "면직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A6",
+   "gloss": "사건 e 에서 x 가 y 를 면직하다"
+  },
+  {
+   "name": "의사반대",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000394.A6",
+   "gloss": "y 의 의사에 반하는 면직이다 (사건 e)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "배치권자(x)",
+   "cond": "산림소유자(y) ∧ 청원(c,k) ∧ 대상(c,y)",
+   "act": "∃ e. 산림보호직원배치(e,k) ∧ 행위자(e,x)",
+   "tgt": "청원산림보호직원",
+   "tgt_class": "body",
+   "obj": "산림보호직원",
+   "obj_class": "body",
+   "note": "배치 방법은 대통령령에 위임; 열거 호(특별시장 등)의 이름은 배치권자 술어에 포함",
+   "id": "A2.N1",
+   "src": "L000394.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "배치권자(x)",
+   "cond": "집단화사유림(k) ∧ 산림소유자(y) ∧ 소유(y,k)",
+   "act": "∃ e c. 청원(e,c) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 산림보호직원배치(c,k)",
+   "tgt": "산림보호직원 배치 청원",
+   "tgt_class": "proceeding",
+   "obj": "산림보호직원",
+   "obj_class": "body",
+   "note": "권장 조항; 권장 행위의 상대방은 산림소유자, 주체는 배치권자로 읽음",
+   "id": "A2.N2",
+   "src": "L000394.A2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "경비(e) ∧ 예산범위(e)",
+   "act": "국가보조(e,x)",
+   "tgt": "경비 일부",
+   "tgt_class": "money",
+   "obj": "경비",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "수범자 x 는 국가; 대통령령 위임 부분은 보조지급정도로 처리",
+   "id": "A3_2.N1",
+   "src": "L000394.A3_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "청원자(x)",
+   "cond": "배치권자(y) ∧ 배치(c) ∧ 청원(x,c) ∧ 경비(c)",
+   "act": "∃ e. 경비납부(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 경비납부방법(e)",
+   "tgt": "경비",
+   "tgt_class": "money",
+   "obj": "배치",
+   "obj_class": "act",
+   "note": "대통령령 위임 부분은 경비납부방법으로 분리; 기한·방식은 하위법령 의존",
+   "id": "A3.N1",
+   "src": "L000394.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "산림보호직원(x)",
+   "cond": "보호지역(y) ∧ 배치된지역관할(y,x)",
+   "act": "감독받다(x,y) ∧ 직무수행(x,임업서기직무)",
+   "tgt": "산림보호직원 직무",
+   "tgt_class": "act",
+   "obj": "산림보호직원",
+   "obj_class": "act",
+   "note": "감독기관의 구체적 범위는 대통령령에 위임됨",
+   "id": "A4.N1",
+   "src": "L000394.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적(이법,산림피해방지) ∧ 목적(이법,산림보호육성)",
+   "tgt": "산림 피해 방지와 보호ㆍ육성",
+   "tgt_class": "act",
+   "obj": "산림",
+   "obj_class": "act",
+   "note": "목적 선언 조항으로 규범적 효과 없음; 수단 배치는 청원에 의함",
+   "id": "A1.N1",
+   "src": "L000394.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "배치권자(x)",
+   "cond": "청원자(z) ∧ 배치신청(z,y)",
+   "act": "임용(x,y)",
+   "tgt": "배치를 신청한 사람",
+   "tgt_class": "person",
+   "obj": "산림보호직원",
+   "obj_class": "body",
+   "note": "청원자가 배치를 신청한 사람 중에서 임용",
+   "id": "A5.N1",
+   "src": "L000394.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "배치권자(x)",
+   "cond": "결격사유(y)",
+   "act": "¬ 임용(x,y)",
+   "tgt": "사람",
+   "tgt_class": "person",
+   "obj": "산림보호직원",
+   "obj_class": "body",
+   "note": "국가공무원법 제33조 결격사유 해당자는 임용될 수 없음",
+   "id": "A5.N2",
+   "src": "L000394.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "산림보호직원(x)",
+   "cond": "결격사유(x) ∨ (∃ i. 산림(i) ∧ 배치폐지(i,x)) ∨ 나이60세도달(x)",
+   "act": "당연퇴직(x)",
+   "tgt": "산림보호직원 자격",
+   "tgt_class": "right",
+   "obj": "산림보호직원",
+   "obj_class": "body",
+   "note": "당연퇴직은 배치권자의 처분 없이 발생. 나이 조항의 6월 30일/12월 31일 기한은 별도 처리 (vocab 미선언)",
+   "id": "A7.N1",
+   "src": "L000394.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "배치권자(x)",
+   "cond": "산림보호직원(y) ∧ (장애직무불감당(y) ∨ (∃ i. 산림(i) ∧ 배치중지(i,y)) ∨ 배치인원감축과원(y))",
+   "act": "직권면직(x,y)",
+   "tgt": "산림보호직원",
+   "tgt_class": "body",
+   "obj": "산림보호직원",
+   "obj_class": "body",
+   "note": "배치권자의 재량 권한(may)",
+   "id": "A7.N2",
+   "src": "L000394.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방산림청장(x)",
+   "cond": "권한(y) ∧ 행위자(y,x)",
+   "act": "∃ e z. 위임(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 국유림관리소장(z) ∧ 대상(e,y) ∧ 권한위임가능(y,z)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "대통령령으로 정하는 바에 따라 — 위임 방식은 delegated 기호 참조",
+   "id": "A10.N1",
+   "src": "L000394.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "i"
+   ],
+   "subject": "배치권자(x)",
+   "cond": "산림보호직원(z) ∧ 해당사유(z,i)",
+   "act": "∃ e. 징계(e) ∧ 행위자(e,x) ∧ 대상(e,z)",
+   "tgt": "산림보호직원",
+   "tgt_class": "person",
+   "obj": "징계",
+   "obj_class": "measure",
+   "alt": "∃ e y. 징계요청(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 대상(e,z)",
+   "note": "징계요청 경로 포함; 1호·2호 선택은 해당사유 인자 i 로 묶음.",
+   "id": "A8.N1",
+   "src": "L000394.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "징계종류(x)",
+   "cond": "⊤",
+   "act": "징계종류(x)",
+   "tgt": "징계의 종류",
+   "tgt_class": "measure",
+   "obj": "징계",
+   "obj_class": "measure",
+   "note": "파면·해임·정직·감봉·견책으로 한정하는 열거 규정",
+   "id": "A8.N2",
+   "src": "L000394.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "y"
+   ],
+   "subject": "배치권자(x)",
+   "cond": "∃ e. 징계(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 산림보호직원(y)",
+   "act": "∃ e. 혐의자진술기회(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 충분히(e)",
+   "tgt": "진술 기회",
+   "tgt_class": "proceeding",
+   "obj": "징계",
+   "obj_class": "measure",
+   "note": "징계 혐의자 z 는 징계하려는 대상 y 와 같은 사람으로 가정",
+   "id": "A8.N4",
+   "src": "L000394.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "산림보호직원(y)",
+   "cond": "¬ 형선고(y) ∧ ¬ 징계처분(y) ∧ ¬ 법정사유(y) ∧ ¬ 정당사유(y)",
+   "act": "¬ ∃ e. 면직(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 의사반대(e,y)",
+   "tgt": "면직",
+   "tgt_class": "right",
+   "obj": "산림보호직원",
+   "obj_class": "person",
+   "note": "면직 주체 x 는 원문에 명시되지 않아 자유변수로 둠",
+   "id": "A6.N1",
+   "src": "L000394.A6"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

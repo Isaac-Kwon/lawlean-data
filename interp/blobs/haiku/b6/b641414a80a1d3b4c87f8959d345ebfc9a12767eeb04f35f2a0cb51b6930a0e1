@@ -1,0 +1,2859 @@
+{
+ "law": "L001378",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "사무처",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A9.P1",
+   "gloss": "x 는 민주평화통일자문회의사무처"
+  },
+  {
+   "name": "사무처장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A9.P2",
+   "gloss": "x 는 사무처장"
+  },
+  {
+   "name": "의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A9.P3",
+   "gloss": "x 는 통일자문회의 의장"
+  },
+  {
+   "name": "정무직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A9.P2",
+   "gloss": "x 는 정무직 공무원"
+  },
+  {
+   "name": "사무처소속공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A9.P3",
+   "gloss": "x 는 사무처 소속 공무원"
+  },
+  {
+   "name": "사무처조직직무",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001378.A9.P5.I1",
+   "instrument": "대통령령",
+   "what": "사무처의 조직 및 직무범위"
+  },
+  {
+   "name": "사무처공무원종류정원",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001378.A9.P5.I2",
+   "instrument": "대통령령",
+   "what": "사무처에 두는 공무원의 종류 및 정원"
+  },
+  {
+   "name": "기타필요사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001378.A9.P5.I3",
+   "instrument": "대통령령",
+   "what": "그 밖에 필요한 사항"
+  },
+  {
+   "name": "겸직",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001378.A9.P4",
+   "instrument": "대통령령",
+   "what": "다른 기관 소속 공무원이 사무처 소속 공무원의 직을 겸하는 방법"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A20",
+   "gloss": "x 는 통일자문회의의 회의"
+  },
+  {
+   "name": "소집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A20.P1",
+   "gloss": "e 는 개체 y 에 대한 소집 사건"
+  },
+  {
+   "name": "인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A20.P1",
+   "gloss": "e 는 개체 y 를 필요하다고 인정하는 사건"
+  },
+  {
+   "name": "요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A20.P1",
+   "gloss": "e 는 개체 y 가 한 요구 사건"
+  },
+  {
+   "name": "재적위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A3",
+   "gloss": "x 는 재적 위원"
+  },
+  {
+   "name": "공고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A20.P2",
+   "gloss": "e 는 내용 c 를 공고하는 사건"
+  },
+  {
+   "name": "집회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A20.P2",
+   "gloss": "x 는 집회"
+  },
+  {
+   "name": "집회일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A20.P2",
+   "gloss": "d 는 집회 x 의 집회일"
+  },
+  {
+   "name": "집회일사일전",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "늦어도 집회일 5일 전에",
+   "src": "L001378.A20.P2",
+   "gloss": "a 는 집회 일 5일 전 시점 (기한)"
+  },
+  {
+   "name": "제목",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A20.P2",
+   "gloss": "x 는 의안의 제목"
+  },
+  {
+   "name": "일시장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A20.P2",
+   "gloss": "x 는 집회의 일시·장소"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "국회의원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A41",
+   "gloss": "x 는 국회의원"
+  },
+  {
+   "name": "도급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A664",
+   "gloss": "x 는 도급계약"
+  },
+  {
+   "name": "도급인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A664",
+   "gloss": "x 는 도급 y 의 도급인"
+  },
+  {
+   "name": "위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A3",
+   "gloss": "x 는 이 법의 위원 L001378.A3"
+  },
+  {
+   "name": "위촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A10",
+   "gloss": "사건 e 로 개체 y 를 위원으로 위촉"
+  },
+  {
+   "name": "인사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A10",
+   "gloss": "x 는 위촉 대상 인사"
+  },
+  {
+   "name": "지방의회의원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A10.I1",
+   "gloss": "x 는 지방자치법에 따라 지역주민이 선출한 지방의회 의원"
+  },
+  {
+   "name": "지도급인사",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A10.I2",
+   "phrase": "지도급 인사"
+  },
+  {
+   "name": "통일의지대변",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A10.I2",
+   "phrase": "민족의 통일 의지를 대변할 수 있는"
+  },
+  {
+   "name": "정당대표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A10.I3",
+   "gloss": "x 는 정당의 대표"
+  },
+  {
+   "name": "사회단체대표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A10.I4",
+   "gloss": "x 는 주요 사회단체 또는 직능단체의 대표급 인사 또는 구성원"
+  },
+  {
+   "name": "통일기여",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A10.I5",
+   "phrase": "조국의 민주적 평화통일을 위한 의지가 확고하고 통일 과업의 수행에 기여하였거나 기여할 수 있는"
+  },
+  {
+   "name": "위임된위촉절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001378.A10",
+   "instrument": "대통령령",
+   "what": "위원 위촉의 방법과 절차"
+  },
+  {
+   "name": "운영위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A19.P1",
+   "gloss": "x 는 통일자문회의에 두어진 운영위원회"
+  },
+  {
+   "name": "통일자문회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A2",
+   "gloss": "x 는 민주평화통일자문회의"
+  },
+  {
+   "name": "운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A19.P1",
+   "gloss": "x 는 통일자문회의의 운영에 관한 사항"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A19.P1",
+   "gloss": "사건 e 에서 주체 x 가 대상 y 를 심의한다"
+  },
+  {
+   "name": "운영위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A19.P2",
+   "gloss": "x 는 운영위원회의 구성원인 운영위원"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A19.P2",
+   "gloss": "사건 e 에서 주체 x 가 대상 y 를 임명한다"
+  },
+  {
+   "name": "수석부의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A19.P3",
+   "gloss": "x 는 통일자문회의의 수석부의장"
+  },
+  {
+   "name": "위원장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A19.P3",
+   "gloss": "x 는 운영위원회의 위원장 지위에 있다 (y 는 운영위원회)"
+  },
+  {
+   "name": "조직사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A19.P4",
+   "gloss": "x 는 운영위원회의 조직에 관한 사항"
+  },
+  {
+   "name": "직무범위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A19.P4",
+   "gloss": "x 는 운영위원회의 직무 범위"
+  },
+  {
+   "name": "필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A19.P4",
+   "gloss": "x 는 운영위원회에 관하여 그 밖에 필요한 사항"
+  },
+  {
+   "name": "위임",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001378.A19.P4",
+   "instrument": "대통령령",
+   "what": "운영위원회의 조직, 직무 범위, 운영, 그 밖에 필요한 사항"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "지방의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A118",
+   "gloss": "x 는 지방의회"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "퇴직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A16.P1",
+   "gloss": "x 는 위원의 직에서 퇴직된 위원"
+  },
+  {
+   "name": "결격사유해당",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A16.P1.I1",
+   "gloss": "x 는 제10조의2 각 호의 어느 하나에 해당하게 된 위원, 시점 e 에서"
+  },
+  {
+   "name": "지방의회의원상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A16.P1.I3",
+   "gloss": "x 는 제10조제1호에 해당하던 위원으로서 지방의회의원의 직을 상실한 위원"
+  },
+  {
+   "name": "위촉해제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A16.P2",
+   "gloss": "사건 e 는 대통령이 위원 x 의 위촉을 해제하는 행위"
+  },
+  {
+   "name": "불성실",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A16.P2.I1",
+   "phrase": "직무수행에 불성실하다고 인정된 때"
+  },
+  {
+   "name": "품위손상행위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A16.P2.I2",
+   "phrase": "법령을 위반하거나 위원으로서의 품위를 현저히 손상하는 행위"
+  },
+  {
+   "name": "교체필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A16.P2.I3",
+   "phrase": "통일자문회의의 목적을 달성하기 위하여 위원을 교체할 필요가 있다고 인정하는 때"
+  },
+  {
+   "name": "운영위원회의결",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A16.P2",
+   "gloss": "사건 e 는 운영위원회가 의결한 행위"
+  },
+  {
+   "name": "개의가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A22_2.P1",
+   "gloss": "c 는 사건 k 에서 회의를 개의하는 것이 정상적으로 어려운 상황"
+  },
+  {
+   "name": "사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A22_2.P1",
+   "gloss": "x 는 대통령령으로 정한 개의 곤란 사유 (천재지변, 감염병 확산 등)"
+  },
+  {
+   "name": "개의곤란",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001378.A22_2.P1",
+   "phrase": "정상적으로 개의하기 어렵다고 판단하는 경우"
+  },
+  {
+   "name": "원격회의",
+   "arity": 2,
+   "kind": "def",
+   "src": "L001378.A22_2.P1",
+   "params": [
+    "e",
+    "k"
+   ],
+   "def": "원격영상회의(e,k)"
+  },
+  {
+   "name": "원격영상회의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A22_2.P1",
+   "gloss": "e 는 복수 장소에 위원이 동영상·음성을 동시에 송수신하며 출석하는 회의 k"
+  },
+  {
+   "name": "출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A22_2.P2",
+   "gloss": "위원 x 가 회의 k 에 출석"
+  },
+  {
+   "name": "동일회의장출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A22_2.P2",
+   "gloss": "위원 x 가 회의 k 에 동일 회의장 출석으로 취급됨"
+  },
+  {
+   "name": "사유판단",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A22_2.P1",
+   "gloss": "의장 x 가 사유 i 로 회의 k 를 개의하기 어렵다고 판단"
+  },
+  {
+   "name": "delegated_사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001378.A22_2.P1",
+   "instrument": "대통령령",
+   "what": "개의 곤란 사유"
+  },
+  {
+   "name": "발언",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A25",
+   "gloss": "a 는 개체 x 의 발언 행위 (회의장에서 자유롭게)"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A25",
+   "gloss": "e 는 의장이 허가한 사건, 대상은 범위 안의 의제"
+  },
+  {
+   "name": "의제범위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A25",
+   "gloss": "의제 m 이 회의의 의제 범위 안에 있음"
+  },
+  {
+   "name": "회의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A25",
+   "gloss": "c 는 회의장"
+  },
+  {
+   "name": "자유롭게",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A25",
+   "phrase": "자유롭게"
+  },
+  {
+   "name": "방청권발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A28.P1",
+   "gloss": "사건 e 로 방청권을 발행함"
+  },
+  {
+   "name": "방청허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A28.P1",
+   "gloss": "사건 e 로 방청을 허가함"
+  },
+  {
+   "name": "허가받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A28.P2",
+   "gloss": "사람 y 가 의장의 허가를 받음"
+  },
+  {
+   "name": "회의장에서녹음등",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A28.P2",
+   "gloss": "사건 e 로 회의장에서 녹음ㆍ녹화ㆍ촬영ㆍ중계방송 등을 함"
+  },
+  {
+   "name": "퇴장명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A28.P3",
+   "gloss": "사건 e 로 방청인의 퇴장을 명함"
+  },
+  {
+   "name": "방해방청인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A28.P3",
+   "gloss": "x 는 회의장의 질서를 방해하는 방청인이다"
+  },
+  {
+   "name": "방청권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A28.P1",
+   "gloss": "x 는 방청권이다"
+  },
+  {
+   "name": "방청인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A28.P3",
+   "gloss": "x 는 방청인이다"
+  },
+  {
+   "name": "출석위원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378",
+   "gloss": "x 는 회의 m 의 출석위원이다"
+  },
+  {
+   "name": "개의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378",
+   "gloss": "회의 m 이 개의된다(사건 e)"
+  },
+  {
+   "name": "의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378",
+   "gloss": "회의 m 에서 안건 d 가 의결된다(사건 e)"
+  },
+  {
+   "name": "찬성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378",
+   "gloss": "위원 x 가 안건 d 에 찬성한다"
+  },
+  {
+   "name": "과반수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378",
+   "gloss": "집합 s 가 기준 집합 t 의 과반수이다"
+  },
+  {
+   "name": "안건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A26",
+   "gloss": "x 는 의장이 표결에 부칠 수 있는 안건이다"
+  },
+  {
+   "name": "표결부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A26",
+   "gloss": "사건 e 에서 의장 x 가 안건 y 를 표결에 부친다"
+  },
+  {
+   "name": "필요인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001378.A26",
+   "phrase": "필요하다고 인정하면",
+   "gloss": "의장 x 가 안건 y 를 표결에 부칠 필요가 있다고 인정하는 것"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378",
+   "gloss": "이 법이 정하려는 목적을 나타낸다(선언적 목적 조항)"
+  },
+  {
+   "name": "민주평화통일자문회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A2",
+   "gloss": "x 는 민주평화통일자문회의"
+  },
+  {
+   "name": "건의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A2",
+   "gloss": "사건 e 에서 행위자가 상대방에게 정책 건의를 함"
+  },
+  {
+   "name": "자문응답",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A2",
+   "gloss": "사건 e 에서 행위자가 상대방의 자문에 응함"
+  },
+  {
+   "name": "평화통일정책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A2",
+   "gloss": "x 는 조국의 민주적 평화통일을 위한 정책"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "지역대표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A3",
+   "gloss": "x 는 주민이 선출한 지역대표"
+  },
+  {
+   "name": "직능대표",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A3",
+   "gloss": "x 는 직능 분야 대표급 인사"
+  },
+  {
+   "name": "자문위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A3",
+   "gloss": "x 는 통일자문회의 자문위원(위원)"
+  },
+  {
+   "name": "구성원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A3",
+   "gloss": "y 는 통일자문회의 구성원으로 x 에 속함"
+  },
+  {
+   "name": "대변",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A3",
+   "gloss": "x 는 사건 e 로 국민의 통일 의지를 성실히 대변함"
+  },
+  {
+   "name": "자문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A3",
+   "gloss": "x 가 대통령의 자문에 응하는 사건"
+  },
+  {
+   "name": "의석",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A5",
+   "gloss": "x 는 위원의 의석이다"
+  },
+  {
+   "name": "의석배정",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001378.A5",
+   "gloss": "사무처장 x 가 집회 e 에서 의석 c 를 위원에게 정한다"
+  },
+  {
+   "name": "통일자문회의의장",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001378.A6.P1",
+   "gloss": "x 는 민주평화통일자문회의의 의장이다",
+   "params": [
+    "x"
+   ],
+   "def": "대통령(x)"
+  },
+  {
+   "name": "부의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A6.P2",
+   "gloss": "y 는 위원 x 중 의장이 임명한 부의장이다 (25명 이내)"
+  },
+  {
+   "name": "여성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A6.P2",
+   "gloss": "y 는 여성이다"
+  },
+  {
+   "name": "노력의무",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001378.A6.P2",
+   "phrase": "되도록 노력한다",
+   "gloss": "의장이 여성 부의장 비율 확보에 노력하는 사항"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "임기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A7",
+   "gloss": "x 는 부의장의 임기"
+  },
+  {
+   "name": "궐위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A7",
+   "gloss": "x 는 부의장이 궐위된 상태"
+  },
+  {
+   "name": "임명됨",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A7",
+   "gloss": "x 는 후임 부의장으로 임명됨"
+  },
+  {
+   "name": "전임자임기남은기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A7",
+   "gloss": "x 임기의 기간이 전임자 임기의 남은 기간과 같음 (y 는 전임자)"
+  },
+  {
+   "name": "주재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A8.P1",
+   "gloss": "x 가 회의 e 를 주재한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A8.P1",
+   "gloss": "x 가 사무 e 를 총괄한다"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A8.P1",
+   "gloss": "x 가 통일자문회의 e 를 대표한다"
+  },
+  {
+   "name": "경호권행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A8.P2",
+   "gloss": "x 가 회의 e 의 질서를 위해 경호권을 행사한다"
+  },
+  {
+   "name": "직무대행허용",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001378.A8.P3",
+   "gloss": "x 가 y 에게 직무 e 를 대행하게 할 수 있다"
+  },
+  {
+   "name": "부득이불가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A8.P3",
+   "gloss": "수석부의장 y 가 사유 e 로 업무를 수행할 수 없다"
+  },
+  {
+   "name": "지명",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001378.A8.P3",
+   "gloss": "x 가 y 를 부의장으로 지명한다"
+  },
+  {
+   "name": "직무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A8.P3",
+   "gloss": "의장의 직무 e"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "경합범",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A37",
+   "gloss": "x 는 경합범"
+  },
+  {
+   "name": "벌금형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A10_3",
+   "gloss": "x 는 벌금형(벌금을 과하는 형)"
+  },
+  {
+   "name": "제10조의2제6호죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A10_3",
+   "gloss": "x 는 제10조의2제6호의 죄"
+  },
+  {
+   "name": "다른죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A10_3",
+   "gloss": "x 는 제10조의2제6호의 죄와 다른 죄"
+  },
+  {
+   "name": "경합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A10_3",
+   "gloss": "a 와 b 는 경합범 관계"
+  },
+  {
+   "name": "분리선고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001378.A10_3",
+   "gloss": "사건 e 에서 벌금형 f 를 죄 c 별로 분리하여 선고함"
+  },
+  {
+   "name": "결원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A11.P2",
+   "gloss": "x 는 위원 중 결원이 생긴 자리"
+  },
+  {
+   "name": "보궐위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A11.P2",
+   "gloss": "x 는 보궐위원"
+  },
+  {
+   "name": "전임자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A11.P2",
+   "gloss": "y 는 보궐위원 x 의 전임자"
+  },
+  {
+   "name": "남은기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A11.P2",
+   "gloss": "c 는 전임자 임기의 남은 기간"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L001378.A11.P2",
+   "phrase": "지체 없이",
+   "gloss": "사건 a 로부터 사건 e 까지 지체 없이 이루어짐"
+  },
+  {
+   "name": "연임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A11.P1",
+   "gloss": "x 는 위원 임기의 연임"
+  },
+  {
+   "name": "지급받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A13",
+   "gloss": "x 가 대상 c 를 지급받을 수 있다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "품위유지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A14.P1",
+   "gloss": "x 가 위원으로서의 품위를 유지하는 행위"
+  },
+  {
+   "name": "성실수행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A14.P1",
+   "gloss": "x 가 직무를 성실히 수행하는 행위"
+  },
+  {
+   "name": "직위남용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A14.P1",
+   "gloss": "x 가 그 직위를 남용하는 행위"
+  },
+  {
+   "name": "이권운동",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A14.P1",
+   "gloss": "e 가 x 가 국가·지방자치단체 등 공공단체·정부투자기업체·금융기관 등에 대하여 청탁이나 그 밖의 이권운동을 하는 행위"
+  },
+  {
+   "name": "품위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A14.P1",
+   "gloss": "위원으로서의 품위"
+  },
+  {
+   "name": "공공단체등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A14.P1",
+   "gloss": "국가·지방자치단체 등 공공단체·정부투자기업체·금융기관 등"
+  },
+  {
+   "name": "벌칙적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A14.P2",
+   "gloss": "e 가 x 에 대하여 「형법」 및 그 밖의 법률상 벌칙을 적용하는 행위"
+  },
+  {
+   "name": "형법벌칙",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001692",
+   "gloss": "「형법」과 그 밖의 법률에서 정한 벌칙"
+  },
+  {
+   "name": "공무원간주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A14.P2",
+   "gloss": "x 를 벌칙 적용상 공무원으로 본다는 간주"
+  },
+  {
+   "name": "사직",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A15",
+   "gloss": "사건 e 는 위원 x 가 사직하는 행위이다"
+  },
+  {
+   "name": "개회식",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A21.P1",
+   "gloss": "x 는 개회식"
+  },
+  {
+   "name": "개회선포",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A21.P2",
+   "gloss": "사건 e 는 의장이 회의를 여는 개회 선포"
+  },
+  {
+   "name": "폐회선포",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A21.P2",
+   "gloss": "사건 e 는 의장이 회의를 끝내는 폐회 선포"
+  },
+  {
+   "name": "산회선포",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A21.P3",
+   "gloss": "사건 e 는 의장이 산회를 선포하는 행위"
+  },
+  {
+   "name": "휴회선포",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A21.P4",
+   "gloss": "사건 e 는 의장이 기간을 정해 휴회를 선포하는 행위"
+  },
+  {
+   "name": "안건의사종료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A21.P3",
+   "gloss": "x 는 회의에 부친 안건의 의사가 끝난 때"
+  },
+  {
+   "name": "집회기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A21.P4",
+   "gloss": "x 는 집회기간 중의 기간"
+  },
+  {
+   "name": "공개",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A23",
+   "gloss": "회의 x 를 공개하는 행위 e"
+  },
+  {
+   "name": "국가안전보장사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "국가안전보장이나 그 밖의 사유로 필요하다고 인정하는 경우",
+   "src": "L001378.A23.P1"
+  },
+  {
+   "name": "공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A23.P2",
+   "gloss": "내용 c 를 공표하는 행위 e"
+  },
+  {
+   "name": "비공개회의내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A23.P2",
+   "gloss": "x 는 공개하지 아니한 회의의 내용"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "회의질서위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A24",
+   "gloss": "x 는 회의 중 법령 또는 의장의 명령을 위반하여 회의장의 질서를 어지럽히는 위원"
+  },
+  {
+   "name": "경고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A24",
+   "gloss": "e 는 의장이 개체 y 에게 경고하는 행위"
+  },
+  {
+   "name": "제지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A24",
+   "gloss": "e 는 의장이 개체 y 를 제지하는 행위"
+  },
+  {
+   "name": "발언금지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A24",
+   "gloss": "e 는 의장이 위원 y 의 발언을 금지하는 행위"
+  },
+  {
+   "name": "퇴장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A24",
+   "gloss": "e 는 의장이 위원 y 를 회의장에서 퇴장시키는 행위"
+  },
+  {
+   "name": "조치불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A24",
+   "gloss": "y 가 의장의 경고 또는 제지 조치를 따르지 아니함을 x 가 행위한 사실"
+  },
+  {
+   "name": "회의록작성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P1",
+   "gloss": "x 가 회의록을 작성한다 (사건 e 는 아님; 목적어 회의록은 개체 i)"
+  },
+  {
+   "name": "회의록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P1",
+   "gloss": "i 는 회의록이다"
+  },
+  {
+   "name": "기재사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A27.P1",
+   "gloss": "c 는 회의록에 적어야 할 사항 항목이다 (x 회의록 내)"
+  },
+  {
+   "name": "개의중지산회일시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P1.I1",
+   "gloss": "c 는 개의, 회의 중지 및 산회의 일시 항목이다"
+  },
+  {
+   "name": "의사일정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P1.I2",
+   "gloss": "c 는 의사 일정 항목이다"
+  },
+  {
+   "name": "출석위원수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P1.I3",
+   "gloss": "c 는 출석위원의 수 항목이다"
+  },
+  {
+   "name": "안건내용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P1.I4",
+   "gloss": "c 는 회의의 안건과 그 내용 항목이다"
+  },
+  {
+   "name": "표결수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P1.I5",
+   "gloss": "c 는 표결 수 항목이다"
+  },
+  {
+   "name": "의장필요인정사항",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A27.P1.I6",
+   "phrase": "의장이 필요하다고 인정하는 사항",
+   "gloss": "c 는 그 밖에 의장이 필요하다고 인정하는 사항이다"
+  },
+  {
+   "name": "배부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P2",
+   "gloss": "사건 e 는 회의록을 배부하는 행위이다"
+  },
+  {
+   "name": "반포",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P2",
+   "gloss": "사건 e 는 회의록을 반포하는 행위이다"
+  },
+  {
+   "name": "일반인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A27.P2",
+   "gloss": "x 는 일반인이다"
+  },
+  {
+   "name": "통일촉진기금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A30",
+   "gloss": "x 는 조국의 민주적 평화통일을 추진하기 위한 통일촉진기금"
+  },
+  {
+   "name": "설치운용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A30.P1",
+   "gloss": "사건 e 에서 행위자가 기금 c 를 따로 설치ㆍ운용함"
+  },
+  {
+   "name": "지역회의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A29.P1",
+   "gloss": "x 는 통일자문회의가 둘 수 있는 지역회의"
+  },
+  {
+   "name": "지역협의회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A29.P1",
+   "gloss": "x 는 통일자문회의가 둘 수 있는 지역협의회"
+  },
+  {
+   "name": "지역출신",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A29.P1",
+   "gloss": "y 는 지역 x 출신이다"
+  },
+  {
+   "name": "업무수행불가",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부득이한 사유로 업무를 수행할 수 없을 때",
+   "src": "L001378.A29.P2",
+   "gloss": "x 가 부득이한 사유로 업무를 수행할 수 없다"
+  },
+  {
+   "name": "부의장부재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A29.P2",
+   "gloss": "x 지역 출신의 부의장이 없다"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지역회의 회의 결과의 종합, 지역회의의 조직·운영, 그 밖에 지역회의에 관하여 필요한 사항",
+   "src": "L001378.A29.P3",
+   "gloss": "x 는 대통령령으로 정하는 사항"
+  },
+  {
+   "name": "상임위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A18",
+   "gloss": "x 는 민주평화통일자문회의의 상임위원회"
+  },
+  {
+   "name": "분과위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A18",
+   "gloss": "x 는 상임위원회에 둘 수 있는 분과위원회"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A18",
+   "gloss": "사건 e 로 개체 y 를 둠"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A18",
+   "gloss": "사건 e 로 개체 y 로 구성함"
+  },
+  {
+   "name": "상임위원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A18",
+   "gloss": "x 는 상임위원"
+  },
+  {
+   "name": "개회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A18",
+   "gloss": "e 는 상임위원회의 개회 사건"
+  },
+  {
+   "name": "주기1년1회이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A18",
+   "gloss": "e 는 1년에 한 번 이상 반복되는 사건 (빈도 조건)"
+  },
+  {
+   "name": "300명이상500명이하",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A18",
+   "gloss": "x 는 300명 이상 500명 이하의 인원수"
+  },
+  {
+   "name": "대통령령정바에따름",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001378.A18",
+   "instrument": "대통령령",
+   "what": "분과위원회 설치의 바에 관한 사항"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A31.P1",
+   "gloss": "c 는 의장 x 가 기관 y 에 요청하는 협조"
+  },
+  {
+   "name": "파견요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A31.P1",
+   "gloss": "c 는 소속 공무원의 파견을 요청하는 것"
+  },
+  {
+   "name": "범죄경력조회요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A31.P2",
+   "gloss": "c 는 위촉 대상자 y 에 대해 관계 기관장에게 범죄경력조회를 요청하는 것"
+  },
+  {
+   "name": "본인동의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A31.P2",
+   "gloss": "x 는 본인의 동의를 받은 상태"
+  },
+  {
+   "name": "결격확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A31.P2",
+   "gloss": "y 가 제10조의2 결격사유에 해당하는지 확인하기 위한 것"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001378.A31.P3",
+   "phrase": "특별한 사유"
+  },
+  {
+   "name": "요청에따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A31.P3",
+   "gloss": "x 가 요청 e 에 따르는 것"
+  },
+  {
+   "name": "위원후보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A31.P2",
+   "gloss": "x 는 위원으로 위촉하려는 사람 또는 위촉된 위원"
+  },
+  {
+   "name": "위촉됨",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A4",
+   "gloss": "x 는 통일자문회의의 위원으로 위촉된 인사이다"
+  },
+  {
+   "name": "등록",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A4",
+   "gloss": "사건 e 에서 x 가 상대방에게 등록한다"
+  },
+  {
+   "name": "사무처등록",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A4",
+   "gloss": "x 는 통일자문회의의 사무처이다"
+  },
+  {
+   "name": "행정기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001378.A4",
+   "gloss": "x 는 사무처의 업무를 대행하는 행정기관이다"
+  },
+  {
+   "name": "업무대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001378.A4",
+   "gloss": "x 가 y 의 업무를 대행한다"
+  },
+  {
+   "name": "등록위임",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001378.A4",
+   "instrument": "대통령령",
+   "what": "의장이 사무처 업무를 대행하는 행정기관에 등록하게 하는 방법"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "⊤",
+   "act": "∃ p. 사무처(p) ∧ 대상(e,p)",
+   "tgt": "사무처",
+   "tgt_class": "body",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "사무처를 둠(설치)",
+   "id": "A9.N1",
+   "src": "L001378.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "사무처장",
+   "tgt_class": "person",
+   "obj": "사무처",
+   "obj_class": "body",
+   "id": "A9.N2",
+   "src": "L001378.A9.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사무처장(x)",
+   "cond": "의장(y) ∧ 명(y,x)",
+   "act": "∃ e. 총괄(e) ∧ 행위자(e,x) ∧ 대상(e,통일자문회의사무)",
+   "tgt": "통일자문회의 사무",
+   "tgt_class": "act",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "id": "A9.N3",
+   "src": "L001378.A9.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사무처장(x)",
+   "cond": "사무처소속공무원(y) ∧ 지휘(x,y)",
+   "act": "⊤",
+   "tgt": "소속 공무원",
+   "tgt_class": "person",
+   "obj": "사무처",
+   "obj_class": "body",
+   "id": "A9.N4",
+   "src": "L001378.A9.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "의장(x)",
+   "cond": "필요(x) ∧ 기관소속공무원(y) ∧ 다른기관(y)",
+   "act": "∃ e. 겸직허용(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,사무처소속공무원직)",
+   "tgt": "사무처 소속 공무원의 직",
+   "tgt_class": "right",
+   "obj": "사무처",
+   "obj_class": "body",
+   "note": "방법은 대통령령에 위임(겸직)",
+   "id": "A9.N5",
+   "src": "L001378.A9.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "의장(x)",
+   "cond": "필요(x)",
+   "act": "∃ e. 대행(e) ∧ 행위자(e,x) ∧ 대상(e,통일자문회의사무일부) ∧ 상대방(e,다른행정기관) ∨ ∃ e2. 위탁(e2) ∧ 행위자(e2,x) ∧ 대상(e2,통일자문회의사무일부)",
+   "tgt": "통일자문회의 사무 일부",
+   "tgt_class": "act",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "id": "A9.N6",
+   "src": "L001378.A9.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "의장(x)",
+   "cond": "회의(m) ∧ 통일자문회의(m)",
+   "act": "∃ e. 소집(e) ∧ 행위자(e,x) ∧ 대상(e,m)",
+   "tgt": "회의",
+   "tgt_class": "proceeding",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "2년에 한 번 소집하는 것은 주기 규정; 소집 주체는 의장",
+   "id": "A20.N1",
+   "src": "L001378.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "의장(x)",
+   "cond": "회의(m) ∧ 통일자문회의(m) ∧ (인정(x,m) ∨ ∃ y. 재적위원(y) ∧ 요구(y,m))",
+   "act": "∃ e. 소집(e) ∧ 행위자(e,x) ∧ 대상(e,m)",
+   "tgt": "회의",
+   "tgt_class": "proceeding",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "의장 필요 인정 또는 재적위원 3분의 1 이상 요구 시 추가 소집; 3분의 1 수량은 원문 힌트 기준",
+   "id": "A20.N2",
+   "src": "L001378.A20.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "n"
+   ],
+   "subject": "의장(x)",
+   "cond": "집회(n) ∧ 집회일(d,n) ∧ 일시장소(c) ∧ 제목(t)",
+   "act": "∃ e. 공고(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 집회일사일전(a,d)",
+   "tgt": "집회의 일시·장소 및 의안의 제목",
+   "tgt_class": "record",
+   "obj": "집회",
+   "obj_class": "proceeding",
+   "note": "늦어도 집회일 5일 전 정하여 공고; 정하는 행위와 공고 행위를 하나의 의무로 묶음",
+   "id": "A20.N3",
+   "src": "L001378.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "대통령(x)",
+   "cond": "∃ z. 위임된위촉절차(z)",
+   "act": "∃ e. 위촉(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,y) ∧ 내용(e,y) ∧ (지방의회의원(y) ∨ 지도급인사(y) ∨ 정당대표(y) ∨ 사회단체대표(y) ∨ 통일기여(y))",
+   "tgt": "인사",
+   "tgt_class": "person",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "위촉 대상 인사는 각 호 중 하나에 해당. 제3호 정당대표 추천 및 국회의원 추천 관계는 추천(·) 관계를 생략. 위촉의 방법은 대통령령 위임",
+   "id": "A10.N1",
+   "src": "L001378.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "운영사항(e)",
+   "act": "∃ u. 운영위원회(u) ∧ 행위자(e,x) ∧ 대상(e,u)",
+   "tgt": "운영위원회",
+   "tgt_class": "body",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A19.N1",
+   "src": "L001378.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "운영위원회(x)",
+   "cond": "⊤",
+   "act": "∀ y. 운영위원(y) → 구성원(y,x)",
+   "tgt": "운영위원",
+   "tgt_class": "body",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "note": "의장이 임명하는 50명 이내라는 수량·임명 절차는 원문 그대로 조건에 두지 않음",
+   "id": "A19.N2",
+   "src": "L001378.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "수석부의장(x)",
+   "cond": "운영위원회(y)",
+   "act": "위원장(x,y)",
+   "tgt": "위원장",
+   "tgt_class": "body",
+   "obj": "운영위원회",
+   "obj_class": "body",
+   "id": "A19.N3",
+   "src": "L001378.A19.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "위원(x)",
+   "cond": "위원(x) ∧ (결격사유해당(x,e) ∨ 지방의회의원상실(x))",
+   "act": "퇴직(x)",
+   "tgt": "위원의 직",
+   "tgt_class": "body",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "삭제된 제2호는 제외; 퇴직은 당연 효과",
+   "id": "A16.N1",
+   "src": "L001378.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "g"
+   ],
+   "subject": "대통령(x)",
+   "cond": "위원(y) ∧ (불성실(y) ∨ 품위손상행위(y) ∨ 교체필요(y))",
+   "act": "∃ e g. 위촉해제(e,y) ∧ 행위자(e,x) ∧ 운영위원회의결(g) ∧ 대상(g,e)",
+   "tgt": "위촉",
+   "tgt_class": "right",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "대통령 권한 행사; 운영위원회 의결을 거쳐야 함",
+   "id": "A16.N2",
+   "src": "L001378.A16.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "의장(x)",
+   "cond": "사유(i) ∧ 사유판단(x,i,k) ∧ 개의곤란(k,i) ∧ 통일자문회의(k)",
+   "act": "∃ e. 원격회의(e,k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "원격영상회의",
+   "tgt_class": "proceeding",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "개의 방식 허용; 원격영상회의 정의는 위원이 복수 장소에서 동영상·음성 동시 송수신하며 출석하는 회의",
+   "id": "A22_2.N1",
+   "src": "L001378.A22_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "m",
+    "e",
+    "a"
+   ],
+   "subject": "위원(x)",
+   "cond": "의제범위(m) ∧ ∃ e. 허가(e) ∧ 행위자(e,의장) ∧ 상대방(e,x) ∧ 대상(e,m)",
+   "act": "∃ c. 회의장(c) ∧ 발언(a,x) ∧ 대상(a,c) ∧ 자유롭게(a)",
+   "tgt": "발언",
+   "tgt_class": "act",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "허가 사건과 발언 행위의 결속은 허가받은 범위 내 발언으로 해석",
+   "id": "A25.N1",
+   "src": "L001378.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "p"
+   ],
+   "subject": "의장(x)",
+   "cond": "⊤",
+   "act": "∃ e p. 방청권발행(e) ∧ 행위자(e,x) ∧ 대상(e,p) ∧ 방청권(p)",
+   "tgt": "방청권",
+   "tgt_class": "record",
+   "obj": "방청",
+   "obj_class": "proceeding",
+   "id": "A28.N1",
+   "src": "L001378.A28.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "의장(x)",
+   "act": "∃ e. 허가받음(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "회의장 녹음 등",
+   "tgt_class": "act",
+   "obj": "회의장 녹음 등",
+   "obj_class": "act",
+   "id": "A28.N2",
+   "src": "L001378.A28.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "의장(x)",
+   "cond": "방해방청인(y)",
+   "act": "∃ e. 퇴장명령(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "방청인 퇴장",
+   "tgt_class": "person",
+   "obj": "방청",
+   "obj_class": "proceeding",
+   "id": "A28.N3",
+   "src": "L001378.A28.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "m"
+   ],
+   "subject": "회의(m)",
+   "cond": "∃ s. 재적위원(s) ∧ 과반수(s,재적위원)",
+   "act": "∃ e. 개의(e,m)",
+   "tgt": "회의",
+   "tgt_class": "proceeding",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "id": "A22.N1",
+   "src": "L001378.A22"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "m",
+    "d"
+   ],
+   "subject": "회의(m)",
+   "cond": "∃ s. 출석위원(s,m) ∧ 과반수(s,출석위원) ∧ 안건(d)",
+   "act": "∃ e. 의결(e,m) ∧ 대상(e,d)",
+   "tgt": "안건",
+   "tgt_class": "proceeding",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "id": "A22.N2",
+   "src": "L001378.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "의장(x)",
+   "cond": "안건(y) ∧ 필요인정(x,y)",
+   "act": "∃ e. 표결부(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "안건",
+   "tgt_class": "proceeding",
+   "obj": "안건",
+   "obj_class": "proceeding",
+   "note": "의장 직위는 vocab 에 있는 것으로 간주; 필요인정은 불확정 개념(open texture)",
+   "id": "A26.N1",
+   "src": "L001378.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "민주평화통일자문회의(x)",
+   "cond": "⊤",
+   "act": "∃ c. 건의(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 평화통일정책(c)",
+   "tgt": "정책 건의",
+   "tgt_class": "act",
+   "obj": "민주평화통일자문회의",
+   "obj_class": "body",
+   "note": "‘대통령’ 은 상대방 역할로 처리해야 하나, 위 식에 대통령(y) 결속이 빠짐; 대통령의 자문응답은 N1 에 병합된 별도 기능으로 원문상 분리되지 않음",
+   "id": "A2.N1",
+   "src": "L001378.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "⊤",
+   "act": "∃ e. 구성(e) ∧ 행위자(e,x) ∧ 내용(e,자문위원) ∧ 구성원(자문위원,x)",
+   "tgt": "자문위원",
+   "tgt_class": "body",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "구성 원칙 선언; 인원 7천명 이상은 자문위원 수 하한 (measure 아님, 개수 조건으로 act 에 포함하지 않음)",
+   "id": "A3.N1",
+   "src": "L001378.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "사무처장(x)",
+   "cond": "집회(e)",
+   "act": "∃ c. 의석(c) ∧ 의석배정(x,e,c)",
+   "tgt": "위원의 의석",
+   "tgt_class": "record",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "집회마다 사무처장이 정하는 선언적 배정 규정; 의무·권한 여부는 원문상 불명확",
+   "id": "A5.N1",
+   "src": "L001378.A5"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "통일자문회의의장(x)",
+   "cond": "위원(y) ∧ 부의장(y,x) ∧ 여성(y)",
+   "act": "노력의무(x,y)",
+   "tgt": "여성 부의장",
+   "tgt_class": "body",
+   "obj": "부의장",
+   "obj_class": "body",
+   "note": "부의장 총수의 4분의 1 이상 여성 비율을 노력목표로 함; 25명 이내 수량 제한은 조건으로 미표현",
+   "id": "A6.N2",
+   "src": "L001378.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "통일자문회의의장(x)",
+   "cond": "부의장(y,x)",
+   "act": "∃ e. 지명 (e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 수석부의장(y,x)",
+   "tgt": "수석부의장",
+   "tgt_class": "body",
+   "obj": "부의장",
+   "obj_class": "body",
+   "id": "A6.N3",
+   "src": "L001378.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "부의장(x)",
+   "cond": "⊤",
+   "act": "기간(x) ∧ 임기(x)",
+   "tgt": "부의장의 임기",
+   "tgt_class": "right",
+   "obj": "부의장의 임기",
+   "obj_class": "right",
+   "exempt": "궐위(x) ∧ 임명됨(x)",
+   "note": "단서: 궐위되어 임명된 후임 부의장의 임기는 전임자 임기의 남은 기간",
+   "id": "A7.N1",
+   "src": "L001378.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "의장(x)",
+   "cond": "회의(e)",
+   "act": "주재(x,e)",
+   "tgt": "회의",
+   "tgt_class": "proceeding",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "id": "A8.N1",
+   "src": "L001378.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "의장(x)",
+   "cond": "⊤",
+   "act": "총괄(x,e) ∧ 대표(x,e)",
+   "tgt": "사무",
+   "tgt_class": "record",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "id": "A8.N2",
+   "src": "L001378.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "의장(x)",
+   "cond": "회의(e)",
+   "act": "경호권행사(x,e)",
+   "tgt": "회의 질서",
+   "tgt_class": "act",
+   "obj": "회의",
+   "obj_class": "proceeding",
+   "id": "A8.N3",
+   "src": "L001378.A8.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "의장(x)",
+   "cond": "수석부의장(y) ∧ 직무(e)",
+   "act": "직무대행허용(x,y,e)",
+   "tgt": "의장의 직무",
+   "tgt_class": "act",
+   "obj": "의장의 직무",
+   "obj_class": "act",
+   "id": "A8.N4",
+   "src": "L001378.A8.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "부의장(y)",
+   "cond": "수석부의장(z) ∧ 부득이불가(z,e) ∧ 지명(x,y,e)",
+   "act": "직무(e)",
+   "tgt": "의장의 직무",
+   "tgt_class": "act",
+   "obj": "의장의 직무",
+   "obj_class": "act",
+   "note": "의장이 지명한 부의장이 직무를 대행한다는 대행 효과",
+   "id": "A8.N5",
+   "src": "L001378.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "f",
+    "c",
+    "d"
+   ],
+   "subject": "법원(x)",
+   "cond": "벌금형(f) ∧ 제10조의2제6호죄(c) ∧ 다른죄(d) ∧ 경합(c,d) ∧ 선고(x,f)",
+   "act": "∃ e. 분리선고(e,f,c) ∧ 행위자(e,x) ∧ 대상(e,f)",
+   "tgt": "벌금형",
+   "tgt_class": "measure",
+   "obj": "벌금형",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "「형법」 제38조 적용 배제 — 경합범 가중 대신 분리 선고; 주체 법원은 암묵 결속",
+   "id": "A10_3.N1",
+   "src": "L001378.A10_3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 임기(c,x) ∧ 기간(c) ∧ 연임(x)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "임기 2년은 위촉일부터 기산; 연임은 허용 권한",
+   "id": "A11.N1",
+   "src": "L001378.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "대통령(x)",
+   "cond": "위원(i) ∧ 결원(i) ∧ 인지(a) ∧ 행위자(a,x) ∧ 대상(a,i)",
+   "act": "∃ e y. 위촉(e,y) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 보궐위원(y) ∧ 지체없이(a,e)",
+   "exempt": "⊥",
+   "tgt": "보궐위원",
+   "tgt_class": "person",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "제10조 위촉 절차 참조; 단서 보궐위원 임기 남은기간은 별도 규정",
+   "id": "A11.N2",
+   "src": "L001378.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "품위유지(x)",
+   "tgt": "품위",
+   "tgt_class": "right",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "위원으로서의 품위를 유지하고 — 선언적 의무 문구",
+   "id": "A14.N1",
+   "src": "L001378.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "성실수행(x)",
+   "tgt": "직무",
+   "tgt_class": "act",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "직무를 성실히 수행하며 — 병렬 절",
+   "id": "A14.N2",
+   "src": "L001378.A14.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "위원(x)",
+   "cond": "⊤",
+   "act": "∃ e. 이권운동(e,x) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 공공단체등(y)",
+   "tgt": "공공단체등",
+   "tgt_class": "body",
+   "obj": "위원",
+   "obj_class": "body",
+   "exempt": "⊥",
+   "note": "직위를 남용하여 청탁이나 그 밖의 이권운동을 하는 것 금지; 직위남용(x) 조건은 원문상 병렬 절의 수식으로 두어 cond 에 포함하지 않음",
+   "id": "A14.N3",
+   "src": "L001378.A14.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "위원(x)",
+   "cond": "∃ y. 의장(y) ∧ 허가(e,y)",
+   "act": "∃ e. 사직(e) ∧ 행위자(e,x)",
+   "tgt": "사직",
+   "tgt_class": "act",
+   "obj": "위원",
+   "obj_class": "body",
+   "note": "허가는 의장이 행하는 선행 사건이며, 허가 사건 e 와 사직 사건을 구분해 적었다. 허가 사건의 대상 결속은 원문에 명시되지 않음",
+   "id": "A15.N1",
+   "src": "L001378.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "집회일(d)",
+   "act": "∃ e. 개회식(e) ∧ 행위자(e,x) ∧ 대상(e,d)",
+   "tgt": "개회식",
+   "tgt_class": "act",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "개회식 실시 선언",
+   "id": "A21.N1",
+   "src": "L001378.A21.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "의장(y) ∧ 행위자(y,x)",
+   "act": "∃ e. 개회선포(e) ∧ 행위자(e,y) ∧ 대상(e,i)",
+   "tgt": "회의 시작",
+   "tgt_class": "act",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "회의는 의장의 개회 선포로 시작됨",
+   "id": "A21.N2",
+   "src": "L001378.A21.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "의장(y) ∧ 행위자(y,x)",
+   "act": "∃ e. 폐회선포(e) ∧ 행위자(e,y) ∧ 대상(e,i)",
+   "tgt": "회의 종료",
+   "tgt_class": "act",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "회의는 의장의 폐회 선포로 끝남",
+   "id": "A21.N3",
+   "src": "L001378.A21.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "a"
+   ],
+   "subject": "의장(y)",
+   "cond": "안건의사종료(a)",
+   "act": "∃ e. 산회선포(e) ∧ 행위자(e,y) ∧ 대상(e,a)",
+   "tgt": "산회",
+   "tgt_class": "act",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "안건 의사 종료 시 의장이 산회 선포",
+   "id": "A21.N4",
+   "src": "L001378.A21.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "d",
+    "p"
+   ],
+   "subject": "의장(y)",
+   "cond": "집회기간(d)",
+   "act": "∃ e p. 휴회선포(e) ∧ 행위자(e,y) ∧ 대상(e,p) ∧ 기간(p)",
+   "tgt": "휴회",
+   "tgt_class": "act",
+   "obj": "통일자문회의",
+   "obj_class": "body",
+   "note": "의장은 집회기간 중 기간을 정하여 휴회를 선포할 수 있음",
+   "id": "A21.N5",
+   "src": "L001378.A21.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "m"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "회의(m) ∧ 행위자(x,m)",
+   "act": "공개(e,m)",
+   "tgt": "회의",
+   "tgt_class": "proceeding",
+   "obj": "회의",
+   "obj_class": "proceeding",
+   "exempt": "∃ c. 의장(c) ∧ 국가안전보장사유(c,m)",
+   "note": "공개 의무의 주체를 통일자문회의로 두고, 예외는 의장이 필요하다고 인정하는 경우",
+   "id": "A23.N1",
+   "src": "L001378.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "비공개회의내용(c)",
+   "act": "¬ ∃ e. 공표(e,c)",
+   "tgt": "회의 내용",
+   "tgt_class": "record",
+   "obj": "회의 내용",
+   "obj_class": "record",
+   "note": "공표 금지의 수범자는 조문상 특정되지 않아 통일자문회의로 두었음",
+   "id": "A23.N2",
+   "src": "L001378.A23.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "의장(x)",
+   "cond": "위원(y) ∧ 회의질서위반(y)",
+   "act": "∃ e. 경고(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,a) ∨ 제지(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "회의 질서",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "경고와 제지는 선택 사이의 가능(permission); 두 행위가 같은 e 로 묶이지 않도록 선언 분리 필요",
+   "id": "A24.N1",
+   "src": "L001378.A24"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "의장(x)",
+   "cond": "위원(y) ∧ 회의질서위반(y) ∧ ¬ 조치따름(y)",
+   "act": "∃ e. 발언금지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∨ 퇴장(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "발언",
+   "tgt_class": "act",
+   "obj": "회의 질서",
+   "obj_class": "act",
+   "note": "조치따름 술어는 조치불이행의 부정으로 처리; 조치 대상 조치불이행(y,x) 은 어휘에 선언되었으므로 cond 에서 ¬ 조치불이행 으로 바꿔 쓸 것을 권장",
+   "id": "A24.N2",
+   "src": "L001378.A24"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "회의록(i) ∧ 회의록작성(x,i)",
+   "act": "기재사항(c,i) ∧ 개의중지산회일시(c)",
+   "tgt": "개의, 회의 중지 및 산회의 일시",
+   "tgt_class": "record",
+   "obj": "회의록",
+   "obj_class": "record",
+   "id": "A27.N1",
+   "src": "L001378.A27.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "회의록(i) ∧ 회의록작성(x,i)",
+   "act": "기재사항(c,i) ∧ 의사일정(c)",
+   "tgt": "의사 일정",
+   "tgt_class": "record",
+   "obj": "회의록",
+   "obj_class": "record",
+   "id": "A27.N2",
+   "src": "L001378.A27.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "회의록(i) ∧ 회의록작성(x,i)",
+   "act": "기재사항(c,i) ∧ 출석위원수(c)",
+   "tgt": "출석위원의 수",
+   "tgt_class": "record",
+   "obj": "회의록",
+   "obj_class": "record",
+   "id": "A27.N3",
+   "src": "L001378.A27.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "회의록(i) ∧ 회의록작성(x,i)",
+   "act": "기재사항(c,i) ∧ 안건내용(c)",
+   "tgt": "회의의 안건과 그 내용",
+   "tgt_class": "record",
+   "obj": "회의록",
+   "obj_class": "record",
+   "id": "A27.N4",
+   "src": "L001378.A27.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "회의록(i) ∧ 회의록작성(x,i)",
+   "act": "기재사항(c,i) ∧ 표결수(c)",
+   "tgt": "표결 수",
+   "tgt_class": "record",
+   "obj": "회의록",
+   "obj_class": "record",
+   "id": "A27.N5",
+   "src": "L001378.A27.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "회의록(i) ∧ 회의록작성(x,i)",
+   "act": "기재사항(c,i) ∧ 의장필요인정사항(c)",
+   "tgt": "그 밖에 의장이 필요하다고 인정하는 사항",
+   "tgt_class": "record",
+   "obj": "회의록",
+   "obj_class": "record",
+   "id": "A27.N6",
+   "src": "L001378.A27.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "e"
+   ],
+   "subject": "회의록(i)",
+   "cond": "회의록(i)",
+   "act": "∃ e. 배부(e) ∧ 대상(e,i) ∧ (∃ y. (위원(y) ∨ 일반인(y)) ∧ 상대방(e,y)) ∨ ∃ e. 반포(e) ∧ 대상(e,i)",
+   "tgt": "회의록",
+   "tgt_class": "record",
+   "obj": "회의록",
+   "obj_class": "record",
+   "note": "배부 또는 반포 중 하나를 할 수 있음; 주체는 원문상 명시되지 않아 회의록 자체로 둠 (주체 불명확)",
+   "id": "A27.N7",
+   "src": "L001378.A27.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "통일촉진기금(c)",
+   "act": "∃ e. 설치운용(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "통일촉진기금",
+   "tgt_class": "record",
+   "obj": "통일촉진기금",
+   "obj_class": "record",
+   "id": "A30.N1",
+   "src": "L001378.A30.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "⊤",
+   "act": "∃ e. 둠(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 지역회의(y)",
+   "tgt": "지역회의",
+   "tgt_class": "body",
+   "obj": "지역회의",
+   "obj_class": "body",
+   "note": "병렬 1/2; 특별시·광역시 등 지역 단위별 구성",
+   "id": "A29.N1",
+   "src": "L001378.A29.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "통일자문회의(x)",
+   "cond": "⊤",
+   "act": "∃ e. 둠(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 지역협의회(y)",
+   "tgt": "지역협의회",
+   "tgt_class": "body",
+   "obj": "지역협의회",
+   "obj_class": "body",
+   "note": "병렬 2/2; 시·군·구 및 해외 지역별",
+   "id": "A29.N2",
+   "src": "L001378.A29.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "m",
+    "z"
+   ],
+   "subject": "⊤",
+   "cond": "지역회의(i) ∧ 지역출신(x,i) ∧ 소집(m,i) ∧ 의장(m)",
+   "act": "∃ e. 주재(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "exempt": "∃ z. 부의장부재(z) ∨ 업무수행불가(z)",
+   "tgt": "지역회의의 회의",
+   "tgt_class": "proceeding",
+   "obj": "지역회의",
+   "obj_class": "body",
+   "note": "단서 조문: 부의장 부재 또는 업무수행 불가 시 의장이 지명하는 위원이 주재; 지명 주체·대상은 별도 규범 필요",
+   "id": "A29.N3",
+   "src": "L001378.A29.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "∃ j. 사항(j) ∧ 처리대상(j,c)",
+   "act": "상임위원회(c) ∧ (∃ e. 설치(e) ∧ 행위자(e,c))",
+   "tgt": "상임위원회",
+   "tgt_class": "body",
+   "obj": "상임위원회",
+   "obj_class": "body",
+   "note": "통일자문회의 회의에서 위임받은 사항과 의장이 명한 사항을 처리하기 위한 목적 조건",
+   "id": "A18.N1",
+   "src": "L001378.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "상임위원회(c)",
+   "cond": "⊤",
+   "act": "∃ n. 300명이상500명이하(n) ∧ 구성(c,n)",
+   "tgt": "상임위원",
+   "tgt_class": "body",
+   "obj": "상임위원회",
+   "obj_class": "body",
+   "id": "A18.N2",
+   "src": "L001378.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "부의장(x)",
+   "cond": "상임위원회(c)",
+   "act": "상임위원(x) ∧ (∃ s. 수석부의장(s) ∧ 위원장(s,c))",
+   "tgt": "상임위원회 위원장",
+   "tgt_class": "body",
+   "obj": "상임위원회",
+   "obj_class": "body",
+   "id": "A18.N3",
+   "src": "L001378.A18.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "상임위원회(c)",
+   "cond": "⊤",
+   "act": "∃ e. 개회(e) ∧ 행위자(e,c) ∧ ∃ f. 주기1년1회이상(f) ∧ 행위자(f,c)",
+   "tgt": "개회",
+   "tgt_class": "act",
+   "obj": "상임위원회",
+   "obj_class": "body",
+   "id": "A18.N4",
+   "src": "L001378.A18.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "c"
+   ],
+   "subject": "상임위원회(c)",
+   "cond": "대통령령정바에따름(c)",
+   "act": "∃ d. 분과위원회(d) ∧ 설치(c,d)",
+   "tgt": "분과위원회",
+   "tgt_class": "body",
+   "obj": "상임위원회",
+   "obj_class": "body",
+   "id": "A18.N5",
+   "src": "L001378.A18.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "의장(x)",
+   "cond": "필요인정(x)",
+   "act": "∃ e c. 협조요청(c) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "협조",
+   "obj_class": "act",
+   "note": "요청 대상 기관 y 는 '다른 국가기관 및 지방자치단체의 장'으로 조문에 명시됨",
+   "id": "A31.N1",
+   "src": "L001378.A31.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "사무처장(x)",
+   "cond": "∃ y. 위원후보(y) ∧ 결격확인(x,y) ∧ 본인동의(y)",
+   "act": "∃ e c. 범죄경력조회요청(c,y) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "범죄경력조회",
+   "tgt_class": "record",
+   "obj": "범죄경력조회",
+   "obj_class": "record",
+   "note": "위촉 대상자 또는 위촉된 위원 y 로 한정",
+   "id": "A31.N2",
+   "src": "L001378.A31.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "기관(x)",
+   "cond": "∃ e0. (협조요청(e0) ∨ 범죄경력조회요청(e0)) ∧ 상대방(e0,x) ∧ ¬ ∃ b. 특별사유(b)",
+   "act": "∃ e. 요청에따름(e,x) ∧ 행위자(e,x)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "요청",
+   "obj_class": "act",
+   "note": "제1항 또는 제2항의 요청을 받은 국가기관 및 지방자치단체의 장; 대상 기관 범위는 '국가기관 및 지방자치단체의 장'",
+   "id": "A31.N3",
+   "src": "L001378.A31.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "a"
+   ],
+   "subject": "위촉됨(x)",
+   "cond": "위촉됨(x)",
+   "act": "∃ e b. 사무처등록(b) ∧ 등록(e,x) ∧ 상대방(e,b) ∧ 지체없이(a,e)",
+   "tgt": "사무처에 등록",
+   "tgt_class": "record",
+   "obj": "위원",
+   "obj_class": "person",
+   "alt": "∃ d. 행정기관(d) ∧ 업무대행(d,사무처등록) ∧ 등록(e,x) ∧ 상대방(e,d)",
+   "note": "단서: 의장은 대통령령으로 정하는 바에 따라 사무처 업무를 대행하는 행정기관에 등록하게 할 수 있음 (대안 이행)",
+   "id": "A4.N1",
+   "src": "L001378.A4"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A22_2.P2",
+   "src": "L001378",
+   "as": "동일회의장출석",
+   "who": "위원(x)",
+   "scope": {
+    "uids": [
+     "L001378.A22_2"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L001378.A14.P2",
+   "src": "L001378",
+   "as": "공무원",
+   "who": "위원(x)",
+   "scope": {
+    "uids": [
+     "L001692"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

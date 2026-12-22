@@ -1,0 +1,1644 @@
+{
+ "law": "L001027",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "성년",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A4",
+   "gloss": "x 는 19세에 이른 성년자"
+  },
+  {
+   "name": "미성년자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 미성년자"
+  },
+  {
+   "name": "피성년후견인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A10",
+   "gloss": "x 는 성년후견개시의 심판을 받은 사람"
+  },
+  {
+   "name": "피한정후견인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A13",
+   "gloss": "x 는 한정후견개시의 심판을 받은 사람"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피후견인 y 의 후견인"
+  },
+  {
+   "name": "성년후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A929",
+   "gloss": "x 는 피성년후견인 y 의 성년후견인"
+  },
+  {
+   "name": "한정후견인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A959_2",
+   "gloss": "x 는 피한정후견인 y 의 한정후견인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "소장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 y 의 소장"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "신청하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12.P1",
+   "gloss": "x 가 기관 y 에게 신청을 한다"
+  },
+  {
+   "name": "인감증명신청자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A12.P1",
+   "gloss": "x 는 인감증명서를 발급받으려 하는 본인 또는 그 대리인"
+  },
+  {
+   "name": "인감증명서발급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12.P2",
+   "gloss": "x 가 인감증명서 i 를 발급한다"
+  },
+  {
+   "name": "인감증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A12.P1",
+   "gloss": "x 는 인감증명서"
+  },
+  {
+   "name": "무인날인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12.P3",
+   "gloss": "x 가 자신의 무인(拇印)을 한다"
+  },
+  {
+   "name": "동의받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12.P1",
+   "gloss": "x 가 y 의 동의를 받는다"
+  },
+  {
+   "name": "인감증명서용도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12.P1",
+   "gloss": "인감증명서 i 의 용도가 사항 y 이다"
+  },
+  {
+   "name": "동의필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A12.P1",
+   "gloss": "x 는 한정후견인의 동의가 필요한 사항"
+  },
+  {
+   "name": "인감증명서발급기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001027.A12.P1",
+   "params": [
+    "x"
+   ],
+   "def": "기관(x) ∧ 특별자치시장(x) ∨ 시장(x) ∨ 군수(x) ∨ 구청장(x) ∨ 읍장(x) ∨ 면장(x) ∨ 동장(x) ∨ 출장소장(x)",
+   "gloss": "제12조 1항에서 '인감증명서발급기관'으로 정의된 기관"
+  },
+  {
+   "name": "발급신청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12.P2",
+   "gloss": "기관 x 가 인감증명서 i 의 발급신청을 받는다"
+  },
+  {
+   "name": "전산정보처리조직",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A12.P2",
+   "gloss": "x 는 전산정보처리조직"
+  },
+  {
+   "name": "이용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12.P2",
+   "gloss": "x 가 수단 y 를 이용한다"
+  },
+  {
+   "name": "대통령령에따라",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "인감증명서 신청 및 발급 절차",
+   "src": "L001027.A12.P1"
+  },
+  {
+   "name": "무인대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A12.P3",
+   "gloss": "x 는 무인(拇印)의 대상"
+  },
+  {
+   "name": "대리인발급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A12.P3",
+   "gloss": "x 가 대리인으로서 인감증명서를 발급받으려 하는 경우"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "법정대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A5",
+   "gloss": "x 는 y 의 법정대리인 (친권자·후견인 등 법률이 정한 대리인)"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "거소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A19",
+   "gloss": "x 는 y 의 거소"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "인감신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P1",
+   "gloss": "x 가 인감을 신고하는 사건"
+  },
+  {
+   "name": "인감증명신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A3.P1",
+   "gloss": "x 가 인감증명을 받으려 함"
+  },
+  {
+   "name": "증명청",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001027.A2",
+   "see": "L001027.A2",
+   "gloss": "x 는 증명청"
+  },
+  {
+   "name": "주소관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P1",
+   "gloss": "x(증명청)가 주소 y 를 관할"
+  },
+  {
+   "name": "행정상관리주소",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L001027.A3.P1",
+   "see": "L001027.A3.P1",
+   "gloss": "x 는 행정상 관리주소"
+  },
+  {
+   "name": "법정대리인동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P1",
+   "gloss": "y 가 x 에게 법정대리인 동의를 줌"
+  },
+  {
+   "name": "한정후견인동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P1",
+   "gloss": "y 가 x 에게 한정후견인 동의를 줌"
+  },
+  {
+   "name": "국내주소없는국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A3.P2",
+   "gloss": "x 는 대한민국 내 거주하지 않고 국내 주소·관리주소가 없는 국민"
+  },
+  {
+   "name": "최종주소관할증명청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P2.I1",
+   "gloss": "x 는 본인의 최종 주소를 관할한 증명청"
+  },
+  {
+   "name": "등록기준지관할증명청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P2.I2",
+   "gloss": "x 는 등록기준지를 관할하는 증명청"
+  },
+  {
+   "name": "외국인등록자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A3.P3",
+   "gloss": "x 는 출입국관리법에 따라 외국인등록을 한 사람"
+  },
+  {
+   "name": "체류지관할증명청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P3",
+   "gloss": "x 는 체류지를 관할하는 증명청"
+  },
+  {
+   "name": "국내거소신고자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A3.P4",
+   "gloss": "x 는 재외동포법 제6조제1항 국내거소신고를 한 외국국적동포"
+  },
+  {
+   "name": "국내거소관할증명청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P4",
+   "gloss": "x 는 국내거소를 관할하는 증명청"
+  },
+  {
+   "name": "국외이주신고대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A3.P5",
+   "gloss": "x 가 주민등록법 제19조제1항 국외이주신고 등 대통령령 사유에 해당"
+  },
+  {
+   "name": "인감신고간주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P5",
+   "gloss": "사건 e 가 인감신고로 간주됨"
+  },
+  {
+   "name": "신고사항기재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P6",
+   "gloss": "인감신고 시 성명·생년월일·주소 등 함께 신고"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001027.A3.P5",
+   "instrument": "대통령령",
+   "what": "국외이주신고 등 인감신고 간주 사유"
+  },
+  {
+   "name": "대통령령신고방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001027.A3.P6",
+   "instrument": "대통령령",
+   "what": "성명·생년월일·주소 등 신고 방식"
+  },
+  {
+   "name": "인감대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A4.P1",
+   "gloss": "x 는 인감대장"
+  },
+  {
+   "name": "신고인감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A4.P1",
+   "gloss": "x 는 신고인감"
+  },
+  {
+   "name": "인감파일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A4.P4",
+   "gloss": "x 는 전산정보처리조직에 수록된 인감파일"
+  },
+  {
+   "name": "전산사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A4.P4",
+   "gloss": "사건 e 는 전산정보처리조직에 의한 제1항 사무의 수행"
+  },
+  {
+   "name": "재신고사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A4.P3",
+   "gloss": "c 는 증명청이 인감대장에 관하여 재신고를 요구할 수 있게 하는 사유 k 에 해당"
+  },
+  {
+   "name": "분실멸실훼손",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A4.P3.I1",
+   "gloss": "사건 k 는 인감대장의 분실ㆍ멸실ㆍ훼손 또는 마멸"
+  },
+  {
+   "name": "판독불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A4.P3.I2",
+   "gloss": "사건 k 는 인감대장의 기록 내용 등을 판독할 수 없는 경우"
+  },
+  {
+   "name": "서식변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A4.P3.I3",
+   "gloss": "사건 k 는 인감대장의 서식을 변경한 경우"
+  },
+  {
+   "name": "운영관리사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001027.A4.P5",
+   "instrument": "대통령령",
+   "what": "전산정보처리조직의 운영 및 관리에 필요한 사항"
+  },
+  {
+   "name": "보증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A428",
+   "gloss": "x 는 주채무 y 의 보증인"
+  },
+  {
+   "name": "증인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A303",
+   "gloss": "x 는 사건 y 의 증인"
+  },
+  {
+   "name": "방문",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A7.P1",
+   "gloss": "x 가 사건 e 로 신고 장소에 방문함 (x 는 신고인)"
+  },
+  {
+   "name": "서면신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A7.P1",
+   "gloss": "사건 e 가 서면으로 한 인감 신고임"
+  },
+  {
+   "name": "신고인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A7.P1",
+   "gloss": "x 가 인감 신고인임"
+  },
+  {
+   "name": "방문불능",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001027.A7.P1",
+   "instrument": "대통령령",
+   "what": "질병·징집·복역 등 방문할 수 없는 사유"
+  },
+  {
+   "name": "보증",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001027.A7.P2",
+   "gloss": "사건 e 에서 성년자 y 가 서면신고서 d 에 보증을 함"
+  },
+  {
+   "name": "서면신고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A7.P2",
+   "gloss": "d 는 서면신고에 쓰이는 신고서"
+  },
+  {
+   "name": "확인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A7.P2",
+   "gloss": "사건 e 에서 증명청 x 가 보증인 인감을 인감대장으로 확인함"
+  },
+  {
+   "name": "보증인인감",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A7.P2",
+   "gloss": "개체 i 는 보증인 y 의 인감"
+  },
+  {
+   "name": "인감신고자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A13",
+   "gloss": "x 는 인감을 신고한 사람"
+  },
+  {
+   "name": "인감변경사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A13",
+   "gloss": "사유 c 로 인하여 신고된 인감을 변경하려는 경우 (성명의 변경, 인장의 분실ㆍ마멸, 그 밖의 사유)"
+  },
+  {
+   "name": "인감변경의사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A13",
+   "gloss": "x 가 신고된 인감을 변경하려는 의사를 가진다"
+  },
+  {
+   "name": "인감대장관리청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A13",
+   "gloss": "청 c 는 인감대장 d 를 관리하는 증명청이다 (정의어 증명청 참조)"
+  },
+  {
+   "name": "인감변경신고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001027.A13",
+   "gloss": "사건 e 에서 x 가 청 c 에 인감변경을 신고한다"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "보존",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A10.P1",
+   "gloss": "x 를 y 로 보존한다 (영구 보존 기간 포함)"
+  },
+  {
+   "name": "인감증명관계서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A10.P2",
+   "gloss": "x 는 인감대장 외의 인감증명 관계 서류이다"
+  },
+  {
+   "name": "보존기간",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001027.A10.P2",
+   "instrument": "대통령령",
+   "what": "인감대장 외 인감증명 관계 서류의 보존기간"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "해지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계속적 계약의 해지"
+  },
+  {
+   "name": "인감보호신청",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001027.A14_2.P1",
+   "gloss": "x 는 인감보호 신청 (제3조에 따라 인감을 신고한 사람이 행위의 전부 또는 일부를 하지 못하도록 하는 신청)",
+   "params": [
+    "x"
+   ],
+   "def": "신청(x)"
+  },
+  {
+   "name": "인감보호대상행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A14_2.P1.I1",
+   "gloss": "c 는 인감보호 신청에서 하지 못하도록 하는 행위 (제8조·제11조·제12조·제13조 각 호의 행위) — 호 이름: 변경신고, 말소신청, 부활신청, 발급신청, 변경신고"
+  },
+  {
+   "name": "인감신고인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A3",
+   "gloss": "x 는 제3조에 따라 인감을 신고한 사람"
+  },
+  {
+   "name": "해지신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A14_2.P2",
+   "gloss": "x 는 인감보호 신청의 해지 신청"
+  },
+  {
+   "name": "절차방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001027.A14_2.P3",
+   "instrument": "대통령령",
+   "what": "제1항 및 제2항에 따른 인감보호 신청·해지의 절차와 방법"
+  },
+  {
+   "name": "열람신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A14_3.P1",
+   "gloss": "사건 e 는 인감에 관한 서류 열람을 인감증명서발급기관에 신청하는 행위"
+  },
+  {
+   "name": "인감서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A14_3.P1",
+   "gloss": "x 는 인감대장 등 인감에 관한 서류"
+  },
+  {
+   "name": "열람절차위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001027.A14_3.P2",
+   "instrument": "대통령령",
+   "what": "인감에 관한 서류의 열람 절차와 방법"
+  },
+  {
+   "name": "열람자위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001027.A14_3.P1",
+   "instrument": "대통령령",
+   "what": "인감 서류 열람을 신청할 수 있는 자(본인 외)"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A14_4",
+   "gloss": "x 는 이 법에 따른 권한"
+  },
+  {
+   "name": "위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A14_4",
+   "gloss": "x 가 y 에게 권한 a 를 위임할 수 있다"
+  },
+  {
+   "name": "읍면동장출장소장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A14_4",
+   "gloss": "x 는 읍장·면장·동장 또는 출장소장"
+  },
+  {
+   "name": "위임방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001027.A14_4",
+   "instrument": "대통령령",
+   "what": "권한 위임의 방법"
+  },
+  {
+   "name": "인감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A5",
+   "gloss": "x 는 신고되는 인감"
+  },
+  {
+   "name": "1인1종",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A5",
+   "gloss": "x 인감은 1인 1종으로 한정되는 인감"
+  },
+  {
+   "name": "성명일치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A5",
+   "gloss": "인감 i 가 신고 성명 n 과 일치함"
+  },
+  {
+   "name": "성명신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A3.P6",
+   "gloss": "사건 e 에서 성명을 함께 신고한 내용"
+  },
+  {
+   "name": "출원자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027",
+   "gloss": "x 는 인감증명을 신청하는 출원자이다"
+  },
+  {
+   "name": "인감증명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027",
+   "gloss": "e 는 행정청이 인감을 증명한 사건이다"
+  },
+  {
+   "name": "편의도모",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027",
+   "gloss": "c 는 국민의 편의를 도모하는 상태이다"
+  },
+  {
+   "name": "관장사무",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A2",
+   "gloss": "x 는 사무 i 를 관장한다"
+  },
+  {
+   "name": "인감증명사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A2",
+   "gloss": "i 는 이 법에 따른 인감증명에 관한 사무이다"
+  },
+  {
+   "name": "규격제한",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001027.A6",
+   "instrument": "대통령령",
+   "what": "인감으로 신고하는 도장의 규격 제한 방법과 범위",
+   "gloss": "제6조는 규격 제한의 구체적 내용을 대통령령에 위임"
+  },
+  {
+   "name": "실종선고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A27",
+   "gloss": "x 는 실종선고"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "상속",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A997",
+   "gloss": "x 는 상속 (사망으로 개시)"
+  },
+  {
+   "name": "상속인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A1000",
+   "gloss": "x 는 상속 y 의 상속인"
+  },
+  {
+   "name": "증명청신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A9",
+   "gloss": "사건 e 는 사유 k 를 증명청에 신고하는 행위"
+  },
+  {
+   "name": "사망사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A9",
+   "gloss": "k 는 인감 신고인의 사망 또는 실종선고 사유"
+  },
+  {
+   "name": "주민등록있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A9",
+   "gloss": "x 는 주민등록이 있는 사람"
+  },
+  {
+   "name": "주민등록신고갈음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A9",
+   "gloss": "사건 e 는 주민등록법에 따른 신고로 갈음하는 행위"
+  },
+  {
+   "name": "수수료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A15",
+   "gloss": "x 는 수수료 (금액으로 내는 대가)"
+  },
+  {
+   "name": "수수료납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A15",
+   "gloss": "사건 e 에서 사람 x 가 수수료 c 를 낸다"
+  },
+  {
+   "name": "인감증명서발급신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12",
+   "gloss": "사건 e 에서 x 가 인감증명서 발급을 신청한다"
+  },
+  {
+   "name": "수수료액수",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "수수료의 금액과 납부 방법",
+   "src": "L001027.A15"
+  },
+  {
+   "name": "인감증명서제출자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12_2",
+   "gloss": "y 는 인감증명서 x 를 제출받은 사람"
+  },
+  {
+   "name": "발급사실확인요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12_2",
+   "gloss": "y 가 x 에게 발급 사실의 확인을 요청함"
+  },
+  {
+   "name": "발급사실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A12_2",
+   "gloss": "c 는 인감증명서 발급 사실"
+  },
+  {
+   "name": "확인가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A12_2",
+   "gloss": "x 가 사실 c 를 확인하여 줄 수 있음"
+  },
+  {
+   "name": "발급확인방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "발급 사실 확인의 방법과 절차",
+   "src": "L001027.A12_2"
+  },
+  {
+   "name": "신고사항변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A8.P1",
+   "gloss": "사건 e 는 사람 x 가 신고한 사항이 변경된 사건"
+  },
+  {
+   "name": "변경신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A8.P1",
+   "gloss": "사건 e 는 사람 x 가 증명청에 변경을 신고한 사건"
+  },
+  {
+   "name": "신고사항신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A8.P2",
+   "gloss": "사건 e 는 사람 x 가 주민등록법·출입국관리법·재외동포법에 따라 신고사항을 신고한 사건"
+  },
+  {
+   "name": "신고날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A8.P2",
+   "gloss": "날 d 는 사건 e 가 신고된 날"
+  },
+  {
+   "name": "증명청신고주체",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A8.P1",
+   "gloss": "x 는 신고 대상 사건 e 에서 증명청 기관"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "증명청요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A13_2.P1",
+   "gloss": "x 가 사건 e 에서 자료 제공을 요청한다"
+  },
+  {
+   "name": "자료제공",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001027.A13_2.P1",
+   "gloss": "x 는 자료 제공"
+  },
+  {
+   "name": "확인필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A13_2.P1",
+   "gloss": "사항 c 를 확인하기 위한 필요가 있다 (x 가 주체)"
+  },
+  {
+   "name": "신고신청사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A13_2.P1",
+   "gloss": "c 는 제3조·제8조·제9조·제11조·제13조의 신고 또는 신청에 관한 사항"
+  },
+  {
+   "name": "발급필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A13_2.P2",
+   "gloss": "x 가 인감증명서 i 를 발급하기 위하여 필요하다"
+  },
+  {
+   "name": "특별사유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001027.A13_2.P3",
+   "phrase": "특별한 사유가 없으면"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001027.A13_2.P3",
+   "gloss": "x 가 사건 e 의 요청에 따른다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "인감증명신청자(x)",
+   "cond": "인감증명서(i) ∧ 대리인(x,y) ∨ 본인(x,y)",
+   "act": "∃ e. 신청하다(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "인감증명서 발급신청",
+   "tgt_class": "proceeding",
+   "obj": "인감증명서",
+   "obj_class": "record",
+   "exempt": "미성년자(x) ∧ ∃ e. 동의받음(e) ∧ 행위자(e,x)",
+   "alt": "⊤",
+   "note": "대통령령으로 정하는 바에 따라 신청; 미성년자 단서·피한정후견인 단서·피성년후견인 단서는 예외로 기재",
+   "id": "A12.N1",
+   "src": "L001027.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "인감증명서발급기관(x)",
+   "cond": "∃ e. 발급신청받음(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ e. 인감증명서발급(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 이용(e,y) ∧ 대통령령에따라(e,y)",
+   "tgt": "인감증명서",
+   "tgt_class": "record",
+   "obj": "인감증명서",
+   "obj_class": "record",
+   "note": "전산정보처리조직 이용; 대통령령 위임",
+   "id": "A12.N2",
+   "src": "L001027.A12.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "대리인발급(x)",
+   "cond": "인감증명서(i)",
+   "act": "∃ e. 무인날인(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "무인(拇印)",
+   "tgt_class": "act",
+   "obj": "인감증명서",
+   "obj_class": "record",
+   "note": "대통령령으로 정하는 바에 따라 무인 날인",
+   "id": "A12.N3",
+   "src": "L001027.A12.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "증명청(x)",
+   "cond": "인감증명신청(x) ∧ 주소관할(x,i) ∧ 미성년자(x) ∧ 법정대리인동의(x,i)",
+   "act": "∃ e. 인감신고(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "인감",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "note": "조문 주어는 인감증명을 받으려는 사람. 원문 조건 구조를 단순화 — 주체는 인감증명 신청자",
+   "id": "A3.N1",
+   "src": "L001027.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국내주소없는국민(x)",
+   "cond": "인감증명신청(x) ∧ 국내주소없는국민(x) ∧ (최종주소관할증명청(y,x) ∨ 등록기준지관할증명청(y,x))",
+   "act": "∃ e. 인감신고(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "인감",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "record",
+   "note": "원문 'can' 은 허용. 두 호 중 해당 구분 적용",
+   "id": "A3.N2",
+   "src": "L001027.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "증명청(x)",
+   "cond": "외국인등록자(x) ∧ 인감증명신청(x)",
+   "act": "∃ e y. 인감신고(e) ∧ 행위자(e,x) ∧ 체류지관할증명청(y,x) ∧ 대상(e,y)",
+   "tgt": "인감",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "record",
+   "note": "주체를 신청자로 보는 것이 원문에 가까움",
+   "id": "A3.N3",
+   "src": "L001027.A3.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "증명청(x)",
+   "cond": "국내거소신고자(x) ∧ 인감증명신청(x)",
+   "act": "∃ e y. 인감신고(e) ∧ 행위자(e,x) ∧ 국내거소관할증명청(y,x) ∧ 대상(e,y)",
+   "tgt": "인감",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "record",
+   "note": "주체를 신청자로 보는 것이 원문에 가까움",
+   "id": "A3.N4",
+   "src": "L001027.A3.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "증명청(x)",
+   "cond": "인감대장(i) ∧ 신고인감(j)",
+   "act": "∃ e. 갖추다(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 보존관리(e2,x,j)",
+   "tgt": "인감대장",
+   "tgt_class": "record",
+   "obj": "신고인감",
+   "obj_class": "record",
+   "note": "갖추어 두는 것과 보존ㆍ관리 의무를 묶음; 보존ㆍ관리는 별도 사건 e2 로 연결",
+   "id": "A4.N1",
+   "src": "L001027.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "y"
+   ],
+   "subject": "증명청(x)",
+   "cond": "재신고사유(c,k) ∧ 신고인(y)",
+   "act": "∃ e. 요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,재신고)",
+   "tgt": "인감의 재신고",
+   "tgt_class": "act",
+   "obj": "재신고사유",
+   "obj_class": "measure",
+   "note": "사유는 P3 의 I1~I3 중 하나의 선언 가능",
+   "id": "A4.N2",
+   "src": "L001027.A4.P3"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "i"
+   ],
+   "subject": "증명청(x)",
+   "cond": "인감대장(i) ∧ 사무(a) ∧ 제1항사무(a)",
+   "act": "∃ e. 수행(e) ∧ 행위자(e,x) ∧ 대상(e,a) ∧ 전산사무(e,x)",
+   "tgt": "제1항 사무",
+   "tgt_class": "act",
+   "obj": "전산정보처리조직",
+   "obj_class": "act",
+   "id": "A4.N3",
+   "src": "L001027.A4.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "신고인(x)",
+   "cond": "인감신고(e,i) ∧ 행위자(e,x)",
+   "act": "∃ b. 방문(e,b) ∧ 행위자(e,x)",
+   "tgt": "신고 장소",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "personal_data",
+   "exempt": "∃ y. 방문불능(x) ∧ 서면신고(e,i) ∧ 행위자(e,x)",
+   "note": "제1항 단서: 방문불능 사유가 있으면 서면신고로 대체 가능",
+   "id": "A7.N1",
+   "src": "L001027.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "d",
+    "y"
+   ],
+   "subject": "신고인(x)",
+   "cond": "서면신고(e,d) ∧ 행위자(e,x) ∧ 서면신고서(d)",
+   "act": "∃ y. 성년자(y) ∧ 보증(e,y,d) ∧ 인감신고(e,y)",
+   "tgt": "보증인",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "personal_data",
+   "note": "보증인은 인감을 신고한 성년자 1명",
+   "id": "A7.N2",
+   "src": "L001027.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "d",
+    "y",
+    "i"
+   ],
+   "subject": "증명청(x)",
+   "cond": "서면신고(e,d) ∧ 보증(e,y,d) ∧ 보증인인감(i,y)",
+   "act": "확인(e,i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 인감대장(d)",
+   "tgt": "보증인 인감",
+   "tgt_class": "personal_data",
+   "obj": "인감",
+   "obj_class": "personal_data",
+   "note": "이 경우 = 제2항 본문 보증 상황",
+   "id": "A7.N3",
+   "src": "L001027.A7.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c",
+    "d"
+   ],
+   "subject": "인감신고자(x)",
+   "cond": "인감변경의사(x) ∧ ∃ s. 인감변경사유(s,x)",
+   "act": "∃ e. 인감변경신고(e,x,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 내용(e,d)",
+   "tgt": "인감변경 신고",
+   "tgt_class": "proceeding",
+   "obj": "인감",
+   "obj_class": "record",
+   "note": "조건의 인감 i 와 청 c 의 결속(인감대장관리청(c,d)) 은 암묵적; 사유는 '사유' 변수 s 로 열거되나 원문 '그 밖의 사유'는 열린 조건",
+   "id": "A13.N1",
+   "src": "L001027.A13"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d"
+   ],
+   "subject": "⊤",
+   "cond": "인감대장(d)",
+   "act": "보존(x,d) ∧ 영구(d)",
+   "tgt": "인감대장",
+   "tgt_class": "record",
+   "obj": "인감대장",
+   "obj_class": "record",
+   "note": "수범자 x 는 법령상 특정되지 않음 (보관 담당 기관)",
+   "id": "A10.N1",
+   "src": "L001027.A10.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "인감신고인(x)",
+   "cond": "인감보호대상행위(c)",
+   "act": "인감보호신청(x)",
+   "tgt": "인감보호 신청",
+   "tgt_class": "proceeding",
+   "obj": "인감증명서발급기관",
+   "obj_class": "body",
+   "note": "신청 상대방은 인감증명서발급기관; 본인 및 지정인 외 행위 금지 취지",
+   "id": "A14_2.N1",
+   "src": "L001027.A14_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "인감신고인(x)",
+   "cond": "인감보호신청(x)",
+   "act": "해지신청(x)",
+   "tgt": "인감보호 신청 해지",
+   "tgt_class": "proceeding",
+   "obj": "인감증명서발급기관",
+   "obj_class": "body",
+   "id": "A14_2.N2",
+   "src": "L001027.A14_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "d"
+   ],
+   "subject": "인감신고(x) ∨ 열람자위임(x)",
+   "cond": "인감서류(d)",
+   "act": "∃ e. 열람신청(e) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 상대방(e,인감증명서발급기관)",
+   "tgt": "인감에 관한 서류의 열람",
+   "tgt_class": "record",
+   "obj": "인감에 관한 서류",
+   "obj_class": "record",
+   "note": "인감증명서발급기관은 정의어(L001027.A12.P1) 상대방; 수범자 범위는 대통령령 위임",
+   "id": "A14_3.N1",
+   "src": "L001027.A14_3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "a"
+   ],
+   "subject": "증명청(x)",
+   "cond": "권한(a) ∧ 읍면동장출장소장(y) ∧ 위임방법(a)",
+   "act": "위임가능(x,a,y)",
+   "tgt": "권한",
+   "tgt_class": "rule",
+   "obj": "권한",
+   "obj_class": "rule",
+   "note": "대통령령으로 정하는 바에 따라 전부 또는 일부 위임",
+   "id": "A14_4.N1",
+   "src": "L001027.A14_4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "인감신고자(x)",
+   "cond": "인감(i) ∧ 인감신고(e,x) ∧ 대상(e,i)",
+   "act": "1인1종(i)",
+   "tgt": "인감",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "record",
+   "note": "제3조제1항부터 제4항까지의 규정에 따른 신고 인감을 1인 1종으로 한정하는 선언",
+   "id": "A5.N1",
+   "src": "L001027.A5"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e",
+    "n"
+   ],
+   "subject": "인감신고자(x)",
+   "cond": "인감(i) ∧ 인감신고(e,x) ∧ 대상(e,i) ∧ 성명신고(e,n)",
+   "act": "성명일치(i,n)",
+   "tgt": "인감",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "record",
+   "id": "A5.N2",
+   "src": "L001027.A5"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "행정청(x)",
+   "cond": "출원자(x)",
+   "act": "∃ e. 인감증명(e) ∧ 행위자(e,x)",
+   "tgt": "인감(印鑑)",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "record",
+   "note": "목적 선언 조문으로 규범력 없음; 목적 자체는 편의도모 상태로 표현",
+   "id": "A1.N1",
+   "src": "L001027.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "증명청(x)",
+   "cond": "인감증명사무(i)",
+   "act": "관장사무(x,i)",
+   "tgt": "인감증명에 관한 사무",
+   "tgt_class": "act",
+   "obj": "인감증명에 관한 사무",
+   "obj_class": "act",
+   "note": "이 법에 따른 인감증명에 관한 사무로 한정",
+   "id": "A2.N1",
+   "src": "L001027.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "인감신고(x,i)",
+   "cond": "인감신고(x,i)",
+   "act": "∃ c. 규격제한(c,i)",
+   "tgt": "규격",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "act",
+   "note": "주체는 제3조 신고 도장 소지 관계 — 제3조 인감신고와 결합된 권한. 규격 제한의 방법은 대통령령에 위임",
+   "id": "A6.N1",
+   "src": "L001027.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "e"
+   ],
+   "subject": "상속인(x) ∧ ∃ d. 인감신고(d) ∧ 사망사유(k)",
+   "cond": "사망사유(k) ∧ ¬ 주민등록있음(d)",
+   "act": "∃ e. 증명청신고(e,k) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "사망 또는 실종선고 사유",
+   "tgt_class": "record",
+   "obj": "인감",
+   "obj_class": "record",
+   "exempt": "주민등록있음(d) ∧ 주민등록신고갈음(e,k)",
+   "note": "상속인 결속은 암묵적; 단서를 exempt 로 옮김",
+   "id": "A9.N1",
+   "src": "L001027.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x) ∧ (∃ e. 인감증명서발급신청(e,x) ∨ 인감변경신고(e,x))",
+   "cond": "⊤",
+   "act": "∃ e c. 수수료납부(e,x) ∧ 내용(e,c) ∧ 수수료(c) ∧ 수수료액수(c,x)",
+   "tgt": "수수료",
+   "tgt_class": "money",
+   "obj": "수수료",
+   "obj_class": "money",
+   "note": "인감증명서발급신청·인감변경신고 는 제12조·제13조를 가리키는 암묵적 신청 행위; 수수료 금액·납부방법은 대통령령 위임",
+   "id": "A15.N1",
+   "src": "L001027.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "인감증명서발급기관(x)",
+   "cond": "∃ i. 인감증명서(i) ∧ 인감증명서제출자(y,i) ∧ 발급사실확인요청(y,x) ∧ 발급사실(c)",
+   "act": "확인가능(x,c) ∧ ∃ b. 발급확인방법(b) ∧ 적용(x,b)",
+   "tgt": "발급 사실",
+   "tgt_class": "record",
+   "obj": "인감증명서",
+   "obj_class": "record",
+   "note": "적용(x,b) 는 위임된 방법에 따른 확인 수행 관계",
+   "id": "A12_2.N1",
+   "src": "L001027.A12_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "인감신고자(x)",
+   "cond": "신고사항변경(e,x)",
+   "act": "∃ f. 변경신고(f,x) ∧ 행위자(f,x) ∧ 상대방(f,c) ∧ 증명청(c)",
+   "tgt": "신고 사항 변경",
+   "tgt_class": "record",
+   "obj": "인감증명",
+   "obj_class": "act",
+   "note": "제3조제6항 사항의 변경을 말함",
+   "id": "A8.N1",
+   "src": "L001027.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "증명청(x)",
+   "cond": "신고신청사항(c,e) ∧ 확인필요(x,c)",
+   "act": "∃ e. 증명청요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "자료 제공",
+   "tgt_class": "record",
+   "obj": "자료 제공",
+   "obj_class": "record",
+   "note": "y 는 법원행정처장 또는 관계 중앙행정기관의 장",
+   "id": "A13_2.N1",
+   "src": "L001027.A13_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i",
+    "y"
+   ],
+   "subject": "인감증명서발급기관(x)",
+   "cond": "인감증명서(i) ∧ 발급필요(x,i)",
+   "act": "∃ e. 증명청요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "자료 제공",
+   "tgt_class": "record",
+   "obj": "자료 제공",
+   "obj_class": "record",
+   "note": "y 는 법원행정처장 또는 관계 중앙행정기관의 장",
+   "id": "A13_2.N2",
+   "src": "L001027.A13_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "법원행정처장(y) ∨ 기관의장(y)",
+   "cond": "자료요청받음(y,e) ∧ 특별사유없음(e)",
+   "act": "따름(y,e)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "자료 제공",
+   "obj_class": "record",
+   "id": "A13_2.N3",
+   "src": "L001027.A13_2.P3"
+  }
+ ],
+ "sanctions": [],
+ "deemings": [
+  {
+   "id": "A3.P5",
+   "src": "L001027",
+   "as": "인감신고",
+   "who": "∀ e. 인감신고(e)",
+   "scope": {
+    "uids": [
+     "L001027.A3.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A4.P4",
+   "src": "L001027",
+   "as": "인감대장",
+   "who": "인감파일(x)",
+   "scope": {
+    "uids": [
+     "L001027.A4.P1"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "A8.P2",
+   "src": "L001027.A8.P2",
+   "as": "변경신고",
+   "who": "신고사항신고(e,x) ∧ 신고날(d,e)",
+   "scope": {
+    "uids": [
+     "L001027.A8.P1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}
