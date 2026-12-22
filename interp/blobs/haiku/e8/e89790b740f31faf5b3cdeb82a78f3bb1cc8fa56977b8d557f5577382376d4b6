@@ -1,0 +1,1171 @@
+{
+ "law": "L000752",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "특정연구기관",
+   "arity": 1,
+   "kind": "def",
+   "src": "L000752.A2",
+   "gloss": "x 는 이 법에 따라 정부의 보호·육성을 받을 수 있는 연구기관으로, 특별법에 따라 설립된 연구기관이거나 재단법인인 연구기관으로서 대통령령으로 지정된 연구기관이다",
+   "params": [
+    "x"
+   ],
+   "def": "연구기관(x) ∧ ( 특별법설립연구기관(x) ∨ 재단법인연구기관(x) ) ∧ 지정(x)"
+  },
+  {
+   "name": "연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A2",
+   "gloss": "x 는 연구기관"
+  },
+  {
+   "name": "특별법설립연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A2",
+   "gloss": "x 는 특별법에 따라 설립된 연구기관"
+  },
+  {
+   "name": "재단법인연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A2",
+   "gloss": "x 는 재단법인인 연구기관"
+  },
+  {
+   "name": "지정",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000752.A2",
+   "instrument": "대통령령",
+   "what": "연구기관을 특정연구기관으로 지정하는 기준과 절차"
+  },
+  {
+   "name": "합동하다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8.P1",
+   "gloss": "x 는 다른 특정연구기관과 합동하여 행위한다"
+  },
+  {
+   "name": "공동이용시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8.P1",
+   "gloss": "c 는 공동이용시설"
+  },
+  {
+   "name": "설치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A8.P1",
+   "gloss": "사건 e 는 개체 c 를 설치하는 행위"
+  },
+  {
+   "name": "공동관리기구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8.P2",
+   "gloss": "g 는 공동관리기구"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A8.P2",
+   "gloss": "사건 e 는 개체 m 에 대한 승인 행위"
+  },
+  {
+   "name": "과학기술정보통신부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8.P2",
+   "gloss": "x 는 과학기술정보통신부장관"
+  },
+  {
+   "name": "관련사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8.P2",
+   "gloss": "c 는 공동이용시설 운영 및 특정연구기관 간 관련 사업"
+  },
+  {
+   "name": "출연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A3.P1",
+   "gloss": "x 는 정부가 출연하는 금전"
+  },
+  {
+   "name": "출연금지급",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000752.A3.P1",
+   "gloss": "e 는 주체 x 가 정부 출연금 y 를 기관 z 에 지급하는 사건"
+  },
+  {
+   "name": "출연금사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L000752.A3.P2",
+   "instrument": "대통령령",
+   "what": "출연금의 지급·사용 및 그 관리 등에 필요한 사항"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5.P1",
+   "gloss": "x 는 사업계획서"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5.P1",
+   "gloss": "x 는 예산서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A5.P1",
+   "gloss": "사건 e 에서 x 가 y 를 작성"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A5.P1",
+   "gloss": "사건 e 에서 x 가 y 를 제출"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A5.P1",
+   "gloss": "사건 e 에서 x 가 y 와 협의"
+  },
+  {
+   "name": "변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A5.P2",
+   "gloss": "사건 e 에서 x 가 y 를 변경"
+  },
+  {
+   "name": "회계연도시작전",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "매 회계연도가 시작되기 전에",
+   "src": "L000752.A5.P1",
+   "gloss": "사건 a 가 회계연도 e 의 시작 이전에 일어남"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "사업계획서 및 예산서 작성 방식",
+   "src": "L000752.A5.P1"
+  },
+  {
+   "name": "출연사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5.P1",
+   "gloss": "x 는 출연사업"
+  },
+  {
+   "name": "중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5.P1",
+   "gloss": "x 는 출연금을 지급하는 중앙행정기관의 장"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5.P1",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "승인받은사업계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5.P2",
+   "gloss": "x 는 제1항에 따라 승인받은 사업계획서 및 예산서"
+  },
+  {
+   "name": "계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A527",
+   "gloss": "x 는 계약"
+  },
+  {
+   "name": "연구보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5_2.P1",
+   "gloss": "x 는 연구보고서"
+  },
+  {
+   "name": "연구계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5_2.P1",
+   "gloss": "x 는 연구계획서"
+  },
+  {
+   "name": "수탁계약연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5_2.P1",
+   "gloss": "x 는 수탁계약에 따른 연구"
+  },
+  {
+   "name": "제출받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A5_2.P2",
+   "gloss": "사건 e 로 기관 x 가 연구계획서·보고서를 제출받음"
+  },
+  {
+   "name": "심의평가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5_2.P2",
+   "gloss": "사건 e 가 연구계획서·보고서의 심의·평가"
+  },
+  {
+   "name": "수정보완조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A5_2.P2",
+   "gloss": "사건 e 가 연구계획서의 수정·보완 등 필요한 조치를 하게 함"
+  },
+  {
+   "name": "성과보급권고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A5_2.P2",
+   "gloss": "사건 e 가 연구 성과의 보급을 권고함"
+  },
+  {
+   "name": "필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요하다고 인정할 때",
+   "src": "L000752.A5_2.P2",
+   "gloss": "필요하다고 인정할 때 (재량 판단)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "세입세출결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A6.P1",
+   "gloss": "x 는 매 회계연도의 세입세출결산서"
+  },
+  {
+   "name": "회계검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A6.P1",
+   "gloss": "e 는 공인회계사의 회계검사 (x 가 받음)"
+  },
+  {
+   "name": "과기정통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A6.P1",
+   "gloss": "x 는 과학기술정보통신부장관"
+  },
+  {
+   "name": "출연금지급중앙기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A6.P1",
+   "gloss": "x 는 출연금을 지급한 중앙행정기관의 장"
+  },
+  {
+   "name": "결산서제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A6.P1",
+   "gloss": "e 는 결산서를 제출하는 행위 (행위자 x)"
+  },
+  {
+   "name": "국가비밀연구업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A6.P2",
+   "gloss": "x 는 국가비밀에 속하는 연구업무 및 직접 관련 업무에 관한 사항"
+  },
+  {
+   "name": "회계감사대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A6.P2",
+   "gloss": "x 는 공인회계사의 회계감사 대상"
+  },
+  {
+   "name": "요청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A8_4",
+   "gloss": "e 는 사건, x 는 개체: 조사연구개발이나 기술지원을 요청받은 사건"
+  },
+  {
+   "name": "요청사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8_4",
+   "gloss": "요청을 따르지 않을 특별한 사유 e"
+  },
+  {
+   "name": "우선요청이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A8_4",
+   "gloss": "사건 e 로 요청에 우선적으로 따름"
+  },
+  {
+   "name": "요청대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A8_4",
+   "gloss": "요청 사건 e 의 대상 조사연구개발·기술지원 c"
+  },
+  {
+   "name": "연구비출연",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A8_3",
+   "gloss": "x 가 특정연구기관 y 에 연구비를 출연한다"
+  },
+  {
+   "name": "협약체결",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L000752.A8_3",
+   "gloss": "x 가 y 와 협약 c 를 체결한다"
+  },
+  {
+   "name": "연구협약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8_3",
+   "gloss": "c 는 연구방법·연구내용·연구비 지급기준·연구보고서 제출 등에 관한 협약"
+  },
+  {
+   "name": "중앙행정기관의장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000752.A8_3",
+   "gloss": "x 는 중앙행정기관의 장"
+  },
+  {
+   "name": "지방자치단체의장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000752.A8_3",
+   "gloss": "x 는 지방자치단체의 장",
+   "see": "L001444.A117"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "무상사용허가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A4.P1",
+   "gloss": "c 는 대가 없이 행하는 사용허가"
+  },
+  {
+   "name": "수의계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A4.P1",
+   "gloss": "c 는 경쟁 없이 상대를 정하여 맺는 계약"
+  },
+  {
+   "name": "필요한경우",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L000752.A4.P1",
+   "gloss": "c 가 건설과 운영을 위하여 필요하다고 인정되는 경우"
+  },
+  {
+   "name": "국유재산",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001598.A2.I1",
+   "gloss": "c 는 국유재산"
+  },
+  {
+   "name": "공유재산",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010000.A2.I1",
+   "gloss": "c 는 공유재산"
+  },
+  {
+   "name": "물품",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L001595.A2.P1",
+   "gloss": "c 는 물품"
+  },
+  {
+   "name": "사용허가대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P1",
+   "gloss": "사건 e 로 개체 c 에 대한 사용허가 또는 대부"
+  },
+  {
+   "name": "양여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P1",
+   "gloss": "사건 e 로 개체 c 를 양여"
+  },
+  {
+   "name": "매각",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P2",
+   "gloss": "사건 e 로 개체 c 를 매각"
+  },
+  {
+   "name": "기간이내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P3",
+   "gloss": "기간 c 가 기한 y 이내"
+  },
+  {
+   "name": "갱신",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A4.P3",
+   "gloss": "c 를 갱신"
+  },
+  {
+   "name": "초과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P3",
+   "gloss": "기간 c 가 기한 y 를 초과"
+  },
+  {
+   "name": "축조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P4",
+   "gloss": "사건 e 로 개체 c 를 토지 y 위에 축조"
+  },
+  {
+   "name": "분할납부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P5",
+   "gloss": "사건 e 로 c 를 기간 y 에 걸쳐 분할납부"
+  },
+  {
+   "name": "저촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P6",
+   "gloss": "다른 법률 c 가 규정 y 에 저촉"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A4.P7",
+   "gloss": "법 c 를 절차에 준용"
+  },
+  {
+   "name": "절차필요사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A4.P7",
+   "gloss": "c 는 절차에 관하여 필요한 사항"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "임원또는직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A7",
+   "gloss": "x 는 특정연구기관 또는 공동관리기구의 임원이나 직원 (또는 그 직에 있었던 사람)"
+  },
+  {
+   "name": "공인회계사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A6.P1",
+   "gloss": "x 는 제6조제1항에 따른 공인회계사"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A7",
+   "gloss": "개체 i 를 주체 x 가 직무상 알게 된 상태"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A7",
+   "gloss": "x 는 직무상 알게 된 비밀"
+  },
+  {
+   "name": "누설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A7",
+   "gloss": "사건 e 는 비밀을 누설하는 행위"
+  },
+  {
+   "name": "도용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A7",
+   "gloss": "사건 e 는 비밀을 도용하는 행위"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "제7조위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A9",
+   "gloss": "x 는 특정연구기관 육성법 제7조(비밀엄수의 의무)를 위반한 사람"
+  },
+  {
+   "name": "제7조위반벌칙",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A9",
+   "gloss": "x 에게 3년 이하의 징역 또는 3천만원 이하의 벌금이 처해짐"
+  },
+  {
+   "name": "특정과제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8_2",
+   "gloss": "x 가 공동연구를 수행하게 하는 특정 과제 k"
+  },
+  {
+   "name": "공동연구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A8_2",
+   "gloss": "사건 e 에서 과제 k 의 공동연구를 수행하게 하는 행위"
+  },
+  {
+   "name": "연구원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8_2",
+   "gloss": "특정연구기관의 연구원 y"
+  },
+  {
+   "name": "연구시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L000752.A8_2",
+   "gloss": "공동으로 활용하게 하는 연구시설 f"
+  },
+  {
+   "name": "공동활용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L000752.A8_2",
+   "gloss": "사건 e 에서 연구시설 f 를 공동으로 활용하게 하는 행위"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "연구기관(x)",
+   "cond": "⊤",
+   "act": "특정연구기관(x)",
+   "tgt": "연구기관",
+   "tgt_class": "body",
+   "obj": "특정연구기관",
+   "obj_class": "body",
+   "note": "정의 조문으로서 요건을 충족한 연구기관을 특정연구기관으로 간주하여 구성하는 효과; 보호·육성 대상 여부는 법 본문에서 별도 규율",
+   "id": "A2.N1",
+   "src": "L000752.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "특정연구기관(x)",
+   "cond": "공동이용시설(c) ∧ 합동하다(x)",
+   "act": "∃ e. 설치(e,c) ∧ 행위자(e,x)",
+   "tgt": "공동이용시설",
+   "tgt_class": "measure",
+   "obj": "공동이용시설",
+   "obj_class": "act",
+   "note": "합동하여 설치하는 행위의 허용",
+   "id": "A8.N1",
+   "src": "L000752.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "m",
+    "e",
+    "g"
+   ],
+   "subject": "특정연구기관(x)",
+   "cond": "공동이용시설(m) ∧ 관련사업(m) ∧ ∃ b. 과학기술정보통신부장관(b) ∧ 승인(e,m) ∧ 행위자(e,b) ∧ 대상(e,x)",
+   "act": "∃ e2. 설치(e2,g) ∧ 공동관리기구(g) ∧ 행위자(e2,x)",
+   "tgt": "공동관리기구",
+   "tgt_class": "body",
+   "obj": "공동관리기구",
+   "obj_class": "body",
+   "note": "과학기술정보통신부장관의 승인을 받은 경우에 한함",
+   "id": "A8.N2",
+   "src": "L000752.A8.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "정부(x)",
+   "cond": "(특정연구기관(z) ∨ 공동이용시설(z) ∨ 공동관리기구(z)) ∧ 경비충당목적(y,z)",
+   "act": "∃ e. 출연금지급(e,x,y,z) ∧ 출연금(y)",
+   "tgt": "출연금",
+   "tgt_class": "money",
+   "obj": "출연금",
+   "obj_class": "money",
+   "note": "'할 수 있다' 이므로 지급 재량; 경비충당 목적은 '하게 하기 위하여' 목적절로 조건화",
+   "id": "A3.N1",
+   "src": "L000752.A3.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "a"
+   ],
+   "subject": "특정연구기관(x)",
+   "cond": "∃ t. 회계연도시작전(a,t)",
+   "act": "∃ p b. 사업계획서(p) ∧ 예산서(b) ∧ 작성(e,x) ∧ 대상(e,p) ∧ 대상(e,b) ∧ 대통령령위임(e) ∧ ∃ f. 과학기술정보통신부장관(f) ∧ 상대방(e,f) ∧ 제출(e,x) ∧ 승인(e,x)",
+   "tgt": "사업계획서 및 예산서",
+   "tgt_class": "record",
+   "obj": "사업계획서 및 예산서",
+   "obj_class": "record",
+   "note": "작성·제출·승인을 한 규범으로 묶음; 승인 대상은 원문 '승인을 받아야'",
+   "id": "A5.N1",
+   "src": "L000752.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "∃ a. 승인(a,x) ∧ 대상(a,i)",
+   "act": "∃ e. 협의(e,x) ∧ ∃ g h. 출연금(g) ∧ 중앙행정기관장(h) ∧ 지방자치단체장(h) ∧ 대상(e,g) ∧ 상대방(e,h) ∧ 대상(e,i)",
+   "tgt": "출연사업",
+   "tgt_class": "act",
+   "obj": "출연사업",
+   "obj_class": "act",
+   "note": "'이 경우' 조건 및 주체 해석 임의 보완",
+   "id": "A5.N2",
+   "src": "L000752.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "i",
+    "e"
+   ],
+   "subject": "특정연구기관(x)",
+   "cond": "연구보고서(k) ∧ 연구계획서(i)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 상대방(e,k) ∧ 내용(e,i)",
+   "tgt": "연구계획서와 연구보고서",
+   "tgt_class": "record",
+   "obj": "연구계획서 및 연구보고서",
+   "obj_class": "record",
+   "exempt": "수탁계약연구(i)",
+   "note": "제출 방법은 대통령령위임(대통령령으로 정하는 바에 따라)",
+   "id": "A5_2.N1",
+   "src": "L000752.A5_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "k"
+   ],
+   "subject": "출연금지급(x)",
+   "cond": "제출받음(x,e) ∧ 연구계획서(i) ∧ 연구보고서(k)",
+   "act": "∃ e c. 심의평가(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 대상(e,k) ∧ (필요인정(e) → 수정보완조치(c,x) ∨ 성과보급권고(c))",
+   "tgt": "연구계획서와 연구보고서",
+   "tgt_class": "record",
+   "obj": "연구계획서 및 연구보고서",
+   "obj_class": "record",
+   "note": "필요인정은 재량 판단 불확정 개념; 수정보완조치·성과보급권고 중 택일 가능",
+   "id": "A5_2.N2",
+   "src": "L000752.A5_2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "특정연구기관(x) ∨ 공동관리기구(x)",
+   "cond": "세입세출결산서(e)",
+   "act": "회계검사받다(x,e) ∧ ∃ y. 과기정통부장관(y) ∧ 결산서제출(e,y) ∧ 행위자(e,x)",
+   "tgt": "세입세출결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "id": "A6.N1",
+   "src": "L000752.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "국가비밀연구업무(x)",
+   "act": "¬ 회계감사대상(x)",
+   "tgt": "결산서 기재사항",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "note": "제1항에 따른 결산서의 기재사항 중 국가비밀 관련 사항은 회계감사 대상에서 제외",
+   "id": "A6.N2",
+   "src": "L000752.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "e"
+   ],
+   "subject": "특정연구기관(x) ∨ 공동관리기구(x)",
+   "cond": "∃ r. 요청받음(r) ∧ 행위자(r,x) ∧ (중앙행정기관장(r) ∨ 지방자치단체장(r))",
+   "act": "∃ f. 우선요청이행(f,x) ∧ 대상(f,r)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "업무협조",
+   "obj_class": "act",
+   "exempt": "∃ s. 요청사유(s) ∧ 대상(s,r)",
+   "note": "요청자 r 을 조건에서 도입하여 행위와 연결; 요청받음의 행위자는 요청한 기관으로 해석",
+   "id": "A8_4.N1",
+   "src": "L000752.A8_4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "c"
+   ],
+   "subject": "∃ b. (중앙행정기관의장(b) ∧ x = b) ∨ (지방자치단체의장(x))",
+   "cond": "∃ e. 연구비출연(x,y) ∧ 상대방(e,y) ∧ 특정연구기관(y)",
+   "act": "∃ e. 협약체결(x,y,c) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 연구협약(c)",
+   "tgt": "연구협약",
+   "tgt_class": "record",
+   "obj": "특정연구기관",
+   "obj_class": "body",
+   "note": "목적 조항(연구사업을 효율적으로 수행하게 하기 위하여)은 조건으로 쓰지 않음; 체결 여부는 재량(may)",
+   "id": "A8_3.N1",
+   "src": "L000752.A8_3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "특정연구기관(y) ∧ 필요한경우(c)",
+   "act": "무상사용허가(c) ∧ 수의계약(c) ∧ 사용허가대부(e,c)",
+   "tgt": "국유재산 및 물품",
+   "tgt_class": "record",
+   "obj": "국유재산",
+   "obj_class": "record",
+   "exempt": "¬ (국유재산(c) ∨ 물품(c))",
+   "note": "「국유재산법」·「물품관리법」 규정 배제",
+   "id": "A4.N1",
+   "src": "L000752.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "특정연구기관(y)",
+   "act": "무상사용허가(c) ∧ 수의계약(c) ∧ 사용허가대부(e,c)",
+   "tgt": "공유재산 및 물품",
+   "tgt_class": "record",
+   "obj": "공유재산",
+   "obj_class": "record",
+   "note": "「공유재산 및 물품 관리법」 규정 배제",
+   "id": "A4.N2",
+   "src": "L000752.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "국유재산(c) ∨ 공유재산(c)",
+   "act": "기간이내(c,20년) ∧ 사용허가대부(e,c)",
+   "tgt": "사용허가 또는 대부 기간",
+   "tgt_class": "proceeding",
+   "obj": "국유재산",
+   "obj_class": "record",
+   "note": "「국유재산법」 제35·46조, 「공유재산 및 물품 관리법」 제21·31조 배제",
+   "id": "A4.N3",
+   "src": "L000752.A4.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "기간이내(c,20년)",
+   "act": "갱신(c)",
+   "tgt": "사용허가 또는 대부 기간",
+   "tgt_class": "proceeding",
+   "obj": "국유재산",
+   "obj_class": "record",
+   "note": "병렬 1/2",
+   "id": "A4.N4",
+   "src": "L000752.A4.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "갱신(c)",
+   "act": "¬ 초과(c,20년)",
+   "tgt": "갱신기간",
+   "tgt_class": "proceeding",
+   "obj": "국유재산",
+   "obj_class": "record",
+   "note": "병렬 2/2; 갱신할 때마다 20년 초과 금지",
+   "id": "A4.N5",
+   "src": "L000752.A4.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "공유재산(c) ∧ 특정연구기관(y) ∧ 사용허가대부(e,c)",
+   "act": "축조(e,y,c)",
+   "tgt": "영구시설물",
+   "tgt_class": "record",
+   "obj": "공유재산",
+   "obj_class": "record",
+   "note": "「공유재산 및 물품 관리법」 제13조 배제; 기간 종료 시 토지 매입 조건",
+   "id": "A4.N6",
+   "src": "L000752.A4.P4"
+  },
+  {
+   "slot": "N7",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "축조(e,y,c)",
+   "act": "갱신(c) ∧ 기간이내(c,50년)",
+   "tgt": "사용허가 또는 대부 기간",
+   "tgt_class": "proceeding",
+   "obj": "공유재산",
+   "obj_class": "record",
+   "note": "제3항 후단 배제",
+   "id": "A4.N7",
+   "src": "L000752.A4.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "∃ b. 지방자치단체의(b) ∧ 장(x,b)",
+   "cond": "∃ y. 특정연구기관(y) ∧ 매입(y,c)",
+   "act": "분할납부(e,c,20년)",
+   "tgt": "매입대금",
+   "tgt_class": "money",
+   "obj": "공유재산",
+   "obj_class": "record",
+   "note": "「공유재산 및 물품 관리법」 제37조 배제",
+   "id": "A4.N8",
+   "src": "L000752.A4.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "저촉(c,제1항부터제5항까지)",
+   "act": "⊤",
+   "tgt": "이 법",
+   "tgt_class": "rule",
+   "obj": "국유재산",
+   "obj_class": "record",
+   "note": "특별법 우선 선언",
+   "id": "A4.N9",
+   "src": "L000752.A4.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "임원또는직원(x) ∨ 공인회계사(x)",
+   "cond": "비밀(i) ∧ 직무상알게됨(x,i)",
+   "act": "∃ e2. 누설(e2) ∧ 행위자(e2,x) ∧ 대상(e2,i)",
+   "tgt": "비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "record",
+   "note": "누설 금지; 도용 금지는 같은 슬롯 안의 선택적 행위로 보아 alt 가 아닌 act 의 대안으로 처리해야 하나, 단일 슬롯 유지를 위해 act 에 누설만 두고 note 에 도용 기재",
+   "id": "A7.N1",
+   "src": "L000752.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "e",
+    "y",
+    "f"
+   ],
+   "subject": "과학기술정보통신부장관(x)",
+   "cond": "특정과제(k) ∧ 필요인정(a) ∧ 행위자(a,x) ∧ 대상(a,k)",
+   "act": "(∃ e. 공동연구(e,k) ∧ 행위자(e,x) ∧ ∀ y. 연구원(y) → 상대방(e,y)) ∨ (∃ e f. 공동활용(e,f) ∧ 행위자(e,x) ∧ 연구시설(f))",
+   "tgt": "공동연구",
+   "tgt_class": "proceeding",
+   "obj": "연구원",
+   "obj_class": "body",
+   "note": "'또는' 선택: 공동연구 수행하게 하거나 연구시설 공동 활용하게 할 수 있음 — 두 선택지를 act 의 선언적 선택으로 표시",
+   "id": "A8_2.N1",
+   "src": "L000752.A8_2"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A9",
+   "src": "L000752.A9",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 사람(b) ∧ 제7조위반(b)",
+   "trigger": "∃ b. 사람(b) ∧ 제7조위반(b)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

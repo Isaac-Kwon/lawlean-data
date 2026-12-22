@@ -1,0 +1,678 @@
+{
+ "law": "L001264",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "잔류자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001264.A2",
+   "gloss": "x 는 잔류자이다",
+   "params": [
+    "x"
+   ],
+   "def": "사람(x) ∧ ∃ r. 가족관계등록부(r) ∧ 표시(r,x,이북거주)"
+  },
+  {
+   "name": "가족관계등록부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A2",
+   "gloss": "r 는 가족관계등록부"
+  },
+  {
+   "name": "표시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L001264.A2",
+   "gloss": "등록부 r 이 사람 x 에 대해 속성 p 를 표시한다"
+  },
+  {
+   "name": "이북거주",
+   "arity": 0,
+   "kind": "prim",
+   "src": "L001264.A2",
+   "gloss": "군사분계선 이북 지역에 거주하는 것"
+  },
+  {
+   "name": "법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A101",
+   "gloss": "x 는 법원 (사법권을 행사하는 기관 또는 재판부)"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "가족청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A3",
+   "gloss": "사건 e 는 가족이 청구한 것이다 (주체 x 는 e 의 행위자)"
+  },
+  {
+   "name": "검사청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A3",
+   "gloss": "사건 e 는 검사가 청구한 것이다 (주체 x 는 e 의 행위자)"
+  },
+  {
+   "name": "부재선고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A3",
+   "gloss": "사건 e 는 개체 y 에 대한 부재선고이다"
+  },
+  {
+   "name": "명백",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001264.A3",
+   "phrase": "분명한",
+   "gloss": "잔류자임이 분명하다는 정도 판단 (불확정 개념)"
+  },
+  {
+   "name": "실종선고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A27",
+   "gloss": "x 는 실종선고"
+  },
+  {
+   "name": "혼인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A807",
+   "gloss": "x 는 혼인 (신고로 성립)"
+  },
+  {
+   "name": "부재선고받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A4",
+   "gloss": "x 는 부재선고를 받은 사람"
+  },
+  {
+   "name": "폐쇄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A4",
+   "gloss": "x 가 가족관계등록부 y 를 폐쇄한다"
+  },
+  {
+   "name": "부재선고효과적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A4",
+   "gloss": "x 에 대하여 「민법」 제997조 적용 및 혼인 규율이 실종선고 기준으로 본다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "본인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리 관계 y 의 본인 (대리의 효과가 귀속하는 자)"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "선의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A110",
+   "gloss": "x 는 사실 y 를 알지 못한다 (선의)"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "선고취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A5.P1",
+   "gloss": "사건 e 는 부재선고 x 를 취소하는 법원의 처분"
+  },
+  {
+   "name": "취소청구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A5.P1",
+   "gloss": "사건 e 는 x 가 부재선고 취소를 청구하는 것"
+  },
+  {
+   "name": "선의행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A5.P1",
+   "gloss": "x 가 사건 y 를 선의(善意)로 한 행위"
+  },
+  {
+   "name": "사망증명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A5.P1.I1",
+   "gloss": "사망 사실이 y 에 대해 증명됨"
+  },
+  {
+   "name": "비이북거주증명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A5.P1.I2",
+   "gloss": "x 가 군사분계선 이북 지역이 아닌 곳에 거주함이 증명됨"
+  },
+  {
+   "name": "이북편입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A5.P1.I3",
+   "gloss": "잔류자의 거주 이북 지역이 이남 행정구역으로 편입됨"
+  },
+  {
+   "name": "준용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A5.P2",
+   "gloss": "조문 x 가 조문 y 를 준용함 (필요한 읽기 변경 포함)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x 는 소송·수사 사건"
+  },
+  {
+   "name": "부재선고사건",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A6",
+   "gloss": "x 는 부재선고 또는 그 취소에 관한 사건"
+  },
+  {
+   "name": "등록기준지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A6",
+   "gloss": "x 는 사람 y 의 등록기준지다"
+  },
+  {
+   "name": "가정법원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A6",
+   "gloss": "x 는 가정법원"
+  },
+  {
+   "name": "첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A7",
+   "gloss": "x 는 y 를 청구서에 첨부한다"
+  },
+  {
+   "name": "청구서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A7",
+   "gloss": "x 는 부재선고 청구서"
+  },
+  {
+   "name": "가족관계증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A7",
+   "gloss": "x 는 가족관계등록부의 증명서"
+  },
+  {
+   "name": "잔류자확인서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A7",
+   "gloss": "x 는 관할 도지사가 발행한 잔류자 확인서"
+  },
+  {
+   "name": "발행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A7",
+   "gloss": "x 는 y 를 발행한다"
+  },
+  {
+   "name": "도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A7",
+   "gloss": "x 는 도지사"
+  },
+  {
+   "name": "소송",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 소송 (소송절차)"
+  },
+  {
+   "name": "준용대상규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A9",
+   "gloss": "x 는 가사소송법 중 실종에 관한 규정"
+  },
+  {
+   "name": "부재선고심판절차",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A9",
+   "gloss": "x 는 부재선고 또는 그 취소의 심판절차"
+  },
+  {
+   "name": "공고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A9",
+   "gloss": "x 는 부재선고와 그 취소의 공고"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "부재선고신고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A10",
+   "gloss": "x 는 부재선고 또는 부재선고 취소의 신고"
+  },
+  {
+   "name": "실종신고규정",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010444",
+   "gloss": "가족관계의 등록 등에 관한 법률 중 실종에 관한 규정"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "부재선고비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A14",
+   "gloss": "x 는 이 법에 따른 부재선고 비용"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "유기징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A42",
+   "gloss": "x 는 유기징역"
+  },
+  {
+   "name": "발급받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A15.I1",
+   "gloss": "사건 e 로 x 가 잔류자 확인서 i 를 발급받다"
+  },
+  {
+   "name": "거짓부정방법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A15.I1",
+   "gloss": "사건 e 가 거짓이나 부정한 방법으로 이루어짐"
+  },
+  {
+   "name": "위조변조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A15.I2",
+   "gloss": "x 가 문서 i 를 위조하거나 변조함"
+  },
+  {
+   "name": "거짓작성변작",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A15.I3",
+   "gloss": "x 가 문서 i 를 거짓으로 작성하거나 변작함"
+  },
+  {
+   "name": "행사목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A15.I2",
+   "gloss": "x 가 행위 e 를 행사할 목적으로 함"
+  },
+  {
+   "name": "행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A15.I4",
+   "gloss": "x 가 문서 i 를 행사함"
+  },
+  {
+   "name": "이북이남이전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001264.A1",
+   "gloss": "x 는 군사분계선 이북에서 이남으로 옮겨 새로 가족관계등록을 창설한 사람"
+  },
+  {
+   "name": "잔류자특례",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001264.A1",
+   "gloss": "x 가 잔류자 y 에 대한 부재선고 절차의 특례를 규정함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "법원(x)",
+   "cond": "사람(y) ∧ 잔류자(y) ∧ 명백(y) ∧ ∃ c. (가족청구(c,x) ∨ 검사청구(c,x)) ∧ 대상(c,y)",
+   "act": "∃ e. 부재선고(e,y) ∧ 행위자(e,x)",
+   "tgt": "부재선고",
+   "tgt_class": "measure",
+   "obj": "부재선고",
+   "obj_class": "measure",
+   "note": "청구 주체 (가족·검사) 는 조건으로 열거했으나 '가족' 은 ext 정의를 따름; '분명한' 은 open texture",
+   "id": "A3.N1",
+   "src": "L001264.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "부재선고받음(x)",
+   "cond": "가족관계등록부(y)",
+   "act": "폐쇄(x,y)",
+   "tgt": "가족관계등록부",
+   "tgt_class": "record",
+   "obj": "가족관계등록부",
+   "obj_class": "record",
+   "id": "A4.N1",
+   "src": "L001264.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "법원(x)",
+   "cond": "부재선고(y) ∧ (사망증명(y) ∨ 비이북거주증명(y) ∨ (잔류자(x) ∧ 이북편입(y))) ∧ (∃ p. (본인(p,y) ∨ 가족(p,y) ∨ 검사(p)) ∧ 취소청구(e,p) ∧ 대상(e,y))",
+   "act": "선고취소(e,y) ∧ 행위자(e,x)",
+   "tgt": "부재선고",
+   "tgt_class": "measure",
+   "obj": "부재선고",
+   "obj_class": "measure",
+   "note": "조건 안 '이북편입' 의 주체는 잔류자; 원문상 잔류자 개체 결속은 암묵적",
+   "id": "A5.N1",
+   "src": "L001264.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "e",
+    "y",
+    "z"
+   ],
+   "subject": "⊤",
+   "cond": "선고취소(e,y) ∧ 선의행위(z,y)",
+   "act": "¬ 효력영향(z)",
+   "tgt": "선의 행위의 효력",
+   "tgt_class": "act",
+   "obj": "부재선고",
+   "obj_class": "measure",
+   "note": "선고 후 취소 전 선의 행위의 효력은 영향받지 않음; 효력영향 술어는 vocab 기본",
+   "id": "A5.N2",
+   "src": "L001264.A5.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "x",
+    "y"
+   ],
+   "subject": "부재선고사건(e)",
+   "cond": "∃ z. 잔류자(z) ∧ 대상(e,z)",
+   "act": "∃ f. 가정법원(f) ∧ 등록기준지(z,f) ∧ 관할(f,e)",
+   "tgt": "부재선고 사건",
+   "tgt_class": "proceeding",
+   "obj": "부재선고사건",
+   "obj_class": "proceeding",
+   "note": "관할 법원은 잔류자의 등록기준지 가정법원으로 한정한다는 선언적 규정",
+   "id": "A6.N1",
+   "src": "L001264.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "d",
+    "r"
+   ],
+   "subject": "청구자(x)",
+   "cond": "부재선고청구서(c) ∧ 제출(x,c)",
+   "act": "첨부(c,d) ∧ 가족관계증명서(d) ∧ 첨부(c,r) ∧ 잔류자확인서(r) ∧ ∃ g. 도지사(g) ∧ 발행(g,r) ∧ 관할(g,원본적지)",
+   "tgt": "잔류자 확인서",
+   "tgt_class": "record",
+   "obj": "부재선고 청구서",
+   "obj_class": "record",
+   "note": "원본적지 관할 도지사의 관할 여부는 관할(예: 행정절차법 제6조) 참조; 원문의 '가족관계등록부의 증명서' 첨부 명령도 같은 슬롯에 포함",
+   "id": "A7.N1",
+   "src": "L001264.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "부재선고심판절차(x)",
+   "act": "준용대상규정(x)",
+   "tgt": "가사소송법 실종 규정",
+   "tgt_class": "rule",
+   "obj": "가사소송법",
+   "obj_class": "rule",
+   "note": "mutatis 규칙판정: 이 법 규정 외 사항에 한해 준용; 단서 '다만…공고는 하지 아니한다'는 공고에 대한 예외로 exempt 로 처리 가능하나 슬롯 분리 필요",
+   "id": "A9.N1",
+   "src": "L001264.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "부재선고신고(x)",
+   "cond": "⊤",
+   "act": "실종신고규정(x)",
+   "tgt": "부재선고 신고",
+   "tgt_class": "record",
+   "obj": "부재선고 신고",
+   "obj_class": "record",
+   "note": "준용 조문으로, 실종에 관한 규정을 필요한 읽기 변경 하에 적용한다",
+   "id": "A10.N1",
+   "src": "L001264.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "부재선고비용(x)",
+   "cond": "⊤",
+   "act": "면제(x)",
+   "tgt": "부재선고 비용",
+   "tgt_class": "money",
+   "obj": "부재선고 비용",
+   "obj_class": "money",
+   "note": "선언적 규정: 해당 비용은 면제된다는 효과를 선언",
+   "id": "A14.N1",
+   "src": "L001264.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "사람(x)",
+   "cond": "⊤",
+   "act": "⊤",
+   "tgt": "처벌",
+   "tgt_class": "measure",
+   "obj": "유기징역",
+   "obj_class": "measure",
+   "note": "벌칙 조항으로 예외 없는 처벌 규정",
+   "id": "A15.N1",
+   "src": "L001264.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사람(x) ∧ 이북이남이전(x)",
+   "cond": "잔류자(y)",
+   "act": "잔류자특례(x,y)",
+   "tgt": "부재선고 절차에 관한 특례",
+   "tgt_class": "proceeding",
+   "obj": "잔류자",
+   "obj_class": "personal_data",
+   "note": "목적 조항이므로 규범 효과는 특례 규정의 선언에 그침",
+   "id": "A1.N1",
+   "src": "L001264.A1"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A15",
+   "src": "L001264.A15",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "발급받다(e,x,i) ∧ 거짓부정방법(e) ∨ ∃ k. 행사목적(k,x) ∧ 위조변조(x,i) ∨ 행사목적(k,x) ∧ 거짓작성변작(x,i) ∨ 행사(e,x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 1
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A4.P1",
+   "src": "L001264.A4",
+   "as": "실종선고를 받은 것",
+   "who": "부재선고받음(x)",
+   "scope": {
+    "uids": [
+     "L001706.A997",
+     "L001706.A807"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

@@ -1,0 +1,1758 @@
+{
+ "law": "L012051",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "조사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A8.P1",
+   "gloss": "e 는 사건 조사, x 는 실태 조사를 하는 사람 — 문화다양성 실태조사"
+  },
+  {
+   "name": "공표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A8.P1",
+   "gloss": "e 는 공표 사건, c 는 공표 대상 결과"
+  },
+  {
+   "name": "실태조사결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A8.P1",
+   "gloss": "x 는 문화다양성 실태조사의 결과"
+  },
+  {
+   "name": "문화다양성실태조사",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012051.A8.P1",
+   "params": [
+    "i"
+   ],
+   "def": "실태조사결과(i)",
+   "gloss": "문화다양성 실태조사 (약칭 정의)"
+  },
+  {
+   "name": "문화체육관광부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A8.P1",
+   "gloss": "x 는 문화체육관광부장관"
+  },
+  {
+   "name": "조사항목및방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A8.P2",
+   "instrument": "대통령령",
+   "what": "문화다양성 실태조사의 조사항목 및 방법 등에 필요한 사항"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "정책보고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A9.P1",
+   "gloss": "x 는 문화다양성 정책 추진현황 및 평가결과 보고서를 작성하여 국회에 제출하는 행위의 주체 (사건 기준으로 쓰지 않음)"
+  },
+  {
+   "name": "보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A9.P1",
+   "gloss": "x 는 문화다양성 정책 추진현황 및 세부이행 평가결과에 관한 보고서"
+  },
+  {
+   "name": "보고서포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A9.P2",
+   "gloss": "c 는 보고서 b 에 포함되어야 하는 내용"
+  },
+  {
+   "name": "시행계획수립관리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A9.P2.I1",
+   "gloss": "c 는 기본계획에 따른 연도별 시행계획의 수립과 관리"
+  },
+  {
+   "name": "정책추진실태평가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A9.P2.I2",
+   "gloss": "c 는 문화다양성 정책 추진 실태 및 평가결과"
+  },
+  {
+   "name": "연차보고사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A9.P2.I4",
+   "instrument": "대통령령",
+   "what": "보고서에 포함될 그 밖의 사항"
+  },
+  {
+   "name": "보고필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A9.P3",
+   "instrument": "대통령령",
+   "what": "보고서의 작성 및 제출 등에 필요한 사항"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "문화다양성",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L012051.A2.I1",
+   "see": "L012051.A2.I1",
+   "gloss": "x 는 문화다양성 (정의어)"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A12.P1",
+   "gloss": "사건 e 가 대상 x 에 대한 지원 (문화예술·학술·체육·문화산업 등)"
+  },
+  {
+   "name": "문화시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A12.P2",
+   "gloss": "x 는 문화시설"
+  },
+  {
+   "name": "조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A12.P2",
+   "gloss": "사건 e 가 대상 x 를 조성하는 행위"
+  },
+  {
+   "name": "지원기준절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A12.P3",
+   "instrument": "대통령령",
+   "what": "제1항·제2항에 따른 지원의 기준 및 절차 등에 필요한 사항"
+  },
+  {
+   "name": "지원대상영역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A12.P1",
+   "gloss": "x 는 문화예술·학술·체육·문화산업 등 지원 영역 중 하나"
+  },
+  {
+   "name": "사회구성원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A13.P1",
+   "gloss": "x 는 사회구성원"
+  },
+  {
+   "name": "문화다양성이해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A13.P1",
+   "gloss": "사회구성원 x 가 문화다양성 c 를 이해함"
+  },
+  {
+   "name": "교육시설",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A13.P1",
+   "gloss": "x 는 학교를 포함한 교육시설 또는 교육단체"
+  },
+  {
+   "name": "문화다양성교육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A13.P1",
+   "gloss": "x 는 문화다양성 교육"
+  },
+  {
+   "name": "교육시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A13.P1",
+   "gloss": "사건 e 에서 교육 c 를 시행함"
+  },
+  {
+   "name": "교육대상내용",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A13.P2",
+   "instrument": "대통령령",
+   "what": "제1항 교육의 대상 및 내용 등 필요한 사항"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A15",
+   "gloss": "x 는 이 법에 따른 권한"
+  },
+  {
+   "name": "사무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A15",
+   "gloss": "x 는 문화체육관광부장관의 사무"
+  },
+  {
+   "name": "지방자치단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A15",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "문화다양성보호단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A15",
+   "gloss": "x 는 문화다양성의 보호 및 증진을 위하여 설립된 기관 또는 단체"
+  },
+  {
+   "name": "위임하다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012051.A15",
+   "gloss": "e 는 주체 a 가 권한 b 를 상대 c 에게 위임하는 사건"
+  },
+  {
+   "name": "위탁하다",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L012051.A15",
+   "gloss": "e 는 주체 a 가 사무 b 를 상대 c 에게 위탁하는 사건"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L012051.A15",
+   "instrument": "대통령령",
+   "what": "위임의 바와 절차",
+   "gloss": "위임이 대통령령으로 정하는 바에 따라 이루어짐"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "문화다양성의날",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A11.P1",
+   "gloss": "x 는 매년 5월 21일로 정해진 문화다양성의 날"
+  },
+  {
+   "name": "문화다양성주간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A11.P1",
+   "gloss": "x 는 문화다양성의 날부터 1주간인 문화다양성 주간"
+  },
+  {
+   "name": "날지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A11.P1",
+   "gloss": "사건 e 는 정부가 개체 d 를 문화다양성의 날로 정하는 행위"
+  },
+  {
+   "name": "주간지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A11.P1",
+   "gloss": "사건 e 는 정부가 개체 w 를 문화다양성 주간으로 정하는 행위"
+  },
+  {
+   "name": "행사사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A11.P2",
+   "gloss": "x 는 문화다양성의 날 행사에 필요한 사항"
+  },
+  {
+   "name": "정할권한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A11.P2",
+   "gloss": "x 는 개체 y 에 대해 행사사항을 따로 정할 수 있는 자"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A11.P2",
+   "gloss": "x 는 특별시장·광역시장·특별자치시장·도지사 또는 특별자치도지사"
+  },
+  {
+   "name": "문화적표현",
+   "arity": 1,
+   "kind": "def",
+   "src": "L012051.A2.I2",
+   "gloss": "x 는 개인·집단·사회의 창의성에서 비롯된 표현으로서 문화적 정체성 또는 가치를 지니는 것",
+   "params": [
+    "x"
+   ],
+   "def": "∃ p. 창의성(p) ∧ 비롯(x,p) ∧ 표현(x) ∧ 정체성(x) ∨ 가치(x)"
+  },
+  {
+   "name": "목적달성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A1",
+   "gloss": "이 법의 목적 달성"
+  },
+  {
+   "name": "보호",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A3.P1",
+   "gloss": "행위자 x 가 대상 y 를 보호한다"
+  },
+  {
+   "name": "강구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A3.P1",
+   "gloss": "행위자 x 가 대상 y(시책)를 강구한다"
+  },
+  {
+   "name": "권장보호육성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A3.P1",
+   "gloss": "행위자 x 가 문화예술 활동 y 를 권장·보호·육성한다"
+  },
+  {
+   "name": "재원마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A3.P1",
+   "gloss": "행위자 x 가 재원 y 를 적극 마련한다"
+  },
+  {
+   "name": "노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A3.P2",
+   "gloss": "행위자 x 가 정책 수립·조사·지원·교류협력 등 필요한 노력 y 를 한다"
+  },
+  {
+   "name": "차별",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A3.P3",
+   "gloss": "행위자 x 가 문화적 차이를 이유로 대상 y 에 대해 차별을 한다"
+  },
+  {
+   "name": "문화적차이",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A3.P3",
+   "gloss": "x 는 국적·민족·인종·종교·언어·지역·성별·세대 등에 따른 문화적 차이"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "부합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A256",
+   "gloss": "x 는 부합 (부동산·동산에의 부합)"
+  },
+  {
+   "name": "특별규정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012051.A5.P1",
+   "phrase": "특별한 규정",
+   "gloss": "x 는 문화다양성 보호와 증진에 관하여 다른 법률에 있는 특별한 규정"
+  },
+  {
+   "name": "제정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A5.P2",
+   "gloss": "사건 e 로 개체 x 가 다른 법률을 제정한다"
+  },
+  {
+   "name": "개정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A5.P2",
+   "gloss": "사건 e 로 개체 x 가 다른 법률을 개정한다"
+  },
+  {
+   "name": "다른법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A5.P2",
+   "gloss": "x 는 이 법이 아닌 다른 법률"
+  },
+  {
+   "name": "따르다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A5.P1",
+   "gloss": "x 가 이 법의 규정에 따른다"
+  },
+  {
+   "name": "국가보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A10.P1",
+   "gloss": "x 는 유네스코 협약 제9조에 따른 국가보고서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A10.P1",
+   "gloss": "사건 e 로 개체 x 를 작성"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A10.P1",
+   "gloss": "사건 e 로 개체 x 를 제출"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A10.P1",
+   "gloss": "위원회가 개체 x 를 심의"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A10.P2",
+   "gloss": "x 는 국가보고서 작성에 필요한 자료"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012051.A10.P2",
+   "phrase": "필요한 경우"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012051.A10.P2",
+   "phrase": "특별한 사유가 없으면"
+  },
+  {
+   "name": "중앙행정기관의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A10.P2",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "지방자치단체의장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A10.P2",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A10.P2",
+   "gloss": "사건 e 로 개체 x 에게 자료 제출을 요청"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A10.P2",
+   "gloss": "사건 e 로 요청에 따름"
+  },
+  {
+   "name": "사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A10.P2",
+   "gloss": "개체 y 에 대해 사유 s 가 존재함"
+  },
+  {
+   "name": "위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A7.P1",
+   "gloss": "x 는 문화다양성 위원회"
+  },
+  {
+   "name": "유네스코",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A1",
+   "gloss": "x 는 유네스코"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "심의조정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A7.P1",
+   "gloss": "e 는 위원회 x 가 사항 c 를 심의·조정하는 사건"
+  },
+  {
+   "name": "위원회구성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A7.P2",
+   "gloss": "x 는 위원장 1명을 포함한 20명 이내의 위원으로 구성된 위원회"
+  },
+  {
+   "name": "위원장지명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A7.P3",
+   "gloss": "e 는 장관 x 가 위원장 y 를 지명하는 사건 (y 는 공무원이 아닌 위원)"
+  },
+  {
+   "name": "위촉",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A7.P3.I2",
+   "gloss": "e 는 장관 x 가 사람 y 를 위촉하는 사건"
+  },
+  {
+   "name": "위원자격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A7.P3",
+   "gloss": "x 는 위원회 위원이 될 자격이 있는 사람 (차관급 공무원 또는 전문지식과 경험이 풍부한 사람)"
+  },
+  {
+   "name": "차관급공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A7.P3.I1",
+   "gloss": "x 는 대통령령으로 정하는 관계 중앙행정기관의 차관급 공무원"
+  },
+  {
+   "name": "전문경험자",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L012051.A7.P3.I2",
+   "phrase": "전문지식과 경험이 풍부한 사람"
+  },
+  {
+   "name": "위원회운영사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A7.P4",
+   "instrument": "대통령령",
+   "what": "위원회의 구성 및 운영 등에 필요한 사항"
+  },
+  {
+   "name": "차관급위원지정",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A7.P3.I1",
+   "instrument": "대통령령",
+   "what": "관계 중앙행정기관의 차관급 공무원 범위"
+  },
+  {
+   "name": "위촉방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A7.P3.I2",
+   "instrument": "대통령령",
+   "what": "문화다양성 위원 위촉의 방법"
+  },
+  {
+   "name": "장관차관지명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A7.P3.I1",
+   "gloss": "e 는 장관 x 가 차관 y 를 지명하는 사건"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "문화적표현자유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A4",
+   "gloss": "x 는 문화적 표현의 자유"
+  },
+  {
+   "name": "다양한문화적표현",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A4",
+   "gloss": "x 는 다른 사회구성원의 다양한 문화적 표현"
+  },
+  {
+   "name": "존중",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A4",
+   "gloss": "x 가 표현 y 를 존중한다"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "전문인력양성노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A14.P1",
+   "gloss": "x 가 전문인력 y 를 양성하기 위하여 노력한다"
+  },
+  {
+   "name": "전문인력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A14.P1",
+   "gloss": "x 는 문화다양성 보호와 증진에 필요한 전문인력"
+  },
+  {
+   "name": "전문인력양성사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L012051.A14.P2",
+   "instrument": "문화체육관광부령",
+   "what": "제1항에 따른 전문인력의 양성 등에 필요한 사항"
+  },
+  {
+   "name": "문화체육관광부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A14.P2",
+   "gloss": "x 는 문화체육관광부령"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A6.P1",
+   "gloss": "x 는 문화다양성 보호 및 증진 기본계획"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A6.P4",
+   "gloss": "x 는 기본계획 추진을 위한 연도별 시행계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P1",
+   "gloss": "사건 e 로 개체 x 를 수립"
+  },
+  {
+   "name": "확정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P3",
+   "gloss": "사건 e 로 개체 x 를 확정"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P3",
+   "gloss": "사건 e 로 개체 x 를 시행"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P2",
+   "gloss": "개체 x 에 사항 c 가 포함됨"
+  },
+  {
+   "name": "포함사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A6.P2",
+   "gloss": "x 는 기본계획에 포함되어야 하는 사항"
+  },
+  {
+   "name": "주기4년",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P1",
+   "gloss": "사건 e 가 개체 x 에 대해 4년마다 반복됨"
+  },
+  {
+   "name": "참여가능하게함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P5",
+   "gloss": "사건 e 로 사회구성원이 참여할 수 있도록 함 (개체 y)"
+  },
+  {
+   "name": "자료제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A6.P6",
+   "gloss": "x 는 필요한 자료의 제출"
+  },
+  {
+   "name": "협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P6",
+   "gloss": "사건 e 로 개체 x 에게 자료 제출을 요청"
+  },
+  {
+   "name": "협조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P6",
+   "gloss": "사건 e 로 요청받은 기관이 협조함"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A6.P6",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "법인단체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A6.P6",
+   "gloss": "x 는 관련 교육·연구 기관 및 법인·단체의 장"
+  },
+  {
+   "name": "문화다양성위원회",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L012051.A7.P1",
+   "src": "L012051.A6.P3",
+   "gloss": "x 는 문화다양성위원회"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P3",
+   "gloss": "사건 e 로 지방자치단체장의 의견을 들음 (개체 y)"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L012051.A6.P3",
+   "gloss": "사건 e 로 관계 중앙행정기관장과 협의 (개체 y)"
+  },
+  {
+   "name": "연도별",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L012051.A6.P4",
+   "gloss": "x 는 연도 단위 구분"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "문화다양성실태조사(i) ∧ 조사(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "act": "∃ e2 c. 공표(e2) ∧ 행위자(e2,x) ∧ 대상(e2,i) ∧ 내용(e2,c) ∧ 실태조사결과(c)",
+   "tgt": "조사 결과",
+   "tgt_class": "record",
+   "obj": "문화다양성 실태조사",
+   "obj_class": "proceeding",
+   "note": "공표는 할 수 있는 권한(may)이며 의무가 아님",
+   "id": "A8.N1",
+   "src": "L012051.A8.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "a"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ b. 보고서(b) ∧ 매년(a) ∧ 작성(a,x,b)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 대상(e,b) ∧ 상대방(e,국회) ∧ 시점(e,정기국회개회전)",
+   "tgt": "보고서",
+   "tgt_class": "record",
+   "obj": "보고서",
+   "obj_class": "record",
+   "note": "작성 의무와 제출 의무가 한 문장; 제출 기한은 정기국회 개회 전",
+   "id": "A9.N1",
+   "src": "L012051.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "보고서(b) ∧ 보고서포함사항(b,c)",
+   "act": "시행계획수립관리(c)",
+   "tgt": "시행계획 수립과 관리",
+   "tgt_class": "record",
+   "obj": "보고서",
+   "obj_class": "record",
+   "id": "A9.N2",
+   "src": "L012051.A9.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "보고서(b) ∧ 보고서포함사항(b,c)",
+   "act": "정책추진실태평가(c)",
+   "tgt": "정책 추진 실태 및 평가결과",
+   "tgt_class": "record",
+   "obj": "보고서",
+   "obj_class": "record",
+   "id": "A9.N3",
+   "src": "L012051.A9.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "보고서(b) ∧ 보고서포함사항(b,c)",
+   "act": "실태조사결과(c)",
+   "tgt": "실태조사 결과 및 분석",
+   "tgt_class": "record",
+   "obj": "보고서",
+   "obj_class": "record",
+   "id": "A9.N4",
+   "src": "L012051.A9.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "보고서(b) ∧ 보고서포함사항(b,c)",
+   "act": "연차보고사항(c)",
+   "tgt": "대통령령으로 정하는 사항",
+   "tgt_class": "record",
+   "obj": "보고서",
+   "obj_class": "record",
+   "id": "A9.N5",
+   "src": "L012051.A9.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "보고서(b)",
+   "act": "보고필요사항(b)",
+   "tgt": "작성 및 제출 등에 필요한 사항",
+   "tgt_class": "record",
+   "obj": "보고서",
+   "obj_class": "record",
+   "note": "위임 슬롯이지만 규범 형식으로 표시",
+   "id": "A9.N6",
+   "src": "L012051.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "문화다양성(x)",
+   "act": "∃ c. 지원(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 지원대상영역(c)",
+   "tgt": "문화예술 학술 체육 문화산업 등",
+   "tgt_class": "act",
+   "obj": "문화다양성",
+   "obj_class": "act",
+   "note": "주체는 국가와 지방자치단체 모두; 본 슬롯은 국가 주체 규범",
+   "id": "A12.N1",
+   "src": "L012051.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "문화다양성(x)",
+   "act": "∃ c. (조성(e,c) ∨ 지원(e,c)) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 문화시설(c)",
+   "tgt": "문화시설",
+   "tgt_class": "act",
+   "obj": "문화다양성",
+   "obj_class": "act",
+   "note": "주체는 국가와 지방자치단체 모두; 본 슬롯은 국가 주체 규범",
+   "id": "A12.N2",
+   "src": "L012051.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "사회구성원(y) ∧ 문화다양성(c)",
+   "act": "∃ e. 교육시행(e,x) ∧ 대상(e,c) ∧ 문화다양성교육(c)",
+   "tgt": "문화다양성 교육",
+   "tgt_class": "act",
+   "obj": "문화다양성 교육",
+   "obj_class": "act",
+   "note": "노력의무: 시행하도록 노력하여야 한다. 이행 기준 미정",
+   "id": "A13.N1",
+   "src": "L012051.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "권한(b) ∧ 대통령령정함(b,c)",
+   "act": "∃ e. 위임하다(e,x,b,c) ∧ 지방자치단체장(c)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "alt": "∃ e. 위탁하다(e,x,b,c) ∧ 문화다양성보호단체(c)",
+   "note": "N1 은 위임과 위탁을 선택 가능한 두 행위로 묶음; 위탁 부분은 alt 로 표현",
+   "id": "A15.N1",
+   "src": "L012051.A15"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 날지정(e,d) ∧ 행위자(e,x) ∧ 대상(e,d) ∧ 문화다양성의날(d)",
+   "tgt": "문화다양성의 날",
+   "tgt_class": "record",
+   "obj": "문화다양성의 날",
+   "obj_class": "record",
+   "note": "정부가 국민의 이해를 증진하기 위하여 날을 정하는 목적절은 cond 로 두지 않음",
+   "id": "A11.N1",
+   "src": "L012051.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "w",
+    "e"
+   ],
+   "subject": "정부(x)",
+   "cond": "⊤",
+   "act": "∃ e. 주간지정(e,w) ∧ 행위자(e,x) ∧ 대상(e,w) ∧ 문화다양성주간(w)",
+   "tgt": "문화다양성 주간",
+   "tgt_class": "record",
+   "obj": "문화다양성 주간",
+   "obj_class": "record",
+   "id": "A11.N2",
+   "src": "L012051.A11.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "정할권한(x,y)",
+   "cond": "행사사항(y)",
+   "act": "∃ e. 정할권한(x,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "행사에 필요한 사항",
+   "tgt_class": "rule",
+   "obj": "문화다양성의 날 행사",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "주체는 문화체육관광부장관 또는 시도지사 중 하나; 권한 근거는 정할권한 술어로 표현",
+   "id": "A11.N3",
+   "src": "L012051.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "목적달성(x)",
+   "tgt": "목적",
+   "tgt_class": "act",
+   "obj": "이법",
+   "obj_class": "rule",
+   "note": "목적 선언 조문으로 규범적 의무·권한을 부여하지 않음",
+   "id": "A1.N1",
+   "src": "L012051.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ b. 문화다양성(b) ∧ 보호(x,b)",
+   "tgt": "문화다양성",
+   "tgt_class": "rule",
+   "obj": "문화다양성",
+   "obj_class": "rule",
+   "note": "병렬 1/3 — 선언적 목적 표현으로 보고 규범성 약함",
+   "id": "A3.N1",
+   "src": "L012051.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ b. 문화예술활동(b) ∧ 권장보호육성(x,b)",
+   "tgt": "문화예술 활동",
+   "tgt_class": "act",
+   "obj": "문화다양성",
+   "obj_class": "rule",
+   "note": "병렬 2/3 — 문화다양성에 기반한 활동 대상",
+   "id": "A3.N2",
+   "src": "L012051.A3.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ r. 재원(r) ∧ 재원마련(x,r)",
+   "tgt": "재원",
+   "tgt_class": "money",
+   "obj": "문화다양성",
+   "obj_class": "rule",
+   "note": "병렬 3/3 — 이에 필요한 재원, 적극 마련",
+   "id": "A3.N3",
+   "src": "L012051.A3.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ p. 노력(p) ∧ 노력(x,p)",
+   "tgt": "정책 수립·조사·지원·교류 협력",
+   "tgt_class": "act",
+   "obj": "문화다양성",
+   "obj_class": "rule",
+   "note": "노력 의무의 세부 내용은 원문 나열 그대로 불확정",
+   "id": "A3.N4",
+   "src": "L012051.A3.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "문화적차이(z)",
+   "act": "∃ e. 차별(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,z)",
+   "tgt": "문화적 표현·문화예술 활동의 지원·참여",
+   "tgt_class": "act",
+   "obj": "문화적 차이",
+   "obj_class": "rule",
+   "exempt": "⊥",
+   "note": "차별 금지; '이유로' 는 문화적차이(z) 를 근거로 한 차별",
+   "id": "A3.N5",
+   "src": "L012051.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "¬ (∃ y. 특별규정(y))",
+   "act": "따르다(x,이법)",
+   "tgt": "이 법의 정하는 바",
+   "tgt_class": "rule",
+   "obj": "문화다양성",
+   "obj_class": "act",
+   "exempt": "∃ y. 다른법률(y) ∧ 특별규정(y)",
+   "note": "선언적 규정으로 수범자 제한 없음",
+   "id": "A5.N1",
+   "src": "L012051.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "⊤",
+   "cond": "∃ y. 다른법률(y) ∧ (제정(e,y) ∨ 개정(e,y))",
+   "act": "∃ e b. 행위자(e,x) ∧ 대상(e,b) ∧ 부합(b,이법)",
+   "tgt": "다른 법률",
+   "tgt_class": "rule",
+   "obj": "다른 법률",
+   "obj_class": "rule",
+   "note": "'부합'은 A5.P2 에서 이 법과의 적합성 요구 행위로 사용됨",
+   "id": "A5.N2",
+   "src": "L012051.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "d",
+    "f"
+   ],
+   "subject": "정부(x)",
+   "cond": "국가보고서(c)",
+   "act": "∃ e. 작성(e,c) ∧ 행위자(e,x) ∧ ∃ d. 심의(d,c) ∧ 행위자(d,위원회) ∧ ∃ f. 제출(f,c) ∧ 행위자(f,x) ∧ 상대방(f,유네스코)",
+   "tgt": "국가보고서",
+   "tgt_class": "record",
+   "obj": "국가보고서",
+   "obj_class": "record",
+   "note": "심의 후 제출 순서는 act 의 연속 사건으로 암묵 표현",
+   "id": "A10.N1",
+   "src": "L012051.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "필요(i)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ ∀ y. (중앙행정기관의장(y) ∨ 지방자치단체의장(y)) → (상대방(e,y) ∧ 대상(e,i))",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "병렬 호 1/2",
+   "id": "A10.N2",
+   "src": "L012051.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e",
+    "s"
+   ],
+   "subject": "중앙행정기관의장(y) ∨ 지방자치단체의장(y)",
+   "cond": "∃ e. 요청(e) ∧ 상대방(e,y)",
+   "act": "∃ f. 따름(f,y) ∧ 행위자(f,y) ∧ 대상(f,e)",
+   "exempt": "∃ s. 특별한사유(s) ∧ 사유(y,s)",
+   "tgt": "요청",
+   "tgt_class": "act",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "병렬 호 2/2; 특별한 사유 부존재가 조건",
+   "id": "A10.N3",
+   "src": "L012051.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "장관(x)",
+   "cond": "⊤",
+   "act": "∃ e. 설치(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "위원회",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "목록 항목 I1, 심의조정 대상은 기본계획의 수립 및 변경 사항",
+   "id": "A7.N1",
+   "src": "L012051.A7.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "기본계획 이행 평가",
+   "tgt_class": "record",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "목록 항목 I2",
+   "id": "A7.N2",
+   "src": "L012051.A7.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "실태조사 사항",
+   "tgt_class": "record",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "목록 항목 I3, 제8조 참조",
+   "id": "A7.N3",
+   "src": "L012051.A7.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "연차보고 사항",
+   "tgt_class": "record",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "목록 항목 I4, 제9조 참조",
+   "id": "A7.N4",
+   "src": "L012051.A7.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "관계 부처 간 협조 및 업무조정",
+   "tgt_class": "act",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "목록 항목 I5",
+   "id": "A7.N5",
+   "src": "L012051.A7.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "∃ e. 심의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "국가 간 협력",
+   "tgt_class": "act",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "목록 항목 I6",
+   "id": "A7.N6",
+   "src": "L012051.A7.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "위원회(x)",
+   "cond": "위원장(y) ∧ 인정(y,c)",
+   "act": "∃ e. 심의조정(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "위원장 인정 사항",
+   "tgt_class": "act",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "인정 주체 위원장; 인정 술어 미선언, '필요하다고 인정하는' 불확정 표현",
+   "id": "A7.N7",
+   "src": "L012051.A7.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "위원회구성(x)",
+   "tgt": "위원회",
+   "tgt_class": "body",
+   "obj": "위원회",
+   "obj_class": "body",
+   "id": "A7.N8",
+   "src": "L012051.A7.P2"
+  },
+  {
+   "slot": "N9",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "장관(x)",
+   "cond": "공무원아님(y) ∧ 위원(y,x)",
+   "act": "∃ e. 위원장지명(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "위원장",
+   "tgt_class": "person",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "병렬 1/2; 위원장이 공무원이 아닌 위원 중에서 지명됨",
+   "id": "A7.N9",
+   "src": "L012051.A7.P3"
+  },
+  {
+   "slot": "N10",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "위원회(x)",
+   "cond": "⊤",
+   "act": "∀ y. 위원(y,x) → (차관급공무원(y) ∨ 위촉(y)) ",
+   "tgt": "위원",
+   "tgt_class": "person",
+   "obj": "위원회",
+   "obj_class": "body",
+   "note": "병렬 2/2; 위원 구성 요건",
+   "id": "A7.N10",
+   "src": "L012051.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "사회구성원(x)",
+   "cond": "⊤",
+   "act": "문화적표현자유(x) ∧ 권리(x)",
+   "tgt": "문화적 표현의 자유와 권리",
+   "tgt_class": "right",
+   "obj": "문화적 표현",
+   "obj_class": "record",
+   "id": "A4.N1",
+   "src": "L012051.A4"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사회구성원(x)",
+   "cond": "다양한문화적표현(y)",
+   "act": "∃ e. 존중(x,y) ∧ 노력(x,y)",
+   "tgt": "다른 사회구성원의 다양한 문화적 표현",
+   "tgt_class": "record",
+   "obj": "문화적 표현",
+   "obj_class": "record",
+   "note": "원문은 존중하고 이해하기 위하여 노력하여야 한다 — 존중과 이해 모두 노력 대상",
+   "id": "A4.N2",
+   "src": "L012051.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "(국가(x) ∨ 지방자치단체(x))",
+   "cond": "문화다양성(y) ∧ 전문인력(y)",
+   "act": "전문인력양성노력(x,y)",
+   "tgt": "전문인력",
+   "tgt_class": "person",
+   "obj": "전문인력",
+   "obj_class": "personal_data",
+   "note": "주체는 국가 또는 지방자치단체; 대상 전문인력은 사람 개체이므로 obj_class 는 허용 목록 중 가장 가까운 값으로 둠",
+   "id": "A14.N1",
+   "src": "L012051.A14.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "⊤",
+   "act": "∃ b. 기본계획(b) ∧ 수립(e,b) ∧ 행위자(e,x) ∧ 주기4년(e,b)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A6.N1",
+   "src": "L012051.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ b. 기본계획(b) ∧ 포함사항(c)",
+   "act": "포함(b,c)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 1: 정책방향 및 추진목표",
+   "id": "A6.N2",
+   "src": "L012051.A6.P2.I1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ b. 기본계획(b) ∧ 포함사항(c)",
+   "act": "포함(b,c)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 2: 각 목의 사업 (세부 항목 가~사 미분해)",
+   "id": "A6.N3",
+   "src": "L012051.A6.P2.I2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ b. 기본계획(b) ∧ 포함사항(c)",
+   "act": "포함(b,c)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 3: 재원의 조달 및 운용",
+   "id": "A6.N4",
+   "src": "L012051.A6.P2.I3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "c"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "∃ b. 기본계획(b) ∧ 포함사항(c)",
+   "act": "포함(b,c)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 4: 그 밖에 필요한 사항 (포괄)",
+   "id": "A6.N5",
+   "src": "L012051.A6.P2.I4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "e1",
+    "e2",
+    "y",
+    "z",
+    "e3",
+    "w",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "기본계획(b) ∧ ∃ e1 y. 의견청취(e1,y) ∧ 지방자치단체장(y) ∧ ∃ e2 z. 협의(e2,z) ∧ 관계중앙행정기관장(z) ∧ 행위자(e2,x)",
+   "act": "∃ e3 w. 문화다양성위원회(w) ∧ 심의(e3,b) ∧ 확정(e,b) ∧ 행위자(e,x) ∧ 시행(e,b)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "확정·시행 둘 다 의무; 제7조 위원회 심의 참조 (N6 은 확정·시행 병합 표기)",
+   "id": "A6.N6",
+   "src": "L012051.A6.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "b",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "기본계획(b)",
+   "act": "∃ p. 시행계획(p) ∧ 수립(e,p) ∧ 행위자(e,x) ∧ 연도별(p) ∧ 대상(e,b)",
+   "tgt": "시행계획",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "id": "A6.N7",
+   "src": "L012051.A6.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "b",
+    "p",
+    "e"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "기본계획(b) ∧ 시행계획(p)",
+   "act": "참여가능하게함(e,사회구성원) ∧ 행위자(e,x) ∧ 대상(e,b)",
+   "tgt": "사회구성원 참여",
+   "tgt_class": "act",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "노력의무, 실질 결과 미규정",
+   "id": "A6.N8",
+   "src": "L012051.A6.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "문화체육관광부장관(x)",
+   "cond": "(∃ b. 기본계획(b)) ∨ (∃ p. 시행계획(p))",
+   "act": "∃ e. 협조요청(e,y) ∧ 행위자(e,x) ∧ 대상(e,자료제출) ∧ (관계중앙행정기관장(y) ∨ 지방자치단체장(y) ∨ 법인단체장(y))",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A6.N9",
+   "src": "L012051.A6.P6"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계중앙행정기관장(y) ∨ 지방자치단체장(y) ∨ 법인단체장(y)",
+   "cond": "협조요청(e,y)",
+   "act": "∃ e2. 협조(e2,y) ∧ 행위자(e2,y)",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "자료 제출",
+   "obj_class": "record",
+   "exempt": "∃ s. 특별한사유(s)",
+   "note": "특별한 사유가 없으면 협조의무",
+   "id": "A6.N10",
+   "src": "L012051.A6.P6"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

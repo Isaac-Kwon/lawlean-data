@@ -1,0 +1,2526 @@
+{
+ "law": "L002041",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "지방자치단체출연연구원",
+   "arity": 1,
+   "kind": "def",
+   "src": "L002041",
+   "gloss": "x 는 지방자치단체출연 연구원이다 (이 법 제2조 정의)",
+   "params": [
+    "x"
+   ],
+   "def": "연구원(x) ∧ ∃ g. 지방자치단체(g) ∧ 출연보조(g,x) ∧ 주목적연구(x)"
+  },
+  {
+   "name": "연구원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "x 는 연구원이다"
+  },
+  {
+   "name": "출연보조",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "g 가 x 를 출연(出捐)ㆍ보조한다"
+  },
+  {
+   "name": "주목적연구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "x 는 연구를 주된 목적으로 수행한다"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A186",
+   "gloss": "x 는 등기 (부동산 물권변동의 효력요건)"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "설립등기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A317",
+   "gloss": "x 는 회사의 설립등기"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "지방연구원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A3",
+   "gloss": "x 는 지방연구원 (시·도 또는 대도시에 둘 수 있는 연구원)"
+  },
+  {
+   "name": "시도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A4.P1",
+   "gloss": "x 는 특별시·광역시·도 등 시·도 (약칭 정의)"
+  },
+  {
+   "name": "대도시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A4.P2",
+   "gloss": "x 는 인구 50만 이상의 시 (대도시)"
+  },
+  {
+   "name": "성립",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A4.P3",
+   "gloss": "x 는 설립등기를 함으로써 성립한 상태"
+  },
+  {
+   "name": "설립등기사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A4.P4",
+   "gloss": "c 는 설립등기 사항 (목적·명칭·주된 사무소·장의 성명과 주소·공고의 방법 중 하나)"
+  },
+  {
+   "name": "설립절차필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L002041.A4.P5",
+   "instrument": "대통령령",
+   "what": "지방연구원의 설립절차 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "정관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A40",
+   "gloss": "x 는 법인 y 의 정관"
+  },
+  {
+   "name": "이사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A57",
+   "gloss": "x 는 법인 y 의 이사"
+  },
+  {
+   "name": "해산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A77",
+   "gloss": "x 는 법인·회사의 해산"
+  },
+  {
+   "name": "이사회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A390",
+   "gloss": "x 는 회사 y 의 이사회"
+  },
+  {
+   "name": "이사회두기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A10.P1",
+   "gloss": "x 는 지방연구원에 이사회를 두는 행위의 대상 개체"
+  },
+  {
+   "name": "이사회구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A10.P2",
+   "gloss": "x 는 이사회 y 를 이사장 및 원장을 포함한 이사로 구성한 상태"
+  },
+  {
+   "name": "의결사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A10.P3",
+   "gloss": "j 는 이사회가 의결하는 사항 목록의 항목"
+  },
+  {
+   "name": "정관변경사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A10.P3.I1",
+   "gloss": "j 는 정관변경에 관한 사항"
+  },
+  {
+   "name": "임원선임사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A10.P3.I2",
+   "gloss": "j 는 임원의 선임에 관한 사항"
+  },
+  {
+   "name": "사업예산사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A10.P3.I3",
+   "gloss": "j 는 지방연구원의 사업계획 및 예산에 관한 사항"
+  },
+  {
+   "name": "경영평가사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A10.P3.I4",
+   "gloss": "j 는 지방연구원의 경영 내용의 평가에 관한 사항"
+  },
+  {
+   "name": "해산사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A10.P3.I5",
+   "gloss": "j 는 지방연구원의 해산에 관한 사항"
+  },
+  {
+   "name": "운영사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A10.P3.I6",
+   "gloss": "j 는 지방연구원의 운영에 관한 사항"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "지방연구원설립필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A15",
+   "gloss": "x 는 지방연구원의 설립ㆍ운영을 위하여 필요한 경우에 해당한다"
+  },
+  {
+   "name": "공유재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "i 는 공유재산이다"
+  },
+  {
+   "name": "용도목적지장없음",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L002041.A15",
+   "phrase": "그 용도 및 목적에 지장을 주지 아니하는 범위에서",
+   "gloss": "사건 e 가 공유재산 i 의 용도 및 목적에 지장을 주지 않는다"
+  },
+  {
+   "name": "무상대부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A15",
+   "gloss": "사건 e 는 개체 i 를 무상으로 대부하는 행위이다"
+  },
+  {
+   "name": "무상사용수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A15",
+   "gloss": "사건 e 는 개체 i 를 무상으로 사용ㆍ수익하게 하는 행위이다"
+  },
+  {
+   "name": "대통령령절차",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L002041.A15",
+   "instrument": "대통령령",
+   "what": "무상 대부 또는 사용ㆍ수익의 방법과 절차"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "사업계획서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A17",
+   "gloss": "x 는 매 회계연도의 사업계획서"
+  },
+  {
+   "name": "예산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A17",
+   "gloss": "x 는 매 회계연도의 예산서"
+  },
+  {
+   "name": "작성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A17",
+   "gloss": "e 는 개체 y 를 작성하는 사건"
+  },
+  {
+   "name": "제출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A17",
+   "gloss": "e 는 서류를 제출하는 사건"
+  },
+  {
+   "name": "승인받다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A17",
+   "gloss": "e 는 승인을 받는 사건"
+  },
+  {
+   "name": "시장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L002041.A5.P2",
+   "see": "L002041.A5.P2",
+   "gloss": "x 는 시ㆍ도지사 또는 대도시 시장"
+  },
+  {
+   "name": "기간내",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L002041.A17",
+   "instrument": "대통령령",
+   "what": "제출 기간",
+   "gloss": "e 는 대통령령으로 정하는 기간 내에 이루어진 사건"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "감사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A66",
+   "gloss": "x 는 법인·회사 y 의 감사"
+  },
+  {
+   "name": "채무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A374",
+   "gloss": "x 는 채무"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "자본금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A451",
+   "gloss": "x 는 회사 y 의 자본금"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "공시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1",
+   "gloss": "x 가 사항 y 를 방법 z(인터넷 홈페이지)로 공개함"
+  },
+  {
+   "name": "사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1",
+   "gloss": "x 는 공시 대상 사항"
+  },
+  {
+   "name": "경영목표예산운영계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1.I1",
+   "gloss": "x 는 연도 y 의 경영목표와 예산 및 운영계획"
+  },
+  {
+   "name": "결산서",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1.I2",
+   "gloss": "x 는 연도 y 의 결산서"
+  },
+  {
+   "name": "임원운영인력현황",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1.I3",
+   "gloss": "x 는 연도 y 의 임원 및 운영인력 현황"
+  },
+  {
+   "name": "인건비집행현황",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1.I4",
+   "gloss": "x 는 연도 y 의 인건비 예산과 집행 현황"
+  },
+  {
+   "name": "경영평가결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1.I5",
+   "gloss": "x 는 제19조 경영평가의 결과"
+  },
+  {
+   "name": "감사결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1.I6",
+   "gloss": "x 는 외부기관 감사 결과ㆍ조치요구사항ㆍ이행결과"
+  },
+  {
+   "name": "연구실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1.I7",
+   "gloss": "x 는 연구과제ㆍ연구보고서ㆍ활용 결과 등 연구실적"
+  },
+  {
+   "name": "재무현황",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18_2.P1.I8",
+   "gloss": "x 는 자본금ㆍ채무 변동 등 재무 현황 또는 대통령령 정하는 중요 경영사항"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지방연구원 경영에 관한 중요한 사항의 범위",
+   "src": "L002041.A18_2.P1.I8"
+  },
+  {
+   "name": "공시시기주기",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "제1항 공시의 시기 및 주기 등",
+   "src": "L002041.A18_2.P2"
+  },
+  {
+   "name": "통지불능사유",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "불확정 — 원문에 없음, 사용 안 함",
+   "src": "L002041.A18_2.P1"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "법인격",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A3",
+   "gloss": "x 는 법인격을 가진다"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A5.P1",
+   "gloss": "x 의 정관에 사항 y 가 포함되어 있다"
+  },
+  {
+   "name": "목적사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P1.I1",
+   "gloss": "x 는 정관 필수 기재사항 중 목적"
+  },
+  {
+   "name": "명칭사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P1.I2",
+   "gloss": "x 는 정관 필수 기재사항 중 명칭"
+  },
+  {
+   "name": "소재지사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P1.I3",
+   "gloss": "x 는 정관 필수 기재사항 중 주된 사무소의 소재지"
+  },
+  {
+   "name": "업무집행사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P1.I4",
+   "gloss": "x 는 정관 필수 기재사항 중 업무 및 그 집행에 관한 사항"
+  },
+  {
+   "name": "재산회계사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P1.I5",
+   "gloss": "x 는 정관 필수 기재사항 중 재산 및 회계에 관한 사항"
+  },
+  {
+   "name": "임원직원사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P1.I6",
+   "gloss": "x 는 정관 필수 기재사항 중 임원·연구원 및 직원에 관한 사항"
+  },
+  {
+   "name": "이사회사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P1.I7",
+   "gloss": "x 는 정관 필수 기재사항 중 이사회에 관한 사항"
+  },
+  {
+   "name": "공고방법사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P1.I9",
+   "gloss": "x 는 정관 필수 기재사항 중 공고의 방법에 관한 사항"
+  },
+  {
+   "name": "승인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A5.P2",
+   "gloss": "사건 e 에서 승인기관 y 가 대상 정관변경을 승인함"
+  },
+  {
+   "name": "의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A5.P2",
+   "gloss": "사건 e 에서 이사회가 정관변경을 의결함"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P2",
+   "gloss": "x 는 시ㆍ도지사 (특별시장·통합특별시장·광역시장·특별자치시장·도지사·특별자치도지사)"
+  },
+  {
+   "name": "대도시시장",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L002041.A4.P2",
+   "gloss": "x 는 대도시 시장"
+  },
+  {
+   "name": "정관변경",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A5.P2",
+   "gloss": "x 는 지방연구원의 정관변경 행위"
+  },
+  {
+   "name": "임원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A6",
+   "gloss": "x 는 지방연구원의 임원"
+  },
+  {
+   "name": "이사장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A6.P1",
+   "gloss": "x 는 지방연구원의 이사장"
+  },
+  {
+   "name": "원장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A6.P1",
+   "gloss": "x 는 지방연구원의 원장"
+  },
+  {
+   "name": "비상근",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A6.P2",
+   "gloss": "x 는 비상근으로 근무한다"
+  },
+  {
+   "name": "두어야 할 임원수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A6.P1",
+   "gloss": "지방연구원 y 에 두는 이사·감사 등 임원의 수 상한 규정(이사 30명 이내, 감사 2명)"
+  },
+  {
+   "name": "이사회소집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A7.P1",
+   "gloss": "x 가 사건 e 로 이사회를 소집한다"
+  },
+  {
+   "name": "이사회의장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A7.P1",
+   "gloss": "x 가 이사회 회의의 의장이다"
+  },
+  {
+   "name": "대표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A7.P2",
+   "gloss": "x 가 지방연구원을 대표한다"
+  },
+  {
+   "name": "총괄",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A7.P2",
+   "gloss": "x 가 지방연구원의 업무를 총괄한다"
+  },
+  {
+   "name": "경영책임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A7.P2",
+   "gloss": "x 가 지방연구원의 경영 책임을 진다"
+  },
+  {
+   "name": "감사자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A7.P3",
+   "gloss": "x 는 감사"
+  },
+  {
+   "name": "감사수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A7.P3",
+   "gloss": "x 가 지방연구원의 업무 및 회계를 감사한다"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "선임",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A8.P1",
+   "gloss": "x 가 y 를 이사 중에서 선임한다 (정관 정하는 바에 따라)"
+  },
+  {
+   "name": "임명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A8.P2",
+   "gloss": "x 가 y 를 이사회 의결을 거쳐 임명한다"
+  },
+  {
+   "name": "추천받다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A8.P3",
+   "gloss": "x 가 학계·산업계 등의 추천을 받는다"
+  },
+  {
+   "name": "조례정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "이사 추천에 필요한 사항",
+   "src": "L002041.A8.P4"
+  },
+  {
+   "name": "임기",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A9.P1",
+   "gloss": "x 의 임기가 기간 c 이다"
+  },
+  {
+   "name": "임기3년",
+   "arity": 1,
+   "kind": "def",
+   "params": [
+    "x"
+   ],
+   "def": "임기(x,c) ∧ 기간(c)",
+   "src": "L002041.A9.P1",
+   "gloss": "임기는 각각 3년으로 한다 (기간 c 는 3년)"
+  },
+  {
+   "name": "연임가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A9.P1",
+   "gloss": "x 는 연임할 수 있다"
+  },
+  {
+   "name": "당연직이사",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L002041.A8.P3",
+   "src": "L002041.A8.P3",
+   "gloss": "당연직이사 (정의어)"
+  },
+  {
+   "name": "현직재임기간",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A9.P2",
+   "gloss": "x 의 임기가 현직 재임기간 c 이다"
+  },
+  {
+   "name": "독립성자율성보장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A12.P1",
+   "gloss": "x 의 연구 및 경영에서 독립성과 자율성이 보장된다"
+  },
+  {
+   "name": "경영혁신조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A12.P2",
+   "gloss": "e 는 지방연구원 경영혁신을 위하여 필요한 조치다"
+  },
+  {
+   "name": "재원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A13.P1",
+   "gloss": "c 는 지방연구원 x 의 운영 재원 중 하나이다"
+  },
+  {
+   "name": "운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A13.P1",
+   "gloss": "x 는 재원 c 로 운영된다"
+  },
+  {
+   "name": "출연금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A13.P1.I1",
+   "gloss": "x 는 출연금 또는 보조금이다"
+  },
+  {
+   "name": "수익금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A13.P1.I2",
+   "gloss": "x 는 수익사업으로 생긴 수익금이다"
+  },
+  {
+   "name": "기타수입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A13.P1.I3",
+   "gloss": "x 는 그 밖의 수입금이다"
+  },
+  {
+   "name": "교부",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L002041.A13.P2",
+   "gloss": "지방자치단체 x 는 지방연구원 y 에게 보조금 c 를 교부할 수 있다"
+  },
+  {
+   "name": "예산범위내",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "예산의 범위에서",
+   "src": "L002041.A13.P2",
+   "gloss": "교부가 예산 범위 안에서 이루어진다"
+  },
+  {
+   "name": "경비충당목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A13.P2",
+   "gloss": "교부 c 는 지방연구원 y 의 설립 및 운영 경비 충당을 위한 것이다"
+  },
+  {
+   "name": "재산운영관리사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "조례",
+   "what": "지방연구원의 재산운영 및 관리에 필요한 사항",
+   "src": "L002041.A13.P3"
+  },
+  {
+   "name": "수익사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A14",
+   "gloss": "x 가 사건 e 로 수익사업을 하는 행위"
+  },
+  {
+   "name": "경비조달",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A14",
+   "gloss": "x 가 목적 c 를 위해 경비를 조달하는 상태"
+  },
+  {
+   "name": "정관정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L002041.A14",
+   "instrument": "정관",
+   "what": "수익사업의 방법과 절차를 정관으로 정함"
+  },
+  {
+   "name": "사업연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A16",
+   "gloss": "x 는 지방연구원의 사업연도 단위 개체"
+  },
+  {
+   "name": "회계연도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A16",
+   "gloss": "x 는 지방자치단체의 회계연도 단위 개체"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A16",
+   "gloss": "x 는 y 에 따라 정해진다"
+  },
+  {
+   "name": "협의회",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L002041.A20.P1",
+   "gloss": "x 는 지방연구원협의회이다 (제20조 제1항 정의)"
+  },
+  {
+   "name": "구성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A20.P1",
+   "gloss": "사건 e 는 협의회 k 를 구성하는 행위이다"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A20.P2",
+   "gloss": "사건 e 는 협의회 k 에 행정적ㆍ재정적 지원을 하는 행위이다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "결의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A368",
+   "gloss": "x 는 회의체 y 의 결의"
+  },
+  {
+   "name": "설립목적위배지속",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L002041.A21",
+   "phrase": "설립목적에 현저히 위배되는 행위가 지속",
+   "gloss": "x 는 해당 지방연구원의 설립목적에 현저히 위배되는 행위가 지속된 상태이다"
+  },
+  {
+   "name": "재적이사과반찬성",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L002041.A21",
+   "phrase": "재적이사 2분의 1 이상의 찬성",
+   "gloss": "c 는 재적이사 2분의 1 이상의 찬성을 얻은 결의이다"
+  },
+  {
+   "name": "서면결의",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A21",
+   "gloss": "x 는 서면에 의한 결의이다"
+  },
+  {
+   "name": "지방연구원해산",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A21",
+   "gloss": "e 는 지방연구원 y 의 해산을 결의하는 사건이다"
+  },
+  {
+   "name": "지방연구원임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A23",
+   "gloss": "x 는 지방연구원의 임원ㆍ연구원ㆍ직원 또는 그 직에 있었던 사람"
+  },
+  {
+   "name": "공인회계사감사증명",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18.I2",
+   "gloss": "x 는 제18조제2호에 따른 공인회계사(감사증명서 제출 대상)"
+  },
+  {
+   "name": "비밀",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A23",
+   "gloss": "i 는 직무상 알게 된 비밀"
+  },
+  {
+   "name": "직무상알게됨",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A23",
+   "gloss": "x 가 비밀 i 를 직무상 알게 됨"
+  },
+  {
+   "name": "누설",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L002041.A23",
+   "gloss": "사건 e 에서 x 가 비밀 i 를 제3자에게 누설함"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "지방연구원임원연구원직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A24",
+   "gloss": "x 는 지방연구원의 임원·연구원 또는 직원이다"
+  },
+  {
+   "name": "형법적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A24",
+   "gloss": "x 는 형법 제129조부터 제132조까지의 규정이 적용되는 사항에 관한 행위의 주체다"
+  },
+  {
+   "name": "재단법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 재단법인"
+  },
+  {
+   "name": "준용대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A25",
+   "gloss": "규정 r 은 사건 e 에서 준용되는 민법 재단법인 규정이다"
+  },
+  {
+   "name": "재단법인규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A43",
+   "gloss": "x 는 민법 중 재단법인에 관한 규정이다"
+  },
+  {
+   "name": "본법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A25",
+   "gloss": "x 는 이 법에서 규정한 사항이다"
+  },
+  {
+   "name": "재무제표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A447",
+   "gloss": "x 는 회사 y 의 재무제표"
+  },
+  {
+   "name": "첨부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A18",
+   "gloss": "x 에 y 가 첨부됨"
+  },
+  {
+   "name": "감사증명서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18.I2",
+   "gloss": "x 는 공인회계사의 감사증명서"
+  },
+  {
+   "name": "시도지사필요인정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18.I2",
+   "gloss": "x 는 시ㆍ도지사 또는 대도시 시장이 필요하다고 인정한 경우"
+  },
+  {
+   "name": "결산명확서류",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18.I3",
+   "gloss": "x 는 결산의 내용을 명확하게 하는 데 필요한 서류"
+  },
+  {
+   "name": "사업실적보고서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A18",
+   "gloss": "x 는 사업실적 보고서"
+  },
+  {
+   "name": "회계연도종료기간내",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "회계연도 종료 후 제출 기간",
+   "src": "L002041.A18"
+  },
+  {
+   "name": "설립지원육성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A1",
+   "gloss": "x 는 지방자치단체출연 연구원의 설립ㆍ지원 및 육성 사항"
+  },
+  {
+   "name": "책임경영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A1",
+   "gloss": "x 는 지방자치단체출연 연구원의 체계적 관리 및 책임경영 사항"
+  },
+  {
+   "name": "연구원운영발전",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A1",
+   "gloss": "x 는 연구원의 합리적 운영과 발전 사항"
+  },
+  {
+   "name": "지방자치제도개선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A1",
+   "gloss": "x 는 지방자치제도의 개선 목적 사항"
+  },
+  {
+   "name": "지역발전문화창달",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A1",
+   "gloss": "x 는 지역발전 및 지방문화 창달 목적 사항"
+  },
+  {
+   "name": "제23조위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A26",
+   "gloss": "x 는 제23조(비밀엄수)를 위반한 사람"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "검사감독필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L002041.A22.P1",
+   "phrase": "필요하다고 인정할 때",
+   "gloss": "x 는 검사 및 감독을 위하여 필요하다고 인정되는 상태"
+  },
+  {
+   "name": "제출요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A22.P1",
+   "gloss": "사건 e 에서 시·도지사 또는 대도시 시장이 지방연구원에 서류 등 제출을 요구함"
+  },
+  {
+   "name": "관계서류장부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A22.P1",
+   "gloss": "x 는 관계 서류·장부 또는 그 밖의 참고자료"
+  },
+  {
+   "name": "사무재산검사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A22.P1",
+   "gloss": "사건 e 에서 소속 공무원이 지방연구원의 사무 및 재산상황을 검사함"
+  },
+  {
+   "name": "증표지님",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A22.P2",
+   "gloss": "x 가 권한을 표시하는 증표 y 를 지니고 있음"
+  },
+  {
+   "name": "증표제시",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L002041.A22.P2",
+   "gloss": "사건 e 에서 x 가 증표 c 를 상대방 y 에게 보여 줌"
+  },
+  {
+   "name": "경영평가실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "사건 e 에서 개체 x 가 지방연구원 y 에 대해 경영평가를 실시한다"
+  },
+  {
+   "name": "조치강구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "사건 e 에서 필요한 조치를 강구한다"
+  },
+  {
+   "name": "평가결과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "c 는 경영평가 e 의 결과이다"
+  },
+  {
+   "name": "평가항목포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "경영평가 e 에 항목 c 가 포함되어 있다"
+  },
+  {
+   "name": "경영목표달성도",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "x 는 경영목표의 달성도 평가 항목이다"
+  },
+  {
+   "name": "연구결과활용성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "x 는 연구결과의 활용성 평가 항목이다"
+  },
+  {
+   "name": "업무능률성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "x 는 업무의 능률성 평가 항목이다"
+  },
+  {
+   "name": "예산관리적정성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "x 는 예산관리의 적정성 평가 항목이다"
+  },
+  {
+   "name": "경영쇄신",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "사건 e 에서 x 가 지방연구원의 경영을 쇄신한다"
+  },
+  {
+   "name": "정책개발기능강화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041",
+   "gloss": "사건 e 에서 x 가 정책개발기능을 강화하기 위하여 행위한다"
+  },
+  {
+   "name": "소집요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A11.P1.I1",
+   "gloss": "사건 e 에서 x 가 이사회 소집을 요구한다"
+  },
+  {
+   "name": "재적이사과반수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A11.P3",
+   "gloss": "x 는 재적이사 과반수다"
+  },
+  {
+   "name": "출석",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A11.P2",
+   "gloss": "사람 x 가 회의 e 에 출석한다"
+  },
+  {
+   "name": "의견진술",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L002041.A11.P2",
+   "gloss": "x 가 사건 e 에서 의견 c 를 진술한다"
+  },
+  {
+   "name": "특별규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L002041.A11.P3",
+   "gloss": "이 법에 의결에 관한 특별한 규정이 있다"
+  },
+  {
+   "name": "정관위임사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L002041.A11.P4",
+   "instrument": "정관",
+   "what": "이사회 운영에 필요한 사항 (제1항부터 제3항까지 외)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "시도(x)",
+   "cond": "⊤",
+   "act": "∃ e. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 지방연구원(z)",
+   "tgt": "지방연구원",
+   "tgt_class": "body",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "id": "A4.N1",
+   "src": "L002041.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "대도시(x)",
+   "cond": "⊤",
+   "act": "∃ e z. 두다(e) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 지방연구원(z)",
+   "tgt": "지방연구원",
+   "tgt_class": "body",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "제1항에도 불구하고: 제1항의 시·도 한정을 배제하는 특칙 (대도시 추가)",
+   "id": "A4.N2",
+   "src": "L002041.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "∃ c. 설립등기(e,c) ∧ 주된사무소소재(e,x)",
+   "act": "성립(x)",
+   "tgt": "설립등기",
+   "tgt_class": "record",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "설립등기를 함으로써 성립하는 자동 효과 (constitutive)",
+   "id": "A4.N3",
+   "src": "L002041.A4.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "지방연구원(x)",
+   "act": "∃ b. 이사회두기(b) ∧ 대상(b,x)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "id": "A10.N1",
+   "src": "L002041.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "이사회(y) ∧ 지방연구원(x)",
+   "act": "∃ c. 이사회구성(c,y) ∧ 대상(c,y)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A10.N2",
+   "src": "L002041.A10.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "이사회(x)",
+   "cond": "정관변경사항(j)",
+   "act": "∃ e. 의결(e) ∧ 행위자(e,x) ∧ 대상(e,j)",
+   "tgt": "정관변경에 관한 사항",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A10.N3",
+   "src": "L002041.A10.P3.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "이사회(x)",
+   "cond": "임원선임사항(j)",
+   "act": "∃ e. 의결(e) ∧ 행위자(e,x) ∧ 대상(e,j)",
+   "tgt": "임원의 선임에 관한 사항",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A10.N4",
+   "src": "L002041.A10.P3.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "power",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "이사회(x)",
+   "cond": "사업예산사항(j)",
+   "act": "∃ e. 의결(e) ∧ 행위자(e,x) ∧ 대상(e,j)",
+   "tgt": "사업계획 및 예산",
+   "tgt_class": "record",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A10.N5",
+   "src": "L002041.A10.P3.I3"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "이사회(x)",
+   "cond": "경영평가사항(j)",
+   "act": "∃ e. 의결(e) ∧ 행위자(e,x) ∧ 대상(e,j)",
+   "tgt": "경영 내용의 평가",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A10.N6",
+   "src": "L002041.A10.P3.I4"
+  },
+  {
+   "slot": "N7",
+   "kind": "power",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "이사회(x)",
+   "cond": "해산사항(j)",
+   "act": "∃ e. 의결(e) ∧ 행위자(e,x) ∧ 대상(e,j)",
+   "tgt": "지방연구원의 해산",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A10.N7",
+   "src": "L002041.A10.P3.I5"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "이사회(x)",
+   "cond": "운영사항(j)",
+   "act": "∃ e. 의결(e) ∧ 행위자(e,x) ∧ 대상(e,j)",
+   "tgt": "지방연구원의 운영",
+   "tgt_class": "proceeding",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A10.N8",
+   "src": "L002041.A10.P3.I6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "지방연구원설립필요(x) ∧ 공유재산(i) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 용도목적지장없음(e,i)",
+   "act": "무상대부(e,i) ∨ 무상사용수익(e,i) ∧ 대통령령절차(e,i)",
+   "tgt": "공유재산",
+   "tgt_class": "record",
+   "obj": "공유재산",
+   "obj_class": "record",
+   "note": "허용 규범. 대통령령 위임 절차는 대통령령절차로 표시",
+   "id": "A15.N1",
+   "src": "L002041.A15"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "d",
+    "e"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사업계획서(d) ∧ 예산서(d) ∧ 작성(e,d) ∧ 행위자(e,x)",
+   "act": "∃ e2 y. 제출(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 시장(y) ∧ 대상(e2,d) ∧ 기간내(e2,d) ∧ ∃ e3. 승인받다(e3) ∧ 행위자(e3,x) ∧ 대상(e3,d)",
+   "tgt": "사업계획서와 예산서",
+   "tgt_class": "record",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "id": "A17.N2",
+   "src": "L002041.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사항(r) ∧ 경영목표예산운영계획(r,y)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "경영목표와 예산 및 운영계획",
+   "tgt_class": "record",
+   "obj": "경영정보",
+   "obj_class": "record",
+   "note": "방법=인터넷 홈페이지 공시는 공통 조건으로 보고 생략",
+   "id": "A18_2.N1",
+   "src": "L002041.A18_2.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사항(r) ∧ 결산서(r,y)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "전년도 결산서",
+   "tgt_class": "record",
+   "obj": "경영정보",
+   "obj_class": "record",
+   "id": "A18_2.N2",
+   "src": "L002041.A18_2.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사항(r) ∧ 임원운영인력현황(r,y)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "전년도 임원 및 운영인력의 현황",
+   "tgt_class": "record",
+   "obj": "경영정보",
+   "obj_class": "record",
+   "id": "A18_2.N3",
+   "src": "L002041.A18_2.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사항(r) ∧ 인건비집행현황(r,y)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "전년도 인건비 예산과 집행 현황",
+   "tgt_class": "record",
+   "obj": "경영정보",
+   "obj_class": "record",
+   "id": "A18_2.N4",
+   "src": "L002041.A18_2.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사항(r) ∧ 경영평가결과(r)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "경영평가의 결과",
+   "tgt_class": "record",
+   "obj": "경영정보",
+   "obj_class": "record",
+   "id": "A18_2.N5",
+   "src": "L002041.A18_2.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사항(r) ∧ 감사결과(r)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "외부기관의 감사 결과ㆍ조치요구사항 및 이행결과",
+   "tgt_class": "record",
+   "obj": "경영정보",
+   "obj_class": "record",
+   "id": "A18_2.N6",
+   "src": "L002041.A18_2.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사항(r) ∧ 연구실적(r)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "연구실적",
+   "tgt_class": "record",
+   "obj": "경영정보",
+   "obj_class": "record",
+   "id": "A18_2.N7",
+   "src": "L002041.A18_2.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "사항(r) ∧ 재무현황(r) ∧ 대통령령사항(r)",
+   "act": "∃ e. 공시(e) ∧ 행위자(e,x) ∧ 대상(e,r) ∧ 내용(e,r)",
+   "tgt": "자본금ㆍ채무 변동 등 재무 현황 및 중요 경영사항",
+   "tgt_class": "record",
+   "obj": "경영정보",
+   "obj_class": "record",
+   "id": "A18_2.N8",
+   "src": "L002041.A18_2.P1.I8"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방자치단체출연연구원(x)",
+   "cond": "⊤",
+   "act": "법인(x)",
+   "tgt": "법인",
+   "tgt_class": "rule",
+   "obj": "지방자치단체출연 연구원",
+   "obj_class": "body",
+   "note": "법인으로 한다는 것은 법인 성립을 선언하는 구성적 규정이다",
+   "id": "A3.N1",
+   "src": "L002041.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 목적사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 목적",
+   "id": "A5.N1",
+   "src": "L002041.A5.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 명칭사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 명칭",
+   "id": "A5.N2",
+   "src": "L002041.A5.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 소재지사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 주된 사무소의 소재지",
+   "id": "A5.N3",
+   "src": "L002041.A5.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 업무집행사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 업무 및 그 집행에 관한 사항",
+   "id": "A5.N4",
+   "src": "L002041.A5.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 재산회계사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 재산 및 회계에 관한 사항",
+   "id": "A5.N5",
+   "src": "L002041.A5.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 임원직원사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 임원·연구원 및 직원에 관한 사항",
+   "id": "A5.N6",
+   "src": "L002041.A5.P1.I6"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 이사회사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 이사회에 관한 사항",
+   "id": "A5.N7",
+   "src": "L002041.A5.P1.I7"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 정관변경사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 정관의 변경에 관한 사항",
+   "id": "A5.N8",
+   "src": "L002041.A5.P1.I8"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "∃ c. 포함(x,c) ∧ 공고방법사항(c)",
+   "tgt": "정관 기재사항",
+   "tgt_class": "record",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "정관 필수 기재사항 중 공고의 방법에 관한 사항",
+   "id": "A5.N9",
+   "src": "L002041.A5.P1.I9"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "정관변경(x)",
+   "act": "∃ e. 의결(e,x) ∧ ∃ y. 승인(e,y) ∧ 시도지사(y) ∨ 대도시시장(y)",
+   "tgt": "정관변경",
+   "tgt_class": "act",
+   "obj": "정관변경",
+   "obj_class": "act",
+   "note": "이사회 의결을 거쳐 시ㆍ도지사 또는 대도시 시장의 승인을 받아야 함",
+   "id": "A5.N10",
+   "src": "L002041.A5.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "y"
+   ],
+   "subject": "지방연구원(y)",
+   "cond": "⊤",
+   "act": "∃ a. 이사장(a) ∧ 원장(a) ∧ 임원수(y,a)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "이사장 1명 및 원장 1명을 포함하여 이사 30명 이내, 감사 2명을 둔다(수량 제한 포함)",
+   "id": "A6.N1",
+   "src": "L002041.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지방연구원(y)",
+   "cond": "임원(x) ∧ 원장이외(x,y)",
+   "act": "비상근(x)",
+   "tgt": "임원",
+   "tgt_class": "body",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "원장을 제외한 임원은 비상근으로 한다",
+   "id": "A6.N2",
+   "src": "L002041.A6.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이사장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 이사회소집(x,e) ∧ 이사회의장(x,e)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A7.N1",
+   "src": "L002041.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "대표(x,지방연구원)",
+   "tgt": "지방연구원",
+   "tgt_class": "body",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "id": "A7.N2",
+   "src": "L002041.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "총괄(x,업무)",
+   "tgt": "업무",
+   "tgt_class": "act",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "id": "A7.N3",
+   "src": "L002041.A7.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "원장(x)",
+   "cond": "⊤",
+   "act": "경영책임(x,지방연구원)",
+   "tgt": "경영 책임",
+   "tgt_class": "act",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "id": "A7.N4",
+   "src": "L002041.A7.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "감사자(x)",
+   "cond": "⊤",
+   "act": "감사수행(x,업무)",
+   "tgt": "업무 및 회계",
+   "tgt_class": "record",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "id": "A7.N5",
+   "src": "L002041.A7.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 선임(x,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "이사",
+   "tgt_class": "body",
+   "obj": "이사장",
+   "obj_class": "body",
+   "note": "정관으로 정하는 바에 따라",
+   "id": "A8.N1",
+   "src": "L002041.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "이사회(x)",
+   "cond": "의결(x)",
+   "act": "∃ e. 임명(e) ∧ 행위자(e,y) ∧ 대상(e,z)",
+   "tgt": "원장 및 감사",
+   "tgt_class": "body",
+   "obj": "이사장",
+   "obj_class": "body",
+   "note": "이사회 의결을 거쳐 이사장이 임명",
+   "id": "A8.N2",
+   "src": "L002041.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "이사(x)",
+   "cond": "당연직이사(x) ∨ (추천받다(x) ∧ 의결(z))",
+   "act": "사람(x) ∧ ∃ e. 임명(e) ∧ 행위자(e,y) ∧ 대상(e,x)",
+   "tgt": "이사",
+   "tgt_class": "body",
+   "obj": "이사",
+   "obj_class": "body",
+   "note": "당연직이사는 정관 명시; 임명권자 시·도지사 또는 대도시 시장",
+   "id": "A8.N3",
+   "src": "L002041.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "이사장(x) ∨ 원장(x) ∨ 이사(x,y) ∨ 감사(x,y)",
+   "cond": "¬ 당연직이사(x)",
+   "act": "임기(x,c) ∧ 기간(c) ∧ 임기3년(x)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "임기",
+   "obj_class": "right",
+   "note": "'각각 3년' 의 기간 c 는 3년; 당연직이사 제외",
+   "id": "A9.N1",
+   "src": "L002041.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x"
+   ],
+   "subject": "이사장(x) ∨ 원장(x) ∨ 이사(x,y) ∨ 감사(x,y)",
+   "cond": "¬ 당연직이사(x)",
+   "act": "연임가능(x)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "임기",
+   "obj_class": "right",
+   "note": "연임할 수 있다 (허용)",
+   "id": "A9.N2",
+   "src": "L002041.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "당연직이사(x)",
+   "cond": "기간(c) ∧ 현직재임기간(x,c)",
+   "act": "임기(x,c)",
+   "tgt": "임기",
+   "tgt_class": "right",
+   "obj": "임기",
+   "obj_class": "right",
+   "note": "당연직이사의 임기는 현직 재임기간",
+   "id": "A9.N3",
+   "src": "L002041.A9.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "⊤",
+   "act": "독립성자율성보장(x)",
+   "tgt": "독립성과 자율성",
+   "tgt_class": "right",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "연구 및 경영에서의 독립성·자율성 보장은 선언적 효력 규정",
+   "id": "A12.N1",
+   "src": "L002041.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "원장(x)",
+   "cond": "지방연구원(b) ∧ 원장(x)",
+   "act": "∃ b. 지방연구원(b) ∧ 경영혁신조치(e,b) ∧ 행위자(e,x)",
+   "tgt": "경영혁신 조치",
+   "tgt_class": "act",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "원장이 지방연구원의 경영혁신을 위하여 필요한 조치를 할 수 있다는 허용 규범",
+   "id": "A12.N2",
+   "src": "L002041.A12.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "재원(c,x)",
+   "act": "운영(x,c)",
+   "tgt": "재원",
+   "tgt_class": "money",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "재원 열거는 각 호(출연금 및 보조금, 수익금, 기타수입금)에 따른다",
+   "id": "A13.N1",
+   "src": "L002041.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "지방자치단체(x)",
+   "cond": "지방연구원(y) ∧ 경비충당목적(c,y) ∧ 출연금(c)",
+   "act": "교부(x,y,c) ∧ 예산범위내(x)",
+   "tgt": "출연금 및 보조금",
+   "tgt_class": "money",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "id": "A13.N2",
+   "src": "L002041.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "지방연구원(x) ∧ 경비조달(x,c) ∧ 정관정함(x,c)",
+   "act": "∃ e. 수익사업(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "수익사업",
+   "tgt_class": "act",
+   "obj": "경비",
+   "obj_class": "money",
+   "note": "정관으로 정하는 바에 따라라는 조건은 정관정함으로 옮김; 정관 내용은 위임 대상",
+   "id": "A14.N1",
+   "src": "L002041.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사업연도(x)",
+   "cond": "지방자치단체(y)",
+   "act": "따름(x,y) ∧ 회계연도(y)",
+   "tgt": "회계연도",
+   "tgt_class": "rule",
+   "obj": "사업연도",
+   "obj_class": "rule",
+   "note": "사업연도의 기준을 지방자치단체 회계연도로 정하는 선언적 조문",
+   "id": "A16.N1",
+   "src": "L002041.A16"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "∃ a. 지방연구원(a) ∧ 승인(a,x) ∧ 대상(a,k)",
+   "act": "∃ e. 구성(e,k) ∧ 행위자(e,x)",
+   "tgt": "협의회",
+   "tgt_class": "body",
+   "obj": "협의회",
+   "obj_class": "body",
+   "note": "승인 주체(시ㆍ도지사 또는 대도시 시장)는 조건에서 생략된 암묵 결속; 목적(정보교류 등)은 조건에 반영하지 않음",
+   "id": "A20.N1",
+   "src": "L002041.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "y",
+    "k"
+   ],
+   "subject": "지방자치단체(y) ∨ 지방연구원(y)",
+   "cond": "협의회(k)",
+   "act": "∃ e. 지원(e,k) ∧ 행위자(e,y)",
+   "tgt": "협의회",
+   "tgt_class": "body",
+   "obj": "협의회",
+   "obj_class": "body",
+   "note": "행정적ㆍ재정적 지원의 구체적 내용은 원문 불확정",
+   "id": "A20.N2",
+   "src": "L002041.A20.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e",
+    "c"
+   ],
+   "subject": "이사회(x) ∧ 지방연구원(y) ∧ 이사(y,x)",
+   "cond": "설립목적위배지속(y)",
+   "act": "∃ e c. 결의(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,c) ∧ 재적이사과반찬성(c,x) ∧ 지방연구원해산(e,y)",
+   "exempt": "서면결의(e)",
+   "tgt": "지방연구원의 해산",
+   "tgt_class": "proceeding",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "이사회 소속 관계는 암묵적 결속; 해산 결의 주체는 이사회로 본다",
+   "id": "A21.N1",
+   "src": "L002041.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "(지방연구원임직원(x) ∨ 공인회계사감사증명(x)) ∧ 비밀(i) ∧ 직무상알게됨(x,i)",
+   "cond": "⊤",
+   "act": "누설(e,x,i)",
+   "tgt": "직무상 알게 된 비밀",
+   "tgt_class": "record",
+   "obj": "비밀",
+   "obj_class": "personal_data",
+   "note": "'누설하거나 남용할 수 없다'를 두 규범으로 나누되 N1 은 누설 금지만 담음; 남용 금지는 원문상 같은 슬롯이므로 act 에 선택 결합 필요 시 별도 vocab 없이 주석 처리",
+   "id": "A23.N1",
+   "src": "L002041.A23"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "r"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "¬ 본법규정(r) ∧ 재단법인규정(r)",
+   "act": "∃ e. 준용대상(e,r) ∧ 행위자(e,x)",
+   "tgt": "민법 규정",
+   "tgt_class": "rule",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "준용 관계; 필요한 읽기 변경은 원문에 없음",
+   "id": "A25.N1",
+   "src": "L002041.A25"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "s"
+   ],
+   "subject": "지방연구원(x)",
+   "cond": "∃ y. 시도지사(y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,s) ∧ 결산서(s) ∧ 첨부(s,사업실적보고서) ∧ 첨부(s,재무제표) ∧ 첨부(s,감사증명서) ∧ 첨부(s,결산명확서류)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,x) ∧ 대상(e,s)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "note": "제출 기한(회계연도종료기간내)은 대통령령 위임; 감사증명서 첨부는 시ㆍ도지사 필요 인정 시에만 요구되는 조건(I2 단서)이므로 cond 에 그대로 반영해야 하나 본 식은 단순화함",
+   "id": "A18.N1",
+   "src": "L002041.A18"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 이(b) ∧ 법(b, x)",
+   "cond": "⊤",
+   "act": "설립지원육성(x) ∧ 책임경영(x) ∧ 연구원운영발전(x) ∧ 지방자치제도개선(x) ∧ 지역발전문화창달(x)",
+   "tgt": "기본적인 사항",
+   "tgt_class": "rule",
+   "obj": "지방자치단체출연 연구원",
+   "obj_class": "body",
+   "note": "조문 목적 선언. 규범적 효력 없음 (declaration)",
+   "id": "A1.N1",
+   "src": "L002041.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "시도지사대도시시장(x)",
+   "cond": "검사감독필요인정(x)",
+   "act": "∃ e. 제출요구(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,i) ∧ 관계서류장부(i) ∨ ∃ e2 y. 사무재산검사(e2) ∧ 행위자(e2,y) ∧ 행위자(y,x)",
+   "tgt": "지방연구원 사무 및 재산상황",
+   "tgt_class": "record",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "주체 선택적(any_of): 공무원 또는 시·도지사 중 누가 행하는지 원문상 명시 안 됨; 공무원 주체는 소속 공무원으로 위임 표현",
+   "id": "A22.N1",
+   "src": "L002041.A22.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "검사공무원(x)",
+   "cond": "∃ e. 사무재산검사(e) ∧ 행위자(e,x) ∧ 권한증표(c) ∧ 증표지님(x,c)",
+   "act": "∃ e. 증표제시(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 관계인(y)",
+   "tgt": "권한 증표",
+   "tgt_class": "record",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "증표지님 조건의 권한증표 술어 미선언; 관계인(y) 술어 미선언 — 필요시 추가",
+   "id": "A22.N2",
+   "src": "L002041.A22.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "시도지사시장(x)",
+   "cond": "⊤",
+   "act": "∃ e. 경영쇄신(e,x) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "지방연구원의 경영",
+   "tgt_class": "act",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "목적 선언; 실시 의무와 분리. 주체 any_of(시·도지사 또는 대도시 시장)",
+   "id": "A19.N1",
+   "src": "L002041.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "시도지사시장(x)",
+   "cond": "∃ e0. 경영쇄신(e0,x) ∧ 행위자(e0,x) ∧ 정책개발기능강화(e0,x)",
+   "act": "∃ e. 경영평가실시(e,x,y) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 조례정함(e)",
+   "tgt": "지방연구원에 대한 경영평가",
+   "tgt_class": "proceeding",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "‘시·도 및 대도시 조례로 정하는 바에 따라’는 위임(조례정함); 목적절은 cond 로 옮겼으나 결속 약함; 주체 any_of",
+   "id": "A19.N2",
+   "src": "L002041.A19.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "r"
+   ],
+   "subject": "시도지사시장(x)",
+   "cond": "∃ e0. 경영평가실시(e0,x,y) ∧ 행위자(e0,x) ∧ 평가결과(r,e0)",
+   "act": "∃ e. 조치강구(e) ∧ 행위자(e,x) ∧ 대상(e,r)",
+   "tgt": "평가 결과에 따른 필요한 조치",
+   "tgt_class": "measure",
+   "obj": "지방연구원",
+   "obj_class": "body",
+   "note": "‘그 결과에 따라’는 N2 의 경영평가 결과 r 을 가리킴; 주체 any_of",
+   "id": "A19.N3",
+   "src": "L002041.A19.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "이사장(x)",
+   "cond": "필요인정(x)",
+   "act": "∃ e. 이사회소집(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "필요하다고 인정할 때 (불확정 조건을 필요인정으로 둠)",
+   "id": "A11.N1",
+   "src": "L002041.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "r"
+   ],
+   "subject": "이사장(x)",
+   "cond": "∃ r. 소집요구(r,x) ∧ (재적이사과반수(r) ∨ 감사(r))",
+   "act": "∃ e. 이사회소집(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 기한내20일(e,r)",
+   "tgt": "이사회",
+   "tgt_class": "body",
+   "obj": "이사회",
+   "obj_class": "body",
+   "note": "소집요구일부터 20일 이내",
+   "id": "A11.N2",
+   "src": "L002041.A11.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "감사(x)",
+   "cond": "⊤",
+   "act": "∃ e2 c. 출석(e2,x) ∧ 의견진술(e2,c) ∧ 대상(e2,i)",
+   "tgt": "의견",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A11.N3",
+   "src": "L002041.A11.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이사회(x)",
+   "cond": "¬특별규정(x) → 재적이사과반수(x)",
+   "act": "의결(e,x)",
+   "tgt": "의결",
+   "tgt_class": "act",
+   "obj": "이사회",
+   "obj_class": "body",
+   "id": "A11.N4",
+   "src": "L002041.A11.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "j"
+   ],
+   "subject": "정관(x)",
+   "cond": "⊤",
+   "act": "정관위임사항(j,x)",
+   "tgt": "이사회 운영 사항",
+   "tgt_class": "act",
+   "obj": "정관",
+   "obj_class": "record",
+   "note": "제1항부터 제3항까지에서 규정한 사항 외",
+   "id": "A11.N5",
+   "src": "L002041.A11.P4"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A26.N1",
+   "src": "L002041.A26",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. 제23조위반(x)",
+   "trigger": "제23조위반(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 30000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A24",
+   "src": "L002041.A24",
+   "as": "공무원",
+   "who": "지방연구원임원연구원직원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

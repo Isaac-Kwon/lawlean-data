@@ -1,0 +1,828 @@
+{
+ "law": "L014994",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "교육세금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A5.P1",
+   "gloss": "x 는 「교육세법」에 따른 교육세 중 해당 회계연도의 예산으로 정하는 금액"
+  },
+  {
+   "name": "일반회계전입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A5.P1",
+   "gloss": "e 는 일반회계로부터 특별회계로 금액 c 를 전입하는 사건"
+  },
+  {
+   "name": "전입금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A5.P2",
+   "gloss": "x 는 제1항에 따른 전입금"
+  },
+  {
+   "name": "교육세세입예산액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A5.P2",
+   "gloss": "x 는 「교육세법」에 따른 교육세 세입 예산액"
+  },
+  {
+   "name": "고등평생교육지원제외금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A5.P2",
+   "gloss": "x 는 「고등ㆍ평생교육지원특별회계법」 제6조제1항에서 정하는 금액"
+  },
+  {
+   "name": "전입금산정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A5.P2",
+   "gloss": "c 는 금액 x 의 100분의 60 에 해당하는 전입금 금액"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A5.P3",
+   "gloss": "x 는 제4조의 사업"
+  },
+  {
+   "name": "예산정금액",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A5.P3",
+   "gloss": "x 는 예산에서 정하는 금액 (제1항 전입금 외)"
+  },
+  {
+   "name": "영유아교육보육질향상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A1",
+   "gloss": "x 는 영유아 교육ㆍ보육의 질을 높이는 것"
+  },
+  {
+   "name": "영유아특별회계설치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A1",
+   "gloss": "x 는 영유아특별회계를 설치하는 것"
+  },
+  {
+   "name": "운영사항규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A1",
+   "gloss": "x 는 영유아특별회계의 운영에 관한 사항을 규정하는 것"
+  },
+  {
+   "name": "영유아특별회계",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014994",
+   "gloss": "영유아특별회계법 제2조에서 정의된 특별회계 대상"
+  },
+  {
+   "name": "운용관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994",
+   "gloss": "x 가 c 를 운용ㆍ관리한다"
+  },
+  {
+   "name": "교육부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994",
+   "gloss": "x 는 교육부장관이다"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "세출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A4",
+   "gloss": "c 는 특별회계 k 의 세출로 정해진 지출"
+  },
+  {
+   "name": "지출",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A4",
+   "gloss": "x 는 지출"
+  },
+  {
+   "name": "무상교육무상보육비용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A4.I1",
+   "gloss": "x 는 취학 직전 3년 유아에 대한 무상교육·무상보육 소요 비용"
+  },
+  {
+   "name": "지원금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A4.I1",
+   "gloss": "x 는 지방자치단체에 교부하는 지원금"
+  },
+  {
+   "name": "어린이집운영경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A4.I2",
+   "gloss": "x 는 어린이집 운영·보육서비스 제공 및 지원에 필요한 경비"
+  },
+  {
+   "name": "차입금원리금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A4.I3",
+   "gloss": "x 는 제6조에 따른 차입금의 원리금"
+  },
+  {
+   "name": "운용경비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A4.I4",
+   "gloss": "x 는 특별회계 운용에 필요한 경비"
+  },
+  {
+   "name": "유치원",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L009621",
+   "see": "유아교육법",
+   "gloss": "x 는 유아교육법에 따른 유치원"
+  },
+  {
+   "name": "어린이집",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L000191",
+   "see": "영유아보육법",
+   "gloss": "x 는 영유아보육법에 따른 어린이집"
+  },
+  {
+   "name": "국회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A40",
+   "gloss": "x 는 국회"
+  },
+  {
+   "name": "세출재원부족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A6.P1",
+   "gloss": "x 의 특별회계 세출재원이 부족하다"
+  },
+  {
+   "name": "장기차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A6.P1",
+   "gloss": "사건 e 는 특별회계 부담의 장기차입이다"
+  },
+  {
+   "name": "국회의결",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A6.P1",
+   "gloss": "사건 a 는 금액 m 에 대한 국회 의결이다"
+  },
+  {
+   "name": "특별회계부담",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A6.P1",
+   "gloss": "사건 e 는 특별회계의 부담으로 행해진다"
+  },
+  {
+   "name": "자금일시부족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A6.P2",
+   "gloss": "x 의 특별회계 자금이 일시적으로 부족하다"
+  },
+  {
+   "name": "일시차입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A6.P2",
+   "gloss": "사건 e 는 특별회계 부담의 일시차입이다"
+  },
+  {
+   "name": "일시차입금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A6.P3",
+   "gloss": "c 는 사건 e 의 일시차입금이다"
+  },
+  {
+   "name": "회계연도내",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A6.P3",
+   "gloss": "사건 e 는 해당 회계연도 내에 이루어진다"
+  },
+  {
+   "name": "상환",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A6.P3",
+   "gloss": "사건 e 는 원리금의 상환이다"
+  },
+  {
+   "name": "원리금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A6.P3",
+   "gloss": "c 는 일시차입금의 원리금이다"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "특별회계세출예산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A8",
+   "gloss": "x 는 특별회계의 세출예산"
+  },
+  {
+   "name": "연도내미지출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A8",
+   "gloss": "x 의 세출예산 i 가 해당 회계연도 내에 지출되지 않았다"
+  },
+  {
+   "name": "이월사용가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A8",
+   "gloss": "예산 i 를 다음 회계연도에 이월하여 사용할 수 있다 (국가재정법 제48조 특례)"
+  },
+  {
+   "name": "특별회계",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014994.A2",
+   "see": "L014994.A2",
+   "gloss": "영유아특별회계 (정의어)"
+  },
+  {
+   "name": "잉여금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A9",
+   "gloss": "x 는 특별회계의 결산상 잉여금이다"
+  },
+  {
+   "name": "결산상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A9",
+   "gloss": "x 는 특별회계 k 의 결산에서 확정된 것이다"
+  },
+  {
+   "name": "세입이입",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014994.A9",
+   "gloss": "x 를 회계연도 y 의 세입으로 이입한다 (특별회계 k 에서)"
+  },
+  {
+   "name": "다음회계연도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A9",
+   "gloss": "y 는 결산 대상 회계연도 k 의 다음 회계연도이다"
+  },
+  {
+   "name": "예비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A28",
+   "gloss": "x 는 범죄의 예비"
+  },
+  {
+   "name": "예측불능지출",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L014994.A10",
+   "phrase": "예측할 수 없는 예산 외의 지출 또는 예산을 넘는 지출",
+   "gloss": "x 는 예측할 수 없는 예산 외 지출 또는 예산 초과 지출이다"
+  },
+  {
+   "name": "예비비계상",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014994.A10",
+   "gloss": "e 는 특별회계 x 가 세출예산 c 에 예비비를 계상하는 행위이다"
+  },
+  {
+   "name": "세출예산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A10",
+   "gloss": "c 는 세출예산이다"
+  },
+  {
+   "name": "예비비",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A10",
+   "gloss": "c 는 예비비이다"
+  },
+  {
+   "name": "충당목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A10",
+   "gloss": "e 는 그 지출에 충당하기 위한 것이다"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "집행",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 재판의 집행"
+  },
+  {
+   "name": "지원금교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A7.P1",
+   "gloss": "e 는 교육부장관이 지방자치단체에 제4조제1호 지원금을 교부하는 사건, c 는 그 지원금"
+  },
+  {
+   "name": "전입계획",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A7.P1",
+   "gloss": "e 는 지원금을 시ㆍ도 교육비특별회계에 전입하는 사건, c 는 그 지원금"
+  },
+  {
+   "name": "시도교육비특별회계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A7.P1",
+   "gloss": "x 는 시ㆍ도의 교육비특별회계"
+  },
+  {
+   "name": "시도교육감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A7.P1",
+   "gloss": "x 는 시ㆍ도 교육감"
+  },
+  {
+   "name": "편성집행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A7.P1",
+   "gloss": "e 는 시ㆍ도 교육감 x 가 지원금 c 를 편성ㆍ집행하는 사건"
+  },
+  {
+   "name": "보조금교부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A7.P2",
+   "gloss": "e 는 제4조제2호 경비의 일부를 시ㆍ도 등에 보조금으로 교부하는 사건, c 는 그 금액"
+  },
+  {
+   "name": "시도등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A7.P2",
+   "gloss": "x 는 시ㆍ도 등 (지방자치단체)"
+  },
+  {
+   "name": "목적사업수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A7.P3",
+   "gloss": "e 는 특별회계의 목적사업을 성실히 수행하는 사건, c 는 그 목적사업"
+  },
+  {
+   "name": "지원예산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A7.P3",
+   "gloss": "x 는 제1항 또는 제2항에 따라 지원된 예산"
+  },
+  {
+   "name": "목적외사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A7.P3",
+   "gloss": "e 는 지원예산 c 를 다른 용도에 사용하는 사건"
+  },
+  {
+   "name": "결산서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A7.P4",
+   "gloss": "x 는 제1항 지원금의 결산서"
+  },
+  {
+   "name": "결산서보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A7.P4",
+   "gloss": "e 는 결산서 c 를 다음 회계연도 4월 30일까지 교육부장관에게 보고하는 사건"
+  },
+  {
+   "name": "보조금집행실적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A7.P5",
+   "gloss": "x 는 제2항 경비 중 보조금 집행 실적"
+  },
+  {
+   "name": "실적보고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014994.A7.P5",
+   "gloss": "e 는 보조금 집행 실적 c 를 「보조금 관리에 관한 법률」 제27조에 따라 교육부장관에게 보고하는 사건"
+  },
+  {
+   "name": "특별시광역시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014994.A7.P5",
+   "gloss": "x 는 특별시장ㆍ광역시장ㆍ특별자치시장ㆍ도지사ㆍ특별자치도지사 등"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "교육세금액(c)",
+   "act": "일반회계전입(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "교육세 전입금",
+   "tgt_class": "money",
+   "obj": "특별회계 전입",
+   "obj_class": "act",
+   "note": "정부가 특별회계에 일반회계 금액을 전입하는 선언. 금액 기준은 예산 정함.",
+   "id": "A5.N1",
+   "src": "L014994.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "전입금(x)",
+   "cond": "교육세세입예산액(c) ∧ ¬ 고등평생교육지원제외금액(c)",
+   "act": "전입금산정(c,x)",
+   "tgt": "전입금",
+   "tgt_class": "money",
+   "obj": "전입금",
+   "obj_class": "money",
+   "note": "제1항 전입금 = (교육세 세입예산액 − 제6조제1항 금액) 의 100분의 60",
+   "id": "A5.N2",
+   "src": "L014994.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "정부(x)",
+   "cond": "사업(c)",
+   "act": "일반회계전입(e,c) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "사업 관련 전입금",
+   "tgt_class": "money",
+   "obj": "특별회계 전입",
+   "obj_class": "act",
+   "note": "제1항 전입금 외에 예산에서 정하는 금액을 추가 전입",
+   "id": "A5.N3",
+   "src": "L014994.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "영유아교육보육질향상(x) ∧ 영유아특별회계설치(x) ∧ 운영사항규정(x)",
+   "tgt": "영유아특별회계",
+   "tgt_class": "body",
+   "obj": "영유아특별회계",
+   "obj_class": "money",
+   "note": "목적 조항으로 규범 효력 없이 법의 목적 선언; 의미 있는 대상은 회계이므로 tgt 를 회계로 둠",
+   "id": "A1.N1",
+   "src": "L014994.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "영유아특별회계(c)",
+   "act": "운용관리(x,c)",
+   "tgt": "영유아특별회계",
+   "tgt_class": "money",
+   "obj": "영유아특별회계",
+   "obj_class": "money",
+   "note": "정의어 '특별회계' 약칭 도입 및 운용ㆍ관리 주체 선언",
+   "id": "A2.N1",
+   "src": "L014994.A2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "k",
+    "c"
+   ],
+   "subject": "특별회계(k)",
+   "cond": "⊤",
+   "act": "∀ c. 지출(c) ∧ 세출(c,k) ↔ (무상교육무상보육비용(c) ∨ 어린이집운영경비(c) ∨ 차입금원리금(c) ∨ 운용경비(c))",
+   "tgt": "지출",
+   "tgt_class": "money",
+   "obj": "특별회계",
+   "obj_class": "body",
+   "note": "각 호의 지출을 세출로 한다 — 열거 규정 (I1~I4 선택)",
+   "id": "A4.N1",
+   "src": "L014994.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "m",
+    "e"
+   ],
+   "subject": "특별회계(x)",
+   "cond": "세출재원부족(x) ∧ 국회의결(a,m) ∧ 행위자(a,국회)",
+   "act": "∃ e. 장기차입(e) ∧ 행위자(e,x) ∧ 특별회계부담(e,x) ∧ 금액(e,m)",
+   "tgt": "장기차입",
+   "tgt_class": "act",
+   "obj": "특별회계",
+   "obj_class": "body",
+   "note": "금액 m 은 국회 의결 범위 이내로 제한; 금액 수량 상한은 measure 로 처리하지 않음",
+   "id": "A6.N1",
+   "src": "L014994.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "특별회계(x)",
+   "cond": "자금일시부족(x)",
+   "act": "∃ e. 일시차입(e) ∧ 행위자(e,x) ∧ 특별회계부담(e,x)",
+   "tgt": "일시차입",
+   "tgt_class": "act",
+   "obj": "특별회계",
+   "obj_class": "body",
+   "id": "A6.N2",
+   "src": "L014994.A6.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "특별회계(x)",
+   "cond": "∃ e0. 일시차입(e0) ∧ 행위자(e0,x) ∧ 일시차입금(c,e0)",
+   "act": "∃ e. 상환(e) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ 회계연도내(e,y)",
+   "tgt": "일시차입금 원리금",
+   "tgt_class": "money",
+   "obj": "일시차입금",
+   "obj_class": "money",
+   "id": "A6.N3",
+   "src": "L014994.A6.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별회계(x)",
+   "cond": "특별회계세출예산(i) ∧ 대상(x,i) ∧ 연도내미지출(x,i)",
+   "act": "이월사용가능(x,i)",
+   "tgt": "세출예산",
+   "tgt_class": "money",
+   "obj": "특별회계",
+   "obj_class": "money",
+   "exempt": "⊥",
+   "note": "「국가재정법」 제48조의 이월 금지 규정을 배제하는 특칙(overrides), 수범자는 특별회계 자체",
+   "id": "A8.N1",
+   "src": "L014994.A8"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "k",
+    "x",
+    "y"
+   ],
+   "subject": "특별회계(k)",
+   "cond": "잉여금(x) ∧ 결산상(x,k) ∧ 다음회계연도(y,k)",
+   "act": "세입이입(x,y,k)",
+   "tgt": "결산상 잉여금",
+   "tgt_class": "money",
+   "obj": "특별회계",
+   "obj_class": "body",
+   "note": "주체는 특별회계이나 행위는 세입 이입이라는 회계 처리이므로 declaration 으로 분류; 이입의 실행 주체(기획재정부 등)는 원문에 없어 암묵적",
+   "id": "A9.N1",
+   "src": "L014994.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "f"
+   ],
+   "subject": "특별회계(x)",
+   "cond": "예측불능지출(f)",
+   "act": "∃ e c. 예비비계상(e,x,c) ∧ 세출예산(c) ∧ 예비비(c) ∧ 충당목적(e,f) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "세출예산에 예비비",
+   "tgt_class": "record",
+   "obj": "특별회계",
+   "obj_class": "body",
+   "note": "계상할 수 있다 — 허용(permission). 충당 목적 f 는 예측불능지출",
+   "id": "A10.N1",
+   "src": "L014994.A10"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "⊤",
+   "act": "∃ e c. 지원금교부(e,c) ∧ 행위자(e,x) ∧ 전입계획(e,c) ∧ 시도교육비특별회계(c)",
+   "tgt": "지원금",
+   "tgt_class": "money",
+   "obj": "지원금",
+   "obj_class": "money",
+   "note": "관할 예산 집행 방식을 선언하는 조문으로 의무 여부가 원문에 명시되지 않음",
+   "id": "A7.N1",
+   "src": "L014994.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "교육부장관(x)",
+   "cond": "지원금교부(c) ∧ 행위자(c,x)",
+   "act": "∃ e d. 보조금교부(e,d) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,d)",
+   "tgt": "보조금",
+   "tgt_class": "money",
+   "obj": "경비",
+   "obj_class": "money",
+   "note": "제4조제2호 경비 일부 교부 재량; 조건절 '해당 회계연도 예산 집행 시'를 cond 에 반영",
+   "id": "A7.N2",
+   "src": "L014994.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "시도교육감(x) ∨ 특별시광역시도지사(x)",
+   "cond": "⊤",
+   "act": "∃ e. 목적사업수행(e,x) ∧ 행위자(e,x)",
+   "tgt": "목적사업",
+   "tgt_class": "act",
+   "obj": "특별회계",
+   "obj_class": "act",
+   "note": "병렬 1/2",
+   "id": "A7.N3",
+   "src": "L014994.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "시도교육감(x) ∨ 특별시광역시도지사(x)",
+   "cond": "지원예산(c)",
+   "act": "목적외사용(e,c) ∧ 행위자(e,x)",
+   "tgt": "지원예산",
+   "tgt_class": "money",
+   "obj": "지원예산",
+   "obj_class": "money",
+   "note": "병렬 2/2; 제1항 또는 제2항 지원 예산",
+   "id": "A7.N4",
+   "src": "L014994.A7.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "시도교육감(x)",
+   "cond": "결산서(c)",
+   "act": "결산서보고(e,c) ∧ 행위자(e,x) ∧ 상대방(e,교육부장관)",
+   "tgt": "결산서",
+   "tgt_class": "record",
+   "obj": "결산서",
+   "obj_class": "record",
+   "note": "기한: 다음 회계연도 4월 30일까지 (수치 기한, open_texture 아님)",
+   "id": "A7.N5",
+   "src": "L014994.A7.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "특별시광역시도지사(x)",
+   "cond": "보조금집행실적(c)",
+   "act": "실적보고(e,c) ∧ 행위자(e,x) ∧ 상대방(e,교육부장관)",
+   "tgt": "보조금 집행 실적",
+   "tgt_class": "record",
+   "obj": "보조금 집행 실적",
+   "obj_class": "record",
+   "note": "「보조금 관리에 관한 법률」 제27조 절차에 따름; 보조금 정의는 해당 법 L000729.A2.I1 후보",
+   "id": "A7.N6",
+   "src": "L014994.A7.P5"
+  }
+ ],
+ "sanctions": [],
+ "deemings": []
+}

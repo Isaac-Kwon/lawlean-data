@@ -1,0 +1,201 @@
+{
+ "law": "L009511",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "운항중",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "x 는 운항 중인 상태(항해·정박·계류·대기 등 사용 상태)에 있다"
+  },
+  {
+   "name": "파괴",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "사건 e 로 개체 x 가 파괴된다"
+  },
+  {
+   "name": "손상",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "사건 e 로 개체 x 가 안전을 위험하게 할 만한 손상을 입는다"
+  },
+  {
+   "name": "선박또는해상구조물",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "x 는 선박 또는 해상구조물이다"
+  },
+  {
+   "name": "적재화물",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A7",
+   "gloss": "화물 g 는 선박 또는 해상구조물 s 에 적재되어 있다"
+  },
+  {
+   "name": "위험손상",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "안전을 위험하게 할 만한",
+   "src": "L009511.A7",
+   "gloss": "사건 e 의 손상이 안전을 위험하게 할 만한 것이다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A1",
+   "gloss": "x 는 법 y 의 목적 선언"
+  },
+  {
+   "name": "위해행위방지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A1",
+   "gloss": "x 는 운항 중인 선박 및 해상구조물에 대한 위해행위의 방지"
+  },
+  {
+   "name": "외국인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 외국인"
+  },
+  {
+   "name": "적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A3",
+   "gloss": "x 는 이 법을 적용받는 외국인"
+  },
+  {
+   "name": "영역밖범행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A3.I1",
+   "gloss": "c 는 대한민국 영역 밖에서 저지른 죄"
+  },
+  {
+   "name": "대한민국선박피해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A3.I1",
+   "gloss": "c 는 대한민국 선박에 대하여 저지른 죄"
+  },
+  {
+   "name": "해상구조물피해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L009511.A3.I2",
+   "gloss": "c 는 대한민국 대륙붕 해상구조물에 대하여 또는 그 해상구조물에서 저지른 죄"
+  },
+  {
+   "name": "제5조_제13조죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A3",
+   "gloss": "c 는 제5조부터 제13조까지의 죄 중 하나"
+  },
+  {
+   "name": "영역내소재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L009511.A3.I3",
+   "gloss": "x 는 대한민국 영역 안에 있음"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "s",
+    "e"
+   ],
+   "subject": "사람(x)",
+   "cond": "선박또는해상구조물(s) ∧ 운항중(s) ∧ 파괴(e,s) ∧ 행위자(e,x)",
+   "act": "⊥",
+   "tgt": "운항 중인 선박 또는 해상구조물",
+   "tgt_class": "measure",
+   "obj": "선박 또는 해상구조물",
+   "obj_class": "act",
+   "note": "파괴 또는 손상의 두 행위 유형 중 파괴 분기; 손상 분기는 별도 규범으로 두지 않고 vocab 손상 술어로 표현",
+   "id": "A7.N1",
+   "src": "L009511.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "∃ b. 법(b) ∧ x = b",
+   "cond": "⊤",
+   "act": "목적(x,위해행위방지)",
+   "tgt": "선박 안전 운항과 해상구조물 안전 보호",
+   "tgt_class": "rule",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언이므로 규범 효력 없음; 위해행위방지는 운항 중인 선박 및 해상구조물에 대한 위해행위 방지를 가리킴",
+   "id": "A1.N1",
+   "src": "L009511.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "외국인(x)",
+   "cond": "⊤",
+   "act": "적용대상(x)",
+   "tgt": "이 법",
+   "tgt_class": "rule",
+   "obj": "외국인",
+   "obj_class": "person",
+   "note": "각 호 중 하나에 해당하는 외국인에게 적용한다는 적용 범위 선언. 각 호의 조건은 적용대상(x) 의 정의로 아래 판정 슬롯에서 다룸",
+   "id": "A3.N1",
+   "src": "L009511.A3"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A7.N1",
+   "src": "L009511.A7",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "@breach[N1](x,s,e)",
+   "cap": []
+  }
+ ],
+ "deemings": []
+}

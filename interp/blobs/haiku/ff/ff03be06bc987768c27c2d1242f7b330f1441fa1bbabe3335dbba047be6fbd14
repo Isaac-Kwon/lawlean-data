@@ -1,0 +1,2776 @@
+{
+ "law": "L013103",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "아동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A4.P1",
+   "gloss": "x 는 아동 (아동복지법상 18세 미만인 사람, 외부 정의 후보)"
+  },
+  {
+   "name": "13세미만",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A4.P1",
+   "gloss": "x 는 13세 미만인 사람"
+  },
+  {
+   "name": "2세미만",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A4.P5",
+   "gloss": "x 는 2세 미만인 사람"
+  },
+  {
+   "name": "수급아동",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013103.A2.I3",
+   "params": [
+    "x"
+   ],
+   "def": "아동(x) ∧ 지급결정(x)",
+   "gloss": "제9조에 따라 아동수당 지급이 결정되어 받을 예정이거나 받고 있는 아동"
+  },
+  {
+   "name": "지급결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A2.I3",
+   "gloss": "x 는 제9조에 따라 아동수당 지급이 결정된 사람"
+  },
+  {
+   "name": "아동수당지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A4.P1",
+   "gloss": "e 는 개체 y 에게 아동수당을 지급하는 사건"
+  },
+  {
+   "name": "금액",
+   "arity": 1,
+   "kind": "measure",
+   "src": "L013103.A4.P1",
+   "gloss": "원 단위 금액"
+  },
+  {
+   "name": "비수도권인구감소지역거주",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A4.P6",
+   "gloss": "x 는 비수도권 또는 인구감소지역에 거주하는 사람"
+  },
+  {
+   "name": "대통령령추가지급금액",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A4.P5",
+   "instrument": "대통령령",
+   "what": "2세 미만 아동에게 추가 지급할 금액 (50만원 이상)"
+  },
+  {
+   "name": "대통령령비수도권추가금액",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A4.P6",
+   "instrument": "대통령령",
+   "what": "비수도권·인구감소지역 수급아동에게 추가 지급할 금액 (2만원 범위)"
+  },
+  {
+   "name": "지역사랑상품권지급",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L013103.A4.P7",
+   "see": "L013749.A2.I1",
+   "gloss": "x 는 지역사랑상품권으로 지급되는 아동수당"
+  },
+  {
+   "name": "인구감소지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A4.P7",
+   "gloss": "x 는 인구감소지역"
+  },
+  {
+   "name": "지방자치단체거주",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A4.P7",
+   "gloss": "x 는 지방자치단체 y 에 거주함"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "주소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A18",
+   "gloss": "x 는 사람 y 의 주소 (생활의 근거되는 곳)"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "출생아동",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A10_2.P1",
+   "gloss": "x 는 출생아동"
+  },
+  {
+   "name": "지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P1",
+   "gloss": "사건 e 로 개체 c 를 지급한다"
+  },
+  {
+   "name": "이용권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A10_2.P1",
+   "gloss": "x 는 첫만남이용권(이용권)"
+  },
+  {
+   "name": "보호조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P2",
+   "gloss": "사건 e 로 아동 x 가 보호조치된다"
+  },
+  {
+   "name": "계좌입금",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P2",
+   "gloss": "사건 e 로 계좌 c 에 입금한다"
+  },
+  {
+   "name": "보건복지부장관결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A10_2.P2",
+   "gloss": "x 는 보건복지부장관이 정한 경우"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P3",
+   "gloss": "사건 e 로 정보 c 를 제공한다"
+  },
+  {
+   "name": "관련정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P3",
+   "gloss": "c 는 이용권 관련 정보"
+  },
+  {
+   "name": "주소지관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P3",
+   "gloss": "x 는 출생아동 i 의 주민등록 주소지 관할 기관"
+  },
+  {
+   "name": "보호자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A2.I4",
+   "gloss": "y 는 아동 i 의 보호자"
+  },
+  {
+   "name": "요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P4",
+   "gloss": "사건 e 로 자료 c 의 제출을 요구한다"
+  },
+  {
+   "name": "인적사항요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P4",
+   "gloss": "c 는 이용권 지급에 필요한 인적사항 등 관련 자료"
+  },
+  {
+   "name": "수급거부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A10_2.P4",
+   "gloss": "x 는 수급을 원하지 아니하는 보호자"
+  },
+  {
+   "name": "검토",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P5",
+   "gloss": "사건 e 로 자료 c 를 검토한다"
+  },
+  {
+   "name": "지급대상결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P5",
+   "gloss": "사건 e 로 이용권 지급 여부 및 대상자를 결정한다"
+  },
+  {
+   "name": "통지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P6",
+   "gloss": "사건 e 로 결정 내용 및 이유를 통지한다"
+  },
+  {
+   "name": "결정내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10_2.P6",
+   "gloss": "c 는 결정 내용 및 이유"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L013103.A10_2.P6",
+   "phrase": "지체 없이",
+   "gloss": "행위 a 에서 사건 e 까지 지체 없이"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A10_2.P7",
+   "instrument": "대통령령",
+   "what": "이용권의 지급 대상ㆍ금액ㆍ방법, 이용기한 및 지급 절차 등 필요한 사항"
+  },
+  {
+   "name": "의사표시",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A107",
+   "gloss": "x 는 의사표시"
+  },
+  {
+   "name": "아동수당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A4.P1",
+   "gloss": "x 는 아동수당"
+  },
+  {
+   "name": "특별자치시장등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A10.P1",
+   "gloss": "x 는 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장"
+  },
+  {
+   "name": "지급결정일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10.P1",
+   "gloss": "사건 e 는 개체 i 의 지급 결정"
+  },
+  {
+   "name": "정기지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10.P1",
+   "gloss": "사건 e 가 매월 정기적 지급 방식으로 이루어짐"
+  },
+  {
+   "name": "일시지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10.P1",
+   "gloss": "사건 e 가 일시에 지급되는 방식으로 이루어짐"
+  },
+  {
+   "name": "철회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10.P2",
+   "gloss": "사건 e 는 수급 의사표시의 철회"
+  },
+  {
+   "name": "현금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10.P3",
+   "gloss": "사건 e 가 현금으로 이루어짐"
+  },
+  {
+   "name": "보육서비스이용권지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10.P4",
+   "gloss": "사건 e 가 보육서비스 이용권ㆍ아이돌봄서비스 이용권으로 이루어짐"
+  },
+  {
+   "name": "조례다른방법지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A10.P3",
+   "gloss": "사건 e 가 해당 지방자치단체 조례로 정하는 다른 방법으로 이루어짐"
+  },
+  {
+   "name": "보건복지부장관정함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A10.P1",
+   "gloss": "사건 e 는 보건복지부장관이 정한 경우에 해당"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A10.P5",
+   "instrument": "대통령령",
+   "what": "아동수당의 지급 시기ㆍ방법 및 절차 등 필요한 사항"
+  },
+  {
+   "name": "대통령령계좌지급조건",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A10.P1",
+   "instrument": "대통령령",
+   "what": "지급 날짜의 정함"
+  },
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "국외체류(2)",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A13.P1.I1",
+   "gloss": "x 가 기간 y 동안 국외에 체류한다"
+  },
+  {
+   "name": "체류기간길이",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A13.P1.I1",
+   "gloss": "사람 x 의 국외 체류가 기간 y 동안 지속된다"
+  },
+  {
+   "name": "지속90일이상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A13.P1.I1",
+   "gloss": "기간 x 가 90일 이상이다"
+  },
+  {
+   "name": "행방불명실종",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A13.P1.I2",
+   "gloss": "x 가 행방불명되거나 실종되었다"
+  },
+  {
+   "name": "사망추정",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A13.P1.I2",
+   "instrument": "대통령령",
+   "what": "행방불명·실종 등 대통령령으로 정하는 바에 따라 사망한 것으로 추정되는 경우의 기준"
+  },
+  {
+   "name": "준하는사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A13.P1.I3",
+   "instrument": "대통령령",
+   "what": "제1호 및 제2호에 준하는 경우로서 대통령령으로 정하는 경우"
+  },
+  {
+   "name": "지급정지사유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A13.P1",
+   "gloss": "x 가 아동수당 지급 정지 사유에 해당한다"
+  },
+  {
+   "name": "사유발생일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A13.P1",
+   "gloss": "사건 x 의 발생 시점이 사유 y 의 발생일이다"
+  },
+  {
+   "name": "사유소멸일",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A13.P1",
+   "gloss": "사건 x 의 소멸 시점이 사유 y 의 소멸일이다"
+  },
+  {
+   "name": "지급정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A13.P1",
+   "gloss": "아동수당 지급이 기간 y 동안 정지되었다"
+  },
+  {
+   "name": "서류제출거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A13.P2",
+   "gloss": "보호자 x 가 제7조제1항 서류 또는 자료를 제출하지 아니하거나 거짓 제출하였다"
+  },
+  {
+   "name": "조사질문방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A13.P2",
+   "gloss": "보호자 x 가 조사ㆍ질문을 거부ㆍ방해 또는 기피하거나 거짓 답변하였다"
+  },
+  {
+   "name": "보건복지부령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A13.P3",
+   "instrument": "보건복지부령",
+   "what": "제1항 및 제2항에 따른 지급 정지의 절차 등에 필요한 사항"
+  },
+  {
+   "name": "수급권",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A2.I1",
+   "gloss": "x 가 아동수당을 받을 권리 (아동수당 수급권)"
+  },
+  {
+   "name": "사유발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A14",
+   "gloss": "e 는 사건 i 의 사유가 발생한 사건(사유)"
+  },
+  {
+   "name": "국적상실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A14.I2",
+   "gloss": "x 가 국적을 상실함"
+  },
+  {
+   "name": "수급권상실사유",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L013103.A14.I3",
+   "instrument": "대통령령",
+   "what": "그 밖의 아동수당 수급권의 상실 사유"
+  },
+  {
+   "name": "아동수당관련자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A21",
+   "gloss": "x 는 이 법에 따른 아동수당 관련 자료 또는 정보"
+  },
+  {
+   "name": "전산화업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A21",
+   "gloss": "x 는 자료·정보의 처리·관리와 기록·관리 업무의 전산화"
+  },
+  {
+   "name": "사회보장정보시스템",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L000204.A37.P2",
+   "src": "L013103.A21",
+   "gloss": "x 는 사회보장기본법 제37조제2항의 사회보장정보시스템"
+  },
+  {
+   "name": "아동수당정보시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A21",
+   "gloss": "x 는 아동수당정보시스템"
+  },
+  {
+   "name": "연계활용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A21",
+   "gloss": "행위자 x 가 개체 y 를 연계·활용한다"
+  },
+  {
+   "name": "구축운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A21",
+   "gloss": "행위자 x 가 개체 y 를 구축·운영한다"
+  },
+  {
+   "name": "보건복지부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A21",
+   "gloss": "x 는 보건복지부장관"
+  },
+  {
+   "name": "대통령령에따름",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "자료·정보 처리 및 연계 절차 방식",
+   "src": "L013103.A21"
+  },
+  {
+   "name": "권리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 권리 (법이 인정하는 이익을 누릴 힘)"
+  },
+  {
+   "name": "아동수당수급권",
+   "arity": 1,
+   "kind": "def",
+   "src": "L013103.A2.I1",
+   "params": [
+    "x"
+   ],
+   "def": "권리(x) ∧ 받음(x)",
+   "gloss": "x 는 이 법에 따라 아동수당을 받을 권리"
+  },
+  {
+   "name": "받음예정또는받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A2.I3",
+   "gloss": "x 가 아동수당을 받을 예정이거나 받고 있음"
+  },
+  {
+   "name": "사실상보호양육",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A2.I4",
+   "gloss": "x 가 아동 y 를 사실상 보호·양육하고 있음"
+  },
+  {
+   "name": "노력",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A3.P1",
+   "gloss": "x 가 아동수당을 필요한 수준이 되도록 최대한 노력하는 행위의 주체"
+  },
+  {
+   "name": "아동수당목표달성",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013103.A3.P1",
+   "phrase": "필요한 수준이 되도록"
+  },
+  {
+   "name": "재원조성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A3.P2",
+   "gloss": "x 가 비용 부담을 가능하게 하는 재원을 조성한다"
+  },
+  {
+   "name": "아동수당사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A3.P3",
+   "gloss": "x 가 아동의 기본적 권리와 복지 증진을 위하여 아동수당을 사용한다"
+  },
+  {
+   "name": "양도",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A18.P1",
+   "gloss": "x 가 i 를 양도하는 것"
+  },
+  {
+   "name": "담보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A18.P1",
+   "gloss": "x 가 i 를 담보로 제공하는 것"
+  },
+  {
+   "name": "압류",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A18.P1",
+   "gloss": "x 가 i 를 압류 대상으로 하는 것"
+  },
+  {
+   "name": "아동수당금품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A18.P2",
+   "gloss": "아동수당으로 지급받은 금품"
+  },
+  {
+   "name": "환수권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A20",
+   "gloss": "x 는 제16조에 따른 환수금을 환수할 권리를 가진다"
+  },
+  {
+   "name": "행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A20",
+   "gloss": "e 는 권리 y 의 행사 사건이다"
+  },
+  {
+   "name": "시효소멸",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A20",
+   "gloss": "권리 y 는 시효의 완성으로 소멸했다"
+  },
+  {
+   "name": "5년경과",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013103.A20",
+   "phrase": "5년간 행사하지 아니하면",
+   "arity_note": "기간 경과 사실, 사건 a 와 권리 y"
+  },
+  {
+   "name": "아동수당업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A22",
+   "gloss": "x 가 수행하는 아동수당 업무의 원활한 수행 대상이 되는 업무"
+  },
+  {
+   "name": "처리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A22",
+   "gloss": "개체 x 가 정보·서류·자료 i 를 처리함"
+  },
+  {
+   "name": "제출받거나제공받은",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A22",
+   "gloss": "i 가 제7조에 따라 제출받거나 제공받은 서류·자료 또는 정보임"
+  },
+  {
+   "name": "수행자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A22",
+   "gloss": "x 가 보건복지부장관, 특별자치시장·특별자치도지사·시장·군수·구청장 또는 제23조제2항에 따라 업무를 위탁받은 한국사회보장정보원임"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "정보제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A5.P1",
+   "gloss": "사건 e 로 개체 c 를 제공한다"
+  },
+  {
+   "name": "아동수당정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A5.P1",
+   "gloss": "x 는 아동수당 지급의 대상ㆍ금액 등 아동수당 관련 정보"
+  },
+  {
+   "name": "관계기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A5.P2",
+   "gloss": "x 는 관계 기관의 장"
+  },
+  {
+   "name": "제공요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A5.P2",
+   "gloss": "사건 e 로 개체 c 의 제공을 요청한다"
+  },
+  {
+   "name": "자료정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A5.P2",
+   "gloss": "x 는 제7조제2항제2호 또는 제5호에 해당하는 자료 또는 정보"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013103.A5.P2",
+   "phrase": "필요한 경우",
+   "gloss": "x 의 제공이 아동수당 관련 정보 제공을 위하여 필요하다"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013103.A5.P2",
+   "phrase": "특별한 사유",
+   "gloss": "x 에 특별한 사유가 있다"
+  },
+  {
+   "name": "요청에따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A5.P2",
+   "gloss": "관계기관장 x 가 사건 e 의 요청에 따른다"
+  },
+  {
+   "name": "수수료사용료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A5.P3",
+   "gloss": "x 는 해당 법령에 따라 부과되는 수수료 또는 사용료"
+  },
+  {
+   "name": "자료정보제공받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A5.P3",
+   "gloss": "x 가 제2항에 따라 자료 또는 정보를 제공받음"
+  },
+  {
+   "name": "부과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A5.P3",
+   "gloss": "x 를 부과한다"
+  },
+  {
+   "name": "보건복지부령",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A5.P4",
+   "instrument": "보건복지부령",
+   "what": "정보 제공의 대상ㆍ내용ㆍ방법 및 절차 등에 필요한 사항"
+  },
+  {
+   "name": "이자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A379",
+   "gloss": "x 는 원본 y 의 이자"
+  },
+  {
+   "name": "상계",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A492",
+   "gloss": "x 는 상계"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "환수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A16.P1",
+   "gloss": "x 가 y 를 환수함"
+  },
+  {
+   "name": "환수사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A16.P1.I1",
+   "gloss": "c 는 사건 k 에 해당하는 환수 사유"
+  },
+  {
+   "name": "정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A16.P3",
+   "gloss": "x 가 y 의 지급을 정지함"
+  },
+  {
+   "name": "환수금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A16.P2",
+   "gloss": "x 는 환수금"
+  },
+  {
+   "name": "소명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A16.P3",
+   "gloss": "x 가 사유 y 를 보호자에게 소명하게 함"
+  },
+  {
+   "name": "부정수급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A16.P1.I1",
+   "gloss": "x 는 거짓이나 부정한 방법으로 아동수당을 받은 사건"
+  },
+  {
+   "name": "정지기간지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A16.P1.I2",
+   "gloss": "x 는 지급 정지 기간에 지급된 사건"
+  },
+  {
+   "name": "잘못지급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A16.P1.I3",
+   "gloss": "x 는 그 밖의 사유로 잘못 지급된 사건"
+  },
+  {
+   "name": "금액미만",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A16.P4.I1",
+   "gloss": "x 는 대통령령 금액 미만인 환수금"
+  },
+  {
+   "name": "환수곤란",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A16.P4.I2",
+   "gloss": "x 의 환수가 현저히 곤란하다고 인정되는 사건"
+  },
+  {
+   "name": "대통령령금액",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "환수금 면제 기준 금액",
+   "src": "L013103.A16.P4.I1"
+  },
+  {
+   "name": "대통령령이자",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "환수 이자율 및 산정 방법",
+   "src": "L013103.A16.P1"
+  },
+  {
+   "name": "대통령령환수절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "환수 방법 및 절차",
+   "src": "L013103.A16.P1"
+  },
+  {
+   "name": "현저히",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "현저히 곤란하다고 인정되는 경우",
+   "src": "L013103.A16.P4.I2"
+  },
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "이의있음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A19.P1",
+   "gloss": "x 는 제9조제1항 결정이나 이 법에 따른 처분에 이의가 있는 사람"
+  },
+  {
+   "name": "이의신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A19.P1",
+   "gloss": "c 는 처분 k 에 대한 이의신청"
+  },
+  {
+   "name": "처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A19.P1",
+   "gloss": "k 는 이 법에 따른 처분 또는 제9조제1항의 결정"
+  },
+  {
+   "name": "처분있음안날",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A19.P2",
+   "gloss": "a 는 처분 k 가 있음을 안 날(시점)"
+  },
+  {
+   "name": "서면",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A19.P2",
+   "gloss": "e 는 서면으로 한 행위"
+  },
+  {
+   "name": "정당사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013103.A19.P2",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "기간내불가증명",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A19.P2",
+   "gloss": "x 가 기간 내 이의신청이 불가능했음을 증명함 (처분 k 에 대해)"
+  },
+  {
+   "name": "사유소멸",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A19.P2",
+   "gloss": "사유 x 가 소멸한 날 (시점 a, 처분 k 기준)"
+  },
+  {
+   "name": "이의신청받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A19.P3",
+   "gloss": "처분권자 x 가 이의신청 c 를 받음"
+  },
+  {
+   "name": "위법부당인정",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013103.A19.P3",
+   "phrase": "처분이 위법ㆍ부당하다고 인정될 때"
+  },
+  {
+   "name": "부득이사유",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L013103.A19.P3",
+   "phrase": "그 기간 내에 조치를 할 수 없는 부득이한 사유"
+  },
+  {
+   "name": "청구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A249",
+   "gloss": "x 는 청구 (청구취지·청구원인으로 특정)"
+  },
+  {
+   "name": "청구가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A11.P1",
+   "gloss": "x 는 사건 a 에 대해 미지급 아동수당을 청구할 수 있다"
+  },
+  {
+   "name": "미지급아동수당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A11.P1",
+   "gloss": "x 는 미지급 아동수당"
+  },
+  {
+   "name": "수급아동사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A11.P1",
+   "gloss": "x 는 수급아동이 사망한 사건"
+  },
+  {
+   "name": "사망당시보호자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A11.P1",
+   "gloss": "x 는 아동 i 의 사망 당시 보호자"
+  },
+  {
+   "name": "미지급수당존재",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A11.P1",
+   "gloss": "사망 아동에게 지급되지 않은 아동수당이 있다"
+  },
+  {
+   "name": "결정지급여부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A11.P1",
+   "gloss": "x 는 사건 a 에 대해 지급 여부를 결정한다"
+  },
+  {
+   "name": "시장지자체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A11.P1",
+   "gloss": "x 는 특별자치시장·특별자치도지사·시장·군수·구청장"
+  },
+  {
+   "name": "지급여부통지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A11.P1",
+   "gloss": "사건 e 는 지급 여부를 보호자에게 통지하는 사건"
+  },
+  {
+   "name": "청구절차방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "미지급 아동수당 청구 절차·방법 등에 필요한 사항"
+  },
+  {
+   "name": "면제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A506",
+   "gloss": "x 는 채무의 면제"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A23.P1",
+   "gloss": "x 는 보건복지부장관의 이 법에 따른 권한"
+  },
+  {
+   "name": "위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A23.P1",
+   "gloss": "사건 e 로 권한 c 의 일부를 대통령령에 따라 위임할 수 있다"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A23.P2",
+   "gloss": "사건 e 로 업무 c 의 일부를 대통령령에 따라 한국사회보장정보원에 위탁할 수 있다"
+  },
+  {
+   "name": "업무위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A23.P4",
+   "gloss": "사건 e 로 제2항에 따른 업무 위탁이 이루어졌다"
+  },
+  {
+   "name": "비용보조가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A23.P4",
+   "gloss": "사건 e 로 위탁에 필요한 비용을 예산 범위에서 보조할 수 있다"
+  },
+  {
+   "name": "권한위임받음",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A23.P3",
+   "gloss": "x 는 권한을 위임 또는 위탁받은 자이다"
+  },
+  {
+   "name": "사용료면제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A23.P3",
+   "gloss": "사건 e 로 제7조 자료·정보에 대한 해당 법령상 사용료·수수료가 면제된다"
+  },
+  {
+   "name": "제공자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A23.P3",
+   "gloss": "c 는 제7조에 따라 제공되는 자료 또는 정보이다"
+  },
+  {
+   "name": "권한위임",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보건복지부장관 권한의 일부를 특별자치시장·특별자치도지사·시장·군수·구청장에게 위임하는 방법과 범위",
+   "src": "L013103.A23.P1"
+  },
+  {
+   "name": "업무위탁내용",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "보건복지부장관 또는 지자체장 업무의 일부를 한국사회보장정보원에 위탁하는 방법",
+   "src": "L013103.A23.P2"
+  },
+  {
+   "name": "예산범위",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013103.A23.P4",
+   "phrase": "예산의 범위에서"
+  },
+  {
+   "name": "필요비용",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013103.A23.P4",
+   "phrase": "그에 필요한"
+  },
+  {
+   "name": "특별자치시장또는군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A23.P1",
+   "gloss": "x 는 특별자치시장·특별자치도지사·시장·군수·구청장"
+  },
+  {
+   "name": "한국사회보장정보원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A23.P2",
+   "gloss": "x 는 사회보장급여법 제29조의 한국사회보장정보원"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A23.P2",
+   "gloss": "c 는 보건복지부장관 또는 지자체장의 업무"
+  },
+  {
+   "name": "해당법령사용료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A23.P3",
+   "gloss": "d 는 해당 법령에 따라 부과되는 사용료 또는 수수료"
+  },
+  {
+   "name": "제7조제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A23.P3",
+   "gloss": "사건 f 로 자료 c 가 제7조에 따라 제공된다"
+  },
+  {
+   "name": "목적선언",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A1",
+   "gloss": "사건 e 는 법령의 목적 선언, 대상 개체 c"
+  },
+  {
+   "name": "경제부담경감",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A1",
+   "gloss": "x 는 아동 양육에 따른 경제적 부담을 경감하는 상태"
+  },
+  {
+   "name": "성장환경조성",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A1",
+   "gloss": "x 는 건강한 성장 환경을 조성하는 상태"
+  },
+  {
+   "name": "복지증진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A1",
+   "gloss": "x 는 아동의 기본적 권리와 복지를 증진하는 상태"
+  },
+  {
+   "name": "지급받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A24.P2",
+   "gloss": "x 가 아동수당 i 를 지급받음"
+  },
+  {
+   "name": "거짓방법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A24.P2",
+   "gloss": "i 는 거짓이나 그 밖의 부정한 방법"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "결정취소가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A9.P3",
+   "gloss": "x 가 사건 i 의 지급 결정을 취소할 수 있다"
+  },
+  {
+   "name": "지급아니함결정가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A9.P3",
+   "gloss": "x 가 보호자 y 에게 아동수당을 지급하지 아니하는 결정을 할 수 있다"
+  },
+  {
+   "name": "서류미제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A9.P3",
+   "gloss": "보호자 x 가 제7조제1항 서류·자료를 제출하지 아니하거나 거짓 제출함"
+  },
+  {
+   "name": "조사거부",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A9.P3",
+   "gloss": "보호자 x 가 조사·질문을 거부·방해·기피하거나 거짓 답변함"
+  },
+  {
+   "name": "수급의사철회",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A9.P1",
+   "gloss": "보호자 x 가 수급 의사표시를 철회함 (제7조제1항 단서)"
+  },
+  {
+   "name": "결정통지내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A9.P2",
+   "gloss": "c 는 결정 내용 및 이유 (서면 또는 전자적 방법)"
+  },
+  {
+   "name": "보호자등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A9.P2",
+   "gloss": "x 는 보호자 또는 보건복지부령으로 정하는 보호자의 대리인 (보호자등)"
+  },
+  {
+   "name": "확인결정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A9.P1",
+   "gloss": "x 가 사건 i 에 관해 수급권 발생·변경·상실 사항을 확인하고 지급 여부를 결정함"
+  },
+  {
+   "name": "조사질문절차",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L013103.A7",
+   "gloss": "제7조에 따른 조사·질문 등 절차"
+  },
+  {
+   "name": "보건복지부령결정절차",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "제9조제1항~제3항 결정·결정취소의 절차 및 통지 등에 필요한 사항"
+  },
+  {
+   "name": "보건복지부령대리인",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "보건복지부령",
+   "what": "보호자의 대리인의 범위"
+  },
+  {
+   "name": "범죄",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A1",
+   "gloss": "x 는 범죄 (구성요건에 해당하고 위법·유책한 행위)"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "보호자변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A12.P1",
+   "gloss": "사건 e 로 개체 y 의 보호자가 다른 보호자로 바뀐다"
+  },
+  {
+   "name": "아동학대범죄행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A12.P1.I1",
+   "gloss": "x 가 아동학대범죄를 범함"
+  },
+  {
+   "name": "임시조치처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A12.P1.I1",
+   "gloss": "x 에 대해 아동학대처벌법 제19조 임시조치가 있음"
+  },
+  {
+   "name": "보호처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A12.P1.I1",
+   "gloss": "x 에 대해 아동학대처벌법 제36조 보호처분이 있음"
+  },
+  {
+   "name": "피해아동보호명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A12.P1.I1",
+   "gloss": "x 에 대해 아동학대처벌법 제47조 피해아동보호명령이 있음"
+  },
+  {
+   "name": "수용사실상보호곤란",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A12.P1.I2",
+   "gloss": "보호자 x 가 시설에 수용되어 아동 y 를 사실상 보호하기 어렵거나 적합하지 아니함"
+  },
+  {
+   "name": "여성수용자유아양육",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A12.P1.I2",
+   "gloss": "여성수용자가 수급아동인 유아를 교정시설에서 양육함 (예외)"
+  },
+  {
+   "name": "대통령령보호사유",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A12.P1.I3",
+   "instrument": "대통령령",
+   "what": "그 밖에 수급아동의 보호를 위하여 필요한 경우"
+  },
+  {
+   "name": "보건복지부령보호자변경절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A12.P2",
+   "instrument": "보건복지부령",
+   "what": "보호자 변경의 절차 및 방법 등에 필요한 사항"
+  },
+  {
+   "name": "문서",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 문서 (전자문서 포함 여부는 법령별 정의에 따름)"
+  },
+  {
+   "name": "고지받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A17.P1",
+   "gloss": "x 가 사건 k 에 대해 환수금 납입 고지를 받았다"
+  },
+  {
+   "name": "납입고지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A17.P1",
+   "gloss": "사건 e 로 환수금을 문서로 납입 고지한다"
+  },
+  {
+   "name": "납부기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A17.P1",
+   "gloss": "기한 c 는 환수금 k 의 납부기한이다"
+  },
+  {
+   "name": "체납",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A17.P2",
+   "gloss": "사람 x 가 기한 c 까지 환수금 k 를 납부하지 않았다"
+  },
+  {
+   "name": "독촉받음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A17.P3",
+   "gloss": "사람 x 가 사건 k 로 독촉을 받았다"
+  },
+  {
+   "name": "체납처분징수",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A17.P3",
+   "gloss": "사건 e 로 환수금 k 를 지방세 체납처분의 예에 따라 징수한다"
+  },
+  {
+   "name": "독촉기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A17.P2",
+   "gloss": "기한 c 는 독촉 사건 k 에 대해 정한 기한"
+  },
+  {
+   "name": "독촉방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "독촉의 방법",
+   "src": "L013103.A17.P2"
+  },
+  {
+   "name": "과태료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L013103.A26",
+   "gloss": "x 는 과태료"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L013103.A26.P1",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "과태료부과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A26.P3",
+   "gloss": "사건 e 로 개체 c 에 과태료를 부과한다"
+  },
+  {
+   "name": "신고불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A26.P2",
+   "gloss": "x 가 제15조에 따른 신고를 하지 아니함"
+  },
+  {
+   "name": "의무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 의무 (법이 요구하는 작위·부작위의 구속)"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "고의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A750",
+   "gloss": "x 는 행위 y 의 결과를 인식·의욕하였다 (고의). 형법 제13조와 같은 기호"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "신고",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A15.P1",
+   "gloss": "사건 e 로 개체 c 를 신고한다"
+  },
+  {
+   "name": "신고사유보건복지부령",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L013103.A15.P1.I4",
+   "instrument": "보건복지부령",
+   "what": "그 밖에 신고가 필요한 사유"
+  },
+  {
+   "name": "신고내용방법절차",
+   "arity": 0,
+   "kind": "delegated",
+   "src": "L013103.A15.P3",
+   "instrument": "보건복지부령",
+   "what": "제1항에 따른 신고의 내용·방법 및 절차 등 필요한 사항"
+  },
+  {
+   "name": "사망신고의무자",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L010444.A85",
+   "see": "가족관계의 등록 등에 관한 법률 제85조",
+   "gloss": "x 는 가족관계의 등록 등에 관한 법률 제85조의 신고의무자"
+  },
+  {
+   "name": "사망신고완료",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L013103.A15.P2",
+   "gloss": "x 가 같은 법 제84조에 따라 수급아동 y 의 사망신고를 함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "아동수당(x)",
+   "cond": "아동(y) ∧ 13세미만(y)",
+   "act": "∃ e. 아동수당지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,10만원)",
+   "tgt": "아동수당",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "주체 '아동수당'은 급부 자체; 지급 주체는 법 문맥상 국가·지방자치단체로 추정되나 원문에 명시 없음",
+   "id": "A4.N1",
+   "src": "L013103.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "아동수당(x)",
+   "cond": "2세미만(y)",
+   "act": "∃ e m. 아동수당지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,m) ∧ 대통령령추가지급금액(m)",
+   "tgt": "추가 금액",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "제1항 예외 취지의 추가지급; 실제 금액은 위임 대상",
+   "id": "A4.N2",
+   "src": "L013103.A4.P5"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "아동수당(x)",
+   "cond": "수급아동(y) ∧ 비수도권인구감소지역거주(y)",
+   "act": "∃ e m. 아동수당지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,m) ∧ 대통령령비수도권추가금액(m)",
+   "tgt": "추가 금액",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "제1항 예외; 2만원 범위 내 위임",
+   "id": "A4.N3",
+   "src": "L013103.A4.P6"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "아동수당(x)",
+   "cond": "수급아동(y) ∧ 인구감소지역(z) ∧ 지방자치단체거주(y,z) ∧ 지역사랑상품권지급(x)",
+   "act": "∃ e. 아동수당지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,1만원추가)",
+   "tgt": "추가 금액",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "제10조제3항 단서 조건 결속; 1만원 상응 금액은 상수 금액 1만원으로 표현",
+   "id": "A4.N4",
+   "src": "L013103.A4.P7"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "출생아동(i)",
+   "act": "∃ e c. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,c) ∧ 이용권(c)",
+   "tgt": "첫만남이용권",
+   "tgt_class": "money",
+   "obj": "이용권",
+   "obj_class": "money",
+   "note": "200만원 이상, 경감 목적은 목적절",
+   "id": "A10_2.N1",
+   "src": "L013103.A10_2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "보건복지부장관결정(x)",
+   "cond": "출생아동(i) ∧ 보호조치(x,i)",
+   "act": "∃ e. 계좌입금(e) ∧ 행위자(e,x) ∧ 상대방(e,i) ∧ 내용(e,c) ∧ 이용권(c)",
+   "tgt": "출생아동 명의 계좌",
+   "tgt_class": "record",
+   "obj": "이용권",
+   "obj_class": "money",
+   "note": "자산형성지원사업 계좌, 대체 지급 수단",
+   "id": "A10_2.N2",
+   "src": "L013103.A10_2.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "주소지관할(x,i)",
+   "cond": "출생아동(i) ∧ 보호자(y,i) ∧ ¬보건복지부장관결정(x)",
+   "act": "∃ e c. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 관련정보(c,i)",
+   "tgt": "이용권 관련 정보",
+   "tgt_class": "record",
+   "obj": "이용권",
+   "obj_class": "money",
+   "exempt": "보건복지부장관결정(x)",
+   "note": "단서: 제2항에 따라 보건복지부장관이 정하는 경우 면제",
+   "id": "A10_2.N3",
+   "src": "L013103.A10_2.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "주소지관할(x,i)",
+   "cond": "출생아동(i) ∧ 보호자(y,i)",
+   "act": "∃ e c. 요구(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 인적사항요구(c,i)",
+   "tgt": "인적사항 등 관련 자료",
+   "tgt_class": "record",
+   "obj": "이용권",
+   "obj_class": "money",
+   "exempt": "∃ e. 제공(e) ∧ 상대방(e,y) ∧ 수급거부(y)",
+   "note": "단서: 제3항에 따라 정보 제공받은 보호자가 수급을 원하지 아니하는 경우 면제",
+   "id": "A10_2.N4",
+   "src": "L013103.A10_2.P4"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "주소지관할(x,i)",
+   "cond": "출생아동(i)",
+   "act": "∃ e. 검토(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 지급대상결정(e)",
+   "tgt": "이용권 지급 여부 및 대상자",
+   "tgt_class": "measure",
+   "obj": "이용권",
+   "obj_class": "money",
+   "note": "제4항 자료 및 출생신고 자료 검토 후 결정",
+   "id": "A10_2.N5",
+   "src": "L013103.A10_2.P5"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "a",
+    "e0"
+   ],
+   "subject": "주소지관할(x,i)",
+   "cond": "출생아동(i) ∧ 보호자(y,i) ∧ 지급대상결정(e0,x,i)",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 결정내용(c) ∧ 지체없이(a,e)",
+   "tgt": "결정 내용 및 이유",
+   "tgt_class": "record",
+   "obj": "이용권",
+   "obj_class": "money",
+   "note": "서면 또는 전자적 방법; 보호자등 = 보호자 포함",
+   "id": "A10_2.N6",
+   "src": "L013103.A10_2.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "수급아동(i) ∧ 아동수당(i)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 정기지급(e) ∧ 보호자(y)",
+   "tgt": "아동수당",
+   "tgt_class": "right",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "지급 기간 시작은 대통령령 위임 날짜; 상대는 수급아동 또는 보호자",
+   "id": "A10.N1",
+   "src": "L013103.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "수급아동(i) ∧ 아동수당(i) ∧ 지급결정전(i)",
+   "act": "∃ e. 지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i) ∧ 일시지급(e)",
+   "exempt": "∃ e. 계좌입금(e) ∧ 보건복지부장관정함(e)",
+   "tgt": "아동수당",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "지급결정 전 아동수당은 최초 지급 시 일시 지급",
+   "id": "A10.N2",
+   "src": "L013103.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "보호자(x)",
+   "cond": "철회(e,x) ∧ 의사표시(i)",
+   "act": "∃ e. 지급(e) ∧ 대상(e,i) ∧ 정기지급(e)",
+   "tgt": "아동수당",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "철회한 날이 속하는 달부터 지급",
+   "id": "A10.N3",
+   "src": "L013103.A10.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "수급아동(i) ∧ 아동수당(i)",
+   "act": "∃ e. 현금지급(e) ∧ 대상(e,i)",
+   "exempt": "∃ e. 조례다른방법지급(e)",
+   "tgt": "아동수당",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "현금 지급 원칙; 대통령령 바에 따른 조례 다른 방법 예외",
+   "id": "A10.N4",
+   "src": "L013103.A10.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "수급아동(i) ∧ 아동수당(i)",
+   "act": "∃ e. 현금지급(e) ∧ 대상(e,i)",
+   "exempt": "∃ e. 보육서비스이용권지급(e)",
+   "tgt": "아동수당",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "현금 지급 원칙; 대통령령 바에 따른 보육ㆍ아이돌봄 이용권 예외",
+   "id": "A10.N5",
+   "src": "L013103.A10.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "특별자치시장(x)",
+   "cond": "지급정지사유(i) ∧ 사유발생일(e,i)",
+   "act": "∃ y. 지급정지(y,i)",
+   "tgt": "아동수당 지급",
+   "tgt_class": "measure",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "제13조제1항은 지급 정지를 선언하는 규정이며 지급정지 효과의 기간은 발생일 다음 달부터 소멸일이 속하는 달까지로 한정됨",
+   "id": "A13.N1",
+   "src": "L013103.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별자치시장(x)",
+   "cond": "서류제출거부(i,x) ∨ 조사질문방해(i,x)",
+   "act": "∃ y. 지급정지(y,i)",
+   "tgt": "아동수당 지급",
+   "tgt_class": "measure",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "id": "A13.N2",
+   "src": "L013103.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "수급아동(x)",
+   "cond": "수급아동(x) ∧ (사망(x) ∨ 국적상실(x) ∨ (∃ s. 수급권상실사유(s,x) ∧ 사유발생(s,x)))",
+   "act": "수급권(x,i) → ¬ 수급권(x,i)",
+   "tgt": "아동수당 수급권",
+   "tgt_class": "right",
+   "obj": "아동수당 수급권",
+   "obj_class": "right",
+   "note": "수급권 상실 효과는 사유가 발생한 날이 속하는 달의 다음 달부터 발생하는 자동 효과(constitutive)로 기술",
+   "id": "A14.N1",
+   "src": "L013103.A14"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "아동수당관련자료(y) ∧ 전산화업무(z) ∧ 대통령령에따름(x)",
+   "act": "∃ e. 연계활용(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ ∃ s. 사회보장정보시스템(s) ∧ 내용(e,s) ∧ 구축운영(e,y)",
+   "tgt": "아동수당정보시스템",
+   "tgt_class": "record",
+   "obj": "아동수당정보시스템",
+   "obj_class": "record",
+   "note": "대통령령 위임 절차 및 사회보장정보시스템 연계는 규칙판정 delegation 으로 분리",
+   "id": "A21.N1",
+   "src": "L013103.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "노력(x) ∧ 아동수당목표달성(x)",
+   "tgt": "아동수당 수준",
+   "tgt_class": "measure",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "'최대한 노력' 은 불확정 개념이라 행위의 존재만 규율하고 달성 여부는 규율하지 않음",
+   "id": "A3.N1",
+   "src": "L013103.A3.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "⊤",
+   "act": "∃ c. 재원조성(x,c)",
+   "tgt": "재원",
+   "tgt_class": "money",
+   "obj": "비용 부담",
+   "obj_class": "money",
+   "note": "제1항의 의무와 연결되어 있으나 Lean 에서는 독립 규범으로 둠",
+   "id": "A3.N2",
+   "src": "L013103.A3.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "보호자(x)",
+   "cond": "아동(i)",
+   "act": "아동수당사용(x,i)",
+   "tgt": "아동수당",
+   "tgt_class": "money",
+   "obj": "아동의 기본적 권리와 복지 증진",
+   "obj_class": "right",
+   "note": "보호자 는 정의어 L013103.A2.I4 를 따름",
+   "id": "A3.N3",
+   "src": "L013103.A3.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "아동수당수급권(x)",
+   "cond": "⊤",
+   "act": "양도(x,i)",
+   "tgt": "아동수당 수급권",
+   "tgt_class": "right",
+   "obj": "아동수당 수급권",
+   "obj_class": "right",
+   "id": "A18.N1",
+   "src": "L013103.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "아동수당수급권(x)",
+   "cond": "⊤",
+   "act": "담보제공(x,i) ∨ 압류(x,i)",
+   "tgt": "아동수당 수급권",
+   "tgt_class": "right",
+   "obj": "아동수당 수급권",
+   "obj_class": "right",
+   "id": "A18.N2",
+   "src": "L013103.A18.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "아동수당금품(i)",
+   "cond": "⊤",
+   "act": "압류(x,i)",
+   "tgt": "아동수당으로 지급받은 금품",
+   "tgt_class": "money",
+   "obj": "아동수당으로 지급받은 금품",
+   "obj_class": "money",
+   "id": "A18.N3",
+   "src": "L013103.A18.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "y"
+   ],
+   "subject": "권리(y) ∧ (수급권(y) ∨ 환수권(y))",
+   "cond": "⊤",
+   "act": "5년경과(y) → 시효소멸(y)",
+   "tgt": "권리",
+   "tgt_class": "right",
+   "obj": "아동수당 수급권자의 권리",
+   "obj_class": "right",
+   "note": "'환수할 권리'는 제16조 환수금과 결속된 권리",
+   "id": "A20.N1",
+   "src": "L013103.A20"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "수행자(x)",
+   "cond": "제출받거나제공받은(i) ∧ 아동수당업무(x)",
+   "act": "처리(x,i)",
+   "tgt": "서류·자료 또는 정보",
+   "tgt_class": "record",
+   "obj": "서류·자료 또는 정보",
+   "obj_class": "record",
+   "note": "원활한 수행을 위하여 — 목적 조건, 불확정 표현이므로 cond 에 그대로 둠",
+   "id": "A22.N1",
+   "src": "L013103.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "∃ b. 보건복지부장관(b) ∧ x = b ∨ 특별자치시장등(x)",
+   "cond": "13세미만(y) ∧ 보호자(z,y) ∧ 아동수당정보(i)",
+   "act": "∃ e. 정보제공(e) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,i)",
+   "tgt": "아동수당 관련 정보",
+   "tgt_class": "record",
+   "obj": "아동수당 관련 정보",
+   "obj_class": "record",
+   "id": "A5.N1",
+   "src": "L013103.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "i"
+   ],
+   "subject": "∃ b. 보건복지부장관(b) ∧ x = b ∨ 특별자치시장등(x)",
+   "cond": "필요(i) ∧ 자료정보(i)",
+   "act": "∃ e. 제공요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,i)",
+   "tgt": "자료 또는 정보",
+   "tgt_class": "record",
+   "obj": "자료 또는 정보",
+   "obj_class": "record",
+   "note": "13세미만 아동과 보호자에 대한 자료 제공 요청",
+   "id": "A5.N2",
+   "src": "L013103.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계기관장(y)",
+   "cond": "¬ 특별한사유(y)",
+   "act": "∃ e. 요청에따름(y,e)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "요청",
+   "obj_class": "proceeding",
+   "id": "A5.N3",
+   "src": "L013103.A5.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "⊤",
+   "cond": "자료정보제공받음(x,i)",
+   "act": "∀ f. 수수료사용료(f) → ¬ 부과(f)",
+   "tgt": "수수료 또는 사용료",
+   "tgt_class": "money",
+   "obj": "수수료 또는 사용료",
+   "obj_class": "money",
+   "id": "A5.N4",
+   "src": "L013103.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "∃ c. 환수사유(c,k) ∧ (부정수급(k) ∨ 정지기간지급(k) ∨ 잘못지급(k))",
+   "act": "∃ e. 환수(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 내용(e,k)",
+   "tgt": "지급한 아동수당",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "환수 방법은 대통령령 위임",
+   "id": "A16.N1",
+   "src": "L013103.A16.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "y"
+   ],
+   "subject": "⊤",
+   "cond": "부정수급(y)",
+   "act": "이자(y)",
+   "tgt": "지급한 아동수당",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "이자율은 대통령령 위임",
+   "id": "A16.N2",
+   "src": "L013103.A16.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "환수금(y) ∧ 환수대상자(z) ∧ 지급예정아동수당(z)",
+   "act": "∃ e. 상계(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 상대방(e,z)",
+   "tgt": "환수금",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "id": "A16.N3",
+   "src": "L013103.A16.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "∃ c. 환수사유(c,k)",
+   "act": "∃ e. 정지(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "아동수당 지급",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "id": "A16.N4",
+   "src": "L013103.A16.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "z"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "∃ c. 환수사유(c,k)",
+   "act": "∃ e. 소명(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 상대방(e,z)",
+   "tgt": "환수 사유",
+   "tgt_class": "proceeding",
+   "obj": "수급아동 보호자",
+   "obj_class": "body",
+   "id": "A16.N5",
+   "src": "L013103.A16.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "지자체장(x)",
+   "cond": "(금액미만(y) ∨ 환수곤란(y))",
+   "act": "¬ 환수(x,y)",
+   "tgt": "환수금",
+   "tgt_class": "money",
+   "obj": "환수금",
+   "obj_class": "money",
+   "note": "금액 기준·곤란 사유 모두 대통령령 위임",
+   "id": "A16.N6",
+   "src": "L013103.A16.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "이의있음(x) ∧ 처분(k)",
+   "cond": "⊤",
+   "act": "∃ e c. 이의신청(c,k) ∧ 행위자(e,x) ∧ 상대방(e,x) ∧ 내용(e,c)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "처분",
+   "obj_class": "measure",
+   "note": "상대방은 행정청(시장 등)으로 묶음",
+   "id": "A19.N1",
+   "src": "L013103.A19.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "이의있음(x) ∧ 처분(k)",
+   "cond": "처분있음안날(a,k)",
+   "act": "∃ e. 서면(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "이의신청",
+   "tgt_class": "proceeding",
+   "obj": "처분",
+   "obj_class": "measure",
+   "exempt": "∃ b. 정당사유(b) ∧ 기간내불가증명(x,k) ∧ 사유소멸(b,k)",
+   "note": "90일 기한은 cond 로 두지 않고 exempt 단서와 함께 처리",
+   "id": "A19.N2",
+   "src": "L013103.A19.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c",
+    "k"
+   ],
+   "subject": "처분권자(y)",
+   "cond": "이의신청받음(y,c) ∧ 처분(k) ∧ (위법부당인정(y,k))",
+   "act": "∃ e. 시정(e) ∧ 행위자(e,y) ∧ 대상(e,k)",
+   "tgt": "처분",
+   "tgt_class": "measure",
+   "obj": "이의신청",
+   "obj_class": "proceeding",
+   "alt": "부득이사유(y,k) ∧ ∃ e. 검토기간연장(e) ∧ 행위자(e,y)",
+   "note": "검토 30일 기한은 별도 처리; 시정 외 필요한 조치 포함",
+   "id": "A19.N3",
+   "src": "L013103.A19.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "사망당시보호자(x,i)",
+   "cond": "수급아동사망(a) ∧ 미지급수당존재(i) ∧ 대상(a,i)",
+   "act": "청구가능(x,a)",
+   "tgt": "미지급 아동수당",
+   "tgt_class": "money",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "사망 당시 보호자 결속은 x 가 i 의 보호자인 것을 암묵 전제",
+   "id": "A11.N1",
+   "src": "L013103.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "e"
+   ],
+   "subject": "시장지자체장(x)",
+   "cond": "∃ c. 청구가능(c,a)",
+   "act": "∃ e. 결정지급여부(x,a) ∧ 행위자(e,x) ∧ 지체없이(a,e)",
+   "tgt": "지급 여부",
+   "tgt_class": "measure",
+   "obj": "미지급 아동수당",
+   "obj_class": "money",
+   "id": "A11.N2",
+   "src": "L013103.A11.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "보건복지부장관(x)",
+   "cond": "권한(c) ∧ 행위자(e,x)",
+   "act": "∃ y. 특별자치시장또는군수구청장(y) ∧ 상대방(e,y) ∧ 대상(e,c) ∧ 위임가능(e,c)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "대통령령으로 정하는 바에 따라 위임. 방법은 권한위임 참조",
+   "id": "A23.N1",
+   "src": "L013103.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "보건복지부장관(x) ∨ 특별자치시장또는군수구청장(x)",
+   "cond": "업무(c) ∧ 행위자(e,x)",
+   "act": "∃ b. 한국사회보장정보원(b) ∧ 상대방(e,b) ∧ 대상(e,c) ∧ 위탁가능(e,c)",
+   "tgt": "업무의 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "대통령령에 따라 위탁. 사회보장급여법 제29조의 한국사회보장정보원",
+   "id": "A23.N2",
+   "src": "L013103.A23.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "권한위임받음(y)",
+   "cond": "제공자료(c) ∧ ∃ f. 제7조제공(f,c)",
+   "act": "∀ d. 해당법령사용료(d) → 사용료면제(e,d) ∧ 대상(e,c)",
+   "tgt": "사용료 수수료",
+   "tgt_class": "money",
+   "obj": "사용료 수수료",
+   "obj_class": "money",
+   "id": "A23.N3",
+   "src": "L013103.A23.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "보건복지부장관(x) ∨ 특별자치시장또는군수구청장(x)",
+   "cond": "∃ e0. 업무위탁(e0,c) ∧ ∃ b. 예산범위(b) ∧ 필요비용(c)",
+   "act": "비용보조가능(e,c)",
+   "tgt": "필요한 비용",
+   "tgt_class": "money",
+   "obj": "비용",
+   "obj_class": "money",
+   "id": "A23.N4",
+   "src": "L013103.A23.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "e",
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∃ e. 목적선언(e,c) ∧ 행위자(e,b) ∧ 대상(e,c) ∧ (경제부담경감(c) ∧ 성장환경조성(c) ∧ 복지증진(c))",
+   "tgt": "아동의 기본적 권리와 복지 증진",
+   "tgt_class": "act",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "목적 선언이므로 의무·권한 없음; 행위자 b 는 이 법을 가리키는 결속 (수정: 상수 대신 변수 b 로 처리, 실제 해석에서 이 법 개체 필요)",
+   "id": "A1.N1",
+   "src": "L013103.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "조사질문절차(i)",
+   "act": "확인결정(i,x)",
+   "tgt": "수급권 발생·변경·상실 사항",
+   "tgt_class": "right",
+   "obj": "아동수당 수급권",
+   "obj_class": "right",
+   "note": "병렬 1/2; 확인과 결정이 병렬 행위",
+   "id": "A9.N1",
+   "src": "L013103.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "조사질문절차(i)",
+   "act": "확인결정(i,x)",
+   "tgt": "아동수당 지급 여부",
+   "tgt_class": "measure",
+   "obj": "아동수당",
+   "obj_class": "money",
+   "note": "병렬 2/2",
+   "id": "A9.N2",
+   "src": "L013103.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "보호자(y)",
+   "cond": "수급의사철회(y,x)",
+   "act": "⊤",
+   "tgt": "수급 의사표시",
+   "tgt_class": "right",
+   "obj": "아동수당 수급권",
+   "obj_class": "right",
+   "note": "제1항 결정이 철회 경우에도 같다 — 준용 표지",
+   "id": "A9.N3",
+   "src": "L013103.A9.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "a",
+    "e"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "∃ k. 확인결정(k,x)",
+   "act": "∃ e c. 통지(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 결정통지내용(c) ∧ 보호자등(y) ∧ 지체없이(a,e)",
+   "tgt": "결정 내용 및 이유",
+   "tgt_class": "record",
+   "obj": "아동수당 지급 결정",
+   "obj_class": "measure",
+   "note": "서면 또는 전자적 방법; 보호자등 상대방",
+   "id": "A9.N4",
+   "src": "L013103.A9.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "∃ b. 보호자(b) ∧ 대상(b,y) ∧ (서류미제출(b,y) ∨ 조사거부(b,y))",
+   "act": "지급아니함결정가능(x,y) ∨ 결정취소가능(x,i)",
+   "tgt": "아동수당 지급 결정 또는 결정 취소",
+   "tgt_class": "measure",
+   "obj": "아동수당 지급 결정",
+   "obj_class": "measure",
+   "note": "may: 재량 권한",
+   "id": "A9.N5",
+   "src": "L013103.A9.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y",
+    "z"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "(∃ b. 아동수당관련보호자(b,i) ∧ 임시조치처분(b) ∨ 보호처분(b) ∨ 피해아동보호명령(b)) ∨ (∃ b. 수용사실상보호곤란(b,i) ∧ ¬ 여성수용자유아양육(b)) ∨ 대통령령보호사유(i) ∧ 수급아동보호필요(x,i)",
+   "act": "∃ e. 보호자변경(e) ∧ 행위자(e,x) ∧ 대상(e,i)",
+   "tgt": "아동수당",
+   "tgt_class": "money",
+   "obj": "수급아동",
+   "obj_class": "personal_data",
+   "note": "신청 경로 (직접 또는 보호자등 신청)는 cond 의 신청(x,y) 로 표현 가능하나 원문 조건 문장에 명시적 결속 없음",
+   "id": "A12.N1",
+   "src": "L013103.A12.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a",
+    "c"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "환수금(k) ∧ 제16조제1항환수대상(x,k)",
+   "act": "∃ e d. 납입고지(e) ∧ 행위자(e,x) ∧ 대상(e,k) ∧ 내용(e,d) ∧ 납부기한(c,k) ∧ 문서(d)",
+   "tgt": "환수금 납입 고지",
+   "tgt_class": "record",
+   "obj": "환수금",
+   "obj_class": "money",
+   "note": "기한을 정하여 금액 및 납부기한 등을 적은 문서로 고지",
+   "id": "A17.N1",
+   "src": "L013103.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "c"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "고지받음(y,k) ∧ ¬ 납부(y,k,c)",
+   "act": "∃ e. 독촉(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,k) ∧ 독촉기한(c,e)",
+   "tgt": "독촉",
+   "tgt_class": "act",
+   "obj": "환수금",
+   "obj_class": "money",
+   "note": "기한 내 미납 시 대통령령으로 정하는 바에 따라 독촉",
+   "id": "A17.N2",
+   "src": "L013103.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k",
+    "e"
+   ],
+   "subject": "특별자치시장등(x)",
+   "cond": "독촉받음(y,k) ∧ 체납(y,k,c) ∧ 독촉기한(c,e)",
+   "act": "∃ f. 체납처분징수(f) ∧ 행위자(f,x) ∧ 대상(f,k)",
+   "tgt": "환수금",
+   "tgt_class": "money",
+   "obj": "환수금",
+   "obj_class": "money",
+   "note": "지방세 체납처분의 예에 따름",
+   "id": "A17.N3",
+   "src": "L013103.A17.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "보호자(x) ∧ 지급받음(x,i)",
+   "cond": "∃ e. 사유발생(a,i) ∧ 행위자(e,x)",
+   "act": "∃ e c. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,특별자치시장또는군수구청장) ∧ 내용(e,c) ∧ 대상(e,a)",
+   "exempt": "∃ d. 사망신고의무자(d) ∧ 사망신고완료(d,i)",
+   "tgt": "그 사실",
+   "tgt_class": "record",
+   "obj": "아동수당",
+   "obj_class": "right",
+   "note": "기한 30일 이내와 대통령령 위임은 원문 표현 그대로 처리 필요",
+   "id": "A15.N1",
+   "src": "L013103.A15.P1"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A24.P2",
+   "src": "L013103.A24.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∀ x. ⊤",
+   "trigger": "∃ i. 거짓방법(i) ∧ 지급받음(x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  },
+  {
+   "id": "A26.P1",
+   "src": "L013103.A26.P1",
+   "sort": "과태료",
+   "imposer": "보건복지부장관 또는 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "서류제출거부(x,i) ∧ ¬정당한사유(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 200000
+    }
+   ]
+  },
+  {
+   "id": "A26.P2",
+   "src": "L013103.A26.P2",
+   "sort": "과태료",
+   "imposer": "보건복지부장관 또는 특별자치시장ㆍ특별자치도지사ㆍ시장ㆍ군수ㆍ구청장",
+   "mandatory": true,
+   "subject": "사람(x)",
+   "trigger": "신고불이행(x,i) ∧ ¬정당한사유(x)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 100000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "L013103.A15.P2",
+   "src": "L013103.A15.P2",
+   "as": "신고",
+   "who": "사망신고완료(x,i)",
+   "scope": {
+    "uids": [
+     "L013103.A15.P1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

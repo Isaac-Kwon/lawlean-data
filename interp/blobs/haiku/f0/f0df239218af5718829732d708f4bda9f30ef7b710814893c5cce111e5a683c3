@@ -1,0 +1,912 @@
+{
+ "law": "L001438",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "영해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A1",
+   "gloss": "x 는 대한민국의 영해 수역"
+  },
+  {
+   "name": "기선으로측정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A1",
+   "gloss": "x 는 기선으로부터 측정된 수역 범위"
+  },
+  {
+   "name": "일정수역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A1",
+   "gloss": "x 는 대통령령으로 정하는 일정수역"
+  },
+  {
+   "name": "영해범위설정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A1",
+   "gloss": "사건 e 로 개체 x 의 영해 범위를 12해리 이내로 따로 정함"
+  },
+  {
+   "name": "영해범위위임",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001438.A1",
+   "instrument": "대통령령",
+   "what": "일정수역의 영해 범위 설정 방법과 조건"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "영해기선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A2.P1",
+   "gloss": "x 는 영해 폭 측정의 통상 기선이다"
+  },
+  {
+   "name": "공식해도저조선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A2.P1",
+   "gloss": "c 는 대한민국이 공식 인정한 대축척해도에 표시된 저조선 b 이다"
+  },
+  {
+   "name": "지리특수수역",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001438.A2.P2",
+   "phrase": "지리적 특수사정이 있는 수역의 경우"
+  },
+  {
+   "name": "직선기선",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A2.P2",
+   "gloss": "x 는 직선 기선으로 정해진 것이다"
+  },
+  {
+   "name": "기점",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001438.A2.P2",
+   "instrument": "대통령령",
+   "what": "연결하는 기점"
+  },
+  {
+   "name": "내수",
+   "arity": 1,
+   "kind": "def",
+   "src": "L001438.A3",
+   "gloss": "x 는 내수이다 (영해 기선의 육지 쪽 수역)",
+   "params": [
+    "x"
+   ],
+   "def": "기선육지쪽수역(x)"
+  },
+  {
+   "name": "기선육지쪽수역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A3",
+   "gloss": "x 는 영해 폭 측정 기선으로부터 육지 쪽에 있는 수역이다"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A740",
+   "gloss": "x 는 선박 (상법상: 상행위나 그 밖의 영리를 목적으로 항해에 사용하는 선박)"
+  },
+  {
+   "name": "무해통항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P1",
+   "gloss": "x 가 y(영해)를 무해통항한다"
+  },
+  {
+   "name": "외국선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A5.P1",
+   "gloss": "x 는 외국선박"
+  },
+  {
+   "name": "평화공공질서안전보장침해",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001438.A5.P1",
+   "phrase": "대한민국의 평화ㆍ공공질서 또는 안전보장을 해치지 아니하는 범위에서",
+   "gloss": "통항 행위가 대한민국의 평화·공공질서 또는 안전보장을 해치는 것"
+  },
+  {
+   "name": "외국군함",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A5.P1",
+   "gloss": "x 는 외국의 군함 또는 비상업용 정부선박"
+  },
+  {
+   "name": "영해통항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P1",
+   "gloss": "사건 e 가 개체 y 의 영해 통항"
+  },
+  {
+   "name": "통보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P1",
+   "gloss": "사건 e 가 관계 당국에 미리 알리는 행위"
+  },
+  {
+   "name": "관계당국",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A5.P1",
+   "gloss": "x 는 관계 당국"
+  },
+  {
+   "name": "대통령령통보방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001438.A5.P1",
+   "instrument": "대통령령",
+   "what": "관계 당국에 미리 알리는 방법"
+  },
+  {
+   "name": "통항하려는",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P1",
+   "gloss": "x 가 영해를 통항하려 한다"
+  },
+  {
+   "name": "통항중행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P2",
+   "gloss": "x 가 통항할 때 행위 i 를 함"
+  },
+  {
+   "name": "각호행위",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P2.I1",
+   "gloss": "행위 i 는 제2조 제2항 각 호 중 하나"
+  },
+  {
+   "name": "허가승인동의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P2",
+   "gloss": "관계 당국이 행위 i 에 허가·승인 또는 동의함"
+  },
+  {
+   "name": "평화공공질서안전보장해침",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P2",
+   "gloss": "행위 i 는 대한민국의 평화·공공질서 또는 안전보장을 해치는 것"
+  },
+  {
+   "name": "오염물질배출기준초과",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001438.A5.P2.I9",
+   "instrument": "대통령령",
+   "what": "오염물질 배출 기준"
+  },
+  {
+   "name": "통항무관행위",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001438.A5.P2.I13",
+   "instrument": "대통령령",
+   "what": "통항과 직접 관련 없는 행위"
+  },
+  {
+   "name": "무해통항정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A5.P3",
+   "gloss": "수역 z 에 대해 외국선박의 무해통항을 일시 정지"
+  },
+  {
+   "name": "안전보장필요인정",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L001438.A5.P3",
+   "phrase": "대한민국의 안전보장을 위하여 필요하다고 인정되는",
+   "gloss": "안전보장을 위해 필요하다고 인정되는 상태"
+  },
+  {
+   "name": "대통령령수역방식",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001438.A5.P3",
+   "instrument": "대통령령",
+   "what": "일정수역 지정 방식"
+  },
+  {
+   "name": "접속수역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A3_2",
+   "gloss": "x 는 대한민국의 접속수역"
+  },
+  {
+   "name": "접속수역범위",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L001438.A3_2",
+   "instrument": "대통령령",
+   "what": "일정수역의 경우 기선으로부터 24해리 이내에서 접속수역의 범위를 따로 정하는 방법"
+  },
+  {
+   "name": "법령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 법령 (헌법·법률·명령·규칙·조례 …)"
+  },
+  {
+   "name": "접속수역관계당국권한행사",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A6_2",
+   "gloss": "x 는 사건 e 로 접속수역에서 직무권한을 행사할 수 있다 (x 는 관계 당국)"
+  },
+  {
+   "name": "직무권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A6_2",
+   "gloss": "x 는 관계 당국의 직무권한"
+  },
+  {
+   "name": "법령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L001438.A6_2",
+   "instrument": "법령",
+   "what": "직무권한 행사의 방법과 조건"
+  },
+  {
+   "name": "목적필요범위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L001438.A6_2",
+   "phrase": "각 호의 목적에 필요한 범위에서"
+  },
+  {
+   "name": "관세재정출입국보건위반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A6_2",
+   "gloss": "x 는 관세·재정·출입국관리 또는 보건·위생에 관한 대한민국 법규 위반 행위"
+  },
+  {
+   "name": "위반방지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A6_2",
+   "gloss": "사건 e 는 개체 x 의 위반 행위를 방지함 (1호 목적)"
+  },
+  {
+   "name": "위반제재",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A6_2",
+   "gloss": "사건 e 는 개체 x 의 위반 행위를 제재함 (2호 목적)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "지점",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001702.A13",
+   "gloss": "x 는 상인 y 의 지점"
+  },
+  {
+   "name": "인접",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438",
+   "gloss": "x 와 y 는 대한민국과 인접하거나 마주 보고 있는 국가이다"
+  },
+  {
+   "name": "경계선",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438",
+   "gloss": "c 는 국가 x 와의 영해 및 접속수역의 경계선이다"
+  },
+  {
+   "name": "기선지점",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438",
+   "gloss": "p 는 국가 x 가 영해의 폭을 측정하는 기선상의 가장 가까운 지점이다"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "위반혐의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A6",
+   "gloss": "c 는 행위자 x 가 제5조를 위반한 혐의가 있다는 사건 c"
+  },
+  {
+   "name": "정선검색나포조치",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A6",
+   "gloss": "e 는 대상 y 에 대한 정선·검색·나포 또는 그 밖에 필요한 명령이나 조치"
+  },
+  {
+   "name": "혐의인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A6",
+   "gloss": "a 는 관계 당국 x 가 위반 혐의가 있다고 인정하는 사건"
+  },
+  {
+   "name": "외국군함비상업정부선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A6",
+   "gloss": "x 는 외국의 군함 또는 비상업용 정부선박"
+  },
+  {
+   "name": "조약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A6",
+   "gloss": "x 는 헌법에 의해 체결·공포된 조약"
+  },
+  {
+   "name": "이법규정없는사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A7",
+   "gloss": "x 는 이 법에서 규정하지 아니한 사항이다"
+  },
+  {
+   "name": "조약따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A7",
+   "gloss": "개체 x 가 사항 c 에 관하여 조약 또는 국제법규에 따른다"
+  },
+  {
+   "name": "일반국제법규",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A7",
+   "gloss": "x 는 일반적으로 승인된 국제법규이다"
+  },
+  {
+   "name": "비상업용정부선박",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A9",
+   "gloss": "x 는 비상업용 정부선박"
+  },
+  {
+   "name": "승선자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A9",
+   "gloss": "x 는 승무원 또는 그 밖의 승선자"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A9",
+   "gloss": "x 가 법령 r 을 위반하였다"
+  },
+  {
+   "name": "요구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A9",
+   "gloss": "x 가 사건 e 를 요구할 수 있다"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "징역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 징역"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "몰수",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 몰수 (부가형)"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "외국선박승무원승선자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A8.P1",
+   "gloss": "x 는 외국선박의 승무원 또는 그 밖의 승선자"
+  },
+  {
+   "name": "제5조위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A8.P1",
+   "gloss": "x 가 제5조제2항 또는 제3항을 위반하였다 (r 은 위반 행위)"
+  },
+  {
+   "name": "제6조명령조치거부방해기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A8.P2",
+   "gloss": "x 가 제6조에 따른 명령이나 조치를 거부·방해 또는 기피하였다 (y 는 그 명령이나 조치)"
+  },
+  {
+   "name": "위반물품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A8.P1",
+   "gloss": "x 는 해당 선박·기재·채포물 또는 그 밖의 위반물품"
+  },
+  {
+   "name": "정상고려필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정상을 고려하여 필요할 때",
+   "src": "L001438.A8.P1"
+  },
+  {
+   "name": "병과",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A8.P3",
+   "gloss": "사건 e 로 징역형과 벌금형을 병과함 (x 는 형)"
+  },
+  {
+   "name": "다른법률죄해당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001438.A8.P4",
+   "gloss": "x 는 이 법 외의 다른 법률에 규정된 죄에 해당하는 행위"
+  },
+  {
+   "name": "가장무거운형처벌",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A8.P4",
+   "gloss": "행위 x 는 해당 죄 중 가장 무거운 형으로 처벌된다"
+  },
+  {
+   "name": "처벌",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001438.A8.P1",
+   "gloss": "사건 e 로 행위자 x 를 형 c 에 처함"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "s"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ w. 영해(w) → ∃ z. 기선으로측정(z) ∧ 대상(s,w) ∧ 내용(s,z)",
+   "tgt": "영해",
+   "tgt_class": "rule",
+   "obj": "영해",
+   "obj_class": "rule",
+   "exempt": "일정수역(w) ∧ 영해범위위임(w)",
+   "note": "12해리 바깥쪽 한계 및 단서 포함, 단서는 exempt 로 처리",
+   "id": "A1.N1",
+   "src": "L001438.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "b"
+   ],
+   "subject": "영해기선(x)",
+   "cond": "⊤",
+   "act": "공식해도저조선(x,b)",
+   "tgt": "영해 폭 측정 기선",
+   "tgt_class": "rule",
+   "obj": "영해기선",
+   "obj_class": "rule",
+   "id": "A2.N1",
+   "src": "L001438.A2.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "s"
+   ],
+   "subject": "⊤",
+   "cond": "지리특수수역(s)",
+   "act": "∃ c. 직선기선(c) ∧ 대상(c,s) ∧ 기점(c)",
+   "tgt": "직선 기선",
+   "tgt_class": "rule",
+   "obj": "영해기선",
+   "obj_class": "rule",
+   "note": "허용 주체는 정부 기관이나 문언상 명시되지 않음, 기점 내용은 대통령령 위임",
+   "id": "A2.N2",
+   "src": "L001438.A2.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "기선육지쪽수역(x)",
+   "act": "내수(x)",
+   "tgt": "수역",
+   "tgt_class": "record",
+   "obj": "내수",
+   "obj_class": "rule",
+   "note": "영해기선 개념은 ext; 기선 자체의 획정은 다른 조문에 의존",
+   "id": "A3.N1",
+   "src": "L001438.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "외국선박(x)",
+   "cond": "¬평화공공질서안전보장침해(x)",
+   "act": "무해통항(x,y) ∧ 영해(y)",
+   "tgt": "영해",
+   "tgt_class": "rule",
+   "obj": "영해",
+   "obj_class": "act",
+   "note": "위치 개체 y 는 대한민국 영해로 한정",
+   "id": "A5.N1",
+   "src": "L001438.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "외국군함(x)",
+   "cond": "영해통항(e,x) ∧ 통항하려는(x)",
+   "act": "∃ e2 c. 통보(e2) ∧ 행위자(e2,x) ∧ 상대방(e2,y) ∧ 관계당국(y) ∧ 내용(e2,c) ∧ 대통령령통보방식(e2)",
+   "tgt": "관계 당국 통지",
+   "tgt_class": "proceeding",
+   "obj": "외국군함",
+   "obj_class": "act",
+   "note": "미리 알리는 시점 요건은 원문 '미리' 그대로 둠",
+   "id": "A5.N2",
+   "src": "L001438.A5.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "z"
+   ],
+   "subject": "정부(x)",
+   "cond": "안전보장필요인정(x) ∧ 일정수역(z)",
+   "act": "∃ e. 무해통항정지(e,z) ∧ 행위자(e,x) ∧ 대상(e,z) ∧ 내용(e,z)",
+   "tgt": "외국선박 무해통항",
+   "tgt_class": "right",
+   "obj": "일정수역",
+   "obj_class": "act",
+   "id": "A5.N4",
+   "src": "L001438.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "∀ y. 접속수역(y) → (∃ b. 기선(b) ∧ 측정(e,b)) ∧ 대상(e,y)",
+   "tgt": "접속수역의 범위",
+   "tgt_class": "rule",
+   "obj": "접속수역",
+   "obj_class": "rule",
+   "note": "24해리 바깥선까지 영해 제외 수역으로 정의; 단서는 별도 위임 규범",
+   "id": "A3_2.N1",
+   "src": "L001438.A3_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "i"
+   ],
+   "subject": "관계당국(x) ∧ 접속수역(i)",
+   "cond": "∃ m. (위반방지(m,i) ∨ 위반제재(m,i)) ∧ 목적필요범위(e,m)",
+   "act": "접속수역관계당국권한행사(e,x) ∧ 법령정함(e)",
+   "tgt": "직무권한",
+   "tgt_class": "right",
+   "obj": "접속수역",
+   "obj_class": "rule",
+   "note": "1호·2호 목적 중 하나 이상에 필요한 범위, 법령이 정한 방식으로",
+   "id": "A6_2.N1",
+   "src": "L001438.A6_2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국가(x)",
+   "cond": "인접(x) ∧ ¬ 별도합의(x)",
+   "act": "경계선(c,x) ∧ ∀ p. 기선지점(p,x) → 등거리(c,p)",
+   "tgt": "경계선",
+   "tgt_class": "measure",
+   "obj": "영해 및 접속수역의 경계선",
+   "obj_class": "measure",
+   "note": "중간선은 각 기선지점 쌍으로부터 같은 거리에 있는 모든 점의 집합으로 해석",
+   "id": "A4.N1",
+   "src": "L001438.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "a",
+    "e"
+   ],
+   "subject": "관계당국(x)",
+   "cond": "외국선박(y) ∧ ¬외국군함비상업정부선박(y) ∧ 위반혐의(c,y) ∧ 혐의인정(a,x) ∧ 행위자(a,x) ∧ 대상(a,c)",
+   "act": "∃ e. 정선검색나포조치(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "외국선박",
+   "tgt_class": "act",
+   "obj": "외국선박",
+   "obj_class": "measure",
+   "note": "정선·검색·나포 및 그 밖의 필요한 명령·조치 전체를 power 로 묶음",
+   "id": "A6.N1",
+   "src": "L001438.A6"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "c"
+   ],
+   "subject": "⊤",
+   "cond": "이법규정없는사항(c)",
+   "act": "∃ t. 조약(t) ∧ 조약따름(c,t) ∨ ∃ g. 일반국제법규(g) ∧ 조약따름(c,g)",
+   "tgt": "법률 외 사항",
+   "tgt_class": "rule",
+   "obj": "영해 및 접속수역",
+   "obj_class": "rule",
+   "note": "조약과 국제법규 중 하나에 따른다는 선언으로 옮김; 조약·국제법규 간 우선순위는 원문에 없음",
+   "id": "A7.N1",
+   "src": "L001438.A7"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "r",
+    "e"
+   ],
+   "subject": "외국군함(x) ∨ 비상업용정부선박(x) ∨ ∃ s. 승선자(s) ∧ 승선(s,x)",
+   "cond": "∃ l. 법령(l) ∧ 위반(x,l)",
+   "act": "∃ e c. 요구(e) ∧ 행위자(e,정부) ∧ 상대방(e,x) ∧ 내용(e,c) ∧ 시정(c) ∨ 퇴거(c)",
+   "tgt": "시정이나 영해로부터의 퇴거",
+   "tgt_class": "act",
+   "obj": "외국 군함 등",
+   "obj_class": "body",
+   "note": "요구 주체는 원문상 명시되지 않음; 정부로 가정하지 않고 권한 주체를 열어 둠. 승무원·승선자 관계는 원문 암묵적",
+   "id": "A9.N1",
+   "src": "L001438.A9"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "r",
+    "e"
+   ],
+   "subject": "외국선박승무원승선자(x)",
+   "cond": "제5조위반(x,r)",
+   "act": "∃ e c. 처벌(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ (징역(c) ∨ 벌금(c))",
+   "tgt": "징역 또는 벌금",
+   "tgt_class": "measure",
+   "obj": "형벌",
+   "obj_class": "money",
+   "id": "A8.N1",
+   "src": "L001438.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "t",
+    "e"
+   ],
+   "subject": "외국선박승무원승선자(x)",
+   "cond": "제5조위반(x,t) ∧ 정상고려필요(t)",
+   "act": "∃ e. 몰수(e,t) ∧ 행위자(e,x) ∧ 대상(e,위반물품)",
+   "tgt": "위반물품",
+   "tgt_class": "measure",
+   "obj": "몰수",
+   "obj_class": "measure",
+   "id": "A8.N2",
+   "src": "L001438.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "외국선박승무원승선자(x)",
+   "cond": "제6조명령조치거부방해기피(x,y)",
+   "act": "∃ e c. 처벌(e,x) ∧ 행위자(e,x) ∧ 내용(e,c) ∧ (징역(c) ∨ 벌금(c))",
+   "tgt": "징역 또는 벌금",
+   "tgt_class": "measure",
+   "obj": "형벌",
+   "obj_class": "money",
+   "id": "A8.N3",
+   "src": "L001438.A8.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "다른법률죄해당(x)",
+   "cond": "다른법률죄해당(x)",
+   "act": "∃ e. 가장무거운형처벌(e,x)",
+   "tgt": "가장 무거운 형",
+   "tgt_class": "measure",
+   "obj": "형",
+   "obj_class": "measure",
+   "id": "A8.N5",
+   "src": "L001438.A8.P4"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A8.P1.N1",
+   "src": "L001438.A8.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "외국선박승무원승선자(x)",
+   "trigger": "@breach[L001438.A8.P1.N1](x,r)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 300000000
+    }
+   ]
+  },
+  {
+   "id": "A8.P2.N3",
+   "src": "L001438.A8.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "외국선박승무원승선자(x)",
+   "trigger": "@breach[L001438.A8.P2.N3](x,y)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 100000000
+    }
+   ]
+  }
+ ],
+ "deemings": []
+}

@@ -1,0 +1,1901 @@
+{
+ "law": "L010716",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "사람",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A3",
+   "gloss": "x 는 사람 (자연인). 생존한 동안 권리와 의무의 주체 (민법 제3조; 헌법 이하 모든 층이 쓰므로 공통층에 둔다)"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "기여",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A12",
+   "gloss": "c 는 사건 k 로 전사자유해의 발굴이나 신원확인 등에 기여한 사람 x 를 가리키는 개체"
+  },
+  {
+   "name": "포상금지급",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A12",
+   "gloss": "e 는 사람 y 에게 포상금을 지급하는 사건"
+  },
+  {
+   "name": "포상금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A12",
+   "gloss": "x 는 포상금"
+  },
+  {
+   "name": "국방부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A12",
+   "gloss": "x 는 국방부장관"
+  },
+  {
+   "name": "국방부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A12",
+   "gloss": "x 는 국방부"
+  },
+  {
+   "name": "전사자유해",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010716.A2.I3",
+   "params": [
+    "x"
+   ],
+   "def": "전사자유해(x)"
+  },
+  {
+   "name": "포상금지급기준",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010716.A12",
+   "instrument": "대통령령",
+   "what": "기여 정도와 유해 조사ㆍ발굴의 결과에 따른 포상금 지급 방식"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "기한",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A152",
+   "gloss": "x 는 법률행위 y 의 기한 (장래 확실한 사실)"
+  },
+  {
+   "name": "손실",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A13.P1",
+   "gloss": "x 는 타인에게 발생한 손실"
+  },
+  {
+   "name": "손실입힘",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A13.P1",
+   "gloss": "행위자 x 가 타인 y 에게 손실을 입힌 사건"
+  },
+  {
+   "name": "조사발굴출입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A13.P1.I1",
+   "gloss": "x 가 제9조 조사·발굴에 따라 타인 토지등에 출입·땅파기 등 일시 사용하여 생긴 손실 항목"
+  },
+  {
+   "name": "땅파기원상복구",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A13.P1.I1",
+   "gloss": "x 는 땅파기한 후 원상복구한 경우"
+  },
+  {
+   "name": "발굴안장업무손실",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A13.P1.I2",
+   "gloss": "x 는 이 법에 따른 전사자유해의 조사·발굴 및 안장 등 업무로 타인 y 에게 발생한 손실"
+  },
+  {
+   "name": "손실보상기준",
+   "arity": 2,
+   "kind": "ext",
+   "src": "L010716.A13.P2",
+   "see": "공익사업을 위한 토지 등의 취득 및 보상에 관한 법률 제4조 이하 준용",
+   "gloss": "제1항 손실보상의 기준을 공익사업법으로 준용"
+  },
+  {
+   "name": "손실보상절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010716.A13.P3",
+   "instrument": "대통령령",
+   "what": "제1항 손실보상의 절차 등"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "관할",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A2",
+   "gloss": "x (법원) 는 사건 y 를 관할한다"
+  },
+  {
+   "name": "전사자유품",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A8.P1",
+   "gloss": "x 는 전사자의 유품"
+  },
+  {
+   "name": "훼손",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A8.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 훼손한다"
+  },
+  {
+   "name": "임의처리",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010716.A8.P1",
+   "gloss": "사건 e 에서 행위자 x 가 대상 y 를 임의로 처리한다"
+  },
+  {
+   "name": "발견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A8.P2",
+   "gloss": "사람 x 가 전사자로 추정되는 유해 y 를 발견한다"
+  },
+  {
+   "name": "전사자추정유해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A8.P2",
+   "gloss": "x 는 전사자로 추정되는 유해"
+  },
+  {
+   "name": "현상유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A8.P2",
+   "gloss": "x 가 대상 y 의 현상(現狀)을 변경하지 않는다"
+  },
+  {
+   "name": "신고",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010716.A8.P2",
+   "gloss": "사건 e 에서 행위자 x 가 상대방 y 에게 발견 사실을 신고한다"
+  },
+  {
+   "name": "행정기관장등",
+   "arity": 1,
+   "kind": "def",
+   "src": "L010716.A8.P2",
+   "params": [
+    "x"
+   ],
+   "def": "관할시장군수구청장(x) ∨ 경찰서장(x) ∨ 군부대장(x)"
+  },
+  {
+   "name": "통보",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010716.A8.P3",
+   "gloss": "사건 e 에서 행위자 x 가 상대방 y 에게 신고내용 c 를 통보한다"
+  },
+  {
+   "name": "신고내용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A8.P3",
+   "gloss": "c 는 사건 k 의 신고내용이다"
+  },
+  {
+   "name": "요청",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010716.A8.P4",
+   "gloss": "사건 e 에서 행위자 x 가 상대방 y 에게 조치 c 를 요청한다"
+  },
+  {
+   "name": "발견현장보호조치",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L010716.A8.P4",
+   "instrument": "대통령령",
+   "what": "안내판 설치 등 발견 현장 보호 조치"
+  },
+  {
+   "name": "관할시장군수구청장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A8.P2",
+   "gloss": "x 는 관할 시장·군수·구청장"
+  },
+  {
+   "name": "경찰서장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A8.P2",
+   "gloss": "x 는 경찰서장(해양경찰서장 포함)"
+  },
+  {
+   "name": "군부대장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A8.P2",
+   "gloss": "x 는 군부대장"
+  },
+  {
+   "name": "지체없이",
+   "arity": 2,
+   "kind": "timely",
+   "src": "L010716.A8.P2",
+   "phrase": "지체 없이"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "사망",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A28",
+   "gloss": "x 는 사망 (사건)"
+  },
+  {
+   "name": "사망하였다",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10_2.P1",
+   "gloss": "x 는 6ㆍ25전쟁 중 사망한 유엔군"
+  },
+  {
+   "name": "실종",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10_2.P1",
+   "gloss": "x 는 전쟁에 참여하였다가 실종된 유엔군"
+  },
+  {
+   "name": "유엔군",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10_2.P1",
+   "gloss": "x 는 유엔군"
+  },
+  {
+   "name": "유해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10_2.P1",
+   "gloss": "x 는 유엔군의 유해"
+  },
+  {
+   "name": "조사발굴",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A10_2.P1",
+   "gloss": "사건 e 는 개체 y 에 대한 조사ㆍ발굴"
+  },
+  {
+   "name": "노력",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A10_2.P1",
+   "gloss": "사건 e 는 노력의 이행(x 가 행함, 내용 e 와 관련)"
+  },
+  {
+   "name": "유엔군유해처리절차",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010716.A10_2.P2",
+   "instrument": "대통령령",
+   "what": "유엔군유해의 처리 절차 등에 관하여 필요한 사항"
+  },
+  {
+   "name": "가족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A779",
+   "gloss": "x 는 y 의 가족"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "유가족",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A11.P1",
+   "gloss": "x 는 전사자유해의 유가족"
+  },
+  {
+   "name": "신원확인필요",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A11.P1",
+   "gloss": "x 가 y 의 신원과 유가족 확인을 위하여 필요한 경우에 해당함"
+  },
+  {
+   "name": "유전자검사대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A11.P1",
+   "gloss": "x 는 유전자 검사의 대상(전사자유해 또는 유가족)"
+  },
+  {
+   "name": "유전자검사실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A11.P1",
+   "gloss": "사건 e 는 대상 y 에 대한 유전자 검사의 실시"
+  },
+  {
+   "name": "생명윤리법정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "법률",
+   "what": "「생명윤리 및 안전에 관한 법률」로 정하는 유전자 검사 방법·절차",
+   "src": "L010716.A11.P1"
+  },
+  {
+   "name": "유전자검사자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A11.P2",
+   "gloss": "x 는 유전자 검사결과 등 관련 자료"
+  },
+  {
+   "name": "자료보관유지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A11.P2",
+   "gloss": "사건 e 는 자료 y 의 보관·유지"
+  },
+  {
+   "name": "제52조적용배제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A11.P2",
+   "gloss": "x 에 대해 생명윤리법 제52조가 적용되지 않음"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "유전자 검사결과 등 관련 자료의 보관·유지 방법",
+   "src": "L010716.A11.P2"
+  },
+  {
+   "name": "유전자검사실시사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A11.P2",
+   "gloss": "사건 k 는 유전자 검사 실시 사건"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A15",
+   "gloss": "c 는 권한 일부 중 위임 대상이 되는 것"
+  },
+  {
+   "name": "전사유해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A1",
+   "gloss": "x 는 6ㆍ25전쟁 중 전사자로서 수습되지 못한 유해"
+  },
+  {
+   "name": "안장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A1",
+   "gloss": "사건 e 에서 행위자가 유해를 국립묘지에 안장함"
+  },
+  {
+   "name": "목적달성",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A1",
+   "gloss": "x 의 목적 달성 (넋을 기리고 애국정신을 기르는 데 이바지)"
+  },
+  {
+   "name": "전사자유골",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A2.I3",
+   "gloss": "x 는 전사자 유골"
+  },
+  {
+   "name": "다른법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A3",
+   "gloss": "x 는 이 법이 아닌 다른 법률"
+  },
+  {
+   "name": "우선적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A3",
+   "gloss": "법 x 가 법률 y 에 우선하여 적용됨"
+  },
+  {
+   "name": "국립묘지안장",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A4",
+   "gloss": "사건 e 에서 행위자가 대상을 국립묘지에 안장함"
+  },
+  {
+   "name": "시책마련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A4",
+   "gloss": "사건 e 에서 행위자가 목적 대상을 위한 필요한 시책을 마련함"
+  },
+  {
+   "name": "유가족탐색가능",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010716.A4",
+   "phrase": "유가족을 찾을 수 있도록",
+   "gloss": "시책이 유가족을 찾을 수 있게 하는 것인지 여부"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "협조요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A14.P1",
+   "gloss": "c 는 사건 e 의 협조 요청 내용"
+  },
+  {
+   "name": "관계행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A14.P1",
+   "gloss": "x 는 관계 행정기관의 장"
+  },
+  {
+   "name": "지자체장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A14.P1",
+   "gloss": "x 는 지방자치단체의 장"
+  },
+  {
+   "name": "전사자유해조사필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A14.P1",
+   "gloss": "사건 a 가 전사자유해의 조사·발굴·신원확인 등을 위하여 필요한 경우"
+  },
+  {
+   "name": "응함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A14.P1",
+   "gloss": "사건 e 로 x 가 요청에 응한다"
+  },
+  {
+   "name": "정당한사유없음",
+   "arity": 1,
+   "kind": "ot",
+   "src": "L010716.A14.P1",
+   "phrase": "정당한 사유"
+  },
+  {
+   "name": "수집",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A14.P2",
+   "gloss": "사건 e 로 x 가 정보 i 를 수집한다"
+  },
+  {
+   "name": "제공받은정보",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A14.P2",
+   "gloss": "정보 i 는 제1항 각 호에 따라 x 가 제공받은 정보"
+  },
+  {
+   "name": "목적필요최소범위",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010716.A14.P2",
+   "phrase": "그 목적에 필요한 최소한의 범위"
+  },
+  {
+   "name": "사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A14.P2",
+   "gloss": "사건 e 로 x 가 정보 i 를 사용한다"
+  },
+  {
+   "name": "목적외용도",
+   "arity": 2,
+   "kind": "ot",
+   "src": "L010716.A14.P2",
+   "phrase": "목적 외에 다른 용도"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "대리인",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 y (본인) 의 대리인"
+  },
+  {
+   "name": "대리",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A114",
+   "gloss": "x 는 대리인이 본인을 위하여 한 행위"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "벌금",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 벌금"
+  },
+  {
+   "name": "대표자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A17",
+   "gloss": "x 는 법인의 대표자"
+  },
+  {
+   "name": "사용인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A17",
+   "gloss": "x 는 법인 또는 개인의 사용인 또는 종업원"
+  },
+  {
+   "name": "업무관련",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A17",
+   "gloss": "행위 e 가 법인 또는 개인 y 의 업무에 관한 것"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A17",
+   "gloss": "행위자 x 가 제8조제1항을 위반한 행위 e"
+  },
+  {
+   "name": "상당한주의감독",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "상당한 주의와 감독을 게을리하지 아니한",
+   "src": "L010716.A17",
+   "gloss": "법인 또는 개인 y 가 위반을 방지하기 위해 상당한 주의와 감독을 게을리하지 않음"
+  },
+  {
+   "name": "벌금형",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L010716.A16",
+   "gloss": "제16조의 벌금형 (1천만원 이하의 벌금)"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A6.P1",
+   "gloss": "x 는 전사자유해의 조사ㆍ발굴 등에 관한 5년 단위 기본계획"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A6.P3",
+   "gloss": "x 는 기본계획을 시행하기 위해 매년 수립하는 시행계획"
+  },
+  {
+   "name": "수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A6.P1",
+   "gloss": "사건 e 에서 행위자가 대상 y 를 수립한다"
+  },
+  {
+   "name": "시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A6.P1",
+   "gloss": "사건 e 에서 행위자가 대상 y 를 시행한다"
+  },
+  {
+   "name": "포함",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A6.P2",
+   "gloss": "기본계획 y 에 사항 x 가 포함된다"
+  },
+  {
+   "name": "추진실적평가",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010716.A6.P4",
+   "gloss": "사건 e 에서 x 가 전년도 시행계획 y 에 따른 추진실적을 평가한다"
+  },
+  {
+   "name": "반영",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010716.A6.P4",
+   "gloss": "사건 e 에서 x 가 평가 결과 y 를 다음 연도 시행계획 z 에 반영한다"
+  },
+  {
+   "name": "특별사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유",
+   "src": "L010716.A6.P6",
+   "gloss": "특별한 사유가 있는지 여부 (불확정)"
+  },
+  {
+   "name": "따름",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A6.P6",
+   "gloss": "사건 e 에서 x 가 요청 y 에 따른다"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A6.P5",
+   "gloss": "x 는 관계 기관 또는 단체 등"
+  },
+  {
+   "name": "점유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 를 사실상 지배한다"
+  },
+  {
+   "name": "점유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A192",
+   "gloss": "x 는 물건 y 의 점유자"
+  },
+  {
+   "name": "소유자",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A211",
+   "gloss": "x 는 물건 y 의 소유자"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "매장되어있음",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P1",
+   "gloss": "토지등 t 에 전사자유해 k 가 매장되어 있다고 인정됨"
+  },
+  {
+   "name": "토지등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A9.P1",
+   "gloss": "x 는 토지·공유수면 등 (약칭 토지등)"
+  },
+  {
+   "name": "타인토지등",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A9.P1",
+   "gloss": "x 는 타인의 토지등"
+  },
+  {
+   "name": "출입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P1",
+   "gloss": "x 가 타인의 토지등 y 에 출입한다"
+  },
+  {
+   "name": "일시사용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P1",
+   "gloss": "x 가 토지등 y 를 일시 사용한다"
+  },
+  {
+   "name": "장애물제거변경",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P1",
+   "gloss": "x 가 장애물 y(농작물·나무 등)를 제거·변경한다"
+  },
+  {
+   "name": "부득이",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "부득이한 경우",
+   "src": "L010716.A9.P1",
+   "gloss": "부득이한 경우 (불확정 개념)"
+  },
+  {
+   "name": "계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P2",
+   "gloss": "x 가 조사·발굴계획 y 를 미리 수립한다"
+  },
+  {
+   "name": "조사발굴계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A9.P2",
+   "gloss": "x 는 조사·발굴계획"
+  },
+  {
+   "name": "통지",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010716.A9.P2",
+   "gloss": "x 가 상대 y 에게 사항 z 를 통지한다"
+  },
+  {
+   "name": "이해관계인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A9.P2",
+   "gloss": "x 는 토지등의 소유자·점유자·관리자 또는 그 밖의 이해관계인"
+  },
+  {
+   "name": "국가유산청장협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P3",
+   "gloss": "x 가 국가유산청장과 협의를 거친다"
+  },
+  {
+   "name": "매장유산유존지역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A9.P3",
+   "gloss": "x 는 매장유산이 존재하는 것으로 인정되는 지역"
+  },
+  {
+   "name": "매장유산발견",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P3",
+   "gloss": "조사·발굴 과정에서 매장유산 k 가 발견됨"
+  },
+  {
+   "name": "무연분묘",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A9.P4",
+   "gloss": "x 는 장사 등에 관한 법률 제28조의 무연분묘"
+  },
+  {
+   "name": "원상복구",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P5",
+   "gloss": "x 가 토지등 y 를 원상복구한다"
+  },
+  {
+   "name": "원상복구가능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A9.P5",
+   "gloss": "x 는 원상복구가 가능하다"
+  },
+  {
+   "name": "보상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A13.P1",
+   "gloss": "x 가 y 에게 보상을 한다 (제13조)"
+  },
+  {
+   "name": "증표",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A9.P6",
+   "gloss": "x 가 권한을 나타내는 증표 y 를 지닌다"
+  },
+  {
+   "name": "내보임",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L010716.A9.P6",
+   "gloss": "x 가 증표 y 를 상대 z 에게 내보인다"
+  },
+  {
+   "name": "대통령령위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "조사·발굴계획의 내용·수립방법·통지절차 등",
+   "src": "L010716.A9.P7"
+  },
+  {
+   "name": "유해발굴감식단",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A5.P1",
+   "gloss": "x 는 국방부에 두는 유해발굴감식단"
+  },
+  {
+   "name": "업무수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A5.P1",
+   "gloss": "e 는 전사자유해의 조사ㆍ발굴 및 신원확인 등 업무를 수행하는 사건"
+  },
+  {
+   "name": "단장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A5.P2",
+   "gloss": "x 는 유해발굴감식단의 단장"
+  },
+  {
+   "name": "군인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A5.P2",
+   "gloss": "x 는 군인"
+  },
+  {
+   "name": "군무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A5.P2",
+   "gloss": "x 는 군무원"
+  },
+  {
+   "name": "영관급장교",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A5.P3",
+   "gloss": "x 는 영관급 장교"
+  },
+  {
+   "name": "임면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A5.P3",
+   "gloss": "사건 e 에서 행위자가 개체 y 를 임명 또는 면직한다"
+  },
+  {
+   "name": "필요사항설치운영",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L010716.A5.P4",
+   "instrument": "대통령령",
+   "what": "유해발굴감식단의 설치ㆍ운영에 관하여 필요한 사항"
+  },
+  {
+   "name": "수사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 수사"
+  },
+  {
+   "name": "신원확인조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10.P1",
+   "gloss": "x 는 전사자유해로 인정된 뒤 신원확인을 위한 조치의 대상이 되는 유해"
+  },
+  {
+   "name": "인정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A10.P1",
+   "gloss": "사건 e 에서 행위자 x 가 유해 y 를 전사자유해로 인정한다"
+  },
+  {
+   "name": "유전자시료채취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A10.P1",
+   "gloss": "사건 e 에서 행위자 x 가 유해 y 로부터 유전자 시료를 채취한다"
+  },
+  {
+   "name": "봉송",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A10.P2.I1",
+   "gloss": "사건 e 에서 유가족 x 가 전사자유해 y 를 본가로 봉송한다"
+  },
+  {
+   "name": "국립묘지안장유해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A10.P2.I1",
+   "gloss": "사건 e 에서 행위자 x 가 전사자유해 y 를 국립묘지에 안장한다"
+  },
+  {
+   "name": "유해보관",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A10.P2.I2",
+   "gloss": "사건 e 에서 행위자 x 가 전사자유해 y 를 유해보관소에 보관한다"
+  },
+  {
+   "name": "유가족확인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10.P2.I2",
+   "gloss": "x 는 유가족이 확인된 전사자유해"
+  },
+  {
+   "name": "신원확인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10.P2",
+   "gloss": "x 는 신원확인을 거친 전사자유해"
+  },
+  {
+   "name": "수사필요",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10.P3",
+   "gloss": "x 는 전사자유해에 해당하지 아니하고 수사가 필요한 유해"
+  },
+  {
+   "name": "유품보존",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A10.P4",
+   "gloss": "사건 e 에서 행위자 x 가 유품 y 를 보존 등 필요한 조치를 한다"
+  },
+  {
+   "name": "유품교육활용",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L010716.A10.P4",
+   "gloss": "x 는 전사자유해 신원확인과 호국·보훈 교육자료로 활용되는 유품"
+  },
+  {
+   "name": "대통령령위임인정기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "전사자유해 인정기준·절차 및 신원확인의 기준·방법·절차 등",
+   "src": "L010716.A10.P5"
+  },
+  {
+   "name": "유품보존방법",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "유품 보존 등 필요한 조치의 방법",
+   "src": "L010716.A10.P4"
+  },
+  {
+   "name": "처한다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L010716.A16",
+   "gloss": "x 에 대해 제재 c 를 과한다"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "사람(y) ∧ 기여(k,y) ∧ 전사자유해(k)",
+   "act": "∃ e. 포상금지급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,k) ∧ 포상금지급기준(k,y)",
+   "tgt": "포상금",
+   "tgt_class": "money",
+   "obj": "포상금",
+   "obj_class": "money",
+   "note": "대통령령 위임 부분은 포상금지급기준 으로 표시하고 skip 하지 않음",
+   "id": "A12.N1",
+   "src": "L010716.A12"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "l"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "타인(y) ∧ 손실(l) ∧ 손실입힘(x,y,l)",
+   "act": "∃ e. 보상(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,l)",
+   "tgt": "손실",
+   "tgt_class": "money",
+   "obj": "손실보상",
+   "obj_class": "money",
+   "exempt": "조사발굴출입(l,x) ∧ 땅파기원상복구(x)",
+   "note": "제1호 단서 땅파기 후 원상복구 경우는 면제; 제2호 발굴안장업무손실 포함",
+   "id": "A13.N1",
+   "src": "L010716.A13.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "사람(x)",
+   "cond": "전사자유품(y)",
+   "act": "훼손(e,x,y) ∨ 임의처리(e,x,y)",
+   "tgt": "전사자의 유해 또는 유품",
+   "tgt_class": "record",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "id": "A8.N1",
+   "src": "L010716.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "k",
+    "a"
+   ],
+   "subject": "사람(x)",
+   "cond": "전사자추정유해(i) ∧ 발견(a,x,i) ∧ 현상유지(x,i)",
+   "act": "∃ e. 신고(e) ∧ 행위자(e,x) ∧ 상대방(e,k) ∧ 행정기관장등(k) ∧ 지체없이(a,e)",
+   "tgt": "발견 사실",
+   "tgt_class": "proceeding",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "id": "A8.N2",
+   "src": "L010716.A8.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "i"
+   ],
+   "subject": "행정기관장등(x)",
+   "cond": "신고(k,x,i) ∧ 신고내용(c,k)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 국방부장관(y) ∧ 내용(e,c)",
+   "tgt": "신고내용",
+   "tgt_class": "record",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "id": "A8.N3",
+   "src": "L010716.A8.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "y",
+    "i",
+    "x"
+   ],
+   "subject": "국방부장관(y)",
+   "cond": "전사자유해(i) ∧ 발견현장보호조치(c,i)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,y) ∧ 상대방(e,x) ∧ 행정기관장등(x) ∧ 내용(e,c)",
+   "tgt": "발견 현장 보호 조치",
+   "tgt_class": "measure",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "id": "A8.N4",
+   "src": "L010716.A8.P4"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "유엔군(y) ∧ (사망하였다(y) ∨ 실종(y)) ∧ 유해(y)",
+   "act": "∃ e. 노력(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ ∃ z. 조사발굴(z,y) ∧ 내용(e,z)",
+   "tgt": "유엔군 유해",
+   "tgt_class": "body",
+   "obj": "유엔군 유해",
+   "obj_class": "body",
+   "note": "노력의 이행 여부는 결과 달성이 아닌 노력 자체",
+   "id": "A10_2.N1",
+   "src": "L010716.A10_2.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "신원확인필요(x,y) ∧ (전사자유해(y) ∨ 유가족(y))",
+   "act": "∃ k. 유전자검사실시사건(k) ∧ 유전자검사실시(k,y) ∧ 생명윤리법정함(k)",
+   "tgt": "유전자 검사",
+   "tgt_class": "act",
+   "obj": "전사자유해와 유가족",
+   "obj_class": "personal_data",
+   "note": "'실시할 수 있다' 는 재량적 권한",
+   "id": "A11.N1",
+   "src": "L010716.A11.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "k",
+    "a"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "유전자검사실시사건(k) ∧ 행위자(k,x) ∧ 유전자검사자료(a)",
+   "act": "자료보관유지(k,a) ∧ 대통령령정함(k)",
+   "tgt": "유전자 검사결과 등 관련 자료",
+   "tgt_class": "record",
+   "obj": "유전자 검사결과 등 관련 자료",
+   "obj_class": "record",
+   "exempt": "제52조적용배제(a)",
+   "note": "생명윤리법 제52조 적용 배제 및 대통령령 위임이 함께 걸림",
+   "id": "A11.N2",
+   "src": "L010716.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "목적달성(x,x)",
+   "tgt": "넋을 기림, 애국정신을 기름",
+   "tgt_class": "act",
+   "obj": "이 법",
+   "obj_class": "rule",
+   "note": "목적 선언: 법 전체의 목적을 나타내는 선언적 조문이며 직접 수범자는 없다",
+   "id": "A1.N1",
+   "src": "L010716.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "이법(x)",
+   "cond": "조사발굴(c) ∧ 다른법률(y)",
+   "act": "우선적용(x,y) ∧ 적용대상(c,x)",
+   "tgt": "다른 법률",
+   "tgt_class": "rule",
+   "obj": "전사자유해의 조사·발굴",
+   "obj_class": "proceeding",
+   "note": "조사·발굴 개념 정의(괄호)는 정의어 설명으로 처리",
+   "id": "A3.N1",
+   "src": "L010716.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "e"
+   ],
+   "subject": "국가(x)",
+   "cond": "전사자유해(i)",
+   "act": "∃ e1. 조사발굴(e1,i) ∧ 행위자(e1,x) ∧ 대상(e1,i) ∧ ∃ e2. 국립묘지안장(e2,i) ∧ 행위자(e2,x) ∧ 대상(e2,i) ∧ ∃ e3. 시책마련(e3,i) ∧ 행위자(e3,x) ∧ 내용(e3,i) ∧ 유가족탐색가능(e3,i)",
+   "tgt": "전사자유해",
+   "tgt_class": "body",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "note": "시책 마련 대상은 유가족 탐색이 목적이며 유가족 개체는 암묵적으로 결속됨",
+   "id": "A4.N1",
+   "src": "L010716.A4"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "전사자유해조사필요(e)",
+   "act": "∃ c. 협조요청(c,e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 관계행정기관장(y) ∨ 지자체장(y)",
+   "tgt": "협조",
+   "tgt_class": "proceeding",
+   "obj": "관계 행정기관의 장과 지방자치단체의 장",
+   "obj_class": "body",
+   "note": "협조 요청 대상 사항은 제1항 각 호로 한정",
+   "id": "A14.N1",
+   "src": "L010716.A14.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계행정기관장(y) ∨ 지자체장(y)",
+   "cond": "¬정당한사유없음(y) → ⊤",
+   "act": "∃ e. 응함(e,y)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "협조 요청",
+   "obj_class": "act",
+   "exempt": "정당한사유없음(y)",
+   "note": "요청을 받은 기관장에 대한 응답 의무",
+   "id": "A14.N2",
+   "src": "L010716.A14.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "제공받은정보(i,x)",
+   "act": "수집(a,x) ∧ 대상(a,i) ∧ 목적필요최소범위(a,i)",
+   "tgt": "정보",
+   "tgt_class": "personal_data",
+   "obj": "제공받은 정보",
+   "obj_class": "personal_data",
+   "note": "병렬 1/2",
+   "id": "A14.N3",
+   "src": "L010716.A14.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "prohibition",
+   "vars": [
+    "x",
+    "i",
+    "a"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "제공받은정보(i,x)",
+   "act": "사용(a,x) ∧ 대상(a,i) ∧ 목적외용도(a,i)",
+   "tgt": "정보",
+   "tgt_class": "personal_data",
+   "obj": "제공받은 정보",
+   "obj_class": "personal_data",
+   "note": "병렬 2/2",
+   "id": "A14.N4",
+   "src": "L010716.A14.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "법인(y) ∨ 개인(y)",
+   "cond": "(대표자(x) ∨ 대리인(x,y) ∨ 사용인(x)) ∧ 행위(e) ∧ 행위자(e,x) ∧ 업무관련(e,y) ∧ 위반(x,e)",
+   "act": "∃ z. 벌금형(z) ∧ 대상(e,z)",
+   "tgt": "벌금형",
+   "tgt_class": "money",
+   "obj": "벌금형",
+   "obj_class": "money",
+   "exempt": "상당한주의감독(y,e)",
+   "note": "행위자 x 를 벌하는 것은 별도; 법인 또는 개인 y 에 대한 벌금형 부과가 본 규범의 내용",
+   "id": "A17.N1",
+   "src": "L010716.A17"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "b"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "기본계획(b)",
+   "act": "행위자(e,x) ∧ 대상(e,b) ∧ 수립(e,b)",
+   "tgt": "기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "5년 단위 기본계획 수립ㆍ시행 의무 (수립 부분만 기재; 시행은 같은 규범의 병기 대상)",
+   "id": "A6.N1",
+   "src": "L010716.A6.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i",
+    "c"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "기본계획(i)",
+   "act": "포함(c,i)",
+   "tgt": "사항",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "목록 항목 1호",
+   "id": "A6.N2",
+   "src": "L010716.A6.P2.I1"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "b",
+    "p"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "기본계획(b) ∧ 시행계획(p)",
+   "act": "행위자(e,x) ∧ 대상(e,p) ∧ 수립(e,p)",
+   "tgt": "시행계획",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "id": "A6.N7",
+   "src": "L010716.A6.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "p",
+    "r"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "시행계획(p)",
+   "act": "추진실적평가(e,x,p) ∧ 반영(e,r,p)",
+   "tgt": "추진실적",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "id": "A6.N8",
+   "src": "L010716.A6.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "관계기관(y) ∧ 기본계획(b)",
+   "act": "요청(e,x,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "협조",
+   "tgt_class": "act",
+   "obj": "관계 기관",
+   "obj_class": "body",
+   "id": "A6.N9",
+   "src": "L010716.A6.P5"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "e"
+   ],
+   "subject": "관계기관(y)",
+   "cond": "요청(e0,x,y) ∧ 상대방(e0,y)",
+   "exempt": "특별사유(y)",
+   "act": "따름(e,y)",
+   "tgt": "요청",
+   "tgt_class": "proceeding",
+   "obj": "관계 기관",
+   "obj_class": "body",
+   "id": "A6.N10",
+   "src": "L010716.A6.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "t",
+    "k"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "전사자유해(k) ∧ 매장되어있음(t,k) ∧ 토지등(t)",
+   "act": "조사발굴(x,t)",
+   "tgt": "토지등",
+   "tgt_class": "right",
+   "obj": "토지등",
+   "obj_class": "act",
+   "note": "대상은 토지등 t 이며 전사자유해 k 의 매장이 조건",
+   "id": "A9.N1",
+   "src": "L010716.A9.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "토지등(t) ∧ 타인토지등(t)",
+   "act": "출입(x,t) ∨ 일시사용(x,t)",
+   "tgt": "토지등",
+   "tgt_class": "right",
+   "obj": "토지등",
+   "obj_class": "act",
+   "note": "조사·발굴에 필요한 범위 (타인의 토지등에 한함)",
+   "id": "A9.N2",
+   "src": "L010716.A9.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "o"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "∃ b. 부득이(b) ∧ 장애물(o)",
+   "act": "장애물제거변경(x,o)",
+   "tgt": "장애물",
+   "tgt_class": "act",
+   "obj": "토지등",
+   "obj_class": "act",
+   "note": "부득이한 경우 (ot)",
+   "id": "A9.N3",
+   "src": "L010716.A9.P1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "전사자유해(k) ∧ 조사발굴예정(x,k)",
+   "act": "계획수립(x,p) ∧ 조사발굴계획(p)",
+   "tgt": "조사·발굴계획",
+   "tgt_class": "record",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "note": "미리 수립 (기한 표현)",
+   "id": "A9.N4",
+   "src": "L010716.A9.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "p",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "조사발굴계획(p) ∧ 이해관계인(y)",
+   "act": "통지(x,y,p)",
+   "tgt": "조사·발굴계획",
+   "tgt_class": "record",
+   "obj": "조사·발굴계획",
+   "obj_class": "record",
+   "id": "A9.N5",
+   "src": "L010716.A9.P2"
+  },
+  {
+   "slot": "N6",
+   "kind": "power",
+   "vars": [
+    "x",
+    "t",
+    "k"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "매장유산유존지역(t) ∧ 전사자유해(k) ∧ 매장되어있음(t,k) ∧ 국가유산청장협의(x,t)",
+   "act": "조사발굴(x,k)",
+   "tgt": "전사자유해",
+   "tgt_class": "personal_data",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "note": "공개제한·매장유산 지역에 한해 국가유산청장 협의 후 조사·발굴 가능",
+   "id": "A9.N6",
+   "src": "L010716.A9.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "a",
+    "k"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "매장유산발견(a,k)",
+   "act": "∃ e. 알림(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "매장유산 발견 사실",
+   "tgt_class": "record",
+   "obj": "매장유산",
+   "obj_class": "personal_data",
+   "note": "국가유산청장에게 바로 알리고 다시 협의",
+   "id": "A9.N7",
+   "src": "L010716.A9.P3"
+  },
+  {
+   "slot": "N8",
+   "kind": "power",
+   "vars": [
+    "x",
+    "k",
+    "t"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "무연분묘(t) ∧ 매장되어있음(t,k)",
+   "act": "조사발굴(x,k) ∧ 안장(x,k)",
+   "tgt": "전사자유해",
+   "tgt_class": "personal_data",
+   "obj": "무연분묘",
+   "obj_class": "record",
+   "note": "장사 등에 관한 법률 제28조 무연분묘에 한해 적용 배제 특칙",
+   "id": "A9.N8",
+   "src": "L010716.A9.P4"
+  },
+  {
+   "slot": "N9",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "t"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "조사발굴완료(x,t)",
+   "act": "원상복구(x,t)",
+   "tgt": "토지등",
+   "tgt_class": "right",
+   "obj": "토지등",
+   "obj_class": "act",
+   "exempt": "¬원상복구가능(t) ∧ 보상(x,t)",
+   "note": "원상복구가 불가능·매우 곤란하여 제13조 보상하는 경우 면제",
+   "id": "A9.N9",
+   "src": "L010716.A9.P5"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "∃ b. 출입하려는(b) ∧ 자(x)",
+   "cond": "출입(x,z)",
+   "act": "∃ e. 내보임(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "권한증표",
+   "tgt_class": "record",
+   "obj": "토지등",
+   "obj_class": "act",
+   "note": "소유자·점유자·관리자·이해관계인 y 에게 증표를 내보여야 함",
+   "id": "A9.N10",
+   "src": "L010716.A9.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국방부(x)",
+   "cond": "⊤",
+   "act": "∃ b. 유해발굴감식단(b) ∧ 두다(e,x,b) ∧ 업무수행(e,x)",
+   "tgt": "유해발굴감식단",
+   "tgt_class": "body",
+   "obj": "유해발굴감식단",
+   "obj_class": "body",
+   "note": "두다 술어의 수행 업무 결속 포함",
+   "id": "A5.N1",
+   "src": "L010716.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "유해발굴감식단(x)",
+   "cond": "⊤",
+   "act": "∃ b. 단장(b) ∧ 두다(e,x,b) ∧ ∃ g. 군인(g) ∧ 두다(e,x,g) ∧ ∃ h. 군무원(h) ∧ 두다(e,x,h)",
+   "tgt": "단장 및 군인 군무원",
+   "tgt_class": "body",
+   "obj": "유해발굴감식단",
+   "obj_class": "body",
+   "id": "A5.N2",
+   "src": "L010716.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "영관급장교(y) ∨ 군무원(y)",
+   "act": "임면(e,x,y)",
+   "tgt": "단장",
+   "tgt_class": "person",
+   "obj": "단장",
+   "obj_class": "body",
+   "note": "단장 임면 주체는 국방부장관",
+   "id": "A5.N3",
+   "src": "L010716.A5.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "∃ e. 인정(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 전사자유해(y)",
+   "act": "∃ e. 유전자시료채취(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "유전자 시료",
+   "tgt_class": "record",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "note": "신원확인을 위한 조치 중 시료 채취를 예시로 한 것이며, 조치 전체 범위는 원문 '등'으로 열려 있음",
+   "id": "A10.N1",
+   "src": "L010716.A10.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "y"
+   ],
+   "subject": "신원확인(y) ∧ 유가족확인(y)",
+   "cond": "신원확인(y) ∧ 유가족확인(y)",
+   "act": "∃ e. 봉송(e) ∧ 대상(e,y) ∧ 행위자(e,y) ∨ ∃ e2. 국립묘지안장유해(e2) ∧ 대상(e2,y)",
+   "tgt": "전사자유해",
+   "tgt_class": "record",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "note": "유가족의 의견에 따라 본가 봉송 또는 국립묘지 안장 중 택일; 국립묘지 안장 절차는 국립묘지법 위임",
+   "id": "A10.N3",
+   "src": "L010716.A10.P2.I1"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "신원확인(y) ∧ ¬유가족확인(y)",
+   "act": "∃ e. 유해보관(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "전사자유해",
+   "tgt_class": "record",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "note": "보관 장소는 국방부장관이 지정하는 유해보관소; 보관 기간은 유가족이 확인될 때까지",
+   "id": "A10.N4",
+   "src": "L010716.A10.P2.I2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "유해(y) ∧ ¬전사자유해(y) ∧ 수사필요(y)",
+   "act": "∃ e c. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,k) ∧ 내용(e,c) ∧ 대상(c,y)",
+   "tgt": "유해 발굴 사실",
+   "tgt_class": "record",
+   "obj": "전사자유해",
+   "obj_class": "personal_data",
+   "note": "상대방 k 는 발굴 지역을 관할하는 경찰서장; 관할 관계는 암묵 결속",
+   "id": "A10.N5",
+   "src": "L010716.A10.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국방부장관(x)",
+   "cond": "∃ y0. 유품(y) ∧ 함께발굴(y,y0) ∧ 전사자유해(y0)",
+   "act": "∃ e. 유품보존(e) ∧ 행위자(e,x) ∧ 대상(e,y) ∧ 유품교육활용(y)",
+   "tgt": "유품",
+   "tgt_class": "record",
+   "obj": "유품",
+   "obj_class": "record",
+   "note": "행위자 x 의 주체는 원문에 명시되어 있지 않으므로 국방부장관으로 추정; 보존 방법은 대통령령 위임",
+   "id": "A10.N6",
+   "src": "L010716.A10.P4"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A16.N1",
+   "src": "L010716",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "개인(x)",
+   "trigger": "@breach[A8.P1](x,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 10000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "L010716.A10.P2.I1",
+   "src": "L010716",
+   "as": "국가유공자",
+   "who": "∃ b. 전사자(b) ∧ 대상(b,x)",
+   "scope": {
+    "uids": [
+     "L010716.A10.P2.I1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}

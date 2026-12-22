@@ -1,0 +1,2997 @@
+{
+ "law": "L014520",
+ "name": "sym run haiku_laws",
+ "vocab": [
+  {
+   "name": "기간",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 기간 (시점에서 시점까지)"
+  },
+  {
+   "name": "국가",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 국가 (대한민국)"
+  },
+  {
+   "name": "정당",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A8",
+   "gloss": "x 는 정당"
+  },
+  {
+   "name": "대통령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 대통령"
+  },
+  {
+   "name": "대통령령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A75",
+   "gloss": "x 는 대통령령"
+  },
+  {
+   "name": "부령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A95",
+   "gloss": "x 는 부령"
+  },
+  {
+   "name": "취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A140",
+   "gloss": "x 는 취소의 의사표시"
+  },
+  {
+   "name": "이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A390",
+   "gloss": "x 는 채무 y 의 이행 행위"
+  },
+  {
+   "name": "소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A248",
+   "gloss": "x 는 소 (원고가 법원에 심판을 구하는 신청)"
+  },
+  {
+   "name": "신청",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A161",
+   "gloss": "x 는 법원에 대한 신청"
+  },
+  {
+   "name": "명령",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 명령 (재판장·수명법관 등의 재판)"
+  },
+  {
+   "name": "실증사업자지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P1",
+   "gloss": "x 가 사업 y 의 실증사업자로 지정되는 행위"
+  },
+  {
+   "name": "실증사업구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A2.I6",
+   "gloss": "x 는 실증사업구역"
+  },
+  {
+   "name": "실증사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P1",
+   "gloss": "x 가 구역 y 에서 실증사업을 하려는 행위"
+  },
+  {
+   "name": "도심항공교통실증사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A7.P1",
+   "gloss": "x 는 도심항공교통실증사업자"
+  },
+  {
+   "name": "지정신청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P2",
+   "gloss": "x 가 y 에게 실증사업자 지정을 신청하는 행위"
+  },
+  {
+   "name": "기준충족",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P2",
+   "gloss": "x 가 기준 y 를 갖춘 상태"
+  },
+  {
+   "name": "장비인력기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "장비ㆍ인력 등 기준",
+   "src": "L014520.A7.P2"
+  },
+  {
+   "name": "시정명령",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P3",
+   "gloss": "x 가 실증사업자 y 에게 기간을 정하여 시정을 명하는 행위"
+  },
+  {
+   "name": "지정취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P4",
+   "gloss": "x 가 실증사업자 y 의 지정을 취소하는 행위"
+  },
+  {
+   "name": "사업정지",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P4",
+   "gloss": "x 가 실증사업자 y 의 사업 전부 또는 일부 정지를 명하는 행위"
+  },
+  {
+   "name": "부정지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P4.I1",
+   "gloss": "x 가 거짓이나 부정한 방법으로 지정을 받은 상태"
+  },
+  {
+   "name": "위해발생",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P4.I3",
+   "gloss": "x 의 실증사업으로 y 에게 위해 또는 교통상 위험이 발생한 상태"
+  },
+  {
+   "name": "시정이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P4.I2",
+   "gloss": "x 가 시정명령 y 를 이행한 상태"
+  },
+  {
+   "name": "정당한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "정당한 사유",
+   "src": "L014520.A7.P4.I2"
+  },
+  {
+   "name": "처분세부기준",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "처분의 세부기준 및 필요한 사항",
+   "src": "L014520.A7.P5"
+  },
+  {
+   "name": "행정재정지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A7.P6",
+   "gloss": "x 가 실증사업자 y 에게 행정적ㆍ재정적 지원을 하는 행위"
+  },
+  {
+   "name": "기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 국가·지방자치단체 등의 기관"
+  },
+  {
+   "name": "위임",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A680",
+   "gloss": "x 는 위임계약"
+  },
+  {
+   "name": "권한",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A28.P1",
+   "gloss": "x 는 이 법에 따른 국토교통부장관의 권한"
+  },
+  {
+   "name": "업무",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A28.P2",
+   "gloss": "x 는 이 법에 따른 국토교통부장관의 업무"
+  },
+  {
+   "name": "소속기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A28.P1",
+   "gloss": "x 는 국토교통부장관의 소속기관의 장"
+  },
+  {
+   "name": "시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A4.P2",
+   "gloss": "x 는 시ㆍ도지사"
+  },
+  {
+   "name": "도심항공교통산업관련기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A28.P2",
+   "gloss": "x 는 도심항공교통산업 관련 기관 또는 단체"
+  },
+  {
+   "name": "위임가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A28.P1",
+   "gloss": "사건 e 에서 권한 c 의 일부를 위임받을 자 y 에게 위임할 수 있음"
+  },
+  {
+   "name": "위탁가능",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A28.P2",
+   "gloss": "사건 e 에서 업무 c 의 일부를 위탁받을 자 y 에게 위탁할 수 있음"
+  },
+  {
+   "name": "대통령령정함",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L014520.A28.P1",
+   "instrument": "대통령령",
+   "what": "위임의 방법과 범위"
+  },
+  {
+   "name": "대통령령정함위탁",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L014520.A28.P2",
+   "instrument": "대통령령",
+   "what": "위탁의 방법과 범위"
+  },
+  {
+   "name": "해제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A543",
+   "gloss": "x 는 계약의 해제"
+  },
+  {
+   "name": "형",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001692.A41",
+   "gloss": "x 는 형 (형법 제41조의 형의 종류)"
+  },
+  {
+   "name": "항공기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A896",
+   "gloss": "x 는 항공기 (상법상: 영리를 목적으로 운항에 사용하는 항공기)"
+  },
+  {
+   "name": "시범운용구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A2.I7",
+   "gloss": "x 는 도심항공교통 상용화를 위해 제8조에 따라 지정된 시범운용구역"
+  },
+  {
+   "name": "도심형항공기",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A2.I2",
+   "gloss": "x 는 국가교통위원회 심의를 거쳐 고시된 도심형항공기"
+  },
+  {
+   "name": "안전운항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A13.P1",
+   "gloss": "e 는 구역 z 에서 도심형항공기의 안전한 운항"
+  },
+  {
+   "name": "도심항공교통회랑",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A2.I4",
+   "gloss": "x 는 국토교통부장관이 지정한 도심항공교통회랑"
+  },
+  {
+   "name": "지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A13.P1",
+   "gloss": "e 는 개체 y 를 지정하는 사건"
+  },
+  {
+   "name": "변경또는해제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A13.P1",
+   "gloss": "e 는 지정을 변경하거나 해제하는 사건"
+  },
+  {
+   "name": "심의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A13.P1",
+   "gloss": "e 는 국가교통위원회의 심의 사건"
+  },
+  {
+   "name": "협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A13.P2",
+   "gloss": "e 는 관계 중앙행정기관의 장과의 사전 협의 사건"
+  },
+  {
+   "name": "국토교통부장관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A13.P1",
+   "gloss": "x 는 국토교통부장관"
+  },
+  {
+   "name": "관계중앙행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A13.P2",
+   "gloss": "x 는 관계 중앙행정기관의 장"
+  },
+  {
+   "name": "국토교통부령",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "도심항공교통회랑 지정의 절차·방법",
+   "src": "L014520.A13.P1"
+  },
+  {
+   "name": "대통령령위임사항",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "도심항공교통회랑의 지정 등에 필요한 사항",
+   "src": "L014520.A13.P3"
+  },
+  {
+   "name": "동일",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A13.P1",
+   "gloss": "e 는 앞의 지정 행위와 같은 방식으로 적용됨"
+  },
+  {
+   "name": "버티포트",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A12.P1",
+   "gloss": "x 는 버티포트"
+  },
+  {
+   "name": "버티포트지정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A12.P1",
+   "gloss": "사건 e 가 버티포트 y 를 지정·고시하는 행위"
+  },
+  {
+   "name": "국가교통위원회",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A2.I2",
+   "gloss": "x 는 국가교통위원회"
+  },
+  {
+   "name": "지정변경또는해제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A12.P1",
+   "gloss": "사건 e 가 버티포트 y 의 지정을 변경 또는 해제하는 것"
+  },
+  {
+   "name": "지정등필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014520.A12.P2",
+   "instrument": "대통령령",
+   "what": "버티포트의 지정 등에 필요한 사항"
+  },
+  {
+   "name": "조건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001706.A147",
+   "gloss": "x 는 법률행위 y 의 조건 (장래 불확실한 사실)"
+  },
+  {
+   "name": "허가취소",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A10.P2",
+   "gloss": "x 가 y 의 버티포트개발사업 허가를 취소함"
+  },
+  {
+   "name": "개발사업허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A9.P2",
+   "gloss": "x 가 y 를 허가받은 버티포트개발사업"
+  },
+  {
+   "name": "시행계획위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A10.P1.I1",
+   "gloss": "x 가 y 의 공사 착수·완료 예정일 기한을 정당한 사유 없이 지키지 않음"
+  },
+  {
+   "name": "조건위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A10.P1.I2",
+   "gloss": "x 가 허가 또는 인가에 붙은 조건 c 를 위반함"
+  },
+  {
+   "name": "사실상이",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A10.P1.I3",
+   "gloss": "버티포트 x 의 위치·구조가 개발허가서 y 에 적힌 사실과 다름"
+  },
+  {
+   "name": "설계기준부적합",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A10.P1.I4",
+   "gloss": "준공확인 시 버티포트 x 가 설계기준에 적합하지 않음"
+  },
+  {
+   "name": "부정허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A10.P2.I1",
+   "gloss": "x 가 거짓이나 부정한 방법으로 허가를 받음"
+  },
+  {
+   "name": "무허가개발",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A10.P2.I2",
+   "gloss": "x 가 허가 없이 또는 허가사항을 위반하여 버티포트를 개발함"
+  },
+  {
+   "name": "개발계속불능",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A10.P2.I3",
+   "gloss": "사정 변경으로 개발을 계속 시행하는 것이 불가능함"
+  },
+  {
+   "name": "시정불이행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A10.P2.I4",
+   "gloss": "x 가 시정명령을 받고 정해진 기간 내 적합한 조치를 하지 않음"
+  },
+  {
+   "name": "손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A393",
+   "gloss": "x 는 손해"
+  },
+  {
+   "name": "책임보험",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001702.A719",
+   "gloss": "x 는 책임보험계약"
+  },
+  {
+   "name": "도심항공교통사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A2.I8",
+   "gloss": "x 는 도심항공교통사업"
+  },
+  {
+   "name": "시범운용사업자",
+   "arity": 1,
+   "kind": "def",
+   "src": "L014520.A21",
+   "params": [
+    "x"
+   ],
+   "def": "∃ z. 시범운용구역(z) ∧ 도심항공교통사업(x) ∧ 수행(x,z)"
+  },
+  {
+   "name": "연구시범운용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A21",
+   "gloss": "e 는 사업자 x 의 연구ㆍ시범운용 활동"
+  },
+  {
+   "name": "인적물적손해",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A21",
+   "gloss": "x 는 연구ㆍ시범운용으로 발생할 수 있는 인적ㆍ물적 손해"
+  },
+  {
+   "name": "책임보험가입",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A21",
+   "gloss": "e 는 x 가 책임보험에 가입하는 사건"
+  },
+  {
+   "name": "책임보험계약",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A21",
+   "gloss": "x 는 책임보험계약"
+  },
+  {
+   "name": "수행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A21",
+   "gloss": "x 가 z 에서 사업을 수행함"
+  },
+  {
+   "name": "배상목적",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A21",
+   "gloss": "보험 계약 c 가 손해 k 의 배상을 위한 것"
+  },
+  {
+   "name": "보험종류",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L014520.A21",
+   "instrument": "대통령령",
+   "what": "손해를 배상하기 위한 보험의 종류와 범위"
+  },
+  {
+   "name": "지방자치단체",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A117",
+   "gloss": "x 는 지방자치단체"
+  },
+  {
+   "name": "지원",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A22",
+   "gloss": "c 는 사건 e 로 제공되는 행정적·재정적·기술적 지원 또는 자금 융자 등"
+  },
+  {
+   "name": "사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A22",
+   "gloss": "x 는 도심항공교통 발전을 위하여 하는 사업"
+  },
+  {
+   "name": "기관또는사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A22",
+   "gloss": "x 는 사업을 하는 기관 또는 사업자 등"
+  },
+  {
+   "name": "대통령령지원기준",
+   "arity": 2,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "지원의 방법과 절차",
+   "src": "L014520.A22"
+  },
+  {
+   "name": "국토교통부령사업",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "도심항공교통산업 발전을 위하여 필요한 사업의 범위",
+   "src": "L014520.A22.I5"
+  },
+  {
+   "name": "법률",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A52",
+   "gloss": "x 는 국회가 의결한 법률"
+  },
+  {
+   "name": "우선적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A3",
+   "gloss": "c 는 사건 k 에 관하여 이 법이 다른 법률에 우선하여 적용되는 관계"
+  },
+  {
+   "name": "규제특례구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A2",
+   "gloss": "x 는 실증사업구역 또는 시범운용구역"
+  },
+  {
+   "name": "규제특례대상",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A2.I11",
+   "gloss": "k 는 규제특례구역에서 완화 또는 배제되는 규제 사항 c"
+  },
+  {
+   "name": "완화규정",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A3",
+   "gloss": "법률 y 가 이 법의 규제특례보다 완화된 규정을 두고 있음"
+  },
+  {
+   "name": "장소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 장소"
+  },
+  {
+   "name": "실증사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A7.P3",
+   "gloss": "x 는 실증사업을 하는 실증사업자"
+  },
+  {
+   "name": "항공안전법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1",
+   "gloss": "x 는 항공안전법의 적용 대상 규정"
+  },
+  {
+   "name": "항공사업법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1",
+   "gloss": "x 는 항공사업법의 적용 대상 규정"
+  },
+  {
+   "name": "공항시설법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1",
+   "gloss": "x 는 공항시설법의 적용 대상 규정"
+  },
+  {
+   "name": "항공보안법규정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1",
+   "gloss": "x 는 항공보안법의 적용 대상 규정"
+  },
+  {
+   "name": "규제특례사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1.I1",
+   "gloss": "x 는 제1항 각 호에 열거된 제외 사항"
+  },
+  {
+   "name": "항공기등록사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1.I1",
+   "gloss": "x 는 항공기 등록에 관한 사항"
+  },
+  {
+   "name": "형식감항사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1.I2",
+   "gloss": "x 는 항공기 형식증명 및 감항증명에 관한 사항"
+  },
+  {
+   "name": "안전보고사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1.I3",
+   "gloss": "x 는 항공안전 보고에 관한 사항"
+  },
+  {
+   "name": "이착륙제한사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1.I4",
+   "gloss": "x 는 이륙ㆍ착륙 장소 제한에 관한 사항"
+  },
+  {
+   "name": "비행제한사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P1.I5",
+   "gloss": "x 는 항공기 비행제한에 관한 사항"
+  },
+  {
+   "name": "규제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P2",
+   "gloss": "x 는 제1항 각 호에 해당하는 규제"
+  },
+  {
+   "name": "완화적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A15.P2",
+   "gloss": "e 는 규제 x 를 국가교통위원회 심의를 거쳐 완화하여 적용하는 사건"
+  },
+  {
+   "name": "통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P3",
+   "gloss": "e 는 완화되어 적용되는 사항을 통보하는 사건"
+  },
+  {
+   "name": "완화적용사항",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A15.P3",
+   "gloss": "x 는 제2항에 따라 규제가 완화되어 적용되는 사항"
+  },
+  {
+   "name": "국가교통위원회심의",
+   "arity": 1,
+   "kind": "ext",
+   "see": "L014520.A2.I2",
+   "gloss": "x 는 국가교통위원회 심의"
+  },
+  {
+   "name": "처분",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A26",
+   "gloss": "x 는 행정청이 하는 처분"
+  },
+  {
+   "name": "청문실시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A26",
+   "gloss": "사건 e: 청문 절차를 거쳐 처분 c 를 행하는 행위"
+  },
+  {
+   "name": "처분사유",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A26",
+   "gloss": "처분 c 가 제7조제4항·제10조제2항·제14조제5항·제24조제5항에 해당하는 경우 (각 호)"
+  },
+  {
+   "name": "실증사업자지정취소정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A7.P4",
+   "gloss": "x 는 실증사업자 지정의 취소 또는 사업의 정지 처분"
+  },
+  {
+   "name": "버티포트허가취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A10.P2",
+   "gloss": "x 는 버티포트개발사업 허가의 취소 처분"
+  },
+  {
+   "name": "도심항공사업자지정취소정지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A14.P5",
+   "gloss": "x 는 도심항공교통사업자 지정의 취소 또는 사업의 정지 처분"
+  },
+  {
+   "name": "양성기관지정취소",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A24.P5",
+   "gloss": "x 는 전문인력 양성기관 지정의 취소 처분"
+  },
+  {
+   "name": "공무원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A7",
+   "gloss": "x 는 공무원"
+  },
+  {
+   "name": "도심항공임직원",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A29",
+   "gloss": "x 는 제28조제2항에 따라 국토교통부장관이 위탁한 업무에 종사하는 관련 기관 또는 단체 등의 임직원"
+  },
+  {
+   "name": "형법적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A29",
+   "gloss": "x 는 「형법」 제127조 및 제129조부터 제132조까지의 적용 대상 행위"
+  },
+  {
+   "name": "구역",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A2.I7",
+   "gloss": "x 는 시범운용구역"
+  },
+  {
+   "name": "사전협의",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A8.P2",
+   "gloss": "사건 e 가 상대방 y 와 사전에 협의하는 행위"
+  },
+  {
+   "name": "고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A8.P3",
+   "gloss": "행위자 x 가 사건 e 의 내용 y 를 관보에 고시함"
+  },
+  {
+   "name": "공공기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A8.P2",
+   "gloss": "x 는 관계 공공기관의 장"
+  },
+  {
+   "name": "상용화촉진",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A8.P1",
+   "gloss": "사건 e 가 도심항공교통의 상용화 등을 촉진하기 위한 목적을 가짐"
+  },
+  {
+   "name": "신청절차필요사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014520.A8.P4",
+   "instrument": "대통령령",
+   "what": "시범운용구역의 신청·지정·변경·해제 등에 필요한 사항"
+  },
+  {
+   "name": "고시방법",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014520.A8.P3",
+   "instrument": "국토교통부령",
+   "what": "시범운용구역 지정·변경·해제의 고시 방법과 절차"
+  },
+  {
+   "name": "구축",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A18.P1",
+   "gloss": "e 는 개체 y 를 구축하는 행위"
+  },
+  {
+   "name": "구축에관한위임",
+   "arity": 0,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "도심항공교통공간정보 구축의 방법과 절차",
+   "src": "L014520.A18.P1"
+  },
+  {
+   "name": "무상제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A18.P2",
+   "gloss": "e 는 개체 y 를 대가 없이 제공하는 행위"
+  },
+  {
+   "name": "이용희망자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A18.P2",
+   "gloss": "x 는 도심항공교통공간정보를 이용하고자 하는 자"
+  },
+  {
+   "name": "도심항공교통사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A14.P3",
+   "gloss": "x 는 도심항공교통사업자"
+  },
+  {
+   "name": "변경사항",
+   "arity": 2,
+   "kind": "ot",
+   "phrase": "대통령령으로 정하는 사항이 변경된 경우",
+   "src": "L014520.A18.P3"
+  },
+  {
+   "name": "통보에관한위임",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "국토교통부령",
+   "what": "도심항공교통공간정보 변경 통보의 방법",
+   "src": "L014520.A18.P3"
+  },
+  {
+   "name": "현황조사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A5.P1",
+   "gloss": "x 는 도심항공교통산업에 대한 현황조사"
+  },
+  {
+   "name": "정책",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A5.P1",
+   "gloss": "x 는 도심항공교통산업 관련 정책"
+  },
+  {
+   "name": "관계기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A5.P2",
+   "gloss": "x 는 관계 행정기관, 공공기관, 도심항공교통산업과 관련된 기관 또는 단체의 장"
+  },
+  {
+   "name": "자료",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A5.P2",
+   "gloss": "x 는 현황조사에 필요한 자료"
+  },
+  {
+   "name": "특별한사유",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "특별한 사유",
+   "src": "L014520.A5.P2",
+   "gloss": "특별한 사유 (불확정 개념)"
+  },
+  {
+   "name": "필요",
+   "arity": 1,
+   "kind": "ot",
+   "phrase": "필요한 경우",
+   "src": "L014520.A5.P2",
+   "gloss": "현황조사를 위하여 필요한 경우 (불확정 개념)"
+  },
+  {
+   "name": "현황조사방법대상",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "현황조사의 방법 및 대상 등에 필요한 사항",
+   "src": "L014520.A5.P3",
+   "gloss": "대통령령으로 정하는 현황조사 방법·대상 등"
+  },
+  {
+   "name": "토지",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A99",
+   "gloss": "x 는 토지"
+  },
+  {
+   "name": "공유",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A262",
+   "gloss": "x 는 공유 (지분적 공동소유)"
+  },
+  {
+   "name": "시범사업",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A16.P1",
+   "gloss": "사건 e 가 구역 k 에서 시행하는 시범사업"
+  },
+  {
+   "name": "제외사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A16.P1.I1",
+   "gloss": "c 는 제1항 각 호 어느 하나의 제외 사항"
+  },
+  {
+   "name": "규제특례적용",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A16.P1",
+   "gloss": "법 b 의 규정이 주체 x 에게 적용되지 않음"
+  },
+  {
+   "name": "규제완화",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A16.P2",
+   "gloss": "사건 e 가 규제 c 를 국가교통위원회 심의를 거쳐 완화함"
+  },
+  {
+   "name": "완화적용대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A16.P3",
+   "gloss": "c 는 제2항에 따라 규제가 완화되어 적용되는 사항"
+  },
+  {
+   "name": "통보사건",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A16.P3",
+   "gloss": "사건 e 가 사항 c 를 통보하는 행위"
+  },
+  {
+   "name": "토지공급",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A16.P4",
+   "gloss": "사건 e 가 토지 등을 공급하는 행위"
+  },
+  {
+   "name": "공급사업자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A16.P4",
+   "gloss": "x 는 제4항 각 호의 사업을 시행하는 자"
+  },
+  {
+   "name": "재산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A16.P5",
+   "gloss": "x 는 시범운용구역에 있는 국가·지방자치단체 소유 재산"
+  },
+  {
+   "name": "사용수익",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A16.P5",
+   "gloss": "사건 e 가 재산 c 를 사용·수익하게 함"
+  },
+  {
+   "name": "대부매각",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A16.P5",
+   "gloss": "사건 e 가 재산 c 를 대부 또는 매각함"
+  },
+  {
+   "name": "수의계약방법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A16.P5",
+   "gloss": "수의(隨意)의 방법"
+  },
+  {
+   "name": "사용료감면",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A16.P5",
+   "gloss": "사건 e 가 대부료 또는 사용료를 감면함"
+  },
+  {
+   "name": "법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A31",
+   "gloss": "x 는 법인 (법률의 규정에 의하여 성립, 민법 제31조)"
+  },
+  {
+   "name": "정부",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A66",
+   "gloss": "x 는 정부 (대통령을 수반으로 하는 행정부)"
+  },
+  {
+   "name": "비영리법인",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A32",
+   "gloss": "x 는 학술·종교·자선 등 영리 아닌 사업을 목적으로 하는 법인"
+  },
+  {
+   "name": "조합",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001706.A703",
+   "gloss": "x 는 조합 (조합계약 및 그 조합체)"
+  },
+  {
+   "name": "지원시책수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A23.P1",
+   "gloss": "x 가 사항 k 에 관한 지원시책을 수립하는 행위"
+  },
+  {
+   "name": "지원시책추진",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A23.P1",
+   "gloss": "x 가 지원시책 k 를 추진하는 행위"
+  },
+  {
+   "name": "지원사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A23.P1",
+   "gloss": "k 는 도심항공교통산업 육성을 위한 지원 사항(항 및 호에 열거된 것)"
+  },
+  {
+   "name": "연구개발사업시행",
+   "arity": 3,
+   "kind": "prim",
+   "src": "L014520.A23.P3",
+   "gloss": "x 가 자 y 로 하여금 연구개발사업 e 를 하게 하는 행위의 대상 관계"
+  },
+  {
+   "name": "육성대상산업",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A2.I5",
+   "see": "도심항공교통산업 정의어",
+   "gloss": "도심항공교통산업"
+  },
+  {
+   "name": "지원자격",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A23.P3",
+   "gloss": "y 는 연구개발사업을 할 수 있는 자격을 가진 자(각 호 또는 대통령령 지정)"
+  },
+  {
+   "name": "국공립연구기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A23.P3.I1",
+   "gloss": "x 는 국공립 연구기관"
+  },
+  {
+   "name": "대학",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A23.P3.I2",
+   "see": "고등교육법 제2조",
+   "gloss": "대학·산업대학·전문대학·기술대학"
+  },
+  {
+   "name": "과학기술연구기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A23.P3.I3",
+   "see": "과학기술분야 정부출연연구기관 등의 설립ㆍ운영 및 육성에 관한 법률 제8조",
+   "gloss": "위 법에 따라 설립된 연구기관"
+  },
+  {
+   "name": "인정기업부설연구소",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A23.P3.I4",
+   "see": "기업부설연구소등의 연구개발 지원에 관한 법률 제7조제1항",
+   "gloss": "인정받은 기업부설연구소"
+  },
+  {
+   "name": "산업기술연구조합",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A23.P3.I5",
+   "see": "산업기술연구조합 육성법",
+   "gloss": "산업기술연구조합"
+  },
+  {
+   "name": "전문생산기술연구소",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A23.P3.I6",
+   "see": "산업기술혁신 촉진법 제42조",
+   "gloss": "전문생산기술연구소"
+  },
+  {
+   "name": "관리기관또는비영리법인",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A23.P3.I7",
+   "see": "산업집적활성화 및 공장설립에 관한 법률 제22조의4",
+   "gloss": "관리기관 또는 비영리법인"
+  },
+  {
+   "name": "특정연구기관",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A23.P3.I8",
+   "see": "특정연구기관 육성법 제2조",
+   "gloss": "특정연구기관"
+  },
+  {
+   "name": "도심항공교통관련자",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014520.A23.P3.I9",
+   "instrument": "대통령령",
+   "what": "도심항공교통과 관련된 기관ㆍ단체 또는 사업자로서 정하는 자"
+  },
+  {
+   "name": "국토교통부장관또는시도지사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A23.P1",
+   "gloss": "x 는 국토교통부장관 또는 시·도지사"
+  },
+  {
+   "name": "위탁",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A25.P2",
+   "gloss": "x 가 사업 c 를 관계 기관 또는 단체에 위탁하는 행위"
+  },
+  {
+   "name": "대행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A25.P2",
+   "gloss": "x 가 사업 c 를 관계 기관 또는 단체에 대행하게 하는 행위"
+  },
+  {
+   "name": "해외진출사업",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A25.P1",
+   "gloss": "c 는 도심항공교통산업의 국제협력 및 해외진출을 촉진하기 위한 사업 (국제교류, 국제전시회 참가, 국제표준화, 국제공동연구개발 등)"
+  },
+  {
+   "name": "관계기관단체",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014520.A25.P2",
+   "instrument": "대통령령",
+   "what": "제1항에 따른 사업을 효율적으로 지원하기 위한 관계 기관 또는 단체"
+  },
+  {
+   "name": "국민",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001444.A2",
+   "gloss": "x 는 대한민국 국민"
+  },
+  {
+   "name": "도입확산",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A1",
+   "gloss": "x 는 도심항공교통의 도입ㆍ확산"
+  },
+  {
+   "name": "운항기반",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A1",
+   "gloss": "x 는 도심형항공기의 안전하고 효율적인 항행을 위한 운항기반"
+  },
+  {
+   "name": "이동권",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A1",
+   "gloss": "x 는 국민의 이동권"
+  },
+  {
+   "name": "국가경제",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A1",
+   "gloss": "x 는 국가경제"
+  },
+  {
+   "name": "목적",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A1",
+   "gloss": "e 는 이 법의 목적을 선언하는 사건"
+  },
+  {
+   "name": "이법",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A1",
+   "gloss": "x 는 도심항공교통 활용 촉진 및 지원에 관한 법률"
+  },
+  {
+   "name": "행위",
+   "arity": 1,
+   "kind": "prim",
+   "src": "",
+   "gloss": "x 는 사람의 행위 (사건 개체, Sym 의 행위자·상대방·대상 역할을 가짐)"
+  },
+  {
+   "name": "결정",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001700.A221",
+   "gloss": "x 는 결정"
+  },
+  {
+   "name": "개발사업시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A9.P6",
+   "gloss": "x 는 개발사업시행계획"
+  },
+  {
+   "name": "개발사업시행계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A9.P6",
+   "gloss": "행위자 x 가 개발사업시행계획 y 를 수립하거나 변경한다"
+  },
+  {
+   "name": "인허가등",
+   "arity": 2,
+   "kind": "def",
+   "src": "L014520.A11.P1",
+   "params": [
+    "e",
+    "y"
+   ],
+   "def": "행위(e) ∧ ∃ b. 인허가등의대상(b) ∧ 대상(e,y) ∧ 내용(e,b)",
+   "gloss": "인ㆍ허가등: 승인ㆍ허가ㆍ인가ㆍ결정ㆍ지정ㆍ면허ㆍ협의ㆍ동의ㆍ심의 또는 해제 등"
+  },
+  {
+   "name": "인허가등의대상",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A11.P1",
+   "gloss": "x 는 승인ㆍ허가ㆍ인가ㆍ결정ㆍ지정ㆍ면허ㆍ협의ㆍ동의ㆍ심의 또는 해제 등의 대상이 되는 행위"
+  },
+  {
+   "name": "인허가등의제",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A11.P1",
+   "gloss": "사건 e 에서 사업 y 에 관해 인허가등을 받은 것으로 본다"
+  },
+  {
+   "name": "인허가고시",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A11.P1",
+   "gloss": "사건 e 에서 사업 y 에 관해 법률에 따른 인허가등의 고시 또는 공고가 있다"
+  },
+  {
+   "name": "포함사항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A11.P2",
+   "gloss": "계획 y 에 제1항 각 호의 사항 c 가 포함되어 있다"
+  },
+  {
+   "name": "의제효력절차",
+   "arity": 2,
+   "kind": "ext",
+   "see": "행정기본법 제24조~제26조",
+   "src": "L014520.A11.P3",
+   "gloss": "인허가의제의 효력 및 절차"
+  },
+  {
+   "name": "기본계획수립",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A4.P1",
+   "gloss": "사건 e 는 행위자 x 가 기본계획 c 를 수립하는 행위"
+  },
+  {
+   "name": "기본계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A4.P1",
+   "gloss": "x 는 도심항공교통기본계획"
+  },
+  {
+   "name": "의견청취",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A4.P2",
+   "gloss": "사건 e 는 개체 c 의 의견을 듣는 행위"
+  },
+  {
+   "name": "경미한변경",
+   "arity": 1,
+   "kind": "delegated",
+   "instrument": "대통령령",
+   "what": "기본계획의 경미한 변경의 범위",
+   "src": "L014520.A4.P2"
+  },
+  {
+   "name": "자료제출요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A4.P3",
+   "gloss": "사건 e 는 개체 y 에게 자료 제출을 요청하는 행위"
+  },
+  {
+   "name": "자료제출요청받은자",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A4.P3",
+   "gloss": "x 는 자료 제출 요청을 받은 자"
+  },
+  {
+   "name": "시행계획",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A4.P5",
+   "gloss": "x 는 연도별 시행계획"
+  },
+  {
+   "name": "시행계획수립시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A4.P5",
+   "gloss": "사건 e 는 개체 c 를 수립·시행하는 행위"
+  },
+  {
+   "name": "평가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A20.P1",
+   "gloss": "사건 e 가 개체 y(시범운용구역 운영)를 평가하는 행위"
+  },
+  {
+   "name": "시범운용구역운영",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A20.P1",
+   "gloss": "x 는 시범운용구역의 운영"
+  },
+  {
+   "name": "요청받은기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A20.P2",
+   "gloss": "x 는 자료 제출을 요청받은 기관"
+  },
+  {
+   "name": "제출",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A20.P2",
+   "gloss": "사건 e 가 자료 y 를 제출하는 행위"
+  },
+  {
+   "name": "심의결과통보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A20.P3",
+   "gloss": "e 는 국가교통위원회 심의를 거쳐 확정된 평가 결과를 통보하는 사건"
+  },
+  {
+   "name": "평가결과",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A20.P3",
+   "gloss": "x 는 국가교통위원회 심의를 거쳐 확정된 평가 결과"
+  },
+  {
+   "name": "개선조치권고",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A20.P3",
+   "gloss": "e 는 평가 결과에 따라 개선 조치를 권고하는 사건"
+  },
+  {
+   "name": "개선조치",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A20.P3",
+   "gloss": "x 는 개선 조치"
+  },
+  {
+   "name": "개선조치권고받은기관",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A20.P3",
+   "gloss": "x 는 개선 조치 권고를 받은 기관"
+  },
+  {
+   "name": "취하다",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A20.P3",
+   "gloss": "사건 e 가 개선 조치 y 를 취하는 행위"
+  },
+  {
+   "name": "공공기관의장",
+   "arity": 1,
+   "kind": "ext",
+   "src": "L014520.A20.P3",
+   "see": "L001968.A2.I18",
+   "gloss": "x 는 공공기관의 장"
+  },
+  {
+   "name": "대통령령사항",
+   "arity": 2,
+   "kind": "delegated",
+   "src": "L014520.A20.P4",
+   "instrument": "대통령령",
+   "what": "시범운용구역 운영 평가의 기준·방법·절차 등 필요한 사항"
+  },
+  {
+   "name": "도심항공교통정보시스템",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A17.P1",
+   "gloss": "x 는 도심항공교통정보를 포함한 도심항공교통정보시스템"
+  },
+  {
+   "name": "구축운영",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A17.P1",
+   "gloss": "e 는 개체 y 를 구축·운영하는 사건"
+  },
+  {
+   "name": "버티포트정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A17.P1.I1",
+   "gloss": "c 는 제12조에 따른 버티포트 정보"
+  },
+  {
+   "name": "도심항공교통회랑정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A17.P1.I2",
+   "gloss": "c 는 제13조에 따른 도심항공교통회랑 정보"
+  },
+  {
+   "name": "항행안전시설정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A17.P1.I4",
+   "gloss": "c 는 공항시설법 제43조·제49조에 따른 항행안전시설정보"
+  },
+  {
+   "name": "대통령령정보",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014520.A17.P1.I5",
+   "instrument": "대통령령",
+   "what": "도심항공교통정보로 정할 그 밖의 정보"
+  },
+  {
+   "name": "관리",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A17.P2",
+   "gloss": "x 가 개체 c 를 관리하고 있다"
+  },
+  {
+   "name": "국가관리정보",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A17.P2",
+   "gloss": "c 는 국가가 관리하고 있는 도심항공교통정보"
+  },
+  {
+   "name": "행정기관장",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A17.P3",
+   "gloss": "x 는 관계 행정기관의 장·공공기관의 장·도심항공교통 관련 기관·단체의 장"
+  },
+  {
+   "name": "요청",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A17.P3",
+   "gloss": "e 는 개체 c 의 제공을 상대방에게 요청하는 사건"
+  },
+  {
+   "name": "제공",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A17.P2",
+   "gloss": "e 는 개체 c 를 상대방에게 제공하는 사건"
+  },
+  {
+   "name": "시스템사항",
+   "arity": 1,
+   "kind": "delegated",
+   "src": "L014520.A17.P4",
+   "instrument": "국토교통부령",
+   "what": "도심항공교통정보시스템 구축·운영 및 정보 제공 등에 필요한 사항"
+  },
+  {
+   "name": "기피",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L001700.A43",
+   "gloss": "x 는 법관 y 에 대한 기피"
+  },
+  {
+   "name": "검사",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L001671.A195",
+   "gloss": "x 는 검사"
+  },
+  {
+   "name": "도심형항공기운항",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A30.P1",
+   "gloss": "x 가 도심형항공기 i 를 운항함"
+  },
+  {
+   "name": "허가",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A9.P2",
+   "gloss": "x 가 버티포트개발사업 i 의 허가를 받음"
+  },
+  {
+   "name": "버티포트개발사업시행",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A2.I9",
+   "gloss": "x 가 버티포트개발사업 i 를 시행함"
+  },
+  {
+   "name": "검사출입방해",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A27.P1",
+   "gloss": "x 가 검사 또는 출입 k 를 거부·방해·기피함"
+  },
+  {
+   "name": "출입",
+   "arity": 1,
+   "kind": "prim",
+   "src": "L014520.A27.P1",
+   "gloss": "x 는 검사 또는 출입 행위"
+  },
+  {
+   "name": "위반",
+   "arity": 2,
+   "kind": "prim",
+   "src": "L014520.A30",
+   "gloss": "x 가 조문을 위반함 (참조 구조용)"
+  }
+ ],
+ "norms": [
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "실증사업구역(z) ∧ 실증사업(y,z) ∧ 자(y)",
+   "act": "∃ e. 실증사업자지정(e,y) ∧ 행위자(e,x)",
+   "tgt": "실증사업자 지정",
+   "tgt_class": "measure",
+   "obj": "도심항공교통실증사업자",
+   "obj_class": "body",
+   "note": "지정 방식은 국토교통부령에 위임",
+   "id": "A7.N1",
+   "src": "L014520.A7.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y",
+    "z"
+   ],
+   "subject": "자(x)",
+   "cond": "실증사업자지정받으려(x) ∧ 장비인력기준(z)",
+   "act": "∃ e. 지정신청(e,x) ∧ 행위자(e,x) ∧ 상대방(e,국토교통부장관)",
+   "tgt": "지정 신청",
+   "tgt_class": "proceeding",
+   "obj": "도심항공교통실증사업자",
+   "obj_class": "body",
+   "note": "기준 z 는 대통령령으로 정함",
+   "id": "A7.N2",
+   "src": "L014520.A7.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "t"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "도심항공교통실증사업자(y) ∧ ¬ 기준충족(y,z) ∨ ¬ 국가교통위원회심의준수(y)",
+   "act": "∃ e. 시정명령(e,y) ∧ 행위자(e,x) ∧ 대상(e,t)",
+   "tgt": "시정",
+   "tgt_class": "measure",
+   "obj": "실증사업자",
+   "obj_class": "body",
+   "id": "A7.N3",
+   "src": "L014520.A7.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "k"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "도심항공교통실증사업자(y) ∧ (부정지정(y) ∨ ¬ 시정이행(y,k) ∧ ¬ 정당한사유(y) ∨ 위해발생(y,k))",
+   "exempt": "부정지정(y)",
+   "act": "∃ e. 지정취소(e,y) ∧ 행위자(e,x)",
+   "tgt": "지정",
+   "tgt_class": "measure",
+   "obj": "실증사업자",
+   "obj_class": "body",
+   "alt": "∃ e. 사업정지(e,y) ∧ 행위자(e,x) ∧ 기간(t) ∧ 6개월이내(t)",
+   "note": "제1호 해당 시 취소 의무(obligation) 는 별도 슬롯 없이 단서로 흡수; 원문 '취소하여야 한다'",
+   "id": "A7.N4",
+   "src": "L014520.A7.P4"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "도심항공교통실증사업자(y)",
+   "act": "∃ e. 행정재정지원(e,y) ∧ 행위자(e,x)",
+   "tgt": "지원",
+   "tgt_class": "measure",
+   "obj": "실증사업자",
+   "obj_class": "body",
+   "id": "A7.N6",
+   "src": "L014520.A7.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "권한(c) ∧ 행위자(e,x) ∧ 대통령령정함(e,c)",
+   "act": "위임가능(e,c) ∧ ∃ y. (소속기관장(y) ∨ 시도지사(y)) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "권한의 일부",
+   "tgt_class": "right",
+   "obj": "권한",
+   "obj_class": "right",
+   "note": "대통령령으로 정하는 바에 따라 그 일부를 위임",
+   "id": "A28.N1",
+   "src": "L014520.A28.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "업무(c) ∧ 행위자(e,x) ∧ 대통령령정함위탁(e,c)",
+   "act": "위탁가능(e,c) ∧ ∃ y. 도심항공교통산업관련기관(y) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "업무의 일부",
+   "tgt_class": "act",
+   "obj": "업무",
+   "obj_class": "act",
+   "note": "대통령령으로 정하는 바에 따라 그 일부를 위탁",
+   "id": "A28.N2",
+   "src": "L014520.A28.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "z",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "시범운용구역(z) ∧ 도심형항공기(d) ∧ 안전운항(e,z) ∧ 심의(e2,x) ∧ 대상(e2,d)",
+   "act": "∃ e c. 지정(e,c) ∧ 행위자(e,x) ∧ 대상(e,c) ∧ 도심항공교통회랑(c) ∧ 국토교통부령위임사항(e)",
+   "tgt": "도심항공교통회랑",
+   "tgt_class": "measure",
+   "obj": "도심항공교통회랑",
+   "obj_class": "measure",
+   "note": "국토교통부령으로 정하는 바에 따라 — 위임 절차 적용",
+   "id": "A13.N1",
+   "src": "L014520.A13.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "지정(e,c) ∨ 변경또는해제(e,c)",
+   "act": "동일(e)",
+   "tgt": "도심항공교통회랑",
+   "tgt_class": "measure",
+   "obj": "도심항공교통회랑",
+   "obj_class": "measure",
+   "note": "지정을 변경 또는 해제하는 경우에도 또한 같다 — 준용",
+   "id": "A13.N2",
+   "src": "L014520.A13.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "지정(e,c) ∨ 변경또는해제(e,c)",
+   "act": "∃ e2 y. 협의(e2,x) ∧ 상대방(e2,y) ∧ 관계중앙행정기관장(y) ∧ 대상(e2,c) ∧ 사전(e2,e)",
+   "tgt": "관계 중앙행정기관의 장",
+   "tgt_class": "body",
+   "obj": "도심항공교통회랑",
+   "obj_class": "measure",
+   "note": "제1항에 따른 지정·변경·해제에 대한 사전 협의 의무",
+   "id": "A13.N3",
+   "src": "L014520.A13.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "국가교통위원회(z) ∧ 심의(e,z) ∧ 버티포트(y)",
+   "act": "∃ e. 버티포트지정(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "버티포트",
+   "tgt_class": "record",
+   "obj": "버티포트",
+   "obj_class": "record",
+   "exempt": "⊥",
+   "note": "국토교통부령으로 정하는 바에 따라 지정·고시; 위임된 절차 세부는 규칙으로 위임됨",
+   "id": "A12.N1",
+   "src": "L014520.A12.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "지정변경또는해제(e,y)",
+   "act": "∃ e. 지정변경또는해제(e,y) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "버티포트 지정",
+   "tgt_class": "record",
+   "obj": "버티포트",
+   "obj_class": "record",
+   "note": "N1 의 절차(국가교통위원회 심의, 국토교통부령)가 변경·해제에도 준용된다는 선언",
+   "id": "A12.N2",
+   "src": "L014520.A12.P1"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ p. 버티포트개발사업허가(p) ∧ 대상(p,y) ∧ 허가받은자(y)",
+   "act": "∃ e. 시정명령(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,y)",
+   "tgt": "적합한 조치",
+   "tgt_class": "measure",
+   "obj": "버티포트개발사업 허가",
+   "obj_class": "proceeding",
+   "exempt": "⊥",
+   "id": "A10.N1",
+   "src": "L014520.A10.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ p. 개발사업허가(p) ∧ 대상(p,y)",
+   "act": "∃ e. 허가취소(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "버티포트개발사업 허가",
+   "tgt_class": "proceeding",
+   "obj": "버티포트개발사업 허가",
+   "obj_class": "proceeding",
+   "alt": "∃ e. 효력정지(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "note": "제1호·제3호는 취소 의무(N2의 단서)",
+   "id": "A10.N2",
+   "src": "L014520.A10.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "z",
+    "e",
+    "k",
+    "c"
+   ],
+   "subject": "시범운용사업자(x)",
+   "cond": "시범운용구역(z) ∧ 수행(x,z) ∧ 인적물적손해(k) ∧ 연구시범운용(e,x)",
+   "act": "∃ c. 책임보험계약(c) ∧ 보험종류(c,k) ∧ 배상목적(c,k) ∧ 책임보험가입(e,x)",
+   "tgt": "책임보험",
+   "tgt_class": "right",
+   "obj": "책임보험",
+   "obj_class": "money",
+   "note": "보험 가입 사건 e 와 계약 c 로 표현; 보험 내용은 하위법령 위임",
+   "id": "A21.N1",
+   "src": "L014520.A21"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국가(x) ∨ 지방자치단체(x)",
+   "cond": "∃ z. 기관또는사업자(z) ∧ 사업(y) ∧ 대상(e,z)",
+   "act": "∃ c. 지원(e,c) ∧ 행위자(e,x) ∧ 상대방(e,z) ∧ 내용(e,c)",
+   "tgt": "기관 또는 사업자",
+   "tgt_class": "body",
+   "obj": "지원",
+   "obj_class": "money",
+   "note": "대통령령으로 정하는 바에 따라 행함(위임). 각 호 사업의 범위는 조건 y 에 연결됨",
+   "id": "A22.N1",
+   "src": "L014520.A22"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "k",
+    "c"
+   ],
+   "subject": "법률(x)",
+   "cond": "규제특례구역(k) ∧ 규제특례대상(k,c)",
+   "act": "우선적용(c,k)",
+   "tgt": "다른 법률",
+   "tgt_class": "rule",
+   "obj": "규제특례",
+   "obj_class": "rule",
+   "exempt": "∃ y. 법률(y) ∧ 완화규정(y,c)",
+   "id": "A3.N1",
+   "src": "L014520.A3"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "규제특례사항(e)",
+   "tgt": "항공기 등록에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "실증사업자",
+   "obj_class": "rule",
+   "note": "목록 항목, 제외 사항 열거",
+   "id": "A15.N1",
+   "src": "L014520.A15.P1.I1"
+  },
+  {
+   "slot": "N2",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "규제특례사항(e)",
+   "tgt": "항공기 형식증명 및 감항증명에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "실증사업자",
+   "obj_class": "rule",
+   "note": "목록 항목",
+   "id": "A15.N2",
+   "src": "L014520.A15.P1.I2"
+  },
+  {
+   "slot": "N3",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "규제특례사항(e)",
+   "tgt": "항공안전 보고에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "실증사업자",
+   "obj_class": "rule",
+   "note": "목록 항목",
+   "id": "A15.N3",
+   "src": "L014520.A15.P1.I3"
+  },
+  {
+   "slot": "N4",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "규제특례사항(e)",
+   "tgt": "이륙ㆍ착륙 장소 제한에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "실증사업자",
+   "obj_class": "rule",
+   "note": "목록 항목",
+   "id": "A15.N4",
+   "src": "L014520.A15.P1.I4"
+  },
+  {
+   "slot": "N5",
+   "kind": "constitutive",
+   "vars": [
+    "e"
+   ],
+   "subject": "⊤",
+   "cond": "⊤",
+   "act": "규제특례사항(e)",
+   "tgt": "항공기의 비행제한에 관한 사항",
+   "tgt_class": "rule",
+   "obj": "실증사업자",
+   "obj_class": "rule",
+   "note": "목록 항목",
+   "id": "A15.N5",
+   "src": "L014520.A15.P1.I5"
+  },
+  {
+   "slot": "N6",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "국가교통위원회심의(e)",
+   "cond": "규제(x) ∧ 실증사업자(y) ∧ 실증사업구역(z) ∧ 실증사업(e,y)",
+   "act": "완화적용(e,x)",
+   "tgt": "규제",
+   "tgt_class": "rule",
+   "obj": "규제",
+   "obj_class": "rule",
+   "exempt": "¬ 규제특례사항(x)",
+   "note": "제1항에도 불구하고 제1항 각 호 규제 완화 가능; 심의는 국가교통위원회 심의",
+   "id": "A15.N6",
+   "src": "L014520.A15.P2"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "완화적용사항(y) ∧ 완화적용(e,y)",
+   "act": "∃ f c. 통보(f) ∧ 행위자(f,x) ∧ 상대방(f,c) ∧ 내용(f,y)",
+   "tgt": "완화되어 적용되는 사항",
+   "tgt_class": "rule",
+   "obj": "완화되어 적용되는 사항",
+   "obj_class": "rule",
+   "note": "상대방은 실증사업자 및 해당 시ㆍ도지사",
+   "id": "A15.N7",
+   "src": "L014520.A15.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "처분(c) ∧ (실증사업자지정취소정지(c) ∨ 버티포트허가취소(c) ∨ 도심항공사업자지정취소정지(c) ∨ 양성기관지정취소(c))",
+   "act": "∃ e. 청문실시(e) ∧ 행위자(e,x) ∧ 내용(e,c)",
+   "tgt": "처분 전 청문",
+   "tgt_class": "proceeding",
+   "obj": "처분",
+   "obj_class": "measure",
+   "note": "각 호의 처분 종류를 조건으로 나열; 청문 절차의 세부는 행정절차법 참조 필요",
+   "id": "A26.N1",
+   "src": "L014520.A26"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ s. 신청(s) ∧ 행위자(s,y) ∧ (시도지사(y) ∨ 공공기관장(y)) ∧ 상용화촉진(s)",
+   "act": "∃ e. 지정(e,y) ∧ 행위자(e,x) ∧ ∃ c. 심의(c,z) ∧ 대상(c,e)",
+   "tgt": "시범운용구역",
+   "tgt_class": "measure",
+   "obj": "시범운용구역",
+   "obj_class": "measure",
+   "note": "국가교통위원회 심의를 거쳐 지정",
+   "id": "A8.N1",
+   "src": "L014520.A8.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "declaration",
+   "vars": [
+    "x"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ e. 지정변경또는해제(e,y)",
+   "act": "⊤",
+   "tgt": "시범운용구역 지정 절차",
+   "tgt_class": "rule",
+   "obj": "시범운용구역",
+   "obj_class": "measure",
+   "note": "N1 의 절차가 변경·해제에도 같이 적용됨",
+   "id": "A8.N2",
+   "src": "L014520.A8.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ s. (지정(s,y) ∨ 지정변경또는해제(s,y)) ∧ 행위자(s,x)",
+   "act": "∃ e. 사전협의(e,y) ∧ 행위자(e,x) ∧ (관계중앙행정기관장(y) ∨ 공공기관장(y) ∨ 시도지사(y))",
+   "tgt": "관계 기관의 장",
+   "tgt_class": "body",
+   "obj": "시범운용구역",
+   "obj_class": "measure",
+   "note": "제1항 지정·변경·해제 시 사전 협의 의무",
+   "id": "A8.N3",
+   "src": "L014520.A8.P2"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ s. (지정(s,y) ∨ 지정변경또는해제(s,y)) ∧ 행위자(s,x)",
+   "act": "∃ e. 통보(e,y) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ (관계중앙행정기관장(y) ∨ 공공기관장(y) ∨ 시도지사(y))",
+   "tgt": "관계 기관의 장",
+   "tgt_class": "body",
+   "obj": "시범운용구역",
+   "obj_class": "measure",
+   "note": "제1항 지정·변경·해제 후 통보 의무",
+   "id": "A8.N5",
+   "src": "L014520.A8.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "도심형항공기안전운항지원(i)",
+   "act": "∃ e. 구축(e) ∧ 행위자(e,x) ∧ 대상(e,i) ∧ 도심항공교통공간정보(i)",
+   "tgt": "도심항공교통공간정보",
+   "tgt_class": "record",
+   "obj": "도심항공교통공간정보",
+   "obj_class": "record",
+   "note": "대통령령에 따른 구축 절차는 구축에관한위임 참조",
+   "id": "A18.N1",
+   "src": "L014520.A18.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "도심항공교통공간정보(i) ∧ 구축됨(i) ∧ 이용희망자(y)",
+   "act": "∃ e. 무상제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,i)",
+   "tgt": "도심항공교통공간정보",
+   "tgt_class": "record",
+   "obj": "도심항공교통공간정보",
+   "obj_class": "record",
+   "note": "제1항에 따라 구축된 정보에 한정 (구축됨(i) 은 N1 의 구축 결과)",
+   "id": "A18.N2",
+   "src": "L014520.A18.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e0",
+    "i"
+   ],
+   "subject": "도심항공교통사업자(x)",
+   "cond": "변경사항(e0,i) ∧ 갱신필요(i) ∧ 행위자(e0,x)",
+   "act": "∃ e. 통보(e) ∧ 행위자(e,x) ∧ 상대방(e,국토교통부장관) ∧ 내용(e,i) ∧ 통보에관한위임(e)",
+   "tgt": "변경 사항",
+   "tgt_class": "record",
+   "obj": "도심항공교통공간정보",
+   "obj_class": "record",
+   "note": "변경으로 인한 갱신 필요성은 원문 조건 그대로 두고 갱신필요는 별도 술어로 취급 필요",
+   "id": "A18.N3",
+   "src": "L014520.A18.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k",
+    "p"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "정책(p) ∧ 도심항공교통산업(k)",
+   "act": "∃ e. 현황조사(e) ∧ 행위자(e,x) ∧ 대상(e,k)",
+   "tgt": "도심항공교통산업 현황",
+   "tgt_class": "record",
+   "obj": "도심항공교통산업",
+   "obj_class": "record",
+   "note": "연 1회 실시 의무가 아닌 재량; 매년이라는 시간 표현은 빈도 조건으로 기록하지 않음",
+   "id": "A5.N1",
+   "src": "L014520.A5.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "d"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "필요(d) ∧ 현황조사(d)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,d) ∧ 관계기관(y)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "note": "상대방 y 는 장(長)",
+   "id": "A5.N2",
+   "src": "L014520.A5.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "d"
+   ],
+   "subject": "관계기관(y)",
+   "cond": "∃ e. 요청(e) ∧ 상대방(e,y) ∧ 내용(e,d)",
+   "act": "∃ e. 제출(e) ∧ 행위자(e,y) ∧ 내용(e,d)",
+   "exempt": "∃ b. 특별한사유(b) ∧ 사유(b,y)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "id": "A5.N3",
+   "src": "L014520.A5.P2"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "국가교통위원회(x)",
+   "cond": "제외사항(c,x) ∧ 규제특례적용(c,x)",
+   "act": "∃ e. 규제완화(e,c) ∧ 행위자(e,x)",
+   "tgt": "규제",
+   "tgt_class": "rule",
+   "obj": "도심항공교통사업자",
+   "obj_class": "act",
+   "note": "심의를 거침이 조건",
+   "id": "A16.N9",
+   "src": "L014520.A16.P2"
+  },
+  {
+   "slot": "N10",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "완화적용대상(c)",
+   "act": "∃ e. 통보사건(e,c) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "tgt": "완화 사항",
+   "tgt_class": "record",
+   "obj": "도심항공교통사업자",
+   "obj_class": "act",
+   "id": "A16.N10",
+   "src": "L014520.A16.P3"
+  },
+  {
+   "slot": "N11",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "c",
+    "e"
+   ],
+   "subject": "공급사업자(x)",
+   "cond": "토지공급(e) ∧ 행위자(e,x) ∧ 상대방(e,y)",
+   "act": "∃ e. 토지공급(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "토지 등",
+   "tgt_class": "measure",
+   "obj": "버티포트개발사업",
+   "obj_class": "act",
+   "id": "A16.N11",
+   "src": "L014520.A16.P4"
+  },
+  {
+   "slot": "N12",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "e",
+    "y"
+   ],
+   "subject": "∃ b. 국가(b) ∧ 행위자(x,b) ∨ ∃ b. 지방자치단체(b) ∧ 행위자(x,b)",
+   "cond": "재산(c)",
+   "act": "∃ e. (사용수익(e,c) ∨ 대부매각(e,c)) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 수의계약방법(e)",
+   "tgt": "재산",
+   "tgt_class": "measure",
+   "obj": "버티포트개발사업",
+   "obj_class": "act",
+   "note": "「국유재산법」·「공유재산 및 물품 관리법」 적용 배제; 필요성은 불확정 개념",
+   "id": "A16.N12",
+   "src": "L014520.A16.P5"
+  },
+  {
+   "slot": "N13",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "e"
+   ],
+   "subject": "∃ b. 국가(b) ∧ 행위자(x,b) ∨ ∃ b. 지방자치단체(b) ∧ 행위자(x,b)",
+   "cond": "재산(c)",
+   "act": "∃ e. 사용료감면(e,c) ∧ 행위자(e,x)",
+   "tgt": "사용료 또는 대부료",
+   "tgt_class": "money",
+   "obj": "재산",
+   "obj_class": "measure",
+   "id": "A16.N13",
+   "src": "L014520.A16.P5"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "국토교통부장관또는시도지사(x)",
+   "cond": "육성대상산업(k)",
+   "act": "지원시책수립(x,k) ∧ 지원사항(k,k)",
+   "tgt": "지원시책",
+   "tgt_class": "measure",
+   "obj": "도심항공교통산업",
+   "obj_class": "act",
+   "note": "주체 기관 두 종류를 하나의 권능 규범으로 옮김",
+   "id": "A23.N1",
+   "src": "L014520.A23.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "k"
+   ],
+   "subject": "산업통상부장관(x)",
+   "cond": "도심형항공기(k)",
+   "act": "지원시책수립(x,k)",
+   "tgt": "지원시책",
+   "tgt_class": "measure",
+   "obj": "도심형항공기 산업",
+   "obj_class": "act",
+   "note": "개발 및 육성 목적의 지원시책 수립; 정비ㆍ수리ㆍ개조 작업 제외 명시",
+   "id": "A23.N2",
+   "src": "L014520.A23.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y",
+    "e"
+   ],
+   "subject": "국토교통부장관또는시도지사(x)",
+   "cond": "육성대상산업(k) ∧ 지원자격(y)",
+   "act": "∃ e. 연구개발사업시행(x,y,e)",
+   "tgt": "연구개발사업",
+   "tgt_class": "act",
+   "obj": "도심항공교통산업",
+   "obj_class": "act",
+   "exempt": "⊥",
+   "note": "y 의 자격은 각 호 및 대통령령 지정 자(도심항공교통관련자)로 한정",
+   "id": "A23.N3",
+   "src": "L014520.A23.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국토교통부장관(x) ∨ 시·도지사(x)",
+   "cond": "해외진출사업(c)",
+   "act": "지원(x,c)",
+   "tgt": "해외진출 사업",
+   "tgt_class": "act",
+   "obj": "도심항공교통산업",
+   "obj_class": "act",
+   "note": "주체 두 명(국토교통부장관, 시·도지사)을 선언적 선택으로 표현",
+   "id": "A25.N1",
+   "src": "L014520.A25.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "c",
+    "z"
+   ],
+   "subject": "국토교통부장관(x) ∨ 시·도지사(x)",
+   "cond": "해외진출사업(c) ∧ 지원(x,c) ∧ 관계기관단체(z)",
+   "act": "위탁(x,c) ∨ 대행(x,c)",
+   "tgt": "사업",
+   "tgt_class": "act",
+   "obj": "해외진출 사업",
+   "obj_class": "act",
+   "alt": "⊥",
+   "note": "제1항 사업을 대상으로 한 위탁·대행 허용; 수탁자 z 는 대통령령으로 정하는 관계 기관 또는 단체",
+   "id": "A25.N2",
+   "src": "L014520.A25.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "constitutive",
+   "vars": [
+    "x",
+    "e"
+   ],
+   "subject": "이법(x)",
+   "cond": "⊤",
+   "act": "목적(e) ∧ 행위자(e,x) ∧ 내용(e,이동권) ∧ 내용(e,국가경제)",
+   "tgt": "이 법의 목적",
+   "tgt_class": "rule",
+   "obj": "도심항공교통",
+   "obj_class": "act",
+   "note": "목적 선언; 도입ㆍ확산 촉진, 운항기반 조성 및 지원 등의 세부 내용은 조문 내 병렬 서술로 표현되며 독립 규범으로 분리하지 않음",
+   "id": "A1.N1",
+   "src": "L014520.A1"
+  },
+  {
+   "slot": "N1",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "개발사업시행계획수립(x,y)",
+   "act": "∃ e. 인허가등의제(e,y) ∧ 행위자(e,x)",
+   "tgt": "인허가등",
+   "tgt_class": "measure",
+   "obj": "개발사업시행계획",
+   "obj_class": "record",
+   "note": "병렬 1/2",
+   "id": "A11.N1",
+   "src": "L014520.A11.P1"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "개발사업시행계획수립(x,y) ∧ ∃ c. 포함사항(y,c)",
+   "act": "∃ e. 사전협의(e) ∧ 행위자(e,x) ∧ 대상(e,y)",
+   "tgt": "관계 행정기관의 장과의 협의",
+   "tgt_class": "proceeding",
+   "obj": "개발사업시행계획",
+   "obj_class": "record",
+   "note": "조건 '인가ㆍ변경인가하려는 경우'는 원문 조건 절",
+   "id": "A11.N3",
+   "src": "L014520.A11.P2"
+  },
+  {
+   "slot": "N1",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "기본계획수립(e,c) ∧ 행위자(e,x)",
+   "tgt": "도심항공교통기본계획",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "note": "5년마다 수립, 제1항 각 호 사항 포함",
+   "id": "A4.N1",
+   "src": "L014520.A4.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e1",
+    "y",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "∃ y. 관계중앙행정기관장(y) ∧ 의견청취(e1,c) ∧ 행위자(e1,x) ∧ 상대방(e1,y)",
+   "tgt": "의견",
+   "tgt_class": "proceeding",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A4.N2",
+   "src": "L014520.A4.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "declaration",
+   "vars": [
+    "x",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(c) ∧ ¬경미한변경(c)",
+   "act": "⊤",
+   "tgt": "변경 절차",
+   "tgt_class": "proceeding",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A4.N3",
+   "src": "L014520.A4.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "power",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "자료제출요청(e,y) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "자료",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A4.N4",
+   "src": "L014520.A4.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "obligation",
+   "vars": [
+    "y"
+   ],
+   "subject": "자료제출요청받은자(y)",
+   "cond": "¬ ∃ b. 특별한사유(b)",
+   "act": "⊤",
+   "tgt": "자료 제출 요청",
+   "tgt_class": "act",
+   "obj": "자료",
+   "obj_class": "record",
+   "id": "A4.N5",
+   "src": "L014520.A4.P3"
+  },
+  {
+   "slot": "N7",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "고시(e) ∧ 행위자(e,x) ∧ 대상(e,c)",
+   "tgt": "기본계획 내용",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A4.N7",
+   "src": "L014520.A4.P4"
+  },
+  {
+   "slot": "N8",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "e",
+    "y",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "∃ y. 관계중앙행정기관장(y) ∧ 알림(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 대상(e,c)",
+   "tgt": "기본계획 내용",
+   "tgt_class": "record",
+   "obj": "기본계획",
+   "obj_class": "record",
+   "id": "A4.N8",
+   "src": "L014520.A4.P5"
+  },
+  {
+   "slot": "N9",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "기본계획(c)",
+   "act": "시행계획수립시행(e,c) ∧ 행위자(e,x)",
+   "tgt": "연도별 시행계획",
+   "tgt_class": "record",
+   "obj": "시행계획",
+   "obj_class": "record",
+   "id": "A4.N9",
+   "src": "L014520.A4.P6"
+  },
+  {
+   "slot": "N1",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "시범운용구역운영(y)",
+   "act": "∃ e. 평가(e,y) ∧ 행위자(e,x)",
+   "tgt": "시범운용구역의 운영",
+   "tgt_class": "act",
+   "obj": "시범운용구역",
+   "obj_class": "act",
+   "note": "정기 또는 수시로",
+   "id": "A20.N1",
+   "src": "L014520.A20.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "e0"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "∃ p. 평가(p,e0) ∧ 행위자(p,x)",
+   "act": "∃ e c. 자료제출요청(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,c) ∧ (시도지사(c) ∨ 공공기관의장(c) ∨ 관계중앙행정기관장(c))",
+   "tgt": "관련 자료 제출",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "id": "A20.N2",
+   "src": "L014520.A20.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "r"
+   ],
+   "subject": "요청받은기관(y)",
+   "cond": "∃ r. 자료제출요청(r) ∧ 상대방(r,y)",
+   "act": "∃ f. 제출(f,r) ∧ 행위자(f,y)",
+   "tgt": "자료 제출",
+   "tgt_class": "record",
+   "obj": "자료",
+   "obj_class": "record",
+   "exempt": "∃ b. 특별한사유(b) ∧ 대상(b,y)",
+   "id": "A20.N3",
+   "src": "L014520.A20.P2"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "평가결과(i)",
+   "act": "∃ e c. 심의결과통보(e) ∧ 행위자(e,x) ∧ 상대방(e,c) ∧ 내용(e,i) ∧ (시도지사(c) ∨ 공공기관의장(c))",
+   "tgt": "평가 결과",
+   "tgt_class": "record",
+   "obj": "평가결과",
+   "obj_class": "record",
+   "id": "A20.N4",
+   "src": "L014520.A20.P3"
+  },
+  {
+   "slot": "N5",
+   "kind": "permission",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "평가결과(i)",
+   "act": "∃ e. 개선조치권고(e) ∧ 행위자(e,x) ∧ 내용(e,i)",
+   "tgt": "개선 조치",
+   "tgt_class": "measure",
+   "obj": "개선조치",
+   "obj_class": "measure",
+   "id": "A20.N5",
+   "src": "L014520.A20.P3"
+  },
+  {
+   "slot": "N6",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "r"
+   ],
+   "subject": "개선조치권고받은기관(y)",
+   "cond": "∃ r. 개선조치권고(r) ∧ 상대방(r,y)",
+   "act": "∃ f. 취하다(f,y) ∧ 행위자(f,y) ∧ 대상(f,r)",
+   "tgt": "개선 조치",
+   "tgt_class": "measure",
+   "obj": "개선조치",
+   "obj_class": "measure",
+   "exempt": "∃ b. 특별한사유(b) ∧ 대상(b,y)",
+   "id": "A20.N6",
+   "src": "L014520.A20.P3"
+  },
+  {
+   "slot": "N1",
+   "kind": "power",
+   "vars": [
+    "x",
+    "i"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "도심항공교통정보시스템(i)",
+   "act": "구축운영(x,i)",
+   "tgt": "도심항공교통정보시스템",
+   "tgt_class": "record",
+   "obj": "도심항공교통정보시스템",
+   "obj_class": "record",
+   "id": "A17.N1",
+   "src": "L014520.A17.P1"
+  },
+  {
+   "slot": "N2",
+   "kind": "power",
+   "vars": [
+    "x",
+    "c",
+    "y"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "국가관리정보(c) ∧ 관리(국가,c)",
+   "act": "∃ e. 제공(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ 도심항공교통사업자(y)",
+   "tgt": "도심항공교통정보",
+   "tgt_class": "record",
+   "obj": "도심항공교통정보",
+   "obj_class": "record",
+   "id": "A17.N2",
+   "src": "L014520.A17.P2"
+  },
+  {
+   "slot": "N3",
+   "kind": "power",
+   "vars": [
+    "x",
+    "y",
+    "c"
+   ],
+   "subject": "국토교통부장관(x)",
+   "cond": "행정기관장(y) ∧ 도심항공교통정보(c)",
+   "act": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c)",
+   "tgt": "도심항공교통정보 제공",
+   "tgt_class": "record",
+   "obj": "도심항공교통정보",
+   "obj_class": "record",
+   "id": "A17.N3",
+   "src": "L014520.A17.P3"
+  },
+  {
+   "slot": "N4",
+   "kind": "obligation",
+   "vars": [
+    "y",
+    "c",
+    "x"
+   ],
+   "subject": "정보제공요청받은자(y)",
+   "cond": "∃ e. 요청(e) ∧ 행위자(e,x) ∧ 상대방(e,y) ∧ 내용(e,c) ∧ ¬ ∃ b. 특별한사유(b)",
+   "act": "⊤",
+   "tgt": "요청에 따름",
+   "tgt_class": "act",
+   "obj": "도심항공교통정보",
+   "obj_class": "record",
+   "exempt": "∃ b. 특별한사유(b)",
+   "id": "A17.N4",
+   "src": "L014520.A17.P3"
+  }
+ ],
+ "sanctions": [
+  {
+   "id": "A30.P1",
+   "src": "L014520.A30.P1",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "∃ b. 도심항공교통사업자(b) ∧ 행위자(b,x)",
+   "trigger": "@unlicensed[A21.N1](x,i,k,a,e)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  },
+  {
+   "id": "A30.P2",
+   "src": "L014520.A30.P2",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@unlicensed[A9.P2](x,i)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 20000000
+    }
+   ]
+  },
+  {
+   "id": "A30.P3",
+   "src": "L014520.A30.P3",
+   "sort": "형벌",
+   "imposer": "법원",
+   "mandatory": true,
+   "subject": "⊤",
+   "trigger": "@breach[A27.P4](x,k)",
+   "cap": [
+    {
+     "when": "⊤",
+     "won": 5000000
+    }
+   ]
+  }
+ ],
+ "deemings": [
+  {
+   "id": "A29",
+   "src": "L014520.A29",
+   "as": "공무원",
+   "who": "도심항공임직원(x)",
+   "scope": {
+    "uids": [
+     "L001692.A127",
+     "L001692.A129",
+     "L001692.A130",
+     "L001692.A131",
+     "L001692.A132"
+    ]
+   },
+   "mandatory": true
+  },
+  {
+   "id": "L014520.A11.P1",
+   "src": "L014520",
+   "as": "인허가등을 받은 것",
+   "who": "개발사업시행계획(x)",
+   "scope": {
+    "uids": [
+     "L014520.A11.P1"
+    ]
+   },
+   "mandatory": true
+  }
+ ]
+}
