@@ -10,10 +10,10 @@ Findings in them are candidates for review, not statements that a statute is wro
 
 | track | producer | statutes |
 |---|---|---|
-| `harness` | Fable through the lawlean harness (units, IR chunk runs, judge packets, comparisons) | 7 (the six base codes and the constitution run) |
-| `batch` | daemon batch runs with local models (`sym_run` tags) | 32 |
-| `haiku` | Anthropic haiku runs (`sym_run` tags and the message-batch recovery runs) | 1,742 |
-| `free` | the no-harness Fable conversion (Lean modules, NOTES, coverage, relations, review records) | the constitution run |
+| `harness` | Fable through the lawlean harness (units, IR chunk runs, judge packets, comparisons) | 6 (the six base codes; the constitution run is under `constitution`) |
+| `batch` | daemon batch runs with local models (`sym_run` tags) | 32 (31 statutes and `_run`) |
+| `haiku` | Anthropic haiku runs (`sym_run` tags and the message-batch recovery runs) | 1,742 (1,741 statutes and `_run`) |
+| `free` | the no-harness Fable conversion (Lean modules, NOTES, coverage, relations, review records) | 1 (`constitution`) |
 
 Tracks are side by side and never merged. `studies/` is a separate section for label and design studies run by agent
 prompts (modal labelling, "cannot" modality studies, tax gold set, term relations, treaty extension); it is not an
@@ -30,8 +30,11 @@ out_of_scope.json                   runs not exported (graph rebuilds, determini
 unplaced.json, skipped.json, not_written.json   runs the stage map cannot place; runs skipped; files not written (empty)
 ```
 
-`<law>` is a slug (`civil`, `constitution`, ...) or a law uid (`L000030`) for the `sym_run` tracks; `_run` holds files of
-a multi-law run that name no law.
+`<law>` is the ASCII slug of a base code (`constitution`, `civil`, `civil_procedure`, `commercial`, `criminal`,
+`criminal_procedure`) or a law uid (`L000030`); one law has one key, and `index.json` carries `aliases` (slug to law
+uid) with `aliases_source` `corpus`. A run over many laws (the haiku `sym_run` and batch-recover runs, one local-model run)
+lists its run-level files (`answers.jsonl`, `batches/*`, `batch_state.json`, `plan.tsv`, reports) once, under `_run`;
+each law carries `run_files: "_run"` and `law_count` in the entry.
 
 ## Reading a stage index (`lawlean.interp-export-stages/v1`)
 
@@ -63,9 +66,9 @@ with the same sha256. `index.json` has the key `lean_split`.
 ## GitHub Pages
 
 The site pack gzips every file here, except blobs that are referenced only by paths below a `batches` directory (the raw
-message-batch JSONL of the two haiku batch-recover runs, 1.3 GB). Those stay in the repository and are not served by
+message-batch JSONL of the two haiku batch-recover runs, 167 blobs, 1.3 GB). Those stay in the repository and are not served by
 Pages. The rule is `interp_skipped` in `scripts/build_site.py`.
 
 ## Source
 
-Run ids per track, the stage map sha256 and the exporter commit (lawlean `da78006`, lane DXR `c6bb27c`) are in `interp/provenance.json`; the top-level `provenance.json` is the data export's and is unchanged.
+Run ids per track, the stage map sha256 and the exporter commit (lawlean `1a1b118`, round 2) are in `interp/provenance.json`; the top-level `provenance.json` is the data export's and is unchanged.

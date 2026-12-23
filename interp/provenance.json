@@ -1,8 +1,7 @@
 {
  "exporter": {
-  "branch_commit": "c6bb27c",
-  "commit": "da78006",
-  "note": "interp_export.py write, with redaction and post-scan (lane DXR)",
+  "commit": "1a1b118",
+  "note": "interp_export.py write, with redaction and post-scan, parallel (--workers 16), one key per law",
   "repo": "lawlean"
  },
  "exports": [
@@ -10,24 +9,18 @@
    "covers": [
     "harness",
     "free",
-    "studies"
-   ],
-   "files": 659,
-   "id": "20261222-191655-data_export-7ad3",
-   "map_sha256": "28ee5896ba2d58e4c7f4befe0cd9908a0a31cdd4f25d61585f55bc6f3d7c2482"
-  },
-  {
-   "covers": [
+    "studies",
     "haiku",
     "batch"
    ],
-   "files": 22292,
-   "id": "host export dxr_export_scratch (exporter lane/DXR c6bb27c)",
-   "map_sha256": "28ee5896ba2d58e4c7f4befe0cd9908a0a31cdd4f25d61585f55bc6f3d7c2482"
+   "files": 22945,
+   "id": "round 2: write over out/runs and the sym_run tags (measure run 20261223-111912-data_measure-d1f5)",
+   "map_sha256": "ebbebe4fb7a40210b3cff338867c9969a8dc4b92f35017d3b6b651c27b5142ec"
   }
  ],
- "merge": "blobs merged by path (tracks are disjoint between the exports); stage indexes of the same law and track would be merged by date (none overlapped); lean blobs moved to lawlean-lean",
- "post_scan": "clean under the lane/DXR scan (0 findings) for both exports and for the merged data and lean trees",
+ "merge": "one export covers all tracks; lean blobs moved to lawlean-lean by the split rule; round 2 replaces round 1 (round 1 filed laws under uid and slug and run-level haiku files under every law)",
+ "post_scan": "0 findings in the export and in the merged data and lean trees",
+ "round": 2,
  "run_ids": {
   "batch": [
    "sym_run-20261210_192139",
@@ -89,8 +82,5 @@
   ]
  },
  "schema": "lawlean.interp-provenance/v1",
- "stage_map_sha256": [
-  "28ee5896ba2d58e4c7f4befe0cd9908a0a31cdd4f25d61585f55bc6f3d7c2482",
-  "28ee5896ba2d58e4c7f4befe0cd9908a0a31cdd4f25d61585f55bc6f3d7c2482"
- ]
+ "stage_map_sha256": "ebbebe4fb7a40210b3cff338867c9969a8dc4b92f35017d3b6b651c27b5142ec"
 }
